@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" role="img" aria-labelledby="title-6 desc-6">
+  <title id="title-6">Chola Lost-Wax Nataraja Bronze &amp; Dravida Vimana Proportions</title>
+  <desc id="desc-6">Archival museum plate depicting a Chola cire-perdue bronze Nataraja framed by a flaming prabhamandala alongside the pyramidal Brihadisvara vimana geometry.</desc>
+  <defs>
+    <linearGradient id="bronze" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8C7346"/>
+      <stop offset="50%" stop-color="#5C4A2B"/>
+      <stop offset="100%" stop-color="#382C18"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="560" fill="#FBF7EE"/>
+  <rect x="18" y="18" width="764" height="524" fill="none" stroke="#9E7B2F" stroke-width="2"/>
+  <rect x="24" y="24" width="752" height="512" fill="none" stroke="#1B365D" stroke-width="1"/>
+
+  <text x="44" y="54" font-family="Georgia, serif" font-size="11" letter-spacing="2.4" fill="#9E7B2F" font-weight="bold">PLATE VI · IMPERIAL CHOLA METALLURGY &amp; ARCHITECTURE · c. 985–1044 CE</text>
+  <text x="44" y="82" font-family="Georgia, serif" font-size="22" fill="#1B365D" font-weight="bold">Chola Lost-Wax Bronze &amp; Thanjavur Vimana Proportions</text>
+  <line x1="44" y1="94" x2="756" y2="94" stroke="#9E7B2F" stroke-width="1.2"/>
+
+  <!-- Left: Nataraja Bronze inside Prabhamandala -->
+  <g transform="translate(48, 114)">
+    <rect x="0" y="0" width="356" height="346" rx="4" fill="#EFE6D3" stroke="#9E7B2F" stroke-width="1.4"/>
+    <text x="178" y="24" text-anchor="middle" font-family="Georgia, serif" font-size="12" fill="#1B365D" font-weight="bold">NATARAJA · CIRE-PERDUE BRONZE</text>
+
+    <g transform="translate(178, 178)">
+      <!-- Flaming Aureole Ring (Prabhamandala) -->
+      <circle cx="0" cy="0" r="108" fill="none" stroke="url(#bronze)" stroke-width="11"/>
+      <circle cx="0" cy="0" r="98" fill="none" stroke="#C9A860" stroke-width="1.5"/>
+      <!-- Flame tongues around ring -->
+      <g fill="#B84A27" stroke="#5C200E" stroke-width="0.8">
+        <path d="M -5 -114 L 0 -130 L 5 -114 Z"/>
+        <path d="M 52 -98 L 64 -112 L 60 -94 Z"/>
+        <path d="M 98 -52 L 114 -58 L 104 -42 Z"/>
+        <path d="M 112 -4 L 128 0 L 112 6 Z"/>
+        <path d="M 98 52 L 114 60 L 102 42 Z"/>
+        <path d="M -52 -98 L -64 -112 L -60 -94 Z"/>
+        <path d="M -98 -52 L -114 -58 L -104 -42 Z"/>
+        <path d="M -112 -4 L -128 0 L -112 6 Z"/>
+        <path d="M -98 52 L -114 60 L -102 42 Z"/>
+      </g>
+
+      <!-- Lotus Pedestal (Padmapitha) -->
+      <rect x="-78" y="106" width="156" height="22" rx="3" fill="url(#bronze)" stroke="#2B2114" stroke-width="1.6"/>
+      <ellipse cx="0" cy="100" rx="58" ry="12" fill="#6F5934" stroke="#2B2114" stroke-width="1.5"/>
+      <!-- Apasmara Figure -->
+      <ellipse cx="0" cy="88" rx="34" ry="10" fill="#5C4A2B" stroke="#2B2114" stroke-width="1.4"/>
+
+      <!-- Stylized Dancing Figure Silhouette -->
+      <g fill="url(#bronze)" stroke="#2B2114" stroke-width="1.8" stroke-linejoin="round">
+        <!-- Crown & Flying Jata Locks -->
+        <path d="M -10 -58 L 0 -76 L 10 -58 Z"/>
+        <circle cx="0" cy="-44" r="13"/>
+        <path d="M -13 -44 Q -46 -48 -72 -34 M -13 -38 Q -42 -36 -66 -22 M 13 -44 Q 46 -48 72 -34 M 13 -38 Q 42 -36 66 -22" fill="none" stroke="#5C4A2B" stroke-width="3.2" stroke-linecap="round"/>
+        <!-- Torso & Waist Sash -->
+        <path d="M -14 -28 L 14 -28 L 10 16 L -10 16 Z"/>
+        <path d="M -10 12 Q -36 22 -52 14" fill="none" stroke="#9E7B2F" stroke-width="3"/>
+        <!-- Upper Right Arm (Damaru drum) -->
+        <path d="M -14 -26 L -48 -14 L -62 -36" fill="none" stroke="#4D3D23" stroke-width="7" stroke-linecap="round"/>
+        <path d="M -70 -44 L -54 -44 L -62 -34 L -54 -24 L -70 -24 L -62 -34 Z" fill="#C9A860"/>
+        <!-- Upper Left Arm (Agni flame) -->
+        <path d="M 14 -26 L 48 -14 L 64 -38" fill="none" stroke="#4D3D23" stroke-width="7" stroke-linecap="round"/>
+        <path d="M 64 -42 C 58 -52, 64 -62, 70 -50 C 74 -58, 76 -46, 68 -40 Z" fill="#B84A27"/>
+        <!-- Lower Right Arm (Abhaya Mudra) & Lower Left Arm (Gajahasta) -->
+        <path d="M -12 -18 L -28 2 L -20 14" fill="none" stroke="#4D3D23" stroke-width="6.5" stroke-linecap="round"/>
+        <path d="M 12 -18 L -8 10 L -34 26" fill="none" stroke="#4D3D23" stroke-width="6.5" stroke-linecap="round"/>
+        <!-- Standing Right Leg & Raised Left Leg -->
+        <path d="M 4 16 L 14 48 L 4 82" fill="none" stroke="#4D3D23" stroke-width="8" stroke-linecap="round"/>
+        <path d="M -6 16 L -34 38 L -52 24" fill="none" stroke="#4D3D23" stroke-width="7.5" stroke-linecap="round"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Right: Brihadisvara Vimana Elevation & Lost-Wax Process -->
+  <g transform="translate(422, 114)">
+    <rect x="0" y="0" width="332" height="346" rx="4" fill="#F4EDE0" stroke="#9E7B2F" stroke-width="1.4"/>
+    <text x="166" y="24" text-anchor="middle" font-family="Georgia, serif" font-size="12" fill="#1B365D" font-weight="bold">BRIHADISVARA VIMANA (66 m)</text>
+    <line x1="16" y1="34" x2="316" y2="34" stroke="#D1C2A5"/>
+
+    <!-- 13-Tiered Pyramidal Dravida Shikhara -->
+    <g transform="translate(64, 50)" fill="#D5B98C" stroke="#5A4A35" stroke-width="1.3">
+      <!-- Stupi Kalasha Finial -->
+      <path d="M 102 0 L 106 16 L 98 16 Z" fill="#9E7B2F"/>
+      <!-- Octagonal Shikhara Cupola & Monolithic 80-ton Cap -->
+      <path d="M 80 34 C 84 16, 120 16, 124 34 Z" fill="#C4A676"/>
+      <rect x="74" y="34" width="56" height="10" fill="#B59247"/>
+      <!-- Stepped Talas (Tiers) -->
+      <rect x="68" y="44" width="68" height="12"/>
+      <rect x="62" y="56" width="80" height="12"/>
+      <rect x="56" y="68" width="92" height="12"/>
+      <rect x="50" y="80" width="104" height="12"/>
+      <rect x="44" y="92" width="116" height="12"/>
+      <rect x="38" y="104" width="128" height="12"/>
+      <rect x="32" y="116" width="140" height="12"/>
+      <rect x="26" y="128" width="152" height="12"/>
+      <!-- Garbhagriha Adhishthana Base -->
+      <rect x="18" y="140" width="168" height="44" fill="#C4A676"/>
+      <rect x="86" y="152" width="32" height="32" fill="#3D2B1F"/>
+      <!-- Height Dimension Line -->
+      <line x1="-12" y1="0" x2="-12" y2="184" stroke="#1B365D" stroke-width="1.2"/>
+      <text x="-18" y="96" transform="rotate(-90 -18 96)" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#1B365D">66 m Granite Tower</text>
+    </g>
+
+    <!-- Lost-Wax Casting Steps -->
+    <g transform="translate(18, 252)">
+      <text x="0" y="0" font-family="sans-serif" font-size="10.5" fill="#1B365D" font-weight="bold">Madhuchista Vidhana (Lost-Wax):</text>
+      <text x="0" y="18" font-family="sans-serif" font-size="9.5" fill="#3D3122">1. Beeswax figure sculpted on clay core</text>
+      <text x="0" y="34" font-family="sans-serif" font-size="9.5" fill="#3D3122">2. Encased in Kaveri alluvial clay mould</text>
+      <text x="0" y="50" font-family="sans-serif" font-size="9.5" fill="#3D3122">3. Heated to drain wax; molten panchaloha</text>
+      <text x="0" y="66" font-family="sans-serif" font-size="9.5" fill="#3D3122">   (5-metal bronze) poured; mould broken</text>
+    </g>
+  </g>
+
+  <line x1="44" y1="478" x2="756" y2="478" stroke="#D1C2A5"/>
+  <text x="44" y="502" font-family="monospace" font-size="10.5" fill="#5A4A35">ACCESSION: OI-ARCH-006 | SITE: THANJAVUR / CHIDAMBARAM (10.78°N, 79.13°E) | LICENSE: CC0-1.0</text>
+  <text x="44" y="520" font-family="sans-serif" font-size="10" fill="#7A6542">Open Itihasa Clean-Room Archival Reconstruction · Chola Bronze &amp; Temple Epigraphy</text>
+</svg>

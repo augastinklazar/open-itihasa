@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" role="img" aria-labelledby="title-12 desc-12">
+  <title id="title-12">Magadha Punch-Marked Silver Karshapana, Iron Ploughshare &amp; Ganga Barge</title>
+  <desc id="desc-12">Archival plate illustrating the three material pillars of Magadhan state formation (6th–4th c. BCE): a 5-punch silver karshapana coin, forged iron ploughshare, and Ganga river cargo barge.</desc>
+  <defs>
+    <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EAECEF"/>
+      <stop offset="50%" stop-color="#C8CDD4"/>
+      <stop offset="100%" stop-color="#969DA8"/>
+    </linearGradient>
+    <linearGradient id="iron" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6E737B"/>
+      <stop offset="100%" stop-color="#36393F"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="560" fill="#FBF7EE"/>
+  <rect x="18" y="18" width="764" height="524" fill="none" stroke="#9E7B2F" stroke-width="2"/>
+  <rect x="24" y="24" width="752" height="512" fill="none" stroke="#1B365D" stroke-width="1"/>
+
+  <text x="44" y="54" font-family="Georgia, serif" font-size="11" letter-spacing="2.4" fill="#9E7B2F" font-weight="bold">PLATE XII · SECOND URBANISATION &amp; MAHAJANAPADAS · c. 600–321 BCE</text>
+  <text x="44" y="82" font-family="Georgia, serif" font-size="22" fill="#1B365D" font-weight="bold">Magadha: Silver Karshapana, Iron Ploughshare &amp; Ganga Barge</text>
+  <line x1="44" y1="94" x2="756" y2="94" stroke="#9E7B2F" stroke-width="1.2"/>
+
+  <!-- Panel 1 (Top Left): Silver Punch-Marked Karshapana Coin -->
+  <g transform="translate(46, 114)">
+    <rect x="0" y="0" width="340" height="202" rx="4" fill="#EFE6D3" stroke="#9E7B2F" stroke-width="1.4"/>
+    <text x="16" y="24" font-family="Georgia, serif" font-size="11.5" fill="#1B365D" font-weight="bold">1. PUNCH-MARKED KARSHAPANA (32 RATTI)</text>
+
+    <!-- Irregular Cut-Silver Flans -->
+    <polygon points="56,56 146,48 164,96 150,152 68,162 42,114" fill="url(#silver)" stroke="#4E545E" stroke-width="2.2"/>
+    <!-- 5 Official Punches -->
+    <g stroke="#2B3038" stroke-width="1.6" fill="none">
+      <!-- Sun -->
+      <circle cx="88" cy="84" r="10"/><path d="M 88 70 L 88 74 M 88 94 L 88 98 M 74 84 L 78 84 M 98 84 L 102 84 M 78 74 L 81 77 M 95 91 L 98 94 M 98 74 L 95 77 M 81 91 L 78 94"/>
+      <!-- Shadara-chakra (6-armed symbol) -->
+      <circle cx="126" cy="84" r="9"/><path d="M 126 70 L 126 98 M 114 77 L 138 91 M 138 77 L 114 91"/>
+      <!-- Three-arched Hill & Crescent -->
+      <path d="M 74 134 A 6 6 0 0 1 86 134 A 6 6 0 0 1 98 134 M 80 124 A 6 6 0 0 1 92 124 Z"/>
+      <!-- Tree-in-railing -->
+      <rect x="116" y="130" width="20" height="10"/><line x1="126" y1="112" x2="126" y2="130"/><circle cx="126" cy="112" r="6"/>
+    </g>
+
+    <text x="184" y="66" font-family="sans-serif" font-size="10" fill="#1B365D" font-weight="bold">Monetized Taxation</text>
+    <text x="184" y="84" font-family="sans-serif" font-size="9.5" fill="#3D3122">• ~3.4 g hammered silver</text>
+    <text x="184" y="100" font-family="sans-serif" font-size="9.5" fill="#3D3122">• 5 royal/guild punch marks</text>
+    <text x="184" y="116" font-family="sans-serif" font-size="9.5" fill="#3D3122">• Enabled salaried army &amp;</text>
+    <text x="184" y="132" font-family="sans-serif" font-size="9.5" fill="#3D3122">  long-distance trade across</text>
+    <text x="184" y="148" font-family="sans-serif" font-size="9.5" fill="#3D3122">  Rajagriha &amp; Pataliputra.</text>
+  </g>
+
+  <!-- Panel 2 (Top Right): Forged Iron Ploughshare & Singhbhum Ore -->
+  <g transform="translate(404, 114)">
+    <rect x="0" y="0" width="350" height="202" rx="4" fill="#EFE6D3" stroke="#9E7B2F" stroke-width="1.4"/>
+    <text x="16" y="24" font-family="Georgia, serif" font-size="11.5" fill="#1B365D" font-weight="bold">2. IRON PLOUGHSHARE &amp; AXE (SINGHBHUM ORE)</text>
+
+    <!-- Forged Socketed Iron Ploughshare -->
+    <g transform="translate(26, 48)">
+      <path d="M 16 88 L 138 36 L 146 58 L 56 108 C 36 116, 18 106, 16 88 Z" fill="url(#iron)" stroke="#1E2024" stroke-width="2"/>
+      <ellipse cx="142" cy="47" rx="8" ry="12" fill="#4E545E" stroke="#1E2024"/>
+      <line x1="36" y1="92" x2="128" y2="50" stroke="#9EA4AE" stroke-width="1.5"/>
+    </g>
+
+    <text x="192" y="66" font-family="sans-serif" font-size="10" fill="#B84A27" font-weight="bold">Alluvial Paddy Surplus</text>
+    <text x="192" y="84" font-family="sans-serif" font-size="9.5" fill="#3D3122">• Deep-tilling Ganga clay</text>
+    <text x="192" y="100" font-family="sans-serif" font-size="9.5" fill="#3D3122">• Rich iron mines south of</text>
+    <text x="192" y="116" font-family="sans-serif" font-size="9.5" fill="#3D3122">  Rajagriha (Jharkhand belt)</text>
+    <text x="192" y="132" font-family="sans-serif" font-size="9.5" fill="#3D3122">• Forged weapons &amp; forest</text>
+    <text x="192" y="148" font-family="sans-serif" font-size="9.5" fill="#3D3122">  clearing tools.</text>
+  </g>
+
+  <!-- Panel 3 (Bottom): Ganga-Son Confluence River Barge -->
+  <g transform="translate(46, 330)">
+    <rect x="0" y="0" width="708" height="130" rx="4" fill="#F4EDE0" stroke="#9E7B2F" stroke-width="1.4"/>
+    <text x="16" y="24" font-family="Georgia, serif" font-size="11.5" fill="#1B365D" font-weight="bold">3. GANGA–SON–GANDAK RIVER TRANSPORT CORRIDOR (PATALIPUTRA JALADURGA)</text>
+
+    <!-- River Waves -->
+    <path d="M 16 106 Q 56 96 96 106 T 176 106 T 256 106 T 336 106 T 416 106 L 416 120 L 16 120 Z" fill="#2A627A" opacity="0.82"/>
+
+    <!-- Wooden Ganga Cargo Barge -->
+    <g transform="translate(64, 42)" stroke="#3D2B1F" stroke-width="1.8">
+      <path d="M 12 46 L 260 46 L 290 24 L 0 24 Z" fill="#8C6239"/>
+      <path d="M 38 46 L 234 46 L 246 58 L 28 58 Z" fill="#6B4826"/>
+      <!-- Woven Bamboo Cargo Canopy -->
+      <path d="M 80 24 C 86 2, 180 2, 186 24 Z" fill="#D5B98C"/>
+      <!-- Grain Sacks & Steering Oar -->
+      <rect x="198" y="12" width="26" height="12" rx="3" fill="#C9A875"/>
+      <line x1="18" y1="30" x2="-16" y2="54" stroke="#4D391F" stroke-width="4"/>
+    </g>
+
+    <text x="436" y="54" font-family="sans-serif" font-size="10" fill="#1B365D" font-weight="bold">Strategic Capital Shift:</text>
+    <text x="436" y="72" font-family="sans-serif" font-size="9.5" fill="#3D3122">• Rajagriha (5-hill fort) → Pataliputra (water-fort)</text>
+    <text x="436" y="88" font-family="sans-serif" font-size="9.5" fill="#3D3122">• Year-round timber, grain &amp; troop movement</text>
+    <text x="436" y="104" font-family="sans-serif" font-size="9.5" fill="#3D3122">• Eastern elephant forests supplied royal corps</text>
+  </g>
+
+  <line x1="44" y1="478" x2="756" y2="478" stroke="#D1C2A5"/>
+  <text x="44" y="502" font-family="monospace" font-size="10.5" fill="#5A4A35">ACCESSION: OI-ARCH-012 | SITE: RAJAGRIHA / PATALIPUTRA (25.61°N, 85.14°E) | LICENSE: CC0-1.0</text>
+  <text x="44" y="520" font-family="sans-serif" font-size="10" fill="#7A6542">Open Itihasa Clean-Room Archival Reconstruction · NCERT Class 7 &amp; Class 12 Magadha Rise</text>
+</svg>

@@ -1,0 +1,214 @@
+{
+  "chapterId": "c7-p1-ch05-rise-of-empires",
+  "sources": [
+    {
+      "id": "src-magadha-karshapana-iron",
+      "title": "Magadhan Punch-Marked Silver Karshapana & Iron Ploughshare Study",
+      "type": "coin",
+      "dateLabel": "c. 5th–3rd Century BCE",
+      "origin": "Pataliputra and Rajagriha, Middle Ganga Basin",
+      "plateId": "magadha-iron-ganga",
+      "excerpt": "Standardized silver karshapana issues (roughly 3.4 grams, 32 rattis) stamped with five geometric and solar punches circulated alongside socketed iron ploughshares and river barges across Magadhan market towns.",
+      "translationNote": "Archaeometallurgical and numismatic synthesis of Northern Black Polished Ware (NBPW) urban strata in Bihar and Jharkhand.",
+      "provenance": "Middle Ganga excavations and Chota Nagpur iron-smelting surveys.",
+      "reliabilityPrompt": "Why do archaeologists pair iron slag heaps in Singhbhum with silver karshapana hoards in Pataliputra when explaining imperial growth?",
+      "biasIndicators": [
+        "Metal artifacts survive well in soil, whereas wooden granaries and palm-leaf ledgers decay.",
+        "Coin hoards reflect elite and merchant storage rather than daily barter among rural labourers."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-karshapana-punches",
+          "x": 200,
+          "y": 195,
+          "radius": 34,
+          "label": "Five-Symbol Silver Karshapana",
+          "detail": "Uniform 32-ratti silver blanks stamped with sun, six-armed symbol, and hill motifs allowed merchants to settle long-distance taxes without re-weighing bullion at every port.",
+          "bigSix": "evidence",
+          "clue": "Check standardized silver currency"
+        },
+        {
+          "id": "hs-iron-ploughshare",
+          "x": 430,
+          "y": 335,
+          "radius": 38,
+          "label": "Singhbhum Iron Ploughshare",
+          "detail": "High-carbon wrought iron points smelted near Chota Nagpur broke dense Ganga alluvium, lifting paddy yields enough to sustain non-farming artisans and soldiers.",
+          "bigSix": "cause_consequence",
+          "clue": "Trace agrarian surplus to ore veins"
+        },
+        {
+          "id": "hs-ganga-barge",
+          "x": 625,
+          "y": 240,
+          "radius": 38,
+          "label": "Son-Ganga Cargo Barge",
+          "detail": "Bulk timber, stone, and rice moved downstream far faster and cheaper by river boat than by bullock cart over monsoon mud.",
+          "bigSix": "cause_consequence",
+          "clue": "Examine riverine transport logistics"
+        }
+      ],
+      "bigSix": ["evidence", "cause_consequence"]
+    },
+    {
+      "id": "src-ashoka-rock-edict-ii-xiii",
+      "title": "Ashokan Major Rock Edicts II & XIII (Comparative Prakrit Summary)",
+      "type": "inscription",
+      "dateLabel": "c. 256 BCE",
+      "origin": "Girnar (Gujarat) & Shahbazgarhi / Dhauli",
+      "plateId": "ashoka-rock-edict",
+      "excerpt": "Throughout the realm of King Devanampiya Piyadassi and neighbouring borderlands—Cholas, Pandyas, Satyaputras, Keralaputras, and Tamraparni—two kinds of medical care have been arranged: for human beings and for animals. Medicinal roots and fruit trees are planted along highways, and wells dug for travellers. After conquering Kalinga, the Beloved of the Gods felt deep remorse at the displacement and suffering of families, declaring conquest by Dhamma foremost.",
+      "translationNote": "Clean-room historical paraphrase of Major Rock Edicts II and XIII in Ashokan Prakrit (Brahmi and Kharosthi recensions).",
+      "provenance": "Imperial Mauryan epigraphic network carved on living rock faces along caravan arteries.",
+      "reliabilityPrompt": "How does a public imperial edict differ from a private court chronicle when historians reconstruct Ashoka's motives?",
+      "biasIndicators": [
+        "Royal edicts project the ruler's ideal moral self-image across public roads.",
+        "Notably, Major Rock Edict XIII (recording Kalinga remorse) was omitted in Kalinga itself at Dhauli and Jaugada, replaced by Separate Edicts urging gentle administration."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-brahmi-invocation",
+          "x": 240,
+          "y": 175,
+          "radius": 34,
+          "label": "Brahmi Prakrit Opening",
+          "detail": "Ashoka communicated in spoken Prakrit dialects rather than esoteric court phrasing so town assemblies and travellers could hear edicts read aloud.",
+          "bigSix": "perspective",
+          "clue": "Notice language accessibility"
+        },
+        {
+          "id": "hs-lion-capital-crest",
+          "x": 585,
+          "y": 165,
+          "radius": 36,
+          "label": "Chunar Sandstone Pillar Emblem",
+          "detail": "Polished sandstone capitals transported hundreds of kilometres from Chunar quarries near Varanasi prove advanced Mauryan river logistics.",
+          "bigSix": "evidence",
+          "clue": "Identify long-distance stone transport"
+        },
+        {
+          "id": "hs-dhamma-welfare",
+          "x": 395,
+          "y": 385,
+          "radius": 36,
+          "label": "Civic Welfare Clause",
+          "detail": "Medical provisioning for both humans and livestock plus roadside wells link imperial legitimacy to ecological and social care.",
+          "bigSix": "ethical_dimension",
+          "clue": "Spot public welfare infrastructure"
+        }
+      ],
+      "bigSix": ["evidence", "ethical_dimension", "perspective"]
+    },
+    {
+      "id": "src-sanchi-imperial-patronage",
+      "title": "Sanchi Stupa Gateway & Collective Donative Record",
+      "type": "monument",
+      "dateLabel": "c. 3rd Century BCE - 1st Century CE",
+      "origin": "Vidisha / Sanchi, Malwa Plateau",
+      "plateId": "sanchi-torana",
+      "excerpt": "Built originally in brick under Mauryan patronage beside a major junction linking Pataliputra to Ujjayini and western ports, the monument expanded through hundreds of short Prakrit inscriptions recording gifts by ivory-workers of Vidisha, monks, nuns, and householders.",
+      "translationNote": "Architectural and epigraphic synthesis of Mauryan core brickwork and later stone torana gateways.",
+      "provenance": "Sanchi hill sanctuary overlooking the Betwa river trade corridor.",
+      "reliabilityPrompt": "What do donor inscriptions from craft guilds tell us that royal chronicles leave out?",
+      "biasIndicators": [
+        "Stone monuments survive far longer than timber guildhalls, skewing visual memory toward religious architecture.",
+        "Donor labels list prosperous guilds and townsfolk, rarely enslaved or landless workers."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-torana-wheel",
+          "x": 400,
+          "y": 140,
+          "radius": 34,
+          "label": "Dharmachakra Summit Emblem",
+          "detail": "Shared royal-civic wheel symbolism echoes Mauryan pillar motifs along the Malwa trunk road.",
+          "bigSix": "continuity_change",
+          "clue": "Compare wheel symbolism across eras"
+        },
+        {
+          "id": "hs-guild-carving",
+          "x": 275,
+          "y": 310,
+          "radius": 32,
+          "label": "Vidisha Ivory-Workers Pillar",
+          "detail": "Urban craft guilds carved and financed stone architraves, demonstrating commercial prosperity birthed during the Magadhan-Mauryan trade boom.",
+          "bigSix": "evidence",
+          "clue": "Look for artisan guild patronage"
+        },
+        {
+          "id": "hs-brick-core",
+          "x": 520,
+          "y": 345,
+          "radius": 34,
+          "label": "Mauryan Brick Core Alignment",
+          "detail": "Excavations reveal burnt-brick Mauryan layers beneath later stone casing, linking Ashokan highway networks to lasting regional centres.",
+          "bigSix": "continuity_change",
+          "clue": "Check stratified architectural layers"
+        }
+      ],
+      "bigSix": ["evidence", "continuity_change"]
+    }
+  ],
+  "corroborations": [
+    {
+      "id": "corrob-magadha-01",
+      "prompt": "Cross-check archaeological and numismatic evidence: Which conclusion is best corroborated by combining Singhbhum iron slag surveys with Pataliputra silver karshapana finds?",
+      "sourceIds": ["src-magadha-karshapana-iron", "src-sanchi-imperial-patronage"],
+      "claim": "Magadha's imperial expansion rested on linking mineral-rich uplands with alluvial farming and monetized river commerce.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Magadha grew solely because Rajagriha's five hills blocked every invading horseman.",
+          "isCorrect": false,
+          "feedback": "Defence helped early Rajagriha, yet silver coins and iron tools show expansion required active agrarian surplus and trade.",
+          "bigSixTag": "cause_consequence"
+        },
+        {
+          "id": "opt-b",
+          "text": "Iron metallurgy boosted forest clearing and ploughing while standardized silver coins integrated riverine markets.",
+          "isCorrect": true,
+          "feedback": "Correct. Material evidence from ore belts, alluvial plough cultivation, and standardized karshapana coinage reinforces a multi-factor cause.",
+          "bigSixTag": "cause_consequence"
+        },
+        {
+          "id": "opt-c",
+          "text": "Mauryan rulers banned all private craft guilds from using river transport.",
+          "isCorrect": false,
+          "feedback": "Donative inscriptions by Vidisha guilds and widespread coinage demonstrate thriving commercial guilds alongside state tolls.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "UPSC-Foundation"
+    },
+    {
+      "id": "corrob-magadha-02",
+      "prompt": "Evaluate epigraphic reliability: Why is the omission of Rock Edict XIII at Dhauli and Jaugada (in Kalinga) significant for source criticism?",
+      "sourceIds": ["src-ashoka-rock-edict-ii-xiii"],
+      "claim": "Imperial inscriptions are calibrated political communications tailored to regional audiences.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "It proves Ashoka never fought a war in Kalinga and the edict was forged later.",
+          "isCorrect": false,
+          "feedback": "Multiple rock versions outside Kalinga—from Girnar to Shahbazgarhi—carry Edict XIII in full.",
+          "bigSixTag": "evidence"
+        },
+        {
+          "id": "opt-b",
+          "text": "It shows the Mauryan chancellery adapted local inscriptions sensitively—avoiding graphic reminders of conquest inside Kalinga while broadcasting remorse elsewhere.",
+          "isCorrect": true,
+          "feedback": "Correct. Comparing regional variants reveals both sincere administrative shift and careful audience awareness.",
+          "bigSixTag": "perspective"
+        },
+        {
+          "id": "opt-c",
+          "text": "It means Brahmi script was unreadable in eastern coastal India.",
+          "isCorrect": false,
+          "feedback": "Dhauli and Jaugada still carry Separate Kalinga Edicts in Brahmi script.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "NCF-SE-2026"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "chapterId": "c12-t11-mahatma-gandhi",
+  "events": [
+    {
+      "id": "ev-1917-champaran-kheda",
+      "year": 1917,
+      "yearLabel": "1917–1918",
+      "title": "Champaran, Kheda, and Ahmedabad Satyagrahas",
+      "summary": "Gandhi roots nationalist politics in peasant and worker grievances across Bihar and Gujarat, winning abolition of tinkathia indigo compulsion and wage arbitration.",
+      "region": "Bihar & Gujarat",
+      "bigSix": ["cause_consequence", "significance"],
+      "causes": ["Forced indigo quotas", "Crop failure revenue burden", "Wartime price inflation"],
+      "consequences": ["Emergence of Rajendra Prasad and Vallabhbhai Patel in national leadership"]
+    },
+    {
+      "id": "ev-1920-ncm-chauri",
+      "year": 1920,
+      "yearLabel": "1920–1922",
+      "title": "Non-Cooperation Movement & Chauri Chaura Suspension",
+      "summary": "Students, lawyers, and khadi weavers boycott colonial institutions alongside the Khilafat alliance until the February 1922 Chauri Chaura violence prompts suspension.",
+      "region": "Pan-India (UP / Bardoli)",
+      "bigSix": ["ethical_dimension", "cause_consequence"],
+      "causes": ["Rowlatt Act, Jallianwala Bagh outrage, and Khilafat grievances"],
+      "consequences": ["Shift to constructive khadi and rural social reform during 1922–28"]
+    },
+    {
+      "id": "ev-1930-dandi-dharasana",
+      "year": 1930,
+      "yearLabel": "Mar–May 1930",
+      "title": "Dandi Salt March & Dharasana Testimony",
+      "summary": "Walking 240 miles from Sabarmati to Dandi, Gandhi breaks the Salt Law on 6 April; following his arrest, Sarojini Naidu leads non-violent columns at Dharasana.",
+      "region": "Gujarat Coast & Pan-India",
+      "bigSix": ["evidence", "ethical_dimension", "significance"],
+      "plateId": "dandi-salt-march-1930",
+      "causes": ["Rejection of Eleven Demands", "Unifying grievance of colonial Salt Monopoly"],
+      "consequences": ["Mass women's mobilisation and international press scrutiny of colonial coercion"]
+    },
+    {
+      "id": "ev-1931-gandhi-irwin-rtc",
+      "year": 1931,
+      "yearLabel": "1931",
+      "title": "Gandhi–Irwin Pact & Second Round Table Conference",
+      "summary": "The March 1931 truce suspends Civil Disobedience in exchange for prisoner releases and coastal salt rights for personal use, leading to talks in London.",
+      "region": "New Delhi & London",
+      "bigSix": ["perspective", "cause_consequence"],
+      "causes": ["Stalemate between mass satyagraha and colonial policing"],
+      "consequences": ["Deadlock over separate electorates and dominion status in London"]
+    },
+    {
+      "id": "ev-1942-quit-india",
+      "year": 1942,
+      "yearLabel": "1942–1944",
+      "title": "Quit India Resolution & Parallel Governments",
+      "summary": "Following the failure of the Cripps Mission, the 8 August 1942 Bombay AICC call triggers underground radio, student strikes, and autonomous prati sarkars in Satara and Midnapore.",
+      "region": "Bombay, Maharashtra, Bengal, Bihar",
+      "bigSix": ["significance", "cause_consequence"],
+      "plateId": "print-vernacular-broadsheet",
+      "causes": ["Failure of Cripps Mission", "World War II economic distress and demand for immediate freedom"],
+      "consequences": ["Convinced British policymakers that long-term postwar retention of India was untenable"]
+    }
+  ],
+  "motifMatches": [
+    {
+      "id": "mm-c12-archive-lens",
+      "prompt": "Match the 1930 archival genre to its primary interpretive caution for historians",
+      "leftItem": "Colonial Home Department Fortnightly Report",
+      "rightItem": "Routinely minimised protest momentum as 'curious spectators' until mass resignations forced policy shifts",
+      "eraLabel": "1930–1942",
+      "explanation": "Official fortnightly summaries served administrative reassurance; cross-checking them against private cables and press dispatches exposes official blind spots.",
+      "plateId": "dandi-salt-march-1930"
+    },
+    {
+      "id": "mm-c12-salt-symbol",
+      "prompt": "Match the Gandhian campaign symbol to why it mobilised diverse social groups simultaneously",
+      "leftItem": "Breaking the State Salt Monopoly (1930)",
+      "rightItem": "Targeted a universal kitchen necessity taxed across every caste, creed, and coastal province",
+      "eraLabel": "March–April 1930",
+      "explanation": "Unlike elite legislative boycotts alone, manufacturing salt allowed rural households and women to participate directly in lawful defiance.",
+      "plateId": "dandi-salt-march-1930"
+    }
+  ],
+  "continuityCards": [
+    {
+      "id": "cc-c12-spinning-khadi",
+      "theme": "Constructive Programme Across Decades",
+      "statement": "Between peaks of civil disobedience (1920–22, 1930–34, 1942), Gandhi sustained grass-roots networks continuously through khadi spinning, Harijan uplift, and village self-reliance.",
+      "classification": "continuity",
+      "periodStart": "1920",
+      "periodEnd": "1947",
+      "evidence": "All-India Spinners' Association records and ashram journals kept cadres active even when mass agitations were suspended.",
+      "bigSix": "continuity_change"
+    },
+    {
+      "id": "cc-c12-elite-to-decentralised",
+      "theme": "From Petitioning Elites to Leader-Independent Mass Action",
+      "statement": "Nationalist politics shifted from pre-1915 urban petitioning to decentralised 1942 mass action where local youth, women, and village assemblies acted without central Congress directives.",
+      "classification": "change",
+      "periodStart": "1915",
+      "periodEnd": "1943",
+      "evidence": "Compare moderate pre-1915 resolutions with the spontaneous emergence of Satara's Prati Sarkar and Usha Mehta's Congress Radio after the 9 August 1942 arrests.",
+      "bigSix": "continuity_change"
+    }
+  ]
+}

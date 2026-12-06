@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" role="img" aria-labelledby="title-1 desc-1">
+  <title id="title-1">Harappan Steatite Unicorn Seal — Mohenjo-daro Specimen</title>
+  <desc id="desc-1">Archival museum plate showing a square fired steatite intaglio seal from Mohenjo-daro depicting a one-horned bull facing a sacred brazier beneath six Indus script signs, paired with reverse boss cross-section.</desc>
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#D8CCB4" stroke-width="0.6"/>
+    </pattern>
+    <linearGradient id="steatite" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ECE3CE"/>
+      <stop offset="55%" stop-color="#D7C8A6"/>
+      <stop offset="100%" stop-color="#B9A47B"/>
+    </linearGradient>
+    <linearGradient id="terracottaGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C95E38"/>
+      <stop offset="100%" stop-color="#8F3418"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="560" fill="#FBF7EE"/>
+  <rect x="18" y="18" width="764" height="524" fill="url(#grid)" stroke="#9E7B2F" stroke-width="2"/>
+  <rect x="24" y="24" width="752" height="512" fill="none" stroke="#1B365D" stroke-width="1"/>
+
+  <!-- Header Plate Metadata -->
+  <text x="44" y="56" font-family="Georgia, serif" font-size="11" letter-spacing="2.5" fill="#9E7B2F" font-weight="bold">PLATE I · INDUS VALLEY CIVILISATION · c. 2600–1900 BCE</text>
+  <text x="44" y="84" font-family="Georgia, serif" font-size="22" fill="#1B365D" font-weight="bold">Mohenjo-daro Steatite Seal (Unicorn &amp; Ritual Standard)</text>
+  <line x1="44" y1="96" x2="756" y2="96" stroke="#9E7B2F" stroke-width="1.2"/>
+
+  <!-- Main Square Steatite Seal (Intaglio Impression) -->
+  <g transform="translate(80, 126)">
+    <rect x="8" y="8" width="320" height="320" rx="14" fill="#8C7A5B" opacity="0.28"/>
+    <rect x="0" y="0" width="320" height="320" rx="14" fill="url(#steatite)" stroke="#6B5838" stroke-width="3"/>
+    <rect x="14" y="14" width="292" height="292" rx="8" fill="none" stroke="#7A6542" stroke-width="1.5" stroke-dasharray="4 3"/>
+
+    <!-- Top Register: 6 Indus Script Signs -->
+    <g stroke="#2B2114" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <!-- Sign 1: Jar with handles (common terminal sign) -->
+      <path d="M 42 42 C 32 54, 34 72, 46 76 C 58 72, 60 54, 50 42 Z"/>
+      <path d="M 35 48 L 28 44 M 57 48 L 64 44 M 39 38 L 53 38"/>
+      <!-- Sign 2: Fish motif -->
+      <path d="M 88 58 C 96 42, 112 42, 118 58 C 112 74, 96 74, 88 58 Z"/>
+      <path d="M 118 58 L 128 48 M 118 58 L 128 68 M 102 44 L 102 36 M 102 72 L 102 80"/>
+      <!-- Sign 3: Four vertical strokes -->
+      <path d="M 148 44 L 148 72 M 156 44 L 156 72 M 164 44 L 164 72 M 172 44 L 172 72"/>
+      <!-- Sign 4: Arrow / Spearhead -->
+      <path d="M 200 76 L 200 40 M 190 52 L 200 38 L 210 52 M 192 66 L 208 66"/>
+      <!-- Sign 5: Diamond enclosure -->
+      <path d="M 238 42 L 254 58 L 238 74 L 222 58 Z"/>
+      <circle cx="238" cy="58" r="3" fill="#2B2114"/>
+      <!-- Sign 6: Comb / Bracket -->
+      <path d="M 274 42 L 274 74 M 274 42 L 288 42 M 274 58 L 286 58 M 274 74 L 288 74"/>
+    </g>
+
+    <!-- Sacred Standard / Offering Brazier (Left) -->
+    <g transform="translate(52, 178)" stroke="#2B2114" stroke-width="2.5" fill="#7D6846">
+      <rect x="16" y="76" width="6" height="44" rx="2"/>
+      <path d="M 4 120 L 34 120 L 28 112 L 10 112 Z"/>
+      <!-- Upper cage & lower bowl -->
+      <rect x="6" y="22" width="26" height="22" rx="4" fill="#A68F66"/>
+      <line x1="12" y1="22" x2="12" y2="44" stroke="#2B2114" stroke-width="1.8"/>
+      <line x1="19" y1="22" x2="19" y2="44" stroke="#2B2114" stroke-width="1.8"/>
+      <line x1="26" y1="22" x2="26" y2="44" stroke="#2B2114" stroke-width="1.8"/>
+      <path d="M 2 54 C 4 74, 34 74, 36 54 Z" fill="#8C7550"/>
+      <line x1="19" y1="44" x2="19" y2="54" stroke-width="3"/>
+    </g>
+
+    <!-- Unicorn / Single-Horned Bull Motif (Facing Left) -->
+    <g fill="#5C492F" stroke="#2B2114" stroke-width="2.4" stroke-linejoin="round">
+      <!-- Body & Haunches -->
+      <path d="M 118 192 C 110 176, 114 152, 134 142 C 156 132, 198 134, 224 142 C 254 150, 272 164, 272 188 C 272 214, 258 228, 240 230 L 244 282 L 232 284 L 222 232 L 190 232 L 182 278 L 170 278 L 174 228 C 152 226, 138 214, 128 202 Z"/>
+      <!-- Head, Neck & Single Curved Horn -->
+      <path d="M 134 146 C 122 132, 108 132, 96 146 L 84 166 C 82 174, 90 180, 102 176 L 122 172 L 136 188 Z"/>
+      <path d="M 106 136 C 98 110, 112 92, 132 86 C 118 98, 112 114, 116 134 Z" fill="#3D301D"/>
+      <!-- Ear & Eye -->
+      <path d="M 122 136 L 134 126 L 128 142 Z"/>
+      <circle cx="104" cy="153" r="3" fill="#ECE3CE"/>
+      <!-- Foreleg & Hindleg -->
+      <path d="M 140 208 L 124 278 L 134 282 L 154 218 Z"/>
+      <path d="M 250 222 L 264 280 L 252 284 L 236 226 Z"/>
+      <!-- Tail -->
+      <path d="M 268 170 C 284 176, 286 218, 280 250" fill="none" stroke="#2B2114" stroke-width="3.5"/>
+      <path d="M 276 250 L 284 264 L 272 262 Z"/>
+      <!-- Decorative Hatched Collar / Blanket -->
+      <path d="M 134 148 C 148 164, 152 190, 144 208 L 166 214 C 174 190, 170 162, 154 142 Z" fill="#B59F76"/>
+      <path d="M 140 156 L 158 152 M 144 172 L 164 168 M 146 188 L 166 184 M 146 202 L 164 198" stroke="#2B2114" stroke-width="1.4"/>
+    </g>
+  </g>
+
+  <!-- Right Panel: Technical Notes & Section Diagram -->
+  <g transform="translate(444, 126)">
+    <rect x="0" y="0" width="308" height="320" rx="6" fill="#F4EDE0" stroke="#9E7B2F" stroke-width="1.5"/>
+    <text x="18" y="28" font-family="Georgia, serif" font-size="13" fill="#1B365D" font-weight="bold">ARCHAEOLOGICAL ANALYSIS</text>
+    <line x1="18" y1="36" x2="290" y2="36" stroke="#D1C2A5" stroke-width="1"/>
+
+    <!-- Reverse Boss Profile Diagram -->
+    <text x="18" y="58" font-family="sans-serif" font-size="11" fill="#5A4A35" font-weight="bold">Reverse Perforated Boss (Section A–A)</text>
+    <g transform="translate(40, 74)">
+      <path d="M 0 36 L 228 36 L 228 56 L 0 56 Z" fill="#D7C8A6" stroke="#6B5838" stroke-width="1.5"/>
+      <path d="M 84 36 C 84 10, 144 10, 144 36 Z" fill="#C4B087" stroke="#6B5838" stroke-width="1.5"/>
+      <line x1="114" y1="8" x2="114" y2="62" stroke="#B84A27" stroke-width="1" stroke-dasharray="3 2"/>
+      <circle cx="114" cy="24" r="5" fill="#F4EDE0" stroke="#6B5838" stroke-width="1.5"/>
+      <text x="154" y="24" font-family="sans-serif" font-size="10" fill="#1B365D">Suspension cord bore</text>
+      <text x="14" y="72" font-family="sans-serif" font-size="10" fill="#5A4A35">Carved soft steatite, glazed &amp; fired white</text>
+    </g>
+
+    <!-- Positive Clay Sealing Inset -->
+    <g transform="translate(18, 170)">
+      <rect x="0" y="0" width="272" height="76" rx="4" fill="#FBF7EE" stroke="#D1C2A5"/>
+      <circle cx="42" cy="38" r="26" fill="url(#terracottaGrad)" stroke="#6B220E" stroke-width="1.5"/>
+      <path d="M 28 38 C 34 26, 48 26, 56 38 M 34 46 L 50 46" stroke="#FBF7EE" stroke-width="2" fill="none"/>
+      <text x="82" y="24" font-family="Georgia, serif" font-size="11.5" fill="#1B365D" font-weight="bold">Trade &amp; Identity Function</text>
+      <text x="82" y="42" font-family="sans-serif" font-size="10.5" fill="#3D3122">Stamped onto wet clay bullae over</text>
+      <text x="82" y="56" font-family="sans-serif" font-size="10.5" fill="#3D3122">knot-bound cargo jars (Meluhha–Gulf).</text>
+    </g>
+
+    <!-- Metric Scale Bar -->
+    <g transform="translate(18, 266)">
+      <text x="0" y="12" font-family="sans-serif" font-size="10" fill="#1B365D" font-weight="bold">SCALE (ACTUAL SIZE ~2.9 × 2.9 CM)</text>
+      <rect x="0" y="20" width="45" height="8" fill="#1B365D"/>
+      <rect x="45" y="20" width="45" height="8" fill="#FBF7EE" stroke="#1B365D"/>
+      <rect x="90" y="20" width="45" height="8" fill="#1B365D"/>
+      <rect x="135" y="20" width="45" height="8" fill="#FBF7EE" stroke="#1B365D"/>
+      <text x="0" y="42" font-family="monospace" font-size="10" fill="#3D3122">0</text>
+      <text x="86" y="42" font-family="monospace" font-size="10" fill="#3D3122">1 cm</text>
+      <text x="172" y="42" font-family="monospace" font-size="10" fill="#3D3122">2 cm</text>
+    </g>
+  </g>
+
+  <!-- Footer Accession Strip -->
+  <line x1="44" y1="478" x2="756" y2="478" stroke="#D1C2A5" stroke-width="1"/>
+  <text x="44" y="502" font-family="monospace" font-size="10.5" fill="#5A4A35">ACCESSION: OI-ARCH-001 | SITE: MOHENJO-DARO (27.32°N, 68.14°E) | LICENSE: CC0-1.0</text>
+  <text x="44" y="520" font-family="sans-serif" font-size="10" fill="#7A6542">Open Itihasa Clean-Room Archival Reconstruction · NCERT Class 6 &amp; Class 12 Visual Source</text>
+</svg>

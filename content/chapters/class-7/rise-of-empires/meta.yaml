@@ -1,0 +1,37 @@
+id: "c7-p1-ch05-rise-of-empires"
+slug: "rise-of-empires"
+grade: 7
+book: "Exploring Society: India and Beyond (Part 1)"
+chapterNumber: "Part 1 Ch. 5"
+title: "The Rise of Empires"
+subtitle: "Iron, River Confluences, and the Administrative Architecture of Magadha"
+theme: "Tapestry of the Past"
+era: "c. 600 BCE - 185 BCE"
+yearRange: [-600, -185]
+region: "Middle Ganga Basin and Subcontinent"
+syllabus_track: "ncf_se_2026"
+edition_status: "active"
+competencies:
+  - "NCF-C1.4"
+  - "SEIXAS-CAUSE"
+  - "SEIXAS-ETHICS"
+archetypes:
+  - "chronicle"
+  - "problem-space"
+  - "source-detective"
+  - "map-cartography"
+  - "timeline"
+  - "retrieval"
+bigSixFocus:
+  - "cause_consequence"
+  - "evidence"
+  - "ethical_dimension"
+plateIds:
+  - "magadha-iron-ganga"
+  - "ashoka-rock-edict"
+  - "sanchi-torana"
+estimatedMinutes: 30
+examTags:
+  - "NCF-SE-2026"
+  - "Historical-Problem-Space"
+  - "UPSC-Foundation"

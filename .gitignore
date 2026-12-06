@@ -1,0 +1,9 @@
+node_modules/
+apps/web/node_modules/
+apps/web/dist/
+dist-exporters/
+apps/web/public/content/
+apps/web/public/maps/
+apps/web/public/media/
+*.log
+.DS_Store

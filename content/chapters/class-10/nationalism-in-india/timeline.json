@@ -1,0 +1,109 @@
+{
+  "chapterId": "c10-ch02-nationalism-india",
+  "events": [
+    {
+      "id": "ev-c10-champaran-1917",
+      "year": 1917,
+      "yearLabel": "1917 CE",
+      "title": "Champaran Indigo Satyagraha",
+      "summary": "Cultivators in north Bihar resist compulsory tinkathia indigo planting; an official inquiry ends forced contracts.",
+      "region": "Bihar",
+      "bigSix": ["cause_consequence", "evidence"]
+    },
+    {
+      "id": "ev-c10-kheda-ahmedabad-1918",
+      "year": 1918,
+      "yearLabel": "1918 CE",
+      "title": "Kheda Peasant & Ahmedabad Mill Satyagrahas",
+      "summary": "Gandhian arbitration backs Kheda peasants seeking revenue suspension and Ahmedabad textile workers seeking a fair wage.",
+      "region": "Gujarat",
+      "bigSix": ["perspective", "cause_consequence"]
+    },
+    {
+      "id": "ev-c10-rowlatt-amritsar-1919",
+      "year": 1919,
+      "yearLabel": "March–April 1919",
+      "title": "Rowlatt Satyagraha & Jallianwala Bagh Tragedy",
+      "summary": "Nationwide hartals oppose detention without trial; the 13 April firing in Amritsar becomes a moral watershed against colonial legitimacy.",
+      "region": "Punjab & Pan-India",
+      "bigSix": ["ethical_dimension", "cause_consequence"]
+    },
+    {
+      "id": "ev-c10-noncoop-1920",
+      "year": 1920,
+      "yearLabel": "Sep–Dec 1920",
+      "title": "Calcutta & Nagpur Congress Sessions",
+      "summary": "Congress endorses Non-Cooperation–Khilafat at Calcutta (Sep) and restructures provincial bodies linguistically at Nagpur (Dec).",
+      "region": "Calcutta & Nagpur",
+      "bigSix": ["significance", "cause_consequence"]
+    },
+    {
+      "id": "ev-c10-chauri-1922",
+      "year": 1922,
+      "yearLabel": "Feb 1922",
+      "title": "Chauri Chaura & Suspension of Non-Cooperation",
+      "summary": "Following violent confrontation in Gorakhpur district, Gandhi suspends mass civil agitation to protect non-violent discipline.",
+      "region": "United Provinces",
+      "bigSix": ["ethical_dimension", "perspective"]
+    },
+    {
+      "id": "ev-c10-madras-lahore-1927-29",
+      "year": 1929,
+      "yearLabel": "1927–1929 CE",
+      "title": "Madras Simon Boycott (1927) to Lahore Purna Swaraj (1929)",
+      "summary": "Exclusion of Indians from the Simon Commission triggers unified boycott resolved at Madras (1927), culminating in Purna Swaraj at Lahore (1929).",
+      "region": "Madras & Lahore",
+      "bigSix": ["cause_consequence", "significance"]
+    },
+    {
+      "id": "ev-c10-dandi-1930",
+      "year": 1930,
+      "yearLabel": "12 Mar – 6 Apr 1930",
+      "title": "Dandi Salt March & Civil Disobedience",
+      "summary": "Gandhi walks 240 miles from Sabarmati to Dandi, openly breaking the Salt Act and igniting nationwide civil law defiance.",
+      "region": "Gujarat & Pan-India",
+      "bigSix": ["significance", "evidence"],
+      "plateId": "dandi-salt-march-1930"
+    }
+  ],
+  "motifMatches": [
+    {
+      "id": "mm-c10-01",
+      "prompt": "Match the 1920–1927 Congress Session to its landmark decision",
+      "leftItem": "Nagpur Session (December 1920)",
+      "rightItem": "Ratified Non-Cooperation and created linguistic Provincial Congress Committees",
+      "eraLabel": "1920 CE",
+      "explanation": "While Calcutta (Sep 1920) saw initial passage, Nagpur (Dec 1920) finalised the programme and mass organisational overhaul."
+    },
+    {
+      "id": "mm-c10-02",
+      "prompt": "Match the regional Satyagraha to its core economic grievance",
+      "leftItem": "Champaran (1917)",
+      "rightItem": "Compulsory indigo cultivation under the tinkathia contract",
+      "eraLabel": "1917 CE",
+      "explanation": "Planters forced tenants to allocate 3/20ths of their holding to indigo despite falling returns."
+    }
+  ],
+  "continuityCards": [
+    {
+      "id": "cc-c10-01",
+      "theme": "Non-Violent Mass Strategy",
+      "statement": "Satyagraha evolved from local arbitration in Champaran, Kheda, and Ahmedabad into coordinated national campaigns.",
+      "classification": "continuity",
+      "periodStart": "1917 CE",
+      "periodEnd": "1932 CE",
+      "evidence": "Shared reliance on peaceful marches, boycotts, and moral pressure across all phases.",
+      "bigSix": "continuity_change"
+    },
+    {
+      "id": "cc-c10-02",
+      "theme": "From Boycott to Law-Breaking",
+      "statement": "Campaign tactics shifted from withdrawing cooperation (1920–22) to actively violating specific colonial statutes like the Salt Act (1930).",
+      "classification": "change",
+      "periodStart": "1920 CE",
+      "periodEnd": "1930 CE",
+      "evidence": "Surrender of titles and schools in 1921 vs. salt manufacture and forest law defiance in 1930.",
+      "bigSix": "continuity_change"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "chapterId": "c12-t01-bricks-beads-bones",
+  "events": [
+    {
+      "id": "ev-c12-cunningham-1875",
+      "year": 1875,
+      "yearLabel": "1875 CE",
+      "title": "Alexander Cunningham's Harappan Seal Puzzle",
+      "summary": "ASI's first Director-General examines a Harappan seal given to him, misplacing it into a later Gangetic horizon because his textual framework focused on 600 BCE–400 CE.",
+      "region": "Harappa / Archaeological Survey of India",
+      "bigSix": ["evidence", "perspective"]
+    },
+    {
+      "id": "ev-c12-marshall-1924",
+      "year": 1924,
+      "yearLabel": "1924 CE",
+      "title": "John Marshall Announces the Indus Civilisation",
+      "summary": "Synthesising finds by Daya Ram Sahni (Harappa) and Rakhal Das Banerji (Mohenjo-daro), ASI announces a Bronze Age urban civilisation contemporary with Mesopotamia.",
+      "region": "Harappa & Mohenjo-daro",
+      "bigSix": ["significance", "evidence"],
+      "plateId": "harappan-unicorn-seal"
+    },
+    {
+      "id": "ev-c12-wheeler-1944",
+      "year": 1944,
+      "yearLabel": "1944 CE",
+      "title": "R.E.M. Wheeler Introduces Stratigraphic Excavation",
+      "summary": "Corrects Marshall's horizontal equal-depth digging by excavating along natural geological and cultural soil strata.",
+      "region": "ASI Field Methods",
+      "bigSix": ["evidence", "continuity_change"]
+    },
+    {
+      "id": "ev-c12-mature-peak",
+      "year": -2600,
+      "yearLabel": "c. 2600–1900 BCE",
+      "title": "Mature Harappan Standardisation & Gulf Trade",
+      "summary": "Specialised craft sites (Chanhudaro, Nageshwar), cubical chert weights, and maritime links with Magan and Dilmun peak.",
+      "region": "Indus–Gujarat–Persian Gulf",
+      "bigSix": ["significance", "cause_consequence"],
+      "plateId": "lothal-dockyard-plan"
+    },
+    {
+      "id": "ev-c12-post-1900",
+      "year": -1900,
+      "yearLabel": "c. 1900 BCE onward",
+      "title": "Late Harappan Material Transformation",
+      "summary": "Disappearance of seals, script, long-distance trade beads, and standard weights; rise of regional rural cultures.",
+      "region": "Gujarat, Haryana & Swat",
+      "bigSix": ["continuity_change"]
+    }
+  ],
+  "motifMatches": [
+    {
+      "id": "mm-c12-01",
+      "prompt": "Match the raw material to its primary Harappan procurement region",
+      "leftItem": "Lapis Lazuli",
+      "rightItem": "Shortughai (northern Afghanistan)",
+      "eraLabel": "Mature Harappan",
+      "explanation": "Harappans established an outpost at Shortughai specifically to tap Badakhshan lapis lazuli deposits."
+    },
+    {
+      "id": "mm-c12-02",
+      "prompt": "Match the archaeological site to its specialised craft or feature",
+      "leftItem": "Chanhudaro",
+      "rightItem": "Tiny settlement (<7 ha) dedicated to bead-making, shell-cutting & seal carving",
+      "eraLabel": "Mature Harappan",
+      "explanation": "Unlike Mohenjo-daro (~125 ha), Chanhudaro functioned almost wholly as a specialised craft production hub."
+    }
+  ],
+  "continuityCards": [
+    {
+      "id": "cc-c12-01",
+      "theme": "Excavation Methodology",
+      "statement": "Field archaeology shifted from Marshall's uniform horizontal levels (which mixed strata) to Wheeler's vertical stratigraphic sections.",
+      "classification": "change",
+      "periodStart": "1921 CE",
+      "periodEnd": "1944 CE",
+      "evidence": "Wheeler's stratigraphic baulks preserved exact chronological context of artifacts.",
+      "bigSix": "evidence"
+    },
+    {
+      "id": "cc-c12-02",
+      "theme": "Burial Practices & Social Differentiation",
+      "statement": "Harappan graves contain modest pottery and ornaments rather than lavish royal hoards—showing restraint compared with Egyptian pyramids.",
+      "classification": "continuity",
+      "periodStart": "2600 BCE",
+      "periodEnd": "1900 BCE",
+      "evidence": "Pit burials at Harappa occasionally lined with brick, paired with everyday vessels and shell/jasper ornaments.",
+      "bigSix": "perspective"
+    }
+  ]
+}

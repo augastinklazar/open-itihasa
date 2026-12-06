@@ -1,0 +1,116 @@
+{
+  "chapterId": "c8-p1-ch03-rise-of-marathas",
+  "events": [
+    {
+      "id": "ev-torna-1646",
+      "year": 1646,
+      "yearLabel": "1646–1656 CE",
+      "title": "Consolidation of Maval Hill Forts (Torna to Javali)",
+      "summary": "Young Shivaji Bhonsle secures Torna, Rajgad, and the Javali valley, organizing local Maval infantry around steep Sahyadri passes.",
+      "region": "Western Ghats (Pune–Konkan border)",
+      "bigSix": ["cause_consequence"],
+      "plateId": "maratha-raigad-bastion",
+      "causes": ["Fragmented Bijapuri control over upland Maval valleys"],
+      "consequences": ["Creation of an interconnected Sahyadri fort core"]
+    },
+    {
+      "id": "ev-pratapgad-1659",
+      "year": 1659,
+      "yearLabel": "1659 CE",
+      "title": "Pratapgad Encounter & Konkan Expansion",
+      "summary": "At Pratapgad, Maratha terrain mastery defeats Afzal Khan's expedition, opening routes into southern Konkan and Kolhapur.",
+      "region": "Sahyadri Ridge",
+      "bigSix": ["significance", "cause_consequence"],
+      "causes": ["Bijapur dispatch of heavy expeditionary army"],
+      "consequences": ["Strategic foothold across Sahyadri ghats and coastal ports"]
+    },
+    {
+      "id": "ev-sindhudurg-1664",
+      "year": 1664,
+      "yearLabel": "1664–1667 CE",
+      "title": "Foundation of Sindhudurg & Coastal Navy",
+      "summary": "Alongside establishing dockyards at Kalyan and Malvan, Maratha engineers fortify Kurte island as Sindhudurg to contest Siddi and European naval tolls.",
+      "region": "Konkan Coast",
+      "bigSix": ["significance", "continuity_change"],
+      "plateId": "maratha-raigad-bastion",
+      "causes": ["Need to protect coastal trade and break Siddi-European maritime monopolies"],
+      "consequences": ["Rise of an indigenous western Indian blue-water and littoral fleet"]
+    },
+    {
+      "id": "ev-raigad-1674",
+      "year": 1674,
+      "yearLabel": "June 1674 CE",
+      "title": "Rajyabhisheka at Raigad & Ashta Pradhan Charter",
+      "summary": "Chhatrapati Shivaji Maharaj celebrates his sovereign coronation at Raigad, issuing the Rajyabhisheka era, copper-silver coinage, and the eight-minister Ashta Pradhan council.",
+      "region": "Raigad",
+      "bigSix": ["evidence", "significance"],
+      "plateId": "maratha-raigad-bastion",
+      "causes": ["Need for sovereign legal status in diplomatic treaties"],
+      "consequences": ["Institutionalized civil-military division of portfolios"]
+    },
+    {
+      "id": "ev-deccan-resistance-1689",
+      "year": 1689,
+      "yearLabel": "1689–1707 CE",
+      "title": "Decentralised Resistance: Gingee to Tarabai",
+      "summary": "Following Sambhaji's execution, Rajaram holds Gingee in Tamil country while Tarabai later leads mobile Maratha armies across the Deccan, outlasting the imperial campaign.",
+      "region": "Deccan & Tamil Country",
+      "bigSix": ["continuity_change", "cause_consequence"],
+      "causes": ["Protracted imperial siege of Maharashtra forts"],
+      "consequences": ["Shift from centralized Raigad command to flexible sardar forces"]
+    },
+    {
+      "id": "ev-confederacy-1720",
+      "year": 1720,
+      "yearLabel": "1720–1761 CE",
+      "title": "Maratha Confederacy Expansion Across India",
+      "summary": "Under Peshwa Baji Rao I and allied houses (Holkar, Scindia, Gaekwad, Bhonsle), Maratha governance and Chauth-Sardeshmukhi networks extend from Malwa and Gujarat to Delhi and Odisha until the watershed of Panipat (1761).",
+      "region": "Central, Western & Northern India",
+      "bigSix": ["continuity_change", "significance"],
+      "causes": ["Rapid light-cavalry mobility and fiscal treaties"],
+      "consequences": ["Multi-centric confederacy reshaping 18th-century Indian geopolitics"]
+    }
+  ],
+  "motifMatches": [
+    {
+      "id": "motif-ashta-pradhan",
+      "prompt": "Match this administrative emblem to its historical purpose at Raigad.",
+      "leftItem": "Ashta Pradhan eight-minister seal system",
+      "rightItem": "Specialised civil, fiscal, diplomatic, and judicial accountability",
+      "eraLabel": "1674 CE",
+      "explanation": "Separating Amatya (finance), Sachiv (records), Sumant (foreign affairs), and Nyayadhish (justice) curbed unchecked military arbitrariness.",
+      "plateId": "maratha-raigad-bastion"
+    },
+    {
+      "id": "motif-galbat-gurab",
+      "prompt": "Match this maritime innovation to its coastal strategic effect.",
+      "leftItem": "Sindhudurg sea fort paired with shallow-draft galbats",
+      "rightItem": "Challenging European dastak passes along Konkan reefs",
+      "eraLabel": "1664–1729 CE",
+      "explanation": "Agile oared-and-sailed vessels sheltered behind reef-rimmed sea forts where deep-draught European merchantmen struggled.",
+      "plateId": "maratha-raigad-bastion"
+    }
+  ],
+  "continuityCards": [
+    {
+      "id": "cc-fort-doctrine",
+      "theme": "Fortress-Centred Defence",
+      "statement": "Hill and island forts anchored Maratha survival from Torna (1646) through the Gingee siege (1690s) and Kanhoji Angre's coastal strongholds.",
+      "classification": "continuity",
+      "periodStart": "1646 CE",
+      "periodEnd": "1730 CE",
+      "evidence": "Ajnapatra (1715) explicitly calls forts the core foundation of the state.",
+      "bigSix": "continuity_change"
+    },
+    {
+      "id": "cc-central-to-confederacy",
+      "theme": "Administrative Structure",
+      "statement": "After 1700, salaried non-hereditary central ministries gradually gave way to semi-autonomous hereditary sardars (Peshwa, Scindia, Holkar, Gaekwad, Bhonsle) across northern and central India.",
+      "classification": "change",
+      "periodStart": "1674 CE",
+      "periodEnd": "1761 CE",
+      "evidence": "Watan/jagirs were restricted under Shivaji Maharaj but revived as regional confederate domains during 18th-century northern expansion.",
+      "bigSix": "continuity_change"
+    }
+  ]
+}

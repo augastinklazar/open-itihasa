@@ -1,0 +1,119 @@
+{
+  "app": {
+    "name": "Open Itihasa",
+    "subtitle": "NCERT History Lab",
+    "tagline": "Archival Evidence, Cartography & Historical Thinking (Classes 6–12)"
+  },
+  "nav": {
+    "home": "Syllabus Lab",
+    "boardMap": "Board Map Trainer",
+    "daily": "Itihasa Daily",
+    "museum": "Museum Vault",
+    "journal": "Field Journal",
+    "teacherCard": "Teacher Guide",
+    "backToLab": "Back to Syllabus Lab"
+  },
+  "tracks": {
+    "ncf_se_2026": "NCF-SE 2026 (Active)",
+    "legacy_cbse_2025": "Legacy CBSE 2025",
+    "cuet_314": "CUET UG 314",
+    "upsc_foundation": "UPSC Foundation"
+  },
+  "status": {
+    "active": "Active Edition",
+    "under_revision": "Under Revision",
+    "archived": "Archived"
+  },
+  "archetypes": {
+    "source-detective": "Source Detective",
+    "artifact-lab": "Artifact Lab",
+    "chronicle": "Interactive Chronicle",
+    "problem-space": "Historical Problem Space",
+    "map-cartography": "Historical Cartography",
+    "board-map": "CBSE Board Map",
+    "timeline": "Chronology & Continuity",
+    "continuity-change": "Continuity & Change",
+    "retrieval": "Active Retrieval"
+  },
+  "meters": {
+    "treasury": "Treasury & Resources",
+    "trust": "Civic Trust",
+    "ecology": "Ecological Balance",
+    "cohesion": "Social Cohesion"
+  },
+  "ranks": {
+    "Explorer": "Explorer",
+    "Archivist": "Archivist",
+    "Historian": "Historian"
+  },
+  "bigSix": {
+    "evidence": "Primary Evidence",
+    "significance": "Historical Significance",
+    "continuity_change": "Continuity & Change",
+    "cause_consequence": "Cause & Consequence",
+    "perspective": "Historical Perspective",
+    "ethical_dimension": "Ethical Dimension"
+  },
+  "accessibility": {
+    "theme": "Theme",
+    "archival": "Archival Parchment",
+    "highContrast": "High Contrast",
+    "smartboard": "Smartboard Mode",
+    "fontSize": "Text Size",
+    "reducedMotion": "Reduced Motion",
+    "tts": "Read Aloud (TTS)",
+    "sfx": "Sound Effects",
+    "language": "Language",
+    "challengeMode": "Exam Rigor"
+  },
+  "advisories": {
+    "underRevisionBanner": "Edition Advisory: This Class 8 Part 2 unit is currently marked Under Revision by NCERT following the Supreme Court recall of its Judiciary chapter.",
+    "periodicOnlyBanner": "Assessment Note: This chapter is assessed in CBSE Periodic Assessments only, not the Year-End Board Exam.",
+    "traumaAdvisoryTitle": "Reflective Historical Context",
+    "traumaAdvisoryBody": "This episode examines human suffering and historical injustice. Read primary testimonies thoughtfully and reflect on constitutional ethics."
+  },
+  "museum": {
+    "title": "Museum Vault",
+    "subtitle": "Unlocked Archival Plates & Provenance Records",
+    "lockedLabel": "Complete linked chapters or daily puzzles to unlock this plate.",
+    "accessionLabel": "Accession ID",
+    "licenseLabel": "Open License",
+    "provenanceLabel": "Provenance"
+  },
+  "journal": {
+    "title": "Field Journal",
+    "subtitle": "Recorded Primary-Source Observations & Reflections",
+    "emptyState": "No observations recorded yet. Inspect a primary source or complete a chronicle reflection to begin.",
+    "exportNotes": "Print / Export Journal",
+    "reflectionPrompt": "Historical Synthesis Reflection"
+  },
+  "boardMap": {
+    "title": "CBSE Class 10 Board Map Trainer",
+    "subtitle": "Master all 8 mandatory Nationalism in India locations on the Survey of India-verified map",
+    "locatePrompt": "Locate on the map:",
+    "correctFeedback": "Verified! Exact historical site identified.",
+    "retryFeedback": "Check the river basin or province clues and try again.",
+    "scoreLabel": "Map Accuracy"
+  },
+  "daily": {
+    "title": "Itihasa Daily",
+    "subtitle": "One artifact, three archival clues, one historical place and era",
+    "revealHint": "Reveal Next Clue",
+    "submitGuess": "Verify Site",
+    "solvedBanner": "Archival Mystery Solved"
+  },
+  "offline": {
+    "ready": "Offline Ready",
+    "downloadPack": "Save Grade Pack Offline",
+    "downloading": "Caching Grade Pack...",
+    "cached": "Grade Pack Cached"
+  },
+  "actions": {
+    "startChapter": "Enter Lab",
+    "continueChapter": "Resume Lab",
+    "exportCode": "Export Save Code",
+    "importCode": "Import Save Code",
+    "printCard": "Print Sheet",
+    "switchProfile": "Switch Learner"
+  }
+}

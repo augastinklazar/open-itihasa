@@ -1,0 +1,37 @@
+id: c6-ch06-beginnings-civilisation
+slug: beginnings-of-indian-civilisation
+grade: 6
+book: "Exploring Society: India and Beyond"
+chapterNumber: "Theme B Ch. 6"
+title: "The Beginnings of Indian Civilisation"
+subtitle: "Planned Cities, Water Engineering & Maritime Guilds (c. 2600–1900 BCE)"
+theme: "Tapestry of the Past"
+era: "Mature Harappan (c. 2600–1900 BCE)"
+yearRange: [-2600, -1900]
+region: "Indus, Ghaggar-Hakra & Gujarat Plains"
+syllabus_track: ncf_se_2026
+edition_status: active
+competencies:
+  - NCF-C1.3
+  - SEIXAS-EVIDENCE
+  - SEIXAS-CONTINUITY
+archetypes:
+  - chronicle
+  - source-detective
+  - artifact-lab
+  - map-cartography
+  - timeline
+  - retrieval
+bigSixFocus:
+  - evidence
+  - continuity_change
+  - cause_consequence
+plateIds:
+  - harappan-unicorn-seal
+  - lothal-dockyard-plan
+  - dholavira-reservoirs
+estimatedMinutes: 35
+examTags:
+  - NCF-SE-2026
+  - Flagship
+  - UPSC-Foundation

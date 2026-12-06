@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" role="img" aria-labelledby="title-2 desc-2">
+  <title id="title-2">Lothal Baked-Brick Tidal Dockyard &amp; Warehouse Plan</title>
+  <desc id="desc-2">Architectural survey diagram of the Harappan port at Lothal showing the 214m by 36m kiln-fired brick dock basin, Bhogavo inlet lock, spillway channel, and 12-block granary plinth.</desc>
+  <defs>
+    <pattern id="brick" width="12" height="6" patternUnits="userSpaceOnUse">
+      <rect width="12" height="6" fill="#C45C3A"/>
+      <path d="M 0 3 L 12 3 M 6 0 L 6 3 M 0 3 L 0 6" stroke="#7A2E16" stroke-width="0.6"/>
+    </pattern>
+    <pattern id="waterWaves" width="24" height="12" patternUnits="userSpaceOnUse">
+      <rect width="24" height="12" fill="#2A627A"/>
+      <path d="M 0 6 Q 6 2, 12 6 T 24 6" fill="none" stroke="#85BFD4" stroke-width="1" opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <rect width="800" height="560" fill="#FBF7EE"/>
+  <rect x="18" y="18" width="764" height="524" fill="none" stroke="#9E7B2F" stroke-width="2"/>
+  <rect x="24" y="24" width="752" height="512" fill="none" stroke="#1B365D" stroke-width="1"/>
+
+  <text x="44" y="54" font-family="Georgia, serif" font-size="11" letter-spacing="2.4" fill="#9E7B2F" font-weight="bold">PLATE II · HARAPPAN MARITIME ENGINEERING · c. 2400–1900 BCE</text>
+  <text x="44" y="82" font-family="Georgia, serif" font-size="22" fill="#1B365D" font-weight="bold">Lothal Tidal Dockyard &amp; Warehouse Plan (Gujarat)</text>
+  <line x1="44" y1="94" x2="756" y2="94" stroke="#9E7B2F" stroke-width="1.2"/>
+
+  <!-- Main Architectural Site Plan -->
+  <g transform="translate(46, 114)">
+    <rect x="0" y="0" width="468" height="346" rx="4" fill="#EFE6D3" stroke="#9E7B2F" stroke-width="1.4"/>
+
+    <!-- Ancient Bhogavo River Feeder Channel -->
+    <path d="M 380 0 C 378 36, 364 56, 364 84 L 392 84 C 392 58, 404 36, 408 0 Z" fill="url(#waterWaves)" stroke="#1B365D" stroke-width="1"/>
+    <text x="398" y="28" font-family="sans-serif" font-size="9.5" fill="#1B365D" font-weight="bold">Tidal Inlet</text>
+    <text x="398" y="40" font-family="sans-serif" font-size="9" fill="#1B365D">(12m wide)</text>
+
+    <!-- Tidal Dock Basin (214m x 36m proportion) -->
+    <rect x="304" y="68" width="96" height="236" fill="url(#brick)" stroke="#5C200E" stroke-width="2"/>
+    <rect x="316" y="80" width="72" height="212" fill="url(#waterWaves)" stroke="#163C4D" stroke-width="1.5"/>
+
+    <!-- Spillway Lock Gate at South End -->
+    <rect x="342" y="292" width="20" height="40" fill="url(#waterWaves)" stroke="#1B365D" stroke-width="1.2"/>
+    <line x1="338" y1="304" x2="366" y2="304" stroke="#2B2114" stroke-width="3"/>
+    <text x="272" y="326" font-family="sans-serif" font-size="9" fill="#1B365D" font-weight="bold">Sluice Spillway</text>
+
+    <!-- Wharf Platform (240m loading quay) -->
+    <rect x="266" y="68" width="38" height="236" fill="#D9C5A0" stroke="#7A6542" stroke-width="1.2"/>
+    <text x="285" y="190" transform="rotate(-90 285 190)" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#3D3122" font-weight="bold">MUD-BRICK LOADING WHARF</text>
+
+    <!-- 12-Block Warehouse / Granary Grid -->
+    <g transform="translate(154, 174)">
+      <rect x="-10" y="-12" width="104" height="128" fill="#E3D2B4" stroke="#7A6542" stroke-width="1.4"/>
+      <text x="42" y="-18" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#1B365D" font-weight="bold">WAREHOUSE (12 PLINTHS)</text>
+      <!-- 3x4 cubical plinths with air-ventilation alleys -->
+      <rect x="0" y="0" width="22" height="22" fill="url(#brick)" stroke="#5C200E"/>
+      <rect x="31" y="0" width="22" height="22" fill="url(#brick)" stroke="#5C200E"/>
+      <rect x="62" y="0" width="22" height="22" fill="url(#brick)" stroke="#5C200E"/>
+      <rect x="0" y="30" width="22" height="22" fill="url(#brick)" stroke="#5C200E"/>
+      <rect x="31" y="30" width="22" height="22" fill="url(#brick)" stroke="#5C200E"/>
+      <rect x="62" y="30" width="22" height="22" fill="url(#brick)" stroke="#5C200E"/>
+      <rect x="0" y="60" width="22" height="22" fill="url(#brick)" stroke="#5C200E"/>
+      <rect x="31" y="60" width="22" height="22" fill="url(#brick)" stroke="#5C200E"/>
+      <rect x="62" y="60" width="22" height="22" fill="url(#brick)" stroke="#5C200E"/>
+      <rect x="0" y="90" width="22" height="22" fill="url(#brick)" stroke="#5C200E"/>
+      <rect x="31" y="90" width="22" height="22" fill="url(#brick)" stroke="#5C200E"/>
+      <rect x="62" y="90" width="22" height="22" fill="url(#brick)" stroke="#5C200E"/>
+    </g>
+
+    <!-- Acropolis & Lower Town Bead Factory -->
+    <g transform="translate(24, 34)">
+      <rect x="0" y="0" width="114" height="122" fill="#E6D8BE" stroke="#7A6542" stroke-dasharray="4 2"/>
+      <text x="57" y="20" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#1B365D" font-weight="bold">LOWER TOWN</text>
+      <rect x="14" y="32" width="38" height="28" fill="#D5BE95" stroke="#6B5838"/>
+      <rect x="60" y="32" width="38" height="28" fill="#D5BE95" stroke="#6B5838"/>
+      <circle cx="33" cy="86" r="14" fill="#B84A27" opacity="0.8" stroke="#5C200E"/>
+      <text x="57" y="112" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5A4A35">Bead Workshop &amp; Kiln</text>
+    </g>
+
+    <g transform="translate(24, 186)">
+      <rect x="0" y="0" width="110" height="120" fill="#DFCEAE" stroke="#6B5838" stroke-width="1.5"/>
+      <text x="55" y="22" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#1B365D" font-weight="bold">ACROPOLIS</text>
+      <line x1="12" y1="42" x2="98" y2="42" stroke="#6B5838" stroke-width="2"/>
+      <line x1="52" y1="42" x2="52" y2="104" stroke="#6B5838" stroke-width="2"/>
+      <rect x="16" y="56" width="28" height="24" fill="#FBF7EE" stroke="#1B365D"/>
+      <text x="55" y="108" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5A4A35">Brick Drains &amp; Baths</text>
+    </g>
+
+    <!-- Dimensions Callouts -->
+    <line x1="414" y1="68" x2="414" y2="304" stroke="#1B365D" stroke-width="1.2"/>
+    <text x="422" y="190" font-family="monospace" font-size="11" fill="#1B365D" font-weight="bold">214 m</text>
+    <line x1="304" y1="54" x2="400" y2="54" stroke="#1B365D" stroke-width="1.2"/>
+    <text x="352" y="48" text-anchor="middle" font-family="monospace" font-size="11" fill="#1B365D" font-weight="bold">36 m</text>
+
+    <!-- Compass Rose -->
+    <g transform="translate(432, 310)">
+      <circle cx="0" cy="0" r="18" fill="#FBF7EE" stroke="#9E7B2F" stroke-width="1.2"/>
+      <path d="M 0 -14 L 4 0 L 0 14 L -4 0 Z" fill="#1B365D"/>
+      <text x="0" y="-19" text-anchor="middle" font-family="serif" font-size="10" fill="#1B365D" font-weight="bold">N</text>
+    </g>
+  </g>
+
+  <!-- Right Column: Section & Maritime Cargo Notes -->
+  <g transform="translate(534, 114)">
+    <rect x="0" y="0" width="222" height="346" rx="4" fill="#F4EDE0" stroke="#9E7B2F" stroke-width="1.4"/>
+    <text x="16" y="26" font-family="Georgia, serif" font-size="12.5" fill="#1B365D" font-weight="bold">ENGINEERING SPEC</text>
+    <line x1="16" y1="34" x2="206" y2="34" stroke="#D1C2A5"/>
+
+    <text x="16" y="56" font-family="sans-serif" font-size="10.5" fill="#1B365D" font-weight="bold">Standardized Brick Ratio</text>
+    <text x="16" y="72" font-family="monospace" font-size="11" fill="#B84A27" font-weight="bold">4 : 2 : 1 (L × W × H)</text>
+    <text x="16" y="90" font-family="sans-serif" font-size="10" fill="#3D3122">Kiln-baked walls resist</text>
+    <text x="16" y="104" font-family="sans-serif" font-size="10" fill="#3D3122">high-tide Gulf of Khambhat</text>
+    <text x="16" y="118" font-family="sans-serif" font-size="10" fill="#3D3122">scour up to 4.15 m depth.</text>
+
+    <!-- Brick Wall Cross-section -->
+    <g transform="translate(16, 134)">
+      <rect x="0" y="0" width="190" height="72" rx="3" fill="#FBF7EE" stroke="#D1C2A5"/>
+      <rect x="16" y="14" width="28" height="44" fill="url(#brick)" stroke="#5C200E"/>
+      <rect x="44" y="28" width="96" height="30" fill="url(#waterWaves)"/>
+      <rect x="140" y="14" width="28" height="44" fill="url(#brick)" stroke="#5C200E"/>
+      <text x="95" y="12" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#1B365D">Basin Section (4.15m wall)</text>
+    </g>
+
+    <text x="16" y="232" font-family="sans-serif" font-size="10.5" fill="#1B365D" font-weight="bold">Meluhha Sea Exports</text>
+    <text x="16" y="250" font-family="sans-serif" font-size="10" fill="#3D3122">• Etched carnelian beads</text>
+    <text x="16" y="266" font-family="sans-serif" font-size="10" fill="#3D3122">• Shell bangles &amp; ivory</text>
+    <text x="16" y="282" font-family="sans-serif" font-size="10" fill="#3D3122">• Dilmun circular seal find</text>
+    <text x="16" y="298" font-family="sans-serif" font-size="10" fill="#3D3122">• 5 stone boat-anchor finds</text>
+
+    <g transform="translate(16, 314)">
+      <rect x="0" y="0" width="120" height="6" fill="#1B365D"/>
+      <rect x="60" y="0" width="60" height="6" fill="#FBF7EE" stroke="#1B365D"/>
+      <text x="0" y="18" font-family="monospace" font-size="9.5" fill="#3D3122">0       50m      100m</text>
+    </g>
+  </g>
+
+  <line x1="44" y1="478" x2="756" y2="478" stroke="#D1C2A5"/>
+  <text x="44" y="502" font-family="monospace" font-size="10.5" fill="#5A4A35">ACCESSION: OI-ARCH-002 | SITE: LOTHAL (22.52°N, 72.25°E) | LICENSE: CC0-1.0</text>
+  <text x="44" y="520" font-family="sans-serif" font-size="10" fill="#7A6542">Open Itihasa Clean-Room Archival Reconstruction · Harappan Port Architecture</text>
+</svg>

@@ -1,0 +1,119 @@
+{
+  "app": {
+    "name": "اوپن اتہاس",
+    "subtitle": "NCERT تاریخی تجربہ گاہ",
+    "tagline": "تاریخی شواہد، نقشہ نگاری اور تاریخی فکر (جماعت 6 تا 12)"
+  },
+  "nav": {
+    "home": "نصاب لیب",
+    "boardMap": "بورڈ نقشہ مشق",
+    "daily": "روزنامہ اتہاس",
+    "museum": "میوزیم خزانہ",
+    "journal": "فیلڈ جرنل",
+    "teacherCard": "استاد کی رہنمائی",
+    "backToLab": "نصاب لیب پر واپس جائیں"
+  },
+  "tracks": {
+    "ncf_se_2026": "NCF-SE 2026 (فعال)",
+    "legacy_cbse_2025": "سابقہ CBSE 2025",
+    "cuet_314": "CUET UG 314",
+    "upsc_foundation": "UPSC بنیاد"
+  },
+  "status": {
+    "active": "فعال ایڈیشن",
+    "under_revision": "نظرِ ثانی کے تحت",
+    "archived": "محفوظ شدہ"
+  },
+  "archetypes": {
+    "source-detective": "ماخذ کھوجی",
+    "artifact-lab": "آثارِ قدیمہ لیب",
+    "chronicle": "انٹرایکٹو تاریخ نامہ",
+    "problem-space": "تاریخی مسئلہ گاہ",
+    "map-cartography": "تاریخی نقشہ نگاری",
+    "board-map": "CBSE بورڈ نقشہ",
+    "timeline": "زمانی ترتیب اور تسلسل",
+    "continuity-change": "تسلسل اور تبدیلی",
+    "retrieval": "فعال یادداشت"
+  },
+  "meters": {
+    "treasury": "خزانہ اور وسائل",
+    "trust": "عوامی اعتماد",
+    "ecology": "ماحولیاتی توازن",
+    "cohesion": "سماجی ہم آہنگی"
+  },
+  "ranks": {
+    "Explorer": "سیاح",
+    "Archivist": "محافظِ اسناد",
+    "Historian": "مؤرخ"
+  },
+  "bigSix": {
+    "evidence": "بنیادی شہادت",
+    "significance": "تاریخی اہمیت",
+    "continuity_change": "تسلسل اور تبدیلی",
+    "cause_consequence": "سبب اور نتیجہ",
+    "perspective": "تاریخی نقطۂ نظر",
+    "ethical_dimension": "اخلاقی پہلو"
+  },
+  "accessibility": {
+    "theme": "تھیم",
+    "archival": "قدیم مخطوطہ",
+    "highContrast": "اعلیٰ تضاد",
+    "smartboard": "اسمارٹ بورڈ موڈ",
+    "fontSize": "حروف کا حجم",
+    "reducedMotion": "کم حرکت",
+    "tts": "بلند خوانی (TTS)",
+    "sfx": "صوتی اثرات",
+    "language": "زبان",
+    "challengeMode": "امتحانی معیار"
+  },
+  "advisories": {
+    "underRevisionBanner": "اشاعتی اطلاع: عدلیہ کے باب سے متعلق سپریم کورٹ کی ہدایت کے بعد جماعت 8 حصہ دوم NCERT کے تحت نظرِ ثانی میں ہے۔",
+    "periodicOnlyBanner": "امتحانی نوٹ: یہ باب صرف متواتر جانچ (Periodic Assessment) کے لیے ہے، سالانہ بورڈ امتحان کے لیے نہیں۔",
+    "traumaAdvisoryTitle": "حساس تاریخی پس منظر",
+    "traumaAdvisoryBody": "یہ حصہ تاریخی تکلیف اور ناانصافی کا جائزہ لیتا ہے۔ بنیادی شہادتوں کا سنجیدگی سے مطالعہ کریں اور آئینی اقدار پر غور کریں۔"
+  },
+  "museum": {
+    "title": "میوزیم خزانہ",
+    "subtitle": "انلاک شدہ تاریخی لوحیں اور ماخذی ریکارڈ",
+    "lockedLabel": "اس لوح کو کھولنے کے لیے متعلقہ باب یا روزانہ معمہ مکمل کریں۔",
+    "accessionLabel": "اندراج نمبر",
+    "licenseLabel": "آزاد اجازت نامہ",
+    "provenanceLabel": "ماخذ"
+  },
+  "journal": {
+    "title": "فیلڈ جرنل",
+    "subtitle": "درج شدہ بنیادی ماخذ کے مشاہدات اور غور و فکر",
+    "emptyState": "ابھی تک کوئی مشاہدہ درج نہیں ہوا۔ شروع کرنے کے لیے کسی بنیادی ماخذ کا جائزہ لیں۔",
+    "exportNotes": "جرنل پرنٹ / برآمد کریں",
+    "reflectionPrompt": "تاریخی امتزاجی غور و فکر"
+  },
+  "boardMap": {
+    "title": "CBSE جماعت 10 بورڈ نقشہ مشق",
+    "subtitle": "سروے آف انڈیا کے تصدیق شدہ نقشے پر 'ہندوستان میں قوم پرستی' کے 8 لازمی مقامات کی نشاندہی کریں",
+    "locatePrompt": "نقشے پر تلاش کریں:",
+    "correctFeedback": "تصدیق ہوگئی! درست تاریخی مقام کی نشاندہی ہوگئی۔",
+    "retryFeedback": "دریا کی وادی یا صوبے کے اشارے دیکھ کر دوبارہ کوشش کریں۔",
+    "scoreLabel": "نقشہ درستگی"
+  },
+  "daily": {
+    "title": "روزنامہ اتہاس",
+    "subtitle": "ایک قدیم اثر، تین دستاویزی اشارے، ایک تاریخی مقام اور دور",
+    "revealHint": "اگلا اشارہ دکھائیں",
+    "submitGuess": "مقام کی تصدیق کریں",
+    "solvedBanner": "تاریخی معمہ حل ہوگیا"
+  },
+  "offline": {
+    "ready": "آف لائن تیار",
+    "downloadPack": "جماعت پیک آف لائن محفوظ کریں",
+    "downloading": "محفوظ کیا جا رہا ہے...",
+    "cached": "جماعت پیک محفوظ ہوگیا"
+  },
+  "actions": {
+    "startChapter": "لیب میں داخل ہوں",
+    "continueChapter": "جاری رکھیں",
+    "exportCode": "سیو کوڈ برآمد کریں",
+    "importCode": "سیو کوڈ درآمد کریں",
+    "printCard": "شیٹ پرنٹ کریں",
+    "switchProfile": "طالب علم تبدیل کریں"
+  }
+}

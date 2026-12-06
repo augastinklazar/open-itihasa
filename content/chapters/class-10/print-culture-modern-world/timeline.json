@@ -1,0 +1,115 @@
+{
+  "chapterId": "c10-ch05-print-culture",
+  "events": [
+    {
+      "id": "ev-868-diamond-sutra",
+      "year": 868,
+      "yearLabel": "868 CE",
+      "title": "Woodblock Diamond Sutra Scroll at Dunhuang",
+      "summary": "Patron Wang Jie commissions a woodblock-printed Buddhist scroll on seven joined mulberry-paper sheets, becoming the earliest dated complete printed book.",
+      "region": "East Asia (Dunhuang)",
+      "bigSix": ["evidence", "significance"],
+      "causes": ["Availability of smooth mulberry paper", "Buddhist merit-making patronage"],
+      "consequences": ["Expanded religious and civic replication across Tang and Song China"]
+    },
+    {
+      "id": "ev-1455-gutenberg",
+      "year": 1455,
+      "yearLabel": "c. 1455",
+      "title": "Gutenberg's Movable Metal-Type Press in Mainz",
+      "summary": "Reusable lead-alloy letter punches, viscous oil ink, and an adapted screw press enable rapid composition of multi-page European books.",
+      "region": "Central Europe (Mainz)",
+      "bigSix": ["cause_consequence", "continuity_change"],
+      "causes": ["Paper mills reaching Europe", "Goldsmith alloy-casting expertise"],
+      "consequences": ["Explosion of pamphlets, Reformation polemics, and vernacular literacy"]
+    },
+    {
+      "id": "ev-1821-sambad-kaumudi",
+      "year": 1821,
+      "yearLabel": "1821",
+      "title": "Rammohun Roy Launches Sambad Kaumudi",
+      "summary": "Bengali weekly press becomes a regular arena for debating widow burning, modern education, and scriptural interpretation.",
+      "region": "Calcutta, Bengal",
+      "bigSix": ["perspective", "cause_consequence"],
+      "plateId": "print-vernacular-broadsheet",
+      "causes": ["Serampore Bengali type-casting", "Emergence of urban bilingual readership"],
+      "consequences": ["Rival orthodox papers such as Samachar Chandrika emerge to contest reform"]
+    },
+    {
+      "id": "ev-1873-gulamgiri",
+      "year": 1873,
+      "yearLabel": "1873",
+      "title": "Jyotiba Phule Publishes Gulamgiri",
+      "summary": "Written in accessible Marathi prose and dedicated to anti-slavery abolitionists, Gulamgiri deploys print to critique caste oppression.",
+      "region": "Poona, Maharashtra",
+      "bigSix": ["perspective", "ethical_dimension"],
+      "causes": ["Expansion of affordable regional presses", "Satyashodhak Samaj social mobilization"],
+      "consequences": ["Catalysed non-Brahman and anti-caste print networks across western India"]
+    },
+    {
+      "id": "ev-1876-amar-jiban",
+      "year": 1876,
+      "yearLabel": "1876",
+      "title": "Rashsundari Debi's Amar Jiban",
+      "summary": "Self-taught in secret within a rural Bengal household, Rashsundari Debi publishes the first full-length autobiography in Bengali.",
+      "region": "East Bengal / Calcutta",
+      "bigSix": ["significance", "perspective"],
+      "causes": ["Silent domestic circulation of printed devotional books", "Spread of small-format Bengali publishing"],
+      "consequences": ["Opened autobiographical writing for Indian women across social strata"]
+    },
+    {
+      "id": "ev-1878-vernacular-press-act",
+      "year": 1878,
+      "yearLabel": "1878",
+      "title": "Vernacular Press Act (Act IX of 1878)",
+      "summary": "Lord Lytton's government authorises confiscation of Indian-language presses deemed seditious, exempting English newspapers and prompting Amrita Bazar Patrika's overnight switch to English.",
+      "region": "British India",
+      "bigSix": ["cause_consequence", "evidence"],
+      "plateId": "print-vernacular-broadsheet",
+      "causes": ["Sharp vernacular criticism of colonial famine and taxation policies"],
+      "consequences": ["Heightened press solidarity and repeal demand until Lord Ripon revoked the Act in 1881"]
+    }
+  ],
+  "motifMatches": [
+    {
+      "id": "mm-c10-woodblock-movable",
+      "prompt": "Match the printing innovation to its core mechanical advantage",
+      "leftItem": "Cast lead-tin-antimony movable letter punches",
+      "rightItem": "Reassembling the same type stock across dozens of different titles without re-carving whole pages",
+      "eraLabel": "15th Century CE",
+      "explanation": "While woodblocks excelled for fixed ideographic pages or illustrated broadsides, reusable alloy type slashes turnaround time for short-run alphabets and newspapers.",
+      "plateId": "print-vernacular-broadsheet"
+    },
+    {
+      "id": "mm-c10-censorship-evasion",
+      "prompt": "Match the 1878 colonial press regulation to the historical journalistic counter-move",
+      "leftItem": "Act IX of 1878 bond & seizure rule restricted to Indian languages",
+      "rightItem": "Amrita Bazar Patrika's overnight conversion from Bengali to English columns",
+      "eraLabel": "March 1878",
+      "explanation": "Exploiting the Act's English-language exemption kept the paper's presses running and underscored the discriminatory logic of colonial censorship.",
+      "plateId": "print-vernacular-broadsheet"
+    }
+  ],
+  "continuityCards": [
+    {
+      "id": "cc-c10-manuscript-coexistence",
+      "theme": "Manuscript & Print Coexistence",
+      "statement": "Printed pamphlets never immediately erased handwritten manuscripts or oral recitation; early presses mimicked manuscript margins while oral reading carried printed news to non-literate listeners.",
+      "classification": "continuity",
+      "periodStart": "1455 CE",
+      "periodEnd": "1900 CE",
+      "evidence": "Gutenberg Bibles left rubrication spaces for hand illuminators, and nineteenth-century Indian newspapers were read aloud in bazaars and tea shops.",
+      "bigSix": "continuity_change"
+    },
+    {
+      "id": "cc-c10-reading-democratisation",
+      "theme": "Shift in Authorship & Audience",
+      "statement": "In nineteenth-century India, low-cost octavo editions and lithographs enabled women and anti-caste reformers to publish directly rather than relying on elite court or monastic patronage.",
+      "classification": "change",
+      "periodStart": "1800 CE",
+      "periodEnd": "1900 CE",
+      "evidence": "Works such as Jyotiba Phule's Gulamgiri (1873) and Rashsundari Debi's Amar Jiban (1876) reached readers across caste and gender boundaries.",
+      "bigSix": "continuity_change"
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "chapterId": "c6-ch06-beginnings-civilisation",
+  "sources": [
+    {
+      "id": "src-c6-unicorn-seal",
+      "title": "Steatite Stamp Seal with Single-Horned Bovine & Pictographic Line",
+      "type": "artifact",
+      "dateLabel": "c. 2400–2000 BCE",
+      "origin": "Mohenjo-daro / Lower Indus Urban Quarter",
+      "plateId": "harappan-unicorn-seal",
+      "excerpt": "Carved in reverse (intaglio) onto a 3 cm square steatite tablet hardened by firing, showing a profiled bovine before a ritual stand and an upper register of concise script signs.",
+      "translationNote": "The Harappan script remains undeciphered; short inscriptions averaging 5 signs likely encode names, titles, or guild marks.",
+      "provenance": "Archaeological excavation context, Mature Harappan urban stratum.",
+      "reliabilityPrompt": "Why does the reverse-carved surface and perforated boss on the back tell archaeologists this was a functional stamp rather than a coin?",
+      "biasIndicators": [
+        "Represents urban commercial/administrative elites more visibly than rural farmers.",
+        "Undeciphered script prevents reading personal names or political offices directly."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-seal-script",
+          "x": 400,
+          "y": 135,
+          "radius": 48,
+          "label": "Upper Pictographic Register",
+          "detail": "Short sequence of 5–7 signs stamped onto wet clay jar stoppers and bales to mark ownership and tamper-evidence.",
+          "bigSix": "evidence",
+          "clue": "Compare sign order across clay sealings found at Lothal warehouses."
+        },
+        {
+          "id": "hs-seal-animal",
+          "x": 395,
+          "y": 310,
+          "radius": 65,
+          "label": "Profiled Bovine Emblem",
+          "detail": "Recognisable visual emblem enabling merchants across different regions or languages to identify a trading lineage at a glance.",
+          "bigSix": "perspective",
+          "clue": "Notice the ritual stand positioned directly beneath the muzzle."
+        },
+        {
+          "id": "hs-seal-boss",
+          "x": 620,
+          "y": 420,
+          "radius": 42,
+          "label": "Steatite Glaze & Perforated Boss",
+          "detail": "Soft soapstone carved finely, coated in alkaline paste, and kiln-fired to durable white hardness; a rear knob let a cord suspend it.",
+          "bigSix": "continuity_change",
+          "clue": "Heat-hardening technology parallels faience bead glazing."
+        }
+      ],
+      "bigSix": ["evidence", "perspective", "continuity_change"]
+    },
+    {
+      "id": "src-c6-lothal-dockyard",
+      "title": "Baked-Brick Tidal Dockyard & Warehouse Plan",
+      "type": "monument",
+      "dateLabel": "c. 2400–1900 BCE",
+      "origin": "Lothal, Gulf of Khambhat (Gujarat)",
+      "plateId": "lothal-dockyard-plan",
+      "excerpt": "A trapezoidal kiln-brick basin measuring approximately 214 m by 36 m, fitted with a 12 m inlet channel and wooden-shutter spillway connected to a palaeo-channel of the Sabarmati-Bhogavo delta.",
+      "translationNote": "Archaeological plan reconstructed from excavated brick courses and burnt-clay sealings recovered in the adjacent 64-bay warehouse.",
+      "provenance": "Excavations along the Saurashtra coastal plain.",
+      "reliabilityPrompt": "What excavated finds inside the adjacent warehouse corroborate that this basin handled maritime cargo rather than irrigation alone?",
+      "biasIndicators": [
+        "Architectural plans show peak phase capacity rather than seasonal silting repairs."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-lothal-basin",
+          "x": 360,
+          "y": 280,
+          "radius": 70,
+          "label": "Kiln-Fired Brick Basin Walls",
+          "detail": "Vertical fired-brick walls resisted tidal erosion far better than mud-brick, anchored alongside an inlet channel for high-tide entry.",
+          "bigSix": "cause_consequence",
+          "clue": "Check why fired bricks were reserved for water-facing structures."
+        },
+        {
+          "id": "hs-lothal-spillway",
+          "x": 580,
+          "y": 395,
+          "radius": 45,
+          "label": "Spillway & Lock-Gate Channel",
+          "detail": "Regulated water depth inside the basin at low tide so wooden hulls stayed afloat without grounding.",
+          "bigSix": "evidence",
+          "clue": "Vertical brick grooves held sliding timber shutters."
+        },
+        {
+          "id": "hs-lothal-warehouse",
+          "x": 195,
+          "y": 210,
+          "radius": 52,
+          "label": "Elevated Mud-Brick Warehouse Platform",
+          "detail": "Air-vented brick blocks elevated cargo above monsoon damp; fire preserved dozens of stamped terracotta sealings.",
+          "bigSix": "significance",
+          "clue": "Burnt clay sealings preserve cord and reed-mat impressions on their backs."
+        }
+      ],
+      "bigSix": ["evidence", "cause_consequence", "significance"]
+    },
+    {
+      "id": "src-c6-dholavira-reservoirs",
+      "title": "Dholavira Stepped Reservoirs & Ten-Sign Inscription Board",
+      "type": "monument",
+      "dateLabel": "c. 2500–2000 BCE",
+      "origin": "Khadir Bet, Rann of Kachchh (Gujarat)",
+      "plateId": "dholavira-reservoirs",
+      "excerpt": "Stone-lined stepped water tanks surrounding a tri-partite fortified city (Citadel, Middle Town, Lower Town), paired with ten large white gypsum inlay signs originally mounted on a wooden plank above the North Gate.",
+      "translationNote": "Stone masonry replaced pure brick architecture here because local sandstone beds were abundant on Khadir Island.",
+      "provenance": "Excavated urban water-harvesting complex and gatehouse.",
+      "reliabilityPrompt": "How does Dholavira's use of dressed sandstone instead of only baked brick demonstrate environmental adaptation within shared Harappan planning?",
+      "biasIndicators": [
+        "Monumental citadel walls outlast perishable timber superstructures."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-dhola-steps",
+          "x": 385,
+          "y": 330,
+          "radius": 65,
+          "label": "Rock-Cut & Masonry Reservoir Steps",
+          "detail": "Sixteen reservoirs captured brief monsoon run-off from seasonal streams Manhar and Mansar to sustain an arid island town year-round.",
+          "bigSix": "cause_consequence",
+          "clue": "Measure how sloped stone channels slow sediment before storage."
+        },
+        {
+          "id": "hs-dhola-signboard",
+          "x": 400,
+          "y": 115,
+          "radius": 55,
+          "label": "Ten-Sign Public Signboard",
+          "detail": "Large gypsum-paste signs ~37 cm tall originally set in wood over the Citadel gate—unique evidence of public display writing.",
+          "bigSix": "significance",
+          "clue": "Unlike tiny palm-sized seals, this was designed to be read from afar."
+        }
+      ],
+      "bigSix": ["evidence", "cause_consequence", "significance"]
+    }
+  ],
+  "corroborations": [
+    {
+      "id": "corr-c6-01",
+      "prompt": "A student claims Harappan cities depended entirely on foreign rulers for brick sizes and drainage plans. Which evidence directly refutes that claim?",
+      "sourceIds": ["src-c6-lothal-dockyard", "src-c6-dholavira-reservoirs"],
+      "claim": "Harappan civic planning followed uniform regional engineering adapted to local geology.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Consistent 1:2:4 brick proportions, covered street drains, and locally adapted stone or brick waterworks appear across Indus and Gujarat sites simultaneously.",
+          "isCorrect": true,
+          "feedback": "Correct! Standardized proportions paired with local material adaptation (stone in Kachchh, kiln brick in floodplains) prove indigenous shared planning.",
+          "bigSixTag": "evidence"
+        },
+        {
+          "id": "opt-b",
+          "text": "Every Harappan city used identical limestone columns imported from Egypt.",
+          "isCorrect": false,
+          "feedback": "Incorrect. Harappan cities built with local alluvial brick or Kachchh sandstone, not imported Egyptian columns.",
+          "bigSixTag": "evidence"
+        },
+        {
+          "id": "opt-c",
+          "text": "Only royal tombs had water drains while residential lanes had none.",
+          "isCorrect": false,
+          "feedback": "Incorrect. House-level bathing platforms and street drains served ordinary residential quarters.",
+          "bigSixTag": "significance"
+        }
+      ],
+      "examTag": "NCF-C1.3"
+    },
+    {
+      "id": "corr-c6-02",
+      "prompt": "How do Lothal's warehouse sealings and Dholavira's unicorn seals together illuminate Harappan commerce?",
+      "sourceIds": ["src-c6-unicorn-seal", "src-c6-lothal-dockyard"],
+      "claim": "Stamp seals functioned as an organised verification network for packed goods.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Steatite seals impressed wet clay tags tied around corded bales; impressions recovered at Lothal prove goods travelled sealed across distances.",
+          "isCorrect": true,
+          "feedback": "Exact! Reverse-carved seals match positive impressions on clay sealings bearing cord marks on the back.",
+          "bigSixTag": "cause_consequence"
+        },
+        {
+          "id": "opt-b",
+          "text": "Seals were melted down as copper ingots after a single voyage.",
+          "isCorrect": false,
+          "feedback": "Incorrect. Seals were carved from heat-hardened steatite stone, not copper, and reused repeatedly.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "SEIXAS-EVIDENCE"
+    }
+  ]
+}

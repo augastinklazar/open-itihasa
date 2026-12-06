@@ -1,0 +1,285 @@
+{
+  "version": "2026-27.1",
+  "puzzles": [
+    {
+      "id": "daily-01-mohenjo-daro-seal",
+      "dateIndex": 0,
+      "title": "Steatite Insignia of the Indus Basin",
+      "plateId": "harappan-unicorn-seal",
+      "region": "Lower Indus Plain (Sindh)",
+      "eraLabel": "Mature Harappan (c. 2600–1900 BCE)",
+      "year": -2300,
+      "coordinates": [68.1389, 27.3242],
+      "hints": [
+        "Carved in intaglio from soft steatite stone and fired to a hard white lustre.",
+        "Displays a single-horned bovine profile facing a ritual stand and a short upper line of 5–7 pictographic signs.",
+        "Found across urban craft quarters along the lower Indus River."
+      ],
+      "options": ["Mohenjo-daro", "Uruk", "Pataliputra", "Lothal"],
+      "answer": "Mohenjo-daro",
+      "explanation": "Unicorn-motif steatite seals are the hallmark administrative and trade stamps of Mature Harappan cities, concentrated densely at Mohenjo-daro (c. 2600–1900 BCE).",
+      "chapterId": "c12-t01-bricks-beads-bones",
+      "examTags": ["CBSE-12", "CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "daily-02-lothal-dockyard",
+      "dateIndex": 1,
+      "title": "Baked-Brick Tidal Basin on the Gulf of Khambhat",
+      "plateId": "lothal-dockyard-plan",
+      "region": "Saurashtra / Gulf of Khambhat (Gujarat)",
+      "eraLabel": "Mature Harappan (c. 2400–1900 BCE)",
+      "year": -2200,
+      "coordinates": [72.2494, 22.5214],
+      "hints": [
+        "Rectangular basin roughly 214 m × 36 m lined with kiln-fired bricks and fitted with a lock-gate spillway.",
+        "Connected via an ancient channel to the Bhogavo and Sabarmati river system.",
+        "Adjacent bead-making workshops processed carnelian from Ratanpur."
+      ],
+      "options": ["Lothal", "Dholavira", "Kalibangan", "Rakhigarhi"],
+      "answer": "Lothal",
+      "explanation": "Lothal in Gujarat engineered a tidal brick dockyard and warehouse complex supporting maritime exchanges across the Arabian Sea toward Oman (Magan) and Mesopotamia.",
+      "chapterId": "c6-ch06-beginnings-civilisation",
+      "examTags": ["NCF-Class-6", "CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "daily-03-dholavira-reservoirs",
+      "dateIndex": 2,
+      "title": "Stepped Stone Water-Catchment in the Rann",
+      "plateId": "dholavira-reservoirs",
+      "region": "Khadir Bet, Rann of Kachchh (Gujarat)",
+      "eraLabel": "Mature Harappan (c. 2500–2000 BCE)",
+      "year": -2400,
+      "coordinates": [70.2133, 23.8867],
+      "hints": [
+        "Built on an arid island between two seasonal streams, Manhar and Mansar.",
+        "Features sixteen rock-cut and stone-lined reservoirs plus a three-tier fortified layout (Citadel, Middle Town, Lower Town).",
+        "Yielded a famous ten-sign gypsum inlay signboard near the north gate."
+      ],
+      "options": ["Dholavira", "Surkotada", "Banawali", "Harappa"],
+      "answer": "Dholavira",
+      "explanation": "Dholavira's engineers harvested scarce monsoon runoff into interconnected stone reservoirs—an extraordinary adaptation to the hyper-arid Kachchh landscape.",
+      "chapterId": "c6-ch06-beginnings-civilisation",
+      "examTags": ["NCF-Class-6", "UNESCO-World-Heritage", "UPSC-Prelims"]
+    },
+    {
+      "id": "daily-04-ashoka-girnar",
+      "dateIndex": 3,
+      "title": "Fourteen Imperial Edicts in Brahmi on Basalt",
+      "plateId": "ashoka-rock-edict",
+      "region": "Junagadh / Girnar (Gujarat)",
+      "eraLabel": "Mauryan Empire (c. 256 BCE)",
+      "year": -256,
+      "coordinates": [70.4714, 21.5256],
+      "hints": [
+        "Issued by 'Devanampiya Piyadassi' in Prakrit written in the Brahmi script.",
+        "Advocates Dhamma, medical care for humans and animals, and restraint in speech toward rival sects.",
+        "The same rock face later carried Sanskrit inscriptions by Rudradaman I and Skandagupta."
+      ],
+      "options": ["Girnar (Junagadh)", "Maski", "Kandahar", "Sarnath"],
+      "answer": "Girnar (Junagadh)",
+      "explanation": "Girnar preserves one of Ashoka's Major Rock Edict sets alongside later Saka and Gupta records, showcasing multi-century epigraphic continuity.",
+      "chapterId": "c7-p1-ch05-rise-of-empires",
+      "examTags": ["NCF-Class-7", "CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "daily-05-sanchi-torana",
+      "dateIndex": 4,
+      "title": "Carved Stone Gateways & Jataka Reliefs",
+      "plateId": "sanchi-torana",
+      "region": "Malwa Plateau (Madhya Pradesh)",
+      "eraLabel": "Satavahana-era Patronage (c. 1st century BCE)",
+      "year": -50,
+      "coordinates": [77.7397, 23.4793],
+      "hints": [
+        "Four monumental carved stone toranas frame a hemispherical brick-and-stone stupa.",
+        "Early reliefs depict the Buddha through aniconic symbols—an empty seat, bodhi tree, stupa, and wheel—rather than human form.",
+        "Hundreds of short donative inscriptions record gifts from ivory carvers, monks, nuns, and householders."
+      ],
+      "options": ["Sanchi", "Bharhut", "Amaravati", "Taxila"],
+      "answer": "Sanchi",
+      "explanation": "Sanchi's Great Stupa illustrates collective patronage recorded in Prakrit votive inscriptions and early Buddhist aniconic iconography.",
+      "chapterId": "c12-t04-thinkers-beliefs-buildings",
+      "examTags": ["CBSE-12", "CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "daily-06-chola-nataraja",
+      "dateIndex": 5,
+      "title": "Cire-Perdue Bronze of the Cosmic Rhythm",
+      "plateId": "chola-nataraja-bronze",
+      "region": "Kaveri Delta (Tamil Nadu)",
+      "eraLabel": "Imperial Chola Period (c. 10th–11th century CE)",
+      "year": 1010,
+      "coordinates": [79.1318, 10.7828],
+      "hints": [
+        "Cast by the madhuchishta vidhana (lost-wax) technique using an alloy of five metals (panchaloha).",
+        "Features four arms: upper right holding the damaru drum, upper left holding sacred fire, lower right in abhaya mudra.",
+        "Commissioned for grand stone temple processions across the fertile Kaveri delta."
+      ],
+      "options": ["Thanjavur / Kaveri Delta", "Pattadakal", "Halebid", "Khajuraho"],
+      "answer": "Thanjavur / Kaveri Delta",
+      "explanation": "Chola bronze workshops around Thanjavur and Gangaikondacholapuram perfected solid lost-wax casting for processional temple deities.",
+      "chapterId": "c9-p2-ch03-resistance-resilience",
+      "examTags": ["NCF-Class-7", "NCF-Class-9", "UPSC-Art-Culture"]
+    },
+    {
+      "id": "daily-07-vijayanagara-hampi",
+      "dateIndex": 6,
+      "title": "Royal Centre Pavilion on the Tungabhadra",
+      "plateId": "vijayanagara-lotus-mahal",
+      "region": "Tungabhadra Basin (Karnataka)",
+      "eraLabel": "Vijayanagara Empire (c. 15th–16th century CE)",
+      "year": 1515,
+      "coordinates": [76.4600, 15.3350],
+      "hints": [
+        "Two-storey pavilion in the Zenana enclosure blending multi-foliated arches with stepped pyramidal eaves.",
+        "Protected by seven concentric fortification lines documented by Persian envoy Abdur Razzaq.",
+        "Fed by the Hiriya Canal and Kamalapuram tank engineered from the Tungabhadra River."
+      ],
+      "options": ["Hampi (Vijayanagara)", "Bidar", "Golconda", "Madurai"],
+      "answer": "Hampi (Vijayanagara)",
+      "explanation": "Vijayanagara's Lotus Mahal demonstrates Indo-Islamic arch geometry synthesized with Deccan temple roofs inside Hampi's fortified royal core.",
+      "chapterId": "c9-p2-ch03-resistance-resilience",
+      "examTags": ["CBSE-12", "CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "daily-08-maratha-raigad",
+      "dateIndex": 7,
+      "title": "Sahyadri Hill Bastion & Coronation Seat",
+      "plateId": "maratha-raigad-bastion",
+      "region": "Western Ghats / Konkan-Desh Divide (Maharashtra)",
+      "eraLabel": "Maratha Swarajya (1674 CE)",
+      "year": 1674,
+      "coordinates": [73.4408, 18.2347],
+      "hints": [
+        "Perched atop a steep basalt spur at ~820 m elevation in the Sahyadri range.",
+        "Site of the June 1674 Rajyabhisheka and institutionalisation of the Ashta Pradhan ministerial council.",
+        "Supported by coastal sea forts like Sindhudurg to secure Konkan maritime trade."
+      ],
+      "options": ["Raigad", "Daulatabad", "Gingee", "Chittorgarh"],
+      "answer": "Raigad",
+      "explanation": "Chhatrapati Shivaji Maharaj chose Raigad as his capital in 1674, pairing steep mountain fortification with administrative discipline.",
+      "chapterId": "c8-p1-ch03-rise-of-marathas",
+      "examTags": ["NCF-Class-8", "UPSC-Foundation"]
+    },
+    {
+      "id": "daily-09-vernacular-press",
+      "dateIndex": 8,
+      "title": "Bilingual Reformer Broadsheet of Early 19th-Century Bengal",
+      "plateId": "print-vernacular-broadsheet",
+      "region": "Calcutta / Serampore (Bengal)",
+      "eraLabel": "Print Public Sphere (1821 CE)",
+      "year": 1821,
+      "coordinates": [88.3639, 22.5726],
+      "hints": [
+        "Started by Raja Rammohun Roy in Bengali to debate social reform and religious orthodoxy in public prose.",
+        "Countered by conservative weeklies such as Samachar Chandrika in the same city.",
+        "Later provincial vernacular presses faced the restrictive Act IX of 1878."
+      ],
+      "options": ["Calcutta (Sambad Kaumudi)", "Bombay (Kesari)", "Madras (Swadesamitran)", "Lahore (Tribune)"],
+      "answer": "Calcutta (Sambad Kaumudi)",
+      "explanation": "Sambad Kaumudi (1821) pioneered vernacular public debate in Calcutta, prompting both reformist advocacy and orthodox print replies.",
+      "chapterId": "c10-ch05-print-culture",
+      "examTags": ["CBSE-10", "UPSC-Prelims"]
+    },
+    {
+      "id": "daily-10-dandi-salt",
+      "dateIndex": 9,
+      "title": "24-Day Coastal March Against the Salt Monopoly",
+      "plateId": "dandi-salt-march-1930",
+      "region": "Navsari Coast (Gujarat)",
+      "eraLabel": "Civil Disobedience Movement (April 6, 1930)",
+      "year": 1930,
+      "coordinates": [72.7967, 20.8856],
+      "hints": [
+        "Culminated a 240-mile march from Sabarmati Ashram with 78 initial marchers.",
+        "Targeted a colonial tax on an essential dietary commodity used by every household regardless of creed or class.",
+        "Triggered parallel salt satyagrahas at Vedaranyam and Dharasana."
+      ],
+      "options": ["Dandi", "Chauri Chaura", "Bardoli", "Champaran"],
+      "answer": "Dandi",
+      "explanation": "On 6 April 1930 at Dandi, Mahatma Gandhi lifted natural salt from the shore, launching nationwide Civil Disobedience.",
+      "chapterId": "c10-ch02-nationalism-india",
+      "examTags": ["CBSE-10-Board-Map", "CBSE-12", "CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "daily-11-uruk-tablet",
+      "dateIndex": 10,
+      "title": "Wedge-Impressed Clay Ration & Temple Account",
+      "plateId": "uruk-cuneiform-tablet",
+      "region": "Southern Mesopotamia (Iraq)",
+      "eraLabel": "Early Urban Revolution (c. 3200–2900 BCE)",
+      "year": -3100,
+      "coordinates": [45.6361, 31.3222],
+      "hints": [
+        "Incised onto damp alluvial clay using a cut reed stylus before sun-drying.",
+        "Invented to track grain deliveries, sheep herds, beer rations, and temple labour.",
+        "Located near the White Temple ziggurat on the lower Euphrates."
+      ],
+      "options": ["Uruk", "Mari", "Nineveh", "Harappa"],
+      "answer": "Uruk",
+      "explanation": "Archaic proto-cuneiform tablets from Uruk document the earliest known administrative writing system tied to urban temple redistribution.",
+      "chapterId": "c11-t01-writing-city-life",
+      "examTags": ["CBSE-11", "World-History"]
+    },
+    {
+      "id": "daily-12-magadha-rajagriha",
+      "dateIndex": 11,
+      "title": "Cyclopean Valley Capital & Punch-Marked Silver",
+      "plateId": "magadha-iron-ganga",
+      "region": "Middle Ganga Basin (Bihar)",
+      "eraLabel": "Mahajanapada Era (c. 5th–4th century BCE)",
+      "year": -450,
+      "coordinates": [85.4200, 25.0280],
+      "hints": [
+        "Encircled by five hills before the Magadhan capital shifted north to the Son-Ganga confluence at Pataliputra.",
+        "Controlled nearby Chota Nagpur iron ore veins and dense elephant forests.",
+        "Issued five-symbol silver karshapana coins across expanding riverine trade."
+      ],
+      "options": ["Rajagriha (Rajgir)", "Ujjayini", "Shravasti", "Kaushambi"],
+      "answer": "Rajagriha (Rajgir)",
+      "explanation": "Rajagriha's natural five-hill ring shielded early Magadha while proximity to iron deposits and Ganga water routes propelled its imperial rise.",
+      "chapterId": "c7-p1-ch05-rise-of-empires",
+      "examTags": ["NCF-Class-7", "CBSE-12", "UPSC-Prelims"]
+    },
+    {
+      "id": "daily-13-champaran-1917",
+      "dateIndex": 12,
+      "title": "Tinkathia Indigo Inquiry on the Gandak Plain",
+      "plateId": "dandi-salt-march-1930",
+      "region": "North Bihar",
+      "eraLabel": "Early Gandhian Satyagraha (1917 CE)",
+      "year": 1917,
+      "coordinates": [84.9167, 26.6470],
+      "hints": [
+        "Peasants were coerced into cultivating indigo on 3/20ths of their landholding despite falling synthetic-dye prices.",
+        "Rajkumar Shukla persuaded Gandhi to visit Motihari and investigate peasant testimonies.",
+        "One of the mandatory 8 CBSE Class 10 Board Map points."
+      ],
+      "options": ["Champaran", "Kheda", "Ahmedabad", "Bardoli"],
+      "answer": "Champaran",
+      "explanation": "Champaran (1917) marked Gandhi's first Satyagraha in India, leading to the abolition of the compulsory tinkathia indigo system.",
+      "chapterId": "c10-ch02-nationalism-india",
+      "examTags": ["CBSE-10-Board-Map", "CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "daily-14-nagpur-1920",
+      "dateIndex": 13,
+      "title": "December Session Ratifying Non-Cooperation",
+      "plateId": "print-vernacular-broadsheet",
+      "region": "Central Provinces (Maharashtra)",
+      "eraLabel": "Indian National Congress Session (December 1920)",
+      "year": 1920,
+      "coordinates": [79.0882, 21.1458],
+      "hints": [
+        "Followed the September 1920 Calcutta special session with full organisational restructuring along linguistic Provincial Congress Committees.",
+        "Lowered membership fees to four annas to turn the Congress into a mass movement.",
+        "Tested regularly on the CBSE Class 10 Board History Map."
+      ],
+      "options": ["Nagpur (Dec 1920)", "Calcutta (Sep 1920)", "Madras (1927)", "Lahore (1929)"],
+      "answer": "Nagpur (Dec 1920)",
+      "explanation": "At Nagpur in December 1920, the Congress ratified the Non-Cooperation programme and reorganised provincial committees on linguistic lines.",
+      "chapterId": "c10-ch02-nationalism-india",
+      "examTags": ["CBSE-10-Board-Map", "UPSC-Prelims"]
+    }
+  ]
+}

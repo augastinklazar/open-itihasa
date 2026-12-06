@@ -1,0 +1,38 @@
+id: c12-t01-bricks-beads-bones
+slug: bricks-beads-and-bones
+grade: 12
+book: "Themes in Indian History Part I"
+chapterNumber: "Theme 1"
+title: "Bricks, Beads and Bones"
+subtitle: "Harappan Stratigraphy, Weight Systems & Meluhha Trade (CUET 314 / UPSC)"
+theme: "The Harappan Civilisation"
+era: "Mature Harappan & Bronze Age Exchange (c. 2600–1900 BCE)"
+yearRange: [-2600, -1900]
+region: "Indus Basin, Gujarat, Afghanistan & Persian Gulf"
+syllabus_track: ncf_se_2026
+edition_status: active
+competencies:
+  - CBSE-12-T1
+  - CUET-314-U1
+  - SEIXAS-EVIDENCE
+archetypes:
+  - chronicle
+  - source-detective
+  - artifact-lab
+  - map-cartography
+  - timeline
+  - retrieval
+bigSixFocus:
+  - evidence
+  - significance
+  - continuity_change
+plateIds:
+  - harappan-unicorn-seal
+  - lothal-dockyard-plan
+  - dholavira-reservoirs
+estimatedMinutes: 45
+examTags:
+  - CBSE-Board-12
+  - CUET-314
+  - UPSC-Prelims
+  - Flagship

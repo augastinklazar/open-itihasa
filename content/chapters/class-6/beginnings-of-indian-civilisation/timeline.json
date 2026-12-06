@@ -1,0 +1,97 @@
+{
+  "chapterId": "c6-ch06-beginnings-civilisation",
+  "events": [
+    {
+      "id": "ev-c6-early-farming",
+      "year": -7000,
+      "yearLabel": "c. 7000–3300 BCE",
+      "title": "Mehrgarh & Early Rural Villages",
+      "summary": "Barley and wheat farming, mud-brick granaries, and early cotton traces take root in the northwestern foothills.",
+      "region": "Baluchistan & Indus Foothills",
+      "bigSix": ["continuity_change"],
+      "consequences": ["Laid the agricultural surplus base for later cities."]
+    },
+    {
+      "id": "ev-c6-early-harappan",
+      "year": -3300,
+      "yearLabel": "c. 3300–2600 BCE",
+      "title": "Early Harappan Proto-Urban Phase",
+      "summary": "Planned mud-brick walls, wheel-thrown pottery, and ploughed fields emerge at Kalibangan, Kot Diji, and Rakhigarhi.",
+      "region": "Indus & Ghaggar-Hakra Basins",
+      "bigSix": ["cause_consequence"],
+      "causes": ["Copper metallurgy and riverine exchange networks."]
+    },
+    {
+      "id": "ev-c6-mature-urban",
+      "year": -2600,
+      "yearLabel": "c. 2600 BCE",
+      "title": "Rise of Mature Harappan Cities",
+      "summary": "Standardized 1:2:4 bricks, covered street drains, steatite seals, and calibrated chert weights unify dozens of cities.",
+      "region": "Northwest South Asia & Gujarat",
+      "bigSix": ["significance", "evidence"],
+      "plateId": "harappan-unicorn-seal"
+    },
+    {
+      "id": "ev-c6-dholavira-water",
+      "year": -2400,
+      "yearLabel": "c. 2450 BCE",
+      "title": "Dholavira Reservoir Network & Lothal Dockyard",
+      "summary": "Gujarat centres engineer stepped stone monsoon reservoirs and a tidal baked-brick port linking to Magan across the sea.",
+      "region": "Kachchh & Saurashtra",
+      "bigSix": ["cause_consequence", "evidence"],
+      "plateId": "dholavira-reservoirs"
+    },
+    {
+      "id": "ev-c6-late-harappan",
+      "year": -1900,
+      "yearLabel": "c. 1900–1300 BCE",
+      "title": "Late Harappan Rural Transition",
+      "summary": "Weakened monsoons and river shifts prompt de-urbanisation; populations disperse into smaller farming settlements eastward and southward.",
+      "region": "Gujarat, Haryana & Upper Ganga Doab",
+      "bigSix": ["continuity_change", "cause_consequence"],
+      "causes": ["Long-term aridification and shifting Ghaggar-Hakra channels."]
+    }
+  ],
+  "motifMatches": [
+    {
+      "id": "mm-c6-01",
+      "prompt": "Match the Harappan architectural innovation to its environmental purpose",
+      "leftItem": "Dholavira 16 Stone Reservoirs",
+      "rightItem": "Captures scarce seasonal monsoon runoff on an arid Kachchh island",
+      "eraLabel": "Mature Harappan (c. 2500 BCE)",
+      "explanation": "Lacking a perennial glacier-fed river on Khadir Bet, Dholavira channeled ephemeral monsoon streams into stone-lined tanks.",
+      "plateId": "dholavira-reservoirs"
+    },
+    {
+      "id": "mm-c6-02",
+      "prompt": "Match the craft technology to its archaeological site",
+      "leftItem": "Tidal Brick Basin & Carnelian Bead Kilns",
+      "rightItem": "Lothal near the Gulf of Khambhat",
+      "eraLabel": "Mature Harappan (c. 2200 BCE)",
+      "explanation": "Lothal combined a tidal dockyard with specialized kilns that heated agate pebbles into deep-red carnelian beads.",
+      "plateId": "lothal-dockyard-plan"
+    }
+  ],
+  "continuityCards": [
+    {
+      "id": "cc-c6-01",
+      "theme": "Weights & Measurement",
+      "statement": "Binary and decimal stone weights (1, 2, 4, 8, 16, 32...) standardized exchange across 1,000+ km without a single capital palace.",
+      "classification": "continuity",
+      "periodStart": "2600 BCE",
+      "periodEnd": "1900 BCE",
+      "evidence": "Cubical Rohri chert weights recovered identically at Mohenjo-daro, Harappa, and Lothal.",
+      "bigSix": "continuity_change"
+    },
+    {
+      "id": "cc-c6-02",
+      "theme": "Settlement Scale After 1900 BCE",
+      "statement": "Monumental citadels, street drainage grids, and seal stamping gave way to smaller, scattered agrarian villages.",
+      "classification": "change",
+      "periodStart": "1900 BCE",
+      "periodEnd": "1300 BCE",
+      "evidence": "Absence of uniform script seals and standardized fired bricks in Late Harappan strata.",
+      "bigSix": "continuity_change"
+    }
+  ]
+}

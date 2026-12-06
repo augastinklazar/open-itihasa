@@ -1,0 +1,61 @@
+name: Release Multi-Channel Offline Bundles
+
+on:
+  push:
+    tags:
+      - "v*.*.*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    name: Build Offline Exporters & Publish Release
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run full CI gates & web build
+        run: npm run ci
+
+      - name: Build Single-File Portable Offline HTML
+        run: npm run export:singlefile
+
+      - name: Build Kolibri HTML5 ZIP Channel
+        run: npm run export:kolibri
+
+      - name: Build DIKSHA VidyaDaan HTML5/H5P Package
+        run: npm run export:h5p
+
+      - name: Archive VidyaDaan pack for release attachment
+        run: |
+          node --input-type=module -e '
+          import fs from "node:fs";
+          import archiver from "archiver";
+          const out = fs.createWriteStream("dist-exporters/open-itihasa-vidyadaan-h5p.zip");
+          const archive = archiver("zip", { zlib: { level: 9 } });
+          archive.pipe(out);
+          archive.directory("dist-exporters/vidyadaan", false);
+          await archive.finalize();
+          '
+
+      - name: Publish GitHub Release with offline distribution artifacts
+        uses: softprops/action-gh-release@v2
+        with:
+          generate_release_notes: true
+          files: |
+            dist-exporters/singlefile/OpenItihasa_Offline.html
+            dist-exporters/kolibri/open-itihasa-kolibri.zip
+            dist-exporters/kolibri/ricecooker_manifest.json
+            dist-exporters/open-itihasa-vidyadaan-h5p.zip
+            packages/exporters/twa-manifest.json

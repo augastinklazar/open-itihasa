@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" role="img" aria-labelledby="title-3 desc-3">
+  <title id="title-3">Dholavira Stepped Stone Reservoirs &amp; Ten-Sign Board</title>
+  <desc id="desc-3">Archival plate of Dholavira on Khadir Bet showing cascading stepped rock-cut rainwater reservoirs fed by bunds on the Manhar and Mansar streams, plus the monumental 10-sign white gypsum signboard.</desc>
+  <rect width="800" height="560" fill="#FBF7EE"/>
+  <rect x="18" y="18" width="764" height="524" fill="none" stroke="#9E7B2F" stroke-width="2"/>
+  <rect x="24" y="24" width="752" height="512" fill="none" stroke="#1B365D" stroke-width="1"/>
+
+  <text x="44" y="54" font-family="Georgia, serif" font-size="11" letter-spacing="2.4" fill="#9E7B2F" font-weight="bold">PLATE III · RANN OF KUTCH HYDROLOGY · c. 2650–1900 BCE</text>
+  <text x="44" y="82" font-family="Georgia, serif" font-size="22" fill="#1B365D" font-weight="bold">Dholavira Stepped Reservoirs &amp; Monumental Signboard</text>
+  <line x1="44" y1="94" x2="756" y2="94" stroke="#9E7B2F" stroke-width="1.2"/>
+
+  <!-- Top Section: Monumental 10-Sign Inscription (White Gypsum Inlay on Timber) -->
+  <g transform="translate(46, 110)">
+    <rect x="0" y="0" width="708" height="86" rx="4" fill="#3D2B1F" stroke="#9E7B2F" stroke-width="2"/>
+    <text x="16" y="19" font-family="sans-serif" font-size="9.5" letter-spacing="1.8" fill="#E6D2A2">NORTH GATE MONUMENTAL SIGNBOARD (10 CRYSTALLINE GYPSUM SIGNS, ~37 CM HIGH EACH)</text>
+    <g stroke="#FBF7EE" stroke-width="3.6" fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(28, 30)">
+      <!-- 1: Wheel/spoked circle -->
+      <circle cx="24" cy="22" r="14"/><line x1="10" y1="22" x2="38" y2="22"/><line x1="24" y1="8" x2="24" y2="36"/><line x1="14" y1="12" x2="34" y2="32"/><line x1="34" y1="12" x2="14" y2="32"/>
+      <!-- 2: Diamond -->
+      <path d="M 88 8 L 102 22 L 88 36 L 74 22 Z"/>
+      <!-- 3: Trident/Tree -->
+      <path d="M 152 36 L 152 8 M 138 18 C 142 30, 162 30, 166 18"/>
+      <!-- 4: Four-spoked wheel -->
+      <circle cx="218" cy="22" r="14"/><line x1="208" y1="12" x2="228" y2="32"/><line x1="228" y1="12" x2="208" y2="32"/>
+      <!-- 5: Cross-bar -->
+      <path d="M 272 8 L 296 8 M 284 8 L 284 36 M 274 22 L 294 22"/>
+      <!-- 6: Diamond -->
+      <path d="M 350 8 L 364 22 L 350 36 L 336 22 Z"/>
+      <!-- 7: Arch/Gate -->
+      <path d="M 404 36 L 404 18 C 404 6, 428 6, 428 18 L 428 36 M 416 14 L 416 36"/>
+      <!-- 8: Four strokes -->
+      <path d="M 468 10 L 468 34 M 477 10 L 477 34 M 486 10 L 486 34 M 495 10 L 495 34"/>
+      <!-- 9: Double circle / wheel -->
+      <circle cx="546" cy="22" r="14"/><circle cx="546" cy="22" r="5"/>
+      <!-- 10: Terminal jar -->
+      <path d="M 608 10 C 598 20, 600 34, 612 36 C 624 34, 626 20, 616 10 Z M 602 14 L 594 10 M 622 14 L 630 10"/>
+    </g>
+  </g>
+
+  <!-- Bottom Left: Tri-partite City & Stepped Reservoir Plan -->
+  <g transform="translate(46, 212)">
+    <rect x="0" y="0" width="430" height="250" rx="4" fill="#EFE6D3" stroke="#9E7B2F" stroke-width="1.4"/>
+    <!-- Seasonal Stream Bands -->
+    <path d="M 0 18 L 430 18" stroke="#2A627A" stroke-width="6" opacity="0.45"/>
+    <text x="14" y="14" font-family="sans-serif" font-size="9" fill="#1B365D" font-weight="bold">MANSAR STREAM (NORTH)</text>
+    <path d="M 0 232 L 430 232" stroke="#2A627A" stroke-width="6" opacity="0.45"/>
+    <text x="14" y="245" font-family="sans-serif" font-size="9" fill="#1B365D" font-weight="bold">MANHAR STREAM (SOUTH CHECK-BUNDS)</text>
+
+    <!-- Fortified Outer Wall -->
+    <rect x="26" y="34" width="378" height="184" fill="#E4D4B6" stroke="#6B5838" stroke-width="2.5"/>
+
+    <!-- Castle & Bailey -->
+    <rect x="110" y="132" width="110" height="72" fill="#D5BC91" stroke="#6B5838" stroke-width="2"/>
+    <text x="165" y="168" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#1B365D" font-weight="bold">CASTLE</text>
+    <rect x="52" y="144" width="58" height="60" fill="#DECAA4" stroke="#6B5838" stroke-width="1.5"/>
+    <text x="81" y="176" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#1B365D">Bailey</text>
+
+    <!-- Middle Town & Stadium -->
+    <rect x="52" y="48" width="168" height="64" fill="#DECAA4" stroke="#6B5838" stroke-width="1.2"/>
+    <text x="136" y="84" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#1B365D" font-weight="bold">MIDDLE TOWN</text>
+    <rect x="52" y="114" width="168" height="16" fill="#C9B28A" stroke="#6B5838"/>
+    <text x="136" y="125" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#2B2114">Ceremonial Ground</text>
+
+    <!-- Stepped East & South Stone Reservoirs -->
+    <g transform="translate(242, 48)">
+      <rect x="0" y="0" width="136" height="64" fill="#2A627A" stroke="#4D3D2A" stroke-width="2"/>
+      <rect x="8" y="8" width="120" height="48" fill="#3B7B96" stroke="#85BFD4" stroke-width="1"/>
+      <rect x="16" y="16" width="104" height="32" fill="#5297B3" stroke="#BEE4F0" stroke-width="0.8"/>
+      <text x="68" y="35" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#FBF7EE" font-weight="bold">EAST RESERVOIR</text>
+    </g>
+    <g transform="translate(242, 126)">
+      <rect x="0" y="0" width="136" height="76" fill="#2A627A" stroke="#4D3D2A" stroke-width="2"/>
+      <rect x="8" y="8" width="120" height="60" fill="#3B7B96" stroke="#85BFD4" stroke-width="1"/>
+      <!-- Stone Steps -->
+      <line x1="16" y1="18" x2="120" y2="18" stroke="#D8CCB4" stroke-width="2"/>
+      <line x1="16" y1="26" x2="120" y2="26" stroke="#D8CCB4" stroke-width="2"/>
+      <text x="68" y="50" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#FBF7EE" font-weight="bold">STEPPED ROCK-CUT</text>
+      <text x="68" y="62" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#FBF7EE">SOUTH RESERVOIR</text>
+    </g>
+  </g>
+
+  <!-- Bottom Right: Stepped Masonry Cross-Section -->
+  <g transform="translate(494, 212)">
+    <rect x="0" y="0" width="260" height="250" rx="4" fill="#F4EDE0" stroke="#9E7B2F" stroke-width="1.4"/>
+    <text x="16" y="24" font-family="Georgia, serif" font-size="12" fill="#1B365D" font-weight="bold">STEPPED TANK SECTION</text>
+    <line x1="16" y1="32" x2="244" y2="32" stroke="#D1C2A5"/>
+
+    <!-- Cross section drawing -->
+    <g transform="translate(20, 52)">
+      <path d="M 0 0 L 24 0 L 24 22 L 42 22 L 42 44 L 60 44 L 60 66 L 160 66 L 160 44 L 178 44 L 178 22 L 196 22 L 196 0 L 220 0 L 220 84 L 0 84 Z" fill="#B59F76" stroke="#5A4A35" stroke-width="1.5"/>
+      <path d="M 42 36 L 178 36 L 178 44 L 160 44 L 160 66 L 60 66 L 60 44 L 42 44 Z" fill="#2A627A" opacity="0.85"/>
+      <text x="110" y="56" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#FBF7EE" font-weight="bold">7.3 m Rock-Cut Depth</text>
+    </g>
+
+    <text x="16" y="162" font-family="sans-serif" font-size="10.5" fill="#1B365D" font-weight="bold">Arid-Zone Adaptation</text>
+    <text x="16" y="180" font-family="sans-serif" font-size="10" fill="#3D3122">• 16+ interconnected reservoirs</text>
+    <text x="16" y="196" font-family="sans-serif" font-size="10" fill="#3D3122">• ~325,000 m³ monsoon storage</text>
+    <text x="16" y="212" font-family="sans-serif" font-size="10" fill="#3D3122">• Silt-trapping rock-cut steps</text>
+    <text x="16" y="228" font-family="sans-serif" font-size="10" fill="#3D3122">• Dressed sandstone masonry</text>
+  </g>
+
+  <line x1="44" y1="478" x2="756" y2="478" stroke="#D1C2A5"/>
+  <text x="44" y="502" font-family="monospace" font-size="10.5" fill="#5A4A35">ACCESSION: OI-ARCH-003 | SITE: DHOLAVIRA, KHADIR BET (23.89°N, 70.21°E) | LICENSE: CC0-1.0</text>
+  <text x="44" y="520" font-family="sans-serif" font-size="10" fill="#7A6542">Open Itihasa Clean-Room Archival Reconstruction · Urban Water Conservation</text>
+</svg>

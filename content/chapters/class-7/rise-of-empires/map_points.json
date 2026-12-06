@@ -1,0 +1,131 @@
+{
+  "chapterId": "c7-p1-ch05-rise-of-empires",
+  "basemap": "india-physical-relief",
+  "center": [80.0, 23.8],
+  "scale": 1350,
+  "points": [
+    {
+      "id": "pt-rajagriha",
+      "name": "Rajagriha (Rajgir)",
+      "lat": 25.028,
+      "lon": 85.42,
+      "category": "capital",
+      "era": "Haryanka & Early Magadha",
+      "year": -500,
+      "description": "Early Magadhan capital ringed by five rocky hills and cyclopean dry-stone fortification walls.",
+      "isBoardMapPoint": false,
+      "plateId": "magadha-iron-ganga",
+      "significance": "Protected early Magadha during conflicts with Avanti and Kosala before expansion onto the open river plain."
+    },
+    {
+      "id": "pt-pataliputra",
+      "name": "Pataliputra (Patna)",
+      "lat": 25.6127,
+      "lon": 85.1589,
+      "category": "capital",
+      "era": "Nanda & Mauryan Empire",
+      "year": -321,
+      "description": "Riverine water-fortress built near the confluence of the Ganga, Son, and Gandak rivers.",
+      "isBoardMapPoint": true,
+      "boardPrompt": "Locate the Mauryan imperial capital at the Son-Ganga confluence.",
+      "plateId": "magadha-iron-ganga",
+      "significance": "Commanded lower and middle Ganga shipping lanes, customs revenues, and timber palisade defences."
+    },
+    {
+      "id": "pt-singhbhum",
+      "name": "Singhbhum Iron Belt",
+      "lat": 22.58,
+      "lon": 85.8,
+      "category": "trade_hub",
+      "era": "6th-3rd Century BCE",
+      "year": -450,
+      "description": "Rich haematite iron ore hills in southern Jharkhand feeding Magadhan smithies.",
+      "isBoardMapPoint": false,
+      "plateId": "magadha-iron-ganga",
+      "significance": "Supplied raw iron for agricultural ploughshares, forest-clearing axes, and military hardware."
+    },
+    {
+      "id": "pt-dhauli-tosali",
+      "name": "Dhauli / Tosali (Kalinga)",
+      "lat": 20.1922,
+      "lon": 85.8397,
+      "category": "inscription",
+      "era": "Mauryan Empire",
+      "year": -256,
+      "description": "Eastern provincial seat where Ashoka carved Separate Rock Edicts beside a sculpted rock elephant.",
+      "isBoardMapPoint": true,
+      "boardPrompt": "Identify the eastern Mauryan provincial centre and edict rock in coastal Odisha.",
+      "plateId": "ashoka-rock-edict",
+      "significance": "Marks the administrative integration of Kalinga and Ashoka's shift toward Dhamma governance."
+    },
+    {
+      "id": "pt-girnar",
+      "name": "Girnar (Junagadh)",
+      "lat": 21.5256,
+      "lon": 70.4714,
+      "category": "inscription",
+      "era": "Mauryan Empire",
+      "year": -256,
+      "description": "Granite boulder near Lake Sudarshana carrying all fourteen Major Rock Edicts of Ashoka.",
+      "isBoardMapPoint": false,
+      "plateId": "ashoka-rock-edict",
+      "significance": "Documents western provincial irrigation works (Sudarshana reservoir) alongside imperial Dhamma decrees."
+    },
+    {
+      "id": "pt-ujjayini",
+      "name": "Ujjayini (Ujjain)",
+      "lat": 23.1765,
+      "lon": 75.7885,
+      "category": "capital",
+      "era": "Mauryan Empire",
+      "year": -270,
+      "description": "Western Malwa provincial capital connecting the Ganga valley to Bharuch and Arabian Sea trade.",
+      "isBoardMapPoint": false,
+      "plateId": "sanchi-torana",
+      "significance": "Hub of the Dakshinapatha highway and Ashoka's early viceroyalty."
+    },
+    {
+      "id": "pt-taxila",
+      "name": "Takshashila (Taxila)",
+      "lat": 33.7458,
+      "lon": 72.7875,
+      "category": "trade_hub",
+      "era": "Mauryan Empire",
+      "year": -300,
+      "description": "Northwestern provincial headquarters and scholarly centre linking the Uttarapatha road to Central Asia.",
+      "isBoardMapPoint": false,
+      "significance": "Guarded the Indus frontier and hosted cross-cultural Prakrit, Aramaic, and Greek exchanges."
+    }
+  ],
+  "routes": [
+    {
+      "id": "route-uttarapatha",
+      "name": "Uttarapatha Trunk Highway",
+      "kind": "overland",
+      "coordinates": [
+        [85.1589, 25.6127],
+        [82.9739, 25.3176],
+        [78.0081, 27.1767],
+        [75.8573, 30.901],
+        [72.7875, 33.7458]
+      ],
+      "era": "c. 5th-3rd Century BCE",
+      "commodities": ["Silver karshapanas", "Horses", "Lapis lazuli", "Fine textiles"],
+      "description": "Northern grand trunk corridor linking Pataliputra and Kashi across the Indo-Gangetic divide to Taxila."
+    },
+    {
+      "id": "route-son-ganga-iron",
+      "name": "Singhbhum-Pataliputra River & Ore Artery",
+      "kind": "riverine",
+      "coordinates": [
+        [85.8, 22.58],
+        [85.42, 25.028],
+        [85.1589, 25.6127],
+        [88.0, 24.85]
+      ],
+      "era": "c. 6th-3rd Century BCE",
+      "commodities": ["Iron blooms", "Timber", "Paddy rice", "Elephants"],
+      "description": "Resource spine moving iron ore and timber from Chota Nagpur foothills to Ganga river barges."
+    }
+  ]
+}

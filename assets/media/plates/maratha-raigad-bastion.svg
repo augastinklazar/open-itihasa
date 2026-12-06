@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" role="img" aria-labelledby="title-8 desc-8">
+  <title id="title-8">Raigad Sahyadri Hill Fort Bastion &amp; Ashta Pradhan Rajamudra</title>
+  <desc id="desc-8">Archival plate of Raigad Fort atop a steep Deccan basalt escarpment showing the Maha Darwaza twin bastions and the octagonal Sanskrit Rajamudra seal emblem.</desc>
+  <rect width="800" height="560" fill="#FBF7EE"/>
+  <rect x="18" y="18" width="764" height="524" fill="none" stroke="#9E7B2F" stroke-width="2"/>
+  <rect x="24" y="24" width="752" height="512" fill="none" stroke="#1B365D" stroke-width="1"/>
+
+  <text x="44" y="54" font-family="Georgia, serif" font-size="11" letter-spacing="2.4" fill="#9E7B2F" font-weight="bold">PLATE VIII · MARATHA SWARAJYA FORTIFICATIONS · 1674 CE</text>
+  <text x="44" y="82" font-family="Georgia, serif" font-size="22" fill="#1B365D" font-weight="bold">Raigad Sahyadri Bastion &amp; Ashta Pradhan Seal Emblem</text>
+  <line x1="44" y1="94" x2="756" y2="94" stroke="#9E7B2F" stroke-width="1.2"/>
+
+  <!-- Left: Sahyadri Basalt Escarpment & Maha Darwaza Elevation -->
+  <g transform="translate(46, 114)">
+    <rect x="0" y="0" width="450" height="346" rx="4" fill="#EFE6D3" stroke="#9E7B2F" stroke-width="1.4"/>
+    <text x="225" y="24" text-anchor="middle" font-family="Georgia, serif" font-size="12" fill="#1B365D" font-weight="bold">RAIGAD MAHA DARWAZA &amp; CLIFF PROFILE (820 m)</text>
+
+    <!-- Basalt Cliff Escarpment -->
+    <path d="M 18 320 L 68 232 L 106 144 L 352 144 L 388 228 L 432 320 Z" fill="#8C7E6A" stroke="#4D4233" stroke-width="2"/>
+    <path d="M 88 182 L 154 188 M 280 176 L 368 186 M 56 264 L 190 258 M 240 268 L 404 256" stroke="#5A4E3E" stroke-width="1.4"/>
+
+    <!-- Maha Darwaza Twin Curved Bastions -->
+    <g transform="translate(132, 62)" stroke="#2B2114" stroke-width="1.8">
+      <!-- Left Cylindrical Bastion -->
+      <rect x="14" y="16" width="52" height="78" fill="#B5A48B"/>
+      <path d="M 14 16 L 24 8 L 32 8 L 32 16 L 44 16 L 44 8 L 54 8 L 54 16 L 66 16" fill="#9E8C72"/>
+      <!-- Right Cylindrical Bastion -->
+      <rect x="116" y="16" width="52" height="78" fill="#B5A48B"/>
+      <path d="M 116 16 L 126 8 L 134 8 L 134 16 L 146 16 L 146 8 L 156 8 L 156 16 L 168 16" fill="#9E8C72"/>
+      <!-- Central Gateway Arch & Saffron Pennant -->
+      <rect x="66" y="34" width="50" height="60" fill="#A08E74"/>
+      <path d="M 78 94 L 78 60 Q 91 46 104 60 L 104 94 Z" fill="#2E251A"/>
+      <line x1="91" y1="-16" x2="91" y2="34" stroke="#4D391F" stroke-width="2.2"/>
+      <path d="M 91 -16 L 126 -4 L 91 8 Z" fill="#B84A27"/>
+    </g>
+
+    <!-- Takmak Tok & Balekilla Ridge -->
+    <rect x="30" y="128" width="68" height="18" fill="#A08E74" stroke="#2B2114"/>
+    <text x="64" y="120" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#1B365D" font-weight="bold">Takmak Tok</text>
+    <rect x="310" y="114" width="54" height="30" fill="#B5A48B" stroke="#2B2114"/>
+    <text x="337" y="106" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#1B365D" font-weight="bold">Balekilla</text>
+
+    <!-- Contour Line & Elevation Legend -->
+    <line x1="22" y1="320" x2="428" y2="320" stroke="#1B365D" stroke-width="1.5"/>
+    <text x="225" y="336" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#3D3122">Steep Deccan trap scarp (2,700 ft) — concealed flank approach prevents siege battery</text>
+  </g>
+
+  <!-- Right: Octagonal Rajamudra Seal & Ashta Pradhan Council -->
+  <g transform="translate(514, 114)">
+    <rect x="0" y="0" width="240" height="346" rx="4" fill="#F4EDE0" stroke="#9E7B2F" stroke-width="1.4"/>
+    <text x="120" y="24" text-anchor="middle" font-family="Georgia, serif" font-size="12" fill="#1B365D" font-weight="bold">RAJAMUDRA SEAL &amp; COUNCIL</text>
+    <line x1="16" y1="34" x2="224" y2="34" stroke="#D1C2A5"/>
+
+    <!-- Octagonal Copper/Brass Seal Ring -->
+    <g transform="translate(120, 116)">
+      <polygon points="-32,-70 32,-70 70,-32 70,32 32,70 -32,70 -70,32 -70,-32" fill="#9E7B2F" stroke="#4D391F" stroke-width="2.5"/>
+      <polygon points="-27,-60 27,-60 60,-27 60,27 27,60 -27,60 -60,27 -60,-27" fill="#FBF7EE" stroke="#4D391F" stroke-width="1.2"/>
+      <circle cx="0" cy="0" r="46" fill="none" stroke="#B84A27" stroke-width="1.5" stroke-dasharray="3 2"/>
+      <text x="0" y="-14" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" fill="#1B365D" font-weight="bold">PRATIPATCHANDRA</text>
+      <text x="0" y="0" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" fill="#1B365D" font-weight="bold">LEKHEVA</text>
+      <text x="0" y="14" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" fill="#B84A27" font-weight="bold">SHIVAJI RAJAMUDRA</text>
+      <text x="0" y="28" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#5A4A35">“Crescent Moon Welfare”</text>
+    </g>
+
+    <text x="16" y="216" font-family="sans-serif" font-size="10.5" fill="#1B365D" font-weight="bold">Ashta Pradhan (8 Ministers):</text>
+    <text x="16" y="234" font-family="sans-serif" font-size="9.5" fill="#3D3122">• Peshwa (Prime) &amp; Amatya (Finance)</text>
+    <text x="16" y="250" font-family="sans-serif" font-size="9.5" fill="#3D3122">• Sachiv (Letters) &amp; Mantri (Records)</text>
+    <text x="16" y="266" font-family="sans-serif" font-size="9.5" fill="#3D3122">• Senapati (Army) &amp; Sumant (Foreign)</text>
+    <text x="16" y="282" font-family="sans-serif" font-size="9.5" fill="#3D3122">• Nyayadhish (Justice) &amp; Panditrao</text>
+    <text x="16" y="306" font-family="sans-serif" font-size="9.5" fill="#B84A27" font-weight="bold">Gad-Killa Network:</text>
+    <text x="16" y="322" font-family="sans-serif" font-size="9.5" fill="#3D3122">300+ hill, land &amp; sea forts (Sindhudurg)</text>
+  </g>
+
+  <line x1="44" y1="478" x2="756" y2="478" stroke="#D1C2A5"/>
+  <text x="44" y="502" font-family="monospace" font-size="10.5" fill="#5A4A35">ACCESSION: OI-ARCH-008 | SITE: RAIGAD, MAHARASHTRA (18.23°N, 73.44°E) | LICENSE: CC0-1.0</text>
+  <text x="44" y="520" font-family="sans-serif" font-size="10" fill="#7A6542">Open Itihasa Clean-Room Archival Reconstruction · NCERT Class 8 Rise of the Marathas</text>
+</svg>

@@ -1,0 +1,92 @@
+{
+  "chapterId": "c6-ch06-beginnings-civilisation",
+  "cards": [
+    {
+      "id": "rc-c6-01",
+      "prompt": "What consistent thickness : width : length proportion characterized fired bricks across Mature Harappan cities?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": ["1 : 2 : 4", "1 : 3 : 5", "2 : 2 : 3", "1 : 1 : 2"],
+      "answer": "1 : 2 : 4",
+      "explanation": "The 1:2:4 ratio allowed alternating header-and-stretcher bonding courses that strengthened walls and drains across all major Harappan sites.",
+      "bigSix": "evidence",
+      "competencyCode": "NCF-C1.3",
+      "examTags": ["NCF-Class-6"]
+    },
+    {
+      "id": "rc-c6-02",
+      "prompt": "Why is 'Harappan Civilisation' preferred by historians alongside 'Indus-Sarasvati Civilisation'?",
+      "questionType": "source_inference",
+      "difficulty": "standard",
+      "options": [
+        "Harappa was the first site excavated (1921), and hundreds of settlements also lay along the Ghaggar-Hakra (Sarasvati) basin and Gujarat.",
+        "Harappa was the only city that possessed written books.",
+        "Indus cities had no rivers near them.",
+        "Harappa was built after the Mauryan Empire."
+      ],
+      "answer": "Harappa was the first site excavated (1921), and hundreds of settlements also lay along the Ghaggar-Hakra (Sarasvati) basin and Gujarat.",
+      "explanation": "Archaeological naming follows the first excavated type-site (Harappa), while survey distribution spans both the Indus and Ghaggar-Hakra basins plus Gujarat.",
+      "bigSix": "significance",
+      "competencyCode": "NCF-C1.3",
+      "examTags": ["NCF-Class-6", "UPSC-Foundation"]
+    },
+    {
+      "id": "rc-c6-03",
+      "prompt": "Which Harappan site on Khadir Bet is uniquely organised into three fortified zones (Citadel, Middle Town, Lower Town) with stone reservoirs?",
+      "questionType": "map_identification",
+      "difficulty": "standard",
+      "options": ["Dholavira", "Lothal", "Kalibangan", "Chanhudaro"],
+      "answer": "Dholavira",
+      "explanation": "Unlike two-part cities (Citadel + Lower Town), Dholavira featured three main sectors and sixteen stone-lined water reservoirs.",
+      "bigSix": "evidence",
+      "competencyCode": "NCF-C1.3",
+      "examTags": ["NCF-Class-6", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c6-04",
+      "prompt": "Assertion (A): Harappan drainage systems required coordinated municipal maintenance.\nReason (R): Covered street drains included regular inspection manholes and silt traps beside private house outlets.",
+      "questionType": "assertion_reason",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "answer": "Both A and R are true, and R is the correct explanation of A.",
+      "explanation": "Removable brick slabs, soak-pits, and sump traps prevented solid waste from blocking street drains, requiring regular civic upkeep.",
+      "bigSix": "cause_consequence",
+      "competencyCode": "SEIXAS-CAUSE",
+      "examTags": ["UPSC-Foundation"]
+    },
+    {
+      "id": "rc-c6-05",
+      "prompt": "Arrange these phases of Harappan archaeology in correct chronological order (earliest to latest): 1. Late Harappan rural dispersal, 2. Mehrgarh early farming villages, 3. Mature Harappan urban standardisation.",
+      "questionType": "chronology",
+      "difficulty": "standard",
+      "options": ["2 → 3 → 1", "3 → 2 → 1", "1 → 2 → 3", "2 → 1 → 3"],
+      "answer": "2 → 3 → 1",
+      "explanation": "Early farming at Mehrgarh (c. 7000 BCE onward) preceded Mature Harappan cities (c. 2600–1900 BCE), followed by Late Harappan dispersal (c. 1900–1300 BCE).",
+      "bigSix": "continuity_change",
+      "competencyCode": "SEIXAS-CONTINUITY",
+      "examTags": ["NCF-Class-6"]
+    },
+    {
+      "id": "rc-c6-06",
+      "prompt": "What physical clue on burnt terracotta sealings from Lothal confirms seals secured traded packages rather than serving as coinage?",
+      "questionType": "source_inference",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Impressions of twisted cords, woven cloth, and reed matting preserved on the reverse side of the clay.",
+        "Silver purity stamps issued by kings.",
+        "Greek bilingual inscriptions.",
+        "Perforated square holes for stringing coins."
+      ],
+      "answer": "Impressions of twisted cords, woven cloth, and reed matting preserved on the reverse side of the clay.",
+      "explanation": "Wet clay was pressed over knotted rope securing sacks or jars, then stamped with a steatite seal so tampering would break the seal.",
+      "bigSix": "evidence",
+      "competencyCode": "SEIXAS-EVIDENCE",
+      "examTags": ["CUET-314", "UPSC-Prelims"]
+    }
+  ]
+}

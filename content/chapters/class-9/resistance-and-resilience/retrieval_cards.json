@@ -1,0 +1,124 @@
+{
+  "chapterId": "c9-p2-ch03-resistance-resilience",
+  "cards": [
+    {
+      "id": "rc-c9-01",
+      "prompt": "How did Kakatiya hydraulic engineering stabilize agriculture across semi-arid Telangana under rulers like Rani Rudrama Devi?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "By building interconnected cascading tanks (chain-tanks) where overflow from upper reservoirs fed lower village tanks",
+        "By diverting Himalayan glacial meltwater south of the Godavari",
+        "By replacing all rice farming with desert camel herding",
+        "By importing freshwater by ship from Nagapattinam"
+      ],
+      "answer": "By building interconnected cascading tanks (chain-tanks) where overflow from upper reservoirs fed lower village tanks",
+      "explanation": "Rolling granite terrain in Telangana could not rely on delta canals, so Kakatiya engineers chained seasonal monsoon tanks like Ramappa and Pakhal.",
+      "bigSix": "cause_consequence",
+      "competencyCode": "NCF-S1.3",
+      "examTags": ["NCF-SE-2026"]
+    },
+    {
+      "id": "rc-c9-02",
+      "prompt": "What was the primary role of the Ahom Paik system in Assam?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "A rotational labour-and-militia system where adult men served in khels on embankments, roads, and defence in exchange for rent-free rice land",
+        "A maritime guild of Tamil bronze sculptors",
+        "A silver coin mint inside Hampi's Lotus Mahal",
+        "An exclusive tax paid only by European ships"
+      ],
+      "answer": "A rotational labour-and-militia system where adult men served in khels on embankments, roads, and defence in exchange for rent-free rice land",
+      "explanation": "Paiks rotated in four-man gots so agricultural plots stayed tended while the state maintained Brahmaputra dykes and river fleets.",
+      "bigSix": "continuity_change",
+      "competencyCode": "NCF-S1.3",
+      "examTags": ["NCF-SE-2026", "UPSC-Foundation"]
+    },
+    {
+      "id": "rc-c9-03",
+      "prompt": "Arrange these milestones of regional polity and resilience in chronological order: (I) Victory at Saraighat under Lachit Borphukan, (II) Inauguration of the Khalsa at Anandpur Sahib, (III) Rani Rudrama Devi's reign at Warangal, (IV) Abdur Razzaq's visit to Hampi.",
+      "questionType": "chronology",
+      "difficulty": "standard",
+      "options": [
+        "III -> IV -> I -> II",
+        "IV -> III -> I -> II",
+        "III -> I -> IV -> II",
+        "I -> III -> IV -> II"
+      ],
+      "answer": "III -> IV -> I -> II",
+      "explanation": "Rani Rudrama Devi reigned c. 1262–1289 CE; Abdur Razzaq visited Vijayanagara in 1443 CE; Saraighat took place in 1671 CE; the Khalsa was founded in 1699 CE.",
+      "bigSix": "continuity_change",
+      "competencyCode": "NCF-S1.3",
+      "examTags": ["NCF-SE-2026"]
+    },
+    {
+      "id": "rc-c9-04",
+      "prompt": "Assertion (A): Vijayanagara's Lotus Mahal displays multi-foliated arches alongside stepped pyramidal temple roofs. Reason (R): Political rivalry between Vijayanagara and Deccan Sultanates prevented any artistic or technical exchange.",
+      "questionType": "assertion_reason",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "A is true, but R is false.",
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is false, but R is true."
+      ],
+      "answer": "A is true, but R is false.",
+      "explanation": "While A accurately describes Hampi's Indo-Islamic royal pavilion architecture, R is false because court workshops actively blended Deccan, Sultanate, and Dravida styles.",
+      "bigSix": "perspective",
+      "competencyCode": "SEIXAS-PERSPECTIVES",
+      "examTags": ["UPSC-Foundation"]
+    },
+    {
+      "id": "rc-c9-05",
+      "prompt": "Why did Abdur Razzaq note in 1443 CE that Hampi's outer fortification lines enclosed cultivated fields and gardens rather than only the palace?",
+      "questionType": "source_inference",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Enclosing canal-irrigated fields within outer stone rings gave the city food and water resilience during prolonged sieges.",
+        "Vijayanagara lacked enough stone masons to build walls around palaces.",
+        "Abdur Razzaq confused Hampi with a small coastal fishing village.",
+        "No markets or bazaars existed inside the city."
+      ],
+      "answer": "Enclosing canal-irrigated fields within outer stone rings gave the city food and water resilience during prolonged sieges.",
+      "explanation": "Pairing hydraulic canals (Hiriya Canal) with outer agricultural rings turned Hampi's perimeter into a self-sustaining defensive zone.",
+      "bigSix": "evidence",
+      "competencyCode": "SEIXAS-EVIDENCE",
+      "examTags": ["UPSC-Foundation", "NCF-SE-2026"]
+    },
+    {
+      "id": "rc-c9-06",
+      "prompt": "Identify the site on the Brahmaputra River where narrowing hills helped Ahom river forces defeat an advancing imperial fleet in 1671 CE:",
+      "questionType": "map_identification",
+      "difficulty": "standard",
+      "options": [
+        "Saraighat",
+        "Warangal",
+        "Chavand",
+        "Nagapattinam"
+      ],
+      "answer": "Saraighat",
+      "explanation": "Saraighat near Guwahati narrowed the Brahmaputra between rocky banks, neutralizing larger imperial boats against agile Ahom baachari craft.",
+      "bigSix": "cause_consequence",
+      "competencyCode": "NCF-S1.3",
+      "examTags": ["NCF-SE-2026"]
+    },
+    {
+      "id": "rc-c9-07",
+      "prompt": "What core social transformation did the 1699 Vaisakhi initiation of the Panj Pyare at Anandpur Sahib represent?",
+      "questionType": "source_inference",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Replacing birth-based caste distinctions with a voluntary ethical-martial brotherhood committed to justice, langar, and spiritual equality.",
+        "Establishing a hereditary guild restricted solely to silver smiths.",
+        "Closing all community kitchens across Punjab.",
+        "Subordinating Gurmukhi scripture to Persian royal chronicles."
+      ],
+      "answer": "Replacing birth-based caste distinctions with a voluntary ethical-martial brotherhood committed to justice, langar, and spiritual equality.",
+      "explanation": "Drawing the first five initiates from diverse regions and castes institutionalized egalitarian resilience.",
+      "bigSix": "ethical_dimension",
+      "competencyCode": "SEIXAS-CONTINUITY",
+      "examTags": ["UPSC-Foundation", "NCF-SE-2026"]
+    }
+  ]
+}

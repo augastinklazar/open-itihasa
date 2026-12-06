@@ -1,0 +1,131 @@
+{
+  "chapterId": "c10-ch02-nationalism-india",
+  "basemap": "india-soi-verified",
+  "center": [79.0, 22.5],
+  "scale": 1350,
+  "points": [
+    {
+      "id": "mp-c10-calcutta-1920",
+      "name": "Calcutta (September 1920)",
+      "lat": 22.5726,
+      "lon": 88.3639,
+      "category": "congress_session",
+      "era": "Non-Cooperation Debate",
+      "year": 1920,
+      "description": "Special Indian National Congress session (September 1920) where Gandhi persuaded leaders to launch Non-Cooperation in support of Khilafat and Swaraj.",
+      "isBoardMapPoint": true,
+      "boardPrompt": "Indian National Congress Session — September 1920",
+      "plateId": "print-vernacular-broadsheet",
+      "significance": "CBSE Mandatory Board Map Point 1 of 8."
+    },
+    {
+      "id": "mp-c10-nagpur-1920",
+      "name": "Nagpur (December 1920)",
+      "lat": 21.1458,
+      "lon": 79.0882,
+      "category": "congress_session",
+      "era": "Non-Cooperation Ratification",
+      "year": 1920,
+      "description": "Annual Indian National Congress session (December 1920) that formally ratified Non-Cooperation and reorganised provincial committees on linguistic lines.",
+      "isBoardMapPoint": true,
+      "boardPrompt": "Indian National Congress Session — December 1920",
+      "significance": "CBSE Mandatory Board Map Point 2 of 8."
+    },
+    {
+      "id": "mp-c10-madras-1927",
+      "name": "Madras (1927)",
+      "lat": 13.0827,
+      "lon": 80.2707,
+      "category": "congress_session",
+      "era": "Anti-Simon Boycott",
+      "year": 1927,
+      "description": "Indian National Congress session of December 1927 resolving to boycott the all-British Simon Commission at every stage.",
+      "isBoardMapPoint": true,
+      "boardPrompt": "Indian National Congress Session — 1927",
+      "significance": "CBSE Mandatory Board Map Point 3 of 8."
+    },
+    {
+      "id": "mp-c10-champaran",
+      "name": "Champaran (Bihar)",
+      "lat": 26.6470,
+      "lon": 84.9167,
+      "category": "satyagraha",
+      "era": "Early Satyagraha",
+      "year": 1917,
+      "description": "Indigo planters' struggle (1917) in northern Bihar against the oppressive tinkathia system forcing farmers to grow indigo on 3/20ths of their land.",
+      "isBoardMapPoint": true,
+      "boardPrompt": "Movement of Indigo Planters (1917)",
+      "significance": "CBSE Mandatory Board Map Point 4 of 8."
+    },
+    {
+      "id": "mp-c10-kheda",
+      "name": "Kheda (Gujarat)",
+      "lat": 22.7524,
+      "lon": 72.6853,
+      "category": "satyagraha",
+      "era": "Early Satyagraha",
+      "year": 1918,
+      "description": "Peasant Satyagraha (1918) in Kheda district demanding revenue remission after crop failure and plague epidemic.",
+      "isBoardMapPoint": true,
+      "boardPrompt": "Peasant Satyagraha (1918)",
+      "significance": "CBSE Mandatory Board Map Point 5 of 8."
+    },
+    {
+      "id": "mp-c10-ahmedabad",
+      "name": "Ahmedabad (Gujarat)",
+      "lat": 23.0225,
+      "lon": 72.5714,
+      "category": "satyagraha",
+      "era": "Early Satyagraha",
+      "year": 1918,
+      "description": "Cotton Mill Workers Satyagraha (1918) on the Sabarmati where arbitration secured a 35% wage hike after Gandhi's fast.",
+      "isBoardMapPoint": true,
+      "boardPrompt": "Cotton Mill Workers Satyagraha (1918)",
+      "significance": "CBSE Mandatory Board Map Point 6 of 8."
+    },
+    {
+      "id": "mp-c10-amritsar-jallianwala",
+      "name": "Amritsar — Jallianwala Bagh (Punjab)",
+      "lat": 31.6200,
+      "lon": 74.8765,
+      "category": "monument",
+      "era": "Rowlatt Satyagraha & 1919",
+      "year": 1919,
+      "description": "Site of the 13 April 1919 Jallianwala Bagh tragedy during Baisakhi protests against the Rowlatt Act and arrests of Saifuddin Kitchlew and Satyapal.",
+      "isBoardMapPoint": true,
+      "boardPrompt": "Jallianwala Bagh Incident (1919)",
+      "significance": "CBSE Mandatory Board Map Point 7 of 8."
+    },
+    {
+      "id": "mp-c10-dandi",
+      "name": "Dandi (Gujarat)",
+      "lat": 20.8856,
+      "lon": 72.7967,
+      "category": "satyagraha",
+      "era": "Civil Disobedience Movement",
+      "year": 1930,
+      "description": "Coastal village in Navsari where Mahatma Gandhi broke the colonial Salt Law on 6 April 1930 after a 240-mile march from Sabarmati.",
+      "isBoardMapPoint": true,
+      "boardPrompt": "Calling off / Launching Civil Disobedience — Salt March Endpoint (1930)",
+      "plateId": "dandi-salt-march-1930",
+      "significance": "CBSE Mandatory Board Map Point 8 of 8."
+    }
+  ],
+  "routes": [
+    {
+      "id": "rt-c10-dandi-march",
+      "name": "Sabarmati to Dandi Salt March (12 Mar – 6 Apr 1930)",
+      "kind": "overland",
+      "coordinates": [
+        [72.5810, 23.0600],
+        [72.6853, 22.7524],
+        [72.9900, 21.7050],
+        [72.8311, 21.1702],
+        [72.7967, 20.8856]
+      ],
+      "era": "1930 CE",
+      "commodities": ["Natural Sea Salt", "Civic Pamphlets"],
+      "description": "240-mile 24-day route through Kheda, Bharuch, and Surat districts uniting coastal and agrarian Gujarat."
+    }
+  ]
+}

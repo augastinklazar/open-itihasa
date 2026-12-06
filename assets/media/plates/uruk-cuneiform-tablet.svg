@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" role="img" aria-labelledby="title-11 desc-11">
+  <title id="title-11">Mesopotamian Cuneiform Accounting Tablet &amp; Uruk Ziggurat Plan</title>
+  <desc id="desc-11">Archival plate showing a cushioned Sumerian clay administrative tablet inscribed with wedge-shaped cuneiform barley ration tallies alongside a stepped Anu Ziggurat brick plan.</desc>
+  <defs>
+    <linearGradient id="clay" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D9BC8C"/>
+      <stop offset="55%" stop-color="#C29D65"/>
+      <stop offset="100%" stop-color="#9A7542"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="560" fill="#FBF7EE"/>
+  <rect x="18" y="18" width="764" height="524" fill="none" stroke="#9E7B2F" stroke-width="2"/>
+  <rect x="24" y="24" width="752" height="512" fill="none" stroke="#1B365D" stroke-width="1"/>
+
+  <text x="44" y="54" font-family="Georgia, serif" font-size="11" letter-spacing="2.4" fill="#9E7B2F" font-weight="bold">PLATE XI · BRONZE AGE MESOPOTAMIA · c. 3200–2400 BCE</text>
+  <text x="44" y="82" font-family="Georgia, serif" font-size="22" fill="#1B365D" font-weight="bold">Uruk Cuneiform Accounting Tablet &amp; Ziggurat Plan</text>
+  <line x1="44" y1="94" x2="756" y2="94" stroke="#9E7B2F" stroke-width="1.2"/>
+
+  <!-- Left: Cushioned Clay Administrative Tablet -->
+  <g transform="translate(64, 120)">
+    <rect x="10" y="10" width="290" height="320" rx="34" fill="#6B5028" opacity="0.22"/>
+    <rect x="0" y="0" width="290" height="320" rx="34" fill="url(#clay)" stroke="#5E4320" stroke-width="2.5"/>
+
+    <!-- Stylus-Ruled Administrative Grid Registers -->
+    <g stroke="#4A3418" stroke-width="1.8" fill="none">
+      <rect x="24" y="26" width="242" height="268" rx="12"/>
+      <line x1="24" y1="92" x2="266" y2="92"/>
+      <line x1="24" y1="158" x2="266" y2="158"/>
+      <line x1="24" y1="224" x2="266" y2="224"/>
+      <line x1="145" y1="26" x2="145" y2="224"/>
+    </g>
+
+    <!-- Reed-Stylus Wedge Impressions (Cuneiform & Sexagesimal Numerals) -->
+    <g fill="#2E1E0B">
+      <!-- Register 1 Left: 3 circular/crescent tens + vertical wedges (Barley measures) -->
+      <circle cx="48" cy="50" r="6"/><circle cx="68" cy="50" r="6"/><circle cx="88" cy="50" r="6"/>
+      <polygon points="108,42 118,42 113,70"/><polygon points="124,42 134,42 129,70"/>
+      <!-- Register 1 Right: Barley ear / Sheaf sign -->
+      <path d="M 176 76 L 176 42 M 164 52 L 176 44 M 188 52 L 176 44 M 164 64 L 176 56 M 188 64 L 176 56" stroke="#2E1E0B" stroke-width="2.8" fill="none"/>
+      <polygon points="212,48 242,42 242,54"/><polygon points="212,68 242,62 242,74"/>
+
+      <!-- Register 2 Left: Vessel / Ration bowl (Bevelled-rim bowl) -->
+      <path d="M 46 112 L 82 112 L 74 138 L 54 138 Z" fill="none" stroke="#2E1E0B" stroke-width="2.8"/>
+      <polygon points="98,112 108,112 103,140"/><polygon points="116,112 126,112 121,140"/>
+      <!-- Register 2 Right: Head/Worker sign -->
+      <polygon points="168,116 196,108 196,124"/><polygon points="172,134 204,134 188,144"/>
+      <circle cx="230" cy="126" r="7"/>
+
+      <!-- Register 3: Wedge Clusters -->
+      <polygon points="44,174 54,174 49,204"/><polygon points="62,174 72,174 67,204"/>
+      <polygon points="84,186 118,178 118,194"/>
+      <polygon points="168,176 198,170 198,182"/><polygon points="168,198 198,192 198,204"/>
+      <polygon points="218,174 228,174 223,204"/><polygon points="236,174 246,174 241,204"/>
+
+      <!-- Register 4: Total Summary & Cylinder Seal Band -->
+      <text x="145" y="254" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#2E1E0B" font-weight="bold">TOTAL: 30 + 6 GUR BARLEY · KUSHIM</text>
+      <path d="M 44 274 Q 70 264 96 274 T 148 274 T 200 274 T 246 274" fill="none" stroke="#5E4320" stroke-width="2"/>
+    </g>
+  </g>
+
+  <!-- Right: Stepped Ziggurat Plan & Reed Stylus Diagram -->
+  <g transform="translate(390, 114)">
+    <rect x="0" y="0" width="364" height="346" rx="4" fill="#F4EDE0" stroke="#9E7B2F" stroke-width="1.4"/>
+    <text x="182" y="24" text-anchor="middle" font-family="Georgia, serif" font-size="12" fill="#1B365D" font-weight="bold">URUK ANU ZIGGURAT &amp; TEMPLE PLAN</text>
+    <line x1="16" y1="34" x2="348" y2="34" stroke="#D1C2A5"/>
+
+    <!-- Isometric/Top Plan of Stepped Ziggurat -->
+    <g transform="translate(62, 54)" stroke="#4D391F" stroke-width="1.6">
+      <rect x="0" y="0" width="240" height="154" fill="#D5B98C"/>
+      <rect x="22" y="16" width="196" height="122" fill="#C9A875"/>
+      <rect x="44" y="32" width="152" height="90" fill="#B59247"/>
+      <!-- White Temple Summit -->
+      <rect x="74" y="48" width="92" height="58" fill="#FBF7EE" stroke="#1B365D" stroke-width="1.8"/>
+      <text x="120" y="81" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#1B365D" font-weight="bold">WHITE TEMPLE</text>
+      <!-- Monumental Approach Staircase -->
+      <rect x="108" y="106" width="24" height="48" fill="#EFE6D3"/>
+      <path d="M 108 114 L 132 114 M 108 122 L 132 122 M 108 130 L 132 130 M 108 138 L 132 138 M 108 146 L 132 146" stroke="#4D391F" stroke-width="1.2"/>
+    </g>
+
+    <!-- Reed Stylus & Urban Spec -->
+    <g transform="translate(20, 226)">
+      <text x="0" y="0" font-family="sans-serif" font-size="10.5" fill="#1B365D" font-weight="bold">Wedge-Tip Reed Stylus (Euphrates):</text>
+      <path d="M 0 18 L 150 18 L 166 24 L 150 30 L 0 30 Z" fill="#C9A860" stroke="#5E4320" stroke-width="1.4"/>
+      <text x="176" y="28" font-family="sans-serif" font-size="9.5" fill="#3D3122">Triangular cut tip</text>
+
+      <text x="0" y="56" font-family="sans-serif" font-size="9.5" fill="#3D3122">• Euphrates &amp; Tigris canal irrigation surplus</text>
+      <text x="0" y="72" font-family="sans-serif" font-size="9.5" fill="#3D3122">• Sexagesimal (base-60) accounting system</text>
+      <text x="0" y="88" font-family="sans-serif" font-size="9.5" fill="#3D3122">• Long-distance imports: lapis, copper &amp; Meluhha beads</text>
+    </g>
+  </g>
+
+  <line x1="44" y1="478" x2="756" y2="478" stroke="#D1C2A5"/>
+  <text x="44" y="502" font-family="monospace" font-size="10.5" fill="#5A4A35">ACCESSION: OI-ARCH-011 | SITE: URUK, SOUTHERN MESOPOTAMIA (31.32°N, 45.64°E) | LICENSE: CC0-1.0</text>
+  <text x="44" y="520" font-family="sans-serif" font-size="10" fill="#7A6542">Open Itihasa Clean-Room Archival Reconstruction · NCERT Class 11 Writing and City Life</text>
+</svg>

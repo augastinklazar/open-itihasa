@@ -1,0 +1,117 @@
+{
+  "chapterId": "c7-p1-ch05-rise-of-empires",
+  "events": [
+    {
+      "id": "ev-rajagriha-consolidation",
+      "year": -544,
+      "yearLabel": "c. 544-492 BCE",
+      "title": "Haryanka Consolidation around Rajagriha",
+      "summary": "Bimbisara strengthens Magadha through diplomatic marriages, annexation of Anga (port of Champa), and hill fortification around Rajagriha.",
+      "region": "Southern Bihar",
+      "bigSix": ["cause_consequence"],
+      "plateId": "magadha-iron-ganga",
+      "causes": ["Control of Champa river port", "Access to nearby iron ores"],
+      "consequences": ["Direct river outlet toward eastern Ganga delta"]
+    },
+    {
+      "id": "ev-pataliputra-shift",
+      "year": -450,
+      "yearLabel": "c. 450 BCE",
+      "title": "Capital Shifted to Pataliputra",
+      "summary": "Udayin establishes Pataliputra at the Son-Ganga confluence, transforming a fortified river camp (Pataligrama) into an imperial logistics hub.",
+      "region": "Middle Ganga Plain",
+      "bigSix": ["cause_consequence", "significance"],
+      "plateId": "magadha-iron-ganga",
+      "causes": ["Need to command multi-river shipping routes", "Expanding northern plain territories"],
+      "consequences": ["Seamless customs taxation and rapid troop movement by boat"]
+    },
+    {
+      "id": "ev-nanda-fiscal-state",
+      "year": -345,
+      "yearLabel": "c. 345-322 BCE",
+      "title": "Nanda Fiscal Centralisation",
+      "summary": "Mahapadma Nanda centralizes tax collection, canal irrigation in Kalinga, standardized weights, and an immense elephant-backed army.",
+      "region": "Magadha & Eastern India",
+      "bigSix": ["continuity_change", "evidence"],
+      "causes": ["Silver currency circulation", "Expansion of state-managed irrigation and forests"],
+      "consequences": ["First large-scale non-Kshatriya northern empire before Mauryan takeover"]
+    },
+    {
+      "id": "ev-mauryan-foundation",
+      "year": -321,
+      "yearLabel": "c. 321 BCE",
+      "title": "Chandragupta Maurya Founds the Mauryan Empire",
+      "summary": "Overthrowing Nanda rule, Chandragupta Maurya integrates the Indus frontier after Alexander's withdrawal and builds a four-province administration.",
+      "region": "Pan-North & Deccan",
+      "bigSix": ["significance", "cause_consequence"],
+      "causes": ["Unrest against Nanda taxation", "Power vacuum in northwestern satrapies"],
+      "consequences": ["Subcontinental empire linking Taxila, Pataliputra, Ujjayini, and Suvarnagiri"]
+    },
+    {
+      "id": "ev-kalinga-edicts",
+      "year": -261,
+      "yearLabel": "c. 261-256 BCE",
+      "title": "Kalinga War & Ashoka's Dhamma Edicts",
+      "summary": "Shocked by mass casualties in Kalinga, Emperor Ashoka renounces aggressive conquest and inscribes Prakrit Dhamma edicts on rocks and sandstone pillars.",
+      "region": "Subcontinent-wide",
+      "bigSix": ["ethical_dimension", "evidence"],
+      "plateId": "ashoka-rock-edict",
+      "causes": ["Human devastation during Kalinga annexation"],
+      "consequences": ["Appointment of Dhammamahamatras, public hospitals, and cross-regional epigraphy"]
+    },
+    {
+      "id": "ev-sanchi-mauryan-legacy",
+      "year": -240,
+      "yearLabel": "c. 240-185 BCE",
+      "title": "Monuments Along Trunk Corridors",
+      "summary": "Brick stupas at Sanchi and polished Chunar sandstone pillars mark imperial roads even as post-Ashokan regions fragment into successor states.",
+      "region": "Malwa & Ganga Basin",
+      "bigSix": ["continuity_change"],
+      "plateId": "sanchi-torana",
+      "causes": ["State patronage of trade-route sanctuaries"],
+      "consequences": ["Guild-financed stone gateways endure beyond the Mauryan dynasty"]
+    }
+  ],
+  "motifMatches": [
+    {
+      "id": "motif-karshapana-trade",
+      "prompt": "Match this material symbol to its primary imperial function in Magadha.",
+      "leftItem": "Five-punch silver karshapana coin",
+      "rightItem": "Uniform taxation & inter-city river commerce",
+      "eraLabel": "c. 5th-3rd Century BCE",
+      "explanation": "Standardized 32-ratti silver coins eliminated constant bullion weighing along the Ganga-Uttarapatha network.",
+      "plateId": "magadha-iron-ganga"
+    },
+    {
+      "id": "motif-dhamma-pillar",
+      "prompt": "Match this monument feature to the administrative shift it represents.",
+      "leftItem": "Polished Chunar pillar with Prakrit Brahmi edict",
+      "rightItem": "Direct moral communication from ruler to diverse subjects",
+      "eraLabel": "c. 256 BCE (Mauryan)",
+      "explanation": "Instead of carving in inaccessible Sanskrit, Ashoka addressed townsfolk and merchants along public highways in local Prakrit.",
+      "plateId": "ashoka-rock-edict"
+    }
+  ],
+  "continuityCards": [
+    {
+      "id": "cc-pataliputra-hub",
+      "theme": "Capital Geography & Riverine Logistics",
+      "statement": "Pataliputra remained the premier political and commercial pivot across Haryanka, Nanda, and Mauryan dynasties.",
+      "classification": "continuity",
+      "periodStart": "c. 450 BCE",
+      "periodEnd": "c. 185 BCE",
+      "evidence": "Successive rulers expanded its timber palisades and customs wharves at the Son-Ganga junction.",
+      "bigSix": "continuity_change"
+    },
+    {
+      "id": "cc-conquest-to-dhamma",
+      "theme": "Legitimacy of Imperial Rule",
+      "statement": "Following the Kalinga War, Mauryan state messaging shifted from celebrating military victories to broadcasting Dhamma welfare and restraint.",
+      "classification": "change",
+      "periodStart": "c. 321 BCE",
+      "periodEnd": "c. 250 BCE",
+      "evidence": "Major Rock Edict XIII contrasts violent conquest with non-violent moral persuasion and public medical care.",
+      "bigSix": "ethical_dimension"
+    }
+  ]
+}

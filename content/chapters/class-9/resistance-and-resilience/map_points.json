@@ -1,0 +1,116 @@
+{
+  "chapterId": "c9-p2-ch03-resistance-resilience",
+  "basemap": "india-soi-verified",
+  "center": [81.0, 21.0],
+  "scale": 1150,
+  "points": [
+    {
+      "id": "pt-thanjavur",
+      "name": "Thanjavur & Kaveri Delta",
+      "lat": 10.7828,
+      "lon": 79.1318,
+      "category": "capital",
+      "era": "Imperial Chola Period",
+      "year": 1010,
+      "description": "Chola heartland of stone temples, panchaloha bronze workshops, and elected village sabha irrigation committees.",
+      "isBoardMapPoint": true,
+      "boardPrompt": "Locate the Kaveri delta heartland of Chola temple administration and bronze art.",
+      "plateId": "chola-nataraja-bronze",
+      "significance": "Anchored agricultural productivity and Bay of Bengal maritime commerce."
+    },
+    {
+      "id": "pt-warangal",
+      "name": "Warangal (Orugallu)",
+      "lat": 17.9569,
+      "lon": 79.6152,
+      "category": "capital",
+      "era": "Kakatiya Dynasty",
+      "year": 1262,
+      "description": "Concentric mud-and-stone capital of Rani Rudrama Devi surrounded by cascading Telangana irrigation tanks.",
+      "isBoardMapPoint": false,
+      "significance": "Transformed semi-arid granite uplands into productive wet-rice belts via chain-tanks."
+    },
+    {
+      "id": "pt-hampi",
+      "name": "Hampi (Vijayanagara)",
+      "lat": 15.335,
+      "lon": 76.46,
+      "category": "capital",
+      "era": "Vijayanagara Empire",
+      "year": 1515,
+      "description": "Seven-ring fortified metropolis on the Tungabhadra River combining the Hiriya Canal, Lotus Mahal, and stone bazaars.",
+      "isBoardMapPoint": true,
+      "boardPrompt": "Locate the Tungabhadra capital of the Vijayanagara Empire.",
+      "plateId": "vijayanagara-lotus-mahal",
+      "significance": "Masterwork of peninsular urban hydraulic planning and cultural synthesis."
+    },
+    {
+      "id": "pt-saraighat",
+      "name": "Saraighat (Guwahati)",
+      "lat": 26.178,
+      "lon": 91.686,
+      "category": "battle",
+      "era": "Ahom Kingdom",
+      "year": 1671,
+      "description": "Narrow rocky Brahmaputra bottleneck where Ahom commander Lachit Borphukan defeated the Mughal river fleet in 1671.",
+      "isBoardMapPoint": true,
+      "boardPrompt": "Locate the 1671 Brahmaputra river battleground led by Lachit Borphukan.",
+      "significance": "Preserved Ahom independence through Paik mobilisation and riverine war-boat tactics."
+    },
+    {
+      "id": "pt-chavand-haldighati",
+      "name": "Haldighati & Chavand (Mewar)",
+      "lat": 24.892,
+      "lon": 73.702,
+      "category": "battle",
+      "era": "Mewar Resistance",
+      "year": 1576,
+      "description": "Aravalli mountain pass and later hill capital where Maharana Pratap and Bhil allies sustained Mewar's sovereignty.",
+      "isBoardMapPoint": false,
+      "significance": "Demonstrated highland guerrilla resilience and cross-community Bhil-Rajput partnership."
+    },
+    {
+      "id": "pt-anandpur-sahib",
+      "name": "Anandpur Sahib",
+      "lat": 31.2353,
+      "lon": 76.4989,
+      "category": "monument",
+      "era": "Sikh Khalsa Foundation",
+      "year": 1699,
+      "description": "Shivalik foothill town where Guru Gobind Singh inaugurated the Khalsa Panth on Vaisakhi 1699.",
+      "isBoardMapPoint": true,
+      "boardPrompt": "Locate the Shivalik town where Guru Gobind Singh founded the Khalsa in 1699.",
+      "significance": "Forged an egalitarian ethical-martial community dedicated to justice and conscience."
+    }
+  ],
+  "routes": [
+    {
+      "id": "route-chola-bay-bengal",
+      "name": "Nagapattinam–Bay of Bengal Maritime Network",
+      "kind": "maritime",
+      "coordinates": [
+        [79.8437, 10.7672],
+        [80.27, 13.08],
+        [83.3, 17.7],
+        [93.9, 11.6]
+      ],
+      "era": "c. 1000–1070 CE",
+      "commodities": ["Textiles", "Camphor", "Spices", "Copper"],
+      "description": "Coromandel maritime corridor connecting Chola ports with eastern Indian and Southeast Asian guilds."
+    },
+    {
+      "id": "route-brahmaputra-ahom",
+      "name": "Brahmaputra Valley Ahom Spine",
+      "kind": "riverine",
+      "coordinates": [
+        [94.63, 26.98],
+        [93.93, 26.75],
+        [91.686, 26.178],
+        [90.62, 26.18]
+      ],
+      "era": "16th–17th Century CE",
+      "commodities": ["Rice", "Muga silk", "War-boats", "Ironware"],
+      "description": "River highway linking Garhgaon/Sibsagar Ahom centres downstream to the Saraighat defensive narrows."
+    }
+  ]
+}

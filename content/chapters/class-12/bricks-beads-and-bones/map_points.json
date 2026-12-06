@@ -1,0 +1,119 @@
+{
+  "chapterId": "c12-t01-bricks-beads-bones",
+  "basemap": "world-trade-routes",
+  "center": [63.0, 26.5],
+  "scale": 820,
+  "points": [
+    {
+      "id": "mp-c12-mohenjodaro",
+      "name": "Mohenjo-daro",
+      "lat": 27.3242,
+      "lon": 68.1389,
+      "category": "settlement",
+      "era": "Mature Harappan",
+      "year": -2450,
+      "description": "Type urban centre showing Citadel (Great Bath, Warehouse) and Lower Town grid; site of Marshall's 1920s and Wheeler's 1940s excavations.",
+      "plateId": "harappan-unicorn-seal",
+      "significance": "Benchmark for Harappan urban stratification and social differentiation."
+    },
+    {
+      "id": "mp-c12-chanhudaro",
+      "name": "Chanhudaro",
+      "lat": 26.1833,
+      "lon": 68.3167,
+      "category": "settlement",
+      "era": "Mature Harappan",
+      "year": -2350,
+      "description": "Tiny (<7 ha) specialised craft settlement devoted to carnelian bead-drilling, shell-working, metal-craft, and seal manufacture.",
+      "significance": "Key site for studying archaeological craft-production waste (debitage)."
+    },
+    {
+      "id": "mp-c12-shortughai",
+      "name": "Shortughai",
+      "lat": 37.3300,
+      "lon": 69.5100,
+      "category": "trade_hub",
+      "era": "Mature Harappan",
+      "year": -2300,
+      "description": "Harappan outpost in northern Afghanistan situated near Badakhshan lapis lazuli mines along the Oxus (Amu Darya) basin.",
+      "significance": "Proves deliberate long-distance Harappan procurement colonies."
+    },
+    {
+      "id": "mp-c12-nageshwar",
+      "name": "Nageshwar",
+      "lat": 22.3333,
+      "lon": 69.0500,
+      "category": "port",
+      "era": "Mature Harappan",
+      "year": -2350,
+      "description": "Coastal settlement on the Gulf of Kachchh tip specialising in cutting shell bangles, ladles, and inlay pieces for inland cities.",
+      "significance": "Coastal procurement hub for marine shell raw material."
+    },
+    {
+      "id": "mp-c12-lothal",
+      "name": "Lothal",
+      "lat": 22.5214,
+      "lon": 72.2494,
+      "category": "port",
+      "era": "Mature Harappan",
+      "year": -2200,
+      "description": "Gujarat port linking Ratanpur carnelian deposits and baked-brick dockyard shipping to Persian Gulf trade.",
+      "plateId": "lothal-dockyard-plan",
+      "significance": "Maritime gateway of Meluhha."
+    },
+    {
+      "id": "mp-c12-magan-oman",
+      "name": "Magan (Oman Peninsula)",
+      "lat": 23.6100,
+      "lon": 58.5400,
+      "category": "trade_hub",
+      "era": "Bronze Age",
+      "year": -2300,
+      "description": "Copper-rich peninsula sharing nickel trace signatures with Harappan bronzes and yielding Harappan black-slipped storage jars.",
+      "significance": "Corroborates Akkadian cuneiform trade records."
+    },
+    {
+      "id": "mp-c12-ur-mesopotamia",
+      "name": "Ur (Southern Mesopotamia)",
+      "lat": 30.9628,
+      "lon": 46.1031,
+      "category": "trade_hub",
+      "era": "Akkadian / Ur III",
+      "year": -2250,
+      "description": "Mesopotamian port city yielding Harappan-style seals, etched carnelian beads, and cuneiform tablets naming Meluhha.",
+      "plateId": "uruk-cuneiform-tablet",
+      "significance": "Cross-dates Mature Harappan urbanism via Mesopotamian stratigraphy."
+    }
+  ],
+  "routes": [
+    {
+      "id": "rt-c12-meluhha-gulf",
+      "name": "Meluhha – Magan – Dilmun – Ur Maritime Corridor",
+      "kind": "maritime",
+      "coordinates": [
+        [72.2494, 22.5214],
+        [69.0500, 22.3333],
+        [58.5400, 23.6100],
+        [50.5577, 26.2285],
+        [46.1031, 30.9628]
+      ],
+      "era": "c. 2500–1900 BCE",
+      "commodities": ["Carnelian", "Lapis Lazuli", "Omani Copper", "Ivory", "Timber"],
+      "description": "Bronze Age Gulf maritime network documented in Mesopotamian cuneiform and Harappan sealings."
+    },
+    {
+      "id": "rt-c12-shortughai-overland",
+      "name": "Shortughai Lapis Lazuli Overland Corridor",
+      "kind": "overland",
+      "coordinates": [
+        [69.5100, 37.3300],
+        [71.5000, 34.0000],
+        [72.8650, 30.6310],
+        [68.1389, 27.3242]
+      ],
+      "era": "c. 2500–1900 BCE",
+      "commodities": ["Lapis Lazuli", "Tin", "Steatite"],
+      "description": "Trans-Hindu Kush caravan route linking Badakhshan mines to Indus urban workshops."
+    }
+  ]
+}

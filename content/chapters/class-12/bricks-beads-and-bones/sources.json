@@ -1,0 +1,157 @@
+{
+  "chapterId": "c12-t01-bricks-beads-bones",
+  "sources": [
+    {
+      "id": "src-c12-meluhha-seal",
+      "title": "Harappan Steatite Seal & Akkadian Trade Inscription Cross-Reference",
+      "type": "artifact",
+      "dateLabel": "c. 2350–2000 BCE",
+      "origin": "Mohenjo-daro / Mesopotamian Exchange Horizon",
+      "plateId": "harappan-unicorn-seal",
+      "excerpt": "Mesopotamian cuneiform records from the Akkadian period name three maritime regions—Dilmun (Bahrain), Magan (Oman), and Meluhha (the Harappan region)—noting carnelian, lapis lazuli, copper, gold, and 'haja-birds' arriving by ship.",
+      "translationNote": "Cross-cultural corroboration linking undeciphered Harappan seals and etched carnelian beads to dated Mesopotamian strata.",
+      "provenance": "Comparative Indus–Mesopotamian Bronze Age archaeological corpus.",
+      "reliabilityPrompt": "Why does finding Harappan cube weights and etched carnelian beads inside dated Mesopotamian strata help anchor Harappan chronology?",
+      "biasIndicators": [
+        "Mesopotamian royal texts present trade in tribute language even when commerce operated via merchant houses."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-c12-script",
+          "x": 400,
+          "y": 135,
+          "radius": 48,
+          "label": "Right-to-Left Sign Sequence",
+          "detail": "Wider spacing on the right and cramped signs on the left in longer lines confirm the Harappan script was normally written right-to-left.",
+          "bigSix": "evidence",
+          "clue": "Observe sign crowding toward the left margin on longer seals."
+        },
+        {
+          "id": "hs-c12-chert-ratio",
+          "x": 605,
+          "y": 415,
+          "radius": 45,
+          "label": "Precision Standardisation",
+          "detail": "Companion cubical chert weights moved in binary increments (1, 2, 4, 8, 16, 32, 64) up to 12,800, then decimal multiples—enabling exact bullion and spice valuation.",
+          "bigSix": "significance",
+          "clue": "Small weights likely measured precious beads and spices; large ones weighed bulk grain or copper."
+        }
+      ],
+      "bigSix": ["evidence", "significance"]
+    },
+    {
+      "id": "src-c12-lothal-trade",
+      "title": "Lothal Maritime Dockyard & Craft Debitage Assemblage",
+      "type": "monument",
+      "dateLabel": "c. 2400–1900 BCE",
+      "origin": "Lothal & Chanhudaro Craft Horizons",
+      "plateId": "lothal-dockyard-plan",
+      "excerpt": "Lothal sat near Ratanpur carnelian sources and maritime Gulf corridors, while Chanhudaro (<7 hectares) dedicated almost its entire settlement to bead drilling, shell cutting, and seal carving.",
+      "translationNote": "Archaeologists identify craft centres via raw nodules, defective/broken beads, grinding grooves, and copper drills rather than finished luxuries alone.",
+      "provenance": "Excavated craft quarters in Sindh and Gujarat.",
+      "reliabilityPrompt": "Why are broken roughouts and stone drill bits stronger proof of a workshop than finished carnelian necklaces found in a house?",
+      "biasIndicators": [
+        "Durable stone and shell waste survives far better than cotton textiles or wooden furniture."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-c12-dock-channel",
+          "x": 360,
+          "y": 280,
+          "radius": 65,
+          "label": "Tidal Bulk-Shipping Interface",
+          "detail": "Connected Gujarat carnelian workshops directly to coastal craft sailing toward Dilmun and Magan.",
+          "bigSix": "cause_consequence",
+          "clue": "Compare proximity to Bharuch agate mines."
+        },
+        {
+          "id": "hs-c12-warehouse-sealings",
+          "x": 195,
+          "y": 210,
+          "radius": 52,
+          "label": "Burnt Clay Sealing Archive",
+          "detail": "Preserved positive impressions of seals whose matrices had travelled from distant Indus cities.",
+          "bigSix": "evidence",
+          "clue": "A broken clay sealing alerted recipients immediately if a bale was opened en route."
+        }
+      ],
+      "bigSix": ["evidence", "cause_consequence"]
+    },
+    {
+      "id": "src-c12-dholavira-citadel",
+      "title": "Dholavira Stratigraphic & Hydraulic Plan",
+      "type": "monument",
+      "dateLabel": "c. 2650–1900 BCE",
+      "origin": "Khadir Bet, Kachchh",
+      "plateId": "dholavira-reservoirs",
+      "excerpt": "Dholavira's seven-stage cultural sequence documents the entire arc from Early Harappan settlement through Mature urban zenith to Late Harappan contraction, anchored by monumental stone reservoirs.",
+      "translationNote": "Stratigraphic excavation tracks soil colour, texture, and pottery shifts across successive occupation layers.",
+      "provenance": "Stratigraphic excavation reports, Kachchh.",
+      "reliabilityPrompt": "How did R.E.M. Wheeler's 1944 introduction of stratigraphic digging resolve John Marshall's earlier horizontal excavation flaw?",
+      "biasIndicators": [
+        "Stratigraphy dates relative sequence accurately, though radiocarbon dates remain necessary for absolute calendar calibration."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-c12-strata",
+          "x": 385,
+          "y": 330,
+          "radius": 65,
+          "label": "Superposed Masonry & Soil Strata",
+          "detail": "Following natural soil layers rather than fixed horizontal levels ensures objects from earlier and later eras are never mixed.",
+          "bigSix": "evidence",
+          "clue": "Notice how Wheeler's training in military precision reshaped Indian field archaeology."
+        }
+      ],
+      "bigSix": ["evidence", "continuity_change"]
+    }
+  ],
+  "corroborations": [
+    {
+      "id": "corr-c12-01",
+      "prompt": "Which pair of archaeological findings most strongly proves Harappan–Oman (Magan) maritime trade?",
+      "sourceIds": ["src-c12-meluhha-seal", "src-c12-lothal-trade"],
+      "claim": "Chemical ore signatures and Harappan ceramic containers corroborate cuneiform references to Meluhha–Magan exchange.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Nickel trace elements shared between Omani and Harappan copper artifacts alongside large Harappan black-slipped storage jars excavated in Oman.",
+          "isCorrect": true,
+          "feedback": "Correct! Metallurgical nickel-trace matching plus thick-walled Harappan jars coated against seepage directly verify maritime exchange with Magan.",
+          "bigSixTag": "evidence"
+        },
+        {
+          "id": "opt-b",
+          "text": "Silver punch-marked coins stamped with Akkadian kings' portraits found at Harappa.",
+          "isCorrect": false,
+          "feedback": "Incorrect. Punch-marked silver coins emerged over a millennium later in the Mahajanapada era, not in the Bronze Age.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "CUET-314-U1"
+    },
+    {
+      "id": "corr-c12-02",
+      "prompt": "Why do archaeologists treat 'great public structures' like the Great Bath and standardised weights cautiously when debating whether Harappa had kings?",
+      "sourceIds": ["src-c12-meluhha-seal", "src-c12-dholavira-citadel"],
+      "claim": "Material standardisation does not automatically prove hereditary monarchy.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Despite uniform bricks and weights, excavations reveal no monumental royal palaces or rich royal tombs—allowing models of either no single ruler, multiple regional rulers, or a unified state.",
+          "isCorrect": true,
+          "feedback": "Exact! NCERT Class 12 highlights three competing archaeological interpretations precisely because textual evidence is undeciphered.",
+          "bigSixTag": "perspective"
+        },
+        {
+          "id": "opt-b",
+          "text": "Because the Harappan script has already been translated and lists twenty-four emperors.",
+          "isCorrect": false,
+          "feedback": "Incorrect. The Harappan script remains undeciphered.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "UPSC-Prelims"
+    }
+  ]
+}

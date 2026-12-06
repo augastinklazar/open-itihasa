@@ -1,0 +1,45 @@
+id: "c12-t11-mahatma-gandhi"
+slug: "mahatma-gandhi-nationalist-movement"
+grade: 12
+book: "Themes in Indian History Part III"
+chapterNumber: "Theme 11"
+title: "Mahatma Gandhi and the Nationalist Movement"
+subtitle: "Mass Satyagraha, Dandi Dispatches, and Colonial Archival Evidence"
+theme: "Civil Disobedience and Beyond"
+era: "1915 CE to 1948 CE"
+yearRange: [1915, 1948]
+region: "British India (Champaran, Gujarat, UP, Bombay)"
+syllabus_track: "ncf_se_2026"
+edition_status: "active"
+estimatedMinutes: 45
+competencies:
+  - "CBSE-12-T11"
+  - "CUET-314-U13"
+  - "SEIXAS-EVIDENCE"
+  - "SEIXAS-CAUSE"
+  - "SEIXAS-ETHICS"
+archetypes:
+  - "chronicle"
+  - "source-detective"
+  - "board-map"
+  - "timeline"
+  - "retrieval"
+bigSixFocus:
+  - "evidence"
+  - "cause_consequence"
+  - "perspective"
+  - "ethical_dimension"
+  - "significance"
+plateIds:
+  - "dandi-salt-march-1930"
+  - "print-vernacular-broadsheet"
+content_advisory:
+  required: true
+  summary: "Contains primary historical testimony regarding colonial lathi charges against unarmed satyagrahis at Dharasana Salt Works (May 1930) and state repression during the 1942 Quit India movement, presented in a non-sensationalised archival format."
+  reflectionPrompt: "In your Field Journal, reflect on how eyewitness journalism and colonial police reports framed the same non-violent protest differently, and why historical evidence demands weighing human dignity alongside political strategy."
+examTags:
+  - "CBSE-Board-12"
+  - "CUET-314"
+  - "UPSC-Prelims"
+  - "Flagship"
+  - "Trauma-Informed"

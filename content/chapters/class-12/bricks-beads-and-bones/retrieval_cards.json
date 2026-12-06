@@ -1,0 +1,102 @@
+{
+  "chapterId": "c12-t01-bricks-beads-bones",
+  "cards": [
+    {
+      "id": "rc-c12-01",
+      "prompt": "Which raw-material-to-source pair is INCORRECTLY matched for Mature Harappan procurement?",
+      "questionType": "recall",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Lapis lazuli — Khetri (Rajasthan)",
+        "Copper — Khetri (Rajasthan) & Oman (Magan)",
+        "Carnelian — Bharuch / Ratanpur (Gujarat)",
+        "Shell — Nageshwar & Balakot"
+      ],
+      "answer": "Lapis lazuli — Khetri (Rajasthan)",
+      "explanation": "Lapis lazuli came from Shortughai in northern Afghanistan, whereas Khetri in Rajasthan supplied copper (Ganeshwar-Jodhpura culture).",
+      "bigSix": "evidence",
+      "competencyCode": "CUET-314-U1",
+      "examTags": ["CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c12-02",
+      "prompt": "Why did John Marshall's horizontal excavation technique at Mohenjo-daro create chronological confusion that R.E.M. Wheeler later corrected in 1944?",
+      "questionType": "source_inference",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Marshall dug along uniform measured depths below an arbitrary datum, grouping together artifacts from distinct historical strata.",
+        "Marshall refused to excavate any site south of Punjab.",
+        "Wheeler used satellite imagery instead of trenches.",
+        "Marshall destroyed all terracotta seals."
+      ],
+      "answer": "Marshall dug along uniform measured depths below an arbitrary datum, grouping together artifacts from distinct historical strata.",
+      "explanation": "Because ancient mounds accumulate unevenly, digging by fixed horizontal depth mixes earlier and later layers; Wheeler insisted on following natural stratigraphy.",
+      "bigSix": "evidence",
+      "competencyCode": "CBSE-12-T1",
+      "examTags": ["CBSE-Board-12", "CUET-314"]
+    },
+    {
+      "id": "rc-c12-03",
+      "prompt": "In the Harappan weight system made of cubical chert, how did the lower and higher denominations progress?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "Lower denominations followed a binary ratio (1, 2, 4, 8, 16, 32...) while higher denominations followed the decimal system.",
+        "All weights were decimal multiples of 10 grams only.",
+        "Weights were cast exclusively in gold.",
+        "Each city used an incompatible local weight scale."
+      ],
+      "answer": "Lower denominations followed a binary ratio (1, 2, 4, 8, 16, 32...) while higher denominations followed the decimal system.",
+      "explanation": "Unmarked cubical chert weights scaled binary up to 12,800 and decimal above, ensuring precision for both luxury beads and bulk commodities.",
+      "bigSix": "significance",
+      "competencyCode": "CBSE-12-T1",
+      "examTags": ["CBSE-Board-12", "CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c12-04",
+      "prompt": "Assertion (A): Archaeologists classify the 'Priest-King' sculpture cautiously rather than assuming Harappa was a theocratic monarchy.\nReason (R): Harappan sites lack monumental palaces or royal burials, and later ethnographic labels cannot be projected backward onto undeciphered artefacts without corroboration.",
+      "questionType": "assertion_reason",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "answer": "Both A and R are true, and R is the correct explanation of A.",
+      "explanation": "Early archaeologists borrowed 'Priest-King' by analogy to Mesopotamia; modern scholarship notes three open hypotheses regarding Harappan governance.",
+      "bigSix": "perspective",
+      "competencyCode": "SEIXAS-EVIDENCE",
+      "examTags": ["CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c12-05",
+      "prompt": "What does the 'deadman lane' / skeletal cluster debate in Mohenjo-daro's upper strata illustrate about historiographical evidence?",
+      "questionType": "source_inference",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Re-examination by George Dales showed dispersed skeletal remains lacked weapon-trauma uniformity and belonged to differing contexts, challenging Wheeler's sudden 'invasion' theory.",
+        "It proved Alexander the Great attacked Mohenjo-daro.",
+        "It confirmed no people ever lived in the Lower Town.",
+        "It dated Mohenjo-daro to 500 CE."
+      ],
+      "answer": "Re-examination by George Dales showed dispersed skeletal remains lacked weapon-trauma uniformity and belonged to differing contexts, challenging Wheeler's sudden 'invasion' theory.",
+      "explanation": "Subsequent bioarchaeological and stratigraphic review overturned the single-massacre invasion hypothesis in favour of multi-factor gradual urban decline.",
+      "bigSix": "cause_consequence",
+      "competencyCode": "CBSE-12-T1",
+      "examTags": ["CBSE-Board-12", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c12-06",
+      "prompt": "Arrange the following Mesopotamian–Indus archaeological milestones in chronological sequence: 1. Alexander Cunningham receives a Harappan seal, 2. R.E.M. Wheeler introduces stratigraphic excavation, 3. John Marshall announces the Indus Civilisation to the world.",
+      "questionType": "chronology",
+      "difficulty": "standard",
+      "options": ["1 → 3 → 2", "3 → 1 → 2", "1 → 2 → 3", "2 → 1 → 3"],
+      "answer": "1 → 3 → 2",
+      "explanation": "Cunningham examined a seal in 1875; Marshall announced the civilisation in 1924; Wheeler became ASI Director-General in 1944.",
+      "bigSix": "continuity_change",
+      "competencyCode": "CUET-314-U1",
+      "examTags": ["CBSE-Board-12", "CUET-314"]
+    }
+  ]
+}

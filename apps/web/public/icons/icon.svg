@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Open Itihasa Brass Astrolabe Emblem">
+  <rect width="128" height="128" rx="22" fill="#1B365D" />
+  <rect x="8" y="8" width="112" height="112" rx="16" fill="none" stroke="#9E7B2F" stroke-width="3" />
+  <circle cx="64" cy="64" r="38" fill="#FBF7EE" stroke="#9E7B2F" stroke-width="3" />
+  <circle cx="64" cy="64" r="28" fill="none" stroke="#1B365D" stroke-width="1.5" stroke-dasharray="4 3" />
+  <polygon points="64,22 72,58 64,52 56,58" fill="#B84A27" />
+  <polygon points="64,106 72,70 64,76 56,70" fill="#1B365D" />
+  <polygon points="22,64 58,56 52,64 58,72" fill="#9E7B2F" />
+  <polygon points="106,64 70,56 76,64 70,72" fill="#9E7B2F" />
+  <circle cx="64" cy="64" r="6" fill="#1B365D" stroke="#FBF7EE" stroke-width="2" />
+</svg>

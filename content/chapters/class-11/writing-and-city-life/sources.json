@@ -1,0 +1,204 @@
+{
+  "chapterId": "c11-t01-writing-city-life",
+  "sources": [
+    {
+      "id": "src-uruk-ration-tablet",
+      "title": "Proto-Cuneiform Grain & Beer Allocation Tablet (Uruk IV–III)",
+      "type": "inscription",
+      "dateLabel": "c. 3100–3000 BCE",
+      "origin": "Eanna Temple Precinct, Uruk (Southern Iraq)",
+      "plateId": "uruk-cuneiform-tablet",
+      "excerpt": "Obverse Column I: 36 measures of barley flour; 12 vessels of dark beer for stone-mason crews over five days. Column II: 4 measures of sesame oil issued by the temple steward. Reverse Total: Sum verified across six reed-impressed numeral registers.",
+      "translationNote": "Clean-room functional reconstruction illustrating Late Uruk administrative accounting syntax.",
+      "provenance": "Stratified temple rubbish deposits in Uruk's Eanna district where discarded dried clay accounts were reused as construction fill.",
+      "reliabilityPrompt": "Why do discarded administrative clay tablets provide unusually objective evidence compared with royal victory monuments?",
+      "biasIndicators": [
+        "Records institutional temple disbursements while leaving household barter off-ledger",
+        "Preserves elite administrative quantities without recording workers' personal voices"
+      ],
+      "hotspots": [
+        {
+          "id": "hs-uk-wedges",
+          "x": 495,
+          "y": 362,
+          "radius": 32,
+          "label": "Reed-Stylus Wedge Impressions",
+          "detail": "Pressing a bevel-cut marsh reed into damp clay produced triangular wedge strokes ('cuneus') far faster than curved hand-drawn pictographs.",
+          "bigSix": "evidence",
+          "clue": "Inspect the triangular-tipped reed stylus diagram on the right."
+        },
+        {
+          "id": "hs-uk-columns",
+          "x": 209,
+          "y": 212,
+          "radius": 34,
+          "label": "Ruled Administrative Registers",
+          "detail": "Incised grid boxes separated commodity signs (barley sheaves, ration bowls) from sexagesimal (base-60) tally marks, making audits rapid.",
+          "bigSix": "significance",
+          "clue": "Notice how incised horizontal lines partition the clay tablet."
+        },
+        {
+          "id": "hs-uk-reverse-sum",
+          "x": 209,
+          "y": 380,
+          "radius": 30,
+          "label": "Grand-Total Register & Seal Band",
+          "detail": "Summary totals ('30 + 6 GUR BARLEY · KUSHIM') and rolled seal impressions turned wet clay into a durable, verifiable receipt.",
+          "bigSix": "cause_consequence",
+          "clue": "Check the summary register at the bottom of the tablet."
+        }
+      ],
+      "bigSix": ["evidence", "significance", "cause_consequence"]
+    },
+    {
+      "id": "src-mari-canal-dispatch",
+      "title": "Royal River-Archive Letter on Euphrates Sluices & Nomadic Herders",
+      "type": "official_dispatch",
+      "dateLabel": "c. 18th Century BCE (Mari Archive)",
+      "origin": "Mari (Tell Hariri, Middle Euphrates)",
+      "plateId": "uruk-cuneiform-tablet",
+      "excerpt": "To my lord: The upper canal gate below Terqa has silted past two cubits, and mobile pastoralist camps have driven sheep toward the harvested riverbanks. We have summoned district ploughmen to clear the channel and posted guards at the ford while exchanging barley for wool and cheese.",
+      "translationNote": "Clean-room historical synthesis reflecting themes preserved in the Old Babylonian clay-letter archives of Mari.",
+      "provenance": "Fired-clay diplomatic and administrative correspondence recovered from the Zimri-Lim palace rooms at Mari.",
+      "reliabilityPrompt": "How does Mari correspondence revise the assumption that Bronze Age cities were completely hostile to mobile pastoralists?",
+      "biasIndicators": [
+        "Written by a royal governor framing state canal oversight as essential to order",
+        "Treats mobile pastoralists as security risks even while relying on their livestock trade"
+      ],
+      "hotspots": [
+        {
+          "id": "hs-mari-sluice",
+          "x": 572,
+          "y": 245,
+          "radius": 34,
+          "label": "Temple Precinct & Canal Redistribution",
+          "detail": "Heavy Euphrates sediment meant irrigation networks and monumental temple stores required constant collective maintenance.",
+          "bigSix": "cause_consequence",
+          "clue": "Examine the stepped ziggurat and White Temple plan on the upper right."
+        },
+        {
+          "id": "hs-mari-exchange",
+          "x": 572,
+          "y": 415,
+          "radius": 32,
+          "label": "Long-Distance Resource & Herder Exchange",
+          "detail": "Alluvial cities traded barley and wool for lapis, copper, timber, and pastoralist hides and cheese.",
+          "bigSix": "perspective",
+          "clue": "Read the import and irrigation summary below the stylus diagram."
+        }
+      ],
+      "bigSix": ["perspective", "cause_consequence", "evidence"]
+    },
+    {
+      "id": "src-cylinder-seal-harappa-compare",
+      "title": "Comparative Artifact Dossier: Uruk Cylinder Seal vs. Harappan Steatite Stamp Seal",
+      "type": "artifact",
+      "dateLabel": "c. 2600–2000 BCE",
+      "origin": "Ur / Uruk and Mohenjo-daro (Dilmun Trade Corridor)",
+      "plateId": "harappan-unicorn-seal",
+      "excerpt": "Artifact A (Mesopotamia): Hollow-drilled stone cylinder rolled continuously across wet clay jar stoppers and tablet envelopes to seal cargo. Artifact B (Indus Basin): Square fired-steatite stamp seal pressed once onto wet clay tags, displaying a unicorn-bovine motif and brief Indus sign sequence.",
+      "translationNote": "Original comparative museum catalogue card contrasting two Bronze Age sealing technologies.",
+      "provenance": "Comparative archaeological assemblages linking southern Mesopotamian temple storerooms with Gulf trade entrepots (Dilmun/Bahrain) and Mature Harappan cities.",
+      "reliabilityPrompt": "What do contrasting seal geometries and city street plans tell archaeologists about how authority operated in Ur versus Mohenjo-daro?",
+      "biasIndicators": [
+        "Durability of fired steatite and baked clay biases preservation toward elite trade goods over woven textiles",
+        "Undeciphered Indus signs limit textual comparison with legible Sumerian/Akkadian tablets"
+      ],
+      "hotspots": [
+        {
+          "id": "hs-comp-script",
+          "x": 240,
+          "y": 184,
+          "radius": 32,
+          "label": "Short Indus Inscription vs. Long Clay Ledgers",
+          "detail": "Harappan seals carry brief 4–7 sign inscriptions, whereas Mesopotamian cities produced thousands of multi-column clay accounts.",
+          "bigSix": "continuity_change",
+          "clue": "Compare the top 6-sign register against Mesopotamian multi-column ledgers."
+        },
+        {
+          "id": "hs-comp-boss",
+          "x": 598,
+          "y": 224,
+          "radius": 32,
+          "label": "Stamp Boss vs. Rolled Cylinder",
+          "detail": "Mesopotamian cylinders rolled an endless frieze across wet clay envelopes; Harappan square seals used a perforated back boss for cord suspension and single stamping.",
+          "bigSix": "evidence",
+          "clue": "Examine Section A-A showing the perforated reverse boss."
+        },
+        {
+          "id": "hs-comp-motif",
+          "x": 504,
+          "y": 334,
+          "radius": 30,
+          "label": "Meluhha–Gulf Clay Sealing Networks",
+          "detail": "Finding Harappan cubical weights, carnelian beads, and clay bullae in Mesopotamian graves proves sustained maritime exchange via Magan and Dilmun.",
+          "bigSix": "significance",
+          "clue": "Inspect the terracotta clay sealing inset on the lower right."
+        }
+      ],
+      "bigSix": ["evidence", "continuity_change", "significance"]
+    }
+  ],
+  "corroborations": [
+    {
+      "id": "corr-c11-writing-origins",
+      "prompt": "Corroborate the Uruk ration tablet with the Mari clay dispatch to evaluate why cuneiform expanded across Mesopotamia.",
+      "sourceIds": ["src-uruk-ration-tablet", "src-mari-canal-dispatch"],
+      "claim": "Claim: Mesopotamian cuneiform was invented primarily to record heroic epics and only later adapted for trade.",
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "Refuted: Earliest Uruk tablets record grain, beer, oil, and labour rations, showing administration and trade drove writing centuries before literary epics were written down.",
+          "isCorrect": true,
+          "feedback": "Correct. Urban redistribution, storage audits, and long-distance commerce created the practical need for durable clay tallies.",
+          "bigSixTag": "evidence"
+        },
+        {
+          "id": "opt-2",
+          "text": "Confirmed: Clay tablets from 3100 BCE consist almost entirely of verse poetry composed in Mari.",
+          "isCorrect": false,
+          "feedback": "Inaccurate. Roughly 85% of earliest Late Uruk tablets are economic and lexical lists, and Mari's palace archive dates over a millennium later.",
+          "bigSixTag": "evidence"
+        },
+        {
+          "id": "opt-3",
+          "text": "Confirmed: Cuneiform was never used for diplomatic or canal administration.",
+          "isCorrect": false,
+          "feedback": "Contradicted by Mari letters detailing canal dredging, troop movements, and pastoralist trade.",
+          "bigSixTag": "cause_consequence"
+        }
+      ],
+      "examTag": "CBSE-11"
+    },
+    {
+      "id": "corr-c11-bronze-urban-compare",
+      "prompt": "Compare the Uruk tablet and comparative seal dossier to assess Bronze Age urbanism in Mesopotamia versus Harappa.",
+      "sourceIds": ["src-uruk-ration-tablet", "src-cylinder-seal-harappa-compare"],
+      "claim": "Claim: Mesopotamia and the Harappan Civilisation shared identical urban street grids and monumental stone writing systems.",
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "Refuted: Both achieved specialist crafts, writing, and Gulf maritime trade, yet Ur had irregular winding lanes and sun-dried clay tablets while Mohenjo-daro featured orthogonal drains and short steatite stamp seals.",
+          "isCorrect": true,
+          "feedback": "Exact comparative synthesis. Shared Bronze Age trade networks did not mean uniform town planning or identical archival media.",
+          "bigSixTag": "continuity_change"
+        },
+        {
+          "id": "opt-2",
+          "text": "Confirmed: Ur excavated more covered brick street drains per block than Mohenjo-daro.",
+          "isCorrect": false,
+          "feedback": "Reversed. Ur relied largely on clay cesspits and irregular lanes, whereas Harappan cities are famous for standardised brick street drainage.",
+          "bigSixTag": "evidence"
+        },
+        {
+          "id": "opt-3",
+          "text": "Refuted: Harappan cities had no trade links with southern Mesopotamia.",
+          "isCorrect": false,
+          "feedback": "Incorrect. Texts mentioning Meluhha and finds of etched carnelian beads and Indus weights in Iraq document regular exchange.",
+          "bigSixTag": "significance"
+        }
+      ],
+      "examTag": "Bronze-Age-Comparative"
+    }
+  ]
+}

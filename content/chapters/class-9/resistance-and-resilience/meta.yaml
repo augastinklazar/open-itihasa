@@ -1,0 +1,37 @@
+id: "c9-p2-ch03-resistance-resilience"
+slug: "resistance-and-resilience"
+grade: 9
+book: "Understanding Society: India and Beyond (Part 2)"
+chapterNumber: "Part 2 Ch. 3"
+title: "Resistance and Resilience (1000-1700 CE)"
+subtitle: "Regional Polities, Hydraulic States, and Civic Endurance Across India"
+theme: "Polity, Society and Resilience"
+era: "1000 CE - 1700 CE"
+yearRange: [1000, 1700]
+region: "Kaveri, Telangana, Tungabhadra, Brahmaputra, Aravalli, and Punjab"
+syllabus_track: "ncf_se_2026"
+edition_status: "active"
+competencies:
+  - "NCF-S1.3"
+  - "SEIXAS-PERSPECTIVES"
+  - "SEIXAS-CONTINUITY"
+archetypes:
+  - "chronicle"
+  - "source-detective"
+  - "map-cartography"
+  - "continuity-change"
+  - "timeline"
+  - "retrieval"
+bigSixFocus:
+  - "perspective"
+  - "continuity_change"
+  - "evidence"
+plateIds:
+  - "chola-nataraja-bronze"
+  - "vijayanagara-lotus-mahal"
+  - "maratha-raigad-bastion"
+estimatedMinutes: 35
+examTags:
+  - "NCF-SE-2026"
+  - "Secondary-Stage"
+  - "UPSC-Foundation"

@@ -1,0 +1,115 @@
+{
+  "chapterId": "c9-p2-ch03-resistance-resilience",
+  "events": [
+    {
+      "id": "ev-chola-maritime-1010",
+      "year": 1010,
+      "yearLabel": "1010–1025 CE",
+      "title": "Chola Temple Economy & Bay of Bengal Voyages",
+      "summary": "Under Rajaraja I and Rajendra I, Thanjavur and Gangaikondacholapuram pair village sabha irrigation audits with guild-backed maritime diplomacy across the Bay of Bengal.",
+      "region": "Kaveri Delta & Coromandel",
+      "bigSix": ["evidence", "significance"],
+      "plateId": "chola-nataraja-bronze",
+      "causes": ["Deltaic irrigation surplus", "Guild networks at Nagapattinam"],
+      "consequences": ["Sustained village self-governance and trans-oceanic cultural ties"]
+    },
+    {
+      "id": "ev-rudrama-devi-1262",
+      "year": 1262,
+      "yearLabel": "1262–1289 CE",
+      "title": "Rani Rudrama Devi & Kakatiya Tank Chains",
+      "summary": "Rani Rudrama Devi assumes sovereignty at Warangal, scaling cascading granite-bund tanks across Telangana and reorganizing regional nayankara service.",
+      "region": "Telangana Plateau",
+      "bigSix": ["perspective", "cause_consequence"],
+      "causes": ["Erratic monsoon rainfall on hard Deccan granite"],
+      "consequences": ["Multi-village hydraulic resilience and rare documented female kingship"]
+    },
+    {
+      "id": "ev-vijayanagara-1336",
+      "year": 1336,
+      "yearLabel": "1336–1529 CE",
+      "title": "Vijayanagara Urban Synthesis at Hampi",
+      "summary": "Harihara, Bukka, and later Krishnadevaraya build a fortified Tungabhadra metropolis uniting Telugu-Kannada-Sanskrit letters, Indo-Islamic pavilions, and major canal works.",
+      "region": "Tungabhadra Basin",
+      "bigSix": ["continuity_change", "evidence"],
+      "plateId": "vijayanagara-lotus-mahal",
+      "causes": ["Need to stabilize southern trade and Tungabhadra agriculture"],
+      "consequences": ["Cosmopolitan capital withstanding repeated border conflicts"]
+    },
+    {
+      "id": "ev-mewar-haldighati-1576",
+      "year": 1576,
+      "yearLabel": "1576–1597 CE",
+      "title": "Mewar's Aravalli Resilience & Chavand Era",
+      "summary": "After Haldighati (1576), Maharana Pratap allies closely with Bhil hill communities, retaking posts like Dewair (1582) and fostering Chavand's cultural school.",
+      "region": "Mewar (Southern Rajasthan)",
+      "bigSix": ["perspective", "cause_consequence"],
+      "causes": ["Imperial pressure on Chittor and plains fortresses"],
+      "consequences": ["Highland alliance model preserving regional autonomy"]
+    },
+    {
+      "id": "ev-saraighat-1671",
+      "year": 1671,
+      "yearLabel": "1671 CE",
+      "title": "Ahom Paik Mobilisation & Victory at Saraighat",
+      "summary": "Lachit Borphukan exploits the narrow Brahmaputra channel at Saraighat with agile river craft and Paik logistics to repel Mughal naval forces.",
+      "region": "Brahmaputra Valley (Assam)",
+      "bigSix": ["evidence", "cause_consequence"],
+      "causes": ["Mughal advance into lower Assam after 1662"],
+      "consequences": ["Preservation of Ahom sovereignty and Buranji chronicling tradition"]
+    },
+    {
+      "id": "ev-khalsa-1699",
+      "year": 1699,
+      "yearLabel": "1699 CE",
+      "title": "Guru Gobind Singh Inaugurates the Khalsa",
+      "summary": "On Vaisakhi 1699 at Anandpur Sahib, Guru Gobind Singh initiates the Panj Pyare from diverse backgrounds, establishing the Sant-Sipahi ideal of fearless ethical service.",
+      "region": "Punjab Foothills",
+      "bigSix": ["ethical_dimension", "significance"],
+      "causes": ["Religious persecution and caste hierarchies"],
+      "consequences": ["Egalitarian community solidarity enduring into the 18th century"]
+    }
+  ],
+  "motifMatches": [
+    {
+      "id": "motif-hydraulic-fort",
+      "prompt": "Match this Vijayanagara urban design motif to the problem it solved.",
+      "leftItem": "Seven concentric walls enclosing canals and farmlands",
+      "rightItem": "Preventing urban starvation during prolonged sieges",
+      "eraLabel": "14th–16th Century CE",
+      "explanation": "Unlike narrow citadels, Hampi fortified agricultural gardens and Tungabhadra canal branches directly inside outer walls.",
+      "plateId": "vijayanagara-lotus-mahal"
+    },
+    {
+      "id": "motif-chola-sabha",
+      "prompt": "Match this Chola bronze-and-temple motif to its civic role.",
+      "leftItem": "Temple wall variyam inscriptions beside bronze icons",
+      "rightItem": "Public auditing of village irrigation tanks and granaries",
+      "eraLabel": "10th–11th Century CE",
+      "explanation": "Chola temples functioned simultaneously as sacred art centres and transparent civic ledgers for rural water upkeep.",
+      "plateId": "chola-nataraja-bronze"
+    }
+  ],
+  "continuityCards": [
+    {
+      "id": "cc-water-resilience",
+      "theme": "Ecological & Hydraulic Statecraft",
+      "statement": "From Chola deltaic variyams and Kakatiya tank chains to Hampi's Hiriya Canal and Ahom embankments, enduring states treated community water engineering as core security.",
+      "classification": "continuity",
+      "periodStart": "1000 CE",
+      "periodEnd": "1700 CE",
+      "evidence": "Stone inscriptions, tank bund ruins, and Buranji flood-control logs consistently pair political authority with hydraulic maintenance.",
+      "bigSix": "continuity_change"
+    },
+    {
+      "id": "cc-caste-to-khalsa",
+      "theme": "Social Bases of Solidarity",
+      "statement": "Late-17th-century resistance movements increasingly broadened social participation beyond hereditary noble courts—seen in Mewar's Bhil alliances, Ahom universal Paik service, and the Khalsa Panj Pyare.",
+      "classification": "change",
+      "periodStart": "1200 CE",
+      "periodEnd": "1699 CE",
+      "evidence": "Guru Gobind Singh's initiation of the Panj Pyare across regions and castes explicitly overturned birth-based hierarchy.",
+      "bigSix": "perspective"
+    }
+  ]
+}

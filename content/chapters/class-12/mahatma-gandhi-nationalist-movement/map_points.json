@@ -1,0 +1,130 @@
+{
+  "chapterId": "c12-t11-mahatma-gandhi",
+  "basemap": "india-soi-verified",
+  "center": [78.9, 22.5],
+  "scale": 950,
+  "points": [
+    {
+      "id": "mp-champaran",
+      "name": "Champaran (Motihari)",
+      "lat": 26.647,
+      "lon": 84.916,
+      "category": "satyagraha",
+      "era": "Early Gandhian Satyagraha",
+      "year": 1917,
+      "description": "North Bihar indigo district where Gandhi conducted his first Indian satyagraha in April 1917 against coercive tinkathia indigo cultivation.",
+      "isBoardMapPoint": true,
+      "boardPrompt": "Locate the Bihar district where Gandhiji led his 1917 inquiry and satyagraha for indigo cultivators.",
+      "significance": "Validated non-violent civil inquiry backed by documented peasant testimonies."
+    },
+    {
+      "id": "mp-kheda",
+      "name": "Kheda",
+      "lat": 22.752,
+      "lon": 72.685,
+      "category": "satyagraha",
+      "era": "Early Gandhian Satyagraha",
+      "year": 1918,
+      "description": "Central Gujarat district where peasants demanded land-revenue suspension under famine rules after crop failure in 1918.",
+      "isBoardMapPoint": true,
+      "boardPrompt": "Mark the Gujarat peasant satyagraha centre (1918) demanding revenue remission after harvest failure.",
+      "significance": "Forged enduring rural peasant support and brought Sardar Vallabhbhai Patel into leadership."
+    },
+    {
+      "id": "mp-ahmedabad",
+      "name": "Ahmedabad (Sabarmati)",
+      "lat": 23.0608,
+      "lon": 72.5808,
+      "category": "satyagraha",
+      "era": "1918 Mill Strike & 1930 Salt March Start",
+      "year": 1918,
+      "description": "Site of the 1918 textile workers' arbitration fast and Sabarmati Ashram, from which 78 satyagrahis began the Salt March on 12 March 1930.",
+      "isBoardMapPoint": true,
+      "boardPrompt": "Identify the textile centre (1918) and Sabarmati Ashram starting point of the 1930 Dandi March.",
+      "plateId": "dandi-salt-march-1930",
+      "significance": "Connected industrial labour arbitration and the launch pad of Civil Disobedience."
+    },
+    {
+      "id": "mp-chauri-chaura",
+      "name": "Chauri Chaura (Gorakhpur)",
+      "lat": 26.6477,
+      "lon": 83.591,
+      "category": "satyagraha",
+      "era": "Non-Cooperation Movement",
+      "year": 1922,
+      "description": "Town in United Provinces where violent retaliation against a police station in February 1922 led Gandhi to halt the Non-Cooperation Movement.",
+      "isBoardMapPoint": true,
+      "boardPrompt": "Locate the UP town whose February 1922 incident prompted the suspension of Non-Cooperation.",
+      "significance": "Demonstrated Gandhi's insistence on non-violent discipline as a non-negotiable condition for mass action."
+    },
+    {
+      "id": "mp-dandi",
+      "name": "Dandi",
+      "lat": 20.8881,
+      "lon": 72.7966,
+      "category": "satyagraha",
+      "era": "Civil Disobedience Movement",
+      "year": 1930,
+      "description": "Coastal village in Navsari district where Gandhi picked up natural sea salt on 6 April 1930, breaking the colonial salt monopoly.",
+      "isBoardMapPoint": true,
+      "boardPrompt": "Locate the coastal Gujarat village where Gandhiji broke the Salt Law on 6 April 1930.",
+      "plateId": "dandi-salt-march-1930",
+      "significance": "Ignited nationwide Civil Disobedience and broadened women's participation."
+    },
+    {
+      "id": "mp-dharasana",
+      "name": "Dharasana Salt Works",
+      "lat": 20.436,
+      "lon": 72.893,
+      "category": "satyagraha",
+      "era": "Civil Disobedience Movement",
+      "year": 1930,
+      "description": "Coastal salt depot in southern Gujarat where Sarojini Naidu led unarmed satyagrahis on 21 May 1930, documented by Webb Miller.",
+      "plateId": "dandi-salt-march-1930",
+      "significance": "Became an iconic global test of non-violent endurance against state coercion."
+    },
+    {
+      "id": "mp-bombay-gowalia",
+      "name": "Bombay (Gowalia Tank Maidan)",
+      "lat": 18.9627,
+      "lon": 72.8099,
+      "category": "congress_session",
+      "era": "Quit India Movement",
+      "year": 1942,
+      "description": "Venue of the 8 August 1942 All India Congress Committee session passing the Quit India resolution and launching the 'Do or Die' phase.",
+      "isBoardMapPoint": true,
+      "boardPrompt": "Identify the city where the AICC passed the Quit India resolution on 8 August 1942.",
+      "plateId": "print-vernacular-broadsheet",
+      "significance": "Marked the decisive final mass demand for immediate British withdrawal."
+    },
+    {
+      "id": "mp-satara",
+      "name": "Satara (Prati Sarkar)",
+      "lat": 17.6805,
+      "lon": 74.0183,
+      "category": "settlement",
+      "era": "Quit India Parallel Government",
+      "year": 1943,
+      "description": "Maharashtra district that sustained one of the longest-running parallel underground administrations (Prati Sarkar) during 1943–46.",
+      "significance": "Exemplifies decentralised rural governance when top Congress leadership was imprisoned."
+    }
+  ],
+  "routes": [
+    {
+      "id": "route-dandi-salt-march",
+      "name": "Sabarmati to Dandi Salt March (12 March – 6 April 1930)",
+      "kind": "overland",
+      "coordinates": [
+        [72.5808, 23.0608],
+        [72.685, 22.752],
+        [72.995, 21.705],
+        [72.831, 21.1702],
+        [72.7966, 20.8881],
+        [72.893, 20.436]
+      ],
+      "era": "March–May 1930",
+      "commodities": ["Coastal natural salt", "Khadi & nationalist bulletins"],
+      "description": "240-mile march through rural Gujarat connecting Sabarmati Ashram via Kheda, Bharuch, and Surat to Dandi beach and nearby Dharasana."
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "chapterId": "c10-ch02-nationalism-india",
+  "cards": [
+    {
+      "id": "rc-c10-01",
+      "prompt": "Which two Indian National Congress sessions in 1920 respectively initiated and formally ratified the Non-Cooperation programme?",
+      "questionType": "map_identification",
+      "difficulty": "standard",
+      "options": [
+        "Calcutta (September 1920) and Nagpur (December 1920)",
+        "Madras (1927) and Lahore (1929)",
+        "Bombay (1918) and Surat (1907)",
+        "Lucknow (1916) and Belgaum (1924)"
+      ],
+      "answer": "Calcutta (September 1920) and Nagpur (December 1920)",
+      "explanation": "Both Calcutta (Sep 1920) and Nagpur (Dec 1920) are mandatory CBSE Class 10 Board Map points.",
+      "bigSix": "significance",
+      "competencyCode": "CBSE-10-H2",
+      "examTags": ["CBSE-Board-10", "8-Point-Board-Map"]
+    },
+    {
+      "id": "rc-c10-02",
+      "prompt": "Identify the three early Gandhian Satyagrahas (1917–1918) tested on the CBSE Class 10 Board Map and match each to its state.",
+      "questionType": "map_identification",
+      "difficulty": "standard",
+      "options": [
+        "Champaran (Bihar), Kheda (Gujarat), Ahmedabad (Gujarat)",
+        "Bardoli (Maharashtra), Chauri Chaura (Bihar), Dandi (Punjab)",
+        "Champaran (Bengal), Kheda (Rajasthan), Madras (Karnataka)",
+        "Amritsar (Punjab), Nagpur (Gujarat), Dandi (Bihar)"
+      ],
+      "answer": "Champaran (Bihar), Kheda (Gujarat), Ahmedabad (Gujarat)",
+      "explanation": "Champaran (1917) lies in north Bihar; Kheda (1918) and Ahmedabad (1918) lie in central Gujarat.",
+      "bigSix": "evidence",
+      "competencyCode": "CBSE-10-H2",
+      "examTags": ["CBSE-Board-10", "8-Point-Board-Map"]
+    },
+    {
+      "id": "rc-c10-03",
+      "prompt": "Why did the December 1927 Congress Session at Madras mark a decisive turning point?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "It resolved to boycott the all-white Simon Commission at every stage and in every form.",
+        "It signed the Gandhi–Irwin Pact.",
+        "It cancelled the Non-Cooperation Movement after Chauri Chaura.",
+        "It relocated the capital from Calcutta to Delhi."
+      ],
+      "answer": "It resolved to boycott the all-white Simon Commission at every stage and in every form.",
+      "explanation": "The Simon Statutory Commission contained zero Indian members; Madras (1927) united factions around a nationwide boycott.",
+      "bigSix": "cause_consequence",
+      "competencyCode": "CBSE-10-H2",
+      "examTags": ["CBSE-Board-10", "8-Point-Board-Map"]
+    },
+    {
+      "id": "rc-c10-04",
+      "prompt": "Assertion (A): During Civil Disobedience (1930–34), rich peasant communities like the Patidars of Gujarat and Jats of Uttar Pradesh actively joined the initial phase.\nReason (R): Falling agricultural prices during the Great Depression made fixed colonial land-revenue demands impossible to pay without ruin.",
+      "questionType": "assertion_reason",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "answer": "Both A and R are true, and R is the correct explanation of A.",
+      "explanation": "Commercial crop prices collapsed after 1929 while cash revenue assessments stayed rigid, driving rich peasants into revenue-refusal campaigns.",
+      "bigSix": "cause_consequence",
+      "competencyCode": "SEIXAS-CAUSE",
+      "examTags": ["CBSE-Board-10", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c10-05",
+      "prompt": "Arrange these events in chronological order (earliest to latest): 1. Dandi Salt March, 2. Jallianwala Bagh tragedy, 3. Madras Simon Boycott resolution, 4. Chauri Chaura suspension.",
+      "questionType": "chronology",
+      "difficulty": "standard",
+      "options": ["2 → 4 → 3 → 1", "2 → 3 → 4 → 1", "4 → 2 → 3 → 1", "3 → 2 → 4 → 1"],
+      "answer": "2 → 4 → 3 → 1",
+      "explanation": "Jallianwala Bagh (April 1919) → Chauri Chaura (Feb 1922) → Madras Congress (Dec 1927) → Dandi Salt March (March–April 1930).",
+      "bigSix": "continuity_change",
+      "competencyCode": "CBSE-10-H2",
+      "examTags": ["CBSE-Board-10", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c10-06",
+      "prompt": "What structural limit of the Civil Disobedience Movement does comparing industrialist support with Dalit and Muslim political concerns reveal?",
+      "questionType": "source_inference",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Nationalist mobilisation faced internal class, caste, and communal fractures—resolved only partially through negotiations like the 1932 Poona Pact.",
+        "All social groups demanded identical abolition of factory ownership.",
+        "Women were prohibited from picketing liquor and foreign cloth shops.",
+        "Coastal provinces did not participate in breaking the salt tax."
+      ],
+      "answer": "Nationalist mobilisation faced internal class, caste, and communal fractures—resolved only partially through negotiations like the 1932 Poona Pact.",
+      "explanation": "Industrialists feared prolonged strikes, Dalit leaders under Dr B.R. Ambedkar sought political safeguards (resulting in the Poona Pact), and Hindu-Muslim distrust persisted after the mid-1920s.",
+      "bigSix": "perspective",
+      "competencyCode": "SEIXAS-PERSPECTIVES",
+      "examTags": ["CBSE-Board-10", "UPSC-Prelims"]
+    }
+  ]
+}

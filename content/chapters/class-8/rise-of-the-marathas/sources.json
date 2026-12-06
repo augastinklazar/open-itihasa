@@ -1,0 +1,214 @@
+{
+  "chapterId": "c8-p1-ch03-rise-of-marathas",
+  "sources": [
+    {
+      "id": "src-maratha-ajnapatra-forts",
+      "title": "Ajnapatra Administrative Principles on Forts & Forestry (1715 CE Synthesis)",
+      "type": "manuscript",
+      "dateLabel": "1715 CE (Reflecting 17th-c. Swarajya Practice)",
+      "origin": "Kolhapur / Sahyadri Court Archives",
+      "plateId": "maratha-raigad-bastion",
+      "excerpt": "Forts are the true essence of the kingdom. Commanders must never be appointed by hereditary right; garrison troops and sabnis accountants must be rotated regularly. Teak and mango groves within fort territories must be conserved for naval timber and siege repair rather than felled carelessly.",
+      "translationNote": "Clean-room historical synthesis of Ramachandrapant Amatya's Marathi treatise Ajnapatra.",
+      "provenance": "Marathi statecraft prose composed for Rajaram's son Sambhaji II, codifying Shivaji Maharaj's fort, treasury, and ecological rules.",
+      "reliabilityPrompt": "Why does an official administrative manual tell us what rulers wanted to prevent as much as what actually happened?",
+      "biasIndicators": [
+        "Normative manuals state ideal rules precisely because officials sometimes broke them.",
+        "Written from a royal minister's perspective rather than an ordinary garrison soldier's."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-raigad-scarp",
+          "x": 220,
+          "y": 230,
+          "radius": 38,
+          "label": "Basalt Escarpment & Watchtower",
+          "detail": "Natural 820-metre vertical cliffs turned Sahyadri peaks into low-cost fortresses resistant to heavy siege artillery.",
+          "bigSix": "cause_consequence",
+          "clue": "Inspect terrain-based defence"
+        },
+        {
+          "id": "hs-ashta-pradhan-seal",
+          "x": 580,
+          "y": 175,
+          "radius": 36,
+          "label": "Rajmudra & Ministerial Countersignature",
+          "detail": "Official sanads passed through specialized Ashta Pradhan offices—Sachiv, Amatya, and Peshwa—preventing unilateral arbitrary grants.",
+          "bigSix": "evidence",
+          "clue": "Check bureaucratic seals"
+        },
+        {
+          "id": "hs-timber-reserve",
+          "x": 420,
+          "y": 410,
+          "radius": 34,
+          "label": "Protected Hill Slope Timber",
+          "detail": "Maratha policy treated mature teak and fruit trees as strategic infrastructure for shipyards and peasant livelihoods.",
+          "bigSix": "significance",
+          "clue": "Trace fort-to-coast timber policy"
+        }
+      ],
+      "bigSix": ["evidence", "cause_consequence"]
+    },
+    {
+      "id": "src-maratha-sindhudurg-naval",
+      "title": "Konkan Sea-Fort Engineering & Coastal Fleet Records",
+      "type": "official_dispatch",
+      "dateLabel": "1664–1729 CE",
+      "origin": "Malvan (Sindhudurg) and Kolaba Dockyards",
+      "plateId": "maratha-raigad-bastion",
+      "excerpt": "Built on the rocky Kurte islet using molten lead poured into stone joints beneath massive bastion walls, Sindhudurg anchored coastal squadrons of fast oar-and-sail galbats and two-masted gurabs. Under Admiral Kanhoji Angre, Maratha ships challenged European cartaz and dastak toll permits across the Konkan littoral.",
+      "translationNote": "Synthesis of 17th–18th century Marathi maritime correspondence and Bombay Presidency shipping dispatches.",
+      "provenance": "Comparative reading of Maratha naval records and European East India Company coastal logs.",
+      "reliabilityPrompt": "Why do European East India Company logs label Maratha captains 'pirates' while Maratha records call the same patrols lawful sovereign customs?",
+      "biasIndicators": [
+        "Competing maritime powers used legal vocabulary to delegitimize rival customs duties.",
+        "Company logs rarely acknowledge their own coercive cartaz/dastak pass system."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-gateway-bastion",
+          "x": 385,
+          "y": 270,
+          "radius": 38,
+          "label": "Concealed L-Shaped Entrance Gate",
+          "detail": "Both hill forts like Raigad and sea forts like Sindhudurg hid main gates behind overlapping curved bastions to block direct battering rams.",
+          "bigSix": "evidence",
+          "clue": "Observe fort gate geometry"
+        },
+        {
+          "id": "hs-cistern-storage",
+          "x": 165,
+          "y": 380,
+          "radius": 32,
+          "label": "Freshwater Cisterns & Granary",
+          "detail": "Even surrounded by saltwater or steep cliffs, forts stored monsoon water in rock-cut tanks for year-round sieges.",
+          "bigSix": "cause_consequence",
+          "clue": "Locate siege water resilience"
+        },
+        {
+          "id": "hs-naval-horizon",
+          "x": 645,
+          "y": 340,
+          "radius": 36,
+          "label": "Konkan Pass & Coastal Chokepoint",
+          "detail": "Shallow-draft gurabs patrolled reefs where heavy deep-keeled European Indiamen ran aground.",
+          "bigSix": "perspective",
+          "clue": "Compare shallow-draft vs ocean ships"
+        }
+      ],
+      "bigSix": ["perspective", "evidence"]
+    },
+    {
+      "id": "src-sabhasad-ashta-pradhan",
+      "title": "Krishnaji Anant Sabhasad's Account of the Ashta Pradhan & Chauth",
+      "type": "manuscript",
+      "dateLabel": "1697 CE",
+      "origin": "Gingee (Jinji), Tamil Country",
+      "plateId": "maratha-raigad-bastion",
+      "excerpt": "Composed at Gingee seventeen years after Shivaji Maharaj's passing, the bakhar describes the eight-minister council governing civil finance, justice, diplomacy, and religious affairs, alongside strict discipline prohibiting camp plunder and protecting women, mosques, and cultivators during campaigns.",
+      "translationNote": "Clean-room paraphrase of Sabhasad Bakhar composed under Rajaram Chhatrapati.",
+      "provenance": "Earliest extant Marathi chronicle (bakhar) written from memory at the southern refugee capital of Gingee.",
+      "reliabilityPrompt": "How should historians treat a chronicle written 17 years after the events during a wartime siege?",
+      "biasIndicators": [
+        "Written during wartime at Gingee to inspire loyalty and preserve administrative precedent.",
+        "Exact troop figures in bakhars are often rounded or rhetorical and must be cross-checked against revenue rolls."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-council-emblem",
+          "x": 580,
+          "y": 175,
+          "radius": 34,
+          "label": "Eight-Minister Functional Division",
+          "detail": "Every Ashta Pradhan minister held both civil portfolio responsibility and strict written audit accountability.",
+          "bigSix": "significance",
+          "clue": "Trace ministerial specialization"
+        },
+        {
+          "id": "hs-fort-network",
+          "x": 300,
+          "y": 215,
+          "radius": 36,
+          "label": "Decentralised Fort Network",
+          "detail": "Because Sabhasad wrote from Gingee over 1,000 km south of Raigad, his very location proves Swarajya was portable across forts.",
+          "bigSix": "continuity_change",
+          "clue": "Notice Gingee-to-Raigad provenance"
+        },
+        {
+          "id": "hs-conduct-code",
+          "x": 455,
+          "y": 325,
+          "radius": 34,
+          "label": "Campaign Conduct Regulations",
+          "detail": "Sabhasad emphasizes strict discipline toward non-combatants and sacred texts—key evidence for Maratha state legitimacy.",
+          "bigSix": "ethical_dimension",
+          "clue": "Examine rules of conduct"
+        }
+      ],
+      "bigSix": ["evidence", "perspective", "ethical_dimension"]
+    }
+  ],
+  "corroborations": [
+    {
+      "id": "corrob-maratha-01",
+      "prompt": "Compare Sabhasad Bakhar (1697) and Ajnapatra (1715): Which administrative principle is confirmed independently by both texts?",
+      "sourceIds": ["src-maratha-ajnapatra-forts", "src-sabhasad-ashta-pradhan"],
+      "claim": "Maratha resilience relied on non-hereditary salaried offices and disciplined fort stewardship.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Both stress separating civil accounting from permanent hereditary lordships to prevent local commanders from fragmenting the state.",
+          "isCorrect": true,
+          "feedback": "Correct. Both early Maratha governance texts emphasize rotated fort commands, regular cash audits, and specialized ministerial portfolios.",
+          "bigSixTag": "evidence"
+        },
+        {
+          "id": "opt-b",
+          "text": "Both state that Maratha forces abandoned all hill forts after 1674 in favour of open plains.",
+          "isCorrect": false,
+          "feedback": "Both texts emphasize hill and sea forts as the foundational backbone of Swarajya.",
+          "bigSixTag": "evidence"
+        },
+        {
+          "id": "opt-c",
+          "text": "Both argue that naval shipbuilding was unnecessary on the Konkan coast.",
+          "isCorrect": false,
+          "feedback": "Ajnapatra explicitly dedicates an entire section to preserving teak forests and building coastal warships.",
+          "bigSixTag": "cause_consequence"
+        }
+      ],
+      "examTag": "NCF-SE-2026"
+    },
+    {
+      "id": "corrob-maratha-02",
+      "prompt": "Cross-check Maratha naval records against European Company dispatches: Why did Kanhoji Angre's fleet survive against larger European cannon?",
+      "sourceIds": ["src-maratha-sindhudurg-naval"],
+      "claim": "Geographic fit and vessel design outweighed raw broadside tonnage along the Konkan coast.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Shallow-draft galbats and gurabs operated close to rocky reefs and sea forts like Sindhudurg where deep-keeled European ships could not pursue.",
+          "isCorrect": true,
+          "feedback": "Correct. Asymmetric naval engineering matched Konkan shoals, sea forts, and monsoon winds.",
+          "bigSixTag": "cause_consequence"
+        },
+        {
+          "id": "opt-b",
+          "text": "European ships never entered the Arabian Sea before 1750.",
+          "isCorrect": false,
+          "feedback": "Portuguese, Dutch, and English ships actively contested western Indian sea lanes throughout the 17th–18th centuries.",
+          "bigSixTag": "evidence"
+        },
+        {
+          "id": "opt-c",
+          "text": "Maratha sailors refused to use sails and relied solely on river rafts.",
+          "isCorrect": false,
+          "feedback": "Gurabs carried two or three lateen sails alongside heavy prow guns and oared galbat escorts.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "UPSC-Foundation"
+    }
+  ]
+}

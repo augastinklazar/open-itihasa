@@ -1,0 +1,15 @@
+# Digital Public Goods Alliance (DPGA) Standard Compliance
+
+Open Itihasa is designed to meet all **9 indicators of the Digital Public Goods (DPG) Standard**.
+
+| # | DPGA Indicator | Open Itihasa Implementation & Evidence |
+|---|---|---|
+| **1** | **Relevance to Sustainable Development Goals (SDGs)** | Directly advances **SDG 4 (Quality Education)** — specifically Target 4.1 (free, equitable, quality secondary education) and Target 4.7 (cultural heritage & global citizenship) — and **SDG 10 (Reduced Inequalities)** through 7 Indian languages and zero-cost offline access for rural/low-bandwidth schools. |
+| **2** | **Use of Approved Open Licenses** | **FSFE REUSE 3.3** compliant ([REUSE.toml](./REUSE.toml)) using exclusively DPGA-approved open licenses: **MIT** for code, **CC-BY-SA-4.0** for original educational content/media/locales, and **CC0-1.0** for cartography and syllabus data. Automated CI (`scripts/audit-licenses.mjs`) blocks any `NC` or `ND` media. |
+| **3** | **Clear Ownership** | Copyright and stewardship are explicitly declared in `REUSE.toml`, `LICENSE`, and contributor governance ([CONTRIBUTING.md](./CONTRIBUTING.md)). Zero proprietary runtime dependencies. |
+| **4** | **Platform Independence** | Runs as a standard W3C Progressive Web App on any modern browser, as a single standalone `file://` HTML bundle (`build-singlefile.mjs`), inside Kolibri offline LAN servers (`build-kolibri.mjs`), as a DIKSHA VidyaDaan HTML5/H5P package (`build-h5p-export.mjs`), and as an Android TWA (`twa-manifest.json`). |
+| **5** | **Documentation** | Full technical, editorial, privacy, and classroom documentation provided in [README.md](./README.md), [CONTENT_POLICY.md](./CONTENT_POLICY.md), [CONTRIBUTING.md](./CONTRIBUTING.md), [PRIVACY.md](./PRIVACY.md), and [TEACHER_GUIDE.md](./TEACHER_GUIDE.md). |
+| **6** | **Mechanism for Extracting Data** | All curriculum cartridges use open, human-readable text formats (`YAML`, `JSON`, `Ink`, `Markdown`, `TopoJSON`, `SVG`). Learners can export and import 100% of their personal progress and Field Journal notes via zero-PII JSON/base64url save codes or QR codes. |
+| **7** | **Adherence to Privacy & Applicable Laws** | Zero-PII, local-only IndexedDB architecture adhering to India's **DPDP Act 2023 & DPDP Rules 2025** ([PRIVACY.md](./PRIVACY.md)), **Survey of India** external boundary compliance verified by SHA-256 (`scripts/verify-soi-checksum.mjs`), and *R.G. Anand* clean-room copyright compliance ([CONTENT_POLICY.md](./CONTENT_POLICY.md)). |
+| **8** | **Adherence to Standards & Best Practices** | Implements **WCAG 2.1 AA** accessibility (audited via `axe-core` in CI, high-contrast theme, RTL Urdu support, keyboard navigation, Smartboard mode), **FSFE REUSE 3.3**, **TopoJSON v1**, **Ink**, and **Kolibri/H5P** OER packaging standards. |
+| **9** | **Do No Harm by Design** | Trauma-informed historical pedagogy bans gamification of mass violence/atrocities, mandates `content_advisory` + reflective synthesis prompts, enforces zero ads/tracking/dark patterns, and maintains Google Play Families Policy readiness. |

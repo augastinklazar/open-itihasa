@@ -1,0 +1,39 @@
+id: "c11-t01-writing-city-life"
+slug: "writing-and-city-life"
+grade: 11
+book: "Themes in World History"
+chapterNumber: "Theme 1"
+title: "Writing and City Life"
+subtitle: "Mesopotamian Cuneiform, Temple Economies, and Bronze Age Urbanism"
+theme: "Early Societies"
+era: "c. 3500 BCE to 1700 BCE"
+yearRange: [-3500, -1700]
+region: "Southern Mesopotamia, Euphrates Corridor, and Indus Basin"
+syllabus_track: "ncf_se_2026"
+edition_status: "active"
+estimatedMinutes: 40
+competencies:
+  - "CBSE-11-T1"
+  - "SEIXAS-EVIDENCE"
+  - "SEIXAS-SIGNIFICANCE"
+  - "SEIXAS-CAUSE"
+archetypes:
+  - "chronicle"
+  - "source-detective"
+  - "artifact-lab"
+  - "map-cartography"
+  - "timeline"
+  - "retrieval"
+bigSixFocus:
+  - "evidence"
+  - "significance"
+  - "cause_consequence"
+  - "continuity_change"
+  - "perspective"
+plateIds:
+  - "uruk-cuneiform-tablet"
+  - "harappan-unicorn-seal"
+examTags:
+  - "CBSE-11"
+  - "Bronze-Age-Comparative"
+  - "UPSC-Foundation"

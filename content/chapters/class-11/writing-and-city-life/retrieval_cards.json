@@ -1,0 +1,141 @@
+{
+  "chapterId": "c11-t01-writing-city-life",
+  "cards": [
+    {
+      "id": "rc-c11-01",
+      "prompt": "Why were the earliest Uruk clay tablets (c. 3200 BCE) primarily created?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "To track temple rations, livestock counts, and trade disbursements exceeding memory",
+        "To print mass religious pamphlets for rural farmers",
+        "To carve royal boundary pillars along the Indus River",
+        "To record Greek philosophical dialogues in Akkadian"
+      ],
+      "answer": "To track temple rations, livestock counts, and trade disbursements exceeding memory",
+      "explanation": "Urban complexity in Uruk demanded durable ledgers for grain, beer, oil, and labour allocations rather than literary composition at the outset.",
+      "bigSix": "cause_consequence",
+      "competencyCode": "CBSE-11-T1",
+      "examTags": ["CBSE-11"]
+    },
+    {
+      "id": "rc-c11-02",
+      "prompt": "Which mechanical property explains why Mesopotamia developed angular wedge-shaped (cuneiform) signs rather than curving brush strokes?",
+      "questionType": "source_inference",
+      "difficulty": "standard",
+      "options": [
+        "Dragging a reed through wet clay tore the surface, whereas pressing a bevelled reed tip left crisp triangular wedges",
+        "Stone chisels could only carve straight horizontal lines on limestone sheets",
+        "Papyrus reeds cracked unless stamped with hot iron punches",
+        "Royal decrees banned curved pictographs before 3000 BCE"
+      ],
+      "answer": "Dragging a reed through wet clay tore the surface, whereas pressing a bevelled reed tip left crisp triangular wedges",
+      "explanation": "Material physics of damp alluvial clay and cut marsh reeds drove the shift from drawn pictographs to impressed wedge clusters.",
+      "bigSix": "evidence",
+      "competencyCode": "CBSE-11-T1",
+      "examTags": ["CBSE-11"]
+    },
+    {
+      "id": "rc-c11-03",
+      "prompt": "Which archaeological site sits on the Middle Euphrates and preserved over 20,000 clay tablets detailing river tolls, canal siltation, and pastoralist trade?",
+      "questionType": "map_identification",
+      "difficulty": "standard",
+      "options": [
+        "Mari",
+        "Dilmun",
+        "Harappa",
+        "Dunhuang"
+      ],
+      "answer": "Mari",
+      "explanation": "Situated upstream of southern Mesopotamia, Mari prospered by taxing river barges carrying wood, copper, and wine while mediating with steppe herders.",
+      "bigSix": "significance",
+      "competencyCode": "CBSE-11-T1",
+      "examTags": ["CBSE-11", "UPSC-Foundation"]
+    },
+    {
+      "id": "rc-c11-04",
+      "prompt": "How did urban morphology in Old Babylonian Ur differ sharply from Mature Harappan Mohenjo-daro?",
+      "questionType": "source_inference",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Ur had narrow winding lanes and clay cesspits whereas Mohenjo-daro followed right-angled street grids with covered baked-brick drains",
+        "Ur used baked-brick street drains exclusively while Mohenjo-daro relied on unlined ditches",
+        "Both cities forbade courtyard houses and built exclusively subterranean dwellings",
+        "Ur possessed no long-distance trade while Mohenjo-daro lacked any craft workshops"
+      ],
+      "answer": "Ur had narrow winding lanes and clay cesspits whereas Mohenjo-daro followed right-angled street grids with covered baked-brick drains",
+      "explanation": "Excavations at Ur reveal organic, winding alleys and light-receiving courtyards, contrasting sharply with Mohenjo-daro's planned orthogonal layout.",
+      "bigSix": "continuity_change",
+      "competencyCode": "SEIXAS-EVIDENCE",
+      "examTags": ["CBSE-11", "Bronze-Age-Comparative", "UPSC-Foundation"]
+    },
+    {
+      "id": "rc-c11-05",
+      "prompt": "Assertion (A): Southern Mesopotamian cities depended heavily on riverine and Gulf trade despite having fertile alluvial soil. Reason (R): The Euphrates–Tigris floodplain lacked local hard stone, quality timber, and metallic ores.",
+      "questionType": "assertion_reason",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Both A and R are true, and R explains A",
+        "Both A and R are true, but R does not explain A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer": "Both A and R are true, and R explains A",
+      "explanation": "Agricultural abundance in barley and woollen textiles financed imports of copper, tin, cedar, and semi-precious stone absent from southern Iraq.",
+      "bigSix": "cause_consequence",
+      "competencyCode": "SEIXAS-CAUSE",
+      "examTags": ["CBSE-11", "UPSC-Foundation"]
+    },
+    {
+      "id": "rc-c11-06",
+      "prompt": "Arrange these Mesopotamian and Gulf trade developments in chronological order: (1) Mari palace archives under Zimri-Lim, (2) First bevelled-rim bowls and Uruk urban boom, (3) Peak Meluhha–Dilmun–Ur maritime receipts, (4) Emergence of proto-cuneiform clay accounts.",
+      "questionType": "chronology",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "2 - 4 - 3 - 1",
+        "4 - 2 - 3 - 1",
+        "2 - 3 - 4 - 1",
+        "2 - 4 - 1 - 3"
+      ],
+      "answer": "2 - 4 - 3 - 1",
+      "explanation": "Uruk urban concentration begins c. 3500 BCE, proto-cuneiform c. 3200 BCE, Dilmun–Meluhha trade peaks c. 2500–2000 BCE, and Mari's main palace archive dates c. 1800 BCE.",
+      "bigSix": "continuity_change",
+      "competencyCode": "CBSE-11-T1",
+      "examTags": ["CBSE-11", "Bronze-Age-Comparative"]
+    },
+    {
+      "id": "rc-c11-07",
+      "prompt": "What does the imported white marble of the Warka Head (c. 3000 BCE) signify beyond artistic craftsmanship?",
+      "questionType": "source_inference",
+      "difficulty": "standard",
+      "options": [
+        "Long-distance exchange networks supplying luxury stone and bitumen to an alluvial city lacking quarries",
+        "Complete isolation of Uruk from highland Anatolia and Iran",
+        "Replacement of clay tablets with marble sculpture for all grain ledgers",
+        "Direct political conquest of the Indus Valley by Uruk"
+      ],
+      "answer": "Long-distance exchange networks supplying luxury stone and bitumen to an alluvial city lacking quarries",
+      "explanation": "Every material on the Warka Head—marble, lapis inlays, shell, and bitumen—points to organised specialist trade and craft division.",
+      "bigSix": "significance",
+      "competencyCode": "SEIXAS-SIGNIFICANCE",
+      "examTags": ["CBSE-11"]
+    },
+    {
+      "id": "rc-c11-08",
+      "prompt": "Which pair correctly links a primary archival bias indicator in the Mari palace letters with its historical caution?",
+      "questionType": "source_inference",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Governor's complaint about nomadic herders -> reflects state security framing while masking everyday grain-for-wool interdependence",
+        "Sumerian beer ration -> proves temple labourers owned private mints",
+        "Cylinder seal impression -> guarantees the clay tablet contains poetic fiction",
+        "Indus weight in Ur -> proves Harappan kings ruled Mari directly"
+      ],
+      "answer": "Governor's complaint about nomadic herders -> reflects state security framing while masking everyday grain-for-wool interdependence",
+      "explanation": "Reading state letters against the grain shows how pastoralists and city dwellers relied on mutual exchange even when officials worried about raids.",
+      "bigSix": "perspective",
+      "competencyCode": "SEIXAS-EVIDENCE",
+      "examTags": ["CBSE-11", "UPSC-Foundation"]
+    }
+  ]
+}

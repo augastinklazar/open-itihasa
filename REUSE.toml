@@ -1,0 +1,47 @@
+version = 1
+SPDX-PackageName = "Open Itihasa"
+SPDX-PackageSupplier = "Augastin K Lazar <augastinklazar@users.noreply.github.com>"
+SPDX-PackageDownloadLocation = "https://github.com/augastinklazar/open-itihasa"
+
+[[annotations]]
+path = [
+  "apps/web/**",
+  "scripts/**",
+  "packages/**",
+  ".github/**",
+  "package.json",
+  "package-lock.json",
+  ".gitignore",
+  "REUSE.toml",
+  "LICENSE"
+]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Open Itihasa Contributors"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = [
+  "content/chapters/**",
+  "content/locales/**",
+  "content/daily/**",
+  "assets/media/**",
+  "README.md",
+  "CONTENT_POLICY.md",
+  "CONTRIBUTING.md",
+  "PRIVACY.md",
+  "DPG_COMPLIANCE.md",
+  "TEACHER_GUIDE.md"
+]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Open Itihasa Contributors"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = [
+  "data/maps/**",
+  "content/syllabi/**",
+  "LICENSES/**"
+]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Open Itihasa Contributors"
+SPDX-License-Identifier = "CC0-1.0"

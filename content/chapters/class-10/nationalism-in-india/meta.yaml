@@ -1,0 +1,42 @@
+id: c10-ch02-nationalism-india
+slug: nationalism-in-india
+grade: 10
+book: "India and the Contemporary World-II"
+chapterNumber: "Ch. 2"
+title: "Nationalism in India"
+subtitle: "Satyagraha, Mass Mobilisation & the 8-Point CBSE Board Map (1917–1932)"
+theme: "Events and Processes"
+era: "Indian National Movement (1917–1934 CE)"
+yearRange: [1917, 1934]
+region: "Pan-Indian Subcontinent"
+syllabus_track: ncf_se_2026
+edition_status: active
+competencies:
+  - CBSE-10-H2
+  - SEIXAS-EVIDENCE
+  - SEIXAS-ETHICS
+  - SEIXAS-CAUSE
+archetypes:
+  - chronicle
+  - source-detective
+  - board-map
+  - timeline
+  - retrieval
+bigSixFocus:
+  - evidence
+  - cause_consequence
+  - perspective
+  - ethical_dimension
+plateIds:
+  - dandi-salt-march-1930
+  - print-vernacular-broadsheet
+content_advisory:
+  required: true
+  summary: "Examines colonial repression in 1919 Punjab (Rowlatt Act and the Jallianwala Bagh firing) alongside non-violent civil resistance between 1917 and 1932. Historical violence is presented strictly through documentary reflection, never as scoreable gameplay."
+  reflectionPrompt: "How did eyewitness accounts of 1919 and the non-violent discipline of 1930 reshape ordinary citizens' ideas of civic rights and constitutional accountability?"
+estimatedMinutes: 40
+examTags:
+  - CBSE-Board-10
+  - 8-Point-Board-Map
+  - Flagship
+  - UPSC-Prelims

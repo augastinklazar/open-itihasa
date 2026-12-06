@@ -1,0 +1,141 @@
+{
+  "chapterId": "c12-t11-mahatma-gandhi",
+  "cards": [
+    {
+      "id": "rc-c12-01",
+      "prompt": "Which 1917 agrarian grievance in Bihar marked Mahatma Gandhi's first major satyagraha intervention inside India?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "Coercive tinkathia indigo cultivation imposed on Champaran peasants",
+        "Textile mill bonus cuts in Ahmedabad",
+        "Salt monopoly duties at Dandi beach",
+        "Bardoli land revenue enhancement in 1928"
+      ],
+      "answer": "Coercive tinkathia indigo cultivation imposed on Champaran peasants",
+      "explanation": "In April 1917, Gandhi investigated tenant complaints in Champaran against European planters compelling indigo cultivation on three-twentieths of peasant holdings.",
+      "bigSix": "cause_consequence",
+      "competencyCode": "CBSE-12-T11",
+      "examTags": ["CBSE-Board-12", "CUET-314"]
+    },
+    {
+      "id": "rc-c12-02",
+      "prompt": "Arrange the following milestones of the Indian freedom movement in exact chronological order: (1) Gandhi–Irwin Pact, (2) Chauri Chaura incident, (3) Quit India resolution at Gowalia Tank, (4) Breaking of the Salt Law at Dandi.",
+      "questionType": "chronology",
+      "difficulty": "standard",
+      "options": [
+        "2 - 4 - 1 - 3",
+        "2 - 1 - 4 - 3",
+        "4 - 2 - 1 - 3",
+        "2 - 4 - 3 - 1"
+      ],
+      "answer": "2 - 4 - 1 - 3",
+      "explanation": "Chauri Chaura occurred in February 1922, Dandi Salt Law defiance on 6 April 1930, the Gandhi–Irwin Pact on 5 March 1931, and Quit India on 8 August 1942.",
+      "bigSix": "continuity_change",
+      "competencyCode": "CUET-314-U13",
+      "examTags": ["CBSE-Board-12", "CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c12-03",
+      "prompt": "Why do historians cross-reference Colonial Home Department Fortnightly Reports with newspapers and private correspondence when studying 1930–42?",
+      "questionType": "source_inference",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Because public official reports frequently downplayed popular enthusiasm and police force, whereas private cables and independent dispatches reveal state anxiety",
+        "Because Fortnightly Reports were authored by Congress Working Committee secretaries",
+        "Because newspapers never reflected political bias of any kind",
+        "Because no private government telegrams survive from the Second World War"
+      ],
+      "answer": "Because public official reports frequently downplayed popular enthusiasm and police force, whereas private cables and independent dispatches reveal state anxiety",
+      "explanation": "Triangulating state intelligence, secret cabinet telegrams (such as Linlithgow's 31 August 1942 cable), and eyewitness cables like Webb Miller's exposes archival perspective bias.",
+      "bigSix": "evidence",
+      "competencyCode": "SEIXAS-EVIDENCE",
+      "examTags": ["CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c12-04",
+      "prompt": "Assertion (A): During the 1930 Salt Satyagraha, women entered nationalist public action on an unprecedented scale. Reason (R): Leaders such as Kamaladevi Chattopadhyay persuaded Gandhi not to restrict the Dandi campaign solely to men, leading to widespread salt-making and picketing by women.",
+      "questionType": "assertion_reason",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Both A and R are true, and R explains A",
+        "Both A and R are true, but R does not explain A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer": "Both A and R are true, and R explains A",
+      "explanation": "Civil Disobedience marked a major breakthrough in women's mass participation across salt pans, liquor-shop picketing, and Sarojini Naidu's leadership at Dharasana.",
+      "bigSix": "significance",
+      "competencyCode": "CUET-314-U13",
+      "examTags": ["CBSE-Board-12", "CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c12-05",
+      "prompt": "Which coastal site in Surat district witnessed Sarojini Naidu leading 2,500 unarmed volunteers on 21 May 1930 in an event reported globally by Webb Miller?",
+      "questionType": "map_identification",
+      "difficulty": "standard",
+      "options": [
+        "Dharasana",
+        "Champaran",
+        "Chauri Chaura",
+        "Satara"
+      ],
+      "answer": "Dharasana",
+      "explanation": "After Gandhi's arrest, protests focused on the government salt depot at Dharasana, where disciplined non-violent resistance drew intense international media scrutiny.",
+      "bigSix": "ethical_dimension",
+      "competencyCode": "CBSE-12-T11",
+      "examTags": ["CBSE-Board-12", "CUET-314"]
+    },
+    {
+      "id": "rc-c12-06",
+      "prompt": "What did the Gandhi–Irwin Pact of March 1931 fail to concede among major nationalist expectations, drawing sharp criticism at the Karachi Congress session?",
+      "questionType": "source_inference",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Commutation of the death sentences of Bhagat Singh, Sukhdev, and Rajguru, as well as full independence",
+        "Permission for coastal villagers to collect salt for personal domestic consumption",
+        "Release of non-violent civil disobedience prisoners",
+        "Congress participation in the Second Round Table Conference"
+      ],
+      "answer": "Commutation of the death sentences of Bhagat Singh, Sukhdev, and Rajguru, as well as full independence",
+      "explanation": "While the Pact released peaceful satyagrahis and permitted domestic salt collection, Viceroy Irwin refused to commute the Lahore Conspiracy Case executions carried out on 23 March 1931.",
+      "bigSix": "perspective",
+      "competencyCode": "CUET-314-U13",
+      "examTags": ["CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c12-07",
+      "prompt": "Assertion (A): The 1942 Quit India movement collapsed immediately once British authorities arrested top Congress leaders on 9 August. Reason (R): Underground radio networks, youth activists, and parallel governments (prati sarkars) in districts like Satara and Midnapore sustained resistance for months.",
+      "questionType": "assertion_reason",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "A is false, but R is true",
+        "Both A and R are true, and R explains A",
+        "A is true, but R is false",
+        "Both A and R are false"
+      ],
+      "answer": "A is false, but R is true",
+      "explanation": "Rather than ending the movement, preemptive arrests transformed Quit India into a decentralised mass uprising featuring clandestine broadcasts and autonomous local administrations.",
+      "bigSix": "cause_consequence",
+      "competencyCode": "CUET-314-U13",
+      "examTags": ["CBSE-Board-12", "CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c12-08",
+      "prompt": "Which pair accurately connects a Quit India regional parallel government or underground initiative with its location or organiser?",
+      "questionType": "recall",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Prati Sarkar (Nyayadan Mandals) -> Satara district, Maharashtra",
+        "Congress Radio -> Simla Legislative Council",
+        "Tinkathia Indigo Commission -> Dandi Coast, Gujarat",
+        "Second Round Table Conference -> Gowalia Tank Maidan, Bombay"
+      ],
+      "answer": "Prati Sarkar (Nyayadan Mandals) -> Satara district, Maharashtra",
+      "explanation": "Led locally by figures such as Nana Patil, the Satara Prati Sarkar established people's courts, libraries, and grain-distribution networks during 1943–46.",
+      "bigSix": "significance",
+      "competencyCode": "CUET-314-U13",
+      "examTags": ["CUET-314", "UPSC-Prelims"]
+    }
+  ]
+}

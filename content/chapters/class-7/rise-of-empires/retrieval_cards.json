@@ -1,0 +1,141 @@
+{
+  "chapterId": "c7-p1-ch05-rise-of-empires",
+  "cards": [
+    {
+      "id": "rc-c7-01",
+      "prompt": "Why did shifting Magadha's capital from Rajagriha to Pataliputra multiply imperial revenue?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "Pataliputra sat at the confluence of the Ganga, Son, and Gandak rivers, enabling toll collection and fast barge transport.",
+        "Pataliputra stood on a snowy mountain pass blocking Central Asian horses.",
+        "Rajagriha lacked any surrounding hills or defensive stone walls.",
+        "Pataliputra was located directly on the Malabar spice coast."
+      ],
+      "answer": "Pataliputra sat at the confluence of the Ganga, Son, and Gandak rivers, enabling toll collection and fast barge transport.",
+      "explanation": "As a jaladurga (water-fortress), Pataliputra linked middle Ganga agriculture, southern mineral routes, and riverine trade tolls.",
+      "bigSix": "cause_consequence",
+      "competencyCode": "NCF-C1.4",
+      "examTags": ["NCF-SE-2026"]
+    },
+    {
+      "id": "rc-c7-02",
+      "prompt": "Which resource pairing in nearby Jharkhand and Bihar gave Magadha a decisive material edge over western Mahajanapadas?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "Singhbhum haematite iron ore and dense eastern elephant forests",
+        "Lapis lazuli quarries and desert camel pastures",
+        "Coral reefs and teak shipyards on the Konkan coast",
+        "Tin mines and glacial meltwater canals"
+      ],
+      "answer": "Singhbhum haematite iron ore and dense eastern elephant forests",
+      "explanation": "Iron ore supplied ploughshares and weapons while elephant forests (hastivana) provided heavy tactical shock units.",
+      "bigSix": "cause_consequence",
+      "competencyCode": "SEIXAS-CAUSE",
+      "examTags": ["NCF-SE-2026", "UPSC-Foundation"]
+    },
+    {
+      "id": "rc-c7-03",
+      "prompt": "Arrange these milestones in Magadha's imperial evolution from earliest to latest: (I) Kalinga War & Ashoka's Rock Edicts, (II) Haryanka rule at Rajagriha, (III) Nanda fiscal centralisation, (IV) Foundation of the Mauryan Empire.",
+      "questionType": "chronology",
+      "difficulty": "standard",
+      "options": [
+        "II -> III -> IV -> I",
+        "III -> II -> IV -> I",
+        "II -> IV -> III -> I",
+        "I -> IV -> III -> II"
+      ],
+      "answer": "II -> III -> IV -> I",
+      "explanation": "Haryanka rule (c. 6th-5th c. BCE) preceded the Nandas (4th c. BCE), followed by Chandragupta Maurya (c. 321 BCE) and Ashoka's Kalinga war (c. 261 BCE).",
+      "bigSix": "continuity_change",
+      "competencyCode": "NCF-C1.4",
+      "examTags": ["NCF-SE-2026"]
+    },
+    {
+      "id": "rc-c7-04",
+      "prompt": "Assertion (A): Ashoka's Major Rock Edicts used Prakrit in Brahmi and Kharosthi scripts rather than a single court language. Reason (R): The Mauryan chancellery wanted ordinary travellers and regional communities across distant provinces to understand imperial Dhamma.",
+      "questionType": "assertion_reason",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "answer": "Both A and R are true, and R is the correct explanation of A.",
+      "explanation": "Using spoken Prakrit in regional scripts—plus Greek and Aramaic in Afghanistan—reflects deliberate public outreach along trade highways.",
+      "bigSix": "perspective",
+      "competencyCode": "SEIXAS-ETHICS",
+      "examTags": ["UPSC-Foundation", "CUET-314"]
+    },
+    {
+      "id": "rc-c7-05",
+      "prompt": "Major Rock Edict XIII is inscribed at Girnar and Shahbazgarhi, yet omitted at Dhauli and Jaugada inside Kalinga. What does this absence reveal to historians?",
+      "questionType": "source_inference",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Imperial scribes calibrated inscriptions for local sensitivity, replacing war-remorse notices in Kalinga with Separate Edicts stressing fair governance.",
+        "Dhauli granite was too soft to hold any Brahmi letters.",
+        "Ashoka never controlled coastal Odisha after 261 BCE.",
+        "James Prinsep erased the thirteenth edict during 1837 translations."
+      ],
+      "answer": "Imperial scribes calibrated inscriptions for local sensitivity, replacing war-remorse notices in Kalinga with Separate Edicts stressing fair governance.",
+      "explanation": "Comparing edict recensions reveals that the Mauryan court tailored public memory and governance messaging by province.",
+      "bigSix": "evidence",
+      "competencyCode": "SEIXAS-EVIDENCE",
+      "examTags": ["UPSC-Foundation"]
+    },
+    {
+      "id": "rc-c7-06",
+      "prompt": "On a physical map of early India, which provincial Mauryan capital sat in the Malwa Plateau bridging the Ganga basin to western ports?",
+      "questionType": "map_identification",
+      "difficulty": "standard",
+      "options": [
+        "Ujjayini (Ujjain)",
+        "Takshashila (Taxila)",
+        "Suvarnagiri",
+        "Tosali"
+      ],
+      "answer": "Ujjayini (Ujjain)",
+      "explanation": "Ujjayini anchored the Dakshinapatha trunk road across Malwa toward Bharuch on the Arabian Sea.",
+      "bigSix": "evidence",
+      "competencyCode": "NCF-C1.4",
+      "examTags": ["NCF-SE-2026"]
+    },
+    {
+      "id": "rc-c7-07",
+      "prompt": "Assertion (A): Standardised five-punch silver karshapana coins appear across diverse strata from Bihar to the Deccan. Reason (R): Uniformly weighted bullion reduced friction in inter-regional tax remittance and guild trade.",
+      "questionType": "assertion_reason",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "answer": "Both A and R are true, and R is the correct explanation of A.",
+      "explanation": "Trusted 32-ratti silver coins enabled state revenue officials and itinerant caravans to transact across provincial boundaries.",
+      "bigSix": "cause_consequence",
+      "competencyCode": "SEIXAS-CAUSE",
+      "examTags": ["UPSC-Foundation", "CUET-314"]
+    },
+    {
+      "id": "rc-c7-08",
+      "prompt": "What combined insight emerges from Ashoka's Major Rock Edict II (mentioning medical herbs and wells) and the Girnar Sudarshana dam record?",
+      "questionType": "source_inference",
+      "difficulty": "standard",
+      "options": [
+        "Mauryan provincial governance invested in ecological and public infrastructure—irrigation, wells, and healthcare—to sustain legitimacy.",
+        "Mauryan provinces forbade agriculture outside the Bihar valley.",
+        "Only military forts received state engineering budgets.",
+        "Cholas and Pandyas paid direct tribute inside Pataliputra."
+      ],
+      "answer": "Mauryan provincial governance invested in ecological and public infrastructure—irrigation, wells, and healthcare—to sustain legitimacy.",
+      "explanation": "Both epigraphic sources demonstrate active hydraulic and civic investment across distant provinces.",
+      "bigSix": "ethical_dimension",
+      "competencyCode": "SEIXAS-ETHICS",
+      "examTags": ["NCF-SE-2026"]
+    }
+  ]
+}

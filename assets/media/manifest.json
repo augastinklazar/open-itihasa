@@ -1,0 +1,200 @@
+{
+  "version": "2026-27.1",
+  "plates": [
+    {
+      "id": "harappan-unicorn-seal",
+      "file": "plates/harappan-unicorn-seal.svg",
+      "title": "Mohenjo-daro Steatite Seal (Unicorn & Ritual Standard)",
+      "era": "c. 2600–1900 BCE",
+      "region": "Lower Indus Basin (Sindh)",
+      "chapterIds": [
+        "c6-ch06-beginnings-civilisation",
+        "c12-t01-bricks-beads-bones"
+      ],
+      "license": "CC0-1.0",
+      "source_url": "https://commons.wikimedia.org/wiki/Category:Indus_Valley_seals",
+      "attribution": "Open Itihasa Cartography & Archival Illustration Desk (Clean-room reconstruction after Mohenjo-daro steatite seal corpus)",
+      "accession_id": "OI-ARCH-001",
+      "alt_text": "Archival museum diagram of a square fired steatite intaglio seal from Mohenjo-daro depicting a single-horned bull facing a sacred offering brazier beneath six geometric Indus script signs, paired with a cross-section of the perforated reverse boss and a 2 cm metric scale bar."
+    },
+    {
+      "id": "lothal-dockyard-plan",
+      "file": "plates/lothal-dockyard-plan.svg",
+      "title": "Lothal Tidal Dockyard & Warehouse Plan (Gujarat)",
+      "era": "c. 2400–1900 BCE",
+      "region": "Saurashtra / Gulf of Khambhat (Gujarat)",
+      "chapterIds": [
+        "c6-ch06-beginnings-civilisation",
+        "c12-t01-bricks-beads-bones"
+      ],
+      "license": "CC0-1.0",
+      "source_url": "https://commons.wikimedia.org/wiki/Category:Lothal",
+      "attribution": "Open Itihasa Cartography & Archival Illustration Desk (Clean-room architectural survey of Lothal dockyard and warehouse plinths)",
+      "accession_id": "OI-ARCH-002",
+      "alt_text": "Architectural plan of the Harappan port of Lothal showing the 214 m by 36 m kiln-fired brick tidal dock basin connected to the Bhogavo feeder channel, a south sluice spillway, mud-brick loading wharf, 12-plinth warehouse grid, acropolis, and lower town bead workshop."
+    },
+    {
+      "id": "dholavira-reservoirs",
+      "file": "plates/dholavira-reservoirs.svg",
+      "title": "Dholavira Stepped Reservoirs & Monumental Signboard",
+      "era": "c. 2650–1900 BCE",
+      "region": "Khadir Bet, Great Rann of Kutch (Gujarat)",
+      "chapterIds": [
+        "c6-ch06-beginnings-civilisation",
+        "c12-t01-bricks-beads-bones"
+      ],
+      "license": "CC0-1.0",
+      "source_url": "https://commons.wikimedia.org/wiki/Category:Dholavira",
+      "attribution": "Open Itihasa Cartography & Archival Illustration Desk (Clean-room hydrological plan and gypsum signboard reconstruction)",
+      "accession_id": "OI-ARCH-003",
+      "alt_text": "Archival plate of Dholavira showing the ten-sign white gypsum monumental inscription above the tripartite fortified city plan, stepped rock-cut Eastern and Southern water reservoirs fed by check-bunds on the Manhar and Mansar streams, and a masonry cross-section."
+    },
+    {
+      "id": "ashoka-rock-edict",
+      "file": "plates/ashoka-rock-edict.svg",
+      "title": "Ashokan Brahmi Rock Edict & Sarnath Pillar Capital",
+      "era": "c. 268–232 BCE",
+      "region": "Girnar (Gujarat) & Sarnath (Uttar Pradesh)",
+      "chapterIds": [
+        "c7-p1-ch05-rise-of-empires",
+        "c12-t02-kings-farmers-towns"
+      ],
+      "license": "CC0-1.0",
+      "source_url": "https://commons.wikimedia.org/wiki/Category:Edicts_of_Ashoka",
+      "attribution": "Open Itihasa Cartography & Archival Illustration Desk (Clean-room epigraphic plate of Mauryan Brahmi script and Chunar sandstone capital)",
+      "accession_id": "OI-ARCH-004",
+      "alt_text": "Museum plate showing an inscribed granite boulder with three rows of early Mauryan Brahmi script reading Devanampiya Piyadasi, accompanied by an elevation of the Chunar sandstone Sarnath Lion Capital with its inverted lotus bell, animal abacus, and 24-spoke Dharmachakra."
+    },
+    {
+      "id": "sanchi-torana",
+      "file": "plates/sanchi-torana.svg",
+      "title": "Sanchi Stupa No. 1 — Great Gateway (Torana) & Anda",
+      "era": "c. 100 BCE–50 CE",
+      "region": "Vidisha / Sanchi (Madhya Pradesh)",
+      "chapterIds": [
+        "c6-ch07-cultural-roots",
+        "c7-p1-ch06-age-of-reorganisation",
+        "c12-t04-thinkers-beliefs-buildings"
+      ],
+      "license": "CC0-1.0",
+      "source_url": "https://commons.wikimedia.org/wiki/Category:Sanchi_Stupa_No._1",
+      "attribution": "Open Itihasa Cartography & Archival Illustration Desk (Clean-room architectural elevation of Sanchi Stupa No. 1 and Northern Torana)",
+      "accession_id": "OI-ARCH-005",
+      "alt_text": "Architectural elevation of Sanchi Stupa No. 1 featuring the hemispherical anda dome, square harmika railing, triple chhatravali umbrella, and the richly carved Northern Torana gateway with three curved volute architraves crowned by a Dharmachakra and Triratna emblems."
+    },
+    {
+      "id": "chola-nataraja-bronze",
+      "file": "plates/chola-nataraja-bronze.svg",
+      "title": "Chola Lost-Wax Bronze & Thanjavur Vimana Proportions",
+      "era": "c. 985–1044 CE",
+      "region": "Kaveri Delta / Thanjavur (Tamil Nadu)",
+      "chapterIds": [
+        "c7-p2-ch03-empires-6th-10th",
+        "c7-p2-ch04-turning-tides",
+        "c8-p2-ch03-indian-architecture"
+      ],
+      "license": "CC-BY-SA-4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/Category:Chola_bronzes",
+      "attribution": "Open Itihasa Cartography & Archival Illustration Desk (Original technical study of Chola cire-perdue bronze casting and Dravida vimana geometry)",
+      "accession_id": "OI-ARCH-006",
+      "alt_text": "Archival plate depicting a lost-wax Chola Nataraja bronze enclosed within a flaming prabhamandala ring over a lotus pedestal, alongside a scaled 66-meter Brihadisvara temple vimana elevation and a four-step summary of madhuchista vidhana bronze casting."
+    },
+    {
+      "id": "vijayanagara-lotus-mahal",
+      "file": "plates/vijayanagara-lotus-mahal.svg",
+      "title": "Hampi Lotus Mahal Pavilion & Vittala Stone Chariot",
+      "era": "14th–16th Century CE",
+      "region": "Tungabhadra Basin / Hampi (Karnataka)",
+      "chapterIds": [
+        "c8-p2-ch03-indian-architecture",
+        "c9-p2-ch03-resistance-resilience",
+        "c12-t07-vijayanagara"
+      ],
+      "license": "CC-BY-SA-4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/Category:Lotus_Mahal_(Hampi)",
+      "attribution": "Open Itihasa Cartography & Archival Illustration Desk (Original architectural elevation of Hampi Zenana Lotus Mahal and Vittala stone chariot)",
+      "accession_id": "OI-ARCH-007",
+      "alt_text": "Architectural plate presenting the two-storey Hampi Lotus Mahal with multi-lobed cusped Indo-Islamic arches beneath stepped Dravida pyramidal roof towers, paired with a side elevation of the carved granite Vittala Temple Garuda stone chariot."
+    },
+    {
+      "id": "maratha-raigad-bastion",
+      "file": "plates/maratha-raigad-bastion.svg",
+      "title": "Raigad Sahyadri Bastion & Ashta Pradhan Seal Emblem",
+      "era": "1674 CE",
+      "region": "Sahyadri Ranges / Konkan (Maharashtra)",
+      "chapterIds": [
+        "c8-p1-ch03-rise-of-marathas",
+        "c9-p2-ch03-resistance-resilience"
+      ],
+      "license": "CC0-1.0",
+      "source_url": "https://commons.wikimedia.org/wiki/Category:Raigad_Fort",
+      "attribution": "Open Itihasa Cartography & Archival Illustration Desk (Original topographic profile of Raigad Maha Darwaza and octagonal Rajamudra seal diagram)",
+      "accession_id": "OI-ARCH-008",
+      "alt_text": "Archival fortification plate showing the steep basalt escarpment of Raigad hill fort with twin cylindrical bastions of the Maha Darwaza, Takmak Tok ridge, and the octagonal Sanskrit Rajamudra seal alongside the eight Ashta Pradhan ministerial offices."
+    },
+    {
+      "id": "print-vernacular-broadsheet",
+      "file": "plates/print-vernacular-broadsheet.svg",
+      "title": "19th-Century Vernacular Letterpress & Bilingual Broadsheet",
+      "era": "1818–1905 CE",
+      "region": "Calcutta, Poona & Madras Presidencies",
+      "chapterIds": [
+        "c10-ch05-print-culture"
+      ],
+      "license": "CC0-1.0",
+      "source_url": "https://commons.wikimedia.org/wiki/Category:History_of_printing_in_India",
+      "attribution": "Open Itihasa Cartography & Archival Illustration Desk (Original mechanical diagram of an iron platen hand-press and 1878 bilingual broadsheet layout)",
+      "accession_id": "OI-ARCH-009",
+      "alt_text": "Archival plate depicting a 19th-century cast-iron platen hand printing press and movable lead type composing stick beside a three-column 1878 bilingual broadsheet covering the Vernacular Press Act, Battala woodcuts, and social reform tracts."
+    },
+    {
+      "id": "dandi-salt-march-1930",
+      "file": "plates/dandi-salt-march-1930.svg",
+      "title": "Dandi Salt-Pan Dispatch & Coastal Satyagraha Route",
+      "era": "12 March – 6 April 1930 CE",
+      "region": "Sabarmati to Dandi Coast (Gujarat)",
+      "chapterIds": [
+        "c8-p2-ch02-long-road-independence",
+        "c10-ch02-nationalism-india",
+        "c12-t11-mahatma-gandhi"
+      ],
+      "license": "CC0-1.0",
+      "source_url": "https://commons.wikimedia.org/wiki/Category:Salt_March",
+      "attribution": "Open Itihasa Cartography & Archival Illustration Desk (Original 385 km route schematic and coastal salt-evaporation pan broadside)",
+      "accession_id": "OI-ARCH-010",
+      "alt_text": "Archival broadside mapping the 385 km, 24-day Dandi Salt March from Sabarmati Ashram through Nadiad, Anand, Jambusar, Bharuch, Surat, and Navsari to Dandi, paired with an illustration of coastal tidal salt evaporation pans and a 6 April 1930 dispatch note."
+    },
+    {
+      "id": "uruk-cuneiform-tablet",
+      "file": "plates/uruk-cuneiform-tablet.svg",
+      "title": "Uruk Cuneiform Accounting Tablet & Ziggurat Plan",
+      "era": "c. 3200–2400 BCE",
+      "region": "Southern Mesopotamia (Uruk)",
+      "chapterIds": [
+        "c11-t01-writing-city-life"
+      ],
+      "license": "CC0-1.0",
+      "source_url": "https://commons.wikimedia.org/wiki/Category:Proto-cuneiform_tablets",
+      "attribution": "Open Itihasa Cartography & Archival Illustration Desk (Original reconstruction of a Sumerian barley-ration clay tablet and Anu Ziggurat plan)",
+      "accession_id": "OI-ARCH-011",
+      "alt_text": "Archival museum plate showing a cushioned Sumerian clay administrative tablet divided into four ruled registers of proto-cuneiform barley ration signs and sexagesimal numerals, alongside a stepped plan of the Uruk Anu Ziggurat and a wedge-tipped reed stylus."
+    },
+    {
+      "id": "magadha-iron-ganga",
+      "file": "plates/magadha-iron-ganga.svg",
+      "title": "Magadha: Silver Karshapana, Iron Ploughshare & Ganga Barge",
+      "era": "c. 600–321 BCE",
+      "region": "Middle Ganga Plain (Bihar / Jharkhand)",
+      "chapterIds": [
+        "c7-p1-ch04-new-beginnings",
+        "c7-p1-ch05-rise-of-empires",
+        "c12-t02-kings-farmers-towns"
+      ],
+      "license": "CC0-1.0",
+      "source_url": "https://commons.wikimedia.org/wiki/Category:Punch-marked_coins_of_India",
+      "attribution": "Open Itihasa Cartography & Archival Illustration Desk (Original composite study of Magadhan coinage, Singhbhum iron implements, and river transport)",
+      "accession_id": "OI-ARCH-012",
+      "alt_text": "Three-panel archival plate showing an irregular cut-silver punch-marked karshapana coin bearing five Mauryan-era symbols, a socketed forged iron ploughshare from the Singhbhum ore belt, and a flat-bottomed Ganga river cargo barge."
+    }
+  ]
+}

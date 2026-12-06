@@ -1,0 +1,37 @@
+id: "c10-ch05-print-culture"
+slug: "print-culture-modern-world"
+grade: 10
+book: "India and the Contemporary World-II"
+chapterNumber: "Ch. 5"
+title: "Print Culture and the Modern World"
+subtitle: "From Woodblock Scrolls to Vernacular Broadsheets"
+theme: "Everyday Life, Culture and Politics"
+era: "868 CE to 1920 CE"
+yearRange: [868, 1920]
+region: "East Asia, Europe, and South Asia"
+syllabus_track: "ncf_se_2026"
+edition_status: "active"
+estimatedMinutes: 35
+competencies:
+  - "CBSE-10-H5"
+  - "SEIXAS-EVIDENCE"
+  - "SEIXAS-PERSPECTIVES"
+  - "SEIXAS-CAUSE"
+archetypes:
+  - "chronicle"
+  - "source-detective"
+  - "continuity-change"
+  - "timeline"
+  - "retrieval"
+bigSixFocus:
+  - "evidence"
+  - "perspective"
+  - "cause_consequence"
+  - "continuity_change"
+  - "significance"
+plateIds:
+  - "print-vernacular-broadsheet"
+examTags:
+  - "CBSE-Board-10"
+  - "Media-Literacy"
+  - "Source-Criticism"

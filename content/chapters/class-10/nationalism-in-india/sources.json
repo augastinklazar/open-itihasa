@@ -1,0 +1,168 @@
+{
+  "chapterId": "c10-ch02-nationalism-india",
+  "sources": [
+    {
+      "id": "src-c10-salt-dispatch",
+      "title": "Coastal Salt-Pan Broadside & 1930 Sabarmati–Dandi March Dispatch",
+      "type": "official_dispatch",
+      "dateLabel": "March–April 1930",
+      "origin": "Sabarmati to Dandi (Navsari Coast, Gujarat)",
+      "plateId": "dandi-salt-march-1930",
+      "excerpt": "With seventy-eight volunteers from diverse provinces, the 24-day march bypassed armed confrontation and targeted the state monopoly on natural sea salt—turning a basic kitchen mineral into a shared civic symbol.",
+      "translationNote": "Synthesised from contemporary Young India circulars and provincial coastal reports.",
+      "provenance": "Nationalist movement print & correspondence archives (1930).",
+      "reliabilityPrompt": "Why did choosing salt—rather than an abstract constitutional clause—allow women, rural artisans, and coastal villagers to participate directly in Civil Disobedience?",
+      "biasIndicators": [
+        "Nationalist dispatches emphasize unity while provincial police files underestimate rural crowd sizes."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-c10-route",
+          "x": 250,
+          "y": 290,
+          "radius": 60,
+          "label": "240-Mile Route Corridor",
+          "detail": "Twenty-four days of village meetings transformed the journey itself into public political education before a single grain of salt was lifted.",
+          "bigSix": "cause_consequence",
+          "clue": "Notice how daily stopovers built local volunteer committees."
+        },
+        {
+          "id": "hs-c10-saltpan",
+          "x": 540,
+          "y": 350,
+          "radius": 58,
+          "label": "Natural Salt Pan Evaporation",
+          "detail": "Under the 1882 Salt Act, collecting naturally evaporated sea salt without paying government duty was criminalised.",
+          "bigSix": "ethical_dimension",
+          "clue": "Ask why taxing an essential dietary mineral appeared morally indefensible."
+        },
+        {
+          "id": "hs-c10-dispatch-seal",
+          "x": 400,
+          "y": 140,
+          "radius": 50,
+          "label": "Eleven-Point Ultimatum Context",
+          "detail": "Gandhi's 31 January 1930 letter to Viceroy Irwin combined peasant revenue cuts, textile protection, and salt tax abolition to unite urban and rural demands.",
+          "bigSix": "perspective",
+          "clue": "Check which economic groups each demand addressed."
+        }
+      ],
+      "bigSix": ["evidence", "cause_consequence", "ethical_dimension"]
+    },
+    {
+      "id": "src-c10-1919-testimony",
+      "title": "1919 Punjab Inquiry Depositions & Rowlatt Hartal Circulars",
+      "type": "manuscript",
+      "dateLabel": "April 1919",
+      "origin": "Amritsar, Punjab",
+      "plateId": "print-vernacular-broadsheet",
+      "excerpt": "Independent citizen inquiry depositions collected in late 1919 documented narrow walled exits, unannounced martial-law boundaries, and civilian testimonies alongside the colonial Hunter Committee minutes.",
+      "translationNote": "Cross-examination summaries contrasting official military justifications with resident accounts.",
+      "provenance": "1919–1920 Punjab Inquiry & Parliamentary Command Papers.",
+      "reliabilityPrompt": "How does comparing the official Hunter Committee report with the Congress Punjab Inquiry testimonies sharpen a historian's test of bias?",
+      "biasIndicators": [
+        "Military officers framed the assembly as rebellion to justify lethal force.",
+        "Censorship in April 1919 delayed independent telegraph reporting outside Punjab."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-c10-censor",
+          "x": 240,
+          "y": 195,
+          "radius": 55,
+          "label": "Press Censorship & Blackout",
+          "detail": "Telegraph restrictions across Punjab concealed casualty numbers for weeks, deepening nationwide outrage once eyewitness reports surfaced.",
+          "bigSix": "evidence",
+          "clue": "Compare official initial claims against later hospital rosters."
+        },
+        {
+          "id": "hs-c10-deposition",
+          "x": 540,
+          "y": 290,
+          "radius": 60,
+          "label": "Sworn Civilian Depositions",
+          "detail": "Over 1,700 witness statements recorded ordinary merchants, labourers, and villagers attending Baisakhi.",
+          "bigSix": "ethical_dimension",
+          "clue": "Notice how primary depositions restore individual voices without sensationalism."
+        }
+      ],
+      "bigSix": ["evidence", "perspective", "ethical_dimension"]
+    },
+    {
+      "id": "src-c10-nagpur-calcutta-minutes",
+      "title": "Congress Session Resolutions: Calcutta (Sep 1920), Nagpur (Dec 1920) & Madras (1927)",
+      "type": "newspaper",
+      "dateLabel": "1920–1927",
+      "origin": "Calcutta, Nagpur & Madras",
+      "plateId": "print-vernacular-broadsheet",
+      "excerpt": "Between September and December 1920, Congress shifted from cautious debate in Calcutta to full endorsement of Non-Cooperation at Nagpur, creating four-anna memberships and linguistic provincial committees.",
+      "translationNote": "Editorial summary of organisational resolutions published in nationalist weeklies.",
+      "provenance": "All India Congress Committee historical proceedings.",
+      "reliabilityPrompt": "Why was reorganising committees by regional language at Nagpur essential for turning Non-Cooperation into a mass movement?",
+      "biasIndicators": [
+        "Formal resolutions reflect consensus wording while omitting sharp behind-the-scenes disagreements."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-c10-linguistic",
+          "x": 400,
+          "y": 250,
+          "radius": 65,
+          "label": "Linguistic Provincial Structure",
+          "detail": "Conducting local meetings in Bengali, Marathi, Tamil, Hindi, Telugu, and Urdu opened political participation beyond English-educated lawyers.",
+          "bigSix": "significance",
+          "clue": "Link this directly to vernacular newspaper circulation."
+        }
+      ],
+      "bigSix": ["significance", "cause_consequence"]
+    }
+  ],
+  "corroborations": [
+    {
+      "id": "corr-c10-01",
+      "prompt": "Why did Non-Cooperation (1920–22) and Civil Disobedience (1930–34) differ in what participants were asked to do?",
+      "sourceIds": ["src-c10-nagpur-calcutta-minutes", "src-c10-salt-dispatch"],
+      "claim": "Civil Disobedience escalated beyond withdrawing cooperation with colonial institutions to openly breaking specific colonial laws.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Non-Cooperation boycotted titles, schools, courts, and foreign cloth, whereas Civil Disobedience actively broke laws such as the Salt Act and forest regulations.",
+          "isCorrect": true,
+          "feedback": "Correct! That shift from refusal of cooperation to lawful civil defiance marks the crucial escalation between 1920 and 1930.",
+          "bigSixTag": "continuity_change"
+        },
+        {
+          "id": "opt-b",
+          "text": "Non-Cooperation allowed breaking salt laws while Civil Disobedience banned street marches.",
+          "isCorrect": false,
+          "feedback": "Incorrect. The Dandi Salt March of 1930 specifically launched Civil Disobedience by making salt.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "CBSE-10-H2"
+    },
+    {
+      "id": "corr-c10-02",
+      "prompt": "How did different social groups interpret 'Swaraj' during 1920–1932?",
+      "sourceIds": ["src-c10-salt-dispatch", "src-c10-1919-testimony"],
+      "claim": "Diverse classes projected distinct material aspirations onto the shared banner of Swaraj.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Awadh peasants sought taluqdar rent reductions, Assam plantation workers sought freedom to return home, and industrialists sought tariff protection against foreign imports.",
+          "isCorrect": true,
+          "feedback": "Exact! Historians emphasise that mass nationalism united groups who held very different economic expectations.",
+          "bigSixTag": "perspective"
+        },
+        {
+          "id": "opt-b",
+          "text": "Every group held an identical demand for immediate abolition of private trade.",
+          "isCorrect": false,
+          "feedback": "Incorrect. Business groups and peasant tenants often disagreed sharply over property and rent.",
+          "bigSixTag": "perspective"
+        }
+      ],
+      "examTag": "UPSC-Prelims"
+    }
+  ]
+}

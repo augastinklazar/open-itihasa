@@ -1,0 +1,33 @@
+id: "c8-p1-ch03-rise-of-marathas"
+slug: "rise-of-the-marathas"
+grade: 8
+book: "Exploring Society: India and Beyond (Part 1)"
+chapterNumber: "Part 1 Ch. 3"
+title: "The Rise of the Marathas"
+subtitle: "Sahyadri Hill Forts, Ashta Pradhan Governance, and Maritime Swarajya"
+theme: "Tapestry of the Past"
+era: "c. 1645 CE - 1761 CE"
+yearRange: [1645, 1761]
+region: "Western Ghats, Konkan Coast, and Peninsular India"
+syllabus_track: "ncf_se_2026"
+edition_status: "active"
+competencies:
+  - "NCF-C1.5"
+  - "SEIXAS-EVIDENCE"
+  - "SEIXAS-CAUSE"
+archetypes:
+  - "chronicle"
+  - "source-detective"
+  - "map-cartography"
+  - "timeline"
+  - "retrieval"
+bigSixFocus:
+  - "evidence"
+  - "cause_consequence"
+  - "significance"
+plateIds:
+  - "maratha-raigad-bastion"
+estimatedMinutes: 30
+examTags:
+  - "NCF-SE-2026"
+  - "UPSC-Foundation"

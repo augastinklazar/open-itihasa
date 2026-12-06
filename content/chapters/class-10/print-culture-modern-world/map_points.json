@@ -1,0 +1,108 @@
+{
+  "chapterId": "c10-ch05-print-culture",
+  "basemap": "world-trade-routes",
+  "center": [55.0, 30.0],
+  "scale": 190,
+  "points": [
+    {
+      "id": "mp-dunhuang",
+      "name": "Dunhuang (Mogao Cave 17)",
+      "lat": 40.036,
+      "lon": 94.802,
+      "category": "inscription",
+      "era": "Tang Dynasty",
+      "year": 868,
+      "description": "Silk Road oasis cave where the 868 CE woodblock-printed Diamond Sutra scroll survived intact.",
+      "significance": "Earliest dated complete woodblock-printed book bearing a named patron colophon."
+    },
+    {
+      "id": "mp-mainz",
+      "name": "Mainz",
+      "lat": 49.9929,
+      "lon": 8.2473,
+      "category": "trade_hub",
+      "era": "Early Modern Europe",
+      "year": 1455,
+      "description": "Rhine river city where Johann Gutenberg combined cast-metal movable type, oil-based ink, and a screw press.",
+      "significance": "Triggered rapid proliferation of European printing shops across 200+ cities by 1500."
+    },
+    {
+      "id": "mp-serampore",
+      "name": "Serampore (Shrirampur)",
+      "lat": 22.7525,
+      "lon": 88.3426,
+      "category": "settlement",
+      "era": "Colonial Bengal",
+      "year": 1800,
+      "description": "Danish-administered river enclave north of Calcutta where Baptist missionaries and master punch-cutter Panchanan Karmakar cast Indian-script movable fonts.",
+      "plateId": "print-vernacular-broadsheet",
+      "significance": "Supplied Bengali, Devanagari, and other vernacular typefaces across northern and eastern India."
+    },
+    {
+      "id": "mp-calcutta",
+      "name": "Calcutta (Kolkata)",
+      "lat": 22.5726,
+      "lon": 88.3639,
+      "category": "capital",
+      "era": "19th-Century Bengal",
+      "year": 1821,
+      "description": "Hub of Battala woodcut chapbooks, Rammohun Roy's Sambad Kaumudi (1821), Samachar Chandrika, Rashsundari Debi's Amar Jiban (1876), and Amrita Bazar Patrika's 1878 English pivot.",
+      "plateId": "print-vernacular-broadsheet",
+      "significance": "Demonstrated how cheap print reshaped religious reform, women's autobiography, and anti-censorship strategy."
+    },
+    {
+      "id": "mp-bombay",
+      "name": "Bombay (Mumbai)",
+      "lat": 19.076,
+      "lon": 72.8777,
+      "category": "port",
+      "era": "19th-Century Western India",
+      "year": 1822,
+      "description": "Home to early Gujarati and Marathi newspapers including Bombay Samachar (1822) and lithographic presses serving western Indian merchants.",
+      "significance": "Anchored vernacular commercial and civic journalism in western India."
+    },
+    {
+      "id": "mp-pune",
+      "name": "Poona (Pune)",
+      "lat": 18.5204,
+      "lon": 73.8567,
+      "category": "settlement",
+      "era": "19th-Century Maharashtra",
+      "year": 1873,
+      "description": "Centre of social-reform publishing where Jyotiba Phule issued Gulamgiri (1873) and later nationalist editors ran Kesari and Mahratta.",
+      "significance": "Used Marathi print to challenge caste hierarchy and build mass political consciousness."
+    }
+  ],
+  "routes": [
+    {
+      "id": "route-silk-paper-westward",
+      "name": "East-to-West Paper & Block Transmission Corridor",
+      "kind": "overland",
+      "coordinates": [
+        [108.94, 34.34],
+        [94.802, 40.036],
+        [66.97, 39.65],
+        [44.36, 33.31],
+        [12.49, 41.9],
+        [8.2473, 49.9929]
+      ],
+      "era": "8th–15th Century CE",
+      "commodities": ["Mulberry and linen paper", "Woodblock playing cards", "Metallurgical punch craft"],
+      "description": "Paper craft and relief-printing techniques spread westward from China via Central Asia and the Islamic world before converging with European screw presses."
+    },
+    {
+      "id": "route-hooghly-press-corridor",
+      "name": "Hooghly Vernacular Print & Type Axis",
+      "kind": "riverine",
+      "coordinates": [
+        [88.3426, 22.7525],
+        [88.3639, 22.5726],
+        [72.8777, 19.076],
+        [73.8567, 18.5204]
+      ],
+      "era": "1800–1900 CE",
+      "commodities": ["Cast metal type", "Lithographic stones", "Vernacular weeklies"],
+      "description": "Connects early punch-cutting at Serampore and Battala presses in Calcutta with western Indian reformist and nationalist publishing centres."
+    }
+  ]
+}

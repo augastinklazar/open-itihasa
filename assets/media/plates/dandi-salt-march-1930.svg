@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" role="img" aria-labelledby="title-10 desc-10">
+  <title id="title-10">1930 Dandi Salt March Coastal Dispatch &amp; Satyagraha Broadside</title>
+  <desc id="desc-10">Archival broadside depicting the 24-day, 385-kilometer Salt March route from Sabarmati Ashram to Dandi coastal salt pans in March-April 1930.</desc>
+  <rect width="800" height="560" fill="#FBF7EE"/>
+  <rect x="18" y="18" width="764" height="524" fill="none" stroke="#9E7B2F" stroke-width="2"/>
+  <rect x="24" y="24" width="752" height="512" fill="none" stroke="#1B365D" stroke-width="1"/>
+
+  <text x="44" y="54" font-family="Georgia, serif" font-size="11" letter-spacing="2.4" fill="#9E7B2F" font-weight="bold">PLATE X · CIVIL DISOBEDIENCE ARCHIVE · 12 MARCH – 6 APRIL 1930</text>
+  <text x="44" y="82" font-family="Georgia, serif" font-size="22" fill="#1B365D" font-weight="bold">Dandi Salt-Pan Dispatch &amp; Coastal Satyagraha Route</text>
+  <line x1="44" y1="94" x2="756" y2="94" stroke="#9E7B2F" stroke-width="1.2"/>
+
+  <!-- Left: Gujarat Coast Route Map (Sabarmati to Dandi) -->
+  <g transform="translate(46, 114)">
+    <rect x="0" y="0" width="330" height="346" rx="4" fill="#DFECF0" stroke="#1B365D" stroke-width="1.4"/>
+    <!-- Gujarat Coastline Polygon -->
+    <path d="M 88 0 L 330 0 L 330 346 L 232 346 L 222 308 L 210 272 L 194 236 L 178 196 L 160 158 L 130 124 L 98 112 L 88 76 Z" fill="#EFE6D3" stroke="#6B5838" stroke-width="1.8"/>
+    <text x="48" y="226" font-family="Georgia, serif" font-style="italic" font-size="11" fill="#1B365D">Gulf of</text>
+    <text x="42" y="242" font-family="Georgia, serif" font-style="italic" font-size="11" fill="#1B365D">Khambhat</text>
+
+    <!-- Route Line: Sabarmati -> Aslali -> Nadiad -> Anand -> Jambusar -> Bharuch -> Surat -> Navsari -> Dandi -->
+    <path d="M 164 42 L 168 70 L 182 96 L 196 120 L 172 152 L 192 184 L 204 224 L 214 264 L 202 298" fill="none" stroke="#B84A27" stroke-width="3" stroke-dasharray="6 3"/>
+
+    <!-- Route Stops -->
+    <g fill="#1B365D" font-family="sans-serif" font-size="9.5" font-weight="bold">
+      <circle cx="164" cy="42" r="5" fill="#B84A27"/><text x="174" y="45">Sabarmati (12 Mar)</text>
+      <circle cx="182" cy="96" r="3.5"/><text x="190" y="99">Nadiad</text>
+      <circle cx="196" cy="120" r="3.5"/><text x="204" y="123">Anand</text>
+      <circle cx="172" cy="152" r="3.5"/><text x="180" y="155">Jambusar</text>
+      <circle cx="192" cy="184" r="3.5"/><text x="200" y="187">Bharuch</text>
+      <circle cx="204" cy="224" r="3.5"/><text x="212" y="227">Surat</text>
+      <circle cx="214" cy="264" r="3.5"/><text x="222" y="267">Navsari</text>
+      <circle cx="202" cy="298" r="6" fill="#B84A27" stroke="#FBF7EE" stroke-width="1.5"/>
+      <text x="114" y="302" fill="#B84A27" font-size="10.5">Dandi (6 Apr)</text>
+    </g>
+
+    <rect x="14" y="308" width="142" height="28" rx="3" fill="#FBF7EE" stroke="#9E7B2F"/>
+    <text x="85" y="326" text-anchor="middle" font-family="monospace" font-size="10" fill="#1B365D" font-weight="bold">385 km · 24 Days</text>
+  </g>
+
+  <!-- Right: Salt-Pan Crystallization & Navajivan Broadside -->
+  <g transform="translate(394, 114)">
+    <rect x="0" y="0" width="360" height="346" rx="4" fill="#F4EDE0" stroke="#9E7B2F" stroke-width="1.4"/>
+
+    <!-- Coastal Salt Evaporation Pan Illustration -->
+    <g transform="translate(18, 16)">
+      <rect x="0" y="0" width="324" height="148" rx="3" fill="#DDE9ED" stroke="#1B365D"/>
+      <!-- Sea Surf -->
+      <path d="M 0 38 Q 40 28 80 38 T 160 38 T 240 38 T 324 38 L 324 0 L 0 0 Z" fill="#2A627A"/>
+      <path d="M 0 46 Q 40 36 80 46 T 160 46 T 240 46 T 324 46" fill="none" stroke="#FBF7EE" stroke-width="2"/>
+      <!-- Bunded Salt Evaporation Squares -->
+      <rect x="24" y="64" width="84" height="62" fill="#EAE2D0" stroke="#6B5838" stroke-width="2"/>
+      <rect x="120" y="64" width="84" height="62" fill="#EAE2D0" stroke="#6B5838" stroke-width="2"/>
+      <rect x="216" y="64" width="84" height="62" fill="#EAE2D0" stroke="#6B5838" stroke-width="2"/>
+      <!-- Crystalline Salt Mounds -->
+      <polygon points="44,116 66,86 88,116" fill="#FFFFFF" stroke="#B5A48B"/>
+      <polygon points="140,116 162,82 184,116" fill="#FFFFFF" stroke="#B5A48B"/>
+      <polygon points="236,116 258,88 280,116" fill="#FFFFFF" stroke="#B5A48B"/>
+      <text x="162" y="140" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#1B365D" font-weight="bold">Coastal Tidal Salt Pans — Breaking the 1882 Salt Monopoly</text>
+    </g>
+
+    <!-- Archival Dispatch Text -->
+    <g transform="translate(18, 182)">
+      <rect x="0" y="0" width="324" height="146" fill="#FBF7EE" stroke="#9E7B2F"/>
+      <text x="162" y="22" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#B84A27" font-weight="bold">DISPATCH · 6 APRIL 1930 · 06:30 HRS</text>
+      <line x1="16" y1="30" x2="308" y2="30" stroke="#D1C2A5"/>
+      <text x="16" y="50" font-family="sans-serif" font-size="10" fill="#241B10">• 78 original ashram marchers joined by</text>
+      <text x="16" y="66" font-family="sans-serif" font-size="10" fill="#241B10">  thousands along the Gujarat coast.</text>
+      <text x="16" y="86" font-family="sans-serif" font-size="10" fill="#241B10">• Salt chosen as universal symbol uniting</text>
+      <text x="16" y="102" font-family="sans-serif" font-size="10" fill="#241B10">  peasants, artisans, women &amp; coastal towns.</text>
+      <text x="16" y="122" font-family="sans-serif" font-size="10" fill="#1B365D" font-weight="bold">• Parallel satyagraha: Vedaranyam &amp; Dharasana.</text>
+    </g>
+  </g>
+
+  <line x1="44" y1="478" x2="756" y2="478" stroke="#D1C2A5"/>
+  <text x="44" y="502" font-family="monospace" font-size="10.5" fill="#5A4A35">ACCESSION: OI-ARCH-010 | SITE: DANDI, GUJARAT (20.88°N, 72.80°E) | LICENSE: CC0-1.0</text>
+  <text x="44" y="520" font-family="sans-serif" font-size="10" fill="#7A6542">Open Itihasa Clean-Room Archival Reconstruction · NCERT Class 10 &amp; Class 12 National Movement</text>
+</svg>

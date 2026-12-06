@@ -1,0 +1,141 @@
+{
+  "chapterId": "c10-ch05-print-culture",
+  "cards": [
+    {
+      "id": "rc-c10-01",
+      "prompt": "Which material artifact dated 868 CE provides the earliest complete printed book with an explicit patron colophon?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "The woodblock-printed Diamond Sutra scroll from Dunhuang",
+        "Johann Gutenberg's forty-two-line Mainz Bible",
+        "The Serampore Bengali translation of the New Testament",
+        "Al-Biruni's Kitab-ul-Hind manuscript"
+      ],
+      "answer": "The woodblock-printed Diamond Sutra scroll from Dunhuang",
+      "explanation": "Commissioned by Wang Jie on 11 May 868 CE and preserved in Mogao Cave 17, the Diamond Sutra demonstrates mature woodblock printing in Tang China.",
+      "bigSix": "evidence",
+      "competencyCode": "CBSE-10-H5",
+      "examTags": ["CBSE-Board-10"]
+    },
+    {
+      "id": "rc-c10-02",
+      "prompt": "Arrange the following developments in global and Indian print history in strict chronological order: (1) Vernacular Press Act, (2) Gutenberg's Mainz press, (3) Launch of Sambad Kaumudi, (4) Publication of Gulamgiri.",
+      "questionType": "chronology",
+      "difficulty": "standard",
+      "options": [
+        "2 - 3 - 4 - 1",
+        "2 - 4 - 3 - 1",
+        "3 - 2 - 4 - 1",
+        "2 - 3 - 1 - 4"
+      ],
+      "answer": "2 - 3 - 4 - 1",
+      "explanation": "Gutenberg's press operated by c. 1455, Sambad Kaumudi began in 1821, Jyotiba Phule published Gulamgiri in 1873, and the Vernacular Press Act passed in 1878.",
+      "bigSix": "continuity_change",
+      "competencyCode": "CBSE-10-H5",
+      "examTags": ["CBSE-Board-10"]
+    },
+    {
+      "id": "rc-c10-03",
+      "prompt": "Why did Amrita Bazar Patrika convert overnight from a bilingual Bengali-English weekly into an English-only newspaper in 1878?",
+      "questionType": "source_inference",
+      "difficulty": "standard",
+      "options": [
+        "Because Act IX of 1878 empowered magistrates to seize Indian-language presses while exempting English-language papers",
+        "Because Bengali movable type punches were banned across the Danish enclave of Serampore",
+        "Because Lord Ripon required every Calcutta periodical to print solely in English",
+        "Because paper mills stopped supplying rag paper to vernacular journals"
+      ],
+      "answer": "Because Act IX of 1878 empowered magistrates to seize Indian-language presses while exempting English-language papers",
+      "explanation": "By switching to English type before enforcement, the Ghosh brothers placed their newspaper outside the statutory reach of the Vernacular Press Act.",
+      "bigSix": "cause_consequence",
+      "competencyCode": "SEIXAS-EVIDENCE",
+      "examTags": ["CBSE-Board-10", "Media-Literacy"]
+    },
+    {
+      "id": "rc-c10-04",
+      "prompt": "Assertion (A): Nineteenth-century Bengali printing unified all Calcutta intellectuals behind Rammohun Roy's reform programme. Reason (R): Traditionalists launched rival weeklies such as Samachar Chandrika to dispute reformist arguments.",
+      "questionType": "assertion_reason",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "A is false, but R is true",
+        "Both A and R are true, and R explains A",
+        "Both A and R are true, but R does not explain A",
+        "A is true, but R is false"
+      ],
+      "answer": "A is false, but R is true",
+      "explanation": "Print sharpened public contestation rather than enforcing uniformity; Samachar Chandrika emerged specifically to oppose the positions advocated in Sambad Kaumudi.",
+      "bigSix": "perspective",
+      "competencyCode": "SEIXAS-PERSPECTIVES",
+      "examTags": ["CBSE-Board-10", "UPSC-Foundation"]
+    },
+    {
+      "id": "rc-c10-05",
+      "prompt": "Which city served as the 1800 Danish-protected river enclave where Panchanan Karmakar helped cut early cast-metal Bengali and Devanagari typefaces?",
+      "questionType": "map_identification",
+      "difficulty": "standard",
+      "options": [
+        "Serampore",
+        "Poona",
+        "Mainz",
+        "Bombay"
+      ],
+      "answer": "Serampore",
+      "explanation": "Located upstream of Calcutta on the Hooghly River, Serampore housed the Mission Press where Indian punch-cutters cast type for multiple South Asian scripts.",
+      "bigSix": "significance",
+      "competencyCode": "CBSE-10-H5",
+      "examTags": ["CBSE-Board-10"]
+    },
+    {
+      "id": "rc-c10-06",
+      "prompt": "What historical shift is demonstrated by Rashsundari Debi's Amar Jiban (1876) and Jyotiba Phule's Gulamgiri (1873) together?",
+      "questionType": "source_inference",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Low-cost regional print allowed women and anti-caste thinkers to author public critiques beyond elite scribal circles",
+        "Colonial officials subsidised all Marathi and Bengali autobiographies to spread missionary education",
+        "Woodblock printing replaced metal type across nineteenth-century Maharashtra and Bengal",
+        "Print culture remained confined exclusively to male university graduates in port capitals"
+      ],
+      "answer": "Low-cost regional print allowed women and anti-caste thinkers to author public critiques beyond elite scribal circles",
+      "explanation": "Both works illustrate how vernacular print lowered barriers to authorship, enabling self-taught women and anti-caste reformers to reach mass audiences.",
+      "bigSix": "continuity_change",
+      "competencyCode": "SEIXAS-PERSPECTIVES",
+      "examTags": ["CBSE-Board-10", "Media-Literacy"]
+    },
+    {
+      "id": "rc-c10-07",
+      "prompt": "Assertion (A): Early European printed books immediately abandoned all visual conventions of medieval manuscripts. Reason (R): Printers initially left blank margins for hand-drawn borders and imitated handwritten Gothic letterforms.",
+      "questionType": "assertion_reason",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "A is false, but R is true",
+        "Both A and R are true, and R explains A",
+        "A is true, but R is false",
+        "Both A and R are false"
+      ],
+      "answer": "A is false, but R is true",
+      "explanation": "Incunabula (early printed books) deliberately resembled handwritten manuscripts so elite buyers would accept mechanical copies as authentic books.",
+      "bigSix": "continuity_change",
+      "competencyCode": "CBSE-10-H5",
+      "examTags": ["CBSE-Board-10", "Source-Criticism"]
+    },
+    {
+      "id": "rc-c10-08",
+      "prompt": "Which pair correctly connects a primary print bias indicator with its historical context?",
+      "questionType": "source_inference",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Exempting English dailies in Act IX of 1878 -> colonial fear of mass vernacular solidarity",
+        "Wang Jie's 868 CE colophon -> complaint against European olive-press tariffs",
+        "Samachar Chandrika -> unconditional defence of abolishing customary rituals",
+        "Battala chapbooks -> exclusively Latin liturgical treatises for Mainz clerics"
+      ],
+      "answer": "Exempting English dailies in Act IX of 1878 -> colonial fear of mass vernacular solidarity",
+      "explanation": "Evaluating who a press law exempts exposes the political anxieties of the issuing state.",
+      "bigSix": "evidence",
+      "competencyCode": "SEIXAS-EVIDENCE",
+      "examTags": ["Media-Literacy", "Source-Criticism"]
+    }
+  ]
+}

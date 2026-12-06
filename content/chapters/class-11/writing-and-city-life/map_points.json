@@ -1,0 +1,109 @@
+{
+  "chapterId": "c11-t01-writing-city-life",
+  "basemap": "world-trade-routes",
+  "center": [54.0, 30.0],
+  "scale": 340,
+  "points": [
+    {
+      "id": "mp-uruk",
+      "name": "Uruk (Warka)",
+      "lat": 31.3222,
+      "lon": 45.6361,
+      "category": "capital",
+      "era": "Uruk Period (c. 3500–3000 BCE)",
+      "year": -3200,
+      "description": "Early southern Mesopotamian temple city featuring the Eanna and White Temple precincts, proto-cuneiform tablets, and the carved marble Warka Head.",
+      "plateId": "uruk-cuneiform-tablet",
+      "significance": "Site of the earliest large-scale urban expansion and administrative clay accounting."
+    },
+    {
+      "id": "mp-ur",
+      "name": "Ur (Tell el-Muqayyar)",
+      "lat": 30.9628,
+      "lon": 46.1031,
+      "category": "port",
+      "era": "Early Dynastic to Ur III (c. 2600–2000 BCE)",
+      "year": -2500,
+      "description": "Southern port and ziggurat city excavated for narrow winding lanes, courtyard houses with clay drains, royal tombs, and Dilmun/Meluhha maritime receipts.",
+      "plateId": "uruk-cuneiform-tablet",
+      "significance": "Illustrates dense organic Mesopotamian residential layout contrasted with Harappan grid plans."
+    },
+    {
+      "id": "mp-mari",
+      "name": "Mari (Tell Hariri)",
+      "lat": 34.5494,
+      "lon": 40.8897,
+      "category": "trade_hub",
+      "era": "Old Babylonian (c. 1800 BCE)",
+      "year": -1800,
+      "description": "Strategic Middle Euphrates trading city between southern alluvium and northern Syria/Anatolia; its palace yielded over 20,000 cuneiform clay tablets.",
+      "significance": "Demonstrates river toll administration and coexistence between sedentary towns and pastoral herders."
+    },
+    {
+      "id": "mp-dilmun",
+      "name": "Dilmun (Bahrain)",
+      "lat": 26.2285,
+      "lon": 50.586,
+      "category": "port",
+      "era": "Bronze Age (c. 2500–1800 BCE)",
+      "year": -2200,
+      "description": "Persian Gulf island entrepot mediating copper shipments from Magan (Oman) and carnelian/ivory from Meluhha (Indus Basin) to Ur.",
+      "significance": "Key maritime transshipment hub connecting Mesopotamian and Harappan trade networks."
+    },
+    {
+      "id": "mp-mohenjodaro",
+      "name": "Mohenjo-daro (Meluhha Comparative Hub)",
+      "lat": 27.3242,
+      "lon": 68.1389,
+      "category": "settlement",
+      "era": "Mature Harappan (c. 2600–1900 BCE)",
+      "year": -2400,
+      "description": "Grid-planned Indus city with baked-brick street drains, Great Bath, and steatite unicorn seals, offering a Bronze Age urban contrast with Ur and Uruk.",
+      "plateId": "harappan-unicorn-seal",
+      "significance": "Anchor site for comparative Bronze Age urban morphology and long-distance seal evidence."
+    },
+    {
+      "id": "mp-harappa",
+      "name": "Harappa",
+      "lat": 30.6289,
+      "lon": 72.864,
+      "category": "settlement",
+      "era": "Mature Harappan (c. 2600–1900 BCE)",
+      "year": -2400,
+      "description": "Major Ravi-basin urban centre exhibiting standardised 1:2:4 brick ratios, chert weight systems, and craft workshops linked westward through trade.",
+      "plateId": "harappan-unicorn-seal",
+      "significance": "Demonstrates standardised civic infrastructure without surviving Mesopotamian-style temple archives."
+    }
+  ],
+  "routes": [
+    {
+      "id": "route-euphrates-corridor",
+      "name": "Euphrates Riverine Timber & Grain Corridor",
+      "kind": "riverine",
+      "coordinates": [
+        [40.8897, 34.5494],
+        [44.4209, 32.5364],
+        [45.6361, 31.3222],
+        [46.1031, 30.9628]
+      ],
+      "era": "c. 3200–1750 BCE",
+      "commodities": ["Barley", "Woollen textiles", "Anatolian copper", "Levantine cedar"],
+      "description": "Waterborne transport lowered overland haulage costs, linking northern timber and metal sources through Mari down to Uruk and Ur."
+    },
+    {
+      "id": "route-gulf-meluhha",
+      "name": "Ur–Dilmun–Meluhha Bronze Age Maritime Axis",
+      "kind": "maritime",
+      "coordinates": [
+        [46.1031, 30.9628],
+        [50.586, 26.2285],
+        [56.25, 25.25],
+        [67.0, 24.85],
+        [68.1389, 27.3242]
+      ],
+      "era": "c. 2600–1800 BCE",
+      "commodities": ["Copper (Magan)", "Carnelian & lapis", "Ivory", "Mesopotamian wool & oil"],
+      "description": "Seasonal coastal shipping carried Harappan beads, weights, and timber across the Persian Gulf to southern Mesopotamian ports."
+    }
+  ]
+}

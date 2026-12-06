@@ -1,0 +1,116 @@
+{
+  "chapterId": "c8-p1-ch03-rise-of-marathas",
+  "basemap": "india-soi-verified",
+  "center": [76.5, 18.5],
+  "scale": 1400,
+  "points": [
+    {
+      "id": "pt-raigad",
+      "name": "Raigad Fort",
+      "lat": 18.2347,
+      "lon": 73.4408,
+      "category": "capital",
+      "era": "Maratha Swarajya",
+      "year": 1674,
+      "description": "Sahyadri hill-top capital where Chhatrapati Shivaji Maharaj celebrated his 1674 coronation and established the Ashta Pradhan council.",
+      "isBoardMapPoint": true,
+      "boardPrompt": "Locate the Sahyadri mountain capital of the 1674 Maratha coronation.",
+      "plateId": "maratha-raigad-bastion",
+      "significance": "Commanded passes linking the Pune plateau (Desh) to Konkan coastal ports."
+    },
+    {
+      "id": "pt-pratapgad",
+      "name": "Pratapgad Fort",
+      "lat": 17.9372,
+      "lon": 73.5778,
+      "category": "battle",
+      "era": "Maratha Swarajya",
+      "year": 1659,
+      "description": "Ridge fort near Mahabaleshwar overseeing the Par Ghat pass where Afzal Khan's Bijapuri expedition was defeated in 1659.",
+      "isBoardMapPoint": false,
+      "plateId": "maratha-raigad-bastion",
+      "significance": "Demonstrated how Sahyadri topography neutralized heavy plains cavalry."
+    },
+    {
+      "id": "pt-sindhudurg",
+      "name": "Sindhudurg Sea Fort (Malvan)",
+      "lat": 16.0405,
+      "lon": 73.4586,
+      "category": "port",
+      "era": "Maratha Navy",
+      "year": 1667,
+      "description": "48-acre island fortress built on Kurte reef off Malvan with lead-mortared stone walls.",
+      "isBoardMapPoint": false,
+      "plateId": "maratha-raigad-bastion",
+      "significance": "Anchored Maratha coastal shipbuilding and challenged European and Siddi sea power."
+    },
+    {
+      "id": "pt-pune",
+      "name": "Pune (Shaniwar Wada)",
+      "lat": 18.5196,
+      "lon": 73.8553,
+      "category": "capital",
+      "era": "Maratha Confederacy",
+      "year": 1732,
+      "description": "Administrative seat of the Peshwas from Baji Rao I onward, coordinating Confederacy diplomacy and postal networks.",
+      "isBoardMapPoint": true,
+      "boardPrompt": "Locate the 18th-century administrative seat of the Peshwas in Maharashtra.",
+      "significance": "Served as diplomatic hub for Pune, Holkar, Scindia, Gaekwad, and Bhonsle branches."
+    },
+    {
+      "id": "pt-gingee",
+      "name": "Gingee (Jinji) Fort",
+      "lat": 12.2504,
+      "lon": 79.4177,
+      "category": "monument",
+      "era": "Deccan Resistance",
+      "year": 1690,
+      "description": "Three-hill granite fortress in Tamil Nadu that sheltered Rajaram Chhatrapati during the 1690-1698 siege.",
+      "isBoardMapPoint": false,
+      "significance": "Proved Maratha political continuity across peninsular India even while Maharashtra faced imperial invasion."
+    },
+    {
+      "id": "pt-surat",
+      "name": "Surat",
+      "lat": 21.1702,
+      "lon": 72.8311,
+      "category": "trade_hub",
+      "era": "17th Century",
+      "year": 1664,
+      "description": "Premier Mughal oceanic port on the Tapi estuary raided strategically in 1664 and 1670 to fund fort construction.",
+      "isBoardMapPoint": false,
+      "significance": "Demonstrated long-range light-cavalry reach and asymmetric fiscal warfare."
+    }
+  ],
+  "routes": [
+    {
+      "id": "route-konkan-naval-patrol",
+      "name": "Konkan Sea-Fort & Naval Corridor",
+      "kind": "maritime",
+      "coordinates": [
+        [72.8311, 21.1702],
+        [72.88, 18.64],
+        [73.32, 16.56],
+        [73.4586, 16.0405]
+      ],
+      "era": "1664–1755 CE",
+      "commodities": ["Timber", "Salt", "Spices", "Naval stores"],
+      "description": "Coastal shipping lane connecting Kolaba (Alibag), Vijaydurg, and Sindhudurg patrols."
+    },
+    {
+      "id": "route-southern-digvijaya",
+      "name": "Deccan-to-Gingee Strategic Corridor",
+      "kind": "overland",
+      "coordinates": [
+        [73.4408, 18.2347],
+        [75.71, 16.83],
+        [78.4867, 17.385],
+        [79.1318, 10.7828],
+        [79.4177, 12.2504]
+      ],
+      "era": "1677–1698 CE",
+      "commodities": ["Cavalry columns", "Diplomatic dispatches", "Treasury remittances"],
+      "description": "Peninsular corridor linking the Sahyadri core to Gingee and Thanjavur in Tamil country."
+    }
+  ]
+}

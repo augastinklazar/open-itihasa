@@ -1,0 +1,204 @@
+{
+  "chapterId": "c12-t11-mahatma-gandhi",
+  "sources": [
+    {
+      "id": "src-fortnightly-vs-dandi-dispatch-1930",
+      "title": "Dandi Salt March: Colonial Fortnightly Report vs. Sabarmati Dispatch (1930)",
+      "type": "official_dispatch",
+      "dateLabel": "March – April 1930",
+      "origin": "Bombay Presidency Home Department & Sabarmati–Dandi Route",
+      "plateId": "dandi-salt-march-1930",
+      "excerpt": "Colonial Fortnightly Report (late March 1930): Mr. Gandhi's pedestrian tour through Kheda and Broach districts attracts curious villagers, yet District Collectors anticipate the theatrical salt gesture will dissipate once monsoon winds arrive. Nationalist Press Dispatch (6 April 1930): Across 240 miles, village headmen tendered resignations along the Sabarmati–Dandi route; by dawn at Dandi beach, natural salt crust collected in open defiance of the Salt Act signalled coordinated coastal satyagraha from Bombay to Vedaranyam.",
+      "translationNote": "Clean-room comparative archival digest contrasting Home Department Fortnightly intelligence assessments with contemporary press dispatches.",
+      "provenance": "National Archives of India (Home Political files, 1930) paired with Young India and Bombay Chronicle coverage of the 24-day Salt March.",
+      "reliabilityPrompt": "Why did early March 1930 colonial Fortnightly Reports underestimate the political reach of the Salt March?",
+      "biasIndicators": [
+        "Colonial officials framed rural turnout as passive curiosity ('theatrical tour') to reassure Delhi superiors",
+        "Nationalist press foregrounded mass resignations while sometimes understating local caste and police pressures"
+      ],
+      "hotspots": [
+        {
+          "id": "hs-dandi-route",
+          "x": 236,
+          "y": 266,
+          "radius": 34,
+          "label": "240-Mile Sabarmati-to-Dandi March Line",
+          "detail": "Twenty-four daily halts from Sabarmati through Nadiad, Anand, Bharuch, and Surat gave press correspondents and local Congress workers time to mobilise villagers.",
+          "bigSix": "cause_consequence",
+          "clue": "Trace the dashed red march corridor along the Gujarat coast."
+        },
+        {
+          "id": "hs-dandi-salt-law",
+          "x": 574,
+          "y": 212,
+          "radius": 34,
+          "label": "Monopoly Salt Tax Repeal Target",
+          "detail": "Breaking the 1882 Salt Monopoly at coastal evaporation pans targeted an essential household staple taxed across every region and class.",
+          "bigSix": "significance",
+          "clue": "Inspect the three bunded salt evaporation squares on the upper right."
+        },
+        {
+          "id": "hs-dandi-intelligence",
+          "x": 574,
+          "y": 365,
+          "radius": 32,
+          "label": "Fortnightly Intelligence Blind Spot",
+          "detail": "While secret police summaries initially dismissed the march as harmless spectacle, 6 April dispatches showed thousands joining coastal defiance.",
+          "bigSix": "evidence",
+          "clue": "Read the 6 April 1930 dispatch panel below the salt pans."
+        }
+      ],
+      "bigSix": ["evidence", "perspective", "cause_consequence"]
+    },
+    {
+      "id": "src-dharasana-testimony-1930",
+      "title": "Dharasana Salt Works: Webb Miller Eyewitness Cable & Official Statement (May 1930)",
+      "type": "newspaper",
+      "dateLabel": "21 May 1930",
+      "origin": "Dharasana, Surat District (Gujarat)",
+      "plateId": "dandi-salt-march-1930",
+      "excerpt": "Webb Miller Dispatch (United Press): Column after column of unarmed volunteers under Sarojini Naidu walked calmly toward the salt depot barbed wire; none raised an arm to ward off steel-shod lathis, and wounded marchers were carried on stretchers to improvised sheds without breaking non-violent ranks. Official Communique: Police exercised necessary minimum force to disperse an illegal trespass, noting few grave injuries.",
+      "translationNote": "Trauma-informed, non-sensationalised clean-room summary of Webb Miller's documented May 1930 cable contrasted with government press notes.",
+      "provenance": "Published internationally via United Press (May 1930) alongside Government of Bombay press communiques.",
+      "reliabilityPrompt": "How did international eyewitness cables at Dharasana undermine colonial legitimacy even when police held physical control of the salt pans?",
+      "biasIndicators": [
+        "Official communique employs neutral bureaucratic phrasing ('minimum force', 'illegal trespass') to obscure severe injuries",
+        "Foreign wire dispatches depended on colonial telegraph censorship workarounds before reaching London and New York papers"
+      ],
+      "hotspots": [
+        {
+          "id": "hs-dhar-discipline",
+          "x": 574,
+          "y": 418,
+          "radius": 32,
+          "label": "Parallel Satyagraha: Dharasana & Vedaranyam",
+          "detail": "Volunteers' disciplined refusal to strike back at Dharasana exposed the asymmetry between moral protest and armed coercion before global observers.",
+          "bigSix": "ethical_dimension",
+          "clue": "Check the bold final bullet inside the 6 April dispatch box."
+        },
+        {
+          "id": "hs-dhar-censor",
+          "x": 248,
+          "y": 412,
+          "radius": 30,
+          "label": "Coastal Dispatches & Global Wire",
+          "detail": "After Dandi (6 April), coastal satyagraha spread southward to Dharasana while foreign wire correspondents bypassed inland telegraph delays.",
+          "bigSix": "evidence",
+          "clue": "Inspect the Dandi coastal terminus at the bottom of the route map."
+        }
+      ],
+      "bigSix": ["ethical_dimension", "evidence", "perspective"]
+    },
+    {
+      "id": "src-quit-india-1942-underground",
+      "title": "August 1942 Broadsheet & Prati Sarkar Record (Quit India Movement)",
+      "type": "newspaper",
+      "dateLabel": "August – November 1942",
+      "origin": "Bombay (Gowalia Tank) & Satara District",
+      "plateId": "print-vernacular-broadsheet",
+      "excerpt": "Clandestine Cyclostyled Bulletin (August 1942): With Congress leaders detained overnight under Defence of India Rules, citizens in towns and villages must act as their own guides—boycotting colonial courts, relaying verified news via underground radio, and sustaining parallel village administration in Satara and Midnapore. Viceroy Linlithgow Telegram to Churchill (31 August 1942): Described the disturbance as the gravest rebellion faced by British authority since 1857.",
+      "translationNote": "Clean-room pairing of 1942 underground cyclostyled leaflets and high-level colonial war-cabinet telegrams.",
+      "provenance": "Compiled from 1942 Bombay clandestine bulletins, Usha Mehta's Congress Radio transcripts, and Transfer of Power cabinet telegrams.",
+      "reliabilityPrompt": "What does Viceroy Linlithgow's comparison to 1857 reveal about the scale of the 1942 uprising after top Congress leaders were jailed?",
+      "biasIndicators": [
+        "Underground broadsheets emphasise popular unity while masking debates between non-violent and sabotage factions",
+        "Linlithgow's secret telegram speaks far more candidly about imperial vulnerability than public BBC wartime broadcasts"
+      ],
+      "hotspots": [
+        {
+          "id": "hs-qi-radio",
+          "x": 180,
+          "y": 385,
+          "radius": 30,
+          "label": "Clandestine Cyclostyle & Type Network",
+          "detail": "When mainstream newspapers were censored under wartime rules, secret hand-cranked stencils, underground presses, and mobile radio transmitters sustained coordination.",
+          "bigSix": "cause_consequence",
+          "clue": "Look at the composing stick and press bed on the left."
+        },
+        {
+          "id": "hs-qi-prati",
+          "x": 453,
+          "y": 332,
+          "radius": 32,
+          "label": "Parallel Local Governments (Prati Sarkar)",
+          "detail": "In Satara (Maharashtra) and Tamluk/Midnapore (Bengal), local networks ran Nyayadan Mandals (people's courts) and grain relief after colonial policing collapsed.",
+          "bigSix": "significance",
+          "clue": "Check the boxed operational shift callout in column 1."
+        },
+        {
+          "id": "hs-qi-telegram",
+          "x": 683,
+          "y": 362,
+          "radius": 30,
+          "label": "Wartime Censorship vs. Private Telegrams",
+          "detail": "Secret dispatches to London admitted the 1942 crisis rivalled 1857, contradicting official wartime censorship claims of calm.",
+          "bigSix": "evidence",
+          "clue": "Inspect the censorship alert box at the lower right."
+        }
+      ],
+      "bigSix": ["evidence", "significance", "cause_consequence"]
+    }
+  ],
+  "corroborations": [
+    {
+      "id": "corr-c12-official-vs-eyewitness",
+      "prompt": "Cross-examine the March 1930 Colonial Fortnightly Report with Webb Miller's May 1930 Dharasana cable and Linlithgow's 1942 private telegram.",
+      "sourceIds": ["src-fortnightly-vs-dandi-dispatch-1930", "src-dharasana-testimony-1930", "src-quit-india-1942-underground"],
+      "claim": "Claim: Public colonial press releases and Fortnightly Reports give historians an unbiased, complete measure of nationalist support.",
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "Refuted: Public colonial releases routinely minimised protest scale and police force ('theatrical tour', 'minimum force'), whereas private telegrams (1942) and independent wire cables (Dharasana) expose deep administrative alarm.",
+          "isCorrect": true,
+          "feedback": "Exact UPSC/CUET source-criticism reasoning. Comparing public state communiques against private official cables and independent press reports reveals both bias and reality.",
+          "bigSixTag": "evidence"
+        },
+        {
+          "id": "opt-2",
+          "text": "Confirmed: Viceroys always published identical assessments in public communiques and secret War Cabinet telegrams.",
+          "isCorrect": false,
+          "feedback": "Contradicted by Linlithgow's private 31 August 1942 telegram to Churchill admitting the gravest crisis since 1857.",
+          "bigSixTag": "perspective"
+        },
+        {
+          "id": "opt-3",
+          "text": "Confirmed: The Salt March ended without spreading beyond Sabarmati and Dandi.",
+          "isCorrect": false,
+          "feedback": "Incorrect. Coastal salt satyagraha immediately expanded across India and continued at Dharasana after Gandhi's arrest.",
+          "bigSixTag": "cause_consequence"
+        }
+      ],
+      "examTag": "CUET-314"
+    },
+    {
+      "id": "corr-c12-1942-leadership",
+      "prompt": "Evaluate the 1942 underground broadsheet evidence regarding how the Quit India movement functioned after 9 August 1942.",
+      "sourceIds": ["src-quit-india-1942-underground"],
+      "claim": "Claim: Arresting Gandhi and the entire Congress Working Committee on 9 August 1942 immediately ended the Quit India uprising.",
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "Refuted: Pre-dawn arrests triggered decentralised leadership by younger activists, women broadcasters (Congress Radio), and autonomous parallel governments in pockets like Satara and Midnapore.",
+          "isCorrect": true,
+          "feedback": "Accurate historical synthesis. 1942 became a genuinely mass, leader-independent surge even under severe wartime suppression.",
+          "bigSixTag": "cause_consequence"
+        },
+        {
+          "id": "opt-2",
+          "text": "Confirmed: No strikes, parallel governments, or underground bulletins occurred anywhere in India after 9 August 1942.",
+          "isCorrect": false,
+          "feedback": "False. Student strikes, underground radio, and Satara's Prati Sarkar persisted well into 1943–44.",
+          "bigSixTag": "evidence"
+        },
+        {
+          "id": "opt-3",
+          "text": "Confirmed: The Cripps Mission satisfied Congress demands in April 1942, preventing any protest.",
+          "isCorrect": false,
+          "feedback": "Incorrect. The breakdown of the Cripps talks directly preceded the August 1942 Quit India resolution.",
+          "bigSixTag": "significance"
+        }
+      ],
+      "examTag": "UPSC-Prelims"
+    }
+  ]
+}

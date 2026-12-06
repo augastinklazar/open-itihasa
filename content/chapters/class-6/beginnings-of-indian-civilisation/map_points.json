@@ -1,0 +1,108 @@
+{
+  "chapterId": "c6-ch06-beginnings-civilisation",
+  "basemap": "india-physical-relief",
+  "center": [71.5, 26.5],
+  "scale": 1650,
+  "points": [
+    {
+      "id": "mp-c6-harappa",
+      "name": "Harappa",
+      "lat": 30.6310,
+      "lon": 72.8650,
+      "category": "settlement",
+      "era": "Mature Harappan",
+      "year": -2500,
+      "description": "First excavated site (1921) along an old channel of the Ravi River; planned citadel, granaries, and bead workshops.",
+      "plateId": "harappan-unicorn-seal",
+      "significance": "Gave the entire Bronze Age civilisation its archaeological name."
+    },
+    {
+      "id": "mp-c6-mohenjodaro",
+      "name": "Mohenjo-daro",
+      "lat": 27.3242,
+      "lon": 68.1389,
+      "category": "settlement",
+      "era": "Mature Harappan",
+      "year": -2450,
+      "description": "Lower Indus metropolis featuring the Great Bath, gridded brick streets, deep wells, and covered street drains.",
+      "plateId": "harappan-unicorn-seal",
+      "significance": "Exemplifies civic water supply and sanitation engineering."
+    },
+    {
+      "id": "mp-c6-dholavira",
+      "name": "Dholavira",
+      "lat": 23.8867,
+      "lon": 70.2133,
+      "category": "settlement",
+      "era": "Mature Harappan",
+      "year": -2400,
+      "description": "Tri-partite stone-walled city on Khadir Bet in Kachchh famous for 16 interconnected water reservoirs and a 10-sign inscription.",
+      "plateId": "dholavira-reservoirs",
+      "significance": "UNESCO World Heritage showcase of arid-zone water harvesting."
+    },
+    {
+      "id": "mp-c6-lothal",
+      "name": "Lothal",
+      "lat": 22.5214,
+      "lon": 72.2494,
+      "category": "port",
+      "era": "Mature Harappan",
+      "year": -2200,
+      "description": "Coastal trading town near the Gulf of Khambhat with a baked-brick tidal dockyard, warehouse, and carnelian bead factory.",
+      "plateId": "lothal-dockyard-plan",
+      "significance": "Anchored Harappan maritime links across the Arabian Sea."
+    },
+    {
+      "id": "mp-c6-kalibangan",
+      "name": "Kalibangan",
+      "lat": 29.4730,
+      "lon": 74.1300,
+      "category": "settlement",
+      "era": "Early–Mature Harappan",
+      "year": -2600,
+      "description": "Located along the dry Ghaggar (Sarasvati) channel in Rajasthan; preserves the earliest ploughed agricultural field with dual-grid furrows.",
+      "significance": "Direct archaeological proof of multi-crop winter/summer ploughing."
+    },
+    {
+      "id": "mp-c6-rakhigarhi",
+      "name": "Rakhigarhi",
+      "lat": 29.2886,
+      "lon": 76.1136,
+      "category": "settlement",
+      "era": "Early–Mature Harappan",
+      "year": -2550,
+      "description": "Largest known Harappan settlement cluster in the Ghaggar-Hakra plain of Haryana with fire altars and craft quarters.",
+      "significance": "Demonstrates dense urban development east of the Indus."
+    }
+  ],
+  "routes": [
+    {
+      "id": "rt-c6-sarasvati-corridor",
+      "name": "Ghaggar–Indus Overland & Riverine Corridor",
+      "kind": "riverine",
+      "coordinates": [
+        [76.1136, 29.2886],
+        [74.1300, 29.4730],
+        [72.8650, 30.6310],
+        [68.1389, 27.3242]
+      ],
+      "era": "c. 2600–1900 BCE",
+      "commodities": ["Chert blades", "Grains", "Terracotta goods", "Copper tools"],
+      "description": "Riverine and bullock-cart network linking Haryana and Rajasthan settlements with Indus cities."
+    },
+    {
+      "id": "rt-c6-khambhat-maritime",
+      "name": "Gujarat Coastal & Arabian Sea Link",
+      "kind": "maritime",
+      "coordinates": [
+        [72.2494, 22.5214],
+        [70.2133, 23.8867],
+        [67.0100, 24.8600],
+        [58.5400, 23.6100]
+      ],
+      "era": "c. 2400–1900 BCE",
+      "commodities": ["Carnelian beads", "Shell bangles", "Omani copper", "Timber"],
+      "description": "Coastal sailing route connecting Lothal and Dholavira toward Makran and Magan (Oman)."
+    }
+  ]
+}

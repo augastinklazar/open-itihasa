@@ -1,0 +1,60 @@
+backend:
+  name: github
+  repo: augastinklazar/open-itihasa
+  branch: main
+
+media_folder: assets/media/plates
+public_folder: /open-itihasa/media/plates
+
+collections:
+  - name: chapter_meta
+    label: Chapter Cartridges (Metadata)
+    folder: content/chapters
+    path: "{{slug}}/meta"
+    extension: yaml
+    format: yaml
+    create: true
+    nested:
+      depth: 3
+    fields:
+      - { label: "Chapter ID", name: "id", widget: "string" }
+      - { label: "Slug", name: "slug", widget: "string" }
+      - { label: "Class / Grade", name: "grade", widget: "number", min: 6, max: 12 }
+      - { label: "Book", name: "book", widget: "string" }
+      - { label: "Chapter Number", name: "chapterNumber", widget: "string" }
+      - { label: "Title", name: "title", widget: "string" }
+      - { label: "Theme", name: "theme", widget: "string" }
+      - { label: "Era", name: "era", widget: "string" }
+      - label: "Syllabus Track"
+        name: "syllabus_track"
+        widget: "select"
+        options: ["ncf_se_2026", "legacy_cbse_2025", "cuet_314", "upsc_foundation"]
+      - label: "Edition Status"
+        name: "edition_status"
+        widget: "select"
+        options: ["active", "under_revision", "archived"]
+      - { label: "Status Note", name: "statusNote", widget: "text", required: false }
+      - { label: "Competencies", name: "competencies", widget: "list" }
+      - { label: "Archetypes", name: "archetypes", widget: "list" }
+
+  - name: syllabi
+    label: Syllabus Manifests
+    folder: content/syllabi
+    extension: json
+    format: json
+    create: false
+    fields:
+      - { label: "Version", name: "version", widget: "string" }
+      - { label: "Track", name: "track", widget: "string" }
+      - { label: "Label", name: "label", widget: "string" }
+      - { label: "Notes", name: "notes", widget: "text", required: false }
+
+  - name: locales
+    label: UI Translations (7 Languages)
+    folder: content/locales
+    extension: json
+    format: json
+    create: false
+    fields:
+      - { label: "App", name: "app", widget: "object" }
+      - { label: "Navigation", name: "nav", widget: "object" }

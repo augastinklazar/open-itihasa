@@ -1,0 +1,124 @@
+{
+  "chapterId": "c8-p1-ch03-rise-of-marathas",
+  "cards": [
+    {
+      "id": "rc-c8-01",
+      "prompt": "How did Chauth differ from Sardeshmukhi in the Maratha revenue system?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "Chauth was a 25% levy collected on neighbouring non-Swarajya territories in return for protection from raids, whereas Sardeshmukhi was an additional 10% claim based on hereditary overlordship.",
+        "Chauth was a temple tax inside Raigad, while Sardeshmukhi funded European ships.",
+        "Chauth applied only to saltpans, whereas Sardeshmukhi applied only to iron mines.",
+        "Both were fixed head-taxes paid solely by soldiers."
+      ],
+      "answer": "Chauth was a 25% levy collected on neighbouring non-Swarajya territories in return for protection from raids, whereas Sardeshmukhi was an additional 10% claim based on hereditary overlordship.",
+      "explanation": "Outside core Swarajya, Maratha treaties assessed one-fourth (chauthai) and one-tenth (sardeshmukhi) of standard imperial revenue.",
+      "bigSix": "evidence",
+      "competencyCode": "NCF-C1.5",
+      "examTags": ["NCF-SE-2026"]
+    },
+    {
+      "id": "rc-c8-02",
+      "prompt": "In the Ashta Pradhan council established at Raigad, which minister oversaw state income, expenditure, and fort accounts?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "Amatya (Mazumdar)",
+        "Sumant (Dabir)",
+        "Panditrao",
+        "Senapati"
+      ],
+      "answer": "Amatya (Mazumdar)",
+      "explanation": "The Amatya audited treasury accounts, while Sumant handled foreign diplomacy, Panditrao oversaw religious grants, and Senapati commanded the army.",
+      "bigSix": "significance",
+      "competencyCode": "NCF-C1.5",
+      "examTags": ["NCF-SE-2026", "UPSC-Foundation"]
+    },
+    {
+      "id": "rc-c8-03",
+      "prompt": "Order these events chronologically from earliest to latest: (I) Rajyabhisheka at Raigad, (II) Pratapgad victory over Afzal Khan, (III) Construction of Sindhudurg sea fort, (IV) Composition of Ajnapatra.",
+      "questionType": "chronology",
+      "difficulty": "standard",
+      "options": [
+        "II -> III -> I -> IV",
+        "III -> II -> I -> IV",
+        "I -> II -> III -> IV",
+        "II -> I -> III -> IV"
+      ],
+      "answer": "II -> III -> I -> IV",
+      "explanation": "Pratapgad occurred in 1659, Sindhudurg began in 1664, Raigad coronation took place in 1674, and Ramachandrapant Amatya wrote Ajnapatra in 1715.",
+      "bigSix": "continuity_change",
+      "competencyCode": "NCF-C1.5",
+      "examTags": ["NCF-SE-2026"]
+    },
+    {
+      "id": "rc-c8-04",
+      "prompt": "Assertion (A): Shivaji Maharaj avoided paying commanders through permanent hereditary jagirs inside core Swarajya. Reason (R): Paying regular cash salaries and rotating fort officers prevented entrenched local chiefs from defying central authority.",
+      "questionType": "assertion_reason",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "answer": "Both A and R are true, and R is the correct explanation of A.",
+      "explanation": "Direct cash salaries and split fort governance (havildar, sabnis, karkhanis) curbed feudal fragmentation.",
+      "bigSix": "cause_consequence",
+      "competencyCode": "SEIXAS-CAUSE",
+      "examTags": ["UPSC-Foundation"]
+    },
+    {
+      "id": "rc-c8-05",
+      "prompt": "British and Portuguese records often described Kanhoji Angre's fleet as 'pirates', whereas Maratha records framed it as coastal sovereignty. What does comparing both archives show?",
+      "questionType": "source_inference",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Rival maritime powers used labels like 'piracy' to delegitimize Maratha enforcement of Konkan coastal passes competing with European cartaz/dastak permits.",
+        "Maratha ships possessed no cannons or sails.",
+        "European companies never demanded toll passes from Indian merchants.",
+        "Kanhoji Angre commanded only inland river ferries."
+      ],
+      "answer": "Rival maritime powers used labels like 'piracy' to delegitimize Maratha enforcement of Konkan coastal passes competing with European cartaz/dastak permits.",
+      "explanation": "Source criticism reveals how maritime law and piracy labels shifted depending on who controlled coastal toll authority.",
+      "bigSix": "perspective",
+      "competencyCode": "SEIXAS-EVIDENCE",
+      "examTags": ["UPSC-Foundation", "NCF-SE-2026"]
+    },
+    {
+      "id": "rc-c8-06",
+      "prompt": "Which island fortress off the Malvan coast served as a keystone of Maratha maritime defence in the Arabian Sea?",
+      "questionType": "map_identification",
+      "difficulty": "standard",
+      "options": [
+        "Sindhudurg",
+        "Pratapgad",
+        "Torna",
+        "Gingee"
+      ],
+      "answer": "Sindhudurg",
+      "explanation": "Sindhudurg sits on Kurte island off Malvan on the southern Maharashtra coast; Gingee is inland in Tamil Nadu, while Pratapgad and Torna are Sahyadri hill forts.",
+      "bigSix": "evidence",
+      "competencyCode": "NCF-C1.5",
+      "examTags": ["NCF-SE-2026"]
+    },
+    {
+      "id": "rc-c8-07",
+      "prompt": "Why is Ramachandrapant Amatya's Ajnapatra (1715) valuable evidence for Maratha economic and ecological statecraft?",
+      "questionType": "source_inference",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "It codifies rules linking teak forest conservation, non-hereditary fort commands, merchant protection, and naval strength.",
+        "It records solely poetic praise of court festivals.",
+        "It was written in Persian by an East India Company factor.",
+        "It bans all sea trade along the Konkan coast."
+      ],
+      "answer": "It codifies rules linking teak forest conservation, non-hereditary fort commands, merchant protection, and naval strength.",
+      "explanation": "Ajnapatra offers rare indigenous Marathi administrative theory connecting ecology, trade, and defence.",
+      "bigSix": "evidence",
+      "competencyCode": "SEIXAS-EVIDENCE",
+      "examTags": ["UPSC-Foundation"]
+    }
+  ]
+}

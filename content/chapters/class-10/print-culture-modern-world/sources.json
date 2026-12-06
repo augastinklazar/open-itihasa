@@ -1,0 +1,214 @@
+{
+  "chapterId": "c10-ch05-print-culture",
+  "sources": [
+    {
+      "id": "src-dunhuang-colophon-868",
+      "title": "Colophon of the Printed Diamond Sutra Scroll (868 CE)",
+      "type": "manuscript",
+      "dateLabel": "11 May 868 CE (Tang Dynasty)",
+      "origin": "Dunhuang, Gansu (Mogao Cave 17)",
+      "plateId": "print-vernacular-broadsheet",
+      "excerpt": "Reverently commissioned for universal free distribution by Wang Jie on behalf of his two parents, on the fifteenth day of the fourth moon of the ninth year of the Xiantong reign, carved cleanly on wooden blocks and inked onto seven joined sheets of mulberry paper.",
+      "translationNote": "Original reconstruction of the Tang-era woodblock dedication formula based on documented epigraphic structure.",
+      "provenance": "Preserved inside sealed Cave 17 at Dunhuang along the Silk Road; constitutes the earliest dated complete printed book bearing a verifiable craftsman-patron colophon.",
+      "reliabilityPrompt": "Why does a devotional colophon still give economic historians reliable evidence about ninth-century print workshops?",
+      "biasIndicators": [
+        "Devotional merit-making motive foregrounds piety rather than workshop labour costs",
+        "Names the patron (Wang Jie) while omitting the carvers and paper-makers"
+      ],
+      "hotspots": [
+        {
+          "id": "hs-ds-date",
+          "x": 569,
+          "y": 155,
+          "radius": 32,
+          "label": "Exact Reign-Date & Masthead Stamp",
+          "detail": "Recording the exact lunar day in the Xiantong era (868 CE) anchors woodblock printing in China nearly six centuries before Gutenberg's Mainz press.",
+          "bigSix": "evidence",
+          "clue": "Check the calendar and imprint formula at the top header."
+        },
+        {
+          "id": "hs-ds-distribution",
+          "x": 569,
+          "y": 260,
+          "radius": 32,
+          "label": "Woodblock Scroll & Devotional Distribution",
+          "detail": "Unlike luxury manuscript commissions kept in elite vaults, carved woodblocks allowed religious patrons to distribute dozens of identical scrolls.",
+          "bigSix": "significance",
+          "clue": "Inspect the woodcut scroll frame in the centre column."
+        },
+        {
+          "id": "hs-ds-paper",
+          "x": 206,
+          "y": 380,
+          "radius": 30,
+          "label": "Joined Mulberry-Paper & Type Impression",
+          "detail": "Seven pasted mulberry sheets in 868 CE—and later cast type chases—show how papermaking and relief printing lowered per-copy labour.",
+          "bigSix": "continuity_change",
+          "clue": "Examine the composing stick and press bed on the left."
+        }
+      ],
+      "bigSix": ["evidence", "significance", "continuity_change"]
+    },
+    {
+      "id": "src-sambad-kaumudi-debate-1821",
+      "title": "Calcutta Broadsheet Debate: Reform vs. Orthodox Press (1821–1823)",
+      "type": "newspaper",
+      "dateLabel": "December 1821 – March 1822",
+      "origin": "Calcutta, Bengal Presidency",
+      "plateId": "print-vernacular-broadsheet",
+      "excerpt": "Editor's Notice (Sambad Kaumudi circle): Printed arguments in plain Bengali allow householders across river towns to examine scriptural precedent for themselves, rather than surrendering reason to unprinted custom. Counter-Notice (Samachar Chandrika circle): Reckless weekly sheets printed for coin unsettle ancestral household order and mock learned pandits.",
+      "translationNote": "Clean-room editorial summary contrasting early nineteenth-century Bengali weekly broadsheet positions.",
+      "provenance": "Derived from early nineteenth-century Calcutta bilingual and Bengali press catalogues documenting the rivalry between Rammohun Roy's Sambad Kaumudi and Bhabanicharan Bandyopadhyay's Samachar Chandrika.",
+      "reliabilityPrompt": "How do opposing broadsheet editorials reveal that print did not create consensus, but rather expanded organised public disagreement?",
+      "biasIndicators": [
+        "Reformist sheet equates print literacy with rational inquiry while dismissing oral custom",
+        "Orthodox sheet frames commercial weeklies as profit-driven threats to social hierarchy"
+      ],
+      "hotspots": [
+        {
+          "id": "hs-sk-masthead",
+          "x": 569,
+          "y": 155,
+          "radius": 32,
+          "label": "Vernacular Masthead & Price Block",
+          "detail": "Listing subscription rates in pice and annas transformed philosophical debate into a recurring weekly commodity.",
+          "bigSix": "cause_consequence",
+          "clue": "Look at the publication price and city banner at the top."
+        },
+        {
+          "id": "hs-sk-typeface",
+          "x": 180,
+          "y": 385,
+          "radius": 30,
+          "label": "Cast Vernacular Movable Type",
+          "detail": "Metal punches cut earlier by Panchanan Karmakar at Serampore enabled rapid resetting of Bengali and Devanagari prose columns.",
+          "bigSix": "continuity_change",
+          "clue": "Inspect the lead type composing stick at the base of the press."
+        },
+        {
+          "id": "hs-sk-letters",
+          "x": 683,
+          "y": 245,
+          "radius": 32,
+          "label": "Tracts & Reader Debate Column",
+          "detail": "Weekly notices from Sambad Kaumudi, Gulamgiri, and Amar Jiban turned passive listeners into active public debaters.",
+          "bigSix": "perspective",
+          "clue": "Read the right-hand column listing 19th-century tracts."
+        }
+      ],
+      "bigSix": ["perspective", "cause_consequence", "evidence"]
+    },
+    {
+      "id": "src-vernacular-press-act-1878",
+      "title": "Act IX of 1878 Dispatch & Nationalist Broadsheet Response",
+      "type": "official_dispatch",
+      "dateLabel": "March 1878",
+      "origin": "Simla / Calcutta Legislative Council",
+      "plateId": "print-vernacular-broadsheet",
+      "excerpt": "Colonial Administrative Minute: Whereas journals published in the languages of India circulate among classes unacquainted with English governance and excite disaffection against famine and revenue measures, District Magistrates may require bonds of forfeiture from printers of vernacular sheets, exempting publications printed wholly in English. Press Chronicle Note: Within one week of passage, the Calcutta paper Amrita Bazar Patrika ceased its Bengali column and reappeared entirely in English type.",
+      "translationNote": "Clean-room synthesis pairing statutory rationale from Act IX of 1878 with contemporary journalistic counter-manoeuvres.",
+      "provenance": "Legislative Department proceedings under Viceroy Lord Lytton alongside documented Bengali press history (1878).",
+      "reliabilityPrompt": "What does the English-language exemption in Act IX of 1878 reveal about colonial fears regarding vernacular readership?",
+      "biasIndicators": [
+        "Official minute conflates criticism of grain and tax policies with 'exciting disaffection'",
+        "Assumes English-reading elites pose less political risk than mass vernacular audiences"
+      ],
+      "hotspots": [
+        {
+          "id": "hs-vpa-bond",
+          "x": 683,
+          "y": 362,
+          "radius": 30,
+          "label": "Forfeiture Bond & Censorship Alert",
+          "detail": "By threatening confiscation of physical presses and security bonds under Section 124A and Act IX, magistrates could deter small papers preemptively.",
+          "bigSix": "cause_consequence",
+          "clue": "Check the red-bordered censorship alert box at lower right."
+        },
+        {
+          "id": "hs-vpa-exemption",
+          "x": 453,
+          "y": 332,
+          "radius": 32,
+          "label": "English-Only Statutory Loophole",
+          "detail": "Exempting English papers revealed the Raj's specific anxiety over local-language solidarity, prompting Amrita Bazar Patrika's overnight language switch.",
+          "bigSix": "evidence",
+          "clue": "Inspect the boxed 'Overnight Shift to English Edition' callout."
+        },
+        {
+          "id": "hs-vpa-broadsheet",
+          "x": 569,
+          "y": 425,
+          "radius": 30,
+          "label": "Editor's Multilingual Colophon",
+          "detail": "Cheap lithographic and letterpress broadsheets circulated across Marathi, Bengali, Tamil, Urdu, and English reading rooms.",
+          "bigSix": "perspective",
+          "clue": "Find the colophon banner across the bottom of the sheet."
+        }
+      ],
+      "bigSix": ["evidence", "perspective", "cause_consequence"]
+    }
+  ],
+  "corroborations": [
+    {
+      "id": "corr-c10-print-consensus",
+      "prompt": "Compare the 1821–23 Calcutta broadsheet debate with the 1878 Vernacular Press Act dispatch to test a common historical claim.",
+      "sourceIds": ["src-sambad-kaumudi-debate-1821", "src-vernacular-press-act-1878"],
+      "claim": "Claim: Nineteenth-century Indian printing created a single unified political opinion that opposed every traditional institution.",
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "Refuted: Print immediately hosted fierce internal rivalries—such as Sambad Kaumudi versus Samachar Chandrika—even before colonial censorship targeted vernacular papers.",
+          "isCorrect": true,
+          "feedback": "Accurate corroboration. Print multiplied competing public spheres (reformist, orthodox, anti-caste, and nationalist) rather than enforcing one uniform view.",
+          "bigSixTag": "perspective"
+        },
+        {
+          "id": "opt-2",
+          "text": "Confirmed: All Bengali and Marathi presses after 1820 printed identical political manifestos until 1878.",
+          "isCorrect": false,
+          "feedback": "Overstated. Orthodox weeklies like Samachar Chandrika actively contested reformist newspapers in print.",
+          "bigSixTag": "evidence"
+        },
+        {
+          "id": "opt-3",
+          "text": "Confirmed: The Vernacular Press Act banned all printing in India, including English-language dailies.",
+          "isCorrect": false,
+          "feedback": "Incorrect. Act IX of 1878 specifically targeted Indian-language periodicals and exempted English publications.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "CBSE-Board-10"
+    },
+    {
+      "id": "corr-c10-technology-shift",
+      "prompt": "Corroborate the 868 CE Dunhuang colophon with the 1821 Calcutta broadsheet evidence regarding how print changed access to texts.",
+      "sourceIds": ["src-dunhuang-colophon-868", "src-sambad-kaumudi-debate-1821"],
+      "claim": "Claim: Print technology turned textual production from zero circulation into instant universal democracy overnight.",
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "Nuanced: Both woodblock patronage (868 CE) and nineteenth-century metal-type weeklies widened replication, yet access still depended on paper cost, literacy, and who controlled presses.",
+          "isCorrect": true,
+          "feedback": "Strong historical judgement. Material constraints, patronage, and censorship mediated every expansion of print culture.",
+          "bigSixTag": "continuity_change"
+        },
+        {
+          "id": "opt-2",
+          "text": "Confirmed: Wang Jie's 868 CE scroll already used cast-metal movable type imported from Mainz.",
+          "isCorrect": false,
+          "feedback": "Anachronistic. The 868 CE Diamond Sutra used hand-carved woodblocks nearly six centuries before Gutenberg's movable metal type.",
+          "bigSixTag": "evidence"
+        },
+        {
+          "id": "opt-3",
+          "text": "Refuted: Neither woodblocks nor movable type changed the cost of reproducing multiple copies.",
+          "isCorrect": false,
+          "feedback": "Incorrect. Both methods drastically lowered per-copy labour compared with hand-copying individual manuscripts.",
+          "bigSixTag": "cause_consequence"
+        }
+      ],
+      "examTag": "Media-Literacy"
+    }
+  ]
+}

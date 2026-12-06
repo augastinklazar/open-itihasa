@@ -1,0 +1,105 @@
+{
+  "chapterId": "c11-t01-writing-city-life",
+  "events": [
+    {
+      "id": "ev-3500-wheel-urban",
+      "year": -3500,
+      "yearLabel": "c. 3500 BCE",
+      "title": "Potter's Wheel & Temple Urbanisation at Uruk",
+      "summary": "Fast wheel-thrown bevelled-rim bowls and expanding canal settlements concentrate artisans around the Eanna temple precinct in southern Mesopotamia.",
+      "region": "Southern Mesopotamia",
+      "bigSix": ["cause_consequence", "significance"],
+      "causes": ["Alluvial Euphrates silt fertility", "Need for metal and stone imports"],
+      "consequences": ["Rise of specialised craft workshops and temple ration redistribution"]
+    },
+    {
+      "id": "ev-3200-proto-cuneiform",
+      "year": -3200,
+      "yearLabel": "c. 3200 BCE",
+      "title": "Proto-Cuneiform Clay Tablets & Warka Head",
+      "summary": "Scribes press pictographic tallies into wet clay tablets to audit grain, cattle, and beer, alongside stone sculpture such as the imported-marble Warka Head.",
+      "region": "Uruk",
+      "bigSix": ["evidence", "significance"],
+      "plateId": "uruk-cuneiform-tablet",
+      "causes": ["Scale of urban stores exceeded unaided human memory"],
+      "consequences": ["Standardised lexical lists and scribal schools emerge"]
+    },
+    {
+      "id": "ev-2600-wedge-cuneiform",
+      "year": -2600,
+      "yearLabel": "c. 2600 BCE",
+      "title": "Wedge-Shaped Cuneiform & Cylinder-Seal Trade",
+      "summary": "Sumerian writing shifts from incised pictures to rapid wedge impressions while rolled cylinder seals secure storerooms and Gulf maritime cargo.",
+      "region": "Ur & Uruk",
+      "bigSix": ["continuity_change", "evidence"],
+      "plateId": "uruk-cuneiform-tablet",
+      "causes": ["Speed required by multi-language trade and palace bureaucracy"],
+      "consequences": ["Cuneiform adapts across Akkadian and later Near Eastern languages"]
+    },
+    {
+      "id": "ev-2500-dilmun-meluhha",
+      "year": -2500,
+      "yearLabel": "c. 2500–2000 BCE",
+      "title": "Peak Gulf Trade: Ur, Dilmun, and Harappan Cities",
+      "summary": "Mesopotamian cuneiform receipts record ships arriving from Magan and Meluhha as Harappan cities like Mohenjo-daro flourish with grid streets and brick drains.",
+      "region": "Persian Gulf & Indus Basin",
+      "bigSix": ["significance", "continuity_change"],
+      "plateId": "harappan-unicorn-seal",
+      "causes": ["Resource complementarity between alluvial plains lacking ore/timber"],
+      "consequences": ["Cross-cultural exchange of weights, beads, and sealing practices"]
+    },
+    {
+      "id": "ev-1800-mari-archives",
+      "year": -1800,
+      "yearLabel": "c. 1800 BCE",
+      "title": "Mari Palace Letters & Canal Governance",
+      "summary": "Over 20,000 Akkadian tablets from Mari illuminate upstream river tolls, canal siltation crises, and interdependence with mobile steppe herders.",
+      "region": "Middle Euphrates (Mari)",
+      "bigSix": ["perspective", "cause_consequence"],
+      "causes": ["Strategic junction controlling timber and copper barge routes"],
+      "consequences": ["Detailed primary record of state-pastoralist negotiation"]
+    }
+  ],
+  "motifMatches": [
+    {
+      "id": "mm-c11-seal-mechanics",
+      "prompt": "Match the Bronze Age sealing artifact to its physical operating mechanism",
+      "leftItem": "Mesopotamian drilled stone cylinder seal",
+      "rightItem": "Rolled continuously across wet clay jar stoppers and tablet envelopes to create a repeating frieze",
+      "eraLabel": "c. 3000–1800 BCE",
+      "explanation": "Rolling a cylinder created an unbroken impression around a clay lump sealing a storage jar or legal tablet envelope.",
+      "plateId": "uruk-cuneiform-tablet"
+    },
+    {
+      "id": "mm-c11-harappa-contrast",
+      "prompt": "Match the Harappan urban signature to its contrasting Mesopotamian counterpart at Ur",
+      "leftItem": "Mohenjo-daro orthogonal grid streets and covered baked-brick drains",
+      "rightItem": "Ur's irregular narrow lanes, inward-facing courtyards, and household clay cesspits",
+      "eraLabel": "c. 2500–2000 BCE",
+      "explanation": "Comparing street geometry shows two distinct civic traditions operating simultaneously during the Bronze Age.",
+      "plateId": "harappan-unicorn-seal"
+    }
+  ],
+  "continuityCards": [
+    {
+      "id": "cc-c11-cuneiform-multilingual",
+      "theme": "Script Longevity Across Languages",
+      "statement": "Although spoken Sumerian gradually gave way to Akkadian and other West Asian tongues, the wedge-shaped cuneiform script endured for over three millennia as a flexible medium.",
+      "classification": "continuity",
+      "periodStart": "3200 BCE",
+      "periodEnd": "100 CE",
+      "evidence": "Bilingual Sumerian–Akkadian word lists and late astronomical tablets preserve the same reed-and-clay wedge system.",
+      "bigSix": "continuity_change"
+    },
+    {
+      "id": "cc-c11-pictograph-to-phonetic",
+      "theme": "From Commodity Tallies to Abstract Literature",
+      "statement": "Writing transformed from concrete pictographic counting tags for grain and livestock into phonetic syllable signs capable of expressing laws, diplomacy, and epic poetry.",
+      "classification": "change",
+      "periodStart": "3200 BCE",
+      "periodEnd": "1800 BCE",
+      "evidence": "Late Uruk ration accounts evolve into Old Babylonian letters at Mari and full literary cycles such as Gilgamesh.",
+      "bigSix": "continuity_change"
+    }
+  ]
+}

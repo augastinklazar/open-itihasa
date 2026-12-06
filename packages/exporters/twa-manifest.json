@@ -1,0 +1,72 @@
+{
+  "packageId": "org.openitihasa.app",
+  "host": "augastinklazar.github.io",
+  "name": "Open Itihasa — NCERT History Lab",
+  "launcherName": "Open Itihasa",
+  "display": "standalone",
+  "themeColor": "#1B365D",
+  "navigationColor": "#1B365D",
+  "navigationColorDark": "#0F1E36",
+  "navigationDividerColor": "#9E7B2F",
+  "navigationDividerColorDark": "#9E7B2F",
+  "backgroundColor": "#FBF7EE",
+  "enableNotifications": false,
+  "startUrl": "/open-itihasa/",
+  "iconUrl": "https://augastinklazar.github.io/open-itihasa/icons/icon.svg",
+  "maskableIconUrl": "https://augastinklazar.github.io/open-itihasa/icons/icon.svg",
+  "monochromeIconUrl": "https://augastinklazar.github.io/open-itihasa/icons/icon.svg",
+  "shortcuts": [
+    {
+      "name": "Itihasa Daily",
+      "shortName": "Daily",
+      "url": "/open-itihasa/#/daily",
+      "chosenIconUrl": "https://augastinklazar.github.io/open-itihasa/icons/icon.svg"
+    },
+    {
+      "name": "CBSE Board Map Lab",
+      "shortName": "Board Map",
+      "url": "/open-itihasa/#/board-map",
+      "chosenIconUrl": "https://augastinklazar.github.io/open-itihasa/icons/icon.svg"
+    },
+    {
+      "name": "Archival Museum",
+      "shortName": "Museum",
+      "url": "/open-itihasa/#/museum",
+      "chosenIconUrl": "https://augastinklazar.github.io/open-itihasa/icons/icon.svg"
+    }
+  ],
+  "generatorApp": "bubblewrap-cli",
+  "webManifestUrl": "https://augastinklazar.github.io/open-itihasa/manifest.webmanifest",
+  "fallbackType": "customtabs",
+  "features": {
+    "locationDelegation": {
+      "enabled": false
+    },
+    "playBilling": {
+      "enabled": false
+    }
+  },
+  "alphaDependencies": {
+    "enabled": false
+  },
+  "enableSiteSettingsShortcut": true,
+  "isChromeOSOnly": false,
+  "isMetaQuest": false,
+  "orientation": "any",
+  "fingerprints": [],
+  "appVersionName": "0.1.0",
+  "appVersionCode": 1,
+  "minSdkVersion": 21,
+  "signingKey": {
+    "path": "./android.keystore",
+    "alias": "openitihasa"
+  },
+  "playFamiliesCompliance": {
+    "targetAgeGroups": ["9-12", "13-15", "16-18"],
+    "zeroDataCollected": true,
+    "noAds": true,
+    "noAnalyticsSDK": true,
+    "privacyPolicyUrl": "https://augastinklazar.github.io/open-itihasa/PRIVACY.md"
+  },
+  "customDomainNotes": "To switch from GitHub Pages (augastinklazar.github.io/open-itihasa/) to a custom domain (e.g. openitihasa.org), update host to 'openitihasa.org', startUrl to '/', iconUrl/webManifestUrl to 'https://openitihasa.org/...', rebuild with VITE_BASE=/, and update apps/web/public/.well-known/assetlinks.json with your Play App Signing SHA-256 certificate fingerprint."
+}

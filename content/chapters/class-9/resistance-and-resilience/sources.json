@@ -1,0 +1,214 @@
+{
+  "chapterId": "c9-p2-ch03-resistance-resilience",
+  "sources": [
+    {
+      "id": "src-chola-sabha-guild",
+      "title": "Chola Village Tank Committee & Maritime Guild Inscription Synthesis",
+      "type": "inscription",
+      "dateLabel": "c. 10th–11th Century CE",
+      "origin": "Kaveri Delta & Nagapattinam, Tamil Nadu",
+      "plateId": "chola-nataraja-bronze",
+      "excerpt": "Stone temple-wall inscriptions record elected sabha sub-committees (variyams) auditing village tank repairs, gold weights, and orchard boundaries alongside copper-plate charters and bilingual guild pillars linking Tamil merchant associations (Ainnurruvar, Manigramam) from Nagapattinam across the Bay of Bengal.",
+      "translationNote": "Clean-room synthesis of Chola Tamil epigraphy and lost-wax panchaloha temple endowments.",
+      "provenance": "Stone wall grants across Kaveri delta temples and Coromandel port monuments.",
+      "reliabilityPrompt": "Why do Chola temple walls preserve detailed rules on irrigation tanks alongside bronze deity endowments?",
+      "biasIndicators": [
+        "Brahmadeya (land-grant) sabha inscriptions disproportionately document literate landholding assemblies over tenant labourers.",
+        "Temple grants celebrate donors' generosity while omitting tax arrears or dry-season disputes."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-lost-wax-metallurgy",
+          "x": 400,
+          "y": 240,
+          "radius": 40,
+          "label": "Lost-Wax Panchaloha Casting",
+          "detail": "Madhuchishta vidhana bronze guilds depended on copper, tin, and lead trade networks tied to Coromandel port prosperity.",
+          "bigSix": "evidence",
+          "clue": "Connect art metallurgy to trade"
+        },
+        {
+          "id": "hs-prabha-mandala-cosmos",
+          "x": 225,
+          "y": 175,
+          "radius": 34,
+          "label": "Flaming Halo & Temple Procession",
+          "detail": "Temples anchored civic identity, granary storage, and local irrigation trusts across deltaic settlements.",
+          "bigSix": "continuity_change",
+          "clue": "See temple as civic hub"
+        },
+        {
+          "id": "hs-vimana-epigraphy",
+          "x": 610,
+          "y": 365,
+          "radius": 36,
+          "label": "Stone Plinth Administrative Records",
+          "detail": "Temple walls served as public civic archives—recording water committee audits, interest rates, and land surveys.",
+          "bigSix": "evidence",
+          "clue": "Spot stone public records"
+        }
+      ],
+      "bigSix": ["evidence", "continuity_change"]
+    },
+    {
+      "id": "src-vijayanagara-abdur-razzaq",
+      "title": "Abdur Razzaq's Dispatch on Hampi Fortifications & Hydraulic Belts (1443 CE)",
+      "type": "official_dispatch",
+      "dateLabel": "1443 CE (Comparing 14th–16th c. Hampi)",
+      "origin": "Vijayanagara (Hampi), Karnataka",
+      "plateId": "vijayanagara-lotus-mahal",
+      "excerpt": "The Timurid envoy Abdur Razzaq observed seven concentric lines of stone walls encircling not merely palaces, but irrigated gardens, markets, and agricultural fields fed by river channels from the Tungabhadra. Inside the royal quarter, buildings like the Lotus Mahal fused Deccan stepped roofs with multi-foliated arches.",
+      "translationNote": "Clean-room synthesis of Abdur Razzaq Samarqandi's Matla-us-Sadain alongside Hampi archaeological surveys.",
+      "provenance": "Persian diplomatic travelogue cross-checked against Vijayanagara canal and fortification mapping.",
+      "reliabilityPrompt": "What makes a foreign envoy's account stronger when corroborated by physical canal and wall ruins?",
+      "biasIndicators": [
+        "Diplomats naturally emphasize royal wealth and urban scale to impress their home courts.",
+        "Foreign observers often misunderstood local temple castes and agrarian labour obligations."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-foliated-arch",
+          "x": 395,
+          "y": 295,
+          "radius": 38,
+          "label": "Indo-Islamic Multi-Foliated Arch",
+          "detail": "Vijayanagara court architects openly adapted Sultanate-style plaster arches beneath stepped temple-style eaves—cultural exchange amid political rivalry.",
+          "bigSix": "perspective",
+          "clue": "Examine architectural synthesis"
+        },
+        {
+          "id": "hs-pyramidal-roof",
+          "x": 400,
+          "y": 145,
+          "radius": 36,
+          "label": "Stepped Dravida-Deccan Roof Tiers",
+          "detail": "Traditional stepped sikharas crown the secular royal pavilion, showing stylistic continuity alongside new vaulting.",
+          "bigSix": "continuity_change",
+          "clue": "Spot traditional roof geometry"
+        },
+        {
+          "id": "hs-stone-chariot-water",
+          "x": 635,
+          "y": 385,
+          "radius": 36,
+          "label": "Granite Masonry & Canal Enclosure",
+          "detail": "Interlocking granite blocks walled in the Hiriya Canal and Kamalapuram tank, shielding urban food production during sieges.",
+          "bigSix": "cause_consequence",
+          "clue": "Link masonry to siege water"
+        }
+      ],
+      "bigSix": ["evidence", "perspective", "continuity_change"]
+    },
+    {
+      "id": "src-ahom-buranji-khalsa",
+      "title": "Ahom Buranji & Regional Resilience Charters (17th Century Synthesis)",
+      "type": "manuscript",
+      "dateLabel": "1671–1699 CE",
+      "origin": "Brahmaputra Valley (Assam) & Anandpur Sahib (Punjab)",
+      "plateId": "maratha-raigad-bastion",
+      "excerpt": "Ahom Buranji chronicles document the Paik system—organizing adult men in four-member gots so three worked fields or embankments while one served state and river-navy duties—culminating in Lachit Borphukan's victory at Saraighat (1671). In 1699 at Anandpur Sahib, Guru Gobind Singh institutionalized the Khalsa through the egalitarian Panj Pyare initiation, uniting spiritual devotion with moral courage.",
+      "translationNote": "Comparative clean-room synthesis of Ahom Assamese Buranjis and late-17th-century Sikh gurmat historical traditions.",
+      "provenance": "Regional court chronicles (Buranjis) and community-preserved Sikh ethical records.",
+      "reliabilityPrompt": "How do indigenous regional records like Assamese Buranjis broaden Indian history beyond Delhi-centric chronicles?",
+      "biasIndicators": [
+        "Imperial Persian chronicles often downplay frontier setbacks like Saraighat or prolonged Mewar resistance.",
+        "Regional heroic accounts can compress multi-year logistic coordination into single commander speeches."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-river-chokepoint",
+          "x": 225,
+          "y": 235,
+          "radius": 38,
+          "label": "Terrain Chokepoint & Embankments",
+          "detail": "Whether on Brahmaputra mud-ramps at Saraighat or Aravalli passes near Haldighati and Chavand, smaller forces leveraged narrow geography.",
+          "bigSix": "cause_consequence",
+          "clue": "Analyse geographic leverage"
+        },
+        {
+          "id": "hs-civic-covenant",
+          "x": 580,
+          "y": 175,
+          "radius": 36,
+          "label": "Institutional Covenant Emblem",
+          "detail": "Both Ahom rotational Paik duties and the Khalsa Panj Pyare covenant transformed ordinary villagers into stakeholder defenders.",
+          "bigSix": "significance",
+          "clue": "Compare participatory institutions"
+        },
+        {
+          "id": "hs-fort-community",
+          "x": 415,
+          "y": 350,
+          "radius": 36,
+          "label": "Community Sustenance & Granary",
+          "detail": "Endurance across 17th-century conflicts depended on local grain logistics, Bhil forest alliances in Mewar, and communal langar kitchens.",
+          "bigSix": "continuity_change",
+          "clue": "Trace social support behind resilience"
+        }
+      ],
+      "bigSix": ["perspective", "evidence", "continuity_change"]
+    }
+  ],
+  "corroborations": [
+    {
+      "id": "corrob-resilience-01",
+      "prompt": "Synthesize Vijayanagara's Lotus Mahal (architectural synthesis) with Abdur Razzaq's account: What misconception about 15th-century Deccan polities does this evidence overturn?",
+      "sourceIds": ["src-vijayanagara-abdur-razzaq"],
+      "claim": "Military rivalry between regional kingdoms did not prevent deep architectural, commercial, and administrative exchange.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Vijayanagara's royal buildings blended Deccan temple eaves with multi-foliated Sultanate arches, showing shared craft idioms despite border wars.",
+          "isCorrect": true,
+          "feedback": "Correct. Material architecture proves cultural cross-pollination occurred simultaneously with geopolitical competition.",
+          "bigSixTag": "perspective"
+        },
+        {
+          "id": "opt-b",
+          "text": "Vijayanagara banned all Persian envoys and foreign horse merchants from entering Hampi.",
+          "isCorrect": false,
+          "feedback": "Abdur Razzaq was formally received at court, and Vijayanagara actively imported warhorses via western ports.",
+          "bigSixTag": "evidence"
+        },
+        {
+          "id": "opt-c",
+          "text": "Hampi relied entirely on dry-land millet without any river canals.",
+          "isCorrect": false,
+          "feedback": "The Hiriya Canal and Kamalapuram tank drew directly from the Tungabhadra River.",
+          "bigSixTag": "cause_consequence"
+        }
+      ],
+      "examTag": "UPSC-Foundation"
+    },
+    {
+      "id": "corrob-resilience-02",
+      "prompt": "Compare Chola temple-wall variyam inscriptions with Ahom Paik records: What shared structural lesson explains multi-century state resilience?",
+      "sourceIds": ["src-chola-sabha-guild", "src-ahom-buranji-khalsa"],
+      "claim": "Polities endured longest when local communities held institutionalized stakes in water management and defence.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Both mobilized local populations through structured civic units—sabha irrigation committees in Tamil Nadu and rotating Paik gots in Assam.",
+          "isCorrect": true,
+          "feedback": "Correct. Institutionalized local participation kept embankments, tanks, and defence intact across royal transitions.",
+          "bigSixTag": "continuity_change"
+        },
+        {
+          "id": "opt-b",
+          "text": "Both eliminated agriculture in favour of overseas mercenary armies.",
+          "isCorrect": false,
+          "feedback": "Both states rooted their fiscal and military capacity in irrigated rice agriculture.",
+          "bigSixTag": "evidence"
+        },
+        {
+          "id": "opt-c",
+          "text": "Neither region produced any written inscriptions or historical chronicles.",
+          "isCorrect": false,
+          "feedback": "Tamil stone inscriptions and Assamese Buranjis are among India's richest regional archives.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "NCF-SE-2026"
+    }
+  ]
+}
