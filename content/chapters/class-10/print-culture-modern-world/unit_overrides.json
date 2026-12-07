@@ -1,0 +1,194 @@
+{
+  "chapterId": "c10-ch05-print-culture",
+  "sparkHook": "When hand-carved woodblocks met iron platen presses, reform debates, women's memoirs, and anti-censorship weeklies reshaped public life across India and the world.",
+  "eraTag": "868–1920 CE",
+  "crossLinks": [
+    {
+      "chapterId": "c11-t01-writing-city-life",
+      "grade": 11,
+      "slug": "writing-and-city-life",
+      "title": "Writing and City Life",
+      "relation": "Traces information technology from Mesopotamian clay tablets to mechanical print."
+    },
+    {
+      "chapterId": "c10-ch02-nationalism-india",
+      "grade": 10,
+      "slug": "nationalism-in-india",
+      "title": "Nationalism in India",
+      "relation": "Shows how vernacular broadsheets mobilised Rowlatt protests and Salt Satyagraha."
+    }
+  ],
+  "timeGlitches": [
+    {
+      "id": "c10-pr-tg-01",
+      "statement": "In 868 CE, Tang artisans at Dunhuang printed the Diamond Sutra scroll on steam-powered rotary iron cylinders.",
+      "glitchToken": "steam-powered rotary iron cylinders",
+      "correction": "Tang printers carved reverse characters onto flat wooden blocks and pressed damp mulberry paper by hand.",
+      "eraLabel": "868 CE",
+      "takeaway": "The 868 CE Diamond Sutra is the oldest dated woodblock-printed scroll, centuries before rotary steam presses.",
+      "examFact": "Wang Jie commissioned the woodblock Diamond Sutra scroll in May 868 CE, discovered later at Dunhuang Cave 17.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c10-pr-tg-02",
+      "statement": "In 1878, British officials passed the Vernacular Press Act to subsidize free radio transmitters for Bengali weeklies.",
+      "glitchToken": "subsidize free radio transmitters",
+      "correction": "Act IX of 1878 authorized district magistrates to demand security bonds and confiscate vernacular presses criticizing the state.",
+      "eraLabel": "1878 CE",
+      "takeaway": "The 1878 Vernacular Press Act targeted Indian-language newspapers with punitive bonds and press seizures.",
+      "examFact": "To escape Act IX of 1878, Amrita Bazar Patrika famously switched overnight from Bengali to English.",
+      "bigSixTag": "perspective"
+    }
+  ],
+  "dominoChains": [
+    {
+      "id": "c10-pr-dc-01",
+      "title": "Print & 19th-Century Social Reform",
+      "cause": "Low-cost movable type reaches Calcutta, Serampore, and Poona",
+      "catalyst": "Reformers like Rammohun Roy and Jyotiba Phule launch vernacular tracts",
+      "consequence": "Public debates on caste, women's education, and civic rights widen",
+      "distractors": [
+        "All handwritten manuscripts are outlawed across Asia",
+        "Reading becomes restricted exclusively to royal palaces"
+      ],
+      "takeaway": "Cheap vernacular print enabled marginalized writers and reformers to challenge entrenched hierarchies.",
+      "examFact": "Jyotiba Phule's Gulamgiri (1873) and Rashsundari Debi's Amar Jiban (1876) exemplified print's social reach.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c10-pr-dc-02",
+      "title": "Censorship Sparks Print Ingenuity",
+      "cause": "Vernacular newspapers critique colonial famine policies and taxes",
+      "catalyst": "Act IX of 1878 threatens confiscation of non-English presses",
+      "consequence": "Editors adapt languages, shift formats, and expand nationalist solidarity",
+      "distractors": [
+        "Indian printers replace lead type with Mesopotamia clay",
+        "All printing presses relocate to Dunhuang caves"
+      ],
+      "takeaway": "Press censorship backfired, sharpening investigative journalism and nationalist print networks.",
+      "examFact": "Bal Gangadhar Tilak's Kesari and Marathi/Bengali weeklies faced sedition trials yet deepened mass awareness.",
+      "bigSixTag": "cause_consequence"
+    }
+  ],
+  "meanwhileWorld": [
+    {
+      "id": "c10-pr-mw-01",
+      "anchorTitle": "Woodblock Diamond Sutra Scroll at Dunhuang",
+      "anchorYearLabel": "868 CE",
+      "anchorRegion": "Northwest China (Silk Road)",
+      "prompt": "In 868 CE, while Tang artisans printed woodblock scrolls in China, what flourished in South India?",
+      "contemporaryMatch": "Early Chola temple networks and Tamil copper-plate charters expand",
+      "distractors": [
+        "Gutenberg tests movable metal type in Mainz",
+        "Congress declares Purna Swaraj at Lahore",
+        "Harappans construct Lothal's brick dock"
+      ],
+      "takeaway": "Woodblock printing thrived in East Asia nearly six centuries before Gutenberg's press in Europe.",
+      "examFact": "Bi Sheng later invented movable clay type in China around 1040 CE, long before 1450s Europe.",
+      "bigSixTag": "continuity_change"
+    },
+    {
+      "id": "c10-pr-mw-02",
+      "anchorTitle": "Gutenberg's Movable Metal-Type Press",
+      "anchorYearLabel": "c. 1455 CE",
+      "anchorRegion": "Mainz, Europe",
+      "prompt": "Around 1455 CE, when Gutenberg printed in Mainz, which Indian city was hosting Persian envoys and temple bazaars?",
+      "contemporaryMatch": "Vijayanagara thrives as a fortified Deccan capital under the Sangama dynasty",
+      "distractors": [
+        "Mahatma Gandhi leads the 1930 Dandi March",
+        "Ashoka issues Rock Edict XIII at Dhauli",
+        "Uruk scribes invent proto-cuneiform clay tallies"
+      ],
+      "takeaway": "While Mainz pioneered metal type in the 1450s, Hampi flourished with palm-leaf manuscripts and urban guilds.",
+      "examFact": "Portuguese missionaries brought the first European printing press to Goa in 1556 CE.",
+      "bigSixTag": "significance"
+    }
+  ],
+  "broadsheetForges": [
+    {
+      "id": "c10-pr-bf-01",
+      "prompt": "Assemble the 1821 Calcutta reform weekly announcement.",
+      "correctHeadline": "Sambad Kaumudi Opens Bengali Public Debate on Social Reform",
+      "correctLocation": "Calcutta, Bengal Presidency",
+      "correctQuote": "Printed pamphlets let ordinary readers weigh scriptural arguments side by side.",
+      "headlineDistractors": [
+        "Lothal Harbor Clears Meluhha Bead Cargo",
+        "Sindhudurg Fleet Secures Konkan Coast"
+      ],
+      "locationDistractors": [
+        "Khadir Bet, Great Rann of Kachchh",
+        "Raigad Hill Bastion, Maharashtra"
+      ],
+      "quoteDistractors": [
+        "Silver punch-marked coins paid Mauryan soldiers.",
+        "Clay ration tablets tracked temple barley."
+      ],
+      "takeaway": "Vernacular newspapers turned private salon arguments into open civic debate.",
+      "examFact": "Rammohun Roy launched Sambad Kaumudi in 1821 alongside Mirat-ul-Akhbar in Persian.",
+      "bigSixTag": "perspective"
+    },
+    {
+      "id": "c10-pr-bf-02",
+      "prompt": "Assemble the 1876 landmark in Indian women's print history.",
+      "correctHeadline": "Amar Jiban Becomes First Full Bengali Autobiography by a Woman",
+      "correctLocation": "Eastern Bengal / Calcutta Press",
+      "correctQuote": "Rashsundari Debi taught herself to read secretly by candlelight in her kitchen.",
+      "headlineDistractors": [
+        "Pataliputra Shift Opens Ganga Trade Corridors",
+        "Saraighat Mud Ramparts Halt Naval Advance"
+      ],
+      "locationDistractors": [
+        "Uruk Ziggurat, Euphrates",
+        "Dandi Salt Pans, Gujarat"
+      ],
+      "quoteDistractors": [
+        "Standardized 1:2:4 bricks fortified the citadel.",
+        "Eight Ashta Pradhan ministers sealed state charters."
+      ],
+      "takeaway": "Print gave women authors like Rashsundari Debi a durable public voice.",
+      "examFact": "Published in 1876, Amar Jiban stands alongside Tarabai Shinde's Stri Purush Tulana (1882).",
+      "bigSixTag": "significance"
+    }
+  ],
+  "dilemmaCards": [
+    {
+      "id": "c10-pr-dil-01",
+      "roleTitle": "1822 Calcutta Printer",
+      "scenario": "A social reformer submits a sharp tract questioning outdated customs, while orthodox patrons threaten to cancel book orders.",
+      "leftChoice": "Print both reform tracts and orthodox replies openly",
+      "rightChoice": "Reject controversial reform essays to keep wealthy patrons happy",
+      "leftEffects": { "legitimacy": 14, "treasury": -4, "stability": 10 },
+      "rightEffects": { "legitimacy": -12, "treasury": 10, "stability": -8 },
+      "historicalPath": "left",
+      "takeaway": "Calcutta's 1820s print boom thrived on competing broadsheets like Sambad Kaumudi and Samachar Chandrika.",
+      "examFact": "Print created a public sphere where rival newspapers answered each other in print.",
+      "bigSixTag": "perspective"
+    },
+    {
+      "id": "c10-pr-dil-02",
+      "roleTitle": "1878 Vernacular Editor",
+      "scenario": "Under Act IX of 1878, magistrates threaten to seize your Bengali press unless you sign a gag bond or switch edition language.",
+      "leftChoice": "Sign the censorship bond and delete all famine reports",
+      "rightChoice": "Convert your weekly overnight to an English edition to continue reporting",
+      "leftEffects": { "legitimacy": -16, "treasury": 5, "stability": -10 },
+      "rightEffects": { "legitimacy": 18, "treasury": -6, "stability": 12 },
+      "historicalPath": "right",
+      "takeaway": "Amrita Bazar Patrika's overnight switch to English bypassed the 1878 Vernacular Press Act.",
+      "examFact": "Because Act IX exempted English papers, switching languages preserved independent criticism.",
+      "bigSixTag": "ethical_dimension"
+    },
+    {
+      "id": "c10-pr-dil-03",
+      "roleTitle": "Battala Cheap-Book Publisher",
+      "scenario": "Should your Calcutta press print costly leather-bound classics for elites, or penny tracts, almanacs, and woodcuts for artisans and women?",
+      "leftChoice": "Publish affordable pocket tracts, woodcuts, and regional memoirs",
+      "rightChoice": "Sell only expensive luxury folios for colonial officials",
+      "leftEffects": { "legitimacy": 15, "treasury": 12, "stability": 12 },
+      "rightEffects": { "legitimacy": -10, "treasury": 4, "stability": -8 },
+      "historicalPath": "left",
+      "takeaway": "Affordable Battala tracts democratized literacy across households, street markets, and women readers.",
+      "examFact": "Cheap pocket editions in 19th-century India carried social satire, folk tales, and reform debates.",
+      "bigSixTag": "continuity_change"
+    }
+  ]
+}

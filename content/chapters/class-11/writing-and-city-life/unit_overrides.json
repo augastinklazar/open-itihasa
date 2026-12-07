@@ -1,0 +1,194 @@
+{
+  "chapterId": "c11-t01-writing-city-life",
+  "sparkHook": "Why did Uruk temple scribes press wedge marks into damp clay around 3200 BCE—and how did river cities feed specialized artisans and Meluhha traders?",
+  "eraTag": "c. 3500–1700 BCE",
+  "crossLinks": [
+    {
+      "chapterId": "c6-ch06-beginnings-civilisation",
+      "grade": 6,
+      "slug": "beginnings-of-indian-civilisation",
+      "title": "The Beginnings of Indian Civilisation",
+      "relation": "Compares Mesopotamian cuneiform accounting with Harappan steatite seals."
+    },
+    {
+      "chapterId": "c12-t01-bricks-beads-bones",
+      "grade": 12,
+      "slug": "bricks-beads-and-bones",
+      "title": "Bricks, Beads and Bones",
+      "relation": "Examines cylinder-seal and Gulf trade links between Ur, Dilmun, and Meluhha."
+    }
+  ],
+  "timeGlitches": [
+    {
+      "id": "c11-tg-01",
+      "statement": "Around 3100 BCE, Uruk temple clerks tracked barley rations and herds by typing on parchment paper scrolls.",
+      "glitchToken": "parchment paper scrolls",
+      "correction": "Sumerian scribes pressed wedge-tipped reed styluses into damp Euphrates clay tablets baked or dried in the sun.",
+      "eraLabel": "c. 3100 BCE",
+      "takeaway": "Mesopotamian writing grew out of alluvial clay and reed styluses, not paper or parchment.",
+      "examFact": "Proto-cuneiform tablets from Uruk IV–III recorded beer, barley, sheep, and temple labour allocations.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c11-tg-02",
+      "statement": "Around 1800 BCE, palace letters at Mari coordinated Euphrates canal sluices and mobile herders via telegraph lines.",
+      "glitchToken": "via telegraph lines",
+      "correction": "Mari scribes dispatched baked clay letters carried by river boats and couriers between palace archives.",
+      "eraLabel": "c. 1800 BCE",
+      "takeaway": "Over 20,000 baked clay tablets from Mari reveal diplomacy, canal management, and pastoralist treaties.",
+      "examFact": "Mari stood on the middle Euphrates, linking timber and copper caravans with southern Mesopotamian cities.",
+      "bigSixTag": "evidence"
+    }
+  ],
+  "dominoChains": [
+    {
+      "id": "c11-dc-01",
+      "title": "Why Writing Emerged in Uruk",
+      "cause": "Southern Mesopotamia yields rich grain but lacks stone and timber",
+      "catalyst": "Temples coordinate irrigation, craft specialists, and caravan exchange",
+      "consequence": "Scribes invent proto-cuneiform clay tablets to audit complex transactions",
+      "distractors": [
+        "Euphrates rivers dry up completely in 3500 BCE",
+        "Uruk bans all foreign merchants from city gates"
+      ],
+      "takeaway": "Urban division of labour and temple trade created the practical need for durable accounting.",
+      "examFact": "Early Mesopotamian writing moved from pictograms (c. 3200 BCE) to abstract wedge-shaped cuneiform (c. 2600 BCE).",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c11-dc-02",
+      "title": "Bronze Age Gulf Corridor",
+      "cause": "Sumerian workshops require tin, carnelian, lapis lazuli, and hardwoods",
+      "catalyst": "Merchants sail down the Persian Gulf via Dilmun to Meluhha",
+      "consequence": "Harappan weights and carnelian beads enter Mesopotamian royal graves",
+      "distractors": [
+        "Sumerians sail steamships around Cape Horn",
+        "Clay cylinder seals replace every copper tool"
+      ],
+      "takeaway": "Complementary resource scarcity tied Mesopotamia and the Indus basin into Bronze Age maritime trade.",
+      "examFact": "Royal burials at Ur yielded etched carnelian beads and lapis lazuli traced to South Asian workshops.",
+      "bigSixTag": "significance"
+    }
+  ],
+  "meanwhileWorld": [
+    {
+      "id": "c11-mw-01",
+      "anchorTitle": "Proto-Cuneiform Accounting Tablets at Uruk",
+      "anchorYearLabel": "c. 3200 BCE",
+      "anchorRegion": "Southern Mesopotamia",
+      "prompt": "Around 3200 BCE, as Uruk scribes pressed early signs into clay, what occurred in South Asia?",
+      "contemporaryMatch": "Early Harappan farming and walled proto-urban settlements expand across the Indus",
+      "distractors": [
+        "Mauryan governors engrave Brahmi edicts across Kalinga",
+        "Chola artisans cast lost-wax Nataraja bronzes",
+        "Calcutta editors launch bilingual reform newspapers"
+      ],
+      "takeaway": "As Uruk pioneered writing around 3200 BCE, Early Harappan villages were laying urban foundations.",
+      "examFact": "Early Harappan (c. 3300–2600 BCE) sites like Kot Diji and Kalibangan precede Mature Harappan cities.",
+      "bigSixTag": "continuity_change"
+    },
+    {
+      "id": "c11-mw-02",
+      "anchorTitle": "Ur Cylinder Seals & Gulf Trade Boom",
+      "anchorYearLabel": "c. 2500 BCE",
+      "anchorRegion": "Ur & Persian Gulf",
+      "prompt": "During Ur's peak Gulf trade around 2500 BCE, what flourished across the Arabian Sea?",
+      "contemporaryMatch": "Mature Harappan planned cities like Mohenjo-daro, Dholavira, and Lothal",
+      "distractors": [
+        "Shivaji builds Raigad bastion in the Sahyadris",
+        "Ahom troops fortify Saraighat on the Brahmaputra",
+        "Gutenberg prints books with movable lead type"
+      ],
+      "takeaway": "Ur's temple workshops and Mature Harappan cities were active Bronze Age trading partners.",
+      "examFact": "Sumerian cylinder seals rolled continuously across clay jars, whereas Harappan seals were square stamps.",
+      "bigSixTag": "continuity_change"
+    }
+  ],
+  "broadsheetForges": [
+    {
+      "id": "c11-bf-01",
+      "prompt": "Assemble the temple archive ledger from Uruk IV.",
+      "correctHeadline": "Reed Styluses Record Barley Rations in Four Clay Registers",
+      "correctLocation": "Uruk (Warka), Southern Mesopotamia",
+      "correctQuote": "Sexagesimal numerals audited grain allowances for city weavers and potters.",
+      "headlineDistractors": [
+        "Chert Cubes Weigh Carnelian Cargo at Lothal",
+        "Nagpur Congress Passes Linguistic Reorganization"
+      ],
+      "locationDistractors": [
+        "Sabarmati Ashram, Gujarat",
+        "Kaveri Delta, Tamil Nadu"
+      ],
+      "quoteDistractors": [
+        "Printed woodblocks preserved the Diamond Sutra text.",
+        "Iron ploughshares tilled deep Magadhan alluvium."
+      ],
+      "takeaway": "Mesopotamian cuneiform grew from economic auditing before expanding to laws and literature.",
+      "examFact": "Sumerian sexagesimal (base-60) counting still shapes our 60-minute hours and 360-degree circles.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c11-bf-02",
+      "prompt": "Assemble the Mari palace letter on river-steppe coexistence.",
+      "correctHeadline": "Mari Scribes Balance Canal Irrigation With Nomadic Grazing Routes",
+      "correctLocation": "Mari (Tell Hariri), Middle Euphrates",
+      "correctQuote": "Herder clans exchange wool and cheese for city grain and metal tools.",
+      "headlineDistractors": [
+        "Ashoka Issues Rock Edict II on Shade Trees",
+        "Act IX Censures Vernacular Weeklies in Bengal"
+      ],
+      "locationDistractors": [
+        "Dholavira, Rann of Kachchh",
+        "Anandpur Sahib, Punjab"
+      ],
+      "quoteDistractors": [
+        "Sixteen stone tanks captured rare desert rainfall.",
+        "Salt evaporation pans lined the Navsari coast."
+      ],
+      "takeaway": "Ancient cities and pastoralists depended on negotiated trade, not perpetual conflict.",
+      "examFact": "Mari archives show kings tracking nomadic movements carefully while relying on their livestock.",
+      "bigSixTag": "perspective"
+    }
+  ],
+  "dilemmaCards": [
+    {
+      "id": "c11-dil-01",
+      "roleTitle": "Uruk Temple Granary Steward",
+      "scenario": "Five hundred specialized stone carvers and weavers arrive for rations. Verbal memory causes disputes. How should your granary track allocations?",
+      "leftChoice": "Standardize clay tablet tallies with reed wedge numerals",
+      "rightChoice": "Rely on oral memory to save time training scribes",
+      "leftEffects": { "legitimacy": 15, "treasury": 12, "stability": 14 },
+      "rightEffects": { "legitimacy": -14, "treasury": -12, "stability": -12 },
+      "historicalPath": "left",
+      "takeaway": "Standardized clay accounting turned growing Mesopotamian settlements into durable cities.",
+      "examFact": "Proto-cuneiform signs began as concrete tallies for grain, livestock, and jars.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c11-dil-02",
+      "roleTitle": "Mari River-Gate Official",
+      "scenario": "Pastoralist clans approach Euphrates canal fields after summer drought. Commanders want gates shut, while merchants want wool and cheese barter.",
+      "leftChoice": "Bar all herders from river pastures permanently",
+      "rightChoice": "Designate seasonal grazing corridors and log treaties on clay",
+      "leftEffects": { "legitimacy": -12, "treasury": -10, "stability": -15 },
+      "rightEffects": { "legitimacy": 14, "treasury": 12, "stability": 14 },
+      "historicalPath": "right",
+      "takeaway": "Mesopotamian cities depended on negotiated exchange with nomadic pastoralists.",
+      "examFact": "Mari letters document watchtowers monitoring steppe tribes alongside peaceful caravan agreements.",
+      "bigSixTag": "perspective"
+    },
+    {
+      "id": "c11-dil-03",
+      "roleTitle": "Ur Harbor Arbitrator",
+      "scenario": "A merchant ship from Meluhha unloads carnelian and ivory. Should clerks seal jars with rolled cylinder impressions or accept unmarked sacks?",
+      "leftChoice": "Roll personalized cylinder seals across damp clay jar mouths",
+      "rightChoice": "Accept unmarked sacks without seal verification",
+      "leftEffects": { "legitimacy": 16, "treasury": 10, "stability": 12 },
+      "rightEffects": { "legitimacy": -14, "treasury": -12, "stability": -10 },
+      "historicalPath": "left",
+      "takeaway": "Cylinder seals and Harappan stamp seals functioned as tamper-proof merchant signatures.",
+      "examFact": "Cylinder seals rolled across wet clay created continuous reliefs unique to each official or merchant.",
+      "bigSixTag": "evidence"
+    }
+  ]
+}

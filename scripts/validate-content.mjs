@@ -211,6 +211,7 @@ for (const chDir of chapterDirs) {
     'timeline.json',
     'retrieval_cards.json',
     'teacher_guide.md',
+    'unit_overrides.json',
   ];
   for (const f of requiredFiles) {
     if (!fs.existsSync(path.join(chDir.fullPath, f))) {
@@ -392,6 +393,168 @@ for (const chDir of chapterDirs) {
     if (tg.length < 100) {
       fail(`${relDir}/teacher_guide.md: content too short (< 100 chars).`);
     }
+  }
+
+  // unit_overrides.json
+  const overrides = readJson(
+    path.join(chDir.fullPath, 'unit_overrides.json'),
+    `${relDir}/unit_overrides.json`,
+  );
+  if (overrides) {
+    const countWords = (txt) =>
+      typeof txt === 'string' && txt.trim() ? txt.trim().split(/\s+/).length : 0;
+
+    if (overrides.chapterId !== meta.id) {
+      fail(`${relDir}/unit_overrides.json: chapterId "${overrides.chapterId}" !== meta.id "${meta.id}".`);
+    }
+    if (typeof overrides.sparkHook !== 'string' || !overrides.sparkHook.trim()) {
+      fail(`${relDir}/unit_overrides.json: missing sparkHook.`);
+    } else if (countWords(overrides.sparkHook) > 28) {
+      fail(`${relDir}/unit_overrides.json: sparkHook exceeds 28 words (${countWords(overrides.sparkHook)}).`);
+    }
+
+    if (!Array.isArray(overrides.crossLinks) || overrides.crossLinks.length < 1 || overrides.crossLinks.length > 2) {
+      fail(`${relDir}/unit_overrides.json: crossLinks must contain 1–2 links.`);
+    } else {
+      for (const link of overrides.crossLinks) {
+        if (!link.chapterId || typeof link.grade !== 'number' || !link.slug || !link.title || !link.relation) {
+          fail(`${relDir}/unit_overrides.json: invalid crossLink entry (${link.chapterId || 'unknown'}).`);
+        } else {
+          const targetDir = path.join(ROOT, 'content', 'chapters', `class-${link.grade}`, link.slug);
+          if (!fs.existsSync(targetDir)) {
+            fail(`${relDir}/unit_overrides.json: crossLink points to missing chapter class-${link.grade}/${link.slug}.`);
+          }
+        }
+      }
+    }
+
+    if (!Array.isArray(overrides.timeGlitches) || overrides.timeGlitches.length < 2) {
+      fail(`${relDir}/unit_overrides.json: expected >= 2 timeGlitches.`);
+    } else {
+      for (const tg of overrides.timeGlitches) {
+        if (!tg.id || !tg.statement || !tg.glitchToken || !tg.correction || !tg.takeaway) {
+          fail(`${relDir}/unit_overrides.json (${tg.id || 'tg'}): missing required timeGlitch fields.`);
+        } else {
+          if (!tg.statement.toLowerCase().includes(tg.glitchToken.toLowerCase())) {
+            fail(`${relDir}/unit_overrides.json (${tg.id}): glitchToken "${tg.glitchToken}" not found in statement.`);
+          }
+          if (countWords(tg.statement) > 35 || countWords(tg.takeaway) > 35) {
+            fail(`${relDir}/unit_overrides.json (${tg.id}): timeGlitch statement/takeaway exceeds 35 words.`);
+          }
+        }
+        if (tg.bigSixTag && !VALID_BIG_SIX.has(tg.bigSixTag)) {
+          fail(`${relDir}/unit_overrides.json (${tg.id}): invalid bigSixTag "${tg.bigSixTag}".`);
+        }
+      }
+    }
+
+    if (!Array.isArray(overrides.dominoChains) || overrides.dominoChains.length < 2) {
+      fail(`${relDir}/unit_overrides.json: expected >= 2 dominoChains.`);
+    } else {
+      for (const dc of overrides.dominoChains) {
+        if (!dc.id || !dc.title || !dc.cause || !dc.catalyst || !dc.consequence || !dc.takeaway) {
+          fail(`${relDir}/unit_overrides.json (${dc.id || 'dc'}): missing required dominoChain fields.`);
+        } else if (countWords(dc.takeaway) > 35) {
+          fail(`${relDir}/unit_overrides.json (${dc.id}): dominoChain takeaway exceeds 35 words.`);
+        }
+        if (dc.bigSixTag && !VALID_BIG_SIX.has(dc.bigSixTag)) {
+          fail(`${relDir}/unit_overrides.json (${dc.id}): invalid bigSixTag "${dc.bigSixTag}".`);
+        }
+      }
+    }
+
+    if (!Array.isArray(overrides.meanwhileWorld) || overrides.meanwhileWorld.length < 2) {
+      fail(`${relDir}/unit_overrides.json: expected >= 2 meanwhileWorld items.`);
+    } else {
+      for (const mw of overrides.meanwhileWorld) {
+        if (
+          !mw.id ||
+          !mw.anchorTitle ||
+          !mw.anchorYearLabel ||
+          !mw.anchorRegion ||
+          !mw.contemporaryMatch ||
+          !Array.isArray(mw.distractors) ||
+          mw.distractors.length < 2 ||
+          !mw.takeaway
+        ) {
+          fail(`${relDir}/unit_overrides.json (${mw.id || 'mw'}): missing required meanwhileWorld fields.`);
+        } else if ((mw.prompt && countWords(mw.prompt) > 35) || countWords(mw.takeaway) > 35) {
+          fail(`${relDir}/unit_overrides.json (${mw.id}): meanwhileWorld prompt/takeaway exceeds 35 words.`);
+        }
+        if (mw.bigSixTag && !VALID_BIG_SIX.has(mw.bigSixTag)) {
+          fail(`${relDir}/unit_overrides.json (${mw.id}): invalid bigSixTag "${mw.bigSixTag}".`);
+        }
+      }
+    }
+
+    if (!Array.isArray(overrides.broadsheetForges) || overrides.broadsheetForges.length < 2) {
+      fail(`${relDir}/unit_overrides.json: expected >= 2 broadsheetForges.`);
+    } else {
+      for (const bf of overrides.broadsheetForges) {
+        if (
+          !bf.id ||
+          !bf.prompt ||
+          !bf.correctHeadline ||
+          !bf.correctLocation ||
+          !bf.correctQuote ||
+          !Array.isArray(bf.headlineDistractors) ||
+          bf.headlineDistractors.length < 2 ||
+          !Array.isArray(bf.locationDistractors) ||
+          bf.locationDistractors.length < 2 ||
+          !Array.isArray(bf.quoteDistractors) ||
+          bf.quoteDistractors.length < 2 ||
+          !bf.takeaway
+        ) {
+          fail(`${relDir}/unit_overrides.json (${bf.id || 'bf'}): missing required broadsheetForge fields.`);
+        } else if (countWords(bf.prompt) > 35 || countWords(bf.takeaway) > 35) {
+          fail(`${relDir}/unit_overrides.json (${bf.id}): broadsheetForge prompt/takeaway exceeds 35 words.`);
+        }
+        if (bf.bigSixTag && !VALID_BIG_SIX.has(bf.bigSixTag)) {
+          fail(`${relDir}/unit_overrides.json (${bf.id}): invalid bigSixTag "${bf.bigSixTag}".`);
+        }
+      }
+    }
+
+    if (!Array.isArray(overrides.dilemmaCards) || overrides.dilemmaCards.length < 3) {
+      fail(`${relDir}/unit_overrides.json: expected >= 3 dilemmaCards.`);
+    } else {
+      for (const dil of overrides.dilemmaCards) {
+        const validEffects = (ef) =>
+          ef &&
+          typeof ef.legitimacy === 'number' &&
+          typeof ef.treasury === 'number' &&
+          typeof ef.stability === 'number';
+        if (
+          !dil.id ||
+          !dil.roleTitle ||
+          !dil.scenario ||
+          !dil.leftChoice ||
+          !dil.rightChoice ||
+          !validEffects(dil.leftEffects) ||
+          !validEffects(dil.rightEffects) ||
+          (dil.historicalPath !== 'left' && dil.historicalPath !== 'right') ||
+          !dil.takeaway
+        ) {
+          fail(`${relDir}/unit_overrides.json (${dil.id || 'dil'}): missing required dilemmaCard fields.`);
+        } else if (countWords(dil.scenario) > 35 || countWords(dil.takeaway) > 35) {
+          fail(`${relDir}/unit_overrides.json (${dil.id}): dilemmaCard scenario/takeaway exceeds 35 words.`);
+        }
+        if (dil.bigSixTag && !VALID_BIG_SIX.has(dil.bigSixTag)) {
+          fail(`${relDir}/unit_overrides.json (${dil.id}): invalid bigSixTag "${dil.bigSixTag}".`);
+        }
+      }
+    }
+  }
+}
+
+// 6. Verify sync-public-content.mjs copies content/ (including unit_overrides.json)
+const syncScriptPath = path.join(ROOT, 'scripts', 'sync-public-content.mjs');
+if (!fs.existsSync(syncScriptPath)) {
+  fail('Missing scripts/sync-public-content.mjs.');
+} else {
+  const syncSrc = fs.readFileSync(syncScriptPath, 'utf8');
+  if (!syncSrc.includes('copyDirRecursive(CONTENT_SRC, CONTENT_DEST)')) {
+    fail('scripts/sync-public-content.mjs does not recursively copy CONTENT_SRC (unit_overrides.json may not sync).');
   }
 }
 

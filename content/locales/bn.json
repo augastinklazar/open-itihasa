@@ -115,5 +115,72 @@
     "importCode": "সেভ কোড আমদানি করুন",
     "printCard": "পৃষ্ঠা মুদ্রণ করুন",
     "switchProfile": "শিক্ষার্থী পরিবর্তন করুন"
+  },
+  "bottomNav": {
+    "path": "পথ",
+    "daily": "দৈনিক",
+    "museum": "সংগ্রহশালা",
+    "map": "মানচিত্র",
+    "journal": "দিনলিপি"
+  },
+  "lens": {
+    "explorer": "অনুসন্ধানী দৃষ্টি",
+    "exam": "পরীক্ষা দৃষ্টি (CUET/CBSE)"
+  },
+  "path": {
+    "title": "ইতিহাস শিক্ষণ পথ",
+    "subtitle": "তিনটি সভ্যতাগত পর্বে নয়টি সক্রিয় অধ্যায়",
+    "startNode": "ধাপ শুরু করুন",
+    "resumeNode": "চালিয়ে যান",
+    "reviewNode": "পুনরালোচনা",
+    "lockedNode": "বদ্ধ",
+    "crossLink": "সংশ্লিষ্ট অধ্যায়",
+    "arcAncient": "পর্ব ১: প্রাচীন শিকড় ও ব্রোঞ্জ যুগ",
+    "arcMedieval": "পর্ব ২: সাম্রাজ্য, দুর্গ ও সহনশীলতা",
+    "arcModern": "পর্ব ৩: মুদ্রণ ও স্বরাজ",
+    "xp": "XP",
+    "streak": "দৈনিক ধারা",
+    "shields": "পুনরালোচনা বর্ম",
+    "completed": "সম্পন্ন"
+  },
+  "lesson": {
+    "continue": "এগিয়ে যান",
+    "checkAnswer": "যাচাই করুন",
+    "shieldTitle": "পুনরালোচনা বর্ম সক্রিয়",
+    "combo": "কম্বো",
+    "xpEarned": "অর্জিত XP",
+    "correct": "যাচাইকৃত!",
+    "incorrect": "বর্ম-সহায়তায় পুনরায় চেষ্টা",
+    "takeaway": "মূল শিক্ষা",
+    "examFact": "পরীক্ষার তথ্য",
+    "nodeComplete": "ধাপ সম্পন্ন!",
+    "accuracy": "নির্ভুলতা"
+  },
+  "games": {
+    "artifact-xray": "প্রত্নবস্তু এক্স-রে",
+    "time-glitch": "কাল-ভ্রম শনাক্তকরণ",
+    "stratigraphy-dig": "স্তরবিন্যাস খনন",
+    "domino-chain": "কারণ-ফলাফল শৃঙ্খল",
+    "rulers-dilemma": "শাসকের দ্বন্দ্ব",
+    "bias-decoder": "পক্ষপাত বিশ্লেষক",
+    "route-weaver": "পথ মানচিত্রণ",
+    "meanwhile-world": "সমসাময়িক বিশ্ব",
+    "broadsheet-forge": "পত্রিকা সংকলন"
+  },
+  "sangrahalaya": {
+    "gleaming": "উজ্জ্বল",
+    "lightDust": "হালকা ধুলো",
+    "tarnished": "পরিষ্কার প্রয়োজন",
+    "polishRelic": "নিদর্শন উজ্জ্বল করুন (60s)",
+    "simulateDust": "ধুলো অনুকরণ",
+    "restored": "নিদর্শন পুনরুদ্ধার হয়েছে"
+  },
+  "dailyMystery": {
+    "clue1": "সূত্র ১: নথিপত্রের ফলক",
+    "clue2": "সূত্র ২: ভৌগোলিক অঞ্চল",
+    "clue3": "সূত্র ৩: সময়সীমা",
+    "solve": "নিদর্শন শনাক্ত করুন",
+    "eraWindow": "সময়সীমা",
+    "geographicBand": "ভৌগোলিক অঞ্চল"
   }
 }

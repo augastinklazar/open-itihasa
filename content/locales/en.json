@@ -115,5 +115,72 @@
     "importCode": "Import Save Code",
     "printCard": "Print Sheet",
     "switchProfile": "Switch Learner"
+  },
+  "bottomNav": {
+    "path": "Path",
+    "daily": "Daily",
+    "museum": "Museum",
+    "map": "Map",
+    "journal": "Journal"
+  },
+  "lens": {
+    "explorer": "Explorer Lens",
+    "exam": "Exam Lens (CUET/CBSE)"
+  },
+  "path": {
+    "title": "Winding History Path",
+    "subtitle": "Nine Playable Units Across Three Civilisational Arcs",
+    "startNode": "Start Node",
+    "resumeNode": "Resume",
+    "reviewNode": "Review",
+    "lockedNode": "Locked",
+    "crossLink": "Related Chapter",
+    "arcAncient": "Arc 1: Ancient Roots & Bronze Age",
+    "arcMedieval": "Arc 2: Empires, Forts & Resilience",
+    "arcModern": "Arc 3: Print & Swaraj",
+    "xp": "XP",
+    "streak": "Day Streak",
+    "shields": "Revision Shields",
+    "completed": "Completed"
+  },
+  "lesson": {
+    "continue": "Continue",
+    "checkAnswer": "Check",
+    "shieldTitle": "Revision Shield Active",
+    "combo": "Combo",
+    "xpEarned": "XP Earned",
+    "correct": "Verified!",
+    "incorrect": "Revision Shield Guided Retry",
+    "takeaway": "Key Insight",
+    "examFact": "Exam Focus",
+    "nodeComplete": "Node Complete!",
+    "accuracy": "Accuracy"
+  },
+  "games": {
+    "artifact-xray": "Artifact X-Ray",
+    "time-glitch": "Time Glitch",
+    "stratigraphy-dig": "Stratigraphy Dig",
+    "domino-chain": "Domino Chain",
+    "rulers-dilemma": "Ruler's Dilemma",
+    "bias-decoder": "Bias Decoder",
+    "route-weaver": "Route Weaver",
+    "meanwhile-world": "Meanwhile in the World",
+    "broadsheet-forge": "Broadsheet Forge"
+  },
+  "sangrahalaya": {
+    "gleaming": "Gleaming",
+    "lightDust": "Light Dust",
+    "tarnished": "Needs Polish",
+    "polishRelic": "Polish Relic (60s)",
+    "simulateDust": "Simulate Dust",
+    "restored": "Relic Restored"
+  },
+  "dailyMystery": {
+    "clue1": "Clue 1: Archival Plate",
+    "clue2": "Clue 2: Geographic Band",
+    "clue3": "Clue 3: Era Window",
+    "solve": "Identify Relic",
+    "eraWindow": "Era Window",
+    "geographicBand": "Geographic Band"
   }
 }

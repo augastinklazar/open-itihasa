@@ -1,0 +1,194 @@
+{
+  "chapterId": "c10-ch02-nationalism-india",
+  "sparkHook": "When salt becomes a taxable crime and martial censors silence Punjab, how can peaceful civic discipline unite peasants, workers, and townsfolk?",
+  "eraTag": "1917–1934 CE",
+  "crossLinks": [
+    {
+      "chapterId": "c10-ch05-print-culture",
+      "grade": 10,
+      "slug": "print-culture-modern-world",
+      "title": "Print Culture and the Modern World",
+      "relation": "Shows how vernacular presses carried Satyagraha circulars and bypassed colonial censorship."
+    },
+    {
+      "chapterId": "c12-t11-mahatma-gandhi",
+      "grade": 12,
+      "slug": "mahatma-gandhi-nationalist-movement",
+      "title": "Mahatma Gandhi and the Nationalist Movement",
+      "relation": "Deepens primary archival analysis of Dandi, Dharasana, and 1942 Quit India."
+    }
+  ],
+  "timeGlitches": [
+    {
+      "id": "c10-nat-tg-01",
+      "statement": "In March 1930, Gandhi announced the 240-mile Sabarmati to Dandi Salt March via live television broadcasts.",
+      "glitchToken": "live television broadcasts",
+      "correction": "Gandhi communicated the march through Young India print circulars, handwritten letters, and daily village meetings.",
+      "eraLabel": "1930 CE",
+      "takeaway": "Print weeklies, telegrams, and village assemblies spread the 1930 Salt March across India.",
+      "examFact": "Starting 12 March 1930 with 78 volunteers, the march reached Dandi on 6 April 1930.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c10-nat-tg-02",
+      "statement": "At Nagpur in December 1920, Congress adopted Non-Cooperation and organized provincial committees strictly by British railway zones.",
+      "glitchToken": "strictly by British railway zones",
+      "correction": "Nagpur reorganized Provincial Congress Committees along regional linguistic lines and introduced four-anna membership.",
+      "eraLabel": "1920 CE",
+      "takeaway": "Linguistic provincial committees opened mass political participation beyond English-educated elites.",
+      "examFact": "The Calcutta (Sep 1920) and Nagpur (Dec 1920) sessions formalized the Non-Cooperation-Khilafat programme.",
+      "bigSixTag": "significance"
+    }
+  ],
+  "dominoChains": [
+    {
+      "id": "c10-nat-dc-01",
+      "title": "From Rowlatt Act to Mass Non-Cooperation",
+      "cause": "1919 Rowlatt Act permits detention without trial across India",
+      "catalyst": "Peaceful hartals meet censorship and the Amritsar tragedy",
+      "consequence": "Congress launches Non-Cooperation at Nagpur in December 1920",
+      "distractors": [
+        "Viceroy Irwin abolishes the salt monopoly immediately",
+        "Simon Commission includes seven Indian delegates"
+      ],
+      "takeaway": "Emergency laws and the 1919 Punjab inquiry stripped colonial governance of moral legitimacy.",
+      "examFact": "Comparing the Hunter Committee and Congress Punjab Inquiry exposed how state censorship framed civilian assemblies.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c10-nat-dc-02",
+      "title": "Why Salt United India in 1930",
+      "cause": "1882 Salt Act taxes an essential mineral used in every home",
+      "catalyst": "24-day Sabarmati-to-Dandi march turns villages into civic classrooms",
+      "consequence": "Women, peasants, and coastal villagers join peaceful Civil Disobedience",
+      "distractors": [
+        "Only urban barristers boycott imported silk",
+        "Peasants refuse to discuss land revenue"
+      ],
+      "takeaway": "Targeting the universal salt tax bridged regional, caste, and class barriers peacefully.",
+      "examFact": "Civil Disobedience differed from Non-Cooperation by asking citizens to break colonial laws peacefully.",
+      "bigSixTag": "cause_consequence"
+    }
+  ],
+  "meanwhileWorld": [
+    {
+      "id": "c10-nat-mw-01",
+      "anchorTitle": "Dandi Salt March & Civil Disobedience",
+      "anchorYearLabel": "1930 CE",
+      "anchorRegion": "Gujarat Coast, India",
+      "prompt": "In 1930 CE, as Civil Disobedience swept India, what global economic shock hit farmers everywhere?",
+      "contemporaryMatch": "The Great Depression collapses global agricultural prices and rural incomes",
+      "distractors": [
+        "Gutenberg unveils movable metal type in Mainz",
+        "Shivaji builds Sindhudurg off the Konkan coast",
+        "Ashoka sends Buddhist envoys to Syria"
+      ],
+      "takeaway": "Falling crop prices during the Great Depression sharpened peasant demands for revenue relief in 1930.",
+      "examFact": "From 1926 to 1930, agricultural prices crashed in India, deepening rural support for Civil Disobedience.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c10-nat-mw-02",
+      "anchorTitle": "Rowlatt Satyagraha & Post-War Petitions",
+      "anchorYearLabel": "1919 CE",
+      "anchorRegion": "Punjab & Pan-India",
+      "prompt": "In 1919 CE, as Indians protested wartime emergency laws, what occurred across the world?",
+      "contemporaryMatch": "Anti-colonial delegations challenge empires at the Paris Peace Conference",
+      "distractors": [
+        "Dunhuang monks seal the Diamond Sutra woodblock scroll",
+        "Chola village sabhas carve the Uttaramerur rules",
+        "Dholavira builders pave sandstone reservoirs"
+      ],
+      "takeaway": "Post-World War I broken promises sparked anti-colonial movements across Asia, Africa, and Ireland.",
+      "examFact": "Indian soldiers and taxpayers bore heavy WWI burdens, expecting self-government rather than the 1919 Rowlatt Act.",
+      "bigSixTag": "perspective"
+    }
+  ],
+  "broadsheetForges": [
+    {
+      "id": "c10-nat-bf-01",
+      "prompt": "Assemble the April 1930 coastal dispatch from Gujarat.",
+      "correctHeadline": "Natural Sea Salt Collected Peacefully at Dandi Beach",
+      "correctLocation": "Dandi, Navsari Coast (Gujarat)",
+      "correctQuote": "Seventy-eight marchers turned a 240-mile walk into public civic education.",
+      "headlineDistractors": [
+        "Ashta Pradhan Fleet Captures Surat Port",
+        "Uruk Priests Record Barley Rations on Clay"
+      ],
+      "locationDistractors": [
+        "Raigad Fort, Maharashtra",
+        "Hampi Bazaar, Karnataka"
+      ],
+      "quoteDistractors": [
+        "Every steatite stamp pressed damp cargo tags.",
+        "Iron ploughshares cleared Singhbhum river valleys."
+      ],
+      "takeaway": "The 24-day Dandi March transformed peaceful law-breaking into a disciplined national headline.",
+      "examFact": "Dandi, Sabarmati, Champaran, Kheda, Ahmedabad, Amritsar, Calcutta, Nagpur, and Madras are core CBSE Board Map sites.",
+      "bigSixTag": "significance"
+    },
+    {
+      "id": "c10-nat-bf-02",
+      "prompt": "Assemble the December 1920 organisational resolution.",
+      "correctHeadline": "Nagpur Congress Reorganizes Committees by Regional Language",
+      "correctLocation": "Nagpur, Central Provinces",
+      "correctQuote": "Four-anna dues and local tongues bring towns and villages into Congress.",
+      "headlineDistractors": [
+        "Vernacular Press Act Imposes Bond Deposits",
+        "Sindhudurg Sea Fort Anchors Konkan Navy"
+      ],
+      "locationDistractors": [
+        "Dholavira, Rann of Kachchh",
+        "Mari Palace, Euphrates"
+      ],
+      "quoteDistractors": [
+        "Seven granite rings protected Hampi's inner canals.",
+        "Silver karshapanas standardized Magadhan river tolls."
+      ],
+      "takeaway": "Organisational reform at Nagpur turned Congress from an elite petition society into a mass body.",
+      "examFact": "Calcutta (Sep 1920), Nagpur (Dec 1920), and Madras (1927) are the three mandatory Congress Board Map cities.",
+      "bigSixTag": "evidence"
+    }
+  ],
+  "dilemmaCards": [
+    {
+      "id": "c10-nat-dil-01",
+      "roleTitle": "1919 Archival Chronicler",
+      "scenario": "Censors restrict Punjab telegraphs after April 1919. Official bulletins omit witness accounts. How should your archive document civilian experiences?",
+      "leftChoice": "Verify hospital lists and sworn citizen inquiry testimonies carefully",
+      "rightChoice": "Copy only brief official press notices to avoid seizures",
+      "leftEffects": { "legitimacy": 16, "treasury": -5, "stability": 12 },
+      "rightEffects": { "legitimacy": -16, "treasury": 5, "stability": -10 },
+      "historicalPath": "left",
+      "takeaway": "Cross-checking official committee minutes against sworn civilian depositions preserves historical truth.",
+      "examFact": "The 1919–20 Congress Punjab Inquiry collected over 1,700 witness statements alongside Hunter Committee records.",
+      "bigSixTag": "ethical_dimension"
+    },
+    {
+      "id": "c10-nat-dil-02",
+      "roleTitle": "1922 Movement Coordinator",
+      "scenario": "After Chauri Chaura escalates into violence, volunteers ask whether to press forward at peak momentum or suspend Non-Cooperation for strict discipline.",
+      "leftChoice": "Keep demonstrations running despite breakdowns in non-violence",
+      "rightChoice": "Halt the campaign to protect unarmed participants and discipline",
+      "leftEffects": { "legitimacy": -14, "treasury": 0, "stability": -18 },
+      "rightEffects": { "legitimacy": 14, "treasury": 0, "stability": 14 },
+      "historicalPath": "right",
+      "takeaway": "Gandhi halted Non-Cooperation in February 1922 because unarmed Satyagraha demanded non-violent discipline.",
+      "examFact": "Following the suspension, Gandhi focused on constructive work—khadi, village uplift, and unity.",
+      "bigSixTag": "ethical_dimension"
+    },
+    {
+      "id": "c10-nat-dil-03",
+      "roleTitle": "1930 Dispatch Editor",
+      "scenario": "During Civil Disobedience, coastal villagers, women picketers, and forest communities ask for coverage alongside urban merchants. How do you edit bulletins?",
+      "leftChoice": "Include rural salt-makers, women picketers, and peasant petitions equally",
+      "rightChoice": "Cover only urban mill owners to simplify negotiations",
+      "leftEffects": { "legitimacy": 16, "treasury": 5, "stability": 14 },
+      "rightEffects": { "legitimacy": -14, "treasury": 5, "stability": -12 },
+      "historicalPath": "left",
+      "takeaway": "Broadening dispatches across gender, region, and class revealed both unity and diverse aspirations.",
+      "examFact": "Women stepped out of households in unprecedented numbers to picket cloth shops and make salt in 1930.",
+      "bigSixTag": "perspective"
+    }
+  ]
+}

@@ -1,0 +1,673 @@
+<script lang="ts">
+  import { routeHref } from '../../app/router';
+  import {
+    loadChapterMapPoints,
+    loadChapterMeta,
+    plateImageUrl,
+  } from '../../core/content/loader';
+  import type { ChapterMeta, MapPoint, MapPointsData } from '../../core/content/schemas';
+  import { playChime } from '../../core/media/audio';
+  import {
+    computeCompositeScore,
+    computeMasteryRank,
+    createEmptyBigSix,
+    recordEvidence,
+  } from '../../core/progression/mastery';
+  import { settings } from '../../core/settings.svelte';
+  import {
+    addJournalEntry,
+    awardLessonCompletion,
+    getChapterProgress,
+    listMuseumUnlocks,
+    unlockMuseumPlate,
+    upsertChapterProgress,
+  } from '../../core/storage/db';
+  import RouteWeaver from '../../games/RouteWeaver.svelte';
+  import type { ChallengeCard, ChallengeOutcome, RouteWeaverPayload } from '../../games/types';
+  import TopoMapCanvas from '../../ui/TopoMapCanvas.svelte';
+  import FeedbackDrawer from '../lesson/FeedbackDrawer.svelte';
+
+  const CHAPTER_GRADE = 10 as const;
+  const CHAPTER_SLUG = 'nationalism-in-india';
+  const SPECIMEN_PLATE_ID = 'dandi-salt-march-1930';
+
+  let chapterMeta = $state<ChapterMeta | null>(null);
+  let mapData = $state<MapPointsData | null>(null);
+  let loading = $state(true);
+  let loadError = $state<string | null>(null);
+
+  let mode = $state<'drill' | 'overview'>('drill');
+  let activePointIndex = $state(0);
+  let solvedPointIds = $state<string[]>([]);
+  let attemptedCount = $state(0);
+  let correctCount = $state(0);
+  let activeOutcome = $state<ChallengeOutcome | null>(null);
+
+  let bestAccuracy = $state(0);
+  let specimenUnlocked = $state(false);
+  let reflectionText = $state('');
+  let reflectionSaved = $state(false);
+  let reflectionSaving = $state(false);
+
+  $effect(() => {
+    const profileId = settings.activeProfileId;
+    let cancelled = false;
+    loading = true;
+    loadError = null;
+
+    void Promise.all([
+      loadChapterMeta(CHAPTER_GRADE, CHAPTER_SLUG),
+      loadChapterMapPoints(CHAPTER_GRADE, CHAPTER_SLUG),
+      getChapterProgress(profileId, 'c10-ch02-nationalism-india'),
+      listMuseumUnlocks(profileId),
+    ])
+      .then(([meta, points, existingProgress, unlocks]) => {
+        if (cancelled) return;
+        chapterMeta = meta;
+        mapData = points;
+        bestAccuracy = existingProgress?.mapAccuracy ?? 0;
+        specimenUnlocked = unlocks.some((u) => u.plateId === SPECIMEN_PLATE_ID);
+        loading = false;
+      })
+      .catch((err) => {
+        if (cancelled) return;
+        loadError =
+          err instanceof Error ? err.message : 'Could not load CBSE Class 10 Board Map data.';
+        loading = false;
+      });
+
+    return () => {
+      cancelled = true;
+    };
+  });
+
+  const boardPoints: MapPoint[] = $derived.by(() => {
+    const pts = mapData?.points ?? [];
+    const flagged = pts.filter((p) => p.isBoardMapPoint);
+    return flagged.length > 0 ? flagged : pts.slice(0, 8);
+  });
+
+  const activePoint = $derived(boardPoints[activePointIndex] ?? null);
+
+  const activeCard: ChallengeCard<'route-weaver', RouteWeaverPayload> | null = $derived.by(() => {
+    if (!chapterMeta || !mapData || !activePoint) return null;
+    return {
+      id: `board-map-${activePoint.id}`,
+      type: 'route-weaver',
+      chapterId: chapterMeta.id,
+      difficulty: settings.lensMode,
+      prompt: activePoint.boardPrompt
+        ? `Pin on CBSE Board Map: ${activePoint.boardPrompt}`
+        : `Locate ${activePoint.name} on the Survey of India map.`,
+      payload: {
+        basemap: 'india-soi-verified',
+        mode: 'pinpoint',
+        points: mapData.points,
+        routes: mapData.routes ?? [],
+        targetPointId: activePoint.id,
+        toleranceKm: 165,
+      },
+      takeaway: activePoint.significance ?? activePoint.description,
+      examFact: `${activePoint.name} (${activePoint.lat.toFixed(2)}°N, ${activePoint.lon.toFixed(2)}°E): ${activePoint.description}`,
+      bigSixTag: 'significance',
+    };
+  });
+
+  async function recordDrillOutcome(outcome: ChallengeOutcome) {
+    if (!chapterMeta || !activePoint) return;
+    attemptedCount += 1;
+    if (outcome.correct) {
+      correctCount += 1;
+      if (!solvedPointIds.includes(activePoint.id)) {
+        solvedPointIds = [...solvedPointIds, activePoint.id];
+      }
+      playChime('corroborate');
+    } else {
+      playChime('error');
+    }
+
+    const sessionAcc = Math.round((correctCount / Math.max(1, attemptedCount)) * 100);
+    const completionPct = Math.round(
+      (solvedPointIds.length / Math.max(1, boardPoints.length)) * 100,
+    );
+    const nextAccuracy = Math.max(bestAccuracy, sessionAcc, completionPct);
+    bestAccuracy = nextAccuracy;
+
+    const profileId = settings.activeProfileId;
+    const existing = await getChapterProgress(profileId, chapterMeta.id);
+    const completedArchetypes = Array.from(
+      new Set([
+        ...(existing?.completedArchetypes ?? []),
+        ...(nextAccuracy >= 60 ? (['board-map'] as const) : []),
+      ]),
+    );
+    const bigSix = recordEvidence(
+      existing?.bigSix ?? createEmptyBigSix(),
+      'significance',
+      outcome.correct ? 12 : 4,
+    );
+
+    const draft = {
+      profileId,
+      chapterId: chapterMeta.id,
+      grade: CHAPTER_GRADE,
+      slug: CHAPTER_SLUG,
+      completedArchetypes,
+      inkMeters: existing?.inkMeters,
+      inkCompleted: existing?.inkCompleted ?? false,
+      sourcesSolved: existing?.sourcesSolved ?? 0,
+      sourcesTotal: existing?.sourcesTotal ?? 0,
+      mapAccuracy: nextAccuracy,
+      timelineAccuracy: existing?.timelineAccuracy ?? 0,
+      retrievalAccuracy: existing?.retrievalAccuracy ?? 0,
+      bigSix,
+    };
+
+    const score = computeCompositeScore(draft);
+    const rank = computeMasteryRank(score, completedArchetypes.length);
+    await upsertChapterProgress({ ...draft, score, rank });
+
+    if (outcome.correct) {
+      await awardLessonCompletion({
+        profileId,
+        xpEarned: 15,
+        shieldsUsed: 0,
+      });
+      if (typeof window !== 'undefined') {
+        window.dispatchEvent(new CustomEvent('oi-stats-updated'));
+      }
+    }
+
+    if (nextAccuracy >= 50 && !specimenUnlocked) {
+      await unlockMuseumPlate({
+        profileId,
+        plateId: SPECIMEN_PLATE_ID,
+        chapterId: chapterMeta.id,
+        unlockedVia: 'board_map',
+      });
+      specimenUnlocked = true;
+      playChime('rank_up');
+    }
+  }
+
+  function handleComplete(outcome: ChallengeOutcome) {
+    if (activeOutcome) return;
+    activeOutcome = outcome;
+    void recordDrillOutcome(outcome);
+  }
+
+  function handleContinue() {
+    activeOutcome = null;
+    if (boardPoints.length > 0) {
+      activePointIndex = (activePointIndex + 1) % boardPoints.length;
+    }
+  }
+
+  async function saveReflection() {
+    const trimmed = reflectionText.trim();
+    if (!trimmed || !chapterMeta) return;
+    reflectionSaving = true;
+    try {
+      await addJournalEntry({
+        profileId: settings.activeProfileId,
+        chapterId: chapterMeta.id,
+        entryType: 'reflection',
+        title: '1919 Amritsar Documentary Reflection (Board Map Drill)',
+        body: trimmed,
+        bigSixTag: 'ethical_dimension',
+      });
+      reflectionSaved = true;
+      reflectionText = '';
+      playChime('corroborate');
+    } finally {
+      reflectionSaving = false;
+    }
+  }
+
+  function printChecklist() {
+    window.print();
+  }
+</script>
+
+<section class="container-lab board-trainer" aria-labelledby="board-map-heading">
+  <header class="hero-card folio-card">
+    <div class="hero-top">
+      <div>
+        <span class="brass-badge">CBSE Class 10 History • 2-Mark Board Map Wedge</span>
+        <h1 id="board-map-heading">8-Point CBSE Board Map Drill</h1>
+        <p class="subtitle">
+          Nationalism in India (1917–1932) — Survey of India Verified Political Boundary
+        </p>
+      </div>
+      <div class="hero-actions no-print">
+        <a
+          class="btn-secondary"
+          href={routeHref({
+            name: 'lesson',
+            grade: CHAPTER_GRADE,
+            slug: CHAPTER_SLUG,
+            nodeIndex: 0,
+          })}
+        >
+          Open Chapter Path
+        </a>
+        <a
+          class="btn-secondary"
+          href={routeHref({ name: 'teacher', grade: CHAPTER_GRADE, slug: CHAPTER_SLUG })}
+        >
+          40-Min Teacher Kit
+        </a>
+        <button type="button" class="btn-primary" onclick={printChecklist}>
+          Print 8-Point Checklist
+        </button>
+      </div>
+    </div>
+
+    <div class="status-strip">
+      <span class="brass-badge">Best Map Accuracy: {bestAccuracy}%</span>
+      <span class="brass-badge">
+        Solved: {solvedPointIds.length} / {boardPoints.length} Sites
+      </span>
+      {#if specimenUnlocked}
+        <span class="brass-badge unlocked-pill">
+          ✓ Sangrahalaya Unlocked: Dandi Salt-Pan Dispatch
+        </span>
+        <a class="link-inline no-print" href={routeHref({ name: 'museum' })}>
+          View in Sangrahalaya →
+        </a>
+      {:else}
+        <span class="brass-badge">
+          Reach ≥50% accuracy to unlock the Dandi Salt-Pan Museum Plate
+        </span>
+      {/if}
+    </div>
+  </header>
+
+  {#if loading}
+    <div class="folio-card" role="status">Loading CBSE 8-Point Board Map data...</div>
+  {:else if loadError}
+    <div class="advisory-banner" role="alert">{loadError}</div>
+  {:else if chapterMeta && mapData}
+    <div class="mode-bar folio-card no-print">
+      <div class="mode-tabs" role="tablist" aria-label="Board Map Study Mode">
+        <button
+          type="button"
+          role="tab"
+          aria-selected={mode === 'drill'}
+          class="btn-secondary"
+          class:active-tab={mode === 'drill'}
+          onclick={() => {
+            mode = 'drill';
+            activeOutcome = null;
+          }}
+        >
+          Pinpoint Drill (8 Sites)
+        </button>
+        <button
+          type="button"
+          role="tab"
+          aria-selected={mode === 'overview'}
+          class="btn-secondary"
+          class:active-tab={mode === 'overview'}
+          onclick={() => {
+            mode = 'overview';
+            activeOutcome = null;
+          }}
+        >
+          Reference Map Overview
+        </button>
+      </div>
+
+      {#if mode === 'drill'}
+        <div class="site-pills" role="group" aria-label="Select Board Map point">
+          {#each boardPoints as pt, idx (pt.id)}
+            {@const isSolved = solvedPointIds.includes(pt.id)}
+            <button
+              type="button"
+              class="site-pill"
+              class:current={idx === activePointIndex}
+              class:solved={isSolved}
+              onclick={() => {
+                activePointIndex = idx;
+                activeOutcome = null;
+              }}
+            >
+              {idx + 1}. {pt.name.split(' (')[0]} {isSolved ? '✓' : ''}
+            </button>
+          {/each}
+        </div>
+      {/if}
+    </div>
+
+    {#if mode === 'drill' && activeCard}
+      <div class="folio-card drill-stage">
+        {#key activeCard.id}
+          <RouteWeaver
+            card={activeCard}
+            lens={settings.lensMode}
+            onComplete={handleComplete}
+          />
+        {/key}
+      </div>
+    {:else if mode === 'overview'}
+      <div class="folio-card overview-stage">
+        <h2>Survey of India Verified Reference Map (1917–1930)</h2>
+        <TopoMapCanvas
+          basemap="india-soi-verified"
+          points={mapData.points}
+          routes={mapData.routes ?? []}
+          showLabels={true}
+          solvedPointIds={solvedPointIds}
+          ariaLabel="CBSE Class 10 Nationalism in India 8-Point Reference Map"
+        />
+      </div>
+    {/if}
+
+    {#if specimenUnlocked}
+      <aside class="folio-card specimen-banner no-print" aria-label="Unlocked Museum Specimen">
+        <img
+          src={plateImageUrl(SPECIMEN_PLATE_ID)}
+          alt="Dandi Salt-Pan Dispatch archival plate"
+          class="specimen-thumb"
+        />
+        <div>
+          <span class="brass-badge">Unlocked via Board Map Drill</span>
+          <h3>Dandi Salt-Pan Dispatch &amp; Coastal Satyagraha Route (1930)</h3>
+          <p>
+            Added to your Sangrahalaya collection. Inspect its accession metadata and write a curation note anytime.
+          </p>
+        </div>
+      </aside>
+    {/if}
+
+    <!-- Trauma-Informed Jallianwala Bagh Reflection Note -->
+    <section class="advisory-banner" aria-label="Trauma-Informed Documentary Reflection">
+      <h2>Trauma-Informed Reflection: 1919 Amritsar &amp; Documentary Ethics</h2>
+      <p>
+        {chapterMeta.content_advisory?.summary ??
+          'Jallianwala Bagh (13 April 1919) is studied through primary documentary testimony, press censorship orders, and civic accountability — never as scoreable conflict gameplay.'}
+      </p>
+      <p class="prompt-text">
+        <strong>Reflection Prompt:</strong>
+        {chapterMeta.content_advisory?.reflectionPrompt ??
+          'How did eyewitness accounts of 1919 and the non-violent discipline of 1930 reshape ordinary citizens’ ideas of civic rights?'}
+      </p>
+
+      <div class="reflection-box no-print">
+        <label for="jallianwala-reflection" class="sr-only">
+          Write your historical reflection note for your Field Journal
+        </label>
+        <textarea
+          id="jallianwala-reflection"
+          rows="3"
+          bind:value={reflectionText}
+          placeholder="Optional Field Journal note (ungraded): Note one documentary or ethical insight from 1919–1930..."
+        ></textarea>
+        <div class="reflection-actions">
+          <button
+            type="button"
+            class="btn-secondary"
+            disabled={reflectionSaving || reflectionText.trim().length === 0}
+            onclick={() => void saveReflection()}
+          >
+            {reflectionSaving ? 'Saving...' : 'Save Reflection to Field Journal'}
+          </button>
+          {#if reflectionSaved}
+            <span class="saved-confirm">✓ Saved to Field Journal</span>
+          {/if}
+        </div>
+      </div>
+    </section>
+
+    <!-- Printable 8-Point CBSE Board Map Checklist -->
+    <section class="folio-card printable-sheet" aria-label="Official 8-Point CBSE Board Map Checklist">
+      <div class="checklist-header">
+        <div>
+          <h2>Official 8-Point CBSE Class 10 History Board Map Checklist</h2>
+          <p class="checklist-note">
+            Survey of India verified alignment • Locate and label all 3 INC Sessions &amp; 5 Satyagraha / Historical Centres
+          </p>
+        </div>
+        <button type="button" class="btn-secondary no-print" onclick={printChecklist}>
+          Print Checklist
+        </button>
+      </div>
+
+      <div class="checklist-grid">
+        <div>
+          <h3>A. Indian National Congress Sessions (3)</h3>
+          <ol class="board-list">
+            {#each mapData.points.filter((p) => p.category === 'congress_session') as pt (pt.id)}
+              <li>
+                <strong>{pt.name}</strong>
+                <span>{pt.boardPrompt ?? pt.description}</span>
+                <small>{pt.lat.toFixed(2)}°N, {pt.lon.toFixed(2)}°E — {pt.description}</small>
+              </li>
+            {/each}
+          </ol>
+        </div>
+        <div>
+          <h3>B. Important Centres of Indian National Movement (5)</h3>
+          <ol class="board-list">
+            {#each mapData.points.filter((p) => p.category !== 'congress_session') as pt (pt.id)}
+              <li>
+                <strong>{pt.name}</strong>
+                <span>{pt.boardPrompt ?? pt.description}</span>
+                <small>{pt.lat.toFixed(2)}°N, {pt.lon.toFixed(2)}°E — {pt.description}</small>
+              </li>
+            {/each}
+          </ol>
+        </div>
+      </div>
+    </section>
+  {/if}
+</section>
+
+{#if activeOutcome}
+  <FeedbackDrawer
+    outcome={activeOutcome}
+    lens={settings.lensMode}
+    isLastCard={false}
+    onContinue={handleContinue}
+  />
+{/if}
+
+<style>
+  .board-trainer {
+    display: flex;
+    flex-direction: column;
+    gap: 1.15rem;
+  }
+
+  .hero-top {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .subtitle {
+    margin: 0.2rem 0 0.75rem;
+    color: var(--ink-secondary);
+  }
+
+  .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .hero-actions a {
+    text-decoration: none;
+  }
+
+  .status-strip {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.6rem;
+    padding-top: 0.6rem;
+    border-top: 1px solid var(--border-manuscript);
+  }
+
+  .unlocked-pill {
+    border-color: var(--accent-emerald);
+    color: var(--accent-emerald);
+  }
+
+  .link-inline {
+    font-weight: 600;
+    font-size: 0.9rem;
+  }
+
+  .mode-bar {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .mode-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .active-tab {
+    background-color: var(--brand-indigo);
+    color: #ffffff;
+    border-color: var(--brand-indigo-deep);
+  }
+
+  :global([data-theme='high-contrast']) .active-tab {
+    color: #0b0f14;
+  }
+
+  .site-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+  }
+
+  .site-pill {
+    min-height: 36px;
+    padding: 0.25rem 0.65rem;
+    border-radius: 999px;
+    border: 1px solid var(--border-manuscript);
+    background-color: var(--bg-elevated);
+    color: var(--ink-primary);
+    font-size: 0.82rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .site-pill.current {
+    background-color: var(--brand-indigo);
+    color: #ffffff;
+    border-color: var(--brand-indigo-deep);
+  }
+
+  .site-pill.solved {
+    border-color: var(--accent-emerald);
+  }
+
+  :global([data-theme='high-contrast']) .site-pill.current {
+    color: #0b0f14;
+  }
+
+  .overview-stage h2 {
+    font-size: 1.15rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .specimen-banner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem;
+    border-inline-start-color: var(--accent-emerald);
+  }
+
+  .specimen-thumb {
+    width: 110px;
+    height: 80px;
+    object-fit: contain;
+    background: var(--bg-folio);
+    border: 1px solid var(--border-manuscript);
+    border-radius: var(--radius-sm);
+    padding: 0.25rem;
+  }
+
+  .prompt-text {
+    margin-bottom: 0.75rem;
+  }
+
+  .reflection-box {
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+  }
+
+  .reflection-box textarea {
+    width: 100%;
+    padding: 0.65rem 0.75rem;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border-manuscript);
+    background: var(--bg-card);
+    color: var(--ink-primary);
+    font-family: var(--font-sans);
+    font-size: 0.95rem;
+    resize: vertical;
+  }
+
+  .reflection-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem;
+  }
+
+  .saved-confirm {
+    font-weight: 600;
+    color: var(--accent-emerald);
+  }
+
+  .checklist-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 0.75rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .checklist-note {
+    margin: 0;
+    color: var(--ink-secondary);
+    font-size: 0.9rem;
+  }
+
+  .checklist-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.25rem;
+  }
+
+  .board-list {
+    margin: 0.4rem 0 0;
+    padding-inline-start: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+  }
+
+  .board-list li {
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+  }
+
+  .board-list small {
+    color: var(--ink-muted);
+  }
+</style>

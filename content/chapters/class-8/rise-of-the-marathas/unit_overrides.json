@@ -1,0 +1,194 @@
+{
+  "chapterId": "c8-p1-ch03-rise-of-marathas",
+  "sparkHook": "Outnumbered on steep Sahyadri ridges, Shivaji Maharaj relied on hill forts, coastal sea-forts, and disciplined Ashta Pradhan governance. How do you defend Swarajya?",
+  "eraTag": "c. 1645–1761 CE",
+  "crossLinks": [
+    {
+      "chapterId": "c7-p1-ch05-rise-of-empires",
+      "grade": 7,
+      "slug": "rise-of-empires",
+      "title": "The Rise of Empires",
+      "relation": "Contrasts Magadhan riverine centralism with Sahyadri decentralised fort networks."
+    },
+    {
+      "chapterId": "c9-p2-ch03-resistance-resilience",
+      "grade": 9,
+      "slug": "resistance-and-resilience",
+      "title": "Resistance and Resilience (1000-1700 CE)",
+      "relation": "Connects Maratha hill-and-sea resilience with Chola, Vijayanagara, Mewar, and Ahom polities."
+    }
+  ],
+  "timeGlitches": [
+    {
+      "id": "c8-tg-01",
+      "statement": "In 1664 CE, Maratha engineers anchored Sindhudurg sea fort off Malvan using ironclad steam frigates.",
+      "glitchToken": "ironclad steam frigates",
+      "correction": "Maratha shipwrights built agile wooden ghurabs and gallivats alongside a basalt reef foundation.",
+      "eraLabel": "1664 CE",
+      "takeaway": "Sindhudurg paired coastal reef engineering with shallow-draft sailing vessels, not steamships.",
+      "examFact": "Shivaji laid Sindhudurg's foundation on Kurte island in 1664 using lead-poured iron clamps in mortar.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c8-tg-02",
+      "statement": "At Raigad in 1674 CE, the Ashta Pradhan council printed vernacular daily newspapers to pay cavalry salaries.",
+      "glitchToken": "printed vernacular daily newspapers",
+      "correction": "The Ashta Pradhan used Modi-script administrative accounts and Sanskrit-sealed charters to run revenue.",
+      "eraLabel": "1674 CE",
+      "takeaway": "Maratha statecraft relied on Modi-script records, salaried offices, and Rajamudra seals.",
+      "examFact": "The Ajnapatra (1715) stressed protecting peasant orchards and maintaining forts as the kingdom's core.",
+      "bigSixTag": "evidence"
+    }
+  ],
+  "dominoChains": [
+    {
+      "id": "c8-dc-01",
+      "title": "Konkan Naval Sovereignty",
+      "cause": "European trading companies dominate deep-sea spice lanes off Konkan",
+      "catalyst": "Marathas construct sea-forts like Sindhudurg and Vijaydurg",
+      "consequence": "A coastal fleet enforces cartaz permits and protects local ports",
+      "distractors": [
+        "All Sahyadri mountain passes freeze shut",
+        "Marathas abolish inland hill fort garrisons"
+      ],
+      "takeaway": "Sea forts and shallow-draft fleets gave the Marathas sovereign leverage along India's west coast.",
+      "examFact": "Kanhoji Angre later expanded this coastal navy to challenge Portuguese, English, and Siddi fleets.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c8-dc-02",
+      "title": "Decentralised Deccan Endurance",
+      "cause": "Imperial forces capture Raigad and execute Sambhaji in 1689",
+      "catalyst": "Rajaram and Tarabai shift command to Gingee and mobile bands",
+      "consequence": "Autonomous fort commanders outlast a 27-year Deccan campaign",
+      "distractors": [
+        "Maratha cavalry disbands permanently after 1689",
+        "Silver karshapanas replace Maratha hons"
+      ],
+      "takeaway": "Moving leadership from Raigad to Gingee and mobile units prevented collapse after 1689.",
+      "examFact": "Tarabai led decentralised Deccan resistance between 1700 and 1707, turning defence into northward expansion.",
+      "bigSixTag": "continuity_change"
+    }
+  ],
+  "meanwhileWorld": [
+    {
+      "id": "c8-mw-01",
+      "anchorTitle": "Coronation of Chhatrapati Shivaji Maharaj at Raigad",
+      "anchorYearLabel": "1674 CE",
+      "anchorRegion": "Western Ghats, Maharashtra",
+      "prompt": "In 1674 CE, as Raigad celebrated the Rajyabhisheka and Ashta Pradhan charter, what occurred in Assam?",
+      "contemporaryMatch": "The Ahom kingdom secures the Brahmaputra frontier after Saraighat (1671)",
+      "distractors": [
+        "Lothal artisans fire terracotta sealings for Meluhha ships",
+        "Ashoka sends embassies to Hellenistic kings",
+        "Gandhi leads the Sabarmati march to Dandi"
+      ],
+      "takeaway": "Both the Marathas in the west and Ahoms in the northeast defended regional autonomy in the 1670s.",
+      "examFact": "Lachit Borphukan defeated Mughal river forces at Saraighat in 1671, three years before Raigad's coronation.",
+      "bigSixTag": "continuity_change"
+    },
+    {
+      "id": "c8-mw-02",
+      "anchorTitle": "Compilation of the Ajnapatra State Treatise",
+      "anchorYearLabel": "1715 CE",
+      "anchorRegion": "Deccan",
+      "prompt": "When Ramachandrapant Amatya compiled the Ajnapatra in 1715, what unfolded in northern India?",
+      "contemporaryMatch": "Regional polities gain autonomy as central Mughal power fragments",
+      "distractors": [
+        "Sumerian priests inscribe proto-cuneiform barley tablets",
+        "Calcutta activists protest the 1878 Vernacular Press Act",
+        "Indus cities enforce 1:2:4 baked-brick rules"
+      ],
+      "takeaway": "Early 18th-century India saw decentralised regional states formalize written governance codes.",
+      "examFact": "The Ajnapatra warned rulers never to uproot mango and jackfruit trees owned by villagers for timber.",
+      "bigSixTag": "significance"
+    }
+  ],
+  "broadsheetForges": [
+    {
+      "id": "c8-bf-01",
+      "prompt": "Assemble the 1674 CE administrative charter from Raigad.",
+      "correctHeadline": "Ashta Pradhan Council Formalized Under Sanskrit Rajamudra",
+      "correctLocation": "Raigad Hill Fort, Sahyadris",
+      "correctQuote": "Eight salaried ministers divide civil, revenue, military, and judicial duties.",
+      "headlineDistractors": [
+        "Diamond Sutra Woodblock Printed at Dunhuang",
+        "Dandi Salt Satyagraha Breaks Colonial Tax"
+      ],
+      "locationDistractors": [
+        "Mohenjo-daro Citadel, Lower Indus",
+        "Champaran Indigo Fields, Bihar"
+      ],
+      "quoteDistractors": [
+        "Every steatite seal carries a single-horned bovine.",
+        "Sixteen stone tanks captured monsoon runoff."
+      ],
+      "takeaway": "The Ashta Pradhan paired specialised ministerial accountability with non-hereditary salaries.",
+      "examFact": "Sabhasad Bakhar (1697) documents the eight portfolios from Peshwa (prime minister) to Nyayadhish (chief justice).",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c8-bf-02",
+      "prompt": "Assemble the Ajnapatra forestry and fort-supply decree.",
+      "correctHeadline": "Ajnapatra Orders Protection of Peasant Orchards and Hill Forests",
+      "correctLocation": "Kolhapur / Sahyadri Garrisons",
+      "correctQuote": "Do not fell fruit-bearing trees that villagers nurtured over generations.",
+      "headlineDistractors": [
+        "East India Company Enacts Rowlatt Detention Bill",
+        "Alexander Cunningham Inspects Harappan Seal"
+      ],
+      "locationDistractors": [
+        "Uruk Temple Courtyard, Euphrates",
+        "Mainz Printing House, Europe"
+      ],
+      "quoteDistractors": [
+        "Copper bars from Oman arrived at Lothal wharves.",
+        "Iron ploughshares cleared Singhbhum forest tracts."
+      ],
+      "takeaway": "Maratha ecological policy balanced fort timber reserves with protection of peasant livelihoods.",
+      "examFact": "Ramachandrapant Amatya wrote the Ajnapatra in Marathi in 1715 synthesizing Shivaji's statecraft.",
+      "bigSixTag": "ethical_dimension"
+    }
+  ],
+  "dilemmaCards": [
+    {
+      "id": "c8-dil-01",
+      "roleTitle": "Sahyadri Fort Architect",
+      "scenario": "Garrisons need teak beams for fort gates. Contractors suggest cutting nearby village mango orchards instead of hauling distant forest timber.",
+      "leftChoice": "Protect village fruit trees and source managed reserve teak",
+      "rightChoice": "Clear nearby orchards immediately to speed gate repairs",
+      "leftEffects": { "legitimacy": 15, "treasury": -8, "stability": 15 },
+      "rightEffects": { "legitimacy": -15, "treasury": 10, "stability": -12 },
+      "historicalPath": "left",
+      "takeaway": "The Ajnapatra explicitly barred harming villagers' orchard trees even during wartime.",
+      "examFact": "Sustainable forest management kept local cultivators loyal to hill-fort garrisons.",
+      "bigSixTag": "ethical_dimension"
+    },
+    {
+      "id": "c8-dil-02",
+      "roleTitle": "Ashta Pradhan Chancellor",
+      "scenario": "Veteran commanders ask for permanent hereditary jagirs (land grants) instead of cash salaries paid from the central treasury.",
+      "leftChoice": "Grant permanent hereditary jagirs to silence commanders",
+      "rightChoice": "Pay audited cash salaries to keep officials accountable",
+      "leftEffects": { "legitimacy": -10, "treasury": 5, "stability": -14 },
+      "rightEffects": { "legitimacy": 14, "treasury": -6, "stability": 14 },
+      "historicalPath": "right",
+      "takeaway": "Shivaji preferred direct cash pay over hereditary grants to prevent feudal fragmentation.",
+      "examFact": "Unlike jagirdari systems, cash salaries kept fort commanders and clerks directly answerable.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c8-dil-03",
+      "roleTitle": "Deccan Resistance Council (1690)",
+      "scenario": "With Raigad besieged, commanders debate risking a single pitched battle or dispersing to Gingee and hill strongholds.",
+      "leftChoice": "Disperse command to Gingee and strike supply convoys",
+      "rightChoice": "Commit every garrison to one open-field battle",
+      "leftEffects": { "legitimacy": 12, "treasury": 5, "stability": 16 },
+      "rightEffects": { "legitimacy": -12, "treasury": -15, "stability": -18 },
+      "historicalPath": "left",
+      "takeaway": "Terrain-smart mobility and multiple fort hubs let Maratha Swarajya survive 1689.",
+      "examFact": "Gingee Fort in Tamil Nadu served as the Maratha eastern capital during the 1690s.",
+      "bigSixTag": "significance"
+    }
+  ]
+}

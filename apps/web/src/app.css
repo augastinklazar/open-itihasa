@@ -1,6 +1,6 @@
 /* ==========================================================================
-   Open Itihasa — Archival Manuscript & Brass Cartography Design System
-   WCAG AA (>= 4.5:1) | High-Contrast | Smartboard | RTL Logical | Print
+   Open Itihasa 2.0 — Archival Manuscript & Tactile Winding Path Design System
+   WCAG AA (>= 4.5:1) | High-Contrast AAA | Smartboard | RTL Logical | Print
    ========================================================================== */
 
 :root {
@@ -32,12 +32,14 @@
 
   --base-font-size: 16px;
   --touch-target: 44px;
+  --bottom-nav-height: 68px;
   --radius-sm: 4px;
-  --radius-md: 8px;
-  --radius-lg: 12px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
 
   --shadow-folio: 0 2px 8px rgba(27, 54, 93, 0.08);
   --shadow-card: 0 4px 16px rgba(30, 27, 22, 0.09);
+  --shadow-tactile: 0 4px 0 var(--border-manuscript);
 
   --transition-fast: 150ms cubic-bezier(0.2, 0.8, 0.2, 1);
   --transition-med: 260ms cubic-bezier(0.2, 0.8, 0.2, 1);
@@ -68,6 +70,7 @@
 
   --shadow-folio: none;
   --shadow-card: 0 0 0 1px #4A5568;
+  --shadow-tactile: 0 3px 0 #4A5568;
 }
 
 /* Font Scale Overrides */
@@ -121,7 +124,7 @@ html {
 body {
   margin: 0;
   font-family: var(--font-sans);
-  line-height: 1.6;
+  line-height: 1.55;
   background-color: var(--bg-parchment);
   color: var(--ink-primary);
   min-height: 100dvh;
@@ -164,6 +167,16 @@ a:hover {
   padding-block: 1.25rem;
 }
 
+.has-bottom-nav {
+  padding-bottom: calc(var(--bottom-nav-height) + 1.5rem);
+}
+
+@media (min-width: 768px) {
+  .has-bottom-nav {
+    padding-bottom: 2rem;
+  }
+}
+
 .folio-card {
   background-color: var(--bg-card);
   border: 1px solid var(--border-manuscript);
@@ -197,19 +210,20 @@ a:hover {
   min-width: var(--touch-target);
   padding-block: 0.55rem;
   padding-inline: 1.1rem;
-  border-radius: var(--radius-sm);
+  border-radius: var(--radius-md);
   font-family: var(--font-sans);
   font-size: 0.95rem;
-  font-weight: 600;
+  font-weight: 700;
   cursor: pointer;
   transition: background-color var(--transition-fast), border-color var(--transition-fast),
-    transform var(--transition-fast);
+    transform var(--transition-fast), box-shadow var(--transition-fast);
 }
 
 .btn-primary {
   background-color: var(--brand-indigo);
   color: #FFFFFF;
   border: 1px solid var(--brand-indigo-deep);
+  box-shadow: 0 3px 0 var(--brand-indigo-deep);
 }
 
 [data-theme="high-contrast"] .btn-primary {
@@ -220,14 +234,25 @@ a:hover {
   background-color: var(--brand-indigo-deep);
 }
 
+.btn-primary:not(:disabled):active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 var(--brand-indigo-deep);
+}
+
 .btn-secondary {
   background-color: var(--bg-folio);
   color: var(--ink-primary);
   border: 1px solid var(--border-brass);
+  box-shadow: 0 2px 0 var(--border-manuscript);
 }
 
 .btn-secondary:hover {
   border-color: var(--accent-terracotta);
+}
+
+.btn-secondary:not(:disabled):active {
+  transform: translateY(1px);
+  box-shadow: none;
 }
 
 .advisory-banner {
@@ -237,6 +262,148 @@ a:hover {
   border-radius: var(--radius-md);
   padding: 1rem 1.15rem;
   color: var(--ink-primary);
+}
+
+/* ==========================================================================
+   Winding Path & Node Rings (v2 Core Progression UI)
+   ========================================================================== */
+
+.winding-path {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.35rem;
+  padding-block: 1rem 1.5rem;
+}
+
+.path-track {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+  width: min(460px, 100%);
+}
+
+.path-node-ring {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 72px;
+  height: 72px;
+  border-radius: 999px;
+  border: 3px solid var(--border-brass);
+  background: var(--bg-card);
+  color: var(--ink-primary);
+  font-weight: 800;
+  box-shadow: 0 5px 0 var(--border-manuscript);
+  cursor: pointer;
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.path-node-ring.is-completed {
+  background: var(--accent-emerald);
+  color: #FFFFFF;
+  border-color: #1A402E;
+  box-shadow: 0 5px 0 #1A402E;
+}
+
+.path-node-ring.is-current {
+  background: var(--brand-indigo);
+  color: #FFFFFF;
+  border-color: var(--accent-brass);
+  box-shadow: 0 5px 0 var(--brand-indigo-deep), 0 0 0 6px rgba(158, 123, 47, 0.22);
+}
+
+[data-theme="high-contrast"] .path-node-ring.is-completed,
+[data-theme="high-contrast"] .path-node-ring.is-current {
+  color: #0B0F14;
+}
+
+.path-node-ring.is-locked {
+  background: var(--bg-folio);
+  color: var(--ink-muted);
+  border-color: var(--border-manuscript);
+  box-shadow: 0 3px 0 var(--border-manuscript);
+  opacity: 0.72;
+}
+
+.path-node-ring:not(:disabled):active {
+  transform: translateY(3px);
+  box-shadow: 0 2px 0 var(--border-manuscript);
+}
+
+/* ==========================================================================
+   FeedbackDrawer Bottom Sheet (Lesson Player)
+   ========================================================================== */
+
+.feedback-drawer {
+  position: fixed;
+  inset-inline: 0;
+  bottom: 0;
+  z-index: 60;
+  background-color: var(--bg-elevated);
+  border-top: 3px solid var(--border-brass);
+  padding: 1rem 1.25rem calc(1rem + env(safe-area-inset-bottom, 0px));
+  box-shadow: 0 -8px 28px rgba(18, 37, 66, 0.16);
+}
+
+.feedback-drawer.is-correct {
+  background-color: #EEF7F2;
+  border-top-color: var(--accent-emerald);
+}
+
+.feedback-drawer.is-shield {
+  background-color: #FDF3EC;
+  border-top-color: var(--accent-terracotta);
+}
+
+[data-theme="high-contrast"] .feedback-drawer,
+[data-theme="high-contrast"] .feedback-drawer.is-correct,
+[data-theme="high-contrast"] .feedback-drawer.is-shield {
+  background-color: var(--bg-elevated);
+}
+
+/* ==========================================================================
+   Relic Polish & Dust Filters (Sangrahalaya 2.0)
+   ========================================================================== */
+
+.relic-gleaming {
+  filter: none;
+  box-shadow: 0 0 0 2px var(--accent-brass), var(--shadow-card);
+}
+
+.relic-light-dust {
+  filter: sepia(0.28) contrast(0.94) brightness(0.96);
+}
+
+.relic-tarnished {
+  filter: sepia(0.55) grayscale(0.35) contrast(0.88) brightness(0.9);
+}
+
+/* ==========================================================================
+   Mobile Bottom Tab Bar
+   ========================================================================== */
+
+.mobile-bottom-nav {
+  position: fixed;
+  inset-inline: 0;
+  bottom: 0;
+  z-index: 45;
+  height: var(--bottom-nav-height);
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  background-color: var(--bg-card);
+  border-top: 2px solid var(--border-manuscript);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+@media (min-width: 768px) {
+  .mobile-bottom-nav {
+    display: none;
+  }
 }
 
 .sr-only {
@@ -272,6 +439,8 @@ a:hover {
 
   nav,
   header .nav-controls,
+  .mobile-bottom-nav,
+  .feedback-drawer,
   .no-print,
   button,
   [role="tablist"] {

@@ -115,5 +115,72 @@
     "importCode": "सेव कोड आयात करें",
     "printCard": "शीट मुद्रित करें",
     "switchProfile": "शिक्षार्थी बदलें"
+  },
+  "bottomNav": {
+    "path": "पथ",
+    "daily": "दैनिक",
+    "museum": "संग्रहालय",
+    "map": "मानचित्र",
+    "journal": "दैनंदिनी"
+  },
+  "lens": {
+    "explorer": "अन्वेषक दृष्टि",
+    "exam": "परीक्षा दृष्टि (CUET/CBSE)"
+  },
+  "path": {
+    "title": "इतिहास अध्ययन पथ",
+    "subtitle": "तीन सभ्यतागत चरणों में नौ संवादात्मक इकाइयाँ",
+    "startNode": "पड़ाव शुरू करें",
+    "resumeNode": "जारी रखें",
+    "reviewNode": "पुनरावृत्ति",
+    "lockedNode": "लॉक",
+    "crossLink": "संबद्ध अध्याय",
+    "arcAncient": "चरण 1: प्राचीन जड़ें एवं कांस्य युग",
+    "arcMedieval": "चरण 2: साम्राज्य, दुर्ग एवं प्रतिरोध",
+    "arcModern": "चरण 3: मुद्रण एवं स्वराज",
+    "xp": "XP",
+    "streak": "दैनिक क्रम",
+    "shields": "पुनरावृत्ति कवच",
+    "completed": "पूर्ण"
+  },
+  "lesson": {
+    "continue": "आगे बढ़ें",
+    "checkAnswer": "जाँचें",
+    "shieldTitle": "पुनरावृत्ति कवच सक्रिय",
+    "combo": "कॉम्बो",
+    "xpEarned": "अर्जित XP",
+    "correct": "सत्यापित!",
+    "incorrect": "कवच-संरक्षित पुनः प्रयास",
+    "takeaway": "मुख्य सूत्र",
+    "examFact": "परीक्षा बिंदु",
+    "nodeComplete": "पड़ाव पूर्ण!",
+    "accuracy": "सटीकता"
+  },
+  "games": {
+    "artifact-xray": "पुरावशेष एक्स-रे",
+    "time-glitch": "काल-भ्रम खोज",
+    "stratigraphy-dig": "स्तरीकरण उत्खनन",
+    "domino-chain": "कारण-परिणाम श्रृंखला",
+    "rulers-dilemma": "शासक की दुविधा",
+    "bias-decoder": "पक्षपात विश्लेषक",
+    "route-weaver": "मार्ग मानचित्रण",
+    "meanwhile-world": "विश्व में उसी समय",
+    "broadsheet-forge": "अभिलेख पत्र निर्माण"
+  },
+  "sangrahalaya": {
+    "gleaming": "चमकता हुआ",
+    "lightDust": "हल्की धूल",
+    "tarnished": "चमक आवश्यक",
+    "polishRelic": "पुरावशेष चमकाएँ (60s)",
+    "simulateDust": "धूल अनुकरण",
+    "restored": "पुरावशेष पुनर्स्थापित"
+  },
+  "dailyMystery": {
+    "clue1": "संकेत 1: अभिलेखीय फलक",
+    "clue2": "संकेत 2: भौगोलिक क्षेत्र",
+    "clue3": "संकेत 3: कालखंड सीमा",
+    "solve": "पुरावशेष पहचानें",
+    "eraWindow": "कालखंड सीमा",
+    "geographicBand": "भौगोलिक क्षेत्र"
   }
 }

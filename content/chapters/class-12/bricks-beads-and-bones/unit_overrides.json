@@ -1,0 +1,194 @@
+{
+  "chapterId": "c12-t01-bricks-beads-bones",
+  "sparkHook": "How did archaeologists move from Alexander Cunningham's 1875 seal puzzle to stratigraphic layers linking Chanhudaro beads, Shortughai lapis, and Oman copper?",
+  "eraTag": "c. 2600–1900 BCE & Historiography",
+  "crossLinks": [
+    {
+      "chapterId": "c6-ch06-beginnings-civilisation",
+      "grade": 6,
+      "slug": "beginnings-of-indian-civilisation",
+      "title": "The Beginnings of Indian Civilisation",
+      "relation": "Introduces Harappan planned cities, Lothal dockyard, and Dholavira reservoirs."
+    },
+    {
+      "chapterId": "c11-t01-writing-city-life",
+      "grade": 11,
+      "slug": "writing-and-city-life",
+      "title": "Writing and City Life",
+      "relation": "Connects Harappan Meluhha trade with Akkadian inscriptions and Ur archives."
+    }
+  ],
+  "timeGlitches": [
+    {
+      "id": "c12-bb-tg-01",
+      "statement": "In 1944, R.E.M. Wheeler reformed Indian archaeology by excavating along horizontal uniform levels using ground-penetrating radar satellites.",
+      "glitchToken": "ground-penetrating radar satellites",
+      "correction": "Wheeler trained excavators to follow natural soil stratigraphy vertically rather than digging arbitrary horizontal levels.",
+      "eraLabel": "1944 CE",
+      "takeaway": "Wheeler replaced John Marshall's uniform horizontal spits with natural stratigraphic excavation.",
+      "examFact": "Marshall (1924) excavated by uniform horizontal measures, sometimes mixing artifacts from distinct chronological strata.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c12-bb-tg-02",
+      "statement": "Harappan craft hubs like Nageshwar and Shortughai shipped carnelian and lapis lazuli using cast-iron steam barges.",
+      "glitchToken": "cast-iron steam barges",
+      "correction": "Harappan trade moved via river craft, planked Arabian Sea boats, and overland bullock carts to Magan and Dilmun.",
+      "eraLabel": "c. 2400 BCE",
+      "takeaway": "Harappans procured raw materials through specialized outposts like Shortughai (lapis) and Nageshwar (shell).",
+      "examFact": "Copper traces containing nickel link Harappan bronzes with Magan (modern Oman).",
+      "bigSixTag": "evidence"
+    }
+  ],
+  "dominoChains": [
+    {
+      "id": "c12-bb-dc-01",
+      "title": "From Cunningham's Puzzle to 1924",
+      "cause": "Alexander Cunningham receives a stray Harappan seal in 1875",
+      "catalyst": "Daya Ram Sahni and Rakhal Das Banerji uncover deep urban strata",
+      "consequence": "John Marshall announces the Bronze Age Indus Civilisation in 1924",
+      "distractors": [
+        "Cunningham deciphers the entire Indus script in 1876",
+        "Excavators conclude Harappa was built in 1850 CE"
+      ],
+      "takeaway": "Cunningham misdated the seal to Ganga history until 1920s stratigraphic digs proved Bronze Age antiquity.",
+      "examFact": "S.N. Roy noted that Marshall left India three thousand years older than he had found her.",
+      "bigSixTag": "significance"
+    },
+    {
+      "id": "c12-bb-dc-02",
+      "title": "Specialized Resource Procurement",
+      "cause": "Alluvial Indus cities lack native lapis lazuli, shell, and tin",
+      "catalyst": "Settlements arise near raw sources like Shortughai and Nageshwar",
+      "consequence": "Standardized chert weights regulate exchange from Badakhshan to Oman",
+      "distractors": [
+        "Urban artisans stop making stone beads completely",
+        "Every Harappan city abandons brick houses for caves"
+      ],
+      "takeaway": "Harappans established dedicated procurement outposts rather than relying solely on chance barter.",
+      "examFact": "Chanhudaro was a tiny 7-hectare settlement almost exclusively devoted to bead, shell, and seal craft.",
+      "bigSixTag": "cause_consequence"
+    }
+  ],
+  "meanwhileWorld": [
+    {
+      "id": "c12-bb-mw-01",
+      "anchorTitle": "Chanhudaro Micro-Drills & Shortughai Lapis Trade",
+      "anchorYearLabel": "c. 2400 BCE",
+      "anchorRegion": "Indus & Badakhshan",
+      "prompt": "Around 2400 BCE, while Chanhudaro drilled carnelian beads, what did Akkadian royal scribes record?",
+      "contemporaryMatch": "Ships from Meluhha, Magan, and Dilmun mooring at Akkadian quays",
+      "distractors": [
+        "Maratha captains anchoring ghurabs off Malvan",
+        "Gandhi leading salt marchers to Dharasana",
+        "Rammohun Roy editing Sambad Kaumudi"
+      ],
+      "takeaway": "Chemical copper tests and Mesopotamian cuneiform tablets independently corroborate Gulf-Indus trade.",
+      "examFact": "Mesopotamian jars coated with thick black clay (Harappan black-slipped jars) have been excavated in Oman.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c12-bb-mw-02",
+      "anchorTitle": "John Marshall Announces Indus Civilisation",
+      "anchorYearLabel": "1924 CE",
+      "anchorRegion": "London / Archaeological Survey of India",
+      "prompt": "In 1924 CE, as Marshall announced Harappa and Mohenjo-daro to the world, what happened in Indian politics?",
+      "contemporaryMatch": "Post-Non-Cooperation constructive work and Swaraj Party debates unfold",
+      "distractors": [
+        "Tang scribes print the Diamond Sutra at Dunhuang",
+        "Ashoka carves Rock Edicts at Girnar",
+        "Shivaji seals the Ashta Pradhan charter"
+      ],
+      "takeaway": "The 1924 archaeological breakthrough unfolded right between India's Non-Cooperation and Civil Disobedience eras.",
+      "examFact": "Marshall published the announcement in the Illustrated London News in September 1924.",
+      "bigSixTag": "continuity_change"
+    }
+  ],
+  "broadsheetForges": [
+    {
+      "id": "c12-bb-bf-01",
+      "prompt": "Assemble the 1924 Archaeological Survey announcement.",
+      "correctHeadline": "Harappa and Mohenjo-daro Reveal Pre-Mauryan Bronze Age Cities",
+      "correctLocation": "Mohenjo-daro & Harappa, Indus Basin",
+      "correctQuote": "Identical seals in Mesopotamia confirm synchronism back to the third millennium BCE.",
+      "headlineDistractors": [
+        "Pataliputra Mint Strikes First Silver Punch Coins",
+        "Vernacular Press Act Confiscates Bengal Weeklies"
+      ],
+      "locationDistractors": [
+        "Gowalia Tank, Bombay",
+        "Saraighat, Assam"
+      ],
+      "quoteDistractors": [
+        "Eight ministers audited Konkan customs revenue.",
+        "Lead movable type sped up pamphlet printing."
+      ],
+      "takeaway": "Finding Harappan seals in dated Mesopotamian layers anchored Indus chronology.",
+      "examFact": "Cross-dating seals in Mesopotamia solved Cunningham's 1875 dating puzzle.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c12-bb-bf-02",
+      "prompt": "Assemble the archaeological lab report from Chanhudaro.",
+      "correctHeadline": "Micro-Drills, Unfinished Carnelian, and Waste Flakes Map Craft Quarter",
+      "correctLocation": "Chanhudaro, Sindh",
+      "correctQuote": "Rejected cores and stone drill bits mark exact workshop floors better than finished jewellery.",
+      "headlineDistractors": [
+        "Ahom Buranji Chronicles Naval Defence at Guwahati",
+        "Nagpur Resolution Creates Four-Anna Membership"
+      ],
+      "locationDistractors": [
+        "Thanjavur, Tamil Nadu",
+        "Mainz, Germany"
+      ],
+      "quoteDistractors": [
+        "Woodblock carvers inked mulberry paper sheets.",
+        "Salt evaporation pans stretched along Navsari."
+      ],
+      "takeaway": "Archaeologists identify ancient production centers through debitage (waste flakes and unfinished pieces).",
+      "examFact": "Distinctive red carnelian required firing yellowish chalcedony nodules at high heat before drilling.",
+      "bigSixTag": "evidence"
+    }
+  ],
+  "dilemmaCards": [
+    {
+      "id": "c12-bb-dil-01",
+      "roleTitle": "1944 Excavation Director",
+      "scenario": "Your crew wants fast trenching using uniform horizontal slices, which risks mixing younger bricks with older layers underneath.",
+      "leftChoice": "Excavate slowly along natural soil stratigraphy layer by layer",
+      "rightChoice": "Dig uniform flat horizontal cuts for quicker museum finds",
+      "leftEffects": { "legitimacy": 18, "treasury": -8, "stability": 14 },
+      "rightEffects": { "legitimacy": -16, "treasury": 10, "stability": -12 },
+      "historicalPath": "left",
+      "takeaway": "Stratigraphic excavation preserves exact sequence—lower layers are older unless disturbed.",
+      "examFact": "R.E.M. Wheeler introduced military-precision stratigraphic grid digging to India in 1944.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c12-bb-dil-02",
+      "roleTitle": "Mohenjo-daro Social Analyst",
+      "scenario": "Unlike Egyptian royal pyramids, Harappan burials hold modest pottery and shell rings, while homes share brick drains. How do you interpret governance?",
+      "leftChoice": "Claim a single absolute pharaoh ruled Mohenjo-daro from a tomb",
+      "rightChoice": "Note competing theories: civic councils or coordinated urban elites",
+      "leftEffects": { "legitimacy": -14, "treasury": 0, "stability": -10 },
+      "rightEffects": { "legitimacy": 16, "treasury": 5, "stability": 14 },
+      "historicalPath": "right",
+      "takeaway": "Evidence-led historians acknowledge multiple hypotheses when undeciphered scripts leave authority unclear.",
+      "examFact": "Archaeologists debate whether Harappan cities had a single state, city-states, or civic guilds.",
+      "bigSixTag": "perspective"
+    },
+    {
+      "id": "c12-bb-dil-03",
+      "roleTitle": "1900 BCE Transformation Chronicler",
+      "scenario": "After 1900 BCE, long-distance seals vanish, brick standards slip, and populations shift eastward. Do you label this sudden total erasure or gradual transformation?",
+      "leftChoice": "Document shifting rivers, decentralised crafts, and rural continuity",
+      "rightChoice": "Attribute every site change to a single dramatic invasion",
+      "leftEffects": { "legitimacy": 16, "treasury": 5, "stability": 15 },
+      "rightEffects": { "legitimacy": -16, "treasury": 0, "stability": -14 },
+      "historicalPath": "left",
+      "takeaway": "Post-1900 BCE Late Harappan sites show climate shifts, urban devolution, and regional craft continuity.",
+      "examFact": "Later stratigraphic evidence refuted Wheeler's earlier single-invasion hypothesis at Mohenjo-daro.",
+      "bigSixTag": "continuity_change"
+    }
+  ]
+}

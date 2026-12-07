@@ -1,0 +1,194 @@
+{
+  "chapterId": "c9-p2-ch03-resistance-resilience",
+  "sparkHook": "Across six centuries, Chola tank committees, Kakatiya chains, Hampi canals, and Ahom river fleets proved resilience rests on civic engineering and local unity.",
+  "eraTag": "1000–1700 CE",
+  "crossLinks": [
+    {
+      "chapterId": "c7-p1-ch05-rise-of-empires",
+      "grade": 7,
+      "slug": "rise-of-empires",
+      "title": "The Rise of Empires",
+      "relation": "Contrasts earlier Magadhan imperial centralisation with resilient regional polities."
+    },
+    {
+      "chapterId": "c8-p1-ch03-rise-of-marathas",
+      "grade": 8,
+      "slug": "rise-of-the-marathas",
+      "title": "The Rise of the Marathas",
+      "relation": "Shows how Maratha hill forts echoed wider Deccan, Mewar, and Ahom endurance."
+    }
+  ],
+  "timeGlitches": [
+    {
+      "id": "c9-tg-01",
+      "statement": "In 1443 CE, Persian envoy Abdur Razzaq admired Hampi's seven concentric stone walls and steam-driven trams.",
+      "glitchToken": "steam-driven trams",
+      "correction": "Abdur Razzaq described irrigated gardens, granite bazaars, and seven fortified rings fed by river canals.",
+      "eraLabel": "1443 CE",
+      "takeaway": "Vijayanagara sustained dense urban bazaars through granite fortifications and Tungabhadra canal belts.",
+      "examFact": "Abdur Razzaq visited Vijayanagara in 1443 as an envoy from Herat during Deva Raya II's reign.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c9-tg-02",
+      "statement": "In 1671 CE at Saraighat, Ahom commander Lachit Borphukan halted river warships using submarine telegraph cables.",
+      "glitchToken": "submarine telegraph cables",
+      "correction": "Ahom defenders built earthen mud-ramparts overnight and used agile bachari war boats on the Brahmaputra.",
+      "eraLabel": "1671 CE",
+      "takeaway": "Ahom Paik mobilisation and river-narrow terrain at Saraighat defeated a much larger fleet.",
+      "examFact": "The Ahom Buranji chronicles preserve detailed records of the Paik labour-service system and Saraighat.",
+      "bigSixTag": "evidence"
+    }
+  ],
+  "dominoChains": [
+    {
+      "id": "c9-dc-01",
+      "title": "Chola Village Self-Governance",
+      "cause": "Monsoon delta rivers require yearly desilting and sluice upkeep",
+      "catalyst": "Uttaramerur sabhas elect tank committees (eri-variyam) by lot",
+      "consequence": "Village-managed irrigation sustains double-cropped rice and maritime trade",
+      "distractors": [
+        "Every delta canal is abandoned to salt marsh",
+        "Delhi governors appoint all village priests directly"
+      ],
+      "takeaway": "Local tank committees kept Kaveri agriculture resilient across royal succession shifts.",
+      "examFact": "The Uttaramerur inscriptions detail qualifications, auditing rules, and kudavolai (pot-ticket) lot selection.",
+      "bigSixTag": "continuity_change"
+    },
+    {
+      "id": "c9-dc-02",
+      "title": "Kakatiya & Vijayanagara Hydraulic States",
+      "cause": "Semi-arid Deccan plateaus face erratic seasonal rainfall",
+      "catalyst": "Rulers like Rudrama Devi link cascading tanks and Tungabhadra anicuts",
+      "consequence": "Granaries and fortified towns endure multi-year droughts",
+      "distractors": [
+        "Dryland farmers abandon millet and cotton farming",
+        "Urban guilds relocate permanently to Antarctica"
+      ],
+      "takeaway": "Cascading tank chains transformed arid Deccan uplands into productive agrarian corridors.",
+      "examFact": "Kakatiya inscriptions celebrate Ramappa and Pakhal cascading tank networks across Telangana.",
+      "bigSixTag": "cause_consequence"
+    }
+  ],
+  "meanwhileWorld": [
+    {
+      "id": "c9-mw-01",
+      "anchorTitle": "Rani Rudrama Devi & Kakatiya Tank Networks",
+      "anchorYearLabel": "1262–1289 CE",
+      "anchorRegion": "Warangal / Telangana",
+      "prompt": "As Rani Rudrama Devi governed Warangal in 1262–1289 CE, what connected Afro-Eurasian routes?",
+      "contemporaryMatch": "Marco Polo travels across Eurasian silk roads and visits South Indian ports",
+      "distractors": [
+        "Harappans construct the Lothal tidal dockyard",
+        "Gandhi leads the 1930 Salt Satyagraha",
+        "Gutenberg builds his Mainz movable-type press"
+      ],
+      "takeaway": "Marco Polo praised Rudrama Devi's peaceful administration and Warangal's textile trade.",
+      "examFact": "Venetian traveller Marco Polo visited Motupalli port in the Kakatiya realm around 1289 CE.",
+      "bigSixTag": "perspective"
+    },
+    {
+      "id": "c9-mw-02",
+      "anchorTitle": "Inauguration of the Khalsa at Anandpur Sahib",
+      "anchorYearLabel": "1699 CE",
+      "anchorRegion": "Punjab",
+      "prompt": "In 1699 CE, when Guru Gobind Singh inaugurated the Khalsa, what unfolded in southern India?",
+      "contemporaryMatch": "Maratha forces wage decentralised resistance from hill forts and Gingee",
+      "distractors": [
+        "Ashoka inscribes Major Rock Edict XIII at Dhauli",
+        "Uruk scribes invent wedge-shaped cuneiform",
+        "Rammohun Roy launches Sambad Kaumudi in Calcutta"
+      ],
+      "takeaway": "Across Punjab and the Deccan, 1699 saw communities forge egalitarian civic solidarity.",
+      "examFact": "The Khalsa abolished caste hierarchies among initiates and anchored community defence in ethical discipline.",
+      "bigSixTag": "significance"
+    }
+  ],
+  "broadsheetForges": [
+    {
+      "id": "c9-bf-01",
+      "prompt": "Assemble Abdur Razzaq's 1443 CE diplomatic report from Hampi.",
+      "correctHeadline": "Seven Fortified Rings Enclose Irrigated Bazaars at Vijayanagara",
+      "correctLocation": "Hampi, Tungabhadra Basin",
+      "correctQuote": "Between the outer walls lie fertile fields, canals, and bustling craft quarters.",
+      "headlineDistractors": [
+        "Vernacular Press Act Censures Calcutta Weeklies",
+        "Harappan Steatite Seals Excavated at Mohenjo-daro"
+      ],
+      "locationDistractors": [
+        "Sabarmati Ashram, Gujarat",
+        "Dunhuang Cave 17, Silk Road"
+      ],
+      "quoteDistractors": [
+        "Our steel rails carry coal wagons to Bombay harbor.",
+        "Clay ration tablets allocate barley to temple weavers."
+      ],
+      "takeaway": "Hampi integrated farmland inside outer stone rings to withstand prolonged sieges.",
+      "examFact": "Vijayanagara's hydraulic network drew water from the Tungabhadra via masonry anicuts (weirs) like Turuttu.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c9-bf-02",
+      "prompt": "Assemble the Ahom Buranji chronicle entry for 1671 CE.",
+      "correctHeadline": "Ahom Paik Mud-Ramparts and War Boats Hold Saraighat",
+      "correctLocation": "Saraighat, Brahmaputra Gorge",
+      "correctQuote": "Every able household contributed organised labour to fortify river narrows.",
+      "headlineDistractors": [
+        "Nagpur Congress Launches Linguistic Provincial Units",
+        "Pataliputra Mint Issues Silver Karshapanas"
+      ],
+      "locationDistractors": [
+        "Lothal Dockyard, Saurashtra",
+        "Poona Press Office, Deccan"
+      ],
+      "quoteDistractors": [
+        "Chert weights balanced every carnelian parcel.",
+        "Lead type replaced woodblock carving overnight."
+      ],
+      "takeaway": "Ahom society paired rotational Paik civic service with detailed Buranji historical records.",
+      "examFact": "Buranjis were prose chronicles written first in Ahom Tai and later in Assamese.",
+      "bigSixTag": "perspective"
+    }
+  ],
+  "dilemmaCards": [
+    {
+      "id": "c9-dil-01",
+      "roleTitle": "Chola Village Sabha Elder",
+      "scenario": "A wealthy landowner demands exemption from auditing the village tank committee's irrigation accounts after a dry harvest.",
+      "leftChoice": "Enforce public account audits for every committee member equally",
+      "rightChoice": "Exempt wealthy donors so they fund repairs privately",
+      "leftEffects": { "legitimacy": 15, "treasury": 5, "stability": 14 },
+      "rightEffects": { "legitimacy": -15, "treasury": 10, "stability": -12 },
+      "historicalPath": "left",
+      "takeaway": "Uttaramerur inscriptions barred relatives and unaudited officials from holding tank-committee office.",
+      "examFact": "Audited local sabhas protected water equity across Chola villages.",
+      "bigSixTag": "ethical_dimension"
+    },
+    {
+      "id": "c9-dil-02",
+      "roleTitle": "Vijayanagara Hydraulic Engineer",
+      "scenario": "Imperial funds allow either building a showpiece palace gate or repairing stone anicuts feeding outer agricultural zones inside Hampi's walls.",
+      "leftChoice": "Prioritize ornate palace gates to impress foreign envoys",
+      "rightChoice": "Repair Tungabhadra anicuts and outer-ring food canals",
+      "leftEffects": { "legitimacy": -8, "treasury": -10, "stability": -16 },
+      "rightEffects": { "legitimacy": 14, "treasury": 10, "stability": 16 },
+      "historicalPath": "right",
+      "takeaway": "Vijayanagara survived sieges because irrigated gardens lay safely inside outer stone walls.",
+      "examFact": "Abdur Razzaq noted cultivation inside the first three fortification rings of Hampi.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c9-dil-03",
+      "roleTitle": "Mewar Mountain Strategist (1576–1585)",
+      "scenario": "After Haldighati, imperial garrisons hold the plains. Should Mewar shift to a fortified Aravalli capital at Chavand or fight in open plains?",
+      "leftChoice": "Fortify Chavand in the Aravallis and sustain Bhil alliances",
+      "rightChoice": "Abandon mountain strongholds for open-plains cavalry duels",
+      "leftEffects": { "legitimacy": 15, "treasury": 5, "stability": 15 },
+      "rightEffects": { "legitimacy": -10, "treasury": -15, "stability": -16 },
+      "historicalPath": "left",
+      "takeaway": "Rana Pratap's Chavand base and Bhil partnerships sustained Mewar's cultural and political recovery.",
+      "examFact": "At Chavand, Mewar also patronised painting (Chavand Ragamala) alongside fort recovery.",
+      "bigSixTag": "perspective"
+    }
+  ]
+}

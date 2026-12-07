@@ -1,0 +1,194 @@
+{
+  "chapterId": "c6-ch06-beginnings-civilisation",
+  "sparkHook": "Monsoon floodwaters threaten Dholavira while outbound carnelian barges wait at Lothal. Can standardized bricks and stone reservoirs save your island town?",
+  "eraTag": "c. 2600–1900 BCE",
+  "crossLinks": [
+    {
+      "chapterId": "c11-t01-writing-city-life",
+      "grade": 11,
+      "slug": "writing-and-city-life",
+      "title": "Writing and City Life",
+      "relation": "Bronze Age sea trade linked Harappan Meluhha ports with Mesopotamian Ur and Uruk."
+    },
+    {
+      "chapterId": "c12-t01-bricks-beads-bones",
+      "grade": 12,
+      "slug": "bricks-beads-and-bones",
+      "title": "Bricks, Beads and Bones",
+      "relation": "Deepens Harappan stratigraphy, standardized weights, and craft workshops."
+    }
+  ],
+  "timeGlitches": [
+    {
+      "id": "c6-tg-01",
+      "statement": "Around 2400 BCE, Lothal harbor masters stamped clay cargo bales after weighing goods with iron metric coins.",
+      "glitchToken": "iron metric coins",
+      "correction": "Harappan merchants used cubical chert stone weights on equal-arm balances, centuries before iron coinage.",
+      "eraLabel": "c. 2400 BCE",
+      "takeaway": "Mature Harappan ports used standardized cubical chert weights, not iron coins.",
+      "examFact": "Harappan weights followed a binary ratio (1, 2, 4, 8, 16, 32) in lower denominations and decimal multiples above.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c6-tg-02",
+      "statement": "At Dholavira in 2500 BCE, civic engineers mounted a ten-sign gypsum signboard and pumped groundwater with diesel turbines.",
+      "glitchToken": "diesel turbines",
+      "correction": "Dholavira builders carved sixteen stepped stone reservoirs fed by check-bunds on seasonal streams.",
+      "eraLabel": "c. 2500 BCE",
+      "takeaway": "Dholavira harvested seasonal stream runoff through check-bunds and rock-cut stepped reservoirs.",
+      "examFact": "Located on Khadir Bet in Kachchh, Dholavira diverted the Manhar and Mansar streams into stone-lined tanks.",
+      "bigSixTag": "evidence"
+    }
+  ],
+  "dominoChains": [
+    {
+      "id": "c6-dc-01",
+      "title": "Urban Sanitation & Civic Order",
+      "cause": "Dense brick neighborhoods concentrate household wastewater inside walled cities",
+      "catalyst": "Builders standardize 1:2:4 fired bricks and corbelled street drains",
+      "consequence": "Covered inspection sumps prevent flooding and protect urban groundwater",
+      "distractors": [
+        "Royal palaces monopolize all private wells",
+        "Nomadic caravans abandon baked-brick kilns"
+      ],
+      "takeaway": "Standardized 1:2:4 bricks enabled covered drains and soak-pits across Harappan street grids.",
+      "examFact": "Mature Harappan cities enforced uniform 1:2:4 brick proportions from Mohenjo-daro to Lothal.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c6-dc-02",
+      "title": "Maritime Guilds of Gujarat",
+      "cause": "Rich agate, shell, and carnelian deposits lie around Saurashtra",
+      "catalyst": "Lothal constructs a kiln-brick tidal dock with lock-gate spillways",
+      "consequence": "Sealed craft bales reach Dilmun and Magan across the Arabian Sea",
+      "distractors": [
+        "Himalayan passes close all coastal ports",
+        "Copper tools replace every stone weight"
+      ],
+      "takeaway": "Tidal dock engineering turned Gujarat craft workshops into hubs of Arabian Sea trade.",
+      "examFact": "Lothal's 214m x 36m fired-brick basin connected to the Bhogavo delta via a sluice spillway.",
+      "bigSixTag": "cause_consequence"
+    }
+  ],
+  "meanwhileWorld": [
+    {
+      "id": "c6-mw-01",
+      "anchorTitle": "Mohenjo-daro Great Bath & Covered Street Drains",
+      "anchorYearLabel": "c. 2500 BCE",
+      "anchorRegion": "Lower Indus Basin",
+      "prompt": "While Mohenjo-daro built watertight brick baths around 2500 BCE, what unfolded in Egypt?",
+      "contemporaryMatch": "Old Kingdom builders raise the Great Pyramids at Giza",
+      "distractors": [
+        "Roman engineers lay paved aqueducts across Italy",
+        "Gutenberg prints Bibles with movable metal type",
+        "Tang artisans print the Diamond Sutra woodblock scroll"
+      ],
+      "takeaway": "Indus urban drainage flourished alongside Old Kingdom pyramid construction in Egypt.",
+      "examFact": "Mature Harappan cities (2600–1900 BCE) were contemporary with Egypt's Old Kingdom and Sumerian city-states.",
+      "bigSixTag": "continuity_change"
+    },
+    {
+      "id": "c6-mw-02",
+      "anchorTitle": "Lothal Sea Barges & Steatite Seal Trade",
+      "anchorYearLabel": "c. 2350 BCE",
+      "anchorRegion": "Gulf of Khambhat",
+      "prompt": "Around 2350 BCE, as Lothal dispatched sealed carnelian cargo, what happened in Mesopotamia?",
+      "contemporaryMatch": "Akkadian records praise ships docking from Meluhha, Magan, and Dilmun",
+      "distractors": [
+        "Dutch East India ships anchor at Surat",
+        "Ashoka sends dhamma envoys to Sri Lanka",
+        "Vijayanagara builds granite canals on the Tungabhadra"
+      ],
+      "takeaway": "Akkadian cuneiform tablets explicitly record sea-going vessels arriving from Meluhha.",
+      "examFact": "Mesopotamian texts identify Meluhha (Indus region) as a source of carnelian, ivory, and timber.",
+      "bigSixTag": "significance"
+    }
+  ],
+  "broadsheetForges": [
+    {
+      "id": "c6-bf-01",
+      "prompt": "Assemble the archival dispatch for Harappan water engineering.",
+      "correctHeadline": "Sixteen Stone Reservoirs Shield Khadir Bet From Drought",
+      "correctLocation": "Dholavira, Rann of Kachchh",
+      "correctQuote": "Check-bunds on Manhar stream filled stepped sandstone basins overnight.",
+      "headlineDistractors": [
+        "Punch-Marked Silver Coins Standardized at Pataliputra",
+        "Lead Type Broadsheets Circulate Across Bengal"
+      ],
+      "locationDistractors": [
+        "Raigad Hill Fort, Western Ghats",
+        "Mainz Press Workshop, Rhineland"
+      ],
+      "quoteDistractors": [
+        "Our steel ploughshares cleared deep Ganga jungles.",
+        "Wooden shutters blocked British salt pans at dawn."
+      ],
+      "takeaway": "Dholavira paired sandstone masonry with check-bunds to store scarce monsoon rain.",
+      "examFact": "Dholavira is the only major Harappan site built largely with dressed local sandstone and tripartite planning.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c6-bf-02",
+      "prompt": "Assemble the harbor log for Harappan maritime authentication.",
+      "correctHeadline": "Unicorn Steatite Stamps Seal Outbound Carnelian Bales",
+      "correctLocation": "Lothal Tidal Dockyard, Gujarat",
+      "correctQuote": "Damp clay tags and chert weights cleared sixty-four warehouse bays.",
+      "headlineDistractors": [
+        "Cuneiform Ration Tablets Baked at Uruk Temple",
+        "Ashta Pradhan Council Fixes Konkan Sea Customs"
+      ],
+      "locationDistractors": [
+        "Thanjavur Granary, Kaveri Delta",
+        "Hampi Bazaar, Tungabhadra Bank"
+      ],
+      "quoteDistractors": [
+        "Reed styluses pressed wedge numerals into barley tallies.",
+        "Copper grants recorded village tank committee elections."
+      ],
+      "takeaway": "Clay sealings and chert weights verified cargo integrity without a deciphered alphabet.",
+      "examFact": "Fired steatite seals stamped wet clay tags over cord knots to detect tampering during sea transit.",
+      "bigSixTag": "significance"
+    }
+  ],
+  "dilemmaCards": [
+    {
+      "id": "c6-dil-01",
+      "roleTitle": "Dholavira Water Surveyor",
+      "scenario": "Heavy monsoon rain fills Manhar stream. Repairs are needed on stepped stone reservoirs, but Lower Town potters demand immediate kiln paving.",
+      "leftChoice": "Clear silt sluices and reinforce stone reservoir bunds first",
+      "rightChoice": "Pave market lanes first and delay reservoir repairs",
+      "leftEffects": { "legitimacy": 10, "treasury": -5, "stability": 15 },
+      "rightEffects": { "legitimacy": -10, "treasury": 10, "stability": -15 },
+      "historicalPath": "left",
+      "takeaway": "Island settlements survived dry months only by prioritizing community water storage.",
+      "examFact": "Dholavira's stepped reservoirs occupy nearly a third of its fortified area.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c6-dil-02",
+      "roleTitle": "Eastern Rampart Supervisor",
+      "scenario": "A kiln guild offers fast irregular bricks to patch the outer wall before floods, saving firewood over standard 1:2:4 baked bricks.",
+      "leftChoice": "Accept irregular bricks to finish repairs before sunset",
+      "rightChoice": "Enforce strict 1:2:4 brick dimensions across every wall",
+      "leftEffects": { "legitimacy": -12, "treasury": 10, "stability": -10 },
+      "rightEffects": { "legitimacy": 12, "treasury": -8, "stability": 12 },
+      "historicalPath": "right",
+      "takeaway": "Harappan cities maintained uniform 1:2:4 brick ratios across hundreds of kilometers.",
+      "examFact": "Standardized 1:2:4 brick dimensions interlocked cleanly for load-bearing walls and drains.",
+      "bigSixTag": "continuity_change"
+    },
+    {
+      "id": "c6-dil-03",
+      "roleTitle": "Lothal Harbor Master",
+      "scenario": "High tide is peaking. Merchants urge skipping clay sealings and chert weight checks so carnelian boats can catch the outward current.",
+      "leftChoice": "Weigh every crate with chert cubes and stamp clay tags",
+      "rightChoice": "Wave boats through on verbal tallies to save tide time",
+      "leftEffects": { "legitimacy": 15, "treasury": 10, "stability": 10 },
+      "rightEffects": { "legitimacy": -15, "treasury": -10, "stability": -8 },
+      "historicalPath": "left",
+      "takeaway": "Standardized seals and weights built long-distance trust across Arabian Sea ports.",
+      "examFact": "Burnt terracotta sealings found at Lothal retain cord and reed-mat impressions from packed bales.",
+      "bigSixTag": "ethical_dimension"
+    }
+  ]
+}

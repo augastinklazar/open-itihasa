@@ -1,0 +1,194 @@
+{
+  "chapterId": "c7-p1-ch05-rise-of-empires",
+  "sparkHook": "Iron ore, river confluences, and silver punch-marked taxes turned Magadha into an empire. Can Ashoka's Dhamma hold a vast realm without constant war?",
+  "eraTag": "c. 600–185 BCE",
+  "crossLinks": [
+    {
+      "chapterId": "c8-p1-ch03-rise-of-marathas",
+      "grade": 8,
+      "slug": "rise-of-the-marathas",
+      "title": "The Rise of the Marathas",
+      "relation": "Contrasts Mauryan central trunk administration with Maratha hill-fort decentralised Swarajya."
+    },
+    {
+      "chapterId": "c9-p2-ch03-resistance-resilience",
+      "grade": 9,
+      "slug": "resistance-and-resilience",
+      "title": "Resistance and Resilience (1000-1700 CE)",
+      "relation": "Compares imperial road-and-edict networks with later regional hydraulic and civic states."
+    }
+  ],
+  "timeGlitches": [
+    {
+      "id": "c7-tg-01",
+      "statement": "In 256 BCE, Ashoka's scribes printed 5,000 paper broadsheets to announce Rock Edict XIII across Kalinga.",
+      "glitchToken": "printed 5,000 paper broadsheets",
+      "correction": "Mauryan officials carved edicts onto granite boulders and polished Chunar sandstone pillars in Prakrit.",
+      "eraLabel": "c. 256 BCE",
+      "takeaway": "Ashoka's edicts were engraved on stone pillars and rocks, long before paper printing.",
+      "examFact": "Most Ashokan edicts used Prakrit language in Brahmi script, plus Kharosthi, Greek, and Aramaic in the northwest.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c7-tg-02",
+      "statement": "Around 450 BCE, Magadha moved its capital to Pataliputra to control Ganga barges and Singhbhum gunpowder mines.",
+      "glitchToken": "Singhbhum gunpowder mines",
+      "correction": "Magadha harnessed Singhbhum iron ore deposits for ploughshares, axes, and weapons alongside river transport.",
+      "eraLabel": "c. 450 BCE",
+      "takeaway": "Singhbhum's rich iron ore and Ganga-Son river junctions gave Magadha agrarian and military reach.",
+      "examFact": "Pataliputra stood at the confluence of the Ganga, Son, and Gandak rivers, acting as a jaladurga (water fort).",
+      "bigSixTag": "cause_consequence"
+    }
+  ],
+  "dominoChains": [
+    {
+      "id": "c7-dc-01",
+      "title": "Geography of Magadhan Expansion",
+      "cause": "Fertile Ganga alluvium meets Singhbhum iron ore and elephant forests",
+      "catalyst": "Iron ploughshares boost paddy surplus and river fleets link trade",
+      "consequence": "Nanda and Mauryan rulers fund standing armies and salaried officials",
+      "distractors": [
+        "Coastal monsoons flood every inland road permanently",
+        "Copper seals replace all silver coinage"
+      ],
+      "takeaway": "Iron agriculture, river highways, and forest elephants converged to power Magadha's rise.",
+      "examFact": "Silver punch-marked karshapanas enabled standardized revenue collection across Magadha and Mauryan provinces.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c7-dc-02",
+      "title": "From Kalinga Remorse to Dhamma",
+      "cause": "Heavy human suffering follows the Mauryan campaign in Kalinga",
+      "catalyst": "Ashoka issues Rock Edict XIII renouncing conquest by war",
+      "consequence": "Dhamma Mahamattas promote medical care, roads, and inter-sect tolerance",
+      "distractors": [
+        "Mauryan armies abolish all provincial governors",
+        "Brahmi inscriptions are banned across Takshashila"
+      ],
+      "takeaway": "Ashoka pivoted from military expansion to public welfare and moral persuasion after Kalinga.",
+      "examFact": "Rock Edict II records planting shade trees, digging wells, and providing medical herbs for humans and animals.",
+      "bigSixTag": "ethical_dimension"
+    }
+  ],
+  "meanwhileWorld": [
+    {
+      "id": "c7-mw-01",
+      "anchorTitle": "Chandragupta Maurya Founds the Mauryan Empire",
+      "anchorYearLabel": "c. 321 BCE",
+      "anchorRegion": "Magadha / Pataliputra",
+      "prompt": "Around 321 BCE, as Chandragupta consolidated the Mauryan state, what unfolded across Eurasia?",
+      "contemporaryMatch": "Alexander's generals divide his empire into Hellenistic kingdoms",
+      "distractors": [
+        "Harappan guilds construct the Lothal tidal dockyard",
+        "Shivaji crowns himself Chhatrapati at Raigad",
+        "Gutenberg prints books in Mainz"
+      ],
+      "takeaway": "Mauryan consolidation overlapped with Hellenistic successor states like Seleucus Nicator's realm.",
+      "examFact": "Megasthenes arrived at Pataliputra as ambassador from Seleucus Nicator around 300 BCE.",
+      "bigSixTag": "continuity_change"
+    },
+    {
+      "id": "c7-mw-02",
+      "anchorTitle": "Ashokan Pillars & Dhamma Embassies",
+      "anchorYearLabel": "c. 256 BCE",
+      "anchorRegion": "Mauryan Empire",
+      "prompt": "While Ashoka carved Rock Edicts around 256 BCE, what major state project unfolded in East Asia?",
+      "contemporaryMatch": "Qin unification standardizes weights, script, and northern walls in China",
+      "distractors": [
+        "Abdur Razzaq visits Hampi in the Deccan",
+        "Sumerian scribes invent proto-cuneiform clay tallies",
+        "Chola fleets sail across the Bay of Bengal"
+      ],
+      "takeaway": "Mauryan India and Qin China both built vast bureaucratic states in the third century BCE.",
+      "examFact": "Ashoka's edicts mention diplomatic envoys sent to Hellenistic rulers in Syria, Egypt, and Macedonia.",
+      "bigSixTag": "significance"
+    }
+  ],
+  "broadsheetForges": [
+    {
+      "id": "c7-bf-01",
+      "prompt": "Assemble the Mauryan imperial dispatch from Kalinga.",
+      "correctHeadline": "Rock Edict XIII Proclaims Conquest by Dhamma Over Arms",
+      "correctLocation": "Dhauli / Tosali, Kalinga",
+      "correctQuote": "Beloved-of-the-Gods regrets the suffering of civilians and seeks mutual respect.",
+      "headlineDistractors": [
+        "British Salt Act Criminalizes Coastal Pan Evaporation",
+        "Maratha Ashta Pradhan Charter Sealed at Konkan"
+      ],
+      "locationDistractors": [
+        "Uruk Ziggurat, Southern Mesopotamia",
+        "Sabarmati Ashram, Gujarat"
+      ],
+      "quoteDistractors": [
+        "Uniform 1:2:4 bricks will repair every dock basin.",
+        "Printing presses in Serampore issued twenty grammar tracts."
+      ],
+      "takeaway": "Rock Edict XIII publicly acknowledged war's human cost in an unprecedented royal confession.",
+      "examFact": "At Dhauli and Jaugada in Odisha, Ashoka omitted Edict XIII's battle details and issued Separate Kalinga Edicts.",
+      "bigSixTag": "ethical_dimension"
+    },
+    {
+      "id": "c7-bf-02",
+      "prompt": "Assemble the civic record of Sanchi Stupa patronage.",
+      "correctHeadline": "Merchants, Artisans, and Monks Fund Sanchi Stone Gateways",
+      "correctLocation": "Sanchi / Vidisha, Madhya Pradesh",
+      "correctQuote": "Ivory carvers from Vidisha inscribed their guild gift upon the gateway.",
+      "headlineDistractors": [
+        "Congress Committees Reorganize on Linguistic Lines",
+        "Lothal Dockyard Receives Akkadian Copper Bars"
+      ],
+      "locationDistractors": [
+        "Chauri Chaura, Gorakhpur",
+        "Saraighat, Brahmaputra Valley"
+      ],
+      "quoteDistractors": [
+        "Twenty-four volunteers marched toward Dandi salt pans.",
+        "Steatite unicorn seals marked every export crate."
+      ],
+      "takeaway": "Hundreds of short donative inscriptions show ordinary guilds funded monumental Mauryan-post-Mauryan art.",
+      "examFact": "Votive inscriptions at Sanchi record gifts from weavers, householders, nuns, and Vidisha ivory carvers.",
+      "bigSixTag": "evidence"
+    }
+  ],
+  "dilemmaCards": [
+    {
+      "id": "c7-dil-01",
+      "roleTitle": "Magadhan River Strategist",
+      "scenario": "Your treasury is stretched between maintaining stone walls at Rajagriha hills or shifting the capital to Pataliputra on the Ganga confluence.",
+      "leftChoice": "Build a riverine capital at Pataliputra to tax Ganga trade",
+      "rightChoice": "Stay behind Rajagriha hills and avoid river flood repairs",
+      "leftEffects": { "legitimacy": 10, "treasury": 15, "stability": 10 },
+      "rightEffects": { "legitimacy": -5, "treasury": -10, "stability": 5 },
+      "historicalPath": "left",
+      "takeaway": "Moving to Pataliputra turned Ganga river tolls into Magadha's economic backbone.",
+      "examFact": "Udayin shifted Magadha's capital from Rajagriha to Pataliputra around the fifth century BCE.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c7-dil-02",
+      "roleTitle": "Mauryan Provincial Counsellor",
+      "scenario": "Taxila and Tosali lie thousands of kilometers apart. Local customs vary widely. Should officials impose identical local laws or respect custom under Dhamma?",
+      "leftChoice": "Suppress every regional language and custom immediately",
+      "rightChoice": "Issue edicts in local scripts while maintaining trunk roads",
+      "leftEffects": { "legitimacy": -15, "treasury": -10, "stability": -15 },
+      "rightEffects": { "legitimacy": 15, "treasury": 5, "stability": 15 },
+      "historicalPath": "right",
+      "takeaway": "Mauryan governance combined tight trunk control with local Prakrit, Greek, and Aramaic edicts.",
+      "examFact": "Kandahar inscriptions appear in Greek and Aramaic, proving multilingual imperial communication.",
+      "bigSixTag": "perspective"
+    },
+    {
+      "id": "c7-dil-03",
+      "roleTitle": "Post-Kalinga Administrator",
+      "scenario": "After Kalinga's devastation, commanders urge harsh garrisons across the coast, while Dhamma advisors propose public hospitals, shade trees, and reconciliation.",
+      "leftChoice": "Invest in rest-houses, wells, and Dhamma Mahamatta outreach",
+      "rightChoice": "Double military levies and silence public petitions",
+      "leftEffects": { "legitimacy": 18, "treasury": -8, "stability": 15 },
+      "rightEffects": { "legitimacy": -18, "treasury": 8, "stability": -15 },
+      "historicalPath": "left",
+      "takeaway": "Ashoka's welfare policy sought lasting civic legitimacy over fragile coercion.",
+      "examFact": "Rock Edict VI states that the welfare of all people is the ruler's highest duty.",
+      "bigSixTag": "ethical_dimension"
+    }
+  ]
+}

@@ -123,6 +123,11 @@ export default defineConfig({
               }
               if (id.includes('node_modules/qrcode')) return 'vendor-qr';
               if (id.includes('node_modules/dexie')) return 'vendor-db';
+              // Keep each micro-game component in its own lazy chunk via dynamic import()
+              if (id.includes('/src/games/') && id.endsWith('.svelte')) {
+                const name = path.basename(id, '.svelte').toLowerCase();
+                return `game-${name}`;
+              }
               return undefined;
             },
           },

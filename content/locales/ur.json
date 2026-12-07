@@ -115,5 +115,72 @@
     "importCode": "سیو کوڈ درآمد کریں",
     "printCard": "شیٹ پرنٹ کریں",
     "switchProfile": "طالب علم تبدیل کریں"
+  },
+  "bottomNav": {
+    "path": "راہ",
+    "daily": "روزنامہ",
+    "museum": "میوزیم",
+    "map": "نقشہ",
+    "journal": "جرنل"
+  },
+  "lens": {
+    "explorer": "تلاشی زاویہ",
+    "exam": "امتحانی زاویہ (CUET/CBSE)"
+  },
+  "path": {
+    "title": "تاریخ کا تعلیمی راستہ",
+    "subtitle": "تین تہذیبی ادوار میں نو باہمی ابواب",
+    "startNode": "مرحلہ شروع کریں",
+    "resumeNode": "جاری رکھیں",
+    "reviewNode": "دہرائی",
+    "lockedNode": "مقفل",
+    "crossLink": "متعلقہ باب",
+    "arcAncient": "دور 1: قدیم جڑیں اور کانسی کا دور",
+    "arcMedieval": "دور 2: سلطنتیں، قلعے اور استقامت",
+    "arcModern": "دور 3: طباعت اور سوراج",
+    "xp": "XP",
+    "streak": "مسلسل دن",
+    "shields": "دہرائی ڈھال",
+    "completed": "مکمل"
+  },
+  "lesson": {
+    "continue": "آگے بڑھیں",
+    "checkAnswer": "جانچیں",
+    "shieldTitle": "دہرائی ڈھال فعال ہے",
+    "combo": "کومبو",
+    "xpEarned": "حاصل شدہ XP",
+    "correct": "تصدیق ہوگئی!",
+    "incorrect": "رہنمائی کے ساتھ دوبارہ کوشش کریں",
+    "takeaway": "اہم نکتہ",
+    "examFact": "امتحانی نکتہ",
+    "nodeComplete": "مرحلہ مکمل!",
+    "accuracy": "درستگی"
+  },
+  "games": {
+    "artifact-xray": "نوادر ایکس رے",
+    "time-glitch": "زمانی خامی تلاش",
+    "stratigraphy-dig": "طبقاتی کھدائی",
+    "domino-chain": "سبب و نتیجہ سلسلہ",
+    "rulers-dilemma": "حکمران کا مخمصہ",
+    "bias-decoder": "جانبداری کا تجزیہ",
+    "route-weaver": "راستہ نقشہ سازی",
+    "meanwhile-world": "اسی دوران دنیا میں",
+    "broadsheet-forge": "اخبار سازی"
+  },
+  "sangrahalaya": {
+    "gleaming": "چمکدار",
+    "lightDust": "ہلکی گرد",
+    "tarnished": "صفائی درکار",
+    "polishRelic": "نادر شے چمکائیں (60s)",
+    "simulateDust": "گرد کی مشق",
+    "restored": "نادر شے بحال ہوگئی"
+  },
+  "dailyMystery": {
+    "clue1": "اشارہ 1: تاریخی لوح",
+    "clue2": "اشارہ 2: جغرافیائی پٹی",
+    "clue3": "اشارہ 3: زمانی دائرہ",
+    "solve": "نادر شے پہچانیں",
+    "eraWindow": "زمانی دائرہ",
+    "geographicBand": "جغرافیائی پٹی"
   }
 }

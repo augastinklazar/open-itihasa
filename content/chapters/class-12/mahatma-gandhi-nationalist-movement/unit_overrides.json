@@ -1,0 +1,194 @@
+{
+  "chapterId": "c12-t11-mahatma-gandhi",
+  "sparkHook": "Colonial fortnightly reports dismissed the 1930 Dandi march as harmless drama—while eyewitness cables from Dharasana exposed a moral crisis to the world.",
+  "eraTag": "1915–1948 CE",
+  "crossLinks": [
+    {
+      "chapterId": "c10-ch02-nationalism-india",
+      "grade": 10,
+      "slug": "nationalism-in-india",
+      "title": "Nationalism in India",
+      "relation": "Connects the 8 CBSE Board Map sites with Class 12 archival historiography."
+    },
+    {
+      "chapterId": "c10-ch05-print-culture",
+      "grade": 10,
+      "slug": "print-culture-modern-world",
+      "title": "Print Culture and the Modern World",
+      "relation": "Traces how newspapers, underground bulletins, and global press dispatches shaped Satyagraha."
+    }
+  ],
+  "timeGlitches": [
+    {
+      "id": "c12-mg-tg-01",
+      "statement": "In May 1930, journalist Webb Miller cabled his eyewitness dispatch from Dharasana Salt Works via geostationary satellite.",
+      "glitchToken": "via geostationary satellite",
+      "correction": "Webb Miller filed his eyewitness cable by telegraph from Bombay to global newspapers in 1930.",
+      "eraLabel": "May 1930 CE",
+      "takeaway": "Telegraph cables carried Dharasana eyewitness reporting rapidly to British and American newspapers.",
+      "examFact": "United Press correspondent Webb Miller's 1930 Dharasana dispatch shifted international public opinion.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c12-mg-tg-02",
+      "statement": "During the August 1942 Quit India movement, Satara activists established an independent underground Prati Sarkar backed by colonial viceroys.",
+      "glitchToken": "backed by colonial viceroys",
+      "correction": "Satara's Prati Sarkar operated as a parallel people's government resisting British rule with village courts and libraries.",
+      "eraLabel": "1942–1944 CE",
+      "takeaway": "Parallel governments in Satara, Tamluk, and Ballia organized local courts and relief during Quit India.",
+      "examFact": "Satara's Prati Sarkar ran nyayadan mandals (people's courts) and Gandhi marriages against dowry.",
+      "bigSixTag": "significance"
+    }
+  ],
+  "dominoChains": [
+    {
+      "id": "c12-mg-dc-01",
+      "title": "From BHU 1916 Speech to Mass Politics",
+      "cause": "1916 BHU speech critiques elite nationalism detached from Indian peasants",
+      "catalyst": "Gandhi leads local Satyagrahas at Champaran, Kheda, and Ahmedabad",
+      "consequence": "Peasants, mill workers, and women enter national politics through non-violence",
+      "distractors": [
+        "Gandhi bans vernacular languages at Congress meetings",
+        "Colonial police repeal the Salt Act in 1917"
+      ],
+      "takeaway": "Speaking at BHU in 1916 and backing Champaran tenants anchored nationalism in everyday livelihoods.",
+      "examFact": "Ramachandra Shukla's invitation from Champaran brought Gandhi directly into indigo cultivators' struggles.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c12-mg-dc-02",
+      "title": "Press Evidence Breaks Official Silence",
+      "cause": "Secret colonial Fortnightly Reports downplay early Dandi march crowds",
+      "catalyst": "Disciplined volunteers endure Dharasana raids before international reporters",
+      "consequence": "Global dispatches force negotiations leading to the 1931 Gandhi-Irwin Pact",
+      "distractors": [
+        "Censors erase every copy of American and British newspapers",
+        "Salt production is banned permanently across Gujarat"
+      ],
+      "takeaway": "Comparing private police files against press cables shows how moral discipline dismantled official narratives.",
+      "examFact": "Historians read Fortnightly Reports alongside Gandhi's speeches and newspapers to detect official bias.",
+      "bigSixTag": "perspective"
+    }
+  ],
+  "meanwhileWorld": [
+    {
+      "id": "c12-mg-mw-01",
+      "anchorTitle": "Quit India Resolution at Gowalia Tank, Bombay",
+      "anchorYearLabel": "August 1942",
+      "anchorRegion": "Bombay, India",
+      "prompt": "In August 1942, as Quit India began after the Cripps Mission failed, what gripped the world?",
+      "contemporaryMatch": "World War II battles rage across Europe, North Africa, and the Pacific",
+      "distractors": [
+        "John Marshall announces Harappa's Bronze Age cities",
+        "Uruk scribes bake barley ration tablets",
+        "Shivaji establishes Sindhudurg sea fort"
+      ],
+      "takeaway": "Quit India unfolded at the height of World War II after Cripps talks deadlocked on immediate self-rule.",
+      "examFact": "With senior Congress leaders jailed on 9 August 1942, young activists like Aruna Asaf Ali and Usha Mehta led underground networks.",
+      "bigSixTag": "continuity_change"
+    },
+    {
+      "id": "c12-mg-mw-02",
+      "anchorTitle": "Gandhi–Irwin Pact & Second Round Table Conference",
+      "anchorYearLabel": "1931 CE",
+      "anchorRegion": "Delhi & London",
+      "prompt": "In 1931 CE, as Gandhi attended the London Round Table Conference, what global crisis deepened?",
+      "contemporaryMatch": "Global unemployment and banking collapses intensify during the Great Depression",
+      "distractors": [
+        "Gutenberg tests movable metal type in Mainz",
+        "Rudrama Devi expands Kakatiya tank networks",
+        "Ashoka sends dhamma envoys to Syria"
+      ],
+      "takeaway": "Lancashire textile workers hit by the Depression met Gandhi warmly during his 1931 England visit.",
+      "examFact": "The Gandhi-Irwin Pact (March 1931) paused Civil Disobedience, released prisoners, and permitted coastal salt collection.",
+      "bigSixTag": "perspective"
+    }
+  ],
+  "broadsheetForges": [
+    {
+      "id": "c12-mg-bf-01",
+      "prompt": "Assemble the May 1930 international press dispatch from Dharasana.",
+      "correctHeadline": "Unarmed Satyagrahis Maintain Non-Violent Discipline at Dharasana",
+      "correctLocation": "Dharasana Salt Works, Gujarat",
+      "correctQuote": "Not one volunteer raised an arm to parry blows; global cables exposed the contrast.",
+      "headlineDistractors": [
+        "Chanhudaro Bead Guild Ships Carnelian to Oman",
+        "Mauryan Pillars Installed Along Ganga Highways"
+      ],
+      "locationDistractors": [
+        "Raigad Bastion, Sahyadris",
+        "Uruk Temple, Mesopotamia"
+      ],
+      "quoteDistractors": [
+        "Sixteen sandstone tanks stored monsoon floods.",
+        "Four-anna dues expanded Nagpur committees."
+      ],
+      "takeaway": "Non-violent endurance under press scrutiny turned state coercion into a moral defeat for empire.",
+      "examFact": "Sarojini Naidu, Imam Saheb, and Manilal Gandhi led the peaceful Dharasana marchers after Gandhi's arrest.",
+      "bigSixTag": "ethical_dimension"
+    },
+    {
+      "id": "c12-mg-bf-02",
+      "prompt": "Assemble the 1942 Satara parallel government record.",
+      "correctHeadline": "Satara Prati Sarkar Organizes Village Courts and Grain Relief",
+      "correctLocation": "Satara, Bombay Presidency",
+      "correctQuote": "Nyayadan Mandals settled local disputes while underground bulletins circulated.",
+      "headlineDistractors": [
+        "Diamond Sutra Woodblocks Carved at Dunhuang",
+        "Alexander Cunningham Inspects Brick Mound"
+      ],
+      "locationDistractors": [
+        "Dholavira, Kachchh",
+        "Thanjavur, Kaveri Basin"
+      ],
+      "quoteDistractors": [
+        "Cubical chert stones weighed Arabian Sea cargo.",
+        "Iron ploughshares cleared Singhbhum river valleys."
+      ],
+      "takeaway": "Even under severe wartime repression, 1942 local movements built participatory civic institutions.",
+      "examFact": "Parallel governments in 1942 included Tamluk's Jatiya Sarkar (Bengal) and Satara's Prati Sarkar (Maharashtra).",
+      "bigSixTag": "evidence"
+    }
+  ],
+  "dilemmaCards": [
+    {
+      "id": "c12-mg-dil-01",
+      "roleTitle": "Archival Source Historian",
+      "scenario": "A 1930 colonial Fortnightly Report calls the Dandi March 'thin and theatrical', while photographs and press letters show crowded villages.",
+      "leftChoice": "Cross-check official police memos against press cables and autobiographies",
+      "rightChoice": "Treat secret official memos as strictly objective neutral truth",
+      "leftEffects": { "legitimacy": 18, "treasury": 0, "stability": 14 },
+      "rightEffects": { "legitimacy": -16, "treasury": 0, "stability": -12 },
+      "historicalPath": "left",
+      "takeaway": "Historians triangulate secret state reports, newspapers, and personal letters to spot institutional bias.",
+      "examFact": "Colonial Home Department Fortnightly Reports systematically minimized popular enthusiasm to reassure London.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c12-mg-dil-02",
+      "roleTitle": "1930 Ethical Chronicler",
+      "scenario": "Reporting Dharasana requires preserving historical truth about lathi charges without turning human suffering into sensational spectacle.",
+      "leftChoice": "Dramatize injury counts for shock value without context",
+      "rightChoice": "Present verified eyewitness testimony alongside constitutional reflection",
+      "leftEffects": { "legitimacy": -15, "treasury": 5, "stability": -12 },
+      "rightEffects": { "legitimacy": 16, "treasury": 0, "stability": 15 },
+      "historicalPath": "right",
+      "takeaway": "Ethical history honors human dignity by grounding testimony in verified sources and civic context.",
+      "examFact": "Webb Miller's restrained eyewitness prose carried immense credibility precisely because it avoided exaggeration.",
+      "bigSixTag": "ethical_dimension"
+    },
+    {
+      "id": "c12-mg-dil-03",
+      "roleTitle": "1942 Underground Broadsheet Editor",
+      "scenario": "With senior leaders imprisoned in August 1942, district volunteers ask whether to sustain constructive relief and underground radio or halt all outreach.",
+      "leftChoice": "Publish verified local bulletins and support Prati Sarkar relief courts",
+      "rightChoice": "Cease all civic documentation until wartime censorship lifts",
+      "leftEffects": { "legitimacy": 15, "treasury": 5, "stability": 14 },
+      "rightEffects": { "legitimacy": -12, "treasury": 0, "stability": -12 },
+      "historicalPath": "left",
+      "takeaway": "Grassroots initiative kept the 1942 movement resilient across villages, radio, and local courts.",
+      "examFact": "Usha Mehta operated the clandestine Congress Radio from Bombay between August and November 1942.",
+      "bigSixTag": "significance"
+    }
+  ]
+}
