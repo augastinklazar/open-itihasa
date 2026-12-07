@@ -1,12 +1,14 @@
 <script lang="ts">
   import { routeHref } from '../../app/router';
+  import { capWords } from '../../core/curriculum/lessonCompiler';
   import {
     loadChapterMapPoints,
     loadChapterMeta,
     plateImageUrl,
-  } from '../../core/content/loader';
-  import type { ChapterMeta, MapPoint, MapPointsData } from '../../core/content/schemas';
+  } from '../../core/curriculum/loader';
+  import type { ChapterMeta, MapPoint, MapPointsData } from '../../core/curriculum/schemas';
   import { playChime } from '../../core/media/audio';
+  import { i18n, t } from '../../core/media/i18n';
   import {
     computeCompositeScore,
     computeMasteryRank,
@@ -22,10 +24,10 @@
     unlockMuseumPlate,
     upsertChapterProgress,
   } from '../../core/storage/db';
-  import RouteWeaver from '../../games/RouteWeaver.svelte';
+  import RouteWeaver from '../../games/mechanics/RouteWeaver.svelte';
   import type { ChallengeCard, ChallengeOutcome, RouteWeaverPayload } from '../../games/types';
+  import Drawer from '../../ui/Drawer.svelte';
   import TopoMapCanvas from '../../ui/TopoMapCanvas.svelte';
-  import FeedbackDrawer from '../lesson/FeedbackDrawer.svelte';
 
   const CHAPTER_GRADE = 10 as const;
   const CHAPTER_SLUG = 'nationalism-in-india';
@@ -42,12 +44,18 @@
   let attemptedCount = $state(0);
   let correctCount = $state(0);
   let activeOutcome = $state<ChallengeOutcome | null>(null);
+  let examExpanded = $state(false);
 
   let bestAccuracy = $state(0);
   let specimenUnlocked = $state(false);
   let reflectionText = $state('');
   let reflectionSaved = $state(false);
   let reflectionSaving = $state(false);
+
+  $effect(() => {
+    void activeOutcome;
+    examExpanded = settings.learningMode === 'exam';
+  });
 
   $effect(() => {
     const profileId = settings.activeProfileId;
@@ -95,7 +103,7 @@
       id: `board-map-${activePoint.id}`,
       type: 'route-weaver',
       chapterId: chapterMeta.id,
-      difficulty: settings.lensMode,
+      difficulty: settings.learningMode,
       prompt: activePoint.boardPrompt
         ? `Pin on CBSE Board Map: ${activePoint.boardPrompt}`
         : `Locate ${activePoint.name} on the Survey of India map.`,
@@ -212,7 +220,7 @@
         profileId: settings.activeProfileId,
         chapterId: chapterMeta.id,
         entryType: 'reflection',
-        title: '1919 Amritsar Documentary Reflection (Board Map Drill)',
+        title: '1919 Amritsar Documentary Reflection (Board Map Trainer)',
         body: trimmed,
         bigSixTag: 'ethical_dimension',
       });
@@ -234,7 +242,7 @@
     <div class="hero-top">
       <div>
         <span class="brass-badge">CBSE Class 10 History • 2-Mark Board Map Wedge</span>
-        <h1 id="board-map-heading">8-Point CBSE Board Map Drill</h1>
+        <h1 id="board-map-heading">8-Point CBSE Board Map Trainer</h1>
         <p class="subtitle">
           Nationalism in India (1917–1932) — Survey of India Verified Political Boundary
         </p>
@@ -246,10 +254,10 @@
             name: 'lesson',
             grade: CHAPTER_GRADE,
             slug: CHAPTER_SLUG,
-            nodeIndex: 0,
+            lessonIndex: 0,
           })}
         >
-          Open Chapter Path
+          Open Chapter Lessons
         </a>
         <a
           class="btn-secondary"
@@ -344,7 +352,7 @@
         {#key activeCard.id}
           <RouteWeaver
             card={activeCard}
-            lens={settings.lensMode}
+            lens={settings.learningMode}
             onComplete={handleComplete}
           />
         {/key}
@@ -371,7 +379,7 @@
           class="specimen-thumb"
         />
         <div>
-          <span class="brass-badge">Unlocked via Board Map Drill</span>
+          <span class="brass-badge">Unlocked via Board Map Trainer</span>
           <h3>Dandi Salt-Pan Dispatch &amp; Coastal Satyagraha Route (1930)</h3>
           <p>
             Added to your Sangrahalaya collection. Inspect its accession metadata and write a curation note anytime.
@@ -463,14 +471,58 @@
   {/if}
 </section>
 
-{#if activeOutcome}
-  <FeedbackDrawer
-    outcome={activeOutcome}
-    lens={settings.lensMode}
-    isLastCard={false}
-    onContinue={handleContinue}
-  />
-{/if}
+<Drawer
+  open={Boolean(activeOutcome)}
+  tone={activeOutcome?.correct ? 'correct' : 'shield'}
+  role="status"
+  ariaLabel="Board Map feedback"
+  onClose={handleContinue}
+>
+  {#if activeOutcome}
+    <div class="drawer-copy">
+      <div class="verdict-row">
+        <span class="verdict-icon" aria-hidden="true">
+          {activeOutcome.correct ? '✓' : '🛡'}
+        </span>
+        <strong class="verdict-title">
+          {activeOutcome.correct
+            ? 'Site Verified on Board Map!'
+            : 'Revision Shield — Check the Coordinates'}
+        </strong>
+        {#if activeOutcome.bigSixTag}
+          <span class="brass-badge">{t(`bigSix.${activeOutcome.bigSixTag}`, undefined, $i18n.dict)}</span>
+        {/if}
+      </div>
+
+      <p class="takeaway-text">{capWords(activeOutcome.takeaway, 35)}</p>
+
+      {#if activeOutcome.examFact}
+        <div class="exam-note-wrap">
+          <button
+            type="button"
+            class="exam-pill-toggle"
+            aria-expanded={examExpanded}
+            onclick={() => {
+              examExpanded = !examExpanded;
+            }}
+          >
+            <span>Board Map Note (NCERT / CBSE)</span>
+            <span aria-hidden="true">{examExpanded ? '▲' : '▼'}</span>
+          </button>
+          {#if examExpanded}
+            <p class="exam-fact-body">{activeOutcome.examFact}</p>
+          {/if}
+        </div>
+      {/if}
+    </div>
+  {/if}
+
+  {#snippet actions()}
+    <button type="button" class="btn-primary" onclick={handleContinue}>
+      Next Site →
+    </button>
+  {/snippet}
+</Drawer>
 
 <style>
   .board-trainer {
@@ -669,5 +721,72 @@
 
   .board-list small {
     color: var(--ink-muted);
+  }
+
+  .drawer-copy {
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+  }
+
+  .verdict-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .verdict-icon {
+    display: inline-grid;
+    place-items: center;
+    width: 1.7rem;
+    height: 1.7rem;
+    border-radius: 50%;
+    font-weight: 800;
+    background-color: var(--accent-emerald);
+    color: #ffffff;
+  }
+
+  .verdict-title {
+    font-size: 1.02rem;
+    color: var(--ink-primary);
+  }
+
+  .takeaway-text {
+    margin: 0;
+    font-size: 0.95rem;
+    font-weight: 500;
+  }
+
+  .exam-note-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.35rem;
+  }
+
+  .exam-pill-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.25rem 0.65rem;
+    border-radius: 999px;
+    border: 1px solid var(--border-brass);
+    background-color: var(--bg-card);
+    color: var(--brand-indigo);
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+    min-height: 34px;
+  }
+
+  .exam-fact-body {
+    margin: 0;
+    padding: 0.5rem 0.7rem;
+    border-radius: var(--radius-sm);
+    background-color: var(--bg-card);
+    border-inline-start: 3px solid var(--brand-indigo);
+    font-size: 0.88rem;
+    color: var(--ink-secondary);
   }
 </style>

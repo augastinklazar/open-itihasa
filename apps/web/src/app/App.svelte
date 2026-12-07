@@ -2,12 +2,12 @@
   import { onDestroy } from 'svelte';
   import { stopSpeech } from '../core/media/audio';
   import { settings } from '../core/settings.svelte';
-  import WindingPath from '../features/path/WindingPath.svelte';
+  import GuidedLearningPath from '../features/home/GuidedLearningPath.svelte';
   import AccessibilityDrawer from '../features/settings/AccessibilityDrawer.svelte';
   import OfflineManager from '../features/settings/OfflineManager.svelte';
   import ProfileModal from '../features/settings/ProfileModal.svelte';
-  import BottomTabBar from './layouts/BottomTabBar.svelte';
-  import Navbar from './layouts/Navbar.svelte';
+  import MobileBottomBar from './layout/MobileBottomBar.svelte';
+  import Navbar from './layout/Navbar.svelte';
   import { route } from './router';
 
   let showAccessibility = $state(false);
@@ -20,7 +20,8 @@
     root.dataset.smartboard = String(settings.smartboardMode);
     root.dataset.fontSize = settings.fontSize;
     root.dataset.reducedMotion = String(settings.reducedMotion);
-    root.dataset.lens = settings.lensMode;
+    root.dataset.learningMode = settings.learningMode;
+    root.dataset.lens = settings.learningMode;
   });
 
   $effect(() => {
@@ -51,57 +52,43 @@
 
 <main id="main-content" class:has-bottom-nav={!isLessonFocus} tabindex="-1">
   {#if $route.name === 'home'}
-    <WindingPath />
-  {:else if $route.name === 'lesson'}
-    {#await import('../features/lesson/LessonRunner.svelte')}
+    <GuidedLearningPath />
+  {:else if $route.name === 'lesson' || $route.name === 'chapter'}
+    {#await import('../textbook/LessonReader.svelte')}
       <div class="container-lab">
         <div class="folio-card" role="status" aria-live="polite">
-          <p>Preparing interactive chronicle node...</p>
+          <p>Opening Living History Textbook lesson...</p>
         </div>
       </div>
     {:then mod}
-      {@const LessonRunner = mod.default}
-      <LessonRunner grade={$route.grade} slug={$route.slug} nodeIndex={$route.nodeIndex} />
+      {@const LessonReader = mod.default}
+      <LessonReader
+        grade={$route.grade}
+        slug={$route.slug}
+        lessonIndex={$route.name === 'lesson' ? $route.lessonIndex : 0}
+      />
     {:catch err}
       <div class="container-lab">
         <div class="advisory-banner" role="alert">
-          <h2>Unable to load lesson runner</h2>
-          <p>{err instanceof Error ? err.message : 'Unknown loading error.'}</p>
-        </div>
-      </div>
-    {/await}
-  {:else if $route.name === 'chapter'}
-    {#await import('../features/lesson/LessonRunner.svelte')}
-      <div class="container-lab">
-        <div class="folio-card" role="status" aria-live="polite">
-          <p>Opening unit starting node...</p>
-        </div>
-      </div>
-    {:then mod}
-      {@const LessonRunner = mod.default}
-      <LessonRunner grade={$route.grade} slug={$route.slug} nodeIndex={0} />
-    {:catch err}
-      <div class="container-lab">
-        <div class="advisory-banner" role="alert">
-          <h2>Unable to load unit</h2>
+          <h2>Unable to load lesson</h2>
           <p>{err instanceof Error ? err.message : 'Unknown loading error.'}</p>
         </div>
       </div>
     {/await}
   {:else if $route.name === 'board-map'}
-    {#await import('../features/teacher/BoardMapDrill.svelte')}
+    {#await import('../features/teacher/BoardMapTrainer.svelte')}
       <div class="container-lab">
         <div class="folio-card" role="status" aria-live="polite">
-          <p>Loading CBSE Class 10 Board Map Drill...</p>
+          <p>Loading CBSE Class 10 Board Map Trainer...</p>
         </div>
       </div>
     {:then mod}
-      {@const BoardMapDrill = mod.default}
-      <BoardMapDrill />
+      {@const BoardMapTrainer = mod.default}
+      <BoardMapTrainer />
     {:catch err}
       <div class="container-lab">
         <div class="advisory-banner" role="alert">
-          <h2>Unable to load Board Map Drill</h2>
+          <h2>Unable to load Board Map Trainer</h2>
           <p>{err instanceof Error ? err.message : 'Unknown loading error.'}</p>
         </div>
       </div>
@@ -190,7 +177,7 @@
     </div>
   </footer>
 
-  <BottomTabBar />
+  <MobileBottomBar />
 {/if}
 
 <AccessibilityDrawer
@@ -248,9 +235,7 @@
 
   .footer-legal {
     margin: 0;
-    font-size: 0.9rem;
-    font-weight: 600;
-    color: var(--ink-secondary);
-    text-align: center;
+    font-size: 0.84rem;
+    color: var(--ink-muted);
   }
 </style>

@@ -35,6 +35,30 @@ const VALID_BIG_SIX = new Set([
   'perspective',
   'ethical_dimension',
 ]);
+const VALID_LESSON_KINDS = new Set(['concept', 'synthesis']);
+const VALID_TEXTBOOK_BLOCK_KINDS = new Set([
+  'story-beat',
+  'artifact-lens',
+  'map-story',
+  'cause-flow',
+  'primary-voice',
+  'quick-check',
+  'key-takeaway',
+]);
+const VALID_CAUSE_FLOW_STAGES = new Set(['Cause', 'Turning Point', 'Outcome']);
+const VALID_RETENTION_TYPES = new Set([
+  'artifact-xray',
+  'domino-chain',
+  'time-glitch',
+  'rulers-dilemma',
+  'route-weaver',
+  'bias-decoder',
+  'stratigraphy-dig',
+  'meanwhile-world',
+  'broadsheet-forge',
+]);
+
+let lessonsCount = 0;
 
 const errors = [];
 function fail(msg) {
@@ -545,16 +569,210 @@ for (const chDir of chapterDirs) {
       }
     }
   }
+
+  // Optional v3 Living Textbook lessons.json
+  const lessonsPath = path.join(chDir.fullPath, 'lessons.json');
+  if (fs.existsSync(lessonsPath)) {
+    const lessonsFile = readJson(lessonsPath, `${relDir}/lessons.json`);
+    if (lessonsFile) {
+      lessonsCount += 1;
+      const countWords = (txt) =>
+        typeof txt === 'string' && txt.trim() ? txt.trim().split(/\s+/).length : 0;
+
+      if (lessonsFile.chapterId !== meta.id) {
+        fail(`${relDir}/lessons.json: chapterId "${lessonsFile.chapterId}" !== meta.id "${meta.id}".`);
+      }
+      if (!lessonsFile.version || typeof lessonsFile.version !== 'string') {
+        fail(`${relDir}/lessons.json: missing version string.`);
+      }
+      if (!Array.isArray(lessonsFile.crossChapterLinks) || lessonsFile.crossChapterLinks.length === 0) {
+        fail(`${relDir}/lessons.json: crossChapterLinks must be a non-empty array.`);
+      } else {
+        for (const link of lessonsFile.crossChapterLinks) {
+          if (!link.chapterId || typeof link.grade !== 'number' || !link.slug || !link.title || !link.relation) {
+            fail(`${relDir}/lessons.json: invalid crossChapterLinks entry (${link.chapterId || 'unknown'}).`);
+          } else {
+            const targetDir = path.join(ROOT, 'content', 'chapters', `class-${link.grade}`, link.slug);
+            if (!fs.existsSync(targetDir)) {
+              fail(`${relDir}/lessons.json: crossChapterLink points to missing chapter class-${link.grade}/${link.slug}.`);
+            }
+          }
+        }
+      }
+
+      if (!Array.isArray(lessonsFile.lessons) || lessonsFile.lessons.length !== 4) {
+        fail(
+          `${relDir}/lessons.json: expected exactly 4 lessons (3 concept + 1 synthesis), found ${Array.isArray(lessonsFile.lessons) ? lessonsFile.lessons.length : 0}.`,
+        );
+      } else {
+        const conceptCount = lessonsFile.lessons.filter((l) => l.kind === 'concept').length;
+        const synthesisCount = lessonsFile.lessons.filter((l) => l.kind === 'synthesis').length;
+        if (conceptCount !== 3 || synthesisCount !== 1) {
+          fail(`${relDir}/lessons.json: expected 3 concept and 1 synthesis lessons (found ${conceptCount} concept, ${synthesisCount} synthesis).`);
+        }
+
+        for (let idx = 0; idx < lessonsFile.lessons.length; idx++) {
+          const lesson = lessonsFile.lessons[idx];
+          const lRef = `${relDir}/lessons.json[${idx}] (${lesson.id || 'unknown'})`;
+          if (!lesson.id || !lesson.title || !lesson.subtitle) {
+            fail(`${lRef}: missing id, title, or subtitle.`);
+          }
+          if (lesson.chapterId !== meta.id || lesson.grade !== meta.grade || lesson.slug !== meta.slug) {
+            fail(`${lRef}: chapterId/grade/slug mismatch with meta.yaml.`);
+          }
+          if (lesson.lessonIndex !== idx) {
+            fail(`${lRef}: lessonIndex ${lesson.lessonIndex} !== ${idx}.`);
+          }
+          if (!VALID_LESSON_KINDS.has(lesson.kind)) {
+            fail(`${lRef}: invalid kind "${lesson.kind}".`);
+          }
+          if (typeof lesson.durationMin !== 'number' || lesson.durationMin <= 0) {
+            fail(`${lRef}: invalid durationMin "${lesson.durationMin}".`);
+          }
+          if (
+            !lesson.anchor ||
+            !lesson.anchor.eraLabel ||
+            !lesson.anchor.region ||
+            !lesson.anchor.yearsAgoLabel ||
+            !lesson.anchor.hookQuestion
+          ) {
+            fail(`${lRef}: incomplete anchor object.`);
+          }
+
+          if (chDir.slug === 'nationalism-in-india' && idx === 0) {
+            if (
+              !lesson.contentAdvisory ||
+              lesson.contentAdvisory.required !== true ||
+              !lesson.contentAdvisory.summary ||
+              !lesson.contentAdvisory.reflectionPrompt
+            ) {
+              fail(`${lRef}: trauma-informed contentAdvisory (required: true) is mandatory for 1919 Rowlatt/Amritsar lesson.`);
+            }
+          }
+
+          if (!Array.isArray(lesson.blocks) || lesson.blocks.length === 0) {
+            fail(`${lRef}: blocks must be a non-empty array.`);
+          } else {
+            for (const block of lesson.blocks) {
+              const bRef = `${lRef}#${block.id || 'unknown'}`;
+              if (!block.id || !VALID_TEXTBOOK_BLOCK_KINDS.has(block.kind)) {
+                fail(`${bRef}: missing id or invalid block kind "${block.kind}".`);
+                continue;
+              }
+              if (block.kind === 'story-beat') {
+                const wc = countWords(block.body);
+                if (wc === 0) {
+                  fail(`${bRef}: story-beat body cannot be empty.`);
+                } else if (wc > 55) {
+                  fail(`${bRef}: story-beat body exceeds 55-word hard cap (${wc} words).`);
+                } else if (wc > 50) {
+                  console.warn(`[validate-content] WARN: ${bRef} story-beat has ${wc} words (target <= 50).`);
+                }
+              } else if (block.kind === 'artifact-lens') {
+                if (!block.title || !block.intro || !validPlateIds.has(block.plateId)) {
+                  fail(`${bRef}: artifact-lens missing title/intro or unknown plateId "${block.plateId}".`);
+                }
+                if (!Array.isArray(block.pins) || block.pins.length === 0) {
+                  fail(`${bRef}: artifact-lens pins must be non-empty.`);
+                } else {
+                  for (const pin of block.pins) {
+                    if (
+                      !pin.id ||
+                      !pin.label ||
+                      !pin.insight ||
+                      typeof pin.x !== 'number' ||
+                      pin.x < 0 ||
+                      pin.x > 800 ||
+                      typeof pin.y !== 'number' ||
+                      pin.y < 0 ||
+                      pin.y > 560
+                    ) {
+                      fail(`${bRef}: invalid pin "${pin.id || 'unknown'}" (${pin.x}, ${pin.y}) outside 800x560.`);
+                    }
+                  }
+                }
+              } else if (block.kind === 'map-story') {
+                if (!block.title || !block.intro || !VALID_BASEMAPS.has(block.basemap)) {
+                  fail(`${bRef}: map-story missing title/intro or invalid basemap "${block.basemap}".`);
+                }
+                if (!Array.isArray(block.layers) || block.layers.length === 0) {
+                  fail(`${bRef}: map-story layers must be non-empty.`);
+                }
+                if (!Array.isArray(block.points) || block.points.length === 0) {
+                  fail(`${bRef}: map-story points must be non-empty.`);
+                } else {
+                  for (const pt of block.points) {
+                    if (typeof pt.lat !== 'number' || pt.lat < -90 || pt.lat > 90 || typeof pt.lon !== 'number' || pt.lon < -180 || pt.lon > 180) {
+                      fail(`${bRef}: invalid map-story point (${pt.id}) lat/lon.`);
+                    }
+                  }
+                }
+              } else if (block.kind === 'cause-flow') {
+                if (!block.title || !Array.isArray(block.steps) || block.steps.length < 2) {
+                  fail(`${bRef}: cause-flow must have title and >= 2 steps.`);
+                } else {
+                  for (const step of block.steps) {
+                    if (!VALID_CAUSE_FLOW_STAGES.has(step.stage) || !step.label || !step.detail) {
+                      fail(`${bRef}: invalid cause-flow step stage "${step.stage}".`);
+                    }
+                  }
+                }
+              } else if (block.kind === 'primary-voice') {
+                if (!block.speaker || !block.dateLabel || !block.originalQuote || !block.plainEnglish || !block.whyItMatters) {
+                  fail(`${bRef}: primary-voice missing required fields.`);
+                }
+              } else if (block.kind === 'quick-check') {
+                if (
+                  !block.question ||
+                  !Array.isArray(block.options) ||
+                  block.options.length < 2 ||
+                  !block.answer ||
+                  !block.options.includes(block.answer) ||
+                  !block.encouragingFeedback
+                ) {
+                  fail(`${bRef}: quick-check invalid options/answer/feedback.`);
+                }
+              } else if (block.kind === 'key-takeaway') {
+                if (!Array.isArray(block.bullets) || block.bullets.length < 2 || !block.examPrecisionNote) {
+                  fail(`${bRef}: key-takeaway missing bullets or examPrecisionNote.`);
+                }
+              }
+            }
+          }
+
+          if (!lesson.retentionPrompt || !Array.isArray(lesson.retentionCards) || lesson.retentionCards.length < 2) {
+            fail(`${lRef}: missing retentionPrompt or < 2 retentionCards.`);
+          } else {
+            for (const rc of lesson.retentionCards) {
+              if (!VALID_RETENTION_TYPES.has(rc.type) || (!rc.cardId && !rc.customCard)) {
+                fail(`${lRef}: invalid retentionCard type "${rc.type}" or missing cardId/customCard.`);
+              }
+            }
+          }
+
+          if (
+            !lesson.takeaway ||
+            lesson.takeaway.kind !== 'key-takeaway' ||
+            !Array.isArray(lesson.takeaway.bullets) ||
+            lesson.takeaway.bullets.length !== 3 ||
+            !lesson.takeaway.examPrecisionNote
+          ) {
+            fail(`${lRef}: takeaway must be a key-takeaway block with 3 bullets and examPrecisionNote.`);
+          }
+        }
+      }
+    }
+  }
 }
 
-// 6. Verify sync-public-content.mjs copies content/ (including unit_overrides.json)
+// 6. Verify sync-public-content.mjs copies content/ (including unit_overrides.json and lessons.json)
 const syncScriptPath = path.join(ROOT, 'scripts', 'sync-public-content.mjs');
 if (!fs.existsSync(syncScriptPath)) {
   fail('Missing scripts/sync-public-content.mjs.');
 } else {
   const syncSrc = fs.readFileSync(syncScriptPath, 'utf8');
   if (!syncSrc.includes('copyDirRecursive(CONTENT_SRC, CONTENT_DEST)')) {
-    fail('scripts/sync-public-content.mjs does not recursively copy CONTENT_SRC (unit_overrides.json may not sync).');
+    fail('scripts/sync-public-content.mjs does not recursively copy CONTENT_SRC (unit_overrides.json and lessons.json may not sync).');
   }
 }
 
@@ -567,5 +785,5 @@ if (errors.length > 0) {
 }
 
 console.log(
-  `[validate-content] PASS: 46-chapter 2026-27 syllabus, legacy/CUET manifests, ${daily?.puzzles?.length ?? 0} daily puzzles, ${REQUIRED_LOCALES.length} locales, and ${chapterDirs.length} chapter cartridges verified.`,
+  `[validate-content] PASS: 46-chapter 2026-27 syllabus, legacy/CUET manifests, ${daily?.puzzles?.length ?? 0} daily puzzles, ${REQUIRED_LOCALES.length} locales, ${chapterDirs.length} chapter cartridges, and ${lessonsCount} Living Textbook lessons.json files verified.`,
 );

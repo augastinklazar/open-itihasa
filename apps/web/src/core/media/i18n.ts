@@ -1,4 +1,4 @@
-import type { SupportedLang } from '../content/schemas';
+import type { SupportedLang } from '../curriculum/schemas';
 
 export interface LanguageMeta {
   code: SupportedLang;
@@ -42,8 +42,34 @@ export const FALLBACK_EN: LocaleDictionary = {
     journal: 'Journal',
   },
   lens: {
-    explorer: 'Explorer Lens',
-    exam: 'Exam Lens (CUET/CBSE)',
+    explorer: 'Beginner Mode',
+    exam: 'Exam Mode (CUET/CBSE)',
+  },
+  mode: {
+    beginner: 'Beginner Mode',
+    exam: 'Exam Mode (CUET/CBSE)',
+  },
+  home: {
+    continueTitle: 'Pick up where you left off',
+    startLesson: 'Start Lesson',
+    resumeLesson: 'Continue Reading',
+    minutesLeft: '{min} min read',
+  },
+  textbook: {
+    anchor: 'When & Where',
+    listen: 'Listen',
+    whatTheyMeant: 'In Plain Words',
+    glossaryTip: 'Tap underlined words for plain-English meanings',
+    layers: 'Map Layers',
+    checkIn: 'Quick Check',
+    takeaway: 'Key Takeaways',
+    examPrecisionNote: 'NCERT / CUET Exam Note',
+    nextLesson: 'Next Lesson',
+  },
+  retention: {
+    title: 'Lock It In',
+    subtitle: 'Short active checks on what you just read',
+    finishLesson: 'Complete Lesson',
   },
   path: {
     startNode: 'Start Node',
@@ -164,7 +190,7 @@ async function fetchLocale(lang: SupportedLang): Promise<LocaleDictionary> {
   const cached = localeCache.get(lang);
   if (cached && lang !== 'en') return cached;
 
-  const base = import.meta.env.BASE_URL || '/';
+  const base = import.meta.env?.BASE_URL || '/';
   const normalizedBase = base.endsWith('/') ? base : `${base}/`;
   const url = `${normalizedBase}content/locales/${lang}.json`;
 

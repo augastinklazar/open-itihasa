@@ -1,4 +1,4 @@
-import type { GradeLevel, RouteMatch } from '../core/content/schemas';
+import type { GradeLevel, RouteMatch } from '../core/curriculum/schemas';
 
 type Subscriber = (route: RouteMatch) => void;
 
@@ -13,11 +13,11 @@ function parseGrade(raw: string): GradeLevel | null {
   return null;
 }
 
-function parseNodeIndex(raw: string | undefined): number {
+function parseLessonIndex(raw: string | undefined): number {
   if (!raw) return 0;
   const num = Number.parseInt(raw, 10);
   if (Number.isNaN(num)) return 0;
-  return Math.max(0, Math.min(4, num));
+  return Math.max(0, Math.min(9, num));
 }
 
 export function parseHash(rawHash: string): RouteMatch {
@@ -50,7 +50,7 @@ export function parseHash(rawHash: string): RouteMatch {
         name: 'lesson',
         grade,
         slug: decodeURIComponent(third),
-        nodeIndex: parseNodeIndex(fourth),
+        lessonIndex: parseLessonIndex(fourth),
       };
     }
   }
@@ -58,7 +58,12 @@ export function parseHash(rawHash: string): RouteMatch {
   if (head === 'chapter' && second && third) {
     const grade = parseGrade(second);
     if (grade) {
-      return { name: 'chapter', grade, slug: decodeURIComponent(third) };
+      return {
+        name: 'lesson',
+        grade,
+        slug: decodeURIComponent(third),
+        lessonIndex: 0,
+      };
     }
   }
 
@@ -99,7 +104,7 @@ export function routeHref(target: RouteMatch): string {
     case 'home':
       return '#/';
     case 'lesson':
-      return `#/lesson/${target.grade}/${encodeURIComponent(target.slug)}/${target.nodeIndex}`;
+      return `#/lesson/${target.grade}/${encodeURIComponent(target.slug)}/${target.lessonIndex}`;
     case 'board-map':
       return '#/board-map';
     case 'daily':

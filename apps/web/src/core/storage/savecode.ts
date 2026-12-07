@@ -5,7 +5,7 @@ import type {
   ProfileStats,
   SRSItem,
   SupportedLang,
-} from '../content/schemas';
+} from '../curriculum/schemas';
 import {
   db,
   getAllNodeProgress,

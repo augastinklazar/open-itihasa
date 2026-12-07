@@ -1,5 +1,5 @@
 <script lang="ts">
-  import type { FontSizeMode } from '../../core/content/schemas';
+  import type { FontSizeMode } from '../../core/curriculum/schemas';
   import { isTtsSupported, playChime, stopSpeech } from '../../core/media/audio';
   import { SUPPORTED_LANGUAGES, i18n, t } from '../../core/media/i18n';
   import { settings } from '../../core/settings.svelte';
@@ -172,24 +172,26 @@
             <button
               type="button"
               class="choice-btn"
-              class:selected={settings.lensMode === 'explorer'}
-              aria-pressed={settings.lensMode === 'explorer'}
+              class:selected={settings.learningMode === 'beginner'}
+              aria-pressed={settings.learningMode === 'beginner'}
               onclick={() => {
-                settings.setLensMode('explorer');
+                settings.setLearningMode('beginner');
               }}
             >
-              Explorer Lens (Standard NCERT)
+              <span>Beginner</span>
+              <small>Story-first · Plain language</small>
             </button>
             <button
               type="button"
               class="choice-btn"
-              class:selected={settings.lensMode === 'exam'}
-              aria-pressed={settings.lensMode === 'exam'}
+              class:selected={settings.learningMode === 'exam'}
+              aria-pressed={settings.learningMode === 'exam'}
               onclick={() => {
-                settings.setLensMode('exam');
+                settings.setLearningMode('exam');
               }}
             >
-              Exam Ready (CUET 314 / UPSC)
+              <span>Exam Ready</span>
+              <small>NCERT dates · Board Map · CUET</small>
             </button>
           </div>
         </section>

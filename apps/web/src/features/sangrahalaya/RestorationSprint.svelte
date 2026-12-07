@@ -1,13 +1,14 @@
 <script lang="ts">
   import { onDestroy } from 'svelte';
+  import { capWords } from '../../core/curriculum/lessonCompiler';
   import {
     loadChapterMeta,
     loadChapterRetrievalCards,
-  } from '../../core/content/loader';
-  import type { MediaPlate } from '../../core/content/schemas';
+  } from '../../core/curriculum/loader';
+  import { buildPathUnits } from '../../core/curriculum/pathBuilder';
+  import type { MediaPlate } from '../../core/curriculum/schemas';
   import { playChime } from '../../core/media/audio';
   import { i18n, t } from '../../core/media/i18n';
-  import { buildPathUnits } from '../../core/progression/pathBuilder';
   import {
     buildRestorationSprint,
     computeSrsSchedule,
@@ -24,7 +25,7 @@
   } from '../../core/storage/db';
   import { GAME_REGISTRY } from '../../games/registry';
   import type { AnyChallengeCard, ChallengeOutcome } from '../../games/types';
-  import FeedbackDrawer from '../lesson/FeedbackDrawer.svelte';
+  import Drawer from '../../ui/Drawer.svelte';
 
   interface Props {
     open: boolean;
@@ -95,7 +96,7 @@
         }
 
         if (cancelled) return;
-        const sprintCards = buildRestorationSprint(dueItems, candidates, settings.lensMode);
+        const sprintCards = buildRestorationSprint(dueItems, candidates, settings.learningMode);
         if (sprintCards.length === 0) {
           loadError = 'No retrieval challenges available for restoration sprint.';
         } else {
@@ -237,7 +238,7 @@
             {@const GameComponent = mod.default}
             <GameComponent
               card={currentCard}
-              lens={settings.lensMode}
+              lens={settings.learningMode}
               onComplete={handleCardComplete}
             />
           {/await}
@@ -245,14 +246,38 @@
       {/if}
     </div>
 
-    {#if activeOutcome}
-      <FeedbackDrawer
-        outcome={activeOutcome}
-        lens={settings.lensMode}
-        isLastCard={currentIndex + 1 >= cards.length}
-        onContinue={handleContinue}
-      />
-    {/if}
+    <Drawer
+      open={Boolean(activeOutcome)}
+      tone={activeOutcome?.correct ? 'correct' : 'shield'}
+      role="status"
+      ariaLabel="Restoration challenge feedback"
+      onClose={handleContinue}
+    >
+      {#if activeOutcome}
+        <div class="drawer-copy">
+          <div class="verdict-row">
+            <span class="verdict-icon" aria-hidden="true">
+              {activeOutcome.correct ? '✓' : '🛡'}
+            </span>
+            <strong class="verdict-title">
+              {activeOutcome.correct
+                ? 'Aha! Relic Insight Restored'
+                : 'Revision Shield — Notice This'}
+            </strong>
+          </div>
+          <p class="takeaway-text">{capWords(activeOutcome.takeaway, 35)}</p>
+          {#if settings.learningMode === 'exam' && activeOutcome.examFact}
+            <p class="exam-fact-body">{activeOutcome.examFact}</p>
+          {/if}
+        </div>
+      {/if}
+
+      {#snippet actions()}
+        <button type="button" class="btn-primary" onclick={handleContinue}>
+          {currentIndex + 1 >= cards.length ? 'Finish & Polish →' : 'Continue →'}
+        </button>
+      {/snippet}
+    </Drawer>
   </div>
 {/if}
 
@@ -317,5 +342,44 @@
   .sprint-done h3 {
     margin: 0;
     color: var(--accent-emerald);
+  }
+
+  .drawer-copy {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+  }
+
+  .verdict-row {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .verdict-icon {
+    display: inline-grid;
+    place-items: center;
+    width: 1.65rem;
+    height: 1.65rem;
+    border-radius: 50%;
+    font-weight: 800;
+    background-color: var(--accent-emerald);
+    color: #ffffff;
+  }
+
+  .verdict-title {
+    font-size: 1rem;
+    color: var(--ink-primary);
+  }
+
+  .takeaway-text {
+    margin: 0;
+    font-size: 0.94rem;
+  }
+
+  .exam-fact-body {
+    margin: 0;
+    font-size: 0.86rem;
+    color: var(--ink-secondary);
   }
 </style>

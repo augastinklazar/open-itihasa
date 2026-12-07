@@ -182,5 +182,38 @@
     "solve": "নিদর্শন শনাক্ত করুন",
     "eraWindow": "সময়সীমা",
     "geographicBand": "ভৌগোলিক অঞ্চল"
+  },
+  "mode": {
+    "beginner": "সহজ পাঠ মোড",
+    "exam": "পরীক্ষা মোড (CBSE / CUET)",
+    "toggleLabel": "শেখার ধরন"
+  },
+  "home": {
+    "title": "জীবন্ত ইতিহাস পাঠ্যবই",
+    "subtitle": "সহজ মানবিক গল্প দিয়ে শুরু করুন, প্রাথমিক প্রমাণ যাচাই করুন এবং মূল তথ্য আয়ত্ত করুন।",
+    "startReading": "অধ্যায় খুলুন",
+    "continueReading": "পাঠ চালিয়ে যান",
+    "flagshipBadge": "৪-পাঠের সক্রিয় পাঠ্যবই",
+    "syllabusFilter": "পাঠ্যসূচি ধারা"
+  },
+  "textbook": {
+    "anchor": "কখন ও কোথায়",
+    "listen": "শুনুন",
+    "whatTheyMeant": "সহজ ভাষায় এর অর্থ",
+    "glossaryTip": "সহজ অর্থ জানতে দাগ দেওয়া শব্দে ট্যাপ করুন",
+    "layers": "মানচিত্রের স্তর",
+    "checkIn": "দ্রুত যাচাই",
+    "takeaway": "মনে রাখার ৩টি বিষয়",
+    "examPrecisionNote": "পরীক্ষার নির্ভুল নোট",
+    "nextLesson": "পরবর্তী পাঠ",
+    "finishChapter": "অধ্যায় সম্পন্ন করুন",
+    "readingTime": "মিনিটের পাঠ"
+  },
+  "retention": {
+    "title": "স্মরণ অনুশীলন ল্যাব",
+    "subtitle": "এইমাত্র যা পড়লেন তা দ্রুত অনুশীলনে যাচাই করুন",
+    "startPractice": "অনুশীলন শুরু করুন",
+    "completed": "স্মরণ অনুশীলন সম্পন্ন",
+    "skipToTakeaway": "মূল কথায় যান"
   }
 }

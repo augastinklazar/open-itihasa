@@ -11,7 +11,7 @@ import type {
   MapPoint,
   SourceHotspot,
   TradeRoute,
-} from '../core/content/schemas';
+} from '../core/curriculum/schemas';
 
 export type ChallengeType =
   | 'artifact-xray'
@@ -117,6 +117,7 @@ export interface RulersDilemmaPayload {
   rightEffects: DilemmaEffects;
   historicalPath: 'left' | 'right';
   initialMeters?: DilemmaEffects;
+  inkStoryJson?: Record<string, unknown>;
 }
 
 export interface BiasDecoderOption {
@@ -177,8 +178,14 @@ export type AnyChallengeCard =
   | ChallengeCard<'meanwhile-world', MeanwhileWorldPayload>
   | ChallengeCard<'broadsheet-forge', BroadsheetForgePayload>;
 
+export type GameOutcome = ChallengeOutcome;
+
 export interface GameComponentProps<P = any> {
   card: ChallengeCard<ChallengeType, P>;
   lens: LensMode;
+  inkStoryJson?: Record<string, unknown>;
+  preferSingleCard?: boolean;
   onComplete: (outcome: ChallengeOutcome) => void;
 }
+
+export type GameProps<P = any> = GameComponentProps<P>;

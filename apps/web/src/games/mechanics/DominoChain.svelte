@@ -1,11 +1,11 @@
 <script lang="ts">
-  import { playChime } from '../core/media/audio';
-  import { settings } from '../core/settings.svelte';
-  import Button from '../ui/Button.svelte';
-  import Card from '../ui/Card.svelte';
-  import type { DominoChainPayload, GameComponentProps } from './types';
+  import { playChime } from '../../core/media/audio';
+  import { settings } from '../../core/settings.svelte';
+  import Button from '../../ui/Button.svelte';
+  import Card from '../../ui/Card.svelte';
+  import type { DominoChainPayload, GameProps } from '../types';
 
-  let { card, lens, onComplete }: GameComponentProps<DominoChainPayload> = $props();
+  let { card, lens, onComplete }: GameProps<DominoChainPayload> = $props();
 
   const SLOT_LABELS = ['Cause', 'Catalyst', 'Consequence'] as const;
 
@@ -92,9 +92,7 @@
 
 <Card variant="folio" padding="md" class="dom-shell">
   <div class="dom-head">
-    <span class="brass-badge">
-      Domino Chain · {lens === 'exam' ? 'Exam' : 'Explorer'}
-    </span>
+    <span class="brass-badge">Domino Chain · {lens === 'exam' ? 'Exam' : 'Beginner'}</span>
     <span class="dom-title">{payload.title}</span>
   </div>
   <p class="dom-prompt">{card.prompt}</p>
@@ -130,7 +128,7 @@
   </div>
 
   {#if tray.length > 0}
-    <div class="dom-tray" aria-label="Available domino tiles">
+    <div class="dom-tray" role="group" aria-label="Available domino tiles">
       {#each tray as tile (tile)}
         <button type="button" class="dom-tile" disabled={submitted} onclick={() => pickTrayTile(tile)}>
           {tile}

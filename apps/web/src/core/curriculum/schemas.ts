@@ -1,7 +1,7 @@
 /**
- * Core TypeScript definitions for Open Itihasa 2.0 — NCERT History Lab.
- * Preserves all canonical v1 types and adds v2 Winding Path, Lens, Relic Polish,
- * UnitOverrides, and Dexie v2 progression schemas.
+ * Core TypeScript definitions for Open Itihasa 3.0 — Living History Textbook & NCERT Lab.
+ * Preserves all canonical v1/v2 schemas alongside v3 ConceptLesson, TextbookBlock,
+ * GlossaryTerm, and LearningMode ('beginner' | 'exam') types.
  */
 
 export type GradeLevel = 6 | 7 | 8 | 9 | 10 | 11 | 12;
@@ -42,12 +42,198 @@ export type FontSizeMode = 'normal' | 'large' | 'xlarge';
 export type ChallengeMode = 'standard' | 'cuet_upsc';
 
 /* ==========================================================================
-   v2 Domain Enums & Types
+   v3 Learning Mode & Living History Textbook Schemas
    ========================================================================== */
 
-export type LensMode = 'explorer' | 'exam';
+export type LearningMode = 'beginner' | 'exam';
 
-export type NodeKind = 'spark' | 'evidence' | 'space-time' | 'crucible' | 'boss';
+/**
+ * Compatibility alias for v2 LensMode; 'explorer' migrates to 'beginner'.
+ */
+export type LensMode = LearningMode;
+
+export interface GlossaryTerm {
+  term: string;
+  aliases?: string[];
+  plainEnglish: string;
+  examContext?: string;
+  eraTag?: string;
+}
+
+export interface WhenWhereAnchor {
+  eraLabel: string;
+  region: string;
+  yearsAgoLabel: string;
+  hookQuestion: string;
+}
+
+export interface StoryBeatBlock {
+  id: string;
+  kind: 'story-beat';
+  heading?: string;
+  body: string;
+  glossaryTerms?: string[];
+  audioNarration?: string;
+}
+
+export interface ArtifactLensPin {
+  id: string;
+  x: number;
+  y: number;
+  label: string;
+  insight: string;
+  examNote?: string;
+}
+
+export interface ArtifactLensBlock {
+  id: string;
+  kind: 'artifact-lens';
+  title: string;
+  plateId: string;
+  intro: string;
+  pins: ArtifactLensPin[];
+}
+
+export interface MapStoryLayer {
+  id: string;
+  label: string;
+  caption: string;
+  showRivers?: boolean;
+  showRelief?: boolean;
+  showRoutes?: boolean;
+  showPoints?: boolean;
+  showSoiOverlay?: boolean;
+}
+
+export interface MapStoryBlock {
+  id: string;
+  kind: 'map-story';
+  title: string;
+  basemap: 'india-soi-verified' | 'india-physical-relief' | 'world-trade-routes';
+  intro: string;
+  layers: MapStoryLayer[];
+  points: MapPoint[];
+  routes?: TradeRoute[];
+}
+
+export interface CauseFlowStep {
+  stage: 'Cause' | 'Turning Point' | 'Outcome';
+  label: string;
+  detail: string;
+}
+
+export interface CauseFlowBlock {
+  id: string;
+  kind: 'cause-flow';
+  title: string;
+  steps: CauseFlowStep[];
+}
+
+export interface PrimaryVoiceBlock {
+  id: string;
+  kind: 'primary-voice';
+  speaker: string;
+  dateLabel: string;
+  originalQuote: string;
+  plainEnglish: string;
+  whyItMatters: string;
+}
+
+export interface QuickCheckBlock {
+  id: string;
+  kind: 'quick-check';
+  question: string;
+  options: string[];
+  answer: string;
+  encouragingFeedback: string;
+  examPrecisionNote?: string;
+}
+
+export interface KeyTakeawayBlock {
+  id: string;
+  kind: 'key-takeaway';
+  bullets: string[];
+  examPrecisionNote: string;
+}
+
+export type TextbookBlock =
+  | StoryBeatBlock
+  | ArtifactLensBlock
+  | MapStoryBlock
+  | CauseFlowBlock
+  | PrimaryVoiceBlock
+  | QuickCheckBlock
+  | KeyTakeawayBlock;
+
+export type RetentionChallengeType =
+  | 'artifact-xray'
+  | 'domino-chain'
+  | 'time-glitch'
+  | 'rulers-dilemma'
+  | 'route-weaver'
+  | 'bias-decoder'
+  | 'stratigraphy-dig'
+  | 'meanwhile-world'
+  | 'broadsheet-forge';
+
+export interface RetentionSpec {
+  prompt: string;
+  challenges: Array<{
+    type: RetentionChallengeType;
+    cardId?: string;
+    inlineCard?: unknown;
+  }>;
+}
+
+export interface ConceptLesson {
+  id: string;
+  chapterId: string;
+  grade: GradeLevel;
+  slug: string;
+  lessonIndex: number;
+  kind: 'concept' | 'synthesis';
+  title: string;
+  subtitle: string;
+  durationMin: number;
+  anchor: WhenWhereAnchor;
+  blocks: TextbookBlock[];
+  retentionPrompt: string;
+  retentionCards: Array<{
+    type: string;
+    cardId?: string;
+    customCard?: Record<string, unknown>;
+  }>;
+  takeaway: KeyTakeawayBlock;
+  contentAdvisory?: ContentAdvisory;
+}
+
+export interface CrossChapterLink {
+  chapterId: string;
+  grade: GradeLevel;
+  slug: string;
+  title: string;
+  relation: string;
+}
+
+export interface ChapterLessonsFile {
+  chapterId: string;
+  version: string;
+  crossChapterLinks: CrossChapterLink[];
+  lessons: ConceptLesson[];
+}
+
+/* ==========================================================================
+   v2 / v3 Progression, Seeds & Path Schemas
+   ========================================================================== */
+
+export type NodeKind =
+  | 'concept'
+  | 'synthesis'
+  | 'spark'
+  | 'evidence'
+  | 'space-time'
+  | 'crucible'
+  | 'boss';
 
 export type ArcId = 'ancient-roots' | 'medieval-resilience' | 'modern-swaraj';
 
@@ -151,8 +337,9 @@ export interface UnitOverrides {
 }
 
 export interface PathNode {
-  index: 0 | 1 | 2 | 3 | 4;
+  index: number;
   kind: NodeKind;
+  lessonKind: 'concept' | 'synthesis';
   title: string;
   subtitle: string;
   durationMin: number;
@@ -538,7 +725,7 @@ export interface SRSItem {
 
 export type RouteMatch =
   | { name: 'home' }
-  | { name: 'lesson'; grade: GradeLevel; slug: string; nodeIndex: number }
+  | { name: 'lesson'; grade: GradeLevel; slug: string; lessonIndex: number }
   | { name: 'chapter'; grade: GradeLevel; slug: string }
   | { name: 'board-map' }
   | { name: 'daily' }
@@ -554,6 +741,7 @@ export interface SettingsState {
   ttsEnabled: boolean;
   sfxVolume: number;
   challengeMode: ChallengeMode;
+  learningMode: LearningMode;
   lensMode: LensMode;
   simulateDust: boolean;
   activeProfileId: string;

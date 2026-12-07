@@ -1,4 +1,5 @@
 import type {
+  ChapterLessonsFile,
   ChapterMeta,
   DailyManifest,
   GradeLevel,
@@ -14,9 +15,10 @@ import type {
 
 const jsonCache = new Map<string, unknown>();
 const textCache = new Map<string, string>();
+const missingUrls = new Set<string>();
 
 export function getBaseUrl(): string {
-  const raw = import.meta.env.BASE_URL || '/';
+  const raw = import.meta.env?.BASE_URL || '/';
   return raw.endsWith('/') ? raw : `${raw}/`;
 }
 
@@ -30,13 +32,48 @@ async function fetchJson<T>(relativePath: string): Promise<T> {
   if (jsonCache.has(url)) {
     return jsonCache.get(url) as T;
   }
+  if (missingUrls.has(url)) {
+    throw new Error(`Resource previously returned 404: ${url}`);
+  }
   const res = await fetch(url);
   if (!res.ok) {
+    if (res.status === 404) {
+      missingUrls.add(url);
+    }
     throw new Error(`Failed to load ${url} (HTTP ${res.status})`);
   }
   const data = (await res.json()) as T;
   jsonCache.set(url, data);
   return data;
+}
+
+async function fetchOptionalJson<T>(relativePath: string): Promise<T | null> {
+  const url = assetUrl(relativePath);
+  if (jsonCache.has(url)) {
+    return jsonCache.get(url) as T;
+  }
+  if (missingUrls.has(url)) {
+    return null;
+  }
+  try {
+    const res = await fetch(url);
+    if (!res.ok) {
+      if (res.status === 404) {
+        missingUrls.add(url);
+      }
+      return null;
+    }
+    const contentType = res.headers.get('content-type') ?? '';
+    if (contentType.includes('text/html')) {
+      missingUrls.add(url);
+      return null;
+    }
+    const data = (await res.json()) as T;
+    jsonCache.set(url, data);
+    return data;
+  } catch {
+    return null;
+  }
 }
 
 async function fetchText(relativePath: string): Promise<string> {
@@ -186,11 +223,47 @@ export async function loadUnitOverrides(
   grade: GradeLevel,
   slug: string,
 ): Promise<UnitOverrides | null> {
+  return fetchOptionalJson<UnitOverrides>(`${chapterBasePath(grade, slug)}/unit_overrides.json`);
+}
+
+const AUTHORED_LESSONS_KEYS = new Set<string>([
+  '6/beginnings-of-indian-civilisation',
+  '10/nationalism-in-india',
+]);
+
+async function hasAuthoredLessons(grade: GradeLevel, slug: string): Promise<boolean> {
+  const key = `${grade}/${slug}`;
   try {
-    return await fetchJson<UnitOverrides>(`${chapterBasePath(grade, slug)}/unit_overrides.json`);
+    const index = await fetchOptionalJson<{
+      chapters?: Array<{ grade?: number; slug?: string; hasLessons?: boolean }>;
+    }>('content/chapters-index.json');
+    const match = index?.chapters?.find((c) => c.grade === grade && c.slug === slug);
+    if (match && typeof match.hasLessons === 'boolean') {
+      return match.hasLessons;
+    }
   } catch {
+    // Fall back to static authored set when index is unavailable.
+  }
+  return AUTHORED_LESSONS_KEYS.has(key);
+}
+
+/**
+ * Loads authored v3 Living History Textbook lessons for flagship chapters.
+ * Gates network fetch via `chapters-index.json` (`hasLessons`) / known authored chapters
+ * so non-flagship fallback chapters never emit browser HTTP 404 errors.
+ */
+export async function loadChapterLessons(
+  grade: GradeLevel,
+  slug: string,
+): Promise<ChapterLessonsFile | null> {
+  if (!(await hasAuthoredLessons(grade, slug))) {
     return null;
   }
+  const parsed = await fetchOptionalJson<ChapterLessonsFile>(
+    `${chapterBasePath(grade, slug)}/lessons.json`,
+  );
+  if (!parsed || !Array.isArray(parsed.lessons)) return null;
+  return parsed;
 }
 
 export interface PlayableUnitSummary {
@@ -233,17 +306,27 @@ export async function loadAllPlayableUnitsSummary(): Promise<PlayableUnitSummary
 }
 
 export async function loadFullChapterCartridge(grade: GradeLevel, slug: string) {
-  const [meta, sources, mapPoints, timeline, retrievalCards, inkStory, teacherGuide, unitOverrides] =
-    await Promise.all([
-      loadChapterMeta(grade, slug),
-      loadChapterSources(grade, slug),
-      loadChapterMapPoints(grade, slug),
-      loadChapterTimeline(grade, slug),
-      loadChapterRetrievalCards(grade, slug),
-      loadChapterInkStory(grade, slug),
-      loadChapterTeacherGuide(grade, slug),
-      loadUnitOverrides(grade, slug),
-    ]);
+  const [
+    meta,
+    sources,
+    mapPoints,
+    timeline,
+    retrievalCards,
+    inkStory,
+    teacherGuide,
+    unitOverrides,
+    lessons,
+  ] = await Promise.all([
+    loadChapterMeta(grade, slug),
+    loadChapterSources(grade, slug),
+    loadChapterMapPoints(grade, slug),
+    loadChapterTimeline(grade, slug),
+    loadChapterRetrievalCards(grade, slug),
+    loadChapterInkStory(grade, slug),
+    loadChapterTeacherGuide(grade, slug),
+    loadUnitOverrides(grade, slug),
+    loadChapterLessons(grade, slug),
+  ]);
 
   return {
     meta,
@@ -254,6 +337,7 @@ export async function loadFullChapterCartridge(grade: GradeLevel, slug: string) 
     inkStory,
     teacherGuide,
     unitOverrides,
+    lessons,
   };
 }
 
@@ -278,4 +362,5 @@ export function plateImageUrl(plateId: string): string {
 export function clearContentLoaderCache(): void {
   jsonCache.clear();
   textCache.clear();
+  missingUrls.clear();
 }

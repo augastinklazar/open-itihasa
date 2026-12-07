@@ -1,9 +1,9 @@
 <script lang="ts">
-  import { playChime } from '../core/media/audio';
-  import { settings } from '../core/settings.svelte';
-  import type { BiasDecoderOption, BiasDecoderPayload, GameComponentProps } from './types';
+  import { playChime } from '../../core/media/audio';
+  import { settings } from '../../core/settings.svelte';
+  import type { BiasDecoderOption, BiasDecoderPayload, GameProps } from '../types';
 
-  let { card, lens, onComplete }: GameComponentProps<BiasDecoderPayload> = $props();
+  let { card, lens, onComplete }: GameProps<BiasDecoderPayload> = $props();
 
   const PACE_SECONDS = 20;
 
@@ -24,8 +24,7 @@
     lockedOut = false;
 
     const timer = window.setInterval(() => {
-      if (lockedOut) return;
-      if (elapsedSec < PACE_SECONDS) {
+      if (!lockedOut && elapsedSec < PACE_SECONDS) {
         elapsedSec += 1;
       }
     }, 1000);
@@ -35,10 +34,7 @@
 
   const phrases = $derived.by(() => {
     const raw = card.payload.excerpt?.trim() || card.payload.claim;
-    const parts = raw
-      .split(/(?<=[,;:.!?])\s+/)
-      .map((s) => s.trim())
-      .filter(Boolean);
+    const parts = raw.split(/(?<=[,;:.!?])\s+/).map((s) => s.trim()).filter(Boolean);
     if (parts.length > 1) {
       return parts.map((text, idx) => ({ id: `p-${idx}`, text }));
     }
@@ -54,35 +50,25 @@
   const remainingSec = $derived(Math.max(0, PACE_SECONDS - elapsedSec));
   const pacePct = $derived(Math.round((remainingSec / PACE_SECONDS) * 100));
 
-  function togglePhrase(id: string) {
+  function togglePhrase(id: string): void {
     playChime('tap');
-    if (highlightedIds.includes(id)) {
-      highlightedIds = highlightedIds.filter((item) => item !== id);
-    } else {
-      highlightedIds = [...highlightedIds, id];
-    }
+    highlightedIds = highlightedIds.includes(id)
+      ? highlightedIds.filter((item) => item !== id)
+      : [...highlightedIds, id];
   }
 
-  function submitOption(opt: BiasDecoderOption) {
+  function submitOption(opt: BiasDecoderOption): void {
     if (lockedOut) return;
     attempts += 1;
     selectedOptionId = opt.id;
     lockedOut = true;
-
     playChime(opt.isCorrect ? 'corroborate' : 'error');
 
-    const pickedPhrases = phrases
-      .filter((p) => highlightedIds.includes(p.id))
-      .map((p) => p.text);
-
+    const pickedPhrases = phrases.filter((p) => highlightedIds.includes(p.id)).map((p) => p.text);
     onComplete({
       correct: opt.isCorrect,
       attempts,
-      selectedAnswer: {
-        optionId: opt.id,
-        text: opt.text,
-        highlightedPhrases: pickedPhrases,
-      },
+      selectedAnswer: { optionId: opt.id, text: opt.text, highlightedPhrases: pickedPhrases },
       takeaway: opt.feedback || card.takeaway,
       examFact: card.examFact,
       sourceRefId: card.sourceRefId,
@@ -94,17 +80,26 @@
       },
     });
   }
+
+  function onKeydown(e: KeyboardEvent): void {
+    if (lockedOut) return;
+    const tag = (e.target as HTMLElement | null)?.tagName;
+    if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+    const idx = Number(e.key) - 1;
+    if (Number.isInteger(idx) && idx >= 0 && idx < card.payload.options.length) {
+      e.preventDefault();
+      submitOption(card.payload.options[idx]);
+    }
+  }
 </script>
+
+<svelte:window onkeydown={onKeydown} />
 
 <div class="bias-shell">
   <div class="pace-row">
     <div class="pace-meta">
       <span class="pace-label">
-        {#if remainingSec > 0}
-          Evidence scan cue: {remainingSec}s
-        {:else}
-          Take your time — inspect voice and omissions carefully
-        {/if}
+        {remainingSec > 0 ? `Evidence scan cue: ${remainingSec}s` : 'Take your time — inspect voice and omissions carefully'}
       </span>
       {#if card.payload.biasIndicators.length > 0}
         <button
@@ -187,182 +182,28 @@
 </div>
 
 <style>
-  .bias-shell {
-    display: grid;
-    gap: 0.9rem;
-  }
-
-  .pace-row {
-    display: grid;
-    gap: 0.4rem;
-  }
-
-  .pace-meta {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 0.5rem;
-  }
-
-  .pace-label {
-    font-size: 0.85rem;
-    font-weight: 700;
-    color: var(--ink-secondary);
-  }
-
-  .hint-toggle {
-    min-height: 36px;
-    padding-block: 0.25rem;
-    padding-inline: 0.75rem;
-    font-size: 0.82rem;
-  }
-
-  .pace-track {
-    height: 8px;
-    border-radius: 999px;
-    background: var(--bg-folio);
-    border: 1px solid var(--border-manuscript);
-    overflow: hidden;
-  }
-
-  .pace-fill {
-    height: 100%;
-    background: var(--accent-brass);
-    transition: width 900ms linear;
-  }
-
-  .pace-fill.is-calm {
-    background: var(--accent-emerald);
-  }
-
-  .pace-fill.no-anim {
-    transition: none;
-  }
-
-  .source-excerpt-box {
-    display: grid;
-    gap: 0.7rem;
-  }
-
-  .source-meta {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 0.45rem;
-  }
-
-  .origin-tag {
-    font-size: 0.82rem;
-    font-weight: 600;
-    color: var(--ink-muted);
-  }
-
-  .highlight-guide {
-    margin: 0;
-    font-size: 0.82rem;
-    color: var(--ink-muted);
-  }
-
-  .phrase-cloud {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.4rem;
-  }
-
-  .phrase-chip {
-    background: var(--bg-folio);
-    color: var(--ink-primary);
-    border: 1px dashed var(--border-brass);
-    border-radius: var(--radius-sm);
-    padding: 0.38rem 0.6rem;
-    font-family: var(--font-serif);
-    font-size: 0.96rem;
-    line-height: 1.4;
-    text-align: start;
-    cursor: pointer;
-    min-height: 36px;
-  }
-
-  .phrase-chip.is-highlighted {
-    background: rgba(158, 123, 47, 0.25);
-    border-style: solid;
-    border-color: var(--accent-terracotta);
-    font-weight: 700;
-  }
-
-  .claim-strip {
-    padding: 0.6rem 0.8rem;
-    border-radius: var(--radius-sm);
-    background: var(--bg-folio);
-    border-inline-start: 3px solid var(--brand-indigo);
-    font-size: 0.92rem;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.35rem;
-  }
-
-  .indicator-list {
-    margin: 0;
-    padding-inline-start: 1.2rem;
-    font-size: 0.86rem;
-    color: var(--accent-terracotta-ink);
-  }
-
-  .options-stack {
-    display: grid;
-    gap: 0.55rem;
-  }
-
-  .option-card {
-    display: flex;
-    align-items: center;
-    gap: 0.75rem;
-    width: 100%;
-    min-height: var(--touch-target);
-    padding: 0.7rem 0.95rem;
-    border-radius: var(--radius-md);
-    border: 1px solid var(--border-manuscript);
-    background: var(--bg-card);
-    color: var(--ink-primary);
-    text-align: start;
-    font-size: 0.95rem;
-    font-weight: 600;
-    box-shadow: 0 2px 0 var(--border-manuscript);
-    cursor: pointer;
-  }
-
-  .option-card:hover:not(:disabled) {
-    border-color: var(--brand-indigo);
-    background: var(--bg-folio);
-  }
-
-  .option-card.is-selected {
-    border-color: var(--brand-indigo);
-    background: var(--bg-folio);
-  }
-
-  .option-card:disabled {
-    cursor: default;
-  }
-
-  .opt-key {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 28px;
-    height: 28px;
-    flex-shrink: 0;
-    border-radius: 999px;
-    background: var(--bg-folio);
-    border: 1px solid var(--border-brass);
-    font-size: 0.82rem;
-    font-weight: 800;
-    color: var(--brand-indigo);
-  }
-
-  .opt-text {
-    line-height: 1.35;
-  }
+  .bias-shell { display: grid; gap: 0.9rem; }
+  .pace-row { display: grid; gap: 0.4rem; }
+  .pace-meta { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem; }
+  .pace-label { font-size: 0.85rem; font-weight: 700; color: var(--ink-secondary); }
+  .hint-toggle { min-height: 36px; padding-block: 0.25rem; padding-inline: 0.75rem; font-size: 0.82rem; }
+  .pace-track { height: 8px; border-radius: 999px; background: var(--bg-folio); border: 1px solid var(--border-manuscript); overflow: hidden; }
+  .pace-fill { height: 100%; background: var(--accent-brass); transition: width 900ms linear; }
+  .pace-fill.is-calm { background: var(--accent-emerald); }
+  .pace-fill.no-anim { transition: none; }
+  .source-excerpt-box { display: grid; gap: 0.7rem; }
+  .source-meta { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.45rem; }
+  .origin-tag { font-size: 0.82rem; font-weight: 600; color: var(--ink-muted); }
+  .highlight-guide { margin: 0; font-size: 0.82rem; color: var(--ink-muted); }
+  .phrase-cloud { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+  .phrase-chip { background: var(--bg-folio); color: var(--ink-primary); border: 1px dashed var(--border-brass); border-radius: var(--radius-sm); padding: 0.38rem 0.6rem; font-family: var(--font-serif); font-size: 0.96rem; line-height: 1.4; text-align: start; cursor: pointer; min-height: 36px; }
+  .phrase-chip.is-highlighted { background: rgba(158, 123, 47, 0.25); border-style: solid; border-color: var(--accent-terracotta); font-weight: 700; }
+  .claim-strip { padding: 0.6rem 0.8rem; border-radius: var(--radius-sm); background: var(--bg-folio); border-inline-start: 3px solid var(--brand-indigo); font-size: 0.92rem; display: flex; flex-wrap: wrap; gap: 0.35rem; }
+  .indicator-list { margin: 0; padding-inline-start: 1.2rem; font-size: 0.86rem; color: var(--accent-terracotta-ink); }
+  .options-stack { display: grid; gap: 0.55rem; }
+  .option-card { display: flex; align-items: center; gap: 0.75rem; width: 100%; min-height: var(--touch-target); padding: 0.7rem 0.95rem; border-radius: var(--radius-md); border: 1px solid var(--border-manuscript); background: var(--bg-card); color: var(--ink-primary); text-align: start; font-size: 0.95rem; font-weight: 600; box-shadow: 0 2px 0 var(--border-manuscript); cursor: pointer; }
+  .option-card:hover:not(:disabled), .option-card.is-selected { border-color: var(--brand-indigo); background: var(--bg-folio); }
+  .option-card:disabled { cursor: default; }
+  .opt-key { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; flex-shrink: 0; border-radius: 999px; background: var(--bg-folio); border: 1px solid var(--border-brass); font-size: 0.82rem; font-weight: 800; color: var(--brand-indigo); }
+  .opt-text { line-height: 1.35; }
 </style>

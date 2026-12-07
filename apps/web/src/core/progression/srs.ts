@@ -4,16 +4,16 @@
  */
 
 import type { AnyChallengeCard } from '../../games/types';
-import { retrievalCardToChallenge } from '../content/lessonCompiler';
+import { retrievalCardToChallenge } from '../curriculum/lessonCompiler';
 import type {
   ChapterMeta,
-  LensMode,
+  LearningMode,
   MuseumUnlock,
   RelicDustTier,
   RelicPolishState,
   RetrievalCard,
   SRSItem,
-} from '../content/schemas';
+} from '../curriculum/schemas';
 
 export const SRS_INTERVALS = [1, 3, 7, 21] as const;
 const DAY_MS = 86_400_000;
@@ -115,7 +115,7 @@ export interface RestorationCandidate {
 export function buildRestorationSprint(
   dueItems: SRSItem[],
   candidates: RestorationCandidate[],
-  lens: LensMode = 'explorer',
+  mode: LearningMode = 'beginner',
 ): AnyChallengeCard[] {
   const dueCardIds = new Set(dueItems.map((d) => d.cardId));
   const dueFirst = [
@@ -124,5 +124,5 @@ export function buildRestorationSprint(
   ];
 
   const picked = dueFirst.slice(0, 3);
-  return picked.map((entry, idx) => retrievalCardToChallenge(entry.card, entry.meta, idx, lens));
+  return picked.map((entry, idx) => retrievalCardToChallenge(entry.card, entry.meta, idx, mode));
 }

@@ -1,39 +1,43 @@
 <script lang="ts">
   import { i18n, t } from '../../core/media/i18n';
+  import { settings } from '../../core/settings.svelte';
   import { route, routeHref } from '../router';
 
-  const tabs = $derived([
-    {
-      id: 'home' as const,
-      href: routeHref({ name: 'home' }),
-      label: t('bottomNav.path', undefined, $i18n.dict),
-      icon: '🛤',
-    },
-    {
-      id: 'board-map' as const,
-      href: routeHref({ name: 'board-map' }),
-      label: t('bottomNav.map', undefined, $i18n.dict),
-      icon: '🗺',
-    },
-    {
-      id: 'daily' as const,
-      href: routeHref({ name: 'daily' }),
-      label: t('bottomNav.daily', undefined, $i18n.dict),
-      icon: '⏳',
-    },
-    {
-      id: 'museum' as const,
-      href: routeHref({ name: 'museum' }),
-      label: t('bottomNav.museum', undefined, $i18n.dict),
-      icon: '🏺',
-    },
-    {
-      id: 'journal' as const,
-      href: routeHref({ name: 'journal' }),
-      label: t('bottomNav.journal', undefined, $i18n.dict),
-      icon: '📓',
-    },
-  ]);
+  const tabs = $derived.by(() => {
+    const isEn = settings.language === 'en';
+    return [
+      {
+        id: 'home' as const,
+        href: routeHref({ name: 'home' }),
+        label: isEn ? 'Home' : t('bottomNav.path', undefined, $i18n.dict),
+        icon: '📖',
+      },
+      {
+        id: 'board-map' as const,
+        href: routeHref({ name: 'board-map' }),
+        label: isEn ? 'Map' : t('bottomNav.map', undefined, $i18n.dict),
+        icon: '🗺',
+      },
+      {
+        id: 'daily' as const,
+        href: routeHref({ name: 'daily' }),
+        label: isEn ? 'Daily' : t('bottomNav.daily', undefined, $i18n.dict),
+        icon: '⏳',
+      },
+      {
+        id: 'museum' as const,
+        href: routeHref({ name: 'museum' }),
+        label: isEn ? 'Museum' : t('bottomNav.museum', undefined, $i18n.dict),
+        icon: '🏺',
+      },
+      {
+        id: 'journal' as const,
+        href: routeHref({ name: 'journal' }),
+        label: isEn ? 'Journal' : t('bottomNav.journal', undefined, $i18n.dict),
+        icon: '📓',
+      },
+    ];
+  });
 </script>
 
 <nav class="oi-bottom-nav no-print" aria-label="Mobile Navigation">

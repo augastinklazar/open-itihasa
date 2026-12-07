@@ -1,0 +1,680 @@
+{
+  "chapterId": "c6-ch06-beginnings-civilisation",
+  "version": "2026-27.3",
+  "crossChapterLinks": [
+    {
+      "chapterId": "c11-t01-writing-city-life",
+      "grade": 11,
+      "slug": "writing-and-city-life",
+      "title": "Writing and City Life",
+      "relation": "Bronze Age sea routes linked Harappan Meluhha ports with Mesopotamian cities like Uruk."
+    },
+    {
+      "chapterId": "c12-t01-bricks-beads-bones",
+      "grade": 12,
+      "slug": "bricks-beads-and-bones",
+      "title": "Bricks, Beads and Bones",
+      "relation": "Deepens Harappan stratigraphy, standardised chert weights, and craft workshops."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c6-lesson-0",
+      "chapterId": "c6-ch06-beginnings-civilisation",
+      "grade": 6,
+      "slug": "beginnings-of-indian-civilisation",
+      "lessonIndex": 0,
+      "kind": "concept",
+      "title": "Cities Built Without Palaces",
+      "subtitle": "Grid streets, 1:2:4 bricks, and covered drains across Indus towns",
+      "durationMin": 5,
+      "anchor": {
+        "eraLabel": "c. 2600–1900 BCE",
+        "region": "Indus & Ghaggar-Hakra Plains",
+        "yearsAgoLabel": "About 4,500 years ago",
+        "hookQuestion": "How did dozens of cities share exact brick ratios and street drains without a royal palace?"
+      },
+      "blocks": [
+        {
+          "id": "c6-l0-b1",
+          "kind": "story-beat",
+          "heading": "Villages Become Planned Cities",
+          "body": "Long before kings built stone palaces, farmers along the Indus and Ghaggar rivers grew surplus wheat and barley. Around 2600 BCE, dozens of settlements grew into planned cities with straight streets, baked-brick houses, and shared baths. Archaeologists call this the Harappan Civilisation.",
+          "glossaryTerms": ["Fired Brick"],
+          "audioNarration": "Long before kings built stone palaces, farmers along the Indus and Ghaggar rivers grew surplus wheat and barley. Around 2600 BCE, dozens of settlements grew into planned cities with straight streets, baked-brick houses, and shared baths. Archaeologists call this the Harappan Civilisation."
+        },
+        {
+          "id": "c6-l0-b2",
+          "kind": "story-beat",
+          "heading": "High Ground and Everyday Neighbourhoods",
+          "body": "Walk through Mohenjo-daro and you see two clear halves. On the west stood a raised brick hilltop guarding public halls and granaries, called the Citadel. Below it stretched the Lower Town, where ordinary artisans and merchants lived along grid-like lanes.",
+          "glossaryTerms": ["Citadel", "Lower Town"],
+          "audioNarration": "Walk through Mohenjo-daro and you see two clear halves. On the west stood a raised brick hilltop guarding public halls and granaries, called the Citadel. Below it stretched the Lower Town, where ordinary artisans and merchants lived along grid-like lanes."
+        },
+        {
+          "id": "c6-l0-map1",
+          "kind": "map-story",
+          "title": "Where the First Urban Grid Rose",
+          "basemap": "india-physical-relief",
+          "intro": "Toggle layers to see how Bronze Age towns hugged fertile river plains from Punjab and Haryana to Sindh.",
+          "layers": [
+            {
+              "id": "rivers-relief",
+              "label": "River Plains",
+              "caption": "Cities grew along the Indus, Ravi, and seasonal Ghaggar-Hakra channels.",
+              "showRivers": true,
+              "showRelief": true,
+              "showPoints": true,
+              "showRoutes": false
+            },
+            {
+              "id": "overland-link",
+              "label": "Overland Corridor",
+              "caption": "Bullock carts and river boats carried grain, copper, and stone blades between towns.",
+              "showRivers": true,
+              "showRelief": true,
+              "showPoints": true,
+              "showRoutes": true
+            }
+          ],
+          "points": [
+            {
+              "id": "mp-c6-harappa",
+              "name": "Harappa",
+              "lat": 30.631,
+              "lon": 72.865,
+              "category": "settlement",
+              "era": "Mature Harappan",
+              "year": -2500,
+              "description": "First excavated site (1921) along an old channel of the Ravi River; planned citadel, granaries, and bead workshops.",
+              "plateId": "harappan-unicorn-seal",
+              "significance": "Gave the entire Bronze Age civilisation its archaeological name."
+            },
+            {
+              "id": "mp-c6-mohenjodaro",
+              "name": "Mohenjo-daro",
+              "lat": 27.3242,
+              "lon": 68.1389,
+              "category": "settlement",
+              "era": "Mature Harappan",
+              "year": -2450,
+              "description": "Lower Indus metropolis featuring the Great Bath, gridded brick streets, deep wells, and covered street drains.",
+              "plateId": "harappan-unicorn-seal",
+              "significance": "Exemplifies civic water supply and sanitation engineering."
+            },
+            {
+              "id": "mp-c6-kalibangan",
+              "name": "Kalibangan",
+              "lat": 29.473,
+              "lon": 74.13,
+              "category": "settlement",
+              "era": "Early–Mature Harappan",
+              "year": -2600,
+              "description": "Located along the dry Ghaggar (Sarasvati) channel in Rajasthan; preserves the earliest ploughed agricultural field with dual-grid furrows.",
+              "significance": "Direct archaeological proof of multi-crop winter/summer ploughing."
+            },
+            {
+              "id": "mp-c6-rakhigarhi",
+              "name": "Rakhigarhi",
+              "lat": 29.2886,
+              "lon": 76.1136,
+              "category": "settlement",
+              "era": "Early–Mature Harappan",
+              "year": -2550,
+              "description": "Largest known Harappan settlement cluster in the Ghaggar-Hakra plain of Haryana with fire altars and craft quarters.",
+              "significance": "Demonstrates dense urban development east of the Indus."
+            }
+          ],
+          "routes": [
+            {
+              "id": "rt-c6-sarasvati-corridor",
+              "name": "Ghaggar–Indus Overland & Riverine Corridor",
+              "kind": "riverine",
+              "coordinates": [
+                [76.1136, 29.2886],
+                [74.13, 29.473],
+                [72.865, 30.631],
+                [68.1389, 27.3242]
+              ],
+              "era": "c. 2600–1900 BCE",
+              "commodities": ["Chert blades", "Grains", "Terracotta goods", "Copper tools"],
+              "description": "Riverine and bullock-cart network linking Haryana and Rajasthan settlements with Indus cities."
+            }
+          ]
+        },
+        {
+          "id": "c6-l0-b3",
+          "kind": "story-beat",
+          "heading": "Hidden Drains and the Great Bath",
+          "body": "Brickmakers across a thousand kilometres baked clay into a strict 1:2:4 thickness-to-width-to-length ratio. This Fired Brick standard let builders lock house drains into covered street sewers. On Mohenjo-daro’s Citadel, bitumen tar sealed a stepped pool known as the Great Bath.",
+          "glossaryTerms": ["Fired Brick", "Citadel", "Great Bath"],
+          "audioNarration": "Brickmakers across a thousand kilometres baked clay into a strict 1:2:4 thickness-to-width-to-length ratio. This Fired Brick standard let builders lock house drains into covered street sewers. On Mohenjo-daro’s Citadel, bitumen tar sealed a stepped pool known as the Great Bath."
+        },
+        {
+          "id": "c6-l0-flow1",
+          "kind": "cause-flow",
+          "title": "Why 1:2:4 Bricks Changed Everyday Life",
+          "steps": [
+            {
+              "stage": "Cause",
+              "label": "Dense city neighbourhoods",
+              "detail": "Thousands of brick houses stood side by side, creating daily bathing and kitchen wastewater."
+            },
+            {
+              "stage": "Turning Point",
+              "label": "Uniform 1:2:4 Fired Bricks",
+              "detail": "Kiln-baked bricks in one shared proportion interlocked tightly without crumbling in wet channels."
+            },
+            {
+              "stage": "Outcome",
+              "label": "Covered street sewers",
+              "detail": "Inspectable drains with silt traps kept wastewater separated from wells and residential lanes."
+            }
+          ]
+        },
+        {
+          "id": "c6-l0-qc1",
+          "kind": "quick-check",
+          "question": "Why did Harappan builders line street drains and the Great Bath with kiln-fired bricks instead of sun-dried mud?",
+          "options": [
+            "Fired bricks resisted water damage and lasted much longer",
+            "Sun-dried mud bricks were banned outside Gujarat",
+            "Fired bricks floated during seasonal river floods"
+          ],
+          "answer": "Fired bricks resisted water damage and lasted much longer",
+          "encouragingFeedback": "Spot on! Builders reserved kiln-fired bricks for wells, baths, and drains exposed to constant water.",
+          "examPrecisionNote": "Mature Harappan cities consistently enforced a 1:2:4 (thickness:width:length) brick ratio; the Great Bath used gypsum mortar and bitumen waterproofing."
+        },
+        {
+          "id": "c6-l0-qc2",
+          "kind": "quick-check",
+          "question": "In most Harappan cities, how did the Citadel differ from the Lower Town?",
+          "options": [
+            "The Citadel stood on a raised platform for public buildings, while the Lower Town held residential quarters",
+            "The Citadel housed only coastal shipbuilders",
+            "The Lower Town consisted only of temporary tents"
+          ],
+          "answer": "The Citadel stood on a raised platform for public buildings, while the Lower Town held residential quarters",
+          "encouragingFeedback": "Right! Raising the western platform kept key public structures safely above seasonal floods.",
+          "examPrecisionNote": "Harappa (first excavated in 1921) and Mohenjo-daro both feature a raised western Citadel and larger eastern Lower Town, with no identified royal palace."
+        }
+      ],
+      "retentionPrompt": "Lock in Harappan brick ratios and civic engineering with two quick challenges.",
+      "retentionCards": [
+        {
+          "type": "domino-chain",
+          "cardId": "c6-dc-01"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c6-dil-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c6-l0-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Mature Harappan cities (c. 2600–1900 BCE) paired a raised Citadel with a gridded residential Lower Town.",
+          "Standardised 1:2:4 kiln-fired bricks made covered street drains and the watertight Great Bath possible.",
+          "Civic order rested on shared sanitation and engineering standards rather than giant royal palaces."
+        ],
+        "examPrecisionNote": "NCERT / CUET Key: Harappa (excavated 1921) gave the civilisation its name; hundreds of settlements also lined the Ghaggar-Hakra (Sarasvati) basin and Gujarat."
+      }
+    },
+    {
+      "id": "c6-lesson-1",
+      "chapterId": "c6-ch06-beginnings-civilisation",
+      "grade": 6,
+      "slug": "beginnings-of-indian-civilisation",
+      "lessonIndex": 1,
+      "kind": "concept",
+      "title": "Water Works & Dry-Island Engineering",
+      "subtitle": "How Dholavira harvested monsoon rain on an arid Gujarat island",
+      "durationMin": 5,
+      "anchor": {
+        "eraLabel": "c. 2650–1900 BCE",
+        "region": "Khadir Bet, Rann of Kachchh (Gujarat)",
+        "yearsAgoLabel": "About 4,500 years ago",
+        "hookQuestion": "How do you run a thriving city on a desert island with no year-round river?"
+      },
+      "blocks": [
+        {
+          "id": "c6-l1-b1",
+          "kind": "story-beat",
+          "heading": "Building With Local Stone",
+          "body": "Not every Harappan city stood beside a snow-fed river. On a dry sandstone island in Gujarat’s Rann of Kachchh, builders at Dholavira faced fierce summers. Instead of hauling river mud, they cut local sandstone and planned three walled zones: Citadel, Middle Town, and Lower Town.",
+          "glossaryTerms": ["Dholavira", "Citadel", "Lower Town"],
+          "audioNarration": "Not every Harappan city stood beside a snow-fed river. On a dry sandstone island in Gujarat’s Rann of Kachchh, builders at Dholavira faced fierce summers. Instead of hauling river mud, they cut local sandstone and planned three walled zones: Citadel, Middle Town, and Lower Town."
+        },
+        {
+          "id": "c6-l1-b2",
+          "kind": "story-beat",
+          "heading": "Catching Every Monsoon Drop",
+          "body": "Two seasonal streams, Manhar and Mansar, flowed only during brief monsoon rains. Engineers built stone dams across them to guide rainwater into sixteen rock-cut stepped reservoirs. Above the North Gate hung a large ten-sign white gypsum signboard facing incoming travellers.",
+          "glossaryTerms": ["Dholavira"],
+          "audioNarration": "Two seasonal streams, Manhar and Mansar, flowed only during brief monsoon rains. Engineers built stone dams across them to guide rainwater into sixteen rock-cut stepped reservoirs. Above the North Gate hung a large ten-sign white gypsum signboard facing incoming travellers."
+        },
+        {
+          "id": "c6-l1-lens1",
+          "kind": "artifact-lens",
+          "title": "Inspect Dholavira’s Reservoirs & Signboard",
+          "plateId": "dholavira-reservoirs",
+          "intro": "Tap three pins on the archival survey plate to see how Dholavira turned short monsoon rains into year-round water security.",
+          "pins": [
+            {
+              "id": "pin-dhola-sign",
+              "x": 396,
+              "y": 162,
+              "label": "10-Sign White Gypsum Board",
+              "insight": "Ten crystalline gypsum signs, each about 37 cm tall, once sat inlaid in a timber plank above the North Gate.",
+              "examNote": "Unlike palm-sized seals, Dholavira’s signboard is rare evidence of public display script."
+            },
+            {
+              "id": "pin-dhola-middle",
+              "x": 182,
+              "y": 296,
+              "label": "Tri-Partite City Plan",
+              "insight": "Unlike two-sector river cities, Dholavira had three main fortified sectors: Castle/Bailey, Middle Town, and Lower Town.",
+              "examNote": "Dholavira’s ceremonial ground separated the Citadel from the Middle Town."
+            },
+            {
+              "id": "pin-dhola-reservoir",
+              "x": 356,
+              "y": 376,
+              "label": "Stepped Stone Reservoirs",
+              "insight": "Sixteen stone-lined tanks with stepped edges slowed muddy runoff so sediment settled cleanly before storage.",
+              "examNote": "Check-bunds on seasonal Manhar and Mansar streams fed the reservoirs."
+            }
+          ]
+        },
+        {
+          "id": "c6-l1-b3",
+          "kind": "story-beat",
+          "heading": "Farming Across Diverse Landscapes",
+          "body": "Outside city walls, Harappan villages fed urban craftspeople with wheat, barley, pulses, and early cotton. At Kalibangan in Rajasthan, Stratigraphy revealed an ancient ploughed field with two sets of criss-crossing furrows—proof that farmers grew two crops side by side.",
+          "glossaryTerms": ["Stratigraphy"],
+          "audioNarration": "Outside city walls, Harappan villages fed urban craftspeople with wheat, barley, pulses, and early cotton. At Kalibangan in Rajasthan, Stratigraphy revealed an ancient ploughed field with two sets of criss-crossing furrows—proof that farmers grew two crops side by side."
+        },
+        {
+          "id": "c6-l1-qc1",
+          "kind": "quick-check",
+          "question": "Why did Dholavira’s builders construct sixteen interconnected stone reservoirs?",
+          "options": [
+            "To capture scarce monsoon stream runoff for dry months on an arid island",
+            "To sail ocean barges directly inside the Citadel walls",
+            "To store liquid copper ore from Rajasthan"
+          ],
+          "answer": "To capture scarce monsoon stream runoff for dry months on an arid island",
+          "encouragingFeedback": "Exactly! Dholavira adapted shared Harappan civic planning to Kachchh’s dry climate and local sandstone.",
+          "examPrecisionNote": "Dholavira (Khadir Bet, Gujarat) is a UNESCO World Heritage Site renowned for dressed sandstone masonry and 16 reservoirs."
+        },
+        {
+          "id": "c6-l1-qc2",
+          "kind": "quick-check",
+          "question": "What farming clue did excavations at Kalibangan uncover in Rajasthan?",
+          "options": [
+            "Criss-crossing plough furrows showing two crops grown together",
+            "Iron tractor wheels buried beside granaries",
+            "Only flooded rice terraces without winter crops"
+          ],
+          "answer": "Criss-crossing plough furrows showing two crops grown together",
+          "encouragingFeedback": "Great eye! Perpendicular furrow lines reveal smart multi-cropping thousands of years ago.",
+          "examPrecisionNote": "Early Harappan strata at Kalibangan preserve the earliest excavated ploughed field in South Asia."
+        }
+      ],
+      "retentionPrompt": "Test your eye on Dholavira’s hydrology and spot a chronological fake.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c6-tg-02"
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c6-bf-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c6-l1-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Dholavira adapted Harappan planning to an arid island using dressed sandstone and three fortified zones.",
+          "Stone check-bunds diverted seasonal Manhar and Mansar streams into sixteen stepped reservoirs.",
+          "Rural farming—seen in Kalibangan’s dual-furrow ploughed field—sustained urban workshops and populations."
+        ],
+        "examPrecisionNote": "UPSC / NCERT Focus: Dholavira is tri-partite (Castle, Middle Town, Lower Town) and houses the 10-sign white gypsum monumental inscription."
+      }
+    },
+    {
+      "id": "c6-lesson-2",
+      "chapterId": "c6-ch06-beginnings-civilisation",
+      "grade": 6,
+      "slug": "beginnings-of-indian-civilisation",
+      "lessonIndex": 2,
+      "kind": "concept",
+      "title": "Seals, Weights & Sea Routes to Meluhha",
+      "subtitle": "Steatite stamps, chert cubes, Lothal’s dock, and Arabian Sea voyages",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "c. 2500–1900 BCE",
+        "region": "Gujarat Coast to Oman & Mesopotamia",
+        "yearsAgoLabel": "About 4,350 years ago",
+        "hookQuestion": "How did traders across different languages trust packed cargo without coins or paper receipts?"
+      },
+      "blocks": [
+        {
+          "id": "c6-l2-b1",
+          "kind": "story-beat",
+          "heading": "Tiny Stones That Proved Honesty",
+          "body": "Without coins, traders needed two guarantees: exact weight and unopened bales. Harappan cutters shaped hard banded flint called Chert into cubical weights doubling in steps: 1, 2, 4, 8, 16. Artisans also carved soft soapstone—Steatite—into square stamps fired hard and white.",
+          "glossaryTerms": ["Chert", "Steatite"],
+          "audioNarration": "Without coins, traders needed two guarantees: exact weight and unopened bales. Harappan cutters shaped hard banded flint called Chert into cubical weights doubling in steps: 1, 2, 4, 8, 16. Artisans also carved soft soapstone—Steatite—into square stamps fired hard and white."
+        },
+        {
+          "id": "c6-l2-lens1",
+          "kind": "artifact-lens",
+          "title": "Decode a Mohenjo-daro Steatite Seal",
+          "plateId": "harappan-unicorn-seal",
+          "intro": "Tap the carved face and rear section to discover how a tiny 3 cm stone verified long-distance shipments.",
+          "pins": [
+            {
+              "id": "pin-seal-script",
+              "x": 240,
+              "y": 184,
+              "label": "Upper Pictographic Line",
+              "insight": "Five or six short signs likely recorded a merchant name or guild mark. The script remains undeciphered.",
+              "examNote": "Most Harappan seal inscriptions average 5 signs and read right-to-left."
+            },
+            {
+              "id": "pin-seal-unicorn",
+              "x": 260,
+              "y": 305,
+              "label": "Single-Horned Bovine Motif",
+              "insight": "A clear animal emblem let sailors and porters across language borders recognise a trading house immediately.",
+              "examNote": "Carved in reverse (intaglio) so pressing wet clay produced a raised positive seal."
+            },
+            {
+              "id": "pin-seal-boss",
+              "x": 598,
+              "y": 224,
+              "label": "Perforated Rear Boss",
+              "insight": "A cord hole through the rear knob let merchants wear the personal stamp safely around the neck or wrist.",
+              "examNote": "Soft steatite was coated with alkaline glaze and fired hard and white."
+            }
+          ]
+        },
+        {
+          "id": "c6-l2-b2",
+          "kind": "story-beat",
+          "heading": "Harbour Engineering & Sea Craft",
+          "body": "Near Gujarat’s Gulf of Khambhat, Lothal builders dug a 214-metre Fired Brick basin fed by river tides. Wooden shutters held high-tide water so cargo vessels stayed afloat beside a 12-plinth warehouse loading red Carnelian beads, glassy Faience ornaments, and shell bangles.",
+          "glossaryTerms": ["Lothal", "Fired Brick", "Carnelian", "Faience"],
+          "audioNarration": "Near Gujarat’s Gulf of Khambhat, Lothal builders dug a 214-metre Fired Brick basin fed by river tides. Wooden shutters held high-tide water so cargo vessels stayed afloat beside a 12-plinth warehouse loading red Carnelian beads, glassy Faience ornaments, and shell bangles."
+        },
+        {
+          "id": "c6-l2-map1",
+          "kind": "map-story",
+          "title": "Arabian Sea Trade: Meluhha to Mesopotamia",
+          "basemap": "india-physical-relief",
+          "intro": "Switch layers to trace how sealed carnelian and ivory left Gujarat ports for Oman and the Persian Gulf.",
+          "layers": [
+            {
+              "id": "gujarat-ports",
+              "label": "Harappan Ports",
+              "caption": "Lothal and Dholavira connected inland bead workshops to coastal shipping lanes.",
+              "showRivers": true,
+              "showRelief": true,
+              "showPoints": true,
+              "showRoutes": false
+            },
+            {
+              "id": "arabian-sea-route",
+              "label": "Meluhha Sea Route",
+              "caption": "Coastal vessels sailed past Makran toward copper-rich Magan (Oman) and Dilmun (Bahrain).",
+              "showRivers": true,
+              "showRelief": true,
+              "showPoints": true,
+              "showRoutes": true
+            }
+          ],
+          "points": [
+            {
+              "id": "mp-c6-lothal",
+              "name": "Lothal",
+              "lat": 22.5214,
+              "lon": 72.2494,
+              "category": "port",
+              "era": "Mature Harappan",
+              "year": -2200,
+              "description": "Coastal trading town near the Gulf of Khambhat with a baked-brick tidal dockyard, warehouse, and carnelian bead factory.",
+              "plateId": "lothal-dockyard-plan",
+              "significance": "Anchored Harappan maritime links across the Arabian Sea."
+            },
+            {
+              "id": "mp-c6-dholavira",
+              "name": "Dholavira",
+              "lat": 23.8867,
+              "lon": 70.2133,
+              "category": "settlement",
+              "era": "Mature Harappan",
+              "year": -2400,
+              "description": "Tri-partite stone-walled city on Khadir Bet in Kachchh famous for 16 interconnected water reservoirs and a 10-sign inscription.",
+              "plateId": "dholavira-reservoirs",
+              "significance": "UNESCO World Heritage showcase of arid-zone water harvesting."
+            },
+            {
+              "id": "mp-c6-mohenjodaro",
+              "name": "Mohenjo-daro",
+              "lat": 27.3242,
+              "lon": 68.1389,
+              "category": "settlement",
+              "era": "Mature Harappan",
+              "year": -2450,
+              "description": "Lower Indus metropolis featuring the Great Bath, gridded brick streets, deep wells, and covered street drains.",
+              "plateId": "harappan-unicorn-seal",
+              "significance": "Exemplifies civic water supply and sanitation engineering."
+            }
+          ],
+          "routes": [
+            {
+              "id": "rt-c6-khambhat-maritime",
+              "name": "Gujarat Coastal & Arabian Sea Link",
+              "kind": "maritime",
+              "coordinates": [
+                [72.2494, 22.5214],
+                [70.2133, 23.8867],
+                [67.01, 24.86],
+                [58.54, 23.61]
+              ],
+              "era": "c. 2400–1900 BCE",
+              "commodities": ["Carnelian beads", "Shell bangles", "Omani copper", "Timber"],
+              "description": "Coastal sailing route connecting Lothal and Dholavira toward Makran and Magan (Oman)."
+            }
+          ]
+        },
+        {
+          "id": "c6-l2-voice1",
+          "kind": "primary-voice",
+          "speaker": "Royal Inscription of Sargon of Akkad (Mesopotamia)",
+          "dateLabel": "c. 2350 BCE",
+          "originalQuote": "Ships from Meluhha, ships from Magan, and ships from Dilmun tied up at the quay of Akkad.",
+          "plainEnglish": "Mesopotamian clay tablets proudly record ocean-going boats from the Harappan coast (Meluhha) docking directly at Iraqi river harbours.",
+          "whyItMatters": "Even before anyone reads the Harappan script, Mesopotamian records and Omani copper traces confirm thriving Bronze Age sea trade."
+        },
+        {
+          "id": "c6-l2-qc1",
+          "kind": "quick-check",
+          "question": "What clue proves that Harappan steatite seals were cargo stamps rather than metal coins?",
+          "options": [
+            "Burnt clay tags at Lothal show seal impressions on top and twisted cord marks underneath",
+            "Seals were minted from weighed silver ingots",
+            "Every seal carried the portrait and tax rate of one emperor"
+          ],
+          "answer": "Burnt clay tags at Lothal show seal impressions on top and twisted cord marks underneath",
+          "encouragingFeedback": "Sharp deduction! Pressing wet clay over knotted rope showed immediately if anyone opened a sack en route.",
+          "examPrecisionNote": "Terracotta sealings recovered in Lothal’s warehouse preserve woven cloth, cord, and reed-mat impressions."
+        }
+      ],
+      "retentionPrompt": "Spot an anachronism, compare Mesopotamia, and inspect Lothal’s harbour.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c6-tg-01"
+        },
+        {
+          "type": "meanwhile-world",
+          "cardId": "c6-mw-02"
+        },
+        {
+          "type": "artifact-xray",
+          "cardId": "src-c6-lothal-dockyard"
+        }
+      ],
+      "takeaway": {
+        "id": "c6-l2-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Cubical Rohri Chert weights (1, 2, 4, 8, 16...) standardised trade without a coin economy.",
+          "Fired Steatite seals stamped wet clay over corded cargo bales to guarantee tamper-free delivery.",
+          "Lothal’s tidal brick dock linked Gujarat carnelian and faience workshops to Magan (Oman), Dilmun (Bahrain), and Meluhha-bound Mesopotamian ports."
+        ],
+        "examPrecisionNote": "CUET / UPSC Key: Meluhha = Harappan region, Magan = Oman (nickel-bearing copper ores), Dilmun = Bahrain (Persian Gulf hub)."
+      }
+    },
+    {
+      "id": "c6-lesson-3",
+      "chapterId": "c6-ch06-beginnings-civilisation",
+      "grade": 6,
+      "slug": "beginnings-of-indian-civilisation",
+      "lessonIndex": 3,
+      "kind": "synthesis",
+      "title": "Chapter Synthesis Lab: Harappan City Council",
+      "subtitle": "Why cities shifted after 1900 BCE—and links to Uruk and Class 12",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "c. 2600–1300 BCE",
+        "region": "Indus, Ghaggar-Hakra & Gujarat",
+        "yearsAgoLabel": "4,600 to 3,300 years ago",
+        "hookQuestion": "Why did Harappan cities shrink after 1900 BCE without signs of one sudden catastrophe?"
+      },
+      "blocks": [
+        {
+          "id": "c6-l3-b1",
+          "kind": "story-beat",
+          "heading": "When Rivers Shifted and Monsoons Weakened",
+          "body": "Around 1900 BCE, long-term droughts weakened summer monsoons and dried stretches of the Ghaggar-Hakra river. Without steady surplus grain and sea orders, large drains clogged and Steatite seals faded. People did not vanish; families moved eastward and southward into smaller villages.",
+          "glossaryTerms": ["Steatite", "Stratigraphy"],
+          "audioNarration": "Around 1900 BCE, long-term droughts weakened summer monsoons and dried stretches of the Ghaggar-Hakra river. Without steady surplus grain and sea orders, large drains clogged and Steatite seals faded. People did not vanish; families moved eastward and southward into smaller villages."
+        },
+        {
+          "id": "c6-l3-flow1",
+          "kind": "cause-flow",
+          "title": "The Late Harappan Rural Transition",
+          "steps": [
+            {
+              "stage": "Cause",
+              "label": "Drier climate & shifting streams",
+              "detail": "Weakened monsoons and shifting Ghaggar-Hakra channels reduced harvests in northwest floodplains."
+            },
+            {
+              "stage": "Turning Point",
+              "label": "Urban networks unwind",
+              "detail": "Uniform 1:2:4 bricks, cubical Chert weights, and distant sea shipments gradually ceased."
+            },
+            {
+              "stage": "Outcome",
+              "label": "Continuity in smaller villages",
+              "detail": "Farming, pottery, and local craft traditions continued across Gujarat, Haryana, and the Ganga plains."
+            }
+          ]
+        },
+        {
+          "id": "c6-l3-b2",
+          "kind": "story-beat",
+          "heading": "Connecting the Big Picture",
+          "body": "Harappan cities lasted seven centuries through shared standards—1:2:4 Fired Bricks, clean drains, Dholavira tanks, Lothal docks, and Chert weights—not giant royal tombs. Next, compare these towns with Uruk in Class 11 and deeper digs in Class 12.",
+          "glossaryTerms": ["Fired Brick", "Dholavira", "Lothal", "Chert"],
+          "audioNarration": "Harappan cities lasted seven centuries through shared standards—1:2:4 Fired Bricks, clean drains, Dholavira tanks, Lothal docks, and Chert weights—not giant royal tombs. Next, compare these towns with Uruk in Class 11 and deeper digs in Class 12."
+        },
+        {
+          "id": "c6-l3-lens1",
+          "kind": "artifact-lens",
+          "title": "Synthesis Plate: How Lothal’s Port Worked as a System",
+          "plateId": "lothal-dockyard-plan",
+          "intro": "Inspect three connected features of Lothal to review how engineering, trade, and civic planning reinforced each other.",
+          "pins": [
+            {
+              "id": "pin-lothal-inlet",
+              "x": 426,
+              "y": 154,
+              "label": "12 m Tidal Inlet Channel",
+              "insight": "Rising Gulf tides guided boats from the Bhogavo river channel straight into the baked-brick basin.",
+              "examNote": "Shows careful coastal survey of Gulf of Khambhat tidal surges."
+            },
+            {
+              "id": "pin-lothal-spillway",
+              "x": 398,
+              "y": 426,
+              "label": "Timber-Shutter Spillway",
+              "insight": "Sliding wooden gates locked water inside at low tide so wooden hulls stayed safely afloat.",
+              "examNote": "Vertical brick grooves survive at the southern spillway channel."
+            },
+            {
+              "id": "pin-lothal-warehouse",
+              "x": 242,
+              "y": 343,
+              "label": "12-Plinth Elevated Warehouse",
+              "insight": "Air-vented brick blocks lifted sealed carnelian and grain above monsoon ground moisture.",
+              "examNote": "Fire accidentally baked 64+ clay sealings inside this warehouse, preserving them."
+            }
+          ]
+        },
+        {
+          "id": "c6-l3-qc1",
+          "kind": "quick-check",
+          "question": "What does archaeological evidence conclude about the decline of Mature Harappan cities around 1900 BCE?",
+          "options": [
+            "Gradual climate drying and river shifts prompted dispersal into smaller rural villages",
+            "Every city was abandoned overnight after one naval battle",
+            "All Harappan craftspeople migrated permanently to Egypt"
+          ],
+          "answer": "Gradual climate drying and river shifts prompted dispersal into smaller rural villages",
+          "encouragingFeedback": "Well reasoned! Late Harappan layers show continuing rural farming rather than an empty landscape.",
+          "examPrecisionNote": "NCERT highlights climatic aridification and shifting rivers driving gradual de-urbanisation (Late Harappan phase, c. 1900–1300 BCE)."
+        }
+      ],
+      "retentionPrompt": "Complete your Chapter Synthesis Lab with a council choice, source check, and map pinpoint.",
+      "retentionCards": [
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c6-dil-01"
+        },
+        {
+          "type": "bias-decoder",
+          "cardId": "corr-c6-01"
+        },
+        {
+          "type": "route-weaver",
+          "customCard": {
+            "prompt": "Pinpoint Dholavira—the sandstone island city with 16 stepped reservoirs.",
+            "basemap": "india-physical-relief",
+            "mode": "pinpoint",
+            "targetPointId": "mp-c6-dholavira",
+            "toleranceKm": 160,
+            "takeaway": "Dholavira sits on Khadir Bet in the Rann of Kachchh and pioneered arid-zone rainwater storage.",
+            "examFact": "Dholavira (Gujarat) features three fortified sectors, dressed sandstone masonry, and a 10-sign inscription."
+          }
+        }
+      ],
+      "takeaway": {
+        "id": "c6-l3-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Weakened monsoons and river shifts after 1900 BCE unwound long-distance urban networks gradually.",
+          "Everyday village agriculture and craft skills survived into the Late Harappan phase across Gujarat and the Ganga plain.",
+          "Harappan heritage connects directly to Uruk (Class 11 Theme 1) and stratigraphic archaeology (Class 12 Theme 1)."
+        ],
+        "examPrecisionNote": "Cross-Chapter Link: Compare Harappan flat stamp seals with Uruk cylinder seals (Class 11) and study Chanhudaro/Mohenjo-daro stratigraphy in Class 12."
+      }
+    }
+  ]
+}

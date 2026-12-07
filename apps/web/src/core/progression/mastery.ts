@@ -11,7 +11,7 @@ import type {
   MasteryRank,
   NodeProgress,
   ProfileStats,
-} from '../content/schemas';
+} from '../curriculum/schemas';
 
 export const BIG_SIX_TAGS: readonly BigSixTag[] = [
   'evidence',
@@ -172,7 +172,10 @@ export function applyRevisionShield(stats: ProfileStats): ProfileStats {
   };
 }
 
-export function computeUnitMasteryFromNodes(nodes: NodeProgress[]): {
+export function computeUnitMasteryFromNodes(
+  nodes: NodeProgress[],
+  totalLessons: number = 4,
+): {
   completedCount: number;
   totalNodes: number;
   score: number;
@@ -180,7 +183,7 @@ export function computeUnitMasteryFromNodes(nodes: NodeProgress[]): {
 } {
   const completed = nodes.filter((n) => n.completed);
   const completedCount = completed.length;
-  const totalNodes = 5;
+  const totalNodes = Math.max(1, totalLessons);
   const avgAcc =
     completedCount === 0
       ? 0

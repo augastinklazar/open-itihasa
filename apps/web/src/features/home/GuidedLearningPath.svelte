@@ -1,35 +1,37 @@
 <script lang="ts">
-  import { navigate, routeHref } from '../../app/router';
+  import { routeHref } from '../../app/router';
   import {
+    loadChapterLessons,
     loadChapterMeta,
     loadSyllabus,
     loadUnitOverrides,
-  } from '../../core/content/loader';
+  } from '../../core/curriculum/loader';
+  import {
+    buildPathArcs,
+    computeUnitNodeStates,
+    getRecommendedNextLesson,
+    type PathArc,
+  } from '../../core/curriculum/pathBuilder';
   import type {
+    ChapterLessonsFile,
     ChapterProgress,
     ContentAdvisory,
     GradeLevel,
     NodeProgress,
-    PathUnit,
     ProfileStats,
     SyllabusChapter,
     SyllabusManifest,
     UnitOverrides,
-  } from '../../core/content/schemas';
+  } from '../../core/curriculum/schemas';
   import { playChime } from '../../core/media/audio';
   import { i18n, t } from '../../core/media/i18n';
-  import {
-    buildPathArcs,
-    computeUnitNodeStates,
-    type PathArc,
-  } from '../../core/progression/pathBuilder';
   import { settings } from '../../core/settings.svelte';
   import {
     getAllNodeProgress,
     getAllProgress,
     getProfileStats,
   } from '../../core/storage/db';
-  import UnitBanner from './UnitBanner.svelte';
+  import UnitCard from './UnitCard.svelte';
 
   type TrackTab = 'ncf_se_2026' | 'legacy_cbse_2025' | 'cuet_314';
 
@@ -40,8 +42,6 @@
   };
 
   const GRADES: readonly GradeLevel[] = [6, 7, 8, 9, 10, 11, 12];
-  const NODE_STAGGER_X = [0, 62, 16, -62, 0] as const;
-  const NODE_ICONS = ['🔥', '🔍', '🧭', '⚡', '👑'] as const;
 
   let activeTrack = $state<TrackTab>('ncf_se_2026');
   let selectedGrade = $state<GradeLevel | 'all'>('all');
@@ -53,6 +53,7 @@
   let ncfManifest = $state<SyllabusManifest | null>(null);
   let overridesByChapterId = $state<Record<string, UnitOverrides>>({});
   let advisoriesByChapterId = $state<Record<string, ContentAdvisory>>({});
+  let lessonsByChapterId = $state<Record<string, ChapterLessonsFile>>({});
 
   let nodeProgressRows = $state<NodeProgress[]>([]);
   let progressByChapter = $state<Record<string, ChapterProgress>>({});
@@ -60,7 +61,7 @@
   let loadingTrack = $state(true);
   let loadError = $state<string | null>(null);
 
-  // Load canonical 2026 syllabus + unit overrides + advisories once on mount
+  // Load canonical 2026 syllabus, unit overrides, advisories, and authored lessons once
   $effect(() => {
     let cancelled = false;
     const baseUnits = buildPathArcs().flatMap((arc) => arc.units);
@@ -72,6 +73,7 @@
           id: u.id,
           overrides: await loadUnitOverrides(u.grade, u.slug),
           meta: await loadChapterMeta(u.grade, u.slug).catch(() => null),
+          lessons: await loadChapterLessons(u.grade, u.slug),
         })),
       ),
     ])
@@ -80,12 +82,15 @@
         ncfManifest = loadedNcf;
         const ovMap: Record<string, UnitOverrides> = {};
         const advMap: Record<string, ContentAdvisory> = {};
+        const lesMap: Record<string, ChapterLessonsFile> = {};
         for (const item of unitExtras) {
           if (item.overrides) ovMap[item.id] = item.overrides;
           if (item.meta?.content_advisory) advMap[item.id] = item.meta.content_advisory;
+          if (item.lessons) lesMap[item.id] = item.lessons;
         }
         overridesByChapterId = ovMap;
         advisoriesByChapterId = advMap;
+        lessonsByChapterId = lesMap;
       })
       .catch(() => {
         // Fallback path units remain usable from canonical pathBuilder specs.
@@ -120,7 +125,7 @@
     };
   });
 
-  // Load profile node progress, chapter mastery, and XP stats
+  // Load profile lesson progress, chapter mastery, and XP stats
   $effect(() => {
     const profileId = settings.activeProfileId;
     let cancelled = false;
@@ -149,6 +154,7 @@
       syllabusChapters: ncfManifest?.chapters,
       overridesByChapterId,
       advisoriesByChapterId,
+      lessonsByChapterId,
     }),
   );
 
@@ -169,33 +175,12 @@
     return map;
   });
 
-  const continueTarget = $derived.by(() => {
-    for (const arc of arcs) {
-      for (const unit of arc.units) {
-        const unitNodes = nodesByChapterId[unit.id] ?? [];
-        const states = computeUnitNodeStates(unit, unitNodes, settings.lensMode);
-        const current = states.find((s) => s.status === 'current');
-        if (current) {
-          return {
-            unit,
-            nodeIndex: current.index,
-            nodeTitle: unit.nodes[current.index].title,
-          };
-        }
-      }
-    }
-    const fallbackUnit = arcs[0]?.units[0];
-    return fallbackUnit
-      ? {
-          unit: fallbackUnit,
-          nodeIndex: 0 as const,
-          nodeTitle: fallbackUnit.nodes[0].title,
-        }
-      : null;
-  });
+  const recommendedNext = $derived(getRecommendedNextLesson(arcs, nodeProgressRows));
 
-  const totalNodesDone = $derived(nodeProgressRows.filter((n) => n.completed).length);
-  const totalPathNodes = $derived(arcs.reduce((sum, a) => sum + a.units.length * 5, 0));
+  const totalLessonsDone = $derived(nodeProgressRows.filter((n) => n.completed).length);
+  const totalPathLessons = $derived(
+    arcs.reduce((sum, a) => sum + a.units.reduce((uSum, u) => uSum + u.nodes.length, 0), 0),
+  );
 
   const underRevisionChapters = $derived(
     (manifest?.chapters ?? ncfManifest?.chapters ?? []).filter(
@@ -228,104 +213,115 @@
     return progressByChapter[ch.id] ?? (ch.slug ? progressByChapter[ch.slug] : undefined);
   }
 
-  function buildCurvePath(nodeCount: number): string {
-    if (nodeCount < 2) return '';
-    const centerX = 160;
-    const stepY = 104;
-    const startY = 44;
-    const pts = Array.from({ length: nodeCount }, (_, idx) => ({
-      x: centerX + (NODE_STAGGER_X[idx] ?? 0),
-      y: startY + idx * stepY,
-    }));
-
-    let d = `M ${pts[0].x} ${pts[0].y}`;
-    for (let i = 0; i < pts.length - 1; i++) {
-      const p0 = pts[i];
-      const p1 = pts[i + 1];
-      const midY = (p0.y + p1.y) / 2;
-      d += ` C ${p0.x} ${midY}, ${p1.x} ${midY}, ${p1.x} ${p1.y}`;
-    }
-    return d;
-  }
-
   function scrollToUnit(chapterId: string) {
     const el = document.getElementById(`unit-${chapterId}`);
     if (el) {
       el.scrollIntoView({ behavior: settings.reducedMotion ? 'auto' : 'smooth', block: 'start' });
     }
   }
-
-  function openNode(unit: PathUnit, nodeIndex: number) {
-    playChime('tap');
-    navigate({ name: 'lesson', grade: unit.grade, slug: unit.slug, nodeIndex });
-  }
 </script>
 
-<div class="container-lab path-page">
-  <!-- Hero Header + Dual-Lens Toggle + Continue Chronicle CTA -->
-  <section class="hero-band folio-card" aria-labelledby="chronicle-hero-title">
+<div class="container-lab home-page">
+  <!-- Beginner-First Living Textbook Hero + Recommended Next Lesson -->
+  <section class="hero-band folio-card" aria-labelledby="textbook-hero-title">
     <div class="hero-top">
       <div class="hero-copy">
-        <span class="brass-badge">NCF-SE 2026–27 · 3 Chronological Arcs · 45 Interactive Nodes</span>
-        <h1 id="chronicle-hero-title" class="hero-title">
-          {t('path.title', undefined, $i18n.dict)}
+        <span class="brass-badge">
+          Living History Textbook · 3 Era Arcs · {totalPathLessons} Interactive Lessons
+        </span>
+        <h1 id="textbook-hero-title" class="hero-title">
+          {settings.language === 'en'
+            ? 'Read History as Human Stories, Lock It In for Exams'
+            : t('home.title', undefined, $i18n.dict)}
         </h1>
         <p class="hero-sub">
-          {t('path.subtitle', undefined, $i18n.dict)} — {totalNodesDone}/{totalPathNodes} nodes mastered
-          · {profileStats?.xp ?? 0} XP · {profileStats?.streakDays ?? 0}-day streak.
+          {totalLessonsDone}/{totalPathLessons} lessons completed · {profileStats?.xp ?? 0} XP ·
+          {profileStats?.streakDays ?? 0}-day streak ·
+          {settings.learningMode === 'exam'
+            ? 'Exam Ready mode active (NCERT dates, Board Map & CUET notes expanded)'
+            : 'Beginner mode active (story-first, plain-English explanations)'}
         </p>
       </div>
 
-      <div class="lens-switcher" role="group" aria-label="Learning Lens">
+      <div class="mode-pill-summary" role="group" aria-label="Reading Difficulty Mode">
         <button
           type="button"
-          class="lens-btn"
-          class:selected={settings.lensMode === 'explorer'}
-          aria-pressed={settings.lensMode === 'explorer'}
+          class="mode-card-btn"
+          class:selected={settings.learningMode === 'beginner'}
+          aria-pressed={settings.learningMode === 'beginner'}
           onclick={() => {
-            settings.setLensMode('explorer');
+            settings.setLearningMode('beginner');
             playChime('tap');
           }}
         >
-          <span>Explorer Lens</span>
-          <small>Story-first · Progressive</small>
+          <span>Beginner</span>
+          <small>Story-first · Plain language</small>
         </button>
         <button
           type="button"
-          class="lens-btn"
-          class:selected={settings.lensMode === 'exam'}
-          aria-pressed={settings.lensMode === 'exam'}
+          class="mode-card-btn"
+          class:selected={settings.learningMode === 'exam'}
+          aria-pressed={settings.learningMode === 'exam'}
           onclick={() => {
-            settings.setLensMode('exam');
+            settings.setLearningMode('exam');
             playChime('tap');
           }}
         >
           <span>Exam Ready</span>
-          <small>NCERT / CUET · All Unlocked</small>
+          <small>NCERT dates · Board Map · CUET</small>
         </button>
       </div>
     </div>
 
-    <div class="hero-cta-row">
-      {#if continueTarget}
+    {#if recommendedNext}
+      <div class="recommended-card">
+        <div class="recommended-copy">
+          <span class="brass-badge">
+            {recommendedNext.isReview ? 'Review Any Chapter' : 'Recommended Next Lesson'} ·
+            Class {recommendedNext.unit.grade} · {recommendedNext.unit.chapterNumber}
+          </span>
+          <h2>
+            {recommendedNext.unit.title}: {recommendedNext.lesson.title}
+          </h2>
+          <p>
+            {recommendedNext.lesson.subtitle} · ~{recommendedNext.lesson.durationMin} min
+            ({recommendedNext.lesson.lessonKind === 'synthesis'
+              ? 'Chapter Synthesis Lab'
+              : 'Concept Lesson'})
+          </p>
+        </div>
+
         <a
-          class="btn-primary continue-cta"
+          class="btn-primary recommended-cta"
           href={routeHref({
             name: 'lesson',
-            grade: continueTarget.unit.grade,
-            slug: continueTarget.unit.slug,
-            nodeIndex: continueTarget.nodeIndex,
+            grade: recommendedNext.unit.grade,
+            slug: recommendedNext.unit.slug,
+            lessonIndex: recommendedNext.lessonIndex,
           })}
         >
-          Continue Chronicle: {continueTarget.unit.title} ({continueTarget.nodeTitle}) →
+          {totalLessonsDone > 0 ? 'Continue Reading →' : 'Start Lesson →'}
         </a>
-      {/if}
+      </div>
+    {/if}
 
+    <div class="hero-quick-links">
+      <a
+        class="btn-secondary"
+        href={routeHref({
+          name: 'lesson',
+          grade: 6,
+          slug: 'beginnings-of-indian-civilisation',
+          lessonIndex: 0,
+        })}
+      >
+        Flagship: Harappa Lesson 1
+      </a>
       <a class="btn-secondary" href={routeHref({ name: 'board-map' })}>
-        8-Point CBSE Board Map
+        8-Point CBSE Board Map Trainer
       </a>
       <a class="btn-secondary" href={routeHref({ name: 'daily' })}>
-        Itihasa Daily Mystery
+        Daily Mystery
       </a>
     </div>
   </section>
@@ -348,96 +344,30 @@
     </aside>
   {/if}
 
-  <!-- 3 Chronological Era Arcs & Winding S-Curve Paths -->
+  <!-- 3 Chronological Era Arcs · 9 Units (Zero Hard Locks) -->
   {#each arcs as arc, arcIdx (arc.id)}
     <section class="arc-section" aria-labelledby={`arc-heading-${arc.id}`}>
-      <div class="arc-header">
+      <header class="arc-header">
         <div>
           <span class="brass-badge">{arc.eraSpan} · Era Arc {arcIdx + 1} of 3</span>
           <h2 id={`arc-heading-${arc.id}`}>{arc.title}</h2>
           <p class="arc-sub">{arc.subtitle}</p>
         </div>
-      </div>
+      </header>
 
       <div class="arc-units">
         {#each arc.units as unit (unit.id)}
           {@const unitNodes = nodesByChapterId[unit.id] ?? []}
-          {@const nodeStates = computeUnitNodeStates(unit, unitNodes, settings.lensMode)}
-          {@const completedCount = nodeStates.filter((n) => n.status === 'completed').length}
+          {@const nodeStates = computeUnitNodeStates(unit, unitNodes, settings.learningMode)}
           {@const chapProg = progressByChapter[unit.id] ?? progressByChapter[unit.slug]}
 
-          <div class="unit-block">
-            <UnitBanner
-              {unit}
-              competencies={competenciesByChapterId[unit.id] ?? []}
-              completedNodes={completedCount}
-              score={chapProg?.score ?? 0}
-              onJumpUnit={scrollToUnit}
-            />
-
-            <div class="winding-path" aria-label={`${unit.title} 5-node chronicle path`}>
-              <div class="s-curve-stage">
-                <svg
-                  class="s-curve-svg"
-                  viewBox="0 0 320 500"
-                  preserveAspectRatio="none"
-                  aria-hidden="true"
-                >
-                  <path
-                    d={buildCurvePath(unit.nodes.length)}
-                    fill="none"
-                    stroke="var(--border-manuscript)"
-                    stroke-width="6"
-                    stroke-linecap="round"
-                    stroke-dasharray="10 8"
-                  />
-                </svg>
-
-                <ol class="path-track">
-                  {#each unit.nodes as node, idx (node.index)}
-                    {@const state = nodeStates[idx]}
-                    {@const offsetX = NODE_STAGGER_X[idx] ?? 0}
-                    <li
-                      class="path-node-row"
-                      style:--node-offset={`${offsetX}px`}
-                    >
-                      <button
-                        type="button"
-                        class="path-node-ring"
-                        class:is-completed={state.status === 'completed'}
-                        class:is-current={state.status === 'current'}
-                        class:is-available={state.status === 'available'}
-                        class:is-locked={state.status === 'locked'}
-                        onclick={() => openNode(unit, node.index)}
-                        aria-label={`${unit.title}, ${node.title}, ${state.status === 'locked' ? 'Jump ahead available' : state.status}`}
-                        title={state.status === 'locked'
-                          ? `${node.title} (Jump ahead)`
-                          : `${node.title} — ${node.pedagogicalGoal}`}
-                      >
-                        <span class="node-icon" aria-hidden="true">
-                          {#if state.status === 'completed'}
-                            ✓
-                          {:else}
-                            {NODE_ICONS[idx]}
-                          {/if}
-                        </span>
-                        {#if state.status === 'completed' && state.bestAccuracy > 0}
-                          <span class="node-acc-pill">{state.bestAccuracy}%</span>
-                        {:else if state.status === 'current'}
-                          <span class="node-start-pill">PLAY</span>
-                        {/if}
-                      </button>
-
-                      <div class="node-caption">
-                        <strong>{node.title}</strong>
-                        <span>{node.subtitle} · ~{node.durationMin}m</span>
-                      </div>
-                    </li>
-                  {/each}
-                </ol>
-              </div>
-            </div>
-          </div>
+          <UnitCard
+            {unit}
+            {nodeStates}
+            competencies={competenciesByChapterId[unit.id] ?? []}
+            score={chapProg?.score ?? 0}
+            onJumpUnit={scrollToUnit}
+          />
         {/each}
       </div>
     </section>
@@ -558,7 +488,7 @@
 
             <label class="playable-toggle">
               <input type="checkbox" bind:checked={playableOnly} />
-              <span>Playable Labs Only</span>
+              <span>Interactive Chapters Only</span>
             </label>
           </div>
         </div>
@@ -588,7 +518,7 @@
                       {t('status.archived', undefined, $i18n.dict)}
                     </span>
                   {:else if chapter.playable}
-                    <span class="status-pill playable-pill">Interactive Lab</span>
+                    <span class="status-pill playable-pill">Interactive Chapter</span>
                   {/if}
                 </div>
 
@@ -620,10 +550,10 @@
                         name: 'lesson',
                         grade: chapter.grade,
                         slug: chapter.slug,
-                        nodeIndex: 0,
+                        lessonIndex: 0,
                       })}
                     >
-                      {progress ? 'Resume Path' : 'Start Node 1'}
+                      {progress ? 'Continue Chapter' : 'Open Lesson 1'}
                     </a>
                     <a
                       class="btn-secondary"
@@ -645,7 +575,7 @@
 </div>
 
 <style>
-  .path-page {
+  .home-page {
     display: flex;
     flex-direction: column;
     gap: 1.5rem;
@@ -682,13 +612,13 @@
     font-weight: 600;
   }
 
-  .lens-switcher {
+  .mode-pill-summary {
     display: inline-flex;
     flex-wrap: wrap;
     gap: 0.45rem;
   }
 
-  .lens-btn {
+  .mode-card-btn {
     min-height: var(--touch-target);
     padding: 0.45rem 0.9rem;
     border-radius: var(--radius-md);
@@ -702,35 +632,67 @@
     font-weight: 700;
   }
 
-  .lens-btn small {
+  .mode-card-btn small {
     font-size: 0.72rem;
     font-weight: 500;
     opacity: 0.85;
   }
 
-  .lens-btn.selected {
+  .mode-card-btn.selected {
     background-color: var(--brand-indigo);
     color: #ffffff;
     border-color: var(--brand-indigo-deep);
   }
 
-  :global([data-theme='high-contrast']) .lens-btn.selected {
+  :global([data-theme='high-contrast']) .mode-card-btn.selected {
     color: #0b0f14;
   }
 
-  .hero-cta-row {
+  .recommended-card {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.95rem 1.1rem;
+    border-radius: var(--radius-md);
+    background-color: var(--bg-elevated);
+    border: 2px solid var(--brand-indigo);
+    box-shadow: var(--shadow-folio);
+  }
+
+  .recommended-copy {
+    flex: 1 1 280px;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+
+  .recommended-copy h2 {
+    margin: 0.15rem 0 0;
+    font-size: 1.2rem;
+  }
+
+  .recommended-copy p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: var(--ink-secondary);
+  }
+
+  .recommended-cta {
+    text-decoration: none;
+    flex-shrink: 0;
+  }
+
+  .hero-quick-links {
     display: flex;
     flex-wrap: wrap;
     gap: 0.6rem;
     align-items: center;
   }
 
-  .hero-cta-row a {
+  .hero-quick-links a {
     text-decoration: none;
-  }
-
-  .continue-cta {
-    font-size: 1rem;
   }
 
   .recall-banner h2 {
@@ -770,97 +732,7 @@
   .arc-units {
     display: flex;
     flex-direction: column;
-    gap: 1.5rem;
-  }
-
-  .unit-block {
-    display: flex;
-    flex-direction: column;
-    gap: 0.75rem;
-  }
-
-  .s-curve-stage {
-    position: relative;
-    width: min(420px, 100%);
-    min-height: 500px;
-    display: flex;
-    justify-content: center;
-  }
-
-  .s-curve-svg {
-    position: absolute;
-    top: 0;
-    left: 50%;
-    transform: translateX(-50%);
-    width: 320px;
-    height: 500px;
-    pointer-events: none;
-  }
-
-  .path-track {
-    position: relative;
-    z-index: 1;
-    list-style: none;
-    margin: 0;
-    padding: 0.7rem 0 0;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 1.75rem;
-    width: 100%;
-  }
-
-  .path-node-row {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 0.3rem;
-    transform: translateX(var(--node-offset, 0px));
-  }
-
-  .node-icon {
-    font-size: 1.45rem;
-    line-height: 1;
-  }
-
-  .node-acc-pill,
-  .node-start-pill {
-    position: absolute;
-    bottom: -9px;
-    padding: 0.08rem 0.42rem;
-    border-radius: 999px;
-    font-size: 0.68rem;
-    font-weight: 800;
-    background-color: var(--bg-elevated);
-    color: var(--ink-primary);
-    border: 1px solid var(--border-brass);
-  }
-
-  .node-start-pill {
-    background-color: var(--accent-terracotta);
-    color: #ffffff;
-    border-color: var(--accent-terracotta-ink);
-  }
-
-  .node-caption {
-    text-align: center;
-    background-color: var(--bg-card);
-    border: 1px solid var(--border-manuscript);
-    border-radius: var(--radius-sm);
-    padding: 0.25rem 0.6rem;
-    max-width: 240px;
-  }
-
-  .node-caption strong {
-    display: block;
-    font-size: 0.84rem;
-    color: var(--ink-primary);
-  }
-
-  .node-caption span {
-    display: block;
-    font-size: 0.74rem;
-    color: var(--ink-muted);
+    gap: 1.35rem;
   }
 
   .syllabus-explorer {

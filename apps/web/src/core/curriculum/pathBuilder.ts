@@ -1,19 +1,22 @@
 /**
- * Builds the 3 Chronological/Thematic Arcs and 9 Winding Path Units for Open Itihasa 2.0.
+ * Builds the 3 Chronological Era Arcs and 9 Living Textbook Units for Open Itihasa 3.0.
+ * Each unit carries 4 lessons (3 Concept Lessons + 1 Chapter Synthesis Lab) with soft progression
+ * (zero hard locks) and explicit Cross-Chapter Mental Map links.
  */
 
 import type {
   ArcId,
+  ChapterLessonsFile,
   ContentAdvisory,
   CrossLink,
   GradeLevel,
-  LensMode,
+  LearningMode,
   NodeProgress,
   PathNode,
   PathUnit,
   SyllabusChapter,
   UnitOverrides,
-} from '../content/schemas';
+} from './schemas';
 
 export interface PathArc {
   id: ArcId;
@@ -34,6 +37,7 @@ interface CanonicalUnitSpec {
   arcTitle: string;
   plateIds: string[];
   sparkHook: string;
+  defaultLessonTitles: [string, string, string, string];
   defaultCrossLinks: CrossLink[];
 }
 
@@ -66,7 +70,13 @@ const CANONICAL_UNITS: readonly CanonicalUnitSpec[] = [
     arcId: 'ancient-roots',
     arcTitle: ARC_META['ancient-roots'].title,
     plateIds: ['harappan-unicorn-seal', 'lothal-dockyard-plan', 'dholavira-reservoirs'],
-    sparkHook: 'Monsoon streams swell around Dholavira. Will your reservoirs hold the dry summer?',
+    sparkHook: 'Monsoon streams swell around Dholavira. How did Bronze Age cities store every drop?',
+    defaultLessonTitles: [
+      'Cities Built Without Palaces',
+      'Water Works & Dry-Island Engineering',
+      'Seals, Weights & Sea Routes to Meluhha',
+      'Chapter Synthesis Lab: Harappan City Council',
+    ],
     defaultCrossLinks: [
       {
         chapterId: 'c11-t01-writing-city-life',
@@ -93,8 +103,14 @@ const CANONICAL_UNITS: readonly CanonicalUnitSpec[] = [
     era: 'c. 3500–1700 BCE',
     arcId: 'ancient-roots',
     arcTitle: ARC_META['ancient-roots'].title,
-    plateIds: ['cuneiform-tablet-uruk'],
+    plateIds: ['uruk-cuneiform-tablet'],
     sparkHook: 'Temple grain accounts exceed human memory. Impress the first wedge marks on wet clay.',
+    defaultLessonTitles: [
+      'Rivers, Canals & Southern Iraq Cities',
+      'From Grain Tallies to Cuneiform Writing',
+      'Cylinder Seals & Steppe-City Trade',
+      'Chapter Synthesis Lab: Uruk Archive & Meluhha Links',
+    ],
     defaultCrossLinks: [
       {
         chapterId: 'c6-ch06-beginnings-civilisation',
@@ -122,7 +138,13 @@ const CANONICAL_UNITS: readonly CanonicalUnitSpec[] = [
     arcId: 'ancient-roots',
     arcTitle: ARC_META['ancient-roots'].title,
     plateIds: ['harappan-unicorn-seal', 'lothal-dockyard-plan', 'dholavira-reservoirs'],
-    sparkHook: 'Identical 1:2:4 bricks span 1,000 km without a palace. How did guilds keep order?',
+    sparkHook: 'Identical 1:2:4 bricks span 1,000 km without a royal palace. How did archaeologists piece it together?',
+    defaultLessonTitles: [
+      'Stratigraphy & Reading Buried Soil Layers',
+      'Craft Workshops, Chert Weights & Seals',
+      'Why Mature Harappan Cities Transformed',
+      'Chapter Synthesis Lab: Stratigraphic Evidence Review',
+    ],
     defaultCrossLinks: [
       {
         chapterId: 'c6-ch06-beginnings-civilisation',
@@ -149,8 +171,14 @@ const CANONICAL_UNITS: readonly CanonicalUnitSpec[] = [
     era: 'c. 600–185 BCE',
     arcId: 'medieval-resilience',
     arcTitle: ARC_META['medieval-resilience'].title,
-    plateIds: ['ashoka-rock-edict'],
+    plateIds: ['ashoka-rock-edict', 'magadha-iron-ganga', 'sanchi-torana'],
     sparkHook: 'Iron ploughs and river highways unite Magadha. How do you govern a subcontinent?',
+    defaultLessonTitles: [
+      'Iron, River Confluences & Magadha’s Rise',
+      'Punch-Marked Karshapanas & Mauryan Highways',
+      'Kalinga & Ashoka’s Dhamma Edicts in Prakrit',
+      'Chapter Synthesis Lab: Governing Pataliputra',
+    ],
     defaultCrossLinks: [
       {
         chapterId: 'c8-p1-ch03-rise-of-marathas',
@@ -171,7 +199,13 @@ const CANONICAL_UNITS: readonly CanonicalUnitSpec[] = [
     arcId: 'medieval-resilience',
     arcTitle: ARC_META['medieval-resilience'].title,
     plateIds: ['maratha-raigad-bastion'],
-    sparkHook: 'Hill forts guard every Deccan pass. Can naval bastions and Ashtapradhan governance hold?',
+    sparkHook: 'Hill forts guard every Deccan pass. How did Swarajya combine sea power and cabinet rule?',
+    defaultLessonTitles: [
+      'Sahyadri Hill Forts & Swarajya Foundations',
+      'Ashta Pradhan Cabinet, Bargirs & Revenue',
+      'Konkan Sea Forts & Maratha Expansion',
+      'Chapter Synthesis Lab: Ajnapatra Statecraft',
+    ],
     defaultCrossLinks: [
       {
         chapterId: 'c9-p2-ch03-resistance-resilience',
@@ -191,8 +225,14 @@ const CANONICAL_UNITS: readonly CanonicalUnitSpec[] = [
     era: '1000–1700 CE',
     arcId: 'medieval-resilience',
     arcTitle: ARC_META['medieval-resilience'].title,
-    plateIds: ['vijayanagara-lotus-mahal'],
-    sparkHook: 'From Vijayanagara guilds to Lachit Borphukan’s river fleets, communities defended autonomy.',
+    plateIds: ['vijayanagara-lotus-mahal', 'chola-nataraja-bronze'],
+    sparkHook: 'From Vijayanagara canals to Ahom river fleets, local communities defended autonomy.',
+    defaultLessonTitles: [
+      'Chola Tank Committees & Village Self-Rule',
+      'Hampi’s Seven Fort Rings & Hydraulic Belts',
+      'Ahom Paiks, Buranjis & Khalsa Resilience',
+      'Chapter Synthesis Lab: Comparing Regional States',
+    ],
     defaultCrossLinks: [
       {
         chapterId: 'c8-p1-ch03-rise-of-marathas',
@@ -213,7 +253,13 @@ const CANONICAL_UNITS: readonly CanonicalUnitSpec[] = [
     arcId: 'modern-swaraj',
     arcTitle: ARC_META['modern-swaraj'].title,
     plateIds: ['print-vernacular-broadsheet'],
-    sparkHook: 'Cheap lithographs reach bazaar tea-stalls. When the Vernacular Press Act strikes, how does print survive?',
+    sparkHook: 'Cheap lithographs reach bazaar tea-stalls. How did printed broadsheets spark mass debate?',
+    defaultLessonTitles: [
+      'Woodblocks, Scrolls & Early East Asian Print',
+      'Movable Type, Chapbooks & Europe’s Print Boom',
+      'Lithography, Reform & the Vernacular Press Act',
+      'Chapter Synthesis Lab: Broadsheet Pressroom',
+    ],
     defaultCrossLinks: [
       {
         chapterId: 'c10-ch02-nationalism-india',
@@ -234,7 +280,13 @@ const CANONICAL_UNITS: readonly CanonicalUnitSpec[] = [
     arcId: 'modern-swaraj',
     arcTitle: ARC_META['modern-swaraj'].title,
     plateIds: ['dandi-salt-march-1930', 'print-vernacular-broadsheet'],
-    sparkHook: 'Seventy-eight volunteers march 240 miles to lift natural sea salt—challenging empire with a kitchen mineral.',
+    sparkHook: 'Seventy-eight volunteers walk 240 miles to lift sea salt—challenging empire with a kitchen mineral.',
+    defaultLessonTitles: [
+      'Satyagraha, Rowlatt Hartal & 1919 Depositions',
+      'Non-Cooperation, Khilafat & Divergent Hopes',
+      'Purna Swaraj, the Salt March & Poona Pact',
+      'Chapter Synthesis Lab: CBSE Board Map & Dispatches',
+    ],
     defaultCrossLinks: [
       {
         chapterId: 'c10-ch05-print-culture',
@@ -261,8 +313,14 @@ const CANONICAL_UNITS: readonly CanonicalUnitSpec[] = [
     era: '1915–1948 CE',
     arcId: 'modern-swaraj',
     arcTitle: ARC_META['modern-swaraj'].title,
-    plateIds: ['dandi-salt-march-1930', 'quit-india-1942-dispatch'],
+    plateIds: ['dandi-salt-march-1930', 'print-vernacular-broadsheet'],
     sparkHook: 'Compare police intelligence files against village petitions to trace how mass swaraj unfolded.',
+    defaultLessonTitles: [
+      'From Champaran & Kheda to Mass Politics',
+      'Reading Fortnightly Reports vs. Dandi Dispatches',
+      '1942 Quit India & Parallel Prati Sarkars',
+      'Chapter Synthesis Lab: Archival Source Corroboration',
+    ],
     defaultCrossLinks: [
       {
         chapterId: 'c10-ch02-nationalism-india',
@@ -275,60 +333,50 @@ const CANONICAL_UNITS: readonly CanonicalUnitSpec[] = [
   },
 ] as const;
 
-export function buildFiveNodes(): PathNode[] {
-  return [
-    {
-      index: 0,
-      kind: 'spark',
-      title: '1. The Spark',
-      subtitle: 'Step into the human dilemma',
-      durationMin: 3,
-      pedagogicalGoal: 'Historical Empathy & Hook',
-      challengeCount: 6,
-    },
-    {
-      index: 1,
-      kind: 'evidence',
-      title: '2. The Evidence',
-      subtitle: 'X-ray relics & decode bias',
-      durationMin: 4,
-      pedagogicalGoal: 'Primary Source Corroboration',
-      challengeCount: 7,
-    },
-    {
-      index: 2,
-      kind: 'space-time',
-      title: '3. Space & Time',
-      subtitle: 'Map corridors & dig strata',
-      durationMin: 4,
-      pedagogicalGoal: 'Spatial & Chronological Literacy',
-      challengeCount: 6,
-    },
-    {
-      index: 3,
-      kind: 'crucible',
-      title: '4. The Crucible',
-      subtitle: 'Mixed rapid retrieval sprint',
-      durationMin: 4,
-      pedagogicalGoal: 'Spaced Retrieval & Causation',
-      challengeCount: 8,
-    },
-    {
-      index: 4,
-      kind: 'boss',
-      title: '5. Boss Trial',
-      subtitle: 'Chronicle & Board Map capstone',
-      durationMin: 5,
-      pedagogicalGoal: 'Synthesis & Exam Readiness',
-      challengeCount: 7,
-    },
-  ];
+export function buildFourLessons(
+  spec: CanonicalUnitSpec,
+  lessonsFile?: ChapterLessonsFile | null,
+): PathNode[] {
+  if (lessonsFile && lessonsFile.lessons.length > 0) {
+    return lessonsFile.lessons.map((lesson, idx) => ({
+      index: lesson.lessonIndex ?? idx,
+      kind: lesson.kind,
+      lessonKind: lesson.kind,
+      title: lesson.title,
+      subtitle: lesson.subtitle,
+      durationMin: lesson.durationMin,
+      pedagogicalGoal:
+        lesson.kind === 'synthesis'
+          ? 'Chapter Synthesis & Board Readiness'
+          : 'Concept Reading & Guided Retrieval',
+      challengeCount: Math.max(1, lesson.retentionCards.length),
+    }));
+  }
+
+  return [0, 1, 2, 3].map((idx) => {
+    const isSynthesis = idx === 3;
+    return {
+      index: idx,
+      kind: isSynthesis ? 'synthesis' : 'concept',
+      lessonKind: isSynthesis ? 'synthesis' : 'concept',
+      title: spec.defaultLessonTitles[idx],
+      subtitle: isSynthesis
+        ? 'Primary chronicle dilemma, map synthesis & exam bridge'
+        : 'Plain-English story beats, interactive visual & quick retention',
+      durationMin: isSynthesis ? 6 : 5,
+      pedagogicalGoal: isSynthesis
+        ? 'Chapter Synthesis & Exam Precision'
+        : 'Concept Understanding & Retention',
+      challengeCount: isSynthesis ? 3 : 2,
+    };
+  });
 }
 
 export function buildPathUnits(options?: {
   syllabusChapters?: SyllabusChapter[];
   overridesByChapterId?: Record<string, UnitOverrides>;
   advisoriesByChapterId?: Record<string, ContentAdvisory>;
+  lessonsByChapterId?: Record<string, ChapterLessonsFile>;
 }): PathUnit[] {
   const syllabusMap = new Map<string, SyllabusChapter>();
   for (const ch of options?.syllabusChapters ?? []) {
@@ -338,6 +386,13 @@ export function buildPathUnits(options?: {
   return CANONICAL_UNITS.map((spec) => {
     const syl = syllabusMap.get(spec.id);
     const ov = options?.overridesByChapterId?.[spec.id];
+    const lf = options?.lessonsByChapterId?.[spec.id];
+    const crossLinks = lf?.crossChapterLinks?.length
+      ? lf.crossChapterLinks
+      : ov?.crossLinks?.length
+        ? ov.crossLinks
+        : [...spec.defaultCrossLinks];
+
     return {
       id: spec.id,
       grade: syl?.grade ?? spec.grade,
@@ -348,8 +403,8 @@ export function buildPathUnits(options?: {
       arcId: spec.arcId,
       arcTitle: spec.arcTitle,
       plateIds: [...spec.plateIds],
-      crossLinks: ov?.crossLinks?.length ? ov.crossLinks : [...spec.defaultCrossLinks],
-      nodes: buildFiveNodes(),
+      crossLinks,
+      nodes: buildFourLessons(spec, lf),
       sparkHook: ov?.sparkHook ?? spec.sparkHook,
       contentAdvisory: options?.advisoriesByChapterId?.[spec.id],
     };
@@ -360,6 +415,7 @@ export function buildPathArcs(options?: {
   syllabusChapters?: SyllabusChapter[];
   overridesByChapterId?: Record<string, UnitOverrides>;
   advisoriesByChapterId?: Record<string, ContentAdvisory>;
+  lessonsByChapterId?: Record<string, ChapterLessonsFile>;
 }): PathArc[] {
   const units = buildPathUnits(options);
   const arcOrder: ArcId[] = ['ancient-roots', 'medieval-resilience', 'modern-swaraj'];
@@ -374,16 +430,20 @@ export function buildPathArcs(options?: {
 }
 
 export interface NodeVisualState {
-  index: 0 | 1 | 2 | 3 | 4;
-  status: 'completed' | 'current' | 'available' | 'locked';
+  index: number;
+  status: 'completed' | 'current' | 'available';
   bestAccuracy: number;
   xpEarned: number;
 }
 
+/**
+ * Computes soft progression states for a unit's lessons.
+ * ZERO hard locks: every lesson is always accessible ('available' or 'current' or 'completed').
+ */
 export function computeUnitNodeStates(
   unit: PathUnit,
   chapterNodeProgress: NodeProgress[],
-  lens: LensMode,
+  _mode?: LearningMode,
 ): NodeVisualState[] {
   const byIndex = new Map<number, NodeProgress>();
   for (const np of chapterNodeProgress) {
@@ -394,18 +454,15 @@ export function computeUnitNodeStates(
   return unit.nodes.map((node) => {
     const rec = byIndex.get(node.index);
     const completed = Boolean(rec?.completed);
-    const prevCompleted = node.index === 0 || Boolean(byIndex.get(node.index - 1)?.completed);
 
     let status: NodeVisualState['status'];
     if (completed) {
       status = 'completed';
-    } else if (!firstIncompleteFound && (prevCompleted || lens === 'exam')) {
+    } else if (!firstIncompleteFound) {
       status = 'current';
       firstIncompleteFound = true;
-    } else if (lens === 'exam' || prevCompleted) {
-      status = 'available';
     } else {
-      status = 'locked';
+      status = 'available';
     }
 
     return {
@@ -415,4 +472,76 @@ export function computeUnitNodeStates(
       xpEarned: rec?.xpEarned ?? 0,
     };
   });
+}
+
+export type CompletedLessonMap =
+  | Map<string, boolean>
+  | Record<string, boolean>
+  | NodeProgress[];
+
+export interface RecommendedLesson {
+  arcId: ArcId;
+  arcTitle: string;
+  unit: PathUnit;
+  lesson: PathNode;
+  lessonIndex: number;
+  isReview: boolean;
+}
+
+function isLessonCompleted(
+  completedLessonMap: CompletedLessonMap,
+  chapterId: string,
+  lessonIndex: number,
+): boolean {
+  if (Array.isArray(completedLessonMap)) {
+    return completedLessonMap.some(
+      (np) => np.chapterId === chapterId && np.nodeIndex === lessonIndex && np.completed,
+    );
+  }
+  const keyDouble = `${chapterId}::${lessonIndex}`;
+  const keySingle = `${chapterId}:${lessonIndex}`;
+  if (completedLessonMap instanceof Map) {
+    return Boolean(completedLessonMap.get(keyDouble) || completedLessonMap.get(keySingle));
+  }
+  return Boolean(completedLessonMap[keyDouble] || completedLessonMap[keySingle]);
+}
+
+/**
+ * Finds the next recommended lesson across all 3 Arcs without enforcing hard locks.
+ * Falls back to the first lesson in review mode if every lesson is completed.
+ */
+export function getRecommendedNextLesson(
+  arcs: PathArc[],
+  completedLessonMap: CompletedLessonMap,
+): RecommendedLesson | null {
+  for (const arc of arcs) {
+    for (const unit of arc.units) {
+      for (const lesson of unit.nodes) {
+        if (!isLessonCompleted(completedLessonMap, unit.id, lesson.index)) {
+          return {
+            arcId: arc.id,
+            arcTitle: arc.title,
+            unit,
+            lesson,
+            lessonIndex: lesson.index,
+            isReview: false,
+          };
+        }
+      }
+    }
+  }
+
+  const firstArc = arcs[0];
+  const firstUnit = firstArc?.units[0];
+  const firstLesson = firstUnit?.nodes[0];
+  if (!firstArc || !firstUnit || !firstLesson) return null;
+
+  return {
+    arcId: firstArc.id,
+    arcTitle: firstArc.title,
+    unit: firstUnit,
+    lesson: firstLesson,
+    lessonIndex: firstLesson.index,
+    isReview: true,
+  };
 }

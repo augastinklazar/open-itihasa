@@ -8,7 +8,7 @@ import type {
   ProfileStats,
   SRSItem,
   SupportedLang,
-} from '../content/schemas';
+} from '../curriculum/schemas';
 import { isoDateFor, updateDailyStreak } from '../progression/mastery';
 
 function clonePlain<T>(value: T): T {

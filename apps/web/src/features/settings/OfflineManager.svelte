@@ -1,6 +1,6 @@
 <script lang="ts">
-  import { assetUrl, loadSyllabus } from '../../core/content/loader';
-  import type { GradeLevel, SyllabusManifest } from '../../core/content/schemas';
+  import { assetUrl, loadSyllabus } from '../../core/curriculum/loader';
+  import type { GradeLevel, SyllabusManifest } from '../../core/curriculum/schemas';
   import { i18n, t } from '../../core/media/i18n';
   import { requestPersistentStorage } from '../../core/storage/db';
 
@@ -44,6 +44,12 @@
       urls.add(assetUrl(`${base}/story.ink.json`));
       urls.add(assetUrl(`${base}/teacher_guide.md`));
       urls.add(assetUrl(`${base}/unit_overrides.json`));
+      if (
+        ch.slug === 'beginnings-of-indian-civilisation' ||
+        ch.slug === 'nationalism-in-india'
+      ) {
+        urls.add(assetUrl(`${base}/lessons.json`));
+      }
     }
 
     return [...urls];

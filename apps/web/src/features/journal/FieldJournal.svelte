@@ -5,7 +5,7 @@
     ChapterProgress,
     JournalEntry,
     NodeProgress,
-  } from '../../core/content/schemas';
+  } from '../../core/curriculum/schemas';
   import { playChime } from '../../core/media/audio';
   import { i18n, t } from '../../core/media/i18n';
   import { aggregateBigSixProfile, BIG_SIX_TAGS } from '../../core/progression/mastery';
@@ -227,7 +227,7 @@
             <tr>
               <th>Chapter</th>
               <th>Class</th>
-              <th>Nodes</th>
+              <th>Lessons</th>
               <th>Rank</th>
               <th>Score</th>
               <th class="no-print">Action</th>
@@ -239,7 +239,7 @@
               <tr>
                 <td>{row.slug}</td>
                 <td>Class {row.grade}</td>
-                <td>{doneNodes} / 5</td>
+                <td>{doneNodes} / 4</td>
                 <td><strong>{t(`ranks.${row.rank}`, undefined, $i18n.dict)}</strong></td>
                 <td>{row.score}%</td>
                 <td class="no-print">
@@ -248,7 +248,7 @@
                       name: 'lesson',
                       grade: row.grade,
                       slug: row.slug,
-                      nodeIndex: Math.min(4, doneNodes),
+                      lessonIndex: Math.min(3, doneNodes),
                     })}
                   >
                     Resume

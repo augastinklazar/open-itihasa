@@ -6,13 +6,13 @@
     loadDailyManifest,
     loadMediaManifest,
     plateImageUrl,
-  } from '../../core/content/loader';
+  } from '../../core/curriculum/loader';
   import type {
     DailyManifest,
     DailyPuzzle,
     MediaPlate,
     SRSItem,
-  } from '../../core/content/schemas';
+  } from '../../core/curriculum/schemas';
   import { playChime } from '../../core/media/audio';
   import { updateDailyStreak } from '../../core/progression/mastery';
   import {
@@ -237,7 +237,7 @@
       }
     }
 
-    sprintCards = buildRestorationSprint(dueItems, candidates, settings.lensMode);
+    sprintCards = buildRestorationSprint(dueItems, candidates, settings.learningMode);
     if (sprintCards.length > 0) {
       await loadSprintComponent(sprintCards[0]);
     } else {
@@ -493,7 +493,7 @@
             {#if ActiveSprintGame}
               <ActiveSprintGame
                 card={sprintCards[sprintIdx]}
-                lens={settings.lensMode}
+                lens={settings.learningMode}
                 onComplete={handleSprintOutcome}
               />
             {:else}
@@ -520,6 +520,7 @@
   .daily-shell {
     display: grid;
     gap: 1.15rem;
+    min-width: 0;
   }
 
   .daily-header {
@@ -528,6 +529,13 @@
     align-items: flex-end;
     flex-wrap: wrap;
     gap: 0.85rem;
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .daily-header > div {
+    min-width: 0;
+    max-width: 100%;
   }
 
   .subtitle {
@@ -537,19 +545,26 @@
 
   .puzzle-switcher {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     gap: 0.5rem;
     font-size: 0.88rem;
     font-weight: 700;
+    min-width: 0;
+    max-width: 100%;
   }
 
   .puzzle-switcher select {
     min-height: 40px;
+    min-width: 0;
+    max-width: 100%;
+    flex: 1 1 200px;
     padding: 0.35rem 0.65rem;
     border-radius: var(--radius-sm);
     border: 1px solid var(--border-brass);
     background: var(--bg-folio);
     color: var(--ink-primary);
+    text-overflow: ellipsis;
   }
 
   .mystery-grid {
@@ -557,6 +572,12 @@
     grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
     gap: 1rem;
     align-items: start;
+    min-width: 0;
+  }
+
+  .mystery-grid > * {
+    min-width: 0;
+    max-width: 100%;
   }
 
   @media (max-width: 900px) {
@@ -569,6 +590,7 @@
   .guess-column {
     display: grid;
     gap: 0.9rem;
+    min-width: 0;
   }
 
   .clue-bar {
@@ -595,6 +617,8 @@
   .clue-card {
     display: grid;
     gap: 0.6rem;
+    min-width: 0;
+    max-width: 100%;
   }
 
   .clue-title-row {
@@ -640,6 +664,8 @@
   .sprint-box {
     display: grid;
     gap: 0.85rem;
+    min-width: 0;
+    max-width: 100%;
   }
 
   .guess-fieldset {

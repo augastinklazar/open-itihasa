@@ -182,5 +182,38 @@
     "solve": "Identify Relic",
     "eraWindow": "Era Window",
     "geographicBand": "Geographic Band"
+  },
+  "mode": {
+    "beginner": "Beginner Mode",
+    "exam": "Exam Mode (CBSE / CUET)",
+    "toggleLabel": "Learning Mode"
+  },
+  "home": {
+    "title": "Living History Textbook",
+    "subtitle": "Start with plain human stories, inspect primary evidence, then lock it in.",
+    "startReading": "Open Chapter",
+    "continueReading": "Continue Lesson",
+    "flagshipBadge": "4-Lesson Interactive Textbook",
+    "syllabusFilter": "Syllabus Track"
+  },
+  "textbook": {
+    "anchor": "When & Where",
+    "listen": "Listen",
+    "whatTheyMeant": "What They Meant (Plain English)",
+    "glossaryTip": "Tap underlined words for plain-English meanings",
+    "layers": "Map Layers",
+    "checkIn": "Quick Check-In",
+    "takeaway": "3 Things to Remember",
+    "examPrecisionNote": "Exam Precision Note",
+    "nextLesson": "Next Lesson",
+    "finishChapter": "Finish Chapter",
+    "readingTime": "min read"
+  },
+  "retention": {
+    "title": "Retention Lab",
+    "subtitle": "Practice what you just read in quick interactive challenges",
+    "startPractice": "Start Quick Practice",
+    "completed": "Retention Check Complete",
+    "skipToTakeaway": "Skip to Key Takeaway"
   }
 }

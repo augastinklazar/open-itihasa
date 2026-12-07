@@ -1,6 +1,6 @@
 <script lang="ts">
-  import { loadTopoJson } from '../core/content/loader';
-  import type { MapPoint, MapPointCategory, TradeRoute } from '../core/content/schemas';
+  import { loadTopoJson } from '../core/curriculum/loader';
+  import type { MapPoint, MapPointCategory, TradeRoute } from '../core/curriculum/schemas';
   import { settings } from '../core/settings.svelte';
 
   interface HeatRingSpec {
@@ -23,6 +23,10 @@
     activeRouteIds?: string[];
     selectedPointId?: string | null;
     selectedRouteId?: string | null;
+    showRivers?: boolean;
+    showRelief?: boolean;
+    showRoutes?: boolean;
+    showPoints?: boolean;
     showSoiOverlay?: boolean;
     showLabels?: boolean;
     hidePointLabels?: boolean;
@@ -44,6 +48,10 @@
     activeRouteIds,
     selectedPointId = null,
     selectedRouteId = null,
+    showRivers = true,
+    showRelief = true,
+    showRoutes = true,
+    showPoints = true,
     showSoiOverlay = false,
     showLabels = true,
     hidePointLabels = false,
@@ -69,6 +77,7 @@
   let topoMod = $state<TopoClientMod | null>(null);
   let primaryTopo = $state<unknown>(null);
   let soiOverlayTopo = $state<unknown>(null);
+  let reliefOverlayTopo = $state<unknown>(null);
   let loading = $state(true);
   let loadError = $state<string | null>(null);
   let zoom = $state(1);
@@ -118,6 +127,11 @@
     loadTopoJson('india-soi-verified').then((raw) => { soiOverlayTopo = normalizeTopo(raw); }).catch(() => {});
   });
 
+  $effect(() => {
+    if ((!showRivers && !showRelief) || reliefOverlayTopo || basemap !== 'india-soi-verified') return;
+    loadTopoJson('india-physical-relief').then((raw) => { reliefOverlayTopo = normalizeTopo(raw); }).catch(() => {});
+  });
+
   const projection = $derived.by(() => {
     if (!d3GeoMod || !topoMod || !primaryTopo) return null;
     const topo = primaryTopo as Parameters<TopoClientMod['feature']>[0] & {
@@ -153,14 +167,19 @@
     extractFeatures(primaryTopo, basemap === 'india-soi-verified' ? 'india_boundary' : basemap === 'india-physical-relief' ? 'subcontinent' : 'land'),
   );
   const stateShapes = $derived(basemap === 'india-soi-verified' ? extractFeatures(primaryTopo, 'states') : []);
-  const reliefShapes = $derived(basemap === 'india-physical-relief' ? extractFeatures(primaryTopo, 'relief') : []);
-  const riverLines = $derived(basemap === 'india-physical-relief' ? extractFeatures(primaryTopo, 'rivers') : []);
-  const basemapRoutes = $derived(basemap === 'world-trade-routes' ? extractFeatures(primaryTopo, 'routes') : []);
+  const reliefSourceTopo = $derived(
+    basemap === 'india-physical-relief' ? primaryTopo : basemap === 'india-soi-verified' ? reliefOverlayTopo : null,
+  );
+  const reliefShapes = $derived(showRelief && reliefSourceTopo ? extractFeatures(reliefSourceTopo, 'relief') : []);
+  const riverLines = $derived(showRivers && reliefSourceTopo ? extractFeatures(reliefSourceTopo, 'rivers') : []);
+  const basemapRoutes = $derived(
+    showRoutes && basemap === 'world-trade-routes' ? extractFeatures(primaryTopo, 'routes') : [],
+  );
   const soiStates = $derived(showSoiOverlay ? extractFeatures(soiOverlayTopo, 'states') : []);
   const soiBoundary = $derived(showSoiOverlay ? extractFeatures(soiOverlayTopo, 'india_boundary') : []);
 
   const projectedPoints = $derived.by(() => {
-    if (!projection) return [];
+    if (!projection || !showPoints) return [];
     return points.flatMap((point) => {
       const xy = projection([point.lon, point.lat]);
       return xy && Number.isFinite(xy[0]) && Number.isFinite(xy[1]) ? [{ point, x: xy[0], y: xy[1] }] : [];
@@ -168,7 +187,7 @@
   });
 
   const projectedRoutes = $derived.by(() => {
-    if (!pathGen) return [];
+    if (!pathGen || !showRoutes) return [];
     const allowed = activeRouteIds ? new Set(activeRouteIds) : null;
     return routes
       .filter((r) => !allowed || allowed.has(r.id))

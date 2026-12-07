@@ -1,11 +1,12 @@
 import type {
   ChallengeMode,
   FontSizeMode,
+  LearningMode,
   LensMode,
   SettingsState,
   SupportedLang,
   ThemeMode,
-} from './content/schemas';
+} from './curriculum/schemas';
 import { setLanguage } from './media/i18n';
 import { DEFAULT_PROFILE_ID } from './storage/db';
 
@@ -16,12 +17,14 @@ function detectReducedMotion(): boolean {
   return window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 }
 
-function lensFromChallengeMode(mode: ChallengeMode): LensMode {
-  return mode === 'cuet_upsc' ? 'exam' : 'explorer';
+function normalizeLearningMode(raw: unknown, fallbackChallenge: ChallengeMode): LearningMode {
+  if (raw === 'exam') return 'exam';
+  if (raw === 'beginner' || raw === 'explorer') return 'beginner';
+  return fallbackChallenge === 'cuet_upsc' ? 'exam' : 'beginner';
 }
 
-function challengeModeFromLens(lens: LensMode): ChallengeMode {
-  return lens === 'exam' ? 'cuet_upsc' : 'standard';
+function challengeModeFromLearning(mode: LearningMode): ChallengeMode {
+  return mode === 'exam' ? 'cuet_upsc' : 'standard';
 }
 
 function loadInitialSettings(): SettingsState {
@@ -33,7 +36,8 @@ function loadInitialSettings(): SettingsState {
     ttsEnabled: false,
     sfxVolume: 0.5,
     challengeMode: 'standard',
-    lensMode: 'explorer',
+    learningMode: 'beginner',
+    lensMode: 'beginner',
     simulateDust: false,
     activeProfileId: DEFAULT_PROFILE_ID,
     language: 'en',
@@ -44,13 +48,13 @@ function loadInitialSettings(): SettingsState {
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
     if (!raw) return defaults;
-    const parsed = JSON.parse(raw) as Partial<SettingsState>;
+    const parsed = JSON.parse(raw) as Partial<SettingsState> & { lensMode?: string };
     const challengeMode: ChallengeMode =
       parsed.challengeMode === 'cuet_upsc' ? 'cuet_upsc' : 'standard';
-    const lensMode: LensMode =
-      parsed.lensMode === 'exam' || parsed.lensMode === 'explorer'
-        ? parsed.lensMode
-        : lensFromChallengeMode(challengeMode);
+    const learningMode = normalizeLearningMode(
+      parsed.learningMode ?? parsed.lensMode,
+      challengeMode,
+    );
 
     return {
       theme: parsed.theme === 'high-contrast' ? 'high-contrast' : 'archival',
@@ -64,8 +68,9 @@ function loadInitialSettings(): SettingsState {
         typeof parsed.sfxVolume === 'number' && parsed.sfxVolume >= 0 && parsed.sfxVolume <= 1
           ? parsed.sfxVolume
           : 0.5,
-      challengeMode: challengeModeFromLens(lensMode),
-      lensMode,
+      challengeMode: challengeModeFromLearning(learningMode),
+      learningMode,
+      lensMode: learningMode,
       simulateDust: Boolean(parsed.simulateDust),
       activeProfileId:
         typeof parsed.activeProfileId === 'string' && parsed.activeProfileId.length > 0
@@ -89,7 +94,8 @@ function applyDomAttributes(state: SettingsState): void {
   root.dataset.smartboard = state.smartboardMode ? 'true' : 'false';
   root.dataset.fontSize = state.fontSize;
   root.dataset.reducedMotion = state.reducedMotion ? 'true' : 'false';
-  root.dataset.lens = state.lensMode;
+  root.dataset.learningMode = state.learningMode;
+  root.dataset.lens = state.learningMode;
 }
 
 function persist(state: SettingsState): void {
@@ -110,7 +116,7 @@ class ReactiveSettings {
   ttsEnabled = $state<boolean>(false);
   sfxVolume = $state<number>(0.5);
   challengeMode = $state<ChallengeMode>('standard');
-  lensMode = $state<LensMode>('explorer');
+  learningMode = $state<LearningMode>('beginner');
   simulateDust = $state<boolean>(false);
   activeProfileId = $state<string>(DEFAULT_PROFILE_ID);
   language = $state<SupportedLang>('en');
@@ -124,11 +130,22 @@ class ReactiveSettings {
     this.ttsEnabled = initial.ttsEnabled;
     this.sfxVolume = initial.sfxVolume;
     this.challengeMode = initial.challengeMode;
-    this.lensMode = initial.lensMode;
+    this.learningMode = initial.learningMode;
     this.simulateDust = initial.simulateDust;
     this.activeProfileId = initial.activeProfileId;
     this.language = initial.language;
     applyDomAttributes(initial);
+  }
+
+  /**
+   * Compatibility alias for v2 consumers reading `settings.lensMode`.
+   */
+  get lensMode(): LensMode {
+    return this.learningMode;
+  }
+
+  set lensMode(mode: LensMode | 'explorer') {
+    this.setLearningMode(mode);
   }
 
   private snapshot(): SettingsState {
@@ -140,7 +157,8 @@ class ReactiveSettings {
       ttsEnabled: this.ttsEnabled,
       sfxVolume: this.sfxVolume,
       challengeMode: this.challengeMode,
-      lensMode: this.lensMode,
+      learningMode: this.learningMode,
+      lensMode: this.learningMode,
       simulateDust: this.simulateDust,
       activeProfileId: this.activeProfileId,
       language: this.language,
@@ -183,14 +201,18 @@ class ReactiveSettings {
 
   setChallengeMode(mode: ChallengeMode): void {
     this.challengeMode = mode;
-    this.lensMode = lensFromChallengeMode(mode);
+    this.learningMode = mode === 'cuet_upsc' ? 'exam' : 'beginner';
     persist(this.snapshot());
   }
 
-  setLensMode(lens: LensMode): void {
-    this.lensMode = lens;
-    this.challengeMode = challengeModeFromLens(lens);
+  setLearningMode(mode: LearningMode | 'explorer'): void {
+    this.learningMode = mode === 'exam' ? 'exam' : 'beginner';
+    this.challengeMode = challengeModeFromLearning(this.learningMode);
     persist(this.snapshot());
+  }
+
+  setLensMode(lens: LensMode | 'explorer'): void {
+    this.setLearningMode(lens);
   }
 
   setSimulateDust(enabled: boolean): void {

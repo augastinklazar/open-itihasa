@@ -367,6 +367,165 @@ a:hover {
 }
 
 /* ==========================================================================
+   Living History Textbook Prose, Glossary, Ribbon, Stepper & Mode Pill (v3)
+   ========================================================================== */
+
+.textbook-prose {
+  max-width: 72ch;
+  margin-inline: auto;
+  font-size: 1.05rem;
+  line-height: 1.72;
+  color: var(--ink-primary);
+}
+
+.textbook-prose > * + * {
+  margin-top: 1.35rem;
+}
+
+.story-beat-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-manuscript);
+  border-radius: var(--radius-md);
+  padding: 1.2rem 1.35rem;
+  box-shadow: var(--shadow-folio);
+}
+
+.story-beat-card h3 {
+  font-size: 1.15rem;
+  margin-bottom: 0.45rem;
+}
+
+.story-beat-card p {
+  margin-bottom: 0;
+}
+
+.when-where-ribbon {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  background-color: var(--bg-folio);
+  border: 1px solid var(--border-brass);
+  border-inline-start: 4px solid var(--brand-indigo);
+  border-radius: var(--radius-md);
+  padding: 0.95rem 1.15rem;
+}
+
+.when-where-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  align-items: center;
+}
+
+.when-where-hook {
+  font-family: var(--font-serif);
+  font-size: 1.06rem;
+  font-weight: 600;
+  color: var(--ink-primary);
+  margin: 0;
+}
+
+.lesson-stepper {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.lesson-step-pill {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.45rem 0.65rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-manuscript);
+  background: var(--bg-folio);
+  color: var(--ink-muted);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.lesson-step-pill.is-active {
+  border-color: var(--brand-indigo);
+  background: var(--bg-card);
+  color: var(--brand-indigo);
+  box-shadow: var(--shadow-folio);
+}
+
+.lesson-step-pill.is-done {
+  border-color: var(--accent-emerald);
+  color: var(--accent-emerald);
+}
+
+.inline-glossary-term {
+  appearance: none;
+  background: transparent;
+  border: 0;
+  padding: 0 0.1rem;
+  margin: 0;
+  font: inherit;
+  color: inherit;
+  font-weight: 600;
+  text-decoration: underline dotted var(--accent-brass) 2px;
+  text-underline-offset: 4px;
+  cursor: pointer;
+  border-radius: var(--radius-sm);
+  transition: background-color var(--transition-fast);
+}
+
+.inline-glossary-term:hover,
+.inline-glossary-term:focus-visible,
+.inline-glossary-term[aria-expanded="true"] {
+  background-color: rgba(158, 123, 47, 0.16);
+}
+
+.glossary-popover {
+  position: relative;
+  margin-top: 0.65rem;
+  padding: 0.85rem 1rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-brass);
+  border-inline-start: 4px solid var(--accent-brass);
+  background-color: var(--bg-elevated);
+  box-shadow: var(--shadow-card);
+  font-size: 0.94rem;
+  line-height: 1.5;
+}
+
+.mode-toggle-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.2rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-brass);
+  background-color: var(--bg-folio);
+  gap: 0.2rem;
+}
+
+.mode-toggle-option {
+  min-height: 36px;
+  padding: 0.3rem 0.85rem;
+  border-radius: 999px;
+  border: 0;
+  background: transparent;
+  color: var(--ink-secondary);
+  font-family: var(--font-sans);
+  font-size: 0.84rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+.mode-toggle-option.is-active {
+  background-color: var(--brand-indigo);
+  color: #FFFFFF;
+}
+
+[data-theme="high-contrast"] .mode-toggle-option.is-active {
+  color: #0B0F14;
+}
+
+/* ==========================================================================
    Relic Polish & Dust Filters (Sangrahalaya 2.0)
    ========================================================================== */
 

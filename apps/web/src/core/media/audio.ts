@@ -1,4 +1,4 @@
-import type { SupportedLang } from '../content/schemas';
+import type { SupportedLang } from '../curriculum/schemas';
 import { settings } from '../settings.svelte';
 
 export type ChimeKind =

@@ -4,8 +4,8 @@
  */
 
 import type { Component } from 'svelte';
-import type { BigSixTag } from '../core/content/schemas';
-import type { ChallengeType, GameComponentProps } from './types';
+import type { BigSixTag } from '../core/curriculum/schemas';
+import type { ChallengeType, GameProps } from './types';
 
 export interface GameRegistryEntry {
   type: ChallengeType;
@@ -15,7 +15,7 @@ export interface GameRegistryEntry {
   badge: string;
   icon: string;
   bigSixDefault: BigSixTag;
-  loader: () => Promise<{ default: Component<GameComponentProps<any>> }>;
+  loader: () => Promise<{ default: Component<GameProps<any>> }>;
 }
 
 export const GAME_REGISTRY: Record<ChallengeType, GameRegistryEntry> = {
@@ -27,7 +27,7 @@ export const GAME_REGISTRY: Record<ChallengeType, GameRegistryEntry> = {
     badge: 'Primary Source',
     icon: '🔍',
     bigSixDefault: 'evidence',
-    loader: () => import('./ArtifactXRay.svelte'),
+    loader: () => import('./mechanics/ArtifactXRay.svelte'),
   },
   'time-glitch': {
     type: 'time-glitch',
@@ -37,7 +37,7 @@ export const GAME_REGISTRY: Record<ChallengeType, GameRegistryEntry> = {
     badge: 'Anachronism',
     icon: '⏳',
     bigSixDefault: 'evidence',
-    loader: () => import('./TimeGlitch.svelte'),
+    loader: () => import('./mechanics/TimeGlitch.svelte'),
   },
   'stratigraphy-dig': {
     type: 'stratigraphy-dig',
@@ -47,7 +47,7 @@ export const GAME_REGISTRY: Record<ChallengeType, GameRegistryEntry> = {
     badge: 'Sequence',
     icon: '🪨',
     bigSixDefault: 'continuity_change',
-    loader: () => import('./StratigraphyDig.svelte'),
+    loader: () => import('./mechanics/StratigraphyDig.svelte'),
   },
   'domino-chain': {
     type: 'domino-chain',
@@ -57,7 +57,7 @@ export const GAME_REGISTRY: Record<ChallengeType, GameRegistryEntry> = {
     badge: 'Cause -> Effect',
     icon: '⛓',
     bigSixDefault: 'cause_consequence',
-    loader: () => import('./DominoChain.svelte'),
+    loader: () => import('./mechanics/DominoChain.svelte'),
   },
   'rulers-dilemma': {
     type: 'rulers-dilemma',
@@ -67,7 +67,7 @@ export const GAME_REGISTRY: Record<ChallengeType, GameRegistryEntry> = {
     badge: 'Chronicle',
     icon: '⚖',
     bigSixDefault: 'ethical_dimension',
-    loader: () => import('./RulersDilemma.svelte'),
+    loader: () => import('./mechanics/RulersDilemma.svelte'),
   },
   'bias-decoder': {
     type: 'bias-decoder',
@@ -77,7 +77,7 @@ export const GAME_REGISTRY: Record<ChallengeType, GameRegistryEntry> = {
     badge: 'Corroboration',
     icon: '📜',
     bigSixDefault: 'perspective',
-    loader: () => import('./BiasDecoder.svelte'),
+    loader: () => import('./mechanics/BiasDecoder.svelte'),
   },
   'route-weaver': {
     type: 'route-weaver',
@@ -87,7 +87,7 @@ export const GAME_REGISTRY: Record<ChallengeType, GameRegistryEntry> = {
     badge: 'Cartography',
     icon: '🧭',
     bigSixDefault: 'significance',
-    loader: () => import('./RouteWeaver.svelte'),
+    loader: () => import('./mechanics/RouteWeaver.svelte'),
   },
   'meanwhile-world': {
     type: 'meanwhile-world',
@@ -97,7 +97,7 @@ export const GAME_REGISTRY: Record<ChallengeType, GameRegistryEntry> = {
     badge: 'Parallel Era',
     icon: '🌐',
     bigSixDefault: 'continuity_change',
-    loader: () => import('./MeanwhileWorld.svelte'),
+    loader: () => import('./mechanics/MeanwhileWorld.svelte'),
   },
   'broadsheet-forge': {
     type: 'broadsheet-forge',
@@ -107,7 +107,7 @@ export const GAME_REGISTRY: Record<ChallengeType, GameRegistryEntry> = {
     badge: 'Press Edition',
     icon: '🗞',
     bigSixDefault: 'significance',
-    loader: () => import('./BroadsheetForge.svelte'),
+    loader: () => import('./mechanics/BroadsheetForge.svelte'),
   },
 };
 

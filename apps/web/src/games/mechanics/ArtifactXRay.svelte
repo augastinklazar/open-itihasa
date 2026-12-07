@@ -1,13 +1,13 @@
 <script lang="ts">
-  import { plateImageUrl } from '../core/content/loader';
-  import type { SourceHotspot } from '../core/content/schemas';
-  import { playChime } from '../core/media/audio';
-  import { settings } from '../core/settings.svelte';
-  import Button from '../ui/Button.svelte';
-  import Card from '../ui/Card.svelte';
-  import type { ArtifactXRayPayload, GameComponentProps } from './types';
+  import { plateImageUrl } from '../../core/curriculum/loader';
+  import type { SourceHotspot } from '../../core/curriculum/schemas';
+  import { playChime } from '../../core/media/audio';
+  import { settings } from '../../core/settings.svelte';
+  import Button from '../../ui/Button.svelte';
+  import Card from '../../ui/Card.svelte';
+  import type { ArtifactXRayPayload, GameProps } from '../types';
 
-  let { card, lens, onComplete }: GameComponentProps<ArtifactXRayPayload> = $props();
+  let { card, lens, onComplete }: GameProps<ArtifactXRayPayload> = $props();
 
   let discoveredIds = $state<Record<string, boolean>>({});
   let activeHotspotId = $state<string | null>(null);
@@ -21,8 +21,13 @@
   $effect(() => {
     if (card.id === lastCardId) return;
     lastCardId = card.id;
-    discoveredIds = {}; activeHotspotId = null; zoom = 1;
-    selectedOption = null; attempts = 0; feedbackHint = null; submitted = false;
+    discoveredIds = {};
+    activeHotspotId = null;
+    zoom = 1;
+    selectedOption = null;
+    attempts = 0;
+    feedbackHint = null;
+    submitted = false;
   });
 
   const payload = $derived(card.payload);
@@ -34,8 +39,7 @@
 
   function inspectHotspot(hs: SourceHotspot): void {
     activeHotspotId = hs.id;
-    const wasNew = !discoveredIds[hs.id];
-    if (wasNew) {
+    if (!discoveredIds[hs.id]) {
       discoveredIds = { ...discoveredIds, [hs.id]: true };
       playChime('discover', settings.sfxVolume);
     } else {
@@ -63,8 +67,7 @@
     if (submitted || !payload.inspectionQuestion) return;
     selectedOption = option;
     attempts += 1;
-    const isMatch = option === payload.inspectionQuestion.answer;
-    if (isMatch) {
+    if (option === payload.inspectionQuestion.answer) {
       playChime('corroborate', settings.sfxVolume);
       finishOutcome(true, option);
       return;
@@ -88,16 +91,12 @@
 <Card variant="folio" padding="md" class="xray-shell">
   <div class="xray-head">
     <div>
-      <span class="brass-badge">
-        {lens === 'exam' ? 'Primary Source · Exam' : 'Artifact X-Ray'}
-      </span>
+      <span class="brass-badge">{lens === 'exam' ? 'Primary Source · Exam' : 'Artifact X-Ray'}</span>
       <h3 class="font-serif xray-title">{payload.title}</h3>
       <p class="xray-meta">{payload.dateLabel} · {payload.origin}</p>
     </div>
     <div class="xray-controls">
-      <span class="xray-counter" aria-live="polite">
-        {discoveredCount}/{requiredCount} clues
-      </span>
+      <span class="xray-counter" aria-live="polite">{discoveredCount}/{requiredCount} clues</span>
       <Button
         variant="secondary"
         size="sm"
@@ -115,7 +114,7 @@
 
   <p class="xray-prompt">{card.prompt}</p>
 
-  <div class="xray-viewport" class:is-zoomed={zoom > 1}>
+  <div class="xray-viewport">
     <div class="xray-canvas" style="width: {zoom * 100}%;">
       {#if imageSrc}
         <img src={imageSrc} alt={payload.title} class="xray-img" draggable="false" />
@@ -214,11 +213,8 @@
   .xray-svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
   .xray-ring.is-pulse { animation: xrayPulse 2.2s ease-in-out infinite; transform-origin: center; }
   @keyframes xrayPulse { 0%, 100% { opacity: 0.75; } 50% { opacity: 1; } }
-  .xray-pin {
-    position: absolute; transform: translate(-50%, -50%); min-width: 36px; min-height: 36px;
-    border-radius: 999px; border: 2px solid var(--bg-elevated); background: var(--brand-indigo);
-    color: #ffffff; font-weight: 800; font-size: 0.85rem; cursor: pointer; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
-  }
+  .xray-pin { position: absolute; transform: translate(-50%, -50%); min-width: 36px; min-height: 36px; border-radius: 999px; border: 2px solid var(--bg-elevated); background: var(--brand-indigo); color: #ffffff; font-weight: 800; font-size: 0.85rem; cursor: pointer; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25); }
+  :global([data-theme='high-contrast']) .xray-pin { color: #0b0f14; }
   .xray-pin.is-seen { background: var(--accent-emerald); }
   .xray-pin.is-active { background: var(--accent-terracotta); transform: translate(-50%, -50%) scale(1.1); }
   .xray-callout { margin-top: 0.75rem; padding: 0.7rem 0.9rem; border-radius: var(--radius-sm); background: var(--bg-folio); border-inline-start: 4px solid var(--accent-terracotta); animation: chipIn var(--transition-fast); }

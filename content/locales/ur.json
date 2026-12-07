@@ -182,5 +182,38 @@
     "solve": "نادر شے پہچانیں",
     "eraWindow": "زمانی دائرہ",
     "geographicBand": "جغرافیائی پٹی"
+  },
+  "mode": {
+    "beginner": "آسان مطالعہ موڈ",
+    "exam": "امتحانی موڈ (CBSE / CUET)",
+    "toggleLabel": "طریقۂ تعلیم"
+  },
+  "home": {
+    "title": "زندہ تاریخ کی نصابی کتاب",
+    "subtitle": "سادہ انسانی کہانیوں سے آغاز کریں، بنیادی شواہد پرکھیں اور اہم نکات پختہ کریں۔",
+    "startReading": "باب کھولیں",
+    "continueReading": "سبق جاری رکھیں",
+    "flagshipBadge": "4 اسباق پر مشتمل انٹرایکٹو نصابی کتاب",
+    "syllabusFilter": "نصاب کا دائرہ"
+  },
+  "textbook": {
+    "anchor": "کب اور کہاں",
+    "listen": "سنیں",
+    "whatTheyMeant": "سادہ الفاظ میں مطلب",
+    "glossaryTip": "آسان معنی دیکھنے کے لیے خط کشیدہ الفاظ پر ٹیپ کریں",
+    "layers": "نقشے کی پرتیں",
+    "checkIn": "فوری جانچ",
+    "takeaway": "یاد رکھنے کی 3 اہم باتیں",
+    "examPrecisionNote": "امتحانی درستگی کا نوٹ",
+    "nextLesson": "اگلا سبق",
+    "finishChapter": "باب مکمل کریں",
+    "readingTime": "منٹ مطالعہ"
+  },
+  "retention": {
+    "title": "یادداشت لیب",
+    "subtitle": "ابھی پڑھے گئے نکات کی مختصر مشق کریں",
+    "startPractice": "فوری مشق شروع کریں",
+    "completed": "یادداشت کی مشق مکمل",
+    "skipToTakeaway": "خلاصے پر جائیں"
   }
 }

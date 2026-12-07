@@ -1,11 +1,12 @@
 <script lang="ts">
-  import { getBaseUrl } from '../../core/content/loader';
-  import type { Profile, ProfileStats } from '../../core/content/schemas';
+  import { getBaseUrl } from '../../core/curriculum/loader';
+  import type { Profile, ProfileStats } from '../../core/curriculum/schemas';
   import { playChime } from '../../core/media/audio';
   import { i18n, t } from '../../core/media/i18n';
   import { settings } from '../../core/settings.svelte';
   import { db, getProfileStats } from '../../core/storage/db';
   import { route, routeHref } from '../router';
+  import ModeToggle from './ModeToggle.svelte';
 
   interface Props {
     onOpenAccessibility: () => void;
@@ -51,41 +52,39 @@
 
   const adminHref = $derived(`${getBaseUrl()}admin/`);
 
-  const navItems = $derived([
-    {
-      id: 'home' as const,
-      href: routeHref({ name: 'home' }),
-      label: t('nav.home', undefined, $i18n.dict),
-    },
-    {
-      id: 'board-map' as const,
-      href: routeHref({ name: 'board-map' }),
-      label: t('nav.boardMap', undefined, $i18n.dict),
-    },
-    {
-      id: 'daily' as const,
-      href: routeHref({ name: 'daily' }),
-      label: t('nav.daily', undefined, $i18n.dict),
-    },
-    {
-      id: 'museum' as const,
-      href: routeHref({ name: 'museum' }),
-      label: t('nav.museum', undefined, $i18n.dict),
-    },
-    {
-      id: 'journal' as const,
-      href: routeHref({ name: 'journal' }),
-      label: t('nav.journal', undefined, $i18n.dict),
-    },
-  ]);
+  const navItems = $derived.by(() => {
+    const isEn = settings.language === 'en';
+    return [
+      {
+        id: 'home' as const,
+        href: routeHref({ name: 'home' }),
+        label: isEn ? 'Home / Textbook' : t('nav.home', undefined, $i18n.dict),
+      },
+      {
+        id: 'board-map' as const,
+        href: routeHref({ name: 'board-map' }),
+        label: isEn ? 'Board Map' : t('nav.boardMap', undefined, $i18n.dict),
+      },
+      {
+        id: 'daily' as const,
+        href: routeHref({ name: 'daily' }),
+        label: isEn ? 'Daily Mystery' : t('nav.daily', undefined, $i18n.dict),
+      },
+      {
+        id: 'museum' as const,
+        href: routeHref({ name: 'museum' }),
+        label: isEn ? 'Sangrahalaya' : t('nav.museum', undefined, $i18n.dict),
+      },
+      {
+        id: 'journal' as const,
+        href: routeHref({ name: 'journal' }),
+        label: isEn ? 'Field Journal' : t('nav.journal', undefined, $i18n.dict),
+      },
+    ];
+  });
 
   function toggleSmartboard() {
     settings.setSmartboardMode(!settings.smartboardMode);
-    playChime('tap');
-  }
-
-  function toggleLens() {
-    settings.setLensMode(settings.lensMode === 'explorer' ? 'exam' : 'explorer');
     playChime('tap');
   }
 </script>
@@ -111,16 +110,7 @@
           <span>{stats?.streakDays ?? 0}d</span>
         </span>
 
-        <button
-          type="button"
-          class="control-chip lens-pill"
-          class:exam-active={settings.lensMode === 'exam'}
-          aria-pressed={settings.lensMode === 'exam'}
-          onclick={toggleLens}
-          title="Switch between Explorer Lens and Exam Ready Lens"
-        >
-          {settings.lensMode === 'exam' ? 'Exam Ready' : 'Explorer'}
-        </button>
+        <ModeToggle />
 
         <button
           type="button"
@@ -285,7 +275,7 @@
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: 0.4rem;
+    gap: 0.45rem;
   }
 
   .stat-pill {
@@ -308,22 +298,6 @@
 
   .streak-pill {
     color: var(--accent-terracotta-ink);
-  }
-
-  .lens-pill {
-    border-radius: 999px;
-    min-height: 36px;
-    padding-inline: 0.75rem;
-  }
-
-  .lens-pill.exam-active {
-    background-color: var(--brand-indigo);
-    color: #ffffff;
-    border-color: var(--brand-indigo-deep);
-  }
-
-  :global([data-theme='high-contrast']) .lens-pill.exam-active {
-    color: #0b0f14;
   }
 
   .mobile-menu-btn {

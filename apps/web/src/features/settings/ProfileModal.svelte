@@ -1,5 +1,5 @@
 <script lang="ts">
-  import type { Profile } from '../../core/content/schemas';
+  import type { Profile } from '../../core/curriculum/schemas';
   import { i18n, t } from '../../core/media/i18n';
   import { settings } from '../../core/settings.svelte';
   import {

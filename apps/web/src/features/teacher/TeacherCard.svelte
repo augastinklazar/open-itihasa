@@ -4,8 +4,8 @@
     loadChapterMeta,
     loadChapterRetrievalCards,
     loadChapterTeacherGuide,
-  } from '../../core/content/loader';
-  import type { ChapterMeta, GradeLevel, RetrievalCard } from '../../core/content/schemas';
+  } from '../../core/curriculum/loader';
+  import type { ChapterMeta, GradeLevel, RetrievalCard } from '../../core/curriculum/schemas';
   import { i18n, t } from '../../core/media/i18n';
   import { settings } from '../../core/settings.svelte';
 
@@ -94,14 +94,14 @@
 
   function enterSmartboardAndLaunch() {
     settings.setSmartboardMode(true);
-    navigate({ name: 'lesson', grade, slug, nodeIndex: 0 });
+    navigate({ name: 'lesson', grade, slug, lessonIndex: 0 });
   }
 </script>
 
 <div class="container-lab teacher-layout">
   <div class="top-bar no-print">
-    <a class="btn-secondary" href={routeHref({ name: 'lesson', grade, slug, nodeIndex: 0 })}>
-      ← Launch Unit Node 1
+    <a class="btn-secondary" href={routeHref({ name: 'lesson', grade, slug, lessonIndex: 0 })}>
+      ← Launch Lesson 1
     </a>
     <div class="top-actions">
       <button type="button" class="btn-secondary" onclick={() => window.print()}>

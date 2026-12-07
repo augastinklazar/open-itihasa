@@ -1,0 +1,447 @@
+<script lang="ts">
+  import { navigate, routeHref } from '../../app/router';
+  import type { PathUnit } from '../../core/curriculum/schemas';
+  import type { NodeVisualState } from '../../core/curriculum/pathBuilder';
+  import { playChime } from '../../core/media/audio';
+  import ProgressRing from '../../ui/ProgressRing.svelte';
+
+  interface Props {
+    unit: PathUnit;
+    nodeStates: NodeVisualState[];
+    competencies?: string[];
+    score?: number;
+    onJumpUnit?: (chapterId: string) => void;
+  }
+
+  let {
+    unit,
+    nodeStates,
+    competencies = [],
+    score = 0,
+    onJumpUnit,
+  }: Props = $props();
+
+  const totalLessons = $derived(unit.nodes.length || 4);
+  const completedCount = $derived(nodeStates.filter((n) => n.status === 'completed').length);
+  const nextNode = $derived(
+    nodeStates.find((n) => n.status === 'current') ?? nodeStates[0] ?? { index: 0, status: 'available' },
+  );
+</script>
+
+<article class="unit-card folio-card" id={`unit-${unit.id}`} aria-labelledby={`unit-title-${unit.id}`}>
+  <header class="unit-header">
+    <div class="unit-info">
+      <div class="badge-row">
+        <span class="brass-badge">Class {unit.grade} · {unit.chapterNumber}</span>
+        <span class="era-chip">{unit.era}</span>
+        {#if unit.contentAdvisory?.required}
+          <span class="advisory-chip" title={unit.contentAdvisory.summary}>
+            Reflective Advisory
+          </span>
+        {/if}
+      </div>
+
+      <h3 id={`unit-title-${unit.id}`} class="unit-title">{unit.title}</h3>
+      <p class="spark-hook">{unit.sparkHook}</p>
+    </div>
+
+    <div class="unit-ring-col">
+      <ProgressRing
+        value={completedCount}
+        max={totalLessons}
+        size={64}
+        strokeWidth={6}
+        tone={completedCount >= totalLessons ? 'emerald' : 'brass'}
+        label={`${unit.title}: ${completedCount} of ${totalLessons} lessons completed`}
+      />
+      <span class="ring-caption">{completedCount}/{totalLessons} Lessons</span>
+      {#if score > 0}
+        <span class="score-caption">{score}% Mastery</span>
+      {/if}
+    </div>
+  </header>
+
+  <!-- 3 Concept Lessons + 1 Chapter Synthesis Lab (Zero Hard Locks) -->
+  <ol class="lessons-grid" aria-label={`${unit.title} 4-lesson chapter sequence`}>
+    {#each unit.nodes as lesson, idx (lesson.index)}
+      {@const state = nodeStates[idx] ?? { index: lesson.index, status: 'available', bestAccuracy: 0, xpEarned: 0 }}
+      {@const isSynthesis = lesson.lessonKind === 'synthesis' || lesson.kind === 'synthesis'}
+      <li class="lesson-cell">
+        <a
+          href={routeHref({
+            name: 'lesson',
+            grade: unit.grade,
+            slug: unit.slug,
+            lessonIndex: lesson.index,
+          })}
+          class="lesson-tile"
+          class:is-completed={state.status === 'completed'}
+          class:is-current={state.status === 'current'}
+          class:is-synthesis={isSynthesis}
+          onclick={(e) => {
+            e.preventDefault();
+            playChime('tap');
+            navigate({
+              name: 'lesson',
+              grade: unit.grade,
+              slug: unit.slug,
+              lessonIndex: lesson.index,
+            });
+          }}
+        >
+          <div class="lesson-top">
+            <span class="lesson-kind-tag" class:synthesis-tag={isSynthesis}>
+              {isSynthesis ? 'Synthesis Lab' : `Lesson ${idx + 1}`}
+            </span>
+
+            {#if state.status === 'completed'}
+              <span class="lesson-state-badge done">
+                ✓ {state.bestAccuracy > 0 ? `${state.bestAccuracy}%` : 'Done'}
+              </span>
+            {:else if state.status === 'current'}
+              <span class="lesson-state-badge current">Up Next</span>
+            {:else}
+              <span class="lesson-state-badge open">Open</span>
+            {/if}
+          </div>
+
+          <strong class="lesson-title">{lesson.title}</strong>
+          <p class="lesson-sub">{lesson.subtitle}</p>
+
+          <div class="lesson-meta">
+            <span>~{lesson.durationMin} min</span>
+            <span>·</span>
+            <span>{lesson.challengeCount} check{lesson.challengeCount === 1 ? '' : 's'}</span>
+          </div>
+        </a>
+      </li>
+    {/each}
+  </ol>
+
+  {#if competencies.length > 0}
+    <div class="comp-row" aria-label="NCF-SE Competencies">
+      <span class="row-label">NCF-SE:</span>
+      {#each competencies as comp (comp)}
+        <span class="code-chip">{comp}</span>
+      {/each}
+    </div>
+  {/if}
+
+  {#if unit.crossLinks.length > 0}
+    <div class="crosslinks-row" aria-label="Cross-Chapter Mental Map">
+      <span class="row-label">Mental Map:</span>
+      {#each unit.crossLinks as link (link.chapterId)}
+        <a
+          href={routeHref({ name: 'lesson', grade: link.grade, slug: link.slug, lessonIndex: 0 })}
+          class="cross-badge"
+          title={link.relation}
+          onclick={(e) => {
+            if (onJumpUnit) {
+              const targetEl = document.getElementById(`unit-${link.chapterId}`);
+              if (targetEl) {
+                e.preventDefault();
+                playChime('tap');
+                onJumpUnit(link.chapterId);
+              }
+            }
+          }}
+        >
+          <span>Class {link.grade}: {link.title}</span>
+          <small>↔ {link.relation}</small>
+        </a>
+      {/each}
+    </div>
+  {/if}
+
+  <footer class="unit-actions">
+    <a
+      class="btn-primary"
+      href={routeHref({
+        name: 'lesson',
+        grade: unit.grade,
+        slug: unit.slug,
+        lessonIndex: nextNode.index,
+      })}
+    >
+      {completedCount > 0 && completedCount < totalLessons
+        ? `Continue Lesson ${nextNode.index + 1}`
+        : completedCount >= totalLessons
+          ? 'Review Chapter'
+          : 'Start Lesson 1'}
+    </a>
+
+    <a
+      class="btn-secondary"
+      href={routeHref({ name: 'teacher', grade: unit.grade, slug: unit.slug })}
+    >
+      40-Min Teacher Kit
+    </a>
+  </footer>
+</article>
+
+<style>
+  .unit-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+    border-inline-start-width: 5px;
+    background: linear-gradient(155deg, var(--bg-card) 0%, var(--bg-folio) 100%);
+  }
+
+  .unit-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .unit-info {
+    flex: 1 1 260px;
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+  }
+
+  .badge-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.4rem;
+  }
+
+  .era-chip {
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--ink-secondary);
+    padding: 0.15rem 0.5rem;
+    border-radius: var(--radius-sm);
+    background-color: var(--bg-elevated);
+    border: 1px solid var(--border-manuscript);
+  }
+
+  .advisory-chip {
+    font-size: 0.76rem;
+    font-weight: 700;
+    color: var(--accent-terracotta-ink);
+    padding: 0.15rem 0.5rem;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--accent-terracotta);
+    background-color: var(--bg-elevated);
+  }
+
+  .unit-title {
+    margin: 0.15rem 0 0;
+    font-size: 1.3rem;
+  }
+
+  .spark-hook {
+    margin: 0;
+    color: var(--ink-secondary);
+    font-size: 0.94rem;
+  }
+
+  .unit-ring-col {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.2rem;
+    flex-shrink: 0;
+  }
+
+  .ring-caption {
+    font-size: 0.76rem;
+    font-weight: 700;
+    color: var(--ink-secondary);
+  }
+
+  .score-caption {
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: var(--accent-emerald);
+  }
+
+  .lessons-grid {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 0.65rem;
+  }
+
+  .lesson-cell {
+    display: flex;
+  }
+
+  .lesson-tile {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    padding: 0.75rem 0.85rem;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-manuscript);
+    background-color: var(--bg-elevated);
+    color: var(--ink-primary);
+    text-decoration: none;
+    transition: border-color var(--transition-fast), transform var(--transition-fast),
+      box-shadow var(--transition-fast);
+  }
+
+  .lesson-tile:hover {
+    border-color: var(--brand-indigo);
+    transform: translateY(-1px);
+    box-shadow: var(--shadow-folio);
+    color: var(--ink-primary);
+  }
+
+  .lesson-tile.is-current {
+    border: 2px solid var(--brand-indigo);
+    box-shadow: var(--shadow-folio);
+  }
+
+  .lesson-tile.is-completed {
+    border-color: var(--accent-emerald);
+  }
+
+  .lesson-tile.is-synthesis {
+    background-color: var(--bg-card);
+    border-style: solid;
+    border-inline-start: 4px solid var(--accent-brass);
+  }
+
+  .lesson-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.4rem;
+  }
+
+  .lesson-kind-tag {
+    font-size: 0.72rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--ink-muted);
+  }
+
+  .lesson-kind-tag.synthesis-tag {
+    color: var(--accent-brass-ink);
+  }
+
+  .lesson-state-badge {
+    font-size: 0.7rem;
+    font-weight: 800;
+    padding: 0.1rem 0.45rem;
+    border-radius: 999px;
+    border: 1px solid var(--border-manuscript);
+    background-color: var(--bg-folio);
+    color: var(--ink-secondary);
+  }
+
+  .lesson-state-badge.current {
+    background-color: var(--brand-indigo);
+    border-color: var(--brand-indigo-deep);
+    color: #ffffff;
+  }
+
+  :global([data-theme='high-contrast']) .lesson-state-badge.current {
+    color: #0b0f14;
+  }
+
+  .lesson-state-badge.done {
+    background-color: var(--accent-emerald);
+    border-color: var(--accent-emerald);
+    color: #ffffff;
+  }
+
+  :global([data-theme='high-contrast']) .lesson-state-badge.done {
+    color: #0b0f14;
+  }
+
+  .lesson-title {
+    font-size: 0.96rem;
+    line-height: 1.3;
+    color: var(--ink-primary);
+  }
+
+  .lesson-sub {
+    margin: 0;
+    font-size: 0.8rem;
+    line-height: 1.4;
+    color: var(--ink-secondary);
+  }
+
+  .lesson-meta {
+    margin-top: auto;
+    padding-top: 0.25rem;
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-size: 0.74rem;
+    font-weight: 700;
+    color: var(--ink-muted);
+  }
+
+  .comp-row,
+  .crosslinks-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.82rem;
+  }
+
+  .row-label {
+    font-weight: 700;
+    color: var(--ink-muted);
+  }
+
+  .code-chip {
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    padding: 0.12rem 0.4rem;
+    border-radius: var(--radius-sm);
+    background-color: var(--bg-elevated);
+    border: 1px solid var(--border-manuscript);
+    color: var(--brand-indigo);
+    font-weight: 600;
+  }
+
+  .cross-badge {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.25rem;
+    padding: 0.25rem 0.6rem;
+    border-radius: 999px;
+    border: 1px solid var(--border-brass);
+    background-color: var(--bg-card);
+    color: var(--brand-indigo);
+    text-decoration: none;
+    font-size: 0.78rem;
+    font-weight: 700;
+  }
+
+  .cross-badge:hover {
+    border-color: var(--accent-terracotta);
+    color: var(--accent-terracotta-ink);
+  }
+
+  .cross-badge small {
+    font-weight: 500;
+    color: var(--ink-muted);
+  }
+
+  .unit-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+    padding-top: 0.2rem;
+  }
+
+  .unit-actions a {
+    text-decoration: none;
+  }
+</style>

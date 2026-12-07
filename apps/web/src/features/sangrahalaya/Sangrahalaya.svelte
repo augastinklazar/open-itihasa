@@ -1,6 +1,6 @@
 <script lang="ts">
-  import { loadMediaManifest, plateImageUrl } from '../../core/content/loader';
-  import type { MediaPlate, MuseumUnlock } from '../../core/content/schemas';
+  import { loadMediaManifest, plateImageUrl } from '../../core/curriculum/loader';
+  import type { MediaPlate, MuseumUnlock } from '../../core/curriculum/schemas';
   import { playChime } from '../../core/media/audio';
   import { i18n, t } from '../../core/media/i18n';
   import { computeRelicPolish } from '../../core/progression/srs';

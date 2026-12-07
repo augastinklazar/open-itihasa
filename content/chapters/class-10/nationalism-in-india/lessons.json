@@ -1,0 +1,888 @@
+{
+  "chapterId": "c10-ch02-nationalism-india",
+  "version": "2026-27.3",
+  "crossChapterLinks": [
+    {
+      "chapterId": "c10-ch05-print-culture",
+      "grade": 10,
+      "slug": "print-culture-modern-world",
+      "title": "Print Culture and the Modern World",
+      "relation": "Shows how regional newspapers and cheap broadsides carried Satyagraha circulars past colonial censors."
+    },
+    {
+      "chapterId": "c12-t11-mahatma-gandhi",
+      "grade": 12,
+      "slug": "mahatma-gandhi-nationalist-movement",
+      "title": "Mahatma Gandhi and the Nationalist Movement",
+      "relation": "Deepens primary archive analysis of Dandi, Dharasana, and the 1942 Quit India uprising."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c10-lesson-0",
+      "chapterId": "c10-ch02-nationalism-india",
+      "grade": 10,
+      "slug": "nationalism-in-india",
+      "lessonIndex": 0,
+      "kind": "concept",
+      "title": "Satyagraha, Rowlatt Hartal & 1919 Depositions",
+      "subtitle": "How local farmer and worker struggles scaled into a nationwide protest",
+      "durationMin": 6,
+      "contentAdvisory": {
+        "required": true,
+        "summary": "Examines colonial emergency detention under the 1919 Rowlatt Act and the 13 April 1919 Jallianwala Bagh firing in Amritsar strictly through sworn witness depositions and documentary inquiry, never as scoreable gameplay.",
+        "reflectionPrompt": "Why did comparing official military reports against sworn civilian depositions become a turning point in India’s demand for accountable rule?"
+      },
+      "anchor": {
+        "eraLabel": "1917–1919 CE",
+        "region": "Bihar, Gujarat & Punjab",
+        "yearsAgoLabel": "About 105 years ago",
+        "hookQuestion": "How did three small local protests grow into a nationwide refusal of emergency detention laws?"
+      },
+      "blocks": [
+        {
+          "id": "c10-l0-b1",
+          "kind": "story-beat",
+          "heading": "Hardship After World War I",
+          "body": "Between 1914 and 1918, Britain’s war effort doubled food prices, raised taxes, and drafted Indian villagers into distant armies. When an influenza epidemic followed in 1918, ordinary families expected relief. Instead, rising anger met a quiet returnee from South Africa preaching peaceful resistance, called Satyagraha.",
+          "glossaryTerms": ["Satyagraha"],
+          "audioNarration": "Between 1914 and 1918, Britain’s war effort doubled food prices, raised taxes, and drafted Indian villagers into distant armies. When an influenza epidemic followed in 1918, ordinary families expected relief. Instead, rising anger met a quiet returnee from South Africa preaching peaceful resistance, called Satyagraha."
+        },
+        {
+          "id": "c10-l0-b2",
+          "kind": "story-beat",
+          "heading": "Three Local Laboratories (1917–1918)",
+          "body": "In 1917, Mahatma Gandhi backed Bihar farmers forced to plant indigo dye on three-twentieths of their land—the Tinkathia system. In 1918, he mediated tax relief for flood-hit Kheda peasants and fair wages for Ahmedabad mill workers. Peaceful Satyagraha worked in all three places.",
+          "glossaryTerms": ["Tinkathia", "Satyagraha"],
+          "audioNarration": "In 1917, Mahatma Gandhi backed Bihar farmers forced to plant indigo dye on three-twentieths of their land—the Tinkathia system. In 1918, he mediated tax relief for flood-hit Kheda peasants and fair wages for Ahmedabad mill workers. Peaceful Satyagraha worked in all three places."
+        },
+        {
+          "id": "c10-l0-map1",
+          "kind": "map-story",
+          "title": "From Regional Satyagrahas to 1919 Punjab",
+          "basemap": "india-soi-verified",
+          "intro": "Explore the first four CBSE Board Map sites that shifted Gandhian protest from district towns to all-India politics.",
+          "layers": [
+            {
+              "id": "early-satyagraha",
+              "label": "1917–1918 Sites",
+              "caption": "Champaran (indigo), Kheda (peasant revenue), and Ahmedabad (mill wages) proved non-violent arbitration.",
+              "showRivers": true,
+              "showPoints": true,
+              "showSoiOverlay": true
+            },
+            {
+              "id": "rowlatt-1919",
+              "label": "1919 Amritsar",
+              "caption": "April 1919 Rowlatt protests and censorship centered sharply in Punjab.",
+              "showRivers": true,
+              "showPoints": true,
+              "showSoiOverlay": true
+            }
+          ],
+          "points": [
+            {
+              "id": "mp-c10-champaran",
+              "name": "Champaran (Bihar)",
+              "lat": 26.647,
+              "lon": 84.9167,
+              "category": "satyagraha",
+              "era": "Early Satyagraha",
+              "year": 1917,
+              "description": "Indigo planters' struggle (1917) in northern Bihar against the oppressive tinkathia system forcing farmers to grow indigo on 3/20ths of their land.",
+              "isBoardMapPoint": true,
+              "boardPrompt": "Movement of Indigo Planters (1917)",
+              "significance": "CBSE Mandatory Board Map Point 4 of 8."
+            },
+            {
+              "id": "mp-c10-kheda",
+              "name": "Kheda (Gujarat)",
+              "lat": 22.7524,
+              "lon": 72.6853,
+              "category": "satyagraha",
+              "era": "Early Satyagraha",
+              "year": 1918,
+              "description": "Peasant Satyagraha (1918) in Kheda district demanding revenue remission after crop failure and plague epidemic.",
+              "isBoardMapPoint": true,
+              "boardPrompt": "Peasant Satyagraha (1918)",
+              "significance": "CBSE Mandatory Board Map Point 5 of 8."
+            },
+            {
+              "id": "mp-c10-ahmedabad",
+              "name": "Ahmedabad (Gujarat)",
+              "lat": 23.0225,
+              "lon": 72.5714,
+              "category": "satyagraha",
+              "era": "Early Satyagraha",
+              "year": 1918,
+              "description": "Cotton Mill Workers Satyagraha (1918) on the Sabarmati where arbitration secured a 35% wage hike after Gandhi's fast.",
+              "isBoardMapPoint": true,
+              "boardPrompt": "Cotton Mill Workers Satyagraha (1918)",
+              "significance": "CBSE Mandatory Board Map Point 6 of 8."
+            },
+            {
+              "id": "mp-c10-amritsar-jallianwala",
+              "name": "Amritsar — Jallianwala Bagh (Punjab)",
+              "lat": 31.62,
+              "lon": 74.8765,
+              "category": "monument",
+              "era": "Rowlatt Satyagraha & 1919",
+              "year": 1919,
+              "description": "Site of the 13 April 1919 Jallianwala Bagh tragedy during Baisakhi protests against the Rowlatt Act and arrests of Saifuddin Kitchlew and Satyapal.",
+              "isBoardMapPoint": true,
+              "boardPrompt": "Jallianwala Bagh Incident (1919)",
+              "significance": "CBSE Mandatory Board Map Point 7 of 8."
+            }
+          ]
+        },
+        {
+          "id": "c10-l0-b3",
+          "kind": "story-beat",
+          "heading": "Detention Without Trial and Amritsar",
+          "body": "In 1919, Britain passed a law letting police jail political suspects for two years without trial, known as the Rowlatt Act. Indians answered with a peaceful one-day shop closure, or Hartal. Days later, on 13 April 1919, troops fired without warning inside Amritsar’s walled Jallianwala Bagh.",
+          "glossaryTerms": ["Rowlatt Act", "Hartal"],
+          "audioNarration": "In 1919, Britain passed a law letting police jail political suspects for two years without trial, known as the Rowlatt Act. Indians answered with a peaceful one-day shop closure, or Hartal. Days later, on 13 April 1919, troops fired without warning inside Amritsar’s walled Jallianwala Bagh."
+        },
+        {
+          "id": "c10-l0-voice1",
+          "kind": "primary-voice",
+          "speaker": "1919–1920 Congress Punjab Inquiry Depositions",
+          "dateLabel": "April–November 1919",
+          "originalQuote": "Over 1,700 sworn witness statements recorded ordinary merchants, labourers, and Baisakhi pilgrims confronting narrow walled exits and unannounced martial-law bans.",
+          "plainEnglish": "Everyday survivors gave signed testimonies so official censorship could not erase what unarmed families experienced in Amritsar.",
+          "whyItMatters": "Comparing civilian depositions with the official Hunter Committee minutes shows historians how emergency powers and press blackouts shaped colonial narratives."
+        },
+        {
+          "id": "c10-l0-lens1",
+          "kind": "artifact-lens",
+          "title": "How Printed Broadsheets Challenged Press Blackouts",
+          "plateId": "print-vernacular-broadsheet",
+          "intro": "Inspect the hand-press and archival broadsheet columns to see how Indian editors navigated colonial censorship.",
+          "pins": [
+            {
+              "id": "pin-c10-press",
+              "x": 206,
+              "y": 268,
+              "label": "Iron Hand-Press",
+              "insight": "Compact platen presses enabled nationalist committees to print bilingual Hartal notices quickly before police raids.",
+              "examNote": "Print networks spread local news across linguistic regions rapidly."
+            },
+            {
+              "id": "pin-c10-vpact",
+              "x": 453,
+              "y": 274,
+              "label": "Press Control Tradition",
+              "insight": "From the 1878 Vernacular Press Act to 1919 Punjab martial law, colonial authorities restricted telegraphs and newspapers.",
+              "examNote": "April 1919 censorship delayed independent reporting of Jallianwala Bagh outside Punjab."
+            },
+            {
+              "id": "pin-c10-sedition",
+              "x": 683,
+              "y": 359,
+              "label": "Inquiry & Witness Publishing",
+              "insight": "Editors risked Section 124A penalties when printing sworn witness accounts alongside official bulletins.",
+              "examNote": "Cross-checking official files with civilian testimonies exposes archival bias."
+            }
+          ]
+        },
+        {
+          "id": "c10-l0-qc1",
+          "kind": "quick-check",
+          "question": "Which three local struggles between 1917 and 1918 tested Mahatma Gandhi’s method of Satyagraha in India?",
+          "options": [
+            "Champaran (Bihar), Kheda (Gujarat), and Ahmedabad (Gujarat)",
+            "Dandi (Gujarat), Madras (Tamil Nadu), and Calcutta (Bengal)",
+            "Lahore (Punjab), Surat (Gujarat), and Pune (Maharashtra)"
+          ],
+          "answer": "Champaran (Bihar), Kheda (Gujarat), and Ahmedabad (Gujarat)",
+          "encouragingFeedback": "Well done! Those three sites are tested directly on the CBSE Class 10 Board Map.",
+          "examPrecisionNote": "Champaran (1917, indigo tinkathia), Kheda (1918, crop-failure revenue remission), and Ahmedabad (1918, cotton mill workers’ 35% wage hike)."
+        },
+        {
+          "id": "c10-l0-qc2",
+          "kind": "quick-check",
+          "question": "Why do historians read the 1919 Congress Punjab Inquiry testimonies alongside the official Hunter Committee report?",
+          "options": [
+            "Comparing both reveals how martial-law censorship and official bias framed civilian assemblies",
+            "The Hunter Committee was written in ancient Prakrit",
+            "Only military officers were allowed to speak inside courts in Gujarat"
+          ],
+          "answer": "Comparing both reveals how martial-law censorship and official bias framed civilian assemblies",
+          "encouragingFeedback": "Thoughtful historical reading! Corroborating official reports with witness depositions tests reliability without relying on one voice.",
+          "examPrecisionNote": "After 13 April 1919, Rabindranath Tagore renounced his knighthood in protest against state violence and loss of moral legitimacy."
+        }
+      ],
+      "retentionPrompt": "Practise ethical archival verification and source corroboration from 1919.",
+      "retentionCards": [
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c10-nat-dil-01"
+        },
+        {
+          "type": "bias-decoder",
+          "customCard": {
+            "prompt": "Why does comparing official 1919 Punjab dispatches with civilian inquiry testimonies matter to historians?",
+            "sourceTitle": "1919 Punjab Inquiry & Hunter Committee Records",
+            "origin": "Amritsar, Punjab",
+            "dateLabel": "April–November 1919",
+            "excerpt": "Telegraph censorship delayed news outside Punjab while over 1,700 citizen depositions documented unannounced martial-law rules.",
+            "claim": "State emergency records framed crowds as rebellion while omitting civilian perspectives.",
+            "biasIndicators": [
+              "April 1919 press censorship blocked independent dispatches.",
+              "Official reports justified lethal force by invoking rebellion."
+            ],
+            "options": [
+              {
+                "id": "opt-a",
+                "text": "Cross-checking sworn civilian statements exposes official framing and restores ordinary voices.",
+                "isCorrect": true,
+                "feedback": "Exact! Historians weigh state archives against witness depositions to test bias.",
+                "bigSixTag": "evidence"
+              },
+              {
+                "id": "opt-b",
+                "text": "Official military telegraphs always contain complete casualty lists.",
+                "isCorrect": false,
+                "feedback": "Not quite—censorship and selective framing omitted civilian details.",
+                "bigSixTag": "perspective"
+              }
+            ],
+            "takeaway": "Corroborating official reports with civilian depositions uncovers archival bias.",
+            "examFact": "The Congress Punjab Inquiry gathered over 1,700 depositions in 1919–1920."
+          }
+        }
+      ],
+      "takeaway": {
+        "id": "c10-l0-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Satyagraha proved effective locally at Champaran (1917), Kheda (1918), and Ahmedabad (1918).",
+          "The 1919 Rowlatt Act allowed detention without trial, triggering peaceful nationwide Hartals on 6 April 1919.",
+          "Sworn civilian testimonies from Amritsar (13 April 1919) exposed martial-law censorship and eroded colonial moral legitimacy."
+        ],
+        "examPrecisionNote": "Board Map Focus: Champaran (Bihar, 1917), Kheda (Gujarat, 1918), Ahmedabad (Gujarat, 1918), and Amritsar (Punjab, 1919)."
+      }
+    },
+    {
+      "id": "c10-lesson-1",
+      "chapterId": "c10-ch02-nationalism-india",
+      "grade": 10,
+      "slug": "nationalism-in-india",
+      "lessonIndex": 1,
+      "kind": "concept",
+      "title": "Non-Cooperation, Khilafat & Divergent Hopes",
+      "subtitle": "How towns, Awadh peasants, and plantation workers read Swaraj differently",
+      "durationMin": 5,
+      "anchor": {
+        "eraLabel": "1920–1922 CE",
+        "region": "Calcutta, Nagpur, Awadh & Assam",
+        "yearsAgoLabel": "About 104 years ago",
+        "hookQuestion": "If British rule depended on Indian clerks, lawyers, and cloth buyers, what happened when millions walked out?"
+      },
+      "blocks": [
+        {
+          "id": "c10-l1-b1",
+          "kind": "story-beat",
+          "heading": "Uniting Two Protest Currents",
+          "body": "In 1919, young Muslim leaders launched the Khilafat movement to protect the Ottoman Caliph’s spiritual authority after World War I. Mahatma Gandhi saw a vital bridge for Hindu-Muslim unity. Together they planned Non-Cooperation: refusing colonial schools, law courts, titles, and imported British cloth.",
+          "glossaryTerms": ["Khilafat", "Non-Cooperation"],
+          "audioNarration": "In 1919, young Muslim leaders launched the Khilafat movement to protect the Ottoman Caliph’s spiritual authority after World War I. Mahatma Gandhi saw a vital bridge for Hindu-Muslim unity. Together they planned Non-Cooperation: refusing colonial schools, law courts, titles, and imported British cloth."
+        },
+        {
+          "id": "c10-l1-b2",
+          "kind": "story-beat",
+          "heading": "Calcutta to Nagpur: Reaching Every Language",
+          "body": "At Calcutta in September 1920, Congress debated Gandhi’s plan cautiously. Three months later at Nagpur in December 1920, delegates adopted Non-Cooperation fully and reorganised local committees by spoken regional languages. Low four-anna dues opened party doors to farmers, artisans, and shopkeepers.",
+          "glossaryTerms": ["Non-Cooperation"],
+          "audioNarration": "At Calcutta in September 1920, Congress debated Gandhi’s plan cautiously. Three months later at Nagpur in December 1920, delegates adopted Non-Cooperation fully and reorganised local committees by spoken regional languages. Low four-anna dues opened party doors to farmers, artisans, and shopkeepers."
+        },
+        {
+          "id": "c10-l1-map1",
+          "kind": "map-story",
+          "title": "The Two Congress Sessions of 1920",
+          "basemap": "india-soi-verified",
+          "intro": "Locate Calcutta (September 1920) and Nagpur (December 1920)—two mandatory CBSE Board Map cities with distinct roles.",
+          "layers": [
+            {
+              "id": "congress-1920",
+              "label": "1920 Sessions",
+              "caption": "Calcutta (Sep 1920) approved the proposal conditionally; Nagpur (Dec 1920) ratified it and reshaped Congress.",
+              "showRivers": true,
+              "showPoints": true,
+              "showSoiOverlay": true
+            }
+          ],
+          "points": [
+            {
+              "id": "mp-c10-calcutta-1920",
+              "name": "Calcutta (September 1920)",
+              "lat": 22.5726,
+              "lon": 88.3639,
+              "category": "congress_session",
+              "era": "Non-Cooperation Debate",
+              "year": 1920,
+              "description": "Special Indian National Congress session (September 1920) where Gandhi persuaded leaders to launch Non-Cooperation in support of Khilafat and Swaraj.",
+              "isBoardMapPoint": true,
+              "boardPrompt": "Indian National Congress Session — September 1920",
+              "plateId": "print-vernacular-broadsheet",
+              "significance": "CBSE Mandatory Board Map Point 1 of 8."
+            },
+            {
+              "id": "mp-c10-nagpur-1920",
+              "name": "Nagpur (December 1920)",
+              "lat": 21.1458,
+              "lon": 79.0882,
+              "category": "congress_session",
+              "era": "Non-Cooperation Ratification",
+              "year": 1920,
+              "description": "Annual Indian National Congress session (December 1920) that formally ratified Non-Cooperation and reorganised provincial committees on linguistic lines.",
+              "isBoardMapPoint": true,
+              "boardPrompt": "Indian National Congress Session — December 1920",
+              "significance": "CBSE Mandatory Board Map Point 2 of 8."
+            }
+          ]
+        },
+        {
+          "id": "c10-l1-b3",
+          "kind": "story-beat",
+          "heading": "One Banner, Many Dreams",
+          "body": "Each group imagined Swaraj differently. Town students boycotted colonial colleges; Awadh tenants under Baba Ramchandra demanded lower landlord rents; Assam tea workers left fenced plantations to go home. In February 1922, after police-station arson at Chauri Chaura, Gandhi suspended the movement.",
+          "glossaryTerms": ["Chauri Chaura", "Non-Cooperation"],
+          "audioNarration": "Each group imagined Swaraj differently. Town students left colonial colleges; Awadh tenants under Baba Ramchandra demanded lower landlord rents; Assam tea workers left fenced plantations to go home. In February 1922, after police-station arson at Chauri Chaura, Gandhi suspended the movement."
+        },
+        {
+          "id": "c10-l1-flow1",
+          "kind": "cause-flow",
+          "title": "Why Non-Cooperation Halted in February 1922",
+          "steps": [
+            {
+              "stage": "Cause",
+              "label": "Mass boycott spreads across India",
+              "detail": "Towns, peasant sabhas, and plantation workers joined Non-Cooperation with diverse local grievances."
+            },
+            {
+              "stage": "Turning Point",
+              "label": "Chauri Chaura (Feb 1922)",
+              "detail": "In Gorakhpur district, a peaceful protest clashed with police and ended in police-station arson."
+            },
+            {
+              "stage": "Outcome",
+              "label": "Suspension for discipline",
+              "detail": "Gandhi halted the agitation to protect unarmed citizens and focus on khadi and constructive training."
+            }
+          ]
+        },
+        {
+          "id": "c10-l1-qc1",
+          "kind": "quick-check",
+          "question": "What crucial organisational change took place at the December 1920 Nagpur Congress Session?",
+          "options": [
+            "Congress ratified Non-Cooperation and rebuilt Provincial Committees along regional linguistic lines",
+            "Congress banned regional languages from local meetings",
+            "Congress ordered all factories to close permanently"
+          ],
+          "answer": "Congress ratified Non-Cooperation and rebuilt Provincial Committees along regional linguistic lines",
+          "encouragingFeedback": "Spot on! Linguistic committees and four-anna membership turned Congress into a true mass organisation.",
+          "examPrecisionNote": "Board Map Distinction: Calcutta = September 1920 (special session); Nagpur = December 1920 (ratification & linguistic overhaul)."
+        },
+        {
+          "id": "c10-l1-qc2",
+          "kind": "quick-check",
+          "question": "What did Swaraj mean to Assam plantation workers under the Inland Emigration Act of 1859?",
+          "options": [
+            "The freedom to move freely out of closed tea gardens and return to their home villages",
+            "Higher import tariffs on European motorcars",
+            "A seat in the British Parliament in London"
+          ],
+          "answer": "The freedom to move freely out of closed tea gardens and return to their home villages",
+          "encouragingFeedback": "Exactly! Different social groups projected their own urgent everyday needs onto the word Swaraj.",
+          "examPrecisionNote": "Under the Inland Emigration Act (1859), plantation workers could not leave tea gardens without rare official permission."
+        }
+      ],
+      "retentionPrompt": "Test your 1920 chronology, assemble a Nagpur resolution, and weigh Gandhi’s 1922 dilemma.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c10-nat-tg-02"
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c10-nat-bf-02"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c10-nat-dil-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c10-l1-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "The Khilafat–Non-Cooperation alliance (1920) united boycott of foreign cloth, courts, and councils.",
+          "Calcutta (Sep 1920) debated the plan, while Nagpur (Dec 1920) ratified it with linguistic provincial committees.",
+          "Towns, Awadh peasants, and Assam tea workers interpreted Swaraj differently; Gandhi suspended the campaign after Chauri Chaura (Feb 1922)."
+        ],
+        "examPrecisionNote": "CUET / Board Key: Know exact months—Calcutta (Sep 1920) vs Nagpur (Dec 1920)—and why khadi cloth cost more than mill cloth in cities."
+      }
+    },
+    {
+      "id": "c10-lesson-2",
+      "chapterId": "c10-ch02-nationalism-india",
+      "grade": 10,
+      "slug": "nationalism-in-india",
+      "lessonIndex": 2,
+      "kind": "concept",
+      "title": "Purna Swaraj, the Salt March & Poona Pact",
+      "subtitle": "How breaking a kitchen-salt tax launched nationwide Civil Disobedience",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1927–1932 CE",
+        "region": "Madras, Lahore, Sabarmati & Dandi",
+        "yearsAgoLabel": "About 95 years ago",
+        "hookQuestion": "Why did a handful of ordinary sea salt shake an empire more than any courtroom speech?"
+      },
+      "blocks": [
+        {
+          "id": "c10-l2-b1",
+          "kind": "story-beat",
+          "heading": "From Simon Boycott to Complete Independence",
+          "body": "In 1927, Britain sent the Simon Commission to reshape India’s constitution without one Indian member. At Madras in December 1927, Congress voted to boycott it everywhere. Two years later at Lahore in December 1929, Jawaharlal Nehru’s session demanded complete independence: Purna Swaraj.",
+          "glossaryTerms": ["Purna Swaraj"],
+          "audioNarration": "In 1927, Britain sent the Simon Commission to reshape India’s constitution without one Indian member. At Madras in December 1927, Congress voted to boycott it everywhere. Two years later at Lahore in December 1929, Jawaharlal Nehru’s session demanded complete independence: Purna Swaraj."
+        },
+        {
+          "id": "c10-l2-b2",
+          "kind": "story-beat",
+          "heading": "Why Kitchen Salt United Everyone",
+          "body": "Under the 1882 Salt Act, only the British government could legally make or tax salt—a basic food mineral every poor and rich kitchen needed daily. On 12 March 1930, Gandhi walked 240 miles from Sabarmati to Dandi, launching Civil Disobedience by making sea salt.",
+          "glossaryTerms": ["Salt Act", "Civil Disobedience"],
+          "audioNarration": "Under the 1882 Salt Act, only the British government could legally make or tax salt—a basic food mineral every poor and rich kitchen needed daily. On 12 March 1930, Gandhi walked 240 miles from Sabarmati to Dandi, launching Civil Disobedience by making sea salt."
+        },
+        {
+          "id": "c10-l2-lens1",
+          "kind": "artifact-lens",
+          "title": "Inspect the 1930 Dandi Salt-Pan Broadside",
+          "plateId": "dandi-salt-march-1930",
+          "intro": "Tap the march route, coastal salt pans, and 6 April dispatch to see why 24 days of walking rallied the country.",
+          "pins": [
+            {
+              "id": "pin-dandi-sabarmati",
+              "x": 210,
+              "y": 156,
+              "label": "Sabarmati Start (12 March)",
+              "insight": "Seventy-eight volunteers began the 240-mile walk, turning every evening village stop into an open civic meeting.",
+              "examNote": "Preceded by Gandhi’s 31 January 1930 Eleven-Point letter to Viceroy Irwin."
+            },
+            {
+              "id": "pin-dandi-endpoint",
+              "x": 248,
+              "y": 412,
+              "label": "Dandi Coast (6 April)",
+              "insight": "Collecting natural sea salt peacefully broke the colonial law in full view of reporters and villagers.",
+              "examNote": "Dandi (Navsari district, Gujarat) marks the launch of Civil Disobedience."
+            },
+            {
+              "id": "pin-dandi-pans",
+              "x": 574,
+              "y": 225,
+              "label": "Coastal Salt Pans",
+              "insight": "Because every household used salt, women, rural smallholders, and coastal villagers joined salt-making and picketing immediately.",
+              "examNote": "Civil Disobedience asked citizens to break colonial laws peacefully, not only boycott."
+            }
+          ]
+        },
+        {
+          "id": "c10-l2-map1",
+          "kind": "map-story",
+          "title": "From Madras (1927) to the Dandi Coast (1930)",
+          "basemap": "india-soi-verified",
+          "intro": "Toggle layers to see the Madras boycott resolution alongside the 240-mile Sabarmati-to-Dandi march corridor.",
+          "layers": [
+            {
+              "id": "madras-dandi-pts",
+              "label": "Board Map Sites",
+              "caption": "Madras (1927) set the boycott line; Dandi (1930) launched Civil Disobedience.",
+              "showRivers": true,
+              "showPoints": true,
+              "showRoutes": false,
+              "showSoiOverlay": true
+            },
+            {
+              "id": "dandi-route-layer",
+              "label": "240-Mile March Route",
+              "caption": "The 24-day route through Kheda, Bharuch, and Surat united rural and coastal Gujarat.",
+              "showRivers": true,
+              "showPoints": true,
+              "showRoutes": true,
+              "showSoiOverlay": true
+            }
+          ],
+          "points": [
+            {
+              "id": "mp-c10-madras-1927",
+              "name": "Madras (1927)",
+              "lat": 13.0827,
+              "lon": 80.2707,
+              "category": "congress_session",
+              "era": "Anti-Simon Boycott",
+              "year": 1927,
+              "description": "Indian National Congress session of December 1927 resolving to boycott the all-British Simon Commission at every stage.",
+              "isBoardMapPoint": true,
+              "boardPrompt": "Indian National Congress Session — 1927",
+              "significance": "CBSE Mandatory Board Map Point 3 of 8."
+            },
+            {
+              "id": "mp-c10-ahmedabad",
+              "name": "Ahmedabad (Gujarat)",
+              "lat": 23.0225,
+              "lon": 72.5714,
+              "category": "satyagraha",
+              "era": "Early Satyagraha",
+              "year": 1918,
+              "description": "Cotton Mill Workers Satyagraha (1918) on the Sabarmati where arbitration secured a 35% wage hike after Gandhi's fast.",
+              "isBoardMapPoint": true,
+              "boardPrompt": "Cotton Mill Workers Satyagraha (1918)",
+              "significance": "CBSE Mandatory Board Map Point 6 of 8."
+            },
+            {
+              "id": "mp-c10-dandi",
+              "name": "Dandi (Gujarat)",
+              "lat": 20.8856,
+              "lon": 72.7967,
+              "category": "satyagraha",
+              "era": "Civil Disobedience Movement",
+              "year": 1930,
+              "description": "Coastal village in Navsari where Mahatma Gandhi broke the colonial Salt Law on 6 April 1930 after a 240-mile march from Sabarmati.",
+              "isBoardMapPoint": true,
+              "boardPrompt": "Launching Civil Disobedience — Salt March Endpoint (1930)",
+              "plateId": "dandi-salt-march-1930",
+              "significance": "CBSE Mandatory Board Map Point 8 of 8."
+            }
+          ],
+          "routes": [
+            {
+              "id": "rt-c10-dandi-march",
+              "name": "Sabarmati to Dandi Salt March (12 Mar – 6 Apr 1930)",
+              "kind": "overland",
+              "coordinates": [
+                [72.581, 23.06],
+                [72.6853, 22.7524],
+                [72.99, 21.705],
+                [72.8311, 21.1702],
+                [72.7967, 20.8856]
+              ],
+              "era": "1930 CE",
+              "commodities": ["Natural Sea Salt", "Civic Pamphlets"],
+              "description": "240-mile 24-day route through Kheda, Bharuch, and Surat districts uniting coastal and agrarian Gujarat."
+            }
+          ]
+        },
+        {
+          "id": "c10-l2-b3",
+          "kind": "story-beat",
+          "heading": "Truces, Limits, and the Poona Pact",
+          "body": "The 1931 Gandhi-Irwin Pact paused protests briefly for London talks, while Great Depression crop crashes squeezed farmers hard. Yet not everyone felt equally heard: in September 1932, Dr. B.R. Ambedkar and Mahatma Gandhi signed the Poona Pact, reserving Depressed Classes seats inside general electorates.",
+          "glossaryTerms": ["Gandhi-Irwin Pact", "Poona Pact"],
+          "audioNarration": "The 1931 Gandhi-Irwin Pact paused protests briefly for London talks, while Great Depression crop crashes squeezed farmers hard. Yet not everyone felt equally heard: in September 1932, Dr. B.R. Ambedkar and Mahatma Gandhi signed the Poona Pact, reserving Depressed Classes seats inside general electorates."
+        },
+        {
+          "id": "c10-l2-qc1",
+          "kind": "quick-check",
+          "question": "How did Civil Disobedience (1930–34) step beyond Non-Cooperation (1920–22)?",
+          "options": [
+            "Participants were asked not only to boycott British institutions, but also to peacefully break colonial laws like the Salt Act",
+            "Participants stopped wearing handspun khadi cloth",
+            "Protestors agreed to pay double salt taxes"
+          ],
+          "answer": "Participants were asked not only to boycott British institutions, but also to peacefully break colonial laws like the Salt Act",
+          "encouragingFeedback": "Spot on! That shift from refusing cooperation to peacefully defying specific laws is a key exam distinction.",
+          "examPrecisionNote": "In addition to salt manufacture, Civil Disobedience included refusing revenue, forest laws, and chowkidari taxes, plus large-scale women’s picketing."
+        },
+        {
+          "id": "c10-l2-qc2",
+          "kind": "quick-check",
+          "question": "What did the September 1932 Poona Pact between Dr. B.R. Ambedkar and Mahatma Gandhi agree upon?",
+          "options": [
+            "Reserved seats for the Depressed Classes within the general electorate rather than separate electorates",
+            "Ending the Simon Commission boycott immediately",
+            "Moving the capital from Delhi to Sabarmati"
+          ],
+          "answer": "Reserved seats for the Depressed Classes within the general electorate rather than separate electorates",
+          "encouragingFeedback": "Correct! The Poona Pact balanced Dalit legislative safeguards with a shared general electorate.",
+          "examPrecisionNote": "Signed at Yerwada Jail in September 1932 after Gandhi’s fast against separate electorates under the Communal Award."
+        }
+      ],
+      "retentionPrompt": "Catch a 1930 anachronism, link to the Great Depression, and inspect the Dandi broadside.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c10-nat-tg-01"
+        },
+        {
+          "type": "meanwhile-world",
+          "cardId": "c10-nat-mw-01"
+        },
+        {
+          "type": "artifact-xray",
+          "cardId": "src-c10-salt-dispatch"
+        }
+      ],
+      "takeaway": {
+        "id": "c10-l2-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Madras (1927) launched the Simon Commission boycott, and Lahore (Dec 1929) declared Purna Swaraj.",
+          "The 240-mile Sabarmati-to-Dandi Salt March (12 Mar–6 Apr 1930) turned an everyday tax into mass Civil Disobedience.",
+          "Women’s participation surged, while the 1931 Gandhi-Irwin Pact and 1932 Poona Pact revealed complex negotiations across groups."
+        ],
+        "examPrecisionNote": "CUET / Board Key: 26 January 1930 was celebrated as Independence Day after Lahore; 6 April 1930 saw salt law defiance at Dandi."
+      }
+    },
+    {
+      "id": "c10-lesson-3",
+      "chapterId": "c10-ch02-nationalism-india",
+      "grade": 10,
+      "slug": "nationalism-in-india",
+      "lessonIndex": 3,
+      "kind": "synthesis",
+      "title": "Chapter Synthesis Lab: CBSE Board Map & Dispatches",
+      "subtitle": "Master all 8 mandatory Board Map sites and connect print culture to Swaraj",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1917–1934 CE",
+        "region": "Pan-Indian Subcontinent",
+        "yearsAgoLabel": "1917 to 1934 CE",
+        "hookQuestion": "How do eight map locations trace India’s journey from local arbitration to mass Civil Disobedience?"
+      },
+      "blocks": [
+        {
+          "id": "c10-l3-b1",
+          "kind": "story-beat",
+          "heading": "Eight Places That Anchor the Chapter",
+          "body": "Every CBSE Board Map question draws from eight connected places: three early Satyagraha towns (Champaran, Kheda, Ahmedabad), Amritsar’s 1919 memorial, three Congress cities (Calcutta, Nagpur, Madras), and Dandi’s salt shore. Together they trace peaceful protest scaling across regions.",
+          "glossaryTerms": ["Satyagraha", "Non-Cooperation", "Civil Disobedience"],
+          "audioNarration": "Every CBSE Board Map question draws from eight connected places: three early Satyagraha towns (Champaran, Kheda, Ahmedabad), Amritsar’s 1919 memorial, three Congress cities (Calcutta, Nagpur, Madras), and Dandi’s salt shore. Together they trace peaceful protest scaling across regions."
+        },
+        {
+          "id": "c10-l3-map1",
+          "kind": "map-story",
+          "title": "Complete 8-Point CBSE Board Map Review",
+          "basemap": "india-soi-verified",
+          "intro": "Inspect all 8 mandatory Board Map sites on the Survey of India-verified map before your pinpoint drill.",
+          "layers": [
+            {
+              "id": "all-8-board-map",
+              "label": "All 8 Board Map Sites",
+              "caption": "3 Congress sessions (Calcutta, Nagpur, Madras) + 5 Satyagraha / 1919 sites (Champaran, Kheda, Ahmedabad, Amritsar, Dandi).",
+              "showRivers": true,
+              "showPoints": true,
+              "showRoutes": true,
+              "showSoiOverlay": true
+            }
+          ],
+          "points": [
+            {
+              "id": "mp-c10-calcutta-1920",
+              "name": "Calcutta (September 1920)",
+              "lat": 22.5726,
+              "lon": 88.3639,
+              "category": "congress_session",
+              "era": "Non-Cooperation Debate",
+              "year": 1920,
+              "description": "Special Indian National Congress session (September 1920) where Gandhi persuaded leaders to launch Non-Cooperation in support of Khilafat and Swaraj.",
+              "isBoardMapPoint": true,
+              "boardPrompt": "Indian National Congress Session — September 1920",
+              "plateId": "print-vernacular-broadsheet",
+              "significance": "CBSE Mandatory Board Map Point 1 of 8."
+            },
+            {
+              "id": "mp-c10-nagpur-1920",
+              "name": "Nagpur (December 1920)",
+              "lat": 21.1458,
+              "lon": 79.0882,
+              "category": "congress_session",
+              "era": "Non-Cooperation Ratification",
+              "year": 1920,
+              "description": "Annual Indian National Congress session (December 1920) that formally ratified Non-Cooperation and reorganised provincial committees on linguistic lines.",
+              "isBoardMapPoint": true,
+              "boardPrompt": "Indian National Congress Session — December 1920",
+              "significance": "CBSE Mandatory Board Map Point 2 of 8."
+            },
+            {
+              "id": "mp-c10-madras-1927",
+              "name": "Madras (1927)",
+              "lat": 13.0827,
+              "lon": 80.2707,
+              "category": "congress_session",
+              "era": "Anti-Simon Boycott",
+              "year": 1927,
+              "description": "Indian National Congress session of December 1927 resolving to boycott the all-British Simon Commission at every stage.",
+              "isBoardMapPoint": true,
+              "boardPrompt": "Indian National Congress Session — 1927",
+              "significance": "CBSE Mandatory Board Map Point 3 of 8."
+            },
+            {
+              "id": "mp-c10-champaran",
+              "name": "Champaran (Bihar)",
+              "lat": 26.647,
+              "lon": 84.9167,
+              "category": "satyagraha",
+              "era": "Early Satyagraha",
+              "year": 1917,
+              "description": "Indigo planters' struggle (1917) in northern Bihar against the oppressive tinkathia system forcing farmers to grow indigo on 3/20ths of their land.",
+              "isBoardMapPoint": true,
+              "boardPrompt": "Movement of Indigo Planters (1917)",
+              "significance": "CBSE Mandatory Board Map Point 4 of 8."
+            },
+            {
+              "id": "mp-c10-kheda",
+              "name": "Kheda (Gujarat)",
+              "lat": 22.7524,
+              "lon": 72.6853,
+              "category": "satyagraha",
+              "era": "Early Satyagraha",
+              "year": 1918,
+              "description": "Peasant Satyagraha (1918) in Kheda district demanding revenue remission after crop failure and plague epidemic.",
+              "isBoardMapPoint": true,
+              "boardPrompt": "Peasant Satyagraha (1918)",
+              "significance": "CBSE Mandatory Board Map Point 5 of 8."
+            },
+            {
+              "id": "mp-c10-ahmedabad",
+              "name": "Ahmedabad (Gujarat)",
+              "lat": 23.0225,
+              "lon": 72.5714,
+              "category": "satyagraha",
+              "era": "Early Satyagraha",
+              "year": 1918,
+              "description": "Cotton Mill Workers Satyagraha (1918) on the Sabarmati where arbitration secured a 35% wage hike after Gandhi's fast.",
+              "isBoardMapPoint": true,
+              "boardPrompt": "Cotton Mill Workers Satyagraha (1918)",
+              "significance": "CBSE Mandatory Board Map Point 6 of 8."
+            },
+            {
+              "id": "mp-c10-amritsar-jallianwala",
+              "name": "Amritsar — Jallianwala Bagh (Punjab)",
+              "lat": 31.62,
+              "lon": 74.8765,
+              "category": "monument",
+              "era": "Rowlatt Satyagraha & 1919",
+              "year": 1919,
+              "description": "Site of the 13 April 1919 Jallianwala Bagh tragedy during Baisakhi protests against the Rowlatt Act and arrests of Saifuddin Kitchlew and Satyapal.",
+              "isBoardMapPoint": true,
+              "boardPrompt": "Jallianwala Bagh Incident (1919)",
+              "significance": "CBSE Mandatory Board Map Point 7 of 8."
+            },
+            {
+              "id": "mp-c10-dandi",
+              "name": "Dandi (Gujarat)",
+              "lat": 20.8856,
+              "lon": 72.7967,
+              "category": "satyagraha",
+              "era": "Civil Disobedience Movement",
+              "year": 1930,
+              "description": "Coastal village in Navsari where Mahatma Gandhi broke the colonial Salt Law on 6 April 1930 after a 240-mile march from Sabarmati.",
+              "isBoardMapPoint": true,
+              "boardPrompt": "Launching Civil Disobedience — Salt March Endpoint (1930)",
+              "plateId": "dandi-salt-march-1930",
+              "significance": "CBSE Mandatory Board Map Point 8 of 8."
+            }
+          ],
+          "routes": [
+            {
+              "id": "rt-c10-dandi-march",
+              "name": "Sabarmati to Dandi Salt March (12 Mar – 6 Apr 1930)",
+              "kind": "overland",
+              "coordinates": [
+                [72.581, 23.06],
+                [72.6853, 22.7524],
+                [72.99, 21.705],
+                [72.8311, 21.1702],
+                [72.7967, 20.8856]
+              ],
+              "era": "1930 CE",
+              "commodities": ["Natural Sea Salt", "Civic Pamphlets"],
+              "description": "240-mile 24-day route through Kheda, Bharuch, and Surat districts uniting coastal and agrarian Gujarat."
+            }
+          ]
+        },
+        {
+          "id": "c10-l3-b2",
+          "kind": "story-beat",
+          "heading": "Print Culture, Symbols, and Unfinished Debates",
+          "body": "Vernacular Broadsheets, shared songs, and re-discovered history helped diverse provinces feel connected—linking directly to Print Culture and Class 12’s Gandhi archive. Yet disagreements over tenant rents, caste safeguards, and Hindu-Muslim trust remained urgent challenges shaping India’s later democracy.",
+          "glossaryTerms": ["Broadsheet", "Vernacular Press", "Purna Swaraj"],
+          "audioNarration": "Vernacular Broadsheets, shared songs, and re-discovered history helped diverse provinces feel connected—linking directly to Print Culture and Class 12’s Gandhi archive. Yet disagreements over tenant rents, caste safeguards, and Hindu-Muslim trust remained urgent challenges shaping India’s later democracy."
+        },
+        {
+          "id": "c10-l3-flow1",
+          "kind": "cause-flow",
+          "title": "Escalation Across Three Waves (1917–1932)",
+          "steps": [
+            {
+              "stage": "Cause",
+              "label": "Targeted Satyagrahas (1917–1918)",
+              "detail": "Champaran, Kheda, and Ahmedabad proved disciplined non-violent arbitration could secure concrete relief."
+            },
+            {
+              "stage": "Turning Point",
+              "label": "Non-Cooperation (1920–1922)",
+              "detail": "Calcutta and Nagpur built linguistic mass committees boycotting colonial courts, schools, and foreign cloth."
+            },
+            {
+              "stage": "Outcome",
+              "label": "Civil Disobedience (1930–1934)",
+              "detail": "After Lahore’s Purna Swaraj pledge, Dandi’s Salt March rallied millions to break unfair laws peacefully."
+            }
+          ]
+        },
+        {
+          "id": "c10-l3-qc1",
+          "kind": "quick-check",
+          "question": "Which pairing matches all three mandatory CBSE Board Map Congress Sessions correctly?",
+          "options": [
+            "Calcutta (Sep 1920), Nagpur (Dec 1920), Madras (1927)",
+            "Lahore (1920), Bombay (1927), Surat (1930)",
+            "Champaran (1920), Dandi (1927), Kheda (1929)"
+          ],
+          "answer": "Calcutta (Sep 1920), Nagpur (Dec 1920), Madras (1927)",
+          "encouragingFeedback": "Locked in! Knowing those three exact cities and dates secures Board Map Congress session questions.",
+          "examPrecisionNote": "Calcutta (Sep 1920): Non-Cooperation–Khilafat proposal; Nagpur (Dec 1920): Non-Cooperation ratification; Madras (1927): Simon Commission boycott."
+        }
+      ],
+      "retentionPrompt": "Complete your Chapter Synthesis Lab with a Board Map pinpoint, Dandi broadsheet, and social-perspective check.",
+      "retentionCards": [
+        {
+          "type": "route-weaver",
+          "customCard": {
+            "prompt": "Board Map Drill: Locate Nagpur, where the December 1920 Congress ratified Non-Cooperation.",
+            "basemap": "india-soi-verified",
+            "mode": "pinpoint",
+            "targetPointId": "mp-c10-nagpur-1920",
+            "toleranceKm": 160,
+            "takeaway": "Nagpur (Dec 1920) ratified Non-Cooperation and created linguistic Provincial Congress Committees.",
+            "examFact": "CBSE Board Map Congress Sessions: Calcutta (Sep 1920), Nagpur (Dec 1920), Madras (1927)."
+          }
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c10-nat-bf-01"
+        },
+        {
+          "type": "bias-decoder",
+          "cardId": "corr-c10-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c10-l3-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "All 8 CBSE Board Map sites link local Satyagrahas (1917–18), 1919 Amritsar, Congress sessions (1920–27), and Dandi (1930).",
+          "Print networks, folklore, and symbols forged collective belonging across linguistic regions.",
+          "Mass nationalism brought diverse groups together while leaving vital questions of caste, class, and representation."
+        ],
+        "examPrecisionNote": "Cross-Chapter Link: Trace printing presses in Class 10 Print Culture and continue to 1942 Quit India archives in Class 12 Theme 11."
+      }
+    }
+  ]
+}

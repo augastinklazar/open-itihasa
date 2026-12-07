@@ -1,11 +1,11 @@
 <script lang="ts">
-  import { playChime } from '../core/media/audio';
-  import { settings } from '../core/settings.svelte';
-  import Button from '../ui/Button.svelte';
-  import Card from '../ui/Card.svelte';
-  import type { GameComponentProps, StratigraphyDigPayload, StratigraphyLayer } from './types';
+  import { playChime } from '../../core/media/audio';
+  import { settings } from '../../core/settings.svelte';
+  import Button from '../../ui/Button.svelte';
+  import Card from '../../ui/Card.svelte';
+  import type { GameProps, StratigraphyDigPayload, StratigraphyLayer } from '../types';
 
-  let { card, lens, onComplete }: GameComponentProps<StratigraphyDigPayload> = $props();
+  let { card, lens, onComplete }: GameProps<StratigraphyDigPayload> = $props();
 
   let tray = $state<StratigraphyLayer[]>([]);
   let slots = $state<(StratigraphyLayer | null)[]>([]);
@@ -131,9 +131,7 @@
 
 <Card variant="folio" padding="md" class="sdg-shell">
   <div class="sdg-head">
-    <span class="brass-badge">
-      Stratigraphy Dig · {lens === 'exam' ? 'Exam' : 'Explorer'}
-    </span>
+    <span class="brass-badge">Stratigraphy Dig · {lens === 'exam' ? 'Exam' : 'Beginner'}</span>
     <span class="sdg-dir">{payload.direction === 'oldest-first' ? 'Deepest = Oldest' : 'Top = Newest'}</span>
   </div>
   <p class="sdg-prompt">{card.prompt}</p>
@@ -170,7 +168,7 @@
   </div>
 
   {#if tray.length > 0}
-    <div class="sdg-tray" aria-label="Excavation tray">
+    <div class="sdg-tray" role="group" aria-label="Excavation tray">
       {#each tray as ev (ev.id)}
         <button
           type="button"
