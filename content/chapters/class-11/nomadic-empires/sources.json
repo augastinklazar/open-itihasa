@@ -1,0 +1,153 @@
+{
+  "chapterId": "c11-t03-nomadic-empires",
+  "sources": [
+    {
+      "id": "src-c11-nom-secret-history",
+      "title": "The Secret History of the Mongols (c. 1240 CE): 1206 Quriltai & Decimal Regiments",
+      "type": "manuscript",
+      "dateLabel": "c. 1240 CE",
+      "origin": "Onon River / Mongolian Steppe",
+      "plateId": "kabir-bhakti-manuscript",
+      "excerpt": "When Temujin unified the people of the felt-walled tents by the Onon River in 1206, the assembly proclaimed him Genghis Khan. He appointed commanders of thousands and hundreds, rewarding loyal companions (nokor) while dissolving hostile clan divisions.",
+      "translationNote": "Clean-room historical summary of the 13th-century Mongolian court chronicle transcribed later in Uyghur-Mongol and Chinese characters.",
+      "provenance": "Compiled for the Mongol royal household after Genghis Khan's death; oldest surviving Mongolian literary monument.",
+      "sourceCitation": "Igor de Rachewiltz (trans.), The Secret History of the Mongols (Brill, 2004), §§ 202–224.",
+      "reliabilityPrompt": "Why does reading an internal Mongol royal chronicle change perspectives shaped solely by conquered city chroniclers?",
+      "biasIndicators": [
+        "Written for Mongol elites to legitimise Genghis Khan's bloodline and reward loyal companions",
+        "Glances quickly over hardships faced by ordinary pastoralists during endless mobilisation"
+      ],
+      "hotspots": [
+        {
+          "id": "hs-nom-manuscript",
+          "x": 238,
+          "y": 250,
+          "radius": 58,
+          "label": "Oral-to-Manuscript Transmission",
+          "detail": "Just as devotional verses moved from oral recitation into pothi folios, Mongol oral memory entered the Secret History via Uyghur scribes.",
+          "bigSix": "evidence",
+          "clue": "Inspect the manuscript folio lines on the left."
+        },
+        {
+          "id": "hs-nom-streams",
+          "x": 605,
+          "y": 240,
+          "radius": 56,
+          "label": "Multiple Textual Traditions",
+          "detail": "Comparing Mongol, Persian (Juvaini, Rashid al-Din), and European texts tests bias across rival observers.",
+          "bigSix": "perspective",
+          "clue": "Examine the comparative textual streams panel on the right."
+        }
+      ],
+      "bigSix": ["evidence", "perspective", "significance"]
+    },
+    {
+      "id": "src-c11-nom-juvaini-rashid",
+      "title": "Persian Court Chronicles: Juvaini (1260) & Rashid al-Din's Jami' al-Tawarikh (c. 1307)",
+      "type": "official_dispatch",
+      "dateLabel": "1260–1316 CE",
+      "origin": "Ilkhanid Persia (Tabriz / Khorasan)",
+      "plateId": "kabir-bhakti-manuscript",
+      "excerpt": "Ata-Malik Juvaini recorded the awe and terror of Mongol sieges alongside strict military discipline; decades later, vizier Rashid al-Din documented Ilkhan Ghazan's edict protecting Iranian peasant villages and underground qanat canals from arbitrary pasture raids.",
+      "translationNote": "Clean-room synthesis contrasting early 13th-century conquest accounts with 14th-century Ilkhanid administrative reforms.",
+      "provenance": "Ilkhanid Persian court historiography preserved in Bibliothèque nationale de France and Istanbul manuscripts.",
+      "sourceCitation": "Ata-Malik Juvaini, Tarikh-i Jahangushay (trans. J. A. Boyle, 1958); Rashid al-Din, Jami' al-Tawarikh (c. 1307).",
+      "reliabilityPrompt": "Why did Persian administrators working for Mongol Ilkhans urge rulers to shift from pillaging farms to protecting peasants?",
+      "biasIndicators": [
+        "Juvaini served Mongol governors and balanced praise for imperial order with quiet grief for Khorasan's cities",
+        "Rashid al-Din celebrated Ghazan Khan's reforms to justify settled Persian bureaucratic authority"
+      ],
+      "hotspots": [
+        {
+          "id": "hs-nom-oral-scribal",
+          "x": 605,
+          "y": 350,
+          "radius": 48,
+          "label": "Multi-Lingual Court Scribes",
+          "detail": "Mongol rulers hired Uyghur, Persian, Tibetan, and Chinese scribes to govern settled populations.",
+          "bigSix": "continuity_change",
+          "clue": "Check the source criticism notes at lower right."
+        }
+      ],
+      "bigSix": ["perspective", "continuity_change", "cause_consequence"]
+    },
+    {
+      "id": "src-c11-nom-yam-paiza",
+      "title": "Yam Courier Relay Network & Silver Paiza Safe-Conduct Passports",
+      "type": "artifact",
+      "dateLabel": "13th–14th Century CE",
+      "origin": "Karakorum to Tabriz & Khanbaliq",
+      "plateId": "roman-amphora-mediterranean",
+      "excerpt": "Inscribed in Phags-pa or Uyghur script, silver and gilt paiza tablets warned all post-station keepers: 'By the strength of Eternal Heaven, let whoever does not respect the Khan's order be slain.' Bearers changed horses at Yam stations every twenty-five miles.",
+      "translationNote": "Clean-room archival summary of surviving Mongol paiza inscriptions and Yam relay regulations.",
+      "provenance": "Surviving bronze/silver paiza tablets in museum collections (Hermitage & Met Museum) and Marco Polo / Rashid al-Din accounts.",
+      "sourceCitation": "Metropolitan Museum of Art (Paiza / Gerege Passport Collection) & David Morgan, The Mongols (Blackwell, 2nd ed. 2007).",
+      "reliabilityPrompt": "How did the Yam relay and paiza system make overland Eurasia safer for long-distance merchants during the Pax Mongolica?",
+      "biasIndicators": [
+        "Pastoralists paid the qubcur herd-tax to maintain Yam horses even when royal envoys strained local herds",
+        "Merchant manuals praise low customs security while omitting military devastation of the 1220s"
+      ],
+      "hotspots": [
+        {
+          "id": "hs-nom-corridor",
+          "x": 579,
+          "y": 200,
+          "radius": 54,
+          "label": "Trans-Continental Trade Arteries",
+          "detail": "Just as Mediterranean sea lanes connected ports via standard vessels, the Yam relay bound Karakorum, Tabriz, and Beijing overland.",
+          "bigSix": "significance",
+          "clue": "Compare the Eurasian trade corridor diagram at upper right."
+        }
+      ],
+      "bigSix": ["evidence", "significance", "cause_consequence"]
+    }
+  ],
+  "corroborations": [
+    {
+      "id": "corr-c11-nom-sources",
+      "prompt": "Compare the Secret History of the Mongols with Juvaini and Rashid al-Din to test an oversimplified view of Mongol rule.",
+      "sourceIds": ["src-c11-nom-secret-history", "src-c11-nom-juvaini-rashid"],
+      "claim": "The Mongol Empire consisted solely of aimless nomadic raids with zero administrative laws or urban trade.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Refuted: Alongside brutal early conquests, Genghis Khan and his successors built decimal armies, the Yam relay, silver paiza passports, and Ilkhanid farm reforms.",
+          "isCorrect": true,
+          "feedback": "Accurate synthesis! Reading both conquest chronicles and administrative histories reveals how nomadic mobility adapted to imperial governance.",
+          "bigSixTag": "perspective"
+        },
+        {
+          "id": "opt-b",
+          "text": "Confirmed: Mongol rulers never employed scribes, minted coins, or wrote down laws.",
+          "isCorrect": false,
+          "feedback": "Contradicted by the Secret History, Uyghur chancelleries, yasa legal norms, and Ilkhanid archives.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "CBSE-11"
+    },
+    {
+      "id": "corr-c11-nom-pax",
+      "prompt": "Evaluate how the Yam relay network and paiza passes changed Eurasian connectivity after the 1240s.",
+      "sourceIds": ["src-c11-nom-yam-paiza", "src-c11-nom-juvaini-rashid"],
+      "claim": "Overland Eurasian trade collapsed completely once the Mongol Empire united China, Central Asia, and Persia.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Refuted: Pax Mongolica and paiza safe-conducts connected European, Persian, and Chinese merchants along secure Yam stations.",
+          "isCorrect": true,
+          "feedback": "Spot on! Travellers like Marco Polo and Ibn Battuta benefited from unified postal relays and merchant protections.",
+          "bigSixTag": "significance"
+        },
+        {
+          "id": "opt-b",
+          "text": "Confirmed: Paiza tablets banned every merchant from crossing the Silk Road.",
+          "isCorrect": false,
+          "feedback": "Incorrect. Paiza tablets guaranteed protection, fresh horses, and lodging for authorised envoys and ortoq merchants.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "SEIXAS-PERSPECTIVES"
+    }
+  ]
+}

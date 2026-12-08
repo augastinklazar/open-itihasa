@@ -24,7 +24,8 @@
       "edition_status": "active",
       "competencies": ["NCF-C1.1", "SEIXAS-EVIDENCE", "SEIXAS-CAUSE"],
       "archetypes": ["source-detective", "timeline", "retrieval"],
-      "playable": false,
+      "slug": "timeline-and-sources-of-history",
+      "playable": true,
       "examTags": ["NCF-SE-2026", "Middle-Stage"]
     },
     {
@@ -38,7 +39,8 @@
       "edition_status": "active",
       "competencies": ["NCF-C1.2", "SEIXAS-PERSPECTIVES"],
       "archetypes": ["source-detective", "map-cartography", "retrieval"],
-      "playable": false,
+      "slug": "india-that-is-bharat",
+      "playable": true,
       "examTags": ["NCF-SE-2026", "Middle-Stage"]
     },
     {
@@ -67,7 +69,8 @@
       "edition_status": "active",
       "competencies": ["NCF-C2.1", "SEIXAS-PERSPECTIVES", "SEIXAS-CONTINUITY"],
       "archetypes": ["source-detective", "timeline", "retrieval"],
-      "playable": false,
+      "slug": "indias-cultural-roots",
+      "playable": true,
       "examTags": ["NCF-SE-2026", "Middle-Stage"]
     },
     {
@@ -81,7 +84,8 @@
       "edition_status": "active",
       "competencies": ["NCF-C2.2", "SEIXAS-CONTINUITY"],
       "archetypes": ["source-detective", "retrieval"],
-      "playable": false,
+      "slug": "unity-in-diversity",
+      "playable": true,
       "examTags": ["NCF-SE-2026", "Middle-Stage"]
     },
     {
@@ -95,7 +99,8 @@
       "edition_status": "active",
       "competencies": ["NCF-C1.3", "SEIXAS-CAUSE", "SEIXAS-CONTINUITY"],
       "archetypes": ["map-cartography", "timeline", "retrieval"],
-      "playable": false,
+      "slug": "new-beginnings-cities-and-states",
+      "playable": true,
       "examTags": ["NCF-SE-2026", "UPSC-Foundation"]
     },
     {
@@ -124,7 +129,8 @@
       "edition_status": "active",
       "competencies": ["NCF-C1.4", "SEIXAS-CONTINUITY"],
       "archetypes": ["map-cartography", "timeline", "retrieval"],
-      "playable": false,
+      "slug": "age-of-reorganisation",
+      "playable": true,
       "examTags": ["NCF-SE-2026", "Middle-Stage"]
     },
     {
@@ -138,7 +144,8 @@
       "edition_status": "active",
       "competencies": ["NCF-C2.1", "SEIXAS-EVIDENCE", "SEIXAS-SIGNIFICANCE"],
       "archetypes": ["source-detective", "timeline", "retrieval"],
-      "playable": false,
+      "slug": "the-gupta-era",
+      "playable": true,
       "examTags": ["NCF-SE-2026", "UPSC-Foundation"]
     },
     {
@@ -152,7 +159,8 @@
       "edition_status": "active",
       "competencies": ["NCF-C2.2", "SEIXAS-PERSPECTIVES"],
       "archetypes": ["map-cartography", "source-detective", "retrieval"],
-      "playable": false,
+      "slug": "how-the-land-becomes-sacred",
+      "playable": true,
       "examTags": ["NCF-SE-2026", "Middle-Stage"]
     },
     {
@@ -166,7 +174,8 @@
       "edition_status": "active",
       "competencies": ["NCF-C1.4", "SEIXAS-CAUSE"],
       "archetypes": ["map-cartography", "timeline", "retrieval"],
-      "playable": false,
+      "slug": "empires-and-kingdoms-6th-10th",
+      "playable": true,
       "examTags": ["NCF-SE-2026", "UPSC-Foundation"]
     },
     {
@@ -180,7 +189,8 @@
       "edition_status": "active",
       "competencies": ["NCF-C1.5", "SEIXAS-CONTINUITY", "SEIXAS-PERSPECTIVES"],
       "archetypes": ["timeline", "source-detective", "retrieval"],
-      "playable": false,
+      "slug": "turning-tides-11th-12th-centuries",
+      "playable": true,
       "examTags": ["NCF-SE-2026", "Middle-Stage"]
     },
     {
@@ -194,7 +204,8 @@
       "edition_status": "active",
       "competencies": ["NCF-C2.3", "SEIXAS-PERSPECTIVES"],
       "archetypes": ["source-detective", "retrieval"],
-      "playable": false,
+      "slug": "india-a-home-to-many",
+      "playable": true,
       "examTags": ["NCF-SE-2026", "Middle-Stage"]
     },
     {
@@ -208,7 +219,8 @@
       "edition_status": "active",
       "competencies": ["NCF-C1.5", "SEIXAS-CAUSE"],
       "archetypes": ["map-cartography", "timeline", "retrieval"],
-      "playable": false,
+      "slug": "reshaping-indias-political-map",
+      "playable": true,
       "examTags": ["NCF-SE-2026", "Middle-Stage"]
     },
     {
@@ -237,7 +249,8 @@
       "edition_status": "active",
       "competencies": ["NCF-C1.6", "SEIXAS-CAUSE", "SEIXAS-ETHICS"],
       "archetypes": ["source-detective", "timeline", "retrieval"],
-      "playable": false,
+      "slug": "colonial-era-in-india",
+      "playable": true,
       "examTags": ["NCF-SE-2026", "UPSC-Foundation"]
     },
     {
@@ -252,7 +265,8 @@
       "statusNote": "Advisory: NCERT Class 8 Exploring Society Part 2 is under revision following the Supreme Court recall of its Judiciary chapter; verify updated print pagination before formal school testing.",
       "competencies": ["NCF-C1.6", "SEIXAS-SIGNIFICANCE", "SEIXAS-ETHICS"],
       "archetypes": ["timeline", "source-detective", "retrieval"],
-      "playable": false,
+      "slug": "indias-long-road-to-independence",
+      "playable": true,
       "examTags": ["NCF-SE-2026", "Under-Revision"]
     },
     {
@@ -267,7 +281,8 @@
       "statusNote": "Advisory: Part 2 volume under revision following NCERT's Supreme Court Judiciary-chapter recall; architectural plates remain valid primary references.",
       "competencies": ["NCF-C2.1", "SEIXAS-CONTINUITY"],
       "archetypes": ["source-detective", "map-cartography", "retrieval"],
-      "playable": false,
+      "slug": "journey-through-indian-architecture",
+      "playable": true,
       "examTags": ["NCF-SE-2026", "Under-Revision", "UPSC-Art-Culture"]
     },
     {
@@ -282,7 +297,8 @@
       "statusNote": "Advisory: Part 2 volume under revision following NCERT's Supreme Court Judiciary-chapter recall; Bhakti and regional literary sources remain verified.",
       "competencies": ["NCF-C2.3", "SEIXAS-PERSPECTIVES"],
       "archetypes": ["source-detective", "timeline", "retrieval"],
-      "playable": false,
+      "slug": "cultural-currents-13th-17th-centuries",
+      "playable": true,
       "examTags": ["NCF-SE-2026", "Under-Revision"]
     },
     {
@@ -296,7 +312,8 @@
       "edition_status": "active",
       "competencies": ["NCF-S1.1", "SEIXAS-EVIDENCE"],
       "archetypes": ["map-cartography", "timeline", "retrieval"],
-      "playable": false,
+      "slug": "early-humans-and-civilisation",
+      "playable": true,
       "examTags": ["NCF-SE-2026", "Secondary-Stage"]
     },
     {
@@ -310,7 +327,8 @@
       "edition_status": "active",
       "competencies": ["NCF-S1.2", "SEIXAS-CAUSE", "SEIXAS-CONTINUITY"],
       "archetypes": ["map-cartography", "source-detective", "retrieval"],
-      "playable": false,
+      "slug": "state-and-society-up-to-1000ce",
+      "playable": true,
       "examTags": ["NCF-SE-2026", "Secondary-Stage"]
     },
     {
@@ -339,7 +357,8 @@
       "edition_status": "active",
       "competencies": ["CBSE-10-H1", "SEIXAS-CAUSE", "SEIXAS-PERSPECTIVES"],
       "archetypes": ["source-detective", "timeline", "retrieval"],
-      "playable": false,
+      "slug": "rise-of-nationalism-in-europe",
+      "playable": true,
       "examTags": ["CBSE-Board-10"]
     },
     {
@@ -370,7 +389,8 @@
       "statusNote": "Board exam tests Subtopics 1 to 1.3 (Pre-modern world to Conquest, Disease and Trade); full chapter included for interdisciplinary synthesis.",
       "competencies": ["CBSE-10-H3", "SEIXAS-CONTINUITY"],
       "archetypes": ["map-cartography", "timeline", "retrieval"],
-      "playable": false,
+      "slug": "making-of-a-global-world",
+      "playable": true,
       "examTags": ["CBSE-Board-10"]
     },
     {
@@ -385,7 +405,8 @@
       "statusNote": "Periodic Assessment Only: assessed in internal school periodic assessments and not in the Year-End Board Examination.",
       "competencies": ["CBSE-10-H4", "SEIXAS-CAUSE"],
       "archetypes": ["source-detective", "timeline", "retrieval"],
-      "playable": false,
+      "slug": "age-of-industrialisation",
+      "playable": true,
       "examTags": ["CBSE-Periodic-Assessment-Only"]
     },
     {
@@ -429,7 +450,8 @@
       "edition_status": "active",
       "competencies": ["CBSE-11-T2", "SEIXAS-CAUSE"],
       "archetypes": ["map-cartography", "source-detective", "retrieval"],
-      "playable": false,
+      "slug": "empire-across-three-continents",
+      "playable": true,
       "examTags": ["CBSE-11"]
     },
     {
@@ -443,7 +465,8 @@
       "edition_status": "active",
       "competencies": ["CBSE-11-T3", "SEIXAS-PERSPECTIVES"],
       "archetypes": ["map-cartography", "timeline", "retrieval"],
-      "playable": false,
+      "slug": "nomadic-empires",
+      "playable": true,
       "examTags": ["CBSE-11"]
     },
     {
@@ -457,7 +480,8 @@
       "edition_status": "active",
       "competencies": ["CBSE-11-T4", "SEIXAS-CONTINUITY"],
       "archetypes": ["source-detective", "timeline", "retrieval"],
-      "playable": false,
+      "slug": "the-three-orders",
+      "playable": true,
       "examTags": ["CBSE-11"]
     },
     {
@@ -471,7 +495,8 @@
       "edition_status": "active",
       "competencies": ["CBSE-11-T5", "SEIXAS-EVIDENCE", "SEIXAS-SIGNIFICANCE"],
       "archetypes": ["source-detective", "timeline", "retrieval"],
-      "playable": false,
+      "slug": "changing-cultural-traditions",
+      "playable": true,
       "examTags": ["CBSE-11"]
     },
     {
@@ -485,7 +510,8 @@
       "edition_status": "active",
       "competencies": ["CBSE-11-T6", "SEIXAS-ETHICS", "SEIXAS-PERSPECTIVES"],
       "archetypes": ["source-detective", "retrieval"],
-      "playable": false,
+      "slug": "displacing-indigenous-peoples",
+      "playable": true,
       "examTags": ["CBSE-11", "Trauma-Informed"]
     },
     {
@@ -499,7 +525,8 @@
       "edition_status": "active",
       "competencies": ["CBSE-11-T7", "SEIXAS-CAUSE", "SEIXAS-CONTINUITY"],
       "archetypes": ["timeline", "source-detective", "retrieval"],
-      "playable": false,
+      "slug": "paths-to-modernisation",
+      "playable": true,
       "examTags": ["CBSE-11"]
     },
     {
@@ -528,7 +555,8 @@
       "edition_status": "active",
       "competencies": ["CBSE-12-T2", "CUET-314-U2", "SEIXAS-EVIDENCE"],
       "archetypes": ["source-detective", "map-cartography", "timeline", "retrieval"],
-      "playable": false,
+      "slug": "kings-farmers-and-towns",
+      "playable": true,
       "examTags": ["CBSE-Board-12", "CUET-314", "UPSC-Prelims"]
     },
     {
@@ -542,7 +570,8 @@
       "edition_status": "active",
       "competencies": ["CBSE-12-T3", "CUET-314-U3", "SEIXAS-PERSPECTIVES"],
       "archetypes": ["source-detective", "retrieval"],
-      "playable": false,
+      "slug": "kinship-caste-and-class",
+      "playable": true,
       "examTags": ["CBSE-Board-12", "CUET-314", "UPSC-Prelims"]
     },
     {
@@ -556,7 +585,8 @@
       "edition_status": "active",
       "competencies": ["CBSE-12-T4", "CUET-314-U4", "SEIXAS-CONTINUITY"],
       "archetypes": ["source-detective", "map-cartography", "timeline", "retrieval"],
-      "playable": false,
+      "slug": "thinkers-beliefs-and-buildings",
+      "playable": true,
       "examTags": ["CBSE-Board-12", "CUET-314", "UPSC-Prelims"]
     },
     {
@@ -570,7 +600,8 @@
       "edition_status": "active",
       "competencies": ["CBSE-12-T5", "CUET-314-U5", "SEIXAS-PERSPECTIVES"],
       "archetypes": ["source-detective", "map-cartography", "retrieval"],
-      "playable": false,
+      "slug": "through-the-eyes-of-travellers",
+      "playable": true,
       "examTags": ["CBSE-Board-12", "CUET-314", "UPSC-Prelims"]
     },
     {
@@ -584,7 +615,8 @@
       "edition_status": "active",
       "competencies": ["CBSE-12-T6", "CUET-314-U6", "SEIXAS-CONTINUITY"],
       "archetypes": ["source-detective", "timeline", "retrieval"],
-      "playable": false,
+      "slug": "bhakti-sufi-traditions",
+      "playable": true,
       "examTags": ["CBSE-Board-12", "CUET-314", "UPSC-Prelims"]
     },
     {
@@ -598,7 +630,8 @@
       "edition_status": "active",
       "competencies": ["CBSE-12-T7", "CUET-314-U7", "SEIXAS-EVIDENCE"],
       "archetypes": ["map-cartography", "source-detective", "retrieval"],
-      "playable": false,
+      "slug": "imperial-capital-vijayanagara",
+      "playable": true,
       "examTags": ["CBSE-Board-12", "CUET-314", "UPSC-Prelims"]
     },
     {
@@ -612,7 +645,8 @@
       "edition_status": "active",
       "competencies": ["CBSE-12-T8", "CUET-314-U8", "SEIXAS-CAUSE"],
       "archetypes": ["source-detective", "retrieval"],
-      "playable": false,
+      "slug": "peasants-zamindars-and-the-state",
+      "playable": true,
       "examTags": ["CBSE-Board-12", "CUET-314", "UPSC-Prelims"]
     },
     {
@@ -626,7 +660,8 @@
       "edition_status": "active",
       "competencies": ["CBSE-12-T9", "CUET-314-U10", "SEIXAS-EVIDENCE"],
       "archetypes": ["source-detective", "timeline", "retrieval"],
-      "playable": false,
+      "slug": "colonialism-and-the-countryside",
+      "playable": true,
       "examTags": ["CBSE-Board-12", "CUET-314", "UPSC-Prelims"]
     },
     {
@@ -640,7 +675,8 @@
       "edition_status": "active",
       "competencies": ["CBSE-12-T10", "CUET-314-U11", "SEIXAS-PERSPECTIVES", "SEIXAS-ETHICS"],
       "archetypes": ["source-detective", "map-cartography", "retrieval"],
-      "playable": false,
+      "slug": "rebels-and-the-raj",
+      "playable": true,
       "examTags": ["CBSE-Board-12", "CUET-314", "UPSC-Prelims", "Trauma-Informed"]
     },
     {
@@ -669,7 +705,8 @@
       "edition_status": "active",
       "competencies": ["CBSE-12-T12", "CUET-314-U15", "SEIXAS-SIGNIFICANCE"],
       "archetypes": ["source-detective", "timeline", "retrieval"],
-      "playable": false,
+      "slug": "framing-of-the-constitution",
+      "playable": true,
       "examTags": ["CBSE-Board-12", "CUET-314", "UPSC-Prelims"]
     }
   ]

@@ -1,0 +1,48 @@
+id: c7-p1-ch08-land-becomes-sacred
+slug: how-the-land-becomes-sacred
+grade: 7
+book: "Exploring Society: India and Beyond (Part 1)"
+chapterNumber: "Part 1 Ch. 8"
+title: "How the Land Becomes Sacred"
+subtitle: "Rivers, Tirtha Circuits, Multi-Faith Pilgrimages & Sacred Groves"
+theme: "Our Cultural Heritage and Knowledge Traditions"
+era: "Ancient to Living Heritage (c. 1500 BCE – Present)"
+yearRange: [-1500, 2025]
+region: "All Corners of the Indian Subcontinent"
+syllabus_track: ncf_se_2026
+edition_status: active
+competencies:
+  - NCF-C2.2
+  - SEIXAS-PERSPECTIVES
+archetypes:
+  - map-cartography
+  - source-detective
+  - retrieval
+bigSixFocus:
+  - perspective
+  - continuity_change
+  - evidence
+plateIds:
+  - sanchi-torana
+  - nalanda-gupta-coin
+citations:
+  - title: "Mahabodhi Temple Complex at Bodh Gaya (WHC #1056) & Buddhist Monuments at Sanchi (WHC #524)"
+    authorOrBody: "UNESCO World Heritage Centre / Archaeological Survey of India"
+    archiveOrPublisher: "UNESCO"
+    yearOrEdition: "1989 / 2002"
+    url: "https://whc.unesco.org/en/list/1056/"
+  - title: "India: A Sacred Geography"
+    authorOrBody: "Diana L. Eck"
+    archiveOrPublisher: "Harmony Books / Random House"
+    yearOrEdition: "2012"
+    url: "https://archive.org/"
+  - title: "Sacred Groves of India: Biodiversity and Traditional Conservation"
+    authorOrBody: "Madhav Gadgil & V. D. Vartak"
+    archiveOrPublisher: "Journal of the Bombay Natural History Society / IUCN"
+    yearOrEdition: "1976 / 1998"
+    url: "https://www.iucn.org/"
+estimatedMinutes: 25
+examTags:
+  - NCF-SE-2026
+  - Middle-Stage
+  - Ecological-Heritage

@@ -1,0 +1,93 @@
+{
+  "chapterId": "c12-t02-kings-farmers-towns",
+  "events": [
+    {
+      "id": "ev-c12-t2-mahajanapadas",
+      "year": -600,
+      "yearLabel": "c. 600 BCE",
+      "title": "Sixteen Mahajanapadas & Second Urbanisation",
+      "summary": "Early texts list 16 states including monarchies (Magadha, Kosala) and oligarchic gana-sanghas (Vajji) alongside iron tools and silver karshapanas.",
+      "region": "Ganga Basin",
+      "bigSix": ["cause_consequence", "significance"],
+      "plateId": "magadha-iron-ganga"
+    },
+    {
+      "id": "ev-c12-t2-maurya",
+      "year": -321,
+      "yearLabel": "c. 321–185 BCE",
+      "title": "Mauryan Empire & Ashokan Edicts",
+      "summary": "Chandragupta Maurya founds the empire; Ashoka (r. c. 268–232 BCE) inscribes Prakrit Dhamma edicts in Brahmi and Kharoshthi after Kalinga.",
+      "region": "Subcontinent & Afghanistan",
+      "bigSix": ["evidence", "significance"],
+      "plateId": "ashoka-rock-edict"
+    },
+    {
+      "id": "ev-c12-t2-rudradaman",
+      "year": 150,
+      "yearLabel": "c. 150 CE",
+      "title": "Rudradaman's Sanskrit Girnar Inscription",
+      "summary": "Shaka ruler Rudradaman repairs the Mauryan-era Sudarshana reservoir in Kathiawar without extra taxes, marking an early landmark in chaste Sanskrit epigraphy.",
+      "region": "Girnar, Gujarat",
+      "bigSix": ["continuity_change", "evidence"]
+    },
+    {
+      "id": "ev-c12-t2-samudragupta",
+      "year": 350,
+      "yearLabel": "c. 335–375 CE",
+      "title": "Prayaga Prashasti & Gupta Gold Dinars",
+      "summary": "Harishena composes the Allahabad Pillar Sanskrit prashasti for Samudragupta while Gupta mints strike high-purity gold dinars and copper-plate grants expand.",
+      "region": "Prayaga & Pataliputra",
+      "bigSix": ["evidence", "perspective"]
+    },
+    {
+      "id": "ev-c12-t2-prinsep",
+      "year": 1838,
+      "yearLabel": "1837–1838 CE",
+      "title": "James Prinsep Deciphers Brahmi & Kharoshthi",
+      "summary": "Calcutta Mint assay master James Prinsep decodes Ashokan Brahmi and Kharoshthi scripts, linking Devanampiya Piyadassi to Emperor Ashoka.",
+      "region": "Calcutta / ASI",
+      "bigSix": ["evidence", "significance"],
+      "plateId": "ashoka-rock-edict"
+    }
+  ],
+  "motifMatches": [
+    {
+      "id": "mm-c12-t2-01",
+      "prompt": "Match the early historic text or inscription to its historical genre",
+      "leftItem": "Prayaga Prashasti (Harishena)",
+      "rightItem": "Sanskrit royal eulogy inscribed on the Allahabad Pillar praising Samudragupta",
+      "eraLabel": "c. 4th Century CE",
+      "explanation": "Prashastis must be read as poetic royal praise rather than neutral military chronicles."
+    },
+    {
+      "id": "mm-c12-t2-02",
+      "prompt": "Match the rural category to its South Indian Sangam or Pali designation",
+      "leftItem": "Gahapati / Vellalar",
+      "rightItem": "Master of a household/wealthy peasant (Pali) & large landowner in Tamilakam",
+      "eraLabel": "c. 300 BCE–300 CE",
+      "explanation": "Both Buddhist Pali texts and Tamil Sangam anthologies attest to sharp rural stratification among ploughmen, landowners, and landless labourers."
+    }
+  ],
+  "continuityCards": [
+    {
+      "id": "cc-c12-t2-01",
+      "theme": "Inscriptional Language Shift",
+      "statement": "Subcontinental royal inscriptions shifted from Ashokan Prakrit (3rd c. BCE) toward ornate Sanskrit prose and verse from the 2nd–4th centuries CE.",
+      "classification": "change",
+      "periodStart": "268 BCE",
+      "periodEnd": "400 CE",
+      "evidence": "Girnar rock carries Ashokan Prakrit edicts beside Rudradaman's 150 CE Sanskrit inscription.",
+      "bigSix": "continuity_change"
+    },
+    {
+      "id": "cc-c12-t2-02",
+      "theme": "Hydraulic Infrastructure Stewardship",
+      "statement": "Successive rulers across 700 years repaired and commemorated the Sudarshana Lake embankment originally built under Mauryan governors.",
+      "classification": "continuity",
+      "periodStart": "300 BCE",
+      "periodEnd": "455 CE",
+      "evidence": "Recorded jointly at Girnar under Chandragupta Maurya, Ashoka, Rudradaman (150 CE), and Skandagupta (455 CE).",
+      "bigSix": "continuity_change"
+    }
+  ]
+}

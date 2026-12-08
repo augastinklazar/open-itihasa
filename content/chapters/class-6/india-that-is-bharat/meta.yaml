@@ -1,0 +1,48 @@
+id: c6-ch05-india-that-is-bharat
+slug: india-that-is-bharat
+grade: 6
+book: "Exploring Society: India and Beyond"
+chapterNumber: "Theme B Ch. 5"
+title: "India, That Is Bharat"
+subtitle: "From Sapta Sindhu and Jambudvipa to Bharata, Hindush, and India"
+theme: "Tapestry of the Past"
+era: "Vedic to Classical & Constitutional Era (c. 1500 BCE – 1950 CE)"
+yearRange: [-1500, 1950]
+region: "Indian Subcontinent & Asian Corridors"
+syllabus_track: ncf_se_2026
+edition_status: active
+competencies:
+  - NCF-C1.2
+  - SEIXAS-PERSPECTIVES
+archetypes:
+  - source-detective
+  - map-cartography
+  - retrieval
+bigSixFocus:
+  - perspective
+  - evidence
+  - continuity_change
+plateIds:
+  - vedic-pgw-kashi-jar
+  - ashoka-rock-edict
+citations:
+  - title: "Inscriptions of Asoka (Minor Rock Edicts: Brahmagiri & Maski)"
+    authorOrBody: "E. Hultzsch"
+    archiveOrPublisher: "Archaeological Survey of India (Corpus Inscriptionum Indicarum Vol. I)"
+    yearOrEdition: "1925"
+    url: "https://asi.nic.in/"
+  - title: "Excavation at Hastinapura and Other Explorations in the Upper Ganga and Sutlej Basins"
+    authorOrBody: "B. B. Lal"
+    archiveOrPublisher: "Archaeological Survey of India (Ancient India Nos. 10 & 11)"
+    yearOrEdition: "1954–1955"
+    url: "https://asi.nic.in/"
+  - title: "The Vishnu Purana: A System of Hindu Mythology and Tradition (Book II, Ch. 3)"
+    authorOrBody: "H. H. Wilson (trans.)"
+    archiveOrPublisher: "John Murray / Trubner & Co."
+    yearOrEdition: "1840 / 1864"
+    url: "https://indianculture.gov.in/"
+estimatedMinutes: 25
+examTags:
+  - NCF-SE-2026
+  - Middle-Stage
+  - UPSC-Foundation

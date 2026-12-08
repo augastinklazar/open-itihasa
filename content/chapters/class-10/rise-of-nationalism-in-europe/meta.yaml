@@ -1,0 +1,46 @@
+id: "c10-ch01-nationalism-europe"
+slug: "rise-of-nationalism-in-europe"
+grade: 10
+book: "India and the Contemporary World-II"
+chapterNumber: "Ch. 1"
+title: "The Rise of Nationalism in Europe"
+subtitle: "From 1789 Popular Sovereignty to 1848 Charters & Unification (1789–1914)"
+theme: "Events and Processes"
+era: "1789 CE to 1914 CE"
+yearRange: [1789, 1914]
+region: "Continental Europe & the Balkans"
+syllabus_track: "ncf_se_2026"
+edition_status: "active"
+competencies:
+  - "CBSE-10-H1"
+  - "SEIXAS-CAUSE"
+  - "SEIXAS-PERSPECTIVES"
+archetypes:
+  - "source-detective"
+  - "timeline"
+  - "retrieval"
+bigSixFocus:
+  - "cause_consequence"
+  - "perspective"
+  - "evidence"
+  - "continuity_change"
+plateIds:
+  - "europe-1848-charter"
+estimatedMinutes: 35
+examTags:
+  - "CBSE-Board-10"
+citations:
+  - title: "Verfassung des Deutschen Reiches (Frankfurt Paulskirche Constitution, 28 March 1849)"
+    authorOrBody: "Nationalversammlung zu Frankfurt am Main"
+    archiveOrPublisher: "Deutscher Bundestag Historical Archives & Bundesarchiv"
+    yearOrEdition: "1849"
+    url: "https://www.bundestag.de/"
+  - title: "Déclaration des droits de l'homme et du citoyen (26 August 1789)"
+    authorOrBody: "Assemblée nationale constituante"
+    archiveOrPublisher: "Archives nationales de France / Élysée Historical Archive"
+    yearOrEdition: "1789"
+    url: "https://www.elysee.fr/"
+  - title: "Nations and Nationalism since 1780: Programme, Myth, Reality"
+    authorOrBody: "E. J. Hobsbawm"
+    archiveOrPublisher: "Cambridge University Press"
+    yearOrEdition: "1990 (2nd ed. 1992)"

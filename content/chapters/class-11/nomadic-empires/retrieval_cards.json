@@ -1,0 +1,102 @@
+{
+  "chapterId": "c11-t03-nomadic-empires",
+  "cards": [
+    {
+      "id": "rc-c11-nom-01",
+      "prompt": "How did Genghis Khan prevent old tribal blood-feuds from fracturing his Mongol army after 1206?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "He broke defeated tribes into mixed decimal units (10, 100, 1,000, 10,000) led by loyal companions (nokor)",
+        "He abolished cavalry warfare and fought solely on foot",
+        "He banned all non-Mongol languages from Eurasia",
+        "He divided the steppe into independent city-states"
+      ],
+      "answer": "He broke defeated tribes into mixed decimal units (10, 100, 1,000, 10,000) led by loyal companions (nokor)",
+      "explanation": "Mixing clans inside decimal squadrons replaced kinship loyalties with strict military discipline under Genghis Khan.",
+      "bigSix": "cause_consequence",
+      "competencyCode": "CBSE-11-T3",
+      "examTags": ["CBSE-11"]
+    },
+    {
+      "id": "rc-c11-nom-02",
+      "prompt": "What two institutions enabled rapid communication and safe long-distance commerce across the Mongol Empire?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "The Yam courier relay stations and inscribed paiza (gerege) safe-conduct tablets",
+        "Steam locomotives and telegraph cables",
+        "Roman Dressel 2-4 amphorae and Vindolanda ink tablets",
+        "The Prussian Zollverein customs union"
+      ],
+      "answer": "The Yam courier relay stations and inscribed paiza (gerege) safe-conduct tablets",
+      "explanation": "Supported by the qubcur herd-tax, Yam stations supplied fresh horses while paiza tablets certified official authority.",
+      "bigSix": "significance",
+      "competencyCode": "CBSE-11-T3",
+      "examTags": ["CBSE-11"]
+    },
+    {
+      "id": "rc-c11-nom-03",
+      "prompt": "Assertion (A): Early 13th-century Arabic and Persian chroniclers often portrayed the Mongol invasions solely as apocalyptic ruin.\nReason (R): Sedentary urban scholars wrote from devastated cities before later Ilkhanid administrators like Rashid al-Din documented settled agrarian reforms.",
+      "questionType": "assertion_reason",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "answer": "Both A and R are true, and R is the correct explanation of A.",
+      "explanation": "Comparing urban siege testimonies with the Secret History of the Mongols and Rashid al-Din exposes how author position shapes historical perspective.",
+      "bigSix": "perspective",
+      "competencyCode": "SEIXAS-PERSPECTIVES",
+      "examTags": ["CBSE-11"]
+    },
+    {
+      "id": "rc-c11-nom-04",
+      "prompt": "Which Ilkhanid city served as a cosmopolitan scholarly centre where Rashid al-Din compiled the Jami' al-Tawarikh around 1307?",
+      "questionType": "map_identification",
+      "difficulty": "standard",
+      "options": [
+        "Tabriz, in northwestern Iran",
+        "Frankfurt am Main, Germany",
+        "Champaran, Bihar",
+        "Vindolanda, Britain"
+      ],
+      "answer": "Tabriz, in northwestern Iran",
+      "explanation": "At Tabriz, Persian, Mongol, Chinese, and European scholars collaborated under Ilkhanid patronage.",
+      "bigSix": "evidence",
+      "competencyCode": "CBSE-11-T3",
+      "examTags": ["CBSE-11"]
+    },
+    {
+      "id": "rc-c11-nom-05",
+      "prompt": "Arrange these Mongol milestones from earliest to latest: 1. Ghazan Khan's Ilkhanid reforms, 2. Onon River quriltai names Genghis Khan, 3. Khwarazm campaign, 4. Secret History of the Mongols compiled.",
+      "questionType": "chronology",
+      "difficulty": "standard",
+      "options": ["2 → 3 → 4 → 1", "3 → 2 → 4 → 1", "2 → 4 → 3 → 1", "1 → 2 → 3 → 4"],
+      "answer": "2 → 3 → 4 → 1",
+      "explanation": "Quriltai (1206) → Khwarazm campaign (1219–21) → Secret History (c. 1240) → Ghazan Khan's reign (1295–1304).",
+      "bigSix": "continuity_change",
+      "competencyCode": "CBSE-11-T3",
+      "examTags": ["CBSE-11"]
+    },
+    {
+      "id": "rc-c11-nom-06",
+      "prompt": "What does the evolution of the term 'yasa' from Genghis Khan's administrative decrees to a shared royal code under his successors illustrate?",
+      "questionType": "source_inference",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Mongol rulers balanced ancestral steppe traditions with settled legal needs across China, Iran, and Russia",
+        "Genghis Khan copied the 1849 Frankfurt Constitution",
+        "Nomadic empires never changed their laws after 1206",
+        "Only Roman Latin law operated inside Karakorum"
+      ],
+      "answer": "Mongol rulers balanced ancestral steppe traditions with settled legal needs across China, Iran, and Russia",
+      "explanation": "Invoking Genghis Khan's yasa let diverse successors legitimise new urban policies while preserving Mongol cohesion.",
+      "bigSix": "continuity_change",
+      "competencyCode": "CBSE-11-T3",
+      "examTags": ["CBSE-11"]
+    }
+  ]
+}

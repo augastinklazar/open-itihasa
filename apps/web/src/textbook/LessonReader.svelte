@@ -44,6 +44,7 @@
   let unlockedPlates = $state<string[]>([]);
   let reflectionDraft = $state('');
   let reflectionSaved = $state(false);
+  let citationsOpen = $state(false);
   let viewMode = $state<'scroll' | 'step'>('scroll');
   let activeBeatIndex = $state(0);
   let activeStepIndex = $state(0);
@@ -65,6 +66,23 @@
     return () => { cancelled = true; };
   });
 
+  function tr(key: string, fallback: string, params?: Record<string, string | number>): string {
+    const val = t(key, params, $i18n.dict);
+    if (val !== key) return val;
+    if (!params) return fallback;
+    let out = fallback;
+    for (const [k, v] of Object.entries(params)) {
+      out = out.replaceAll(`{${k}}`, String(v));
+    }
+    return out;
+  }
+
+  function safeExternalUrl(raw?: string): string | null {
+    if (!raw) return null;
+    const trimmed = raw.trim();
+    return trimmed.startsWith('https://') || trimmed.startsWith('http://') ? trimmed : null;
+  }
+
   const compiledUnit = $derived(
     cartridge ? compileUnitLessons(cartridge, cartridge.lessons, settings.learningMode) : null,
   );
@@ -72,6 +90,16 @@
     compiledUnit ? Math.max(0, Math.min(compiledUnit.lessons.length - 1, Math.floor(lessonIndex))) : 0,
   );
   const lesson = $derived<CompiledLesson | null>(compiledUnit?.lessons[activeIndex] ?? null);
+  const effectiveAdvisory = $derived(
+    lesson?.contentAdvisory?.required
+      ? lesson.contentAdvisory
+      : cartridge?.meta.content_advisory?.required
+        ? cartridge.meta.content_advisory
+        : null,
+  );
+  const isTraumaInformed = $derived(Boolean(effectiveAdvisory?.required));
+  const chapterCitations = $derived(cartridge?.meta.citations ?? []);
+  const chapterSources = $derived(cartridge?.sources.sources ?? []);
 
   $effect(() => {
     void `${grade}:${slug}:${activeIndex}`;
@@ -258,13 +286,14 @@
     const profileId = settings.activeProfileId;
     const meta = cartridge.meta;
     const cards = lesson.compiledRetentionCards;
+    const awardXp = isTraumaInformed ? 0 : summary.xp;
     const shieldsUsed = summary.outcomes.filter((o) => !o.correct).length;
     const correctCount = summary.outcomes.filter((o) => o.correct).length;
     const totalCount = Math.max(1, summary.outcomes.length);
 
     try {
-      await upsertNodeProgress({ profileId, chapterId: meta.id, nodeIndex: activeIndex, completed: true, bestAccuracy: summary.accuracy, xpEarned: summary.xp });
-      updatedStats = await awardLessonCompletion({ profileId, xpEarned: summary.xp, shieldsUsed });
+      await upsertNodeProgress({ profileId, chapterId: meta.id, nodeIndex: activeIndex, completed: true, bestAccuracy: summary.accuracy, xpEarned: awardXp });
+      updatedStats = await awardLessonCompletion({ profileId, xpEarned: awardXp, shieldsUsed });
       const [existingChap, allNodes] = await Promise.all([getChapterProgress(profileId, meta.id), getChapterNodeProgress(profileId, meta.id)]);
 
       let bigSix: BigSixScores = existingChap?.bigSix ?? createEmptyBigSix();
@@ -304,7 +333,7 @@
         await upsertSRSItem(computeSrsSchedule(prev, quality, profileId, card.id, meta.id, now));
       }
 
-      playChime('rank_up', settings.sfxVolume);
+      playChime(isTraumaInformed ? 'discover' : 'rank_up', settings.sfxVolume);
       if (typeof window !== 'undefined') window.dispatchEvent(new CustomEvent('oi-stats-updated'));
     } catch {
       // Keep completion card interactive if IndexedDB is restricted.
@@ -365,15 +394,20 @@
             aria-pressed={viewMode === 'step'}
             onclick={() => switchViewMode('step')}
           >
-            Story Step Mode
+            {t('textbook.storyStepMode', undefined, $i18n.dict)}
           </button>
         </div>
       </div>
 
-      <div class="lesson-stepper" aria-label="Scratch to Pro journey stages">
-        {#each ['Live Scene', 'Interactive Story', 'Check-In', 'Retention & Pro Mastery'] as label, i (label)}
+      <div class="lesson-stepper" role="list" aria-label="Scratch to Pro journey stages">
+        {#each [
+          t('textbook.stageScene', undefined, $i18n.dict),
+          t('textbook.stageStory', undefined, $i18n.dict),
+          t('textbook.stageCheckIn', undefined, $i18n.dict),
+          t('textbook.stageRetention', undefined, $i18n.dict),
+        ] as label, i (i)}
           {@const stepNum = i + 1}
-          <div class="lesson-step-pill" class:is-active={currentStage === stepNum} class:is-done={currentStage > stepNum || Boolean(completionSummary)}>
+          <div role="listitem" class="lesson-step-pill" class:is-active={currentStage === stepNum} class:is-done={currentStage > stepNum || Boolean(completionSummary)}>
             <span class="step-pill-num">{stepNum}.</span>
             <span class="step-pill-text">{label}</span>
           </div>
@@ -382,23 +416,49 @@
     </header>
 
     <div class="reader-intro-stack">
-      {#if lesson.contentAdvisory?.required}
+      {#if cartridge.meta.edition_status === 'under_revision'}
+        <section
+          class="advisory-banner revision-banner"
+          role="note"
+          aria-label={tr('textbook.underRevisionBanner', 'NCERT Edition Revision Advisory')}
+        >
+          <div class="revision-head">
+            <span class="brass-badge">{t('status.under_revision', undefined, $i18n.dict)}</span>
+            <strong class="revision-title">{tr('textbook.underRevisionTitle', 'Class 8 Part 2 Archival Revision Notice')}</strong>
+          </div>
+          <p class="advisory-summary">
+            {cartridge.meta.statusNote ??
+              tr(
+                'textbook.underRevisionFallback',
+                'NCERT placed Class 8 Exploring Society Part 2 under revision following the Supreme Court Judiciary-chapter directive; historical sources and plates remain preserved for reference.',
+              )}
+          </p>
+        </section>
+      {/if}
+
+      {#if effectiveAdvisory?.required}
         <section class="advisory-banner advisory-box" aria-label="Trauma-informed study context">
-          <span class="brass-badge">Reflective Study Context</span>
-          <p class="advisory-summary">{lesson.contentAdvisory.summary}</p>
-          <p class="advisory-prompt"><strong>Reflection:</strong> {lesson.contentAdvisory.reflectionPrompt}</p>
+          <span class="brass-badge">{tr('textbook.reflectiveContextBadge', 'Reflective Study Context')}</span>
+          <p class="advisory-summary">{effectiveAdvisory.summary}</p>
+          <p class="advisory-prompt"><strong>{tr('textbook.reflectionLabel', 'Reflection')}:</strong> {effectiveAdvisory.reflectionPrompt}</p>
           <div class="advisory-input-row">
             <label for="reader-reflection" class="sr-only">Optional Field Journal reflection</label>
-            <textarea id="reader-reflection" rows="2" bind:value={reflectionDraft} placeholder="Optional reflection saved privately to your Field Journal…"></textarea>
+            <textarea id="reader-reflection" rows="2" bind:value={reflectionDraft} placeholder={tr('textbook.journalPlaceholder', 'Optional reflection saved privately to your Field Journal…')}></textarea>
             <div class="advisory-actions">
-              <Button variant="secondary" size="sm" disabled={!reflectionDraft.trim()} onclick={() => void saveReflection()}>Save to Field Journal</Button>
-              {#if reflectionSaved}<span class="saved-badge" role="status">Saved</span>{/if}
+              <Button variant="secondary" size="sm" disabled={!reflectionDraft.trim()} onclick={() => void saveReflection()}>{tr('retention.saveJournal', 'Save to Field Journal')}</Button>
+              {#if reflectionSaved}<span class="saved-badge" role="status">{tr('textbook.savedBadge', 'Saved')}</span>{/if}
             </div>
           </div>
         </section>
       {/if}
 
-      <WhenWhereBar anchor={lesson.anchor} lessonTitle={lesson.title} kind={lesson.kind} durationMin={lesson.durationMin} />
+      <WhenWhereBar
+        anchor={lesson.anchor}
+        lessonTitle={lesson.title}
+        kind={lesson.kind}
+        durationMin={lesson.durationMin}
+        editionStatus={cartridge.meta.edition_status}
+      />
       <p class="glossary-hint">{t('textbook.glossaryTip', undefined, $i18n.dict)}</p>
     </div>
 
@@ -511,6 +571,7 @@
                 prompt={lesson.retentionPrompt}
                 learningMode={settings.learningMode}
                 inkStoryJson={cartridge.inkStory}
+                contentAdvisory={effectiveAdvisory ?? undefined}
                 onComplete={handleRetentionComplete}
               />
             {/key}
@@ -525,12 +586,25 @@
           <Card variant="folio" padding="lg" class="complete-card reveal-up">
             <div class="complete-top">
               <div>
-                <span class="brass-badge">Lesson Complete</span>
+                <span class="brass-badge">
+                  {isTraumaInformed
+                    ? tr('retention.fieldJournalSummary', 'Field Journal Reflection')
+                    : tr('textbook.lessonComplete', 'Lesson Complete')}
+                </span>
                 <h2 class="font-serif complete-title">{lesson.title}</h2>
-                <p class="complete-sub">
-                  +{completionSummary.xp} XP · {completionSummary.accuracy}% accuracy ·
-                  {updatedStats ? `${updatedStats.streakDays}-day streak` : 'Progress saved'}
-                </p>
+                {#if isTraumaInformed}
+                  <p class="complete-sub">
+                    {tr('retention.reflectiveCompletionNote', '{count} archival checks reviewed · {accuracy}% evidence match · Saved in Field Journal', {
+                      count: completionSummary.outcomes.length,
+                      accuracy: completionSummary.accuracy,
+                    })}
+                  </p>
+                {:else}
+                  <p class="complete-sub">
+                    +{completionSummary.xp} XP · {completionSummary.accuracy}% accuracy ·
+                    {updatedStats ? `${updatedStats.streakDays}-day streak` : 'Progress saved'}
+                  </p>
+                {/if}
               </div>
               <ProgressRing value={completionSummary.accuracy} max={100} size={76} strokeWidth={6} tone={completionSummary.accuracy >= 70 ? 'emerald' : 'brass'} />
             </div>
@@ -545,10 +619,79 @@
               {:else}
                 <Button variant="primary" onclick={() => navigate({ name: 'museum' })}>Explore Sangrahalaya →</Button>
               {/if}
-              <Button variant="secondary" onclick={() => navigate({ name: 'home' })}>Back to Path</Button>
-              <Button variant="ghost" onclick={() => navigate({ name: 'journal' })}>Field Journal</Button>
+              <Button variant="secondary" onclick={() => navigate({ name: 'home' })}>{t('nav.backToLab', undefined, $i18n.dict)}</Button>
+              <Button variant="ghost" onclick={() => navigate({ name: 'journal' })}>{t('nav.journal', undefined, $i18n.dict)}</Button>
             </div>
           </Card>
+        {/if}
+
+        {#if chapterCitations.length > 0 || chapterSources.length > 0}
+          <section class="provenance-drawer folio-card" aria-label={tr('textbook.scholarlyCitations', 'Scholarly & Archival Citations')}>
+            <button
+              type="button"
+              class="provenance-toggle"
+              aria-expanded={citationsOpen}
+              onclick={() => {
+                citationsOpen = !citationsOpen;
+                playChime('tap', settings.sfxVolume);
+              }}
+            >
+              <div class="provenance-toggle-meta">
+                <span class="brass-badge">{tr('textbook.provenanceBadge', 'Archival Provenance')}</span>
+                <span class="provenance-heading font-serif">
+                  {tr('textbook.scholarlyCitations', 'Scholarly & Archival Citations')}
+                  ({chapterCitations.length + chapterSources.length})
+                </span>
+              </div>
+              <span class="provenance-chevron" aria-hidden="true">{citationsOpen ? '−' : '+'}</span>
+            </button>
+
+            {#if citationsOpen}
+              <div class="provenance-panel reveal-up">
+                {#if chapterCitations.length > 0}
+                  <div class="provenance-group">
+                    <h3 class="provenance-subhead">{tr('textbook.verifiedBibliography', 'Verified Reference Works & Archives')}</h3>
+                    <ul class="citation-list">
+                      {#each chapterCitations as cit (`${cit.title}-${cit.yearOrEdition}`)}
+                        {@const href = safeExternalUrl(cit.url)}
+                        <li class="citation-item">
+                          <span class="citation-title">
+                            {#if href}
+                              <a {href} target="_blank" rel="noopener noreferrer">{cit.title}</a>
+                            {:else}
+                              {cit.title}
+                            {/if}
+                          </span>
+                          <span class="citation-meta">
+                            {cit.authorOrBody} · {cit.archiveOrPublisher} ({cit.yearOrEdition})
+                          </span>
+                        </li>
+                      {/each}
+                    </ul>
+                  </div>
+                {/if}
+
+                {#if chapterSources.length > 0}
+                  <div class="provenance-group">
+                    <h3 class="provenance-subhead">{tr('textbook.primarySourceProvenance', 'Primary Source Provenance')}</h3>
+                    <ul class="citation-list">
+                      {#each chapterSources as src (src.id)}
+                        <li class="citation-item">
+                          <span class="citation-title">{src.title} ({src.dateLabel}, {src.origin})</span>
+                          <span class="citation-meta">{src.provenance}</span>
+                          {#if src.sourceCitation}
+                            <span class="citation-inline-ref">
+                              <strong>{tr('textbook.citationLabel', 'Citation')}:</strong> {src.sourceCitation}
+                            </span>
+                          {/if}
+                        </li>
+                      {/each}
+                    </ul>
+                  </div>
+                {/if}
+              </div>
+            {/if}
+          </section>
         {/if}
 
         {#if compiledUnit.crossChapterLinks.length > 0}
@@ -650,7 +793,13 @@
   .beat-slot {
     min-width: 0;
     border-radius: var(--radius-md);
-    transition: opacity 260ms var(--ease-out-quint), transform 260ms var(--ease-out-quint);
+    transition: opacity 260ms var(--ease-effects, cubic-bezier(0.2, 0, 0, 1)),
+      transform 280ms var(--ease-spring-spatial, cubic-bezier(0.34, 1.45, 0.64, 1)),
+      box-shadow 220ms var(--ease-effects, cubic-bezier(0.2, 0, 0, 1));
+  }
+
+  .beat-slot.is-active-beat {
+    box-shadow: 0 0 0 1px rgba(158, 120, 35, 0.35);
   }
 
   .step-mode-shell {
@@ -683,6 +832,7 @@
     font-family: var(--font-mono);
     font-size: 0.82rem;
     font-weight: 600;
+    font-variant-numeric: tabular-nums;
     color: var(--ink-secondary);
   }
 
@@ -699,6 +849,15 @@
     width: 100%;
   }
 
+  .revision-banner {
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+    border-color: var(--accent-brass);
+    border-inline-start-color: var(--accent-terracotta);
+  }
+  .revision-head { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; }
+  .revision-title { font-size: 0.96rem; color: var(--ink-primary); }
   .advisory-box { display: flex; flex-direction: column; gap: 0.5rem; }
   .advisory-summary, .advisory-prompt { margin: 0; font-size: 0.94rem; }
   .advisory-input-row textarea {
@@ -711,18 +870,52 @@
   .stage-divider { display: flex; align-items: center; }
   .complete-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; }
   .complete-title { margin: 0.35rem 0 0.2rem; font-size: 1.35rem; }
-  .complete-sub, .plate-note { margin: 0.25rem 0 0; color: var(--ink-secondary); font-size: 0.94rem; }
+  .complete-sub, .plate-note { margin: 0.25rem 0 0; color: var(--ink-secondary); font-size: 0.94rem; font-variant-numeric: tabular-nums; }
   .complete-actions { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1rem; }
-  .cross-links-box { padding: 1rem 1.1rem; border-radius: var(--radius-md); border: 1px solid var(--border-manuscript); background-color: var(--bg-folio); }
+
+  .provenance-drawer { padding: 0; overflow: hidden; min-width: 0; }
+  .provenance-toggle {
+    display: flex; align-items: center; justify-content: space-between; gap: 0.75rem;
+    width: 100%; min-height: var(--touch-target); padding: 0.85rem 1.1rem;
+    border: 0; background: transparent; color: var(--ink-primary); text-align: start; cursor: pointer;
+    transition: background-color 160ms var(--ease-effects, cubic-bezier(0.2, 0, 0, 1));
+  }
+  .provenance-toggle:hover { background-color: rgba(158, 120, 35, 0.08); }
+  .provenance-toggle-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; min-width: 0; }
+  .provenance-heading { font-size: 1.02rem; font-weight: 700; color: var(--brand-indigo); }
+  .provenance-chevron { font-family: var(--font-mono); font-size: 1.1rem; font-weight: 700; color: var(--brand-indigo); flex-shrink: 0; }
+  .provenance-panel {
+    padding: 0 1.1rem 1rem;
+    border-top: 1px dashed var(--border-manuscript);
+    display: grid;
+    gap: 0.9rem;
+  }
+  .provenance-group { display: grid; gap: 0.45rem; padding-top: 0.75rem; }
+  .provenance-subhead { margin: 0; font-family: var(--font-mono); font-size: 0.76rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-muted); }
+  .citation-list { margin: 0; padding-inline-start: 1.1rem; display: grid; gap: 0.55rem; }
+  .citation-item { display: grid; gap: 0.15rem; font-size: 0.9rem; color: var(--ink-primary); min-width: 0; overflow-wrap: anywhere; }
+  .citation-title { font-weight: 700; }
+  .citation-meta { font-size: 0.84rem; color: var(--ink-secondary); }
+  .citation-inline-ref { font-size: 0.82rem; color: var(--ink-muted); }
+
+  .cross-links-box { padding: 1rem 1.1rem; border-radius: var(--radius-md); border: 1px solid var(--border-manuscript); background-color: var(--bg-folio); min-width: 0; }
   .cross-title { margin: 0 0 0.65rem; font-size: 1.08rem; }
   .cross-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 0.6rem; }
   .cross-chip {
     display: flex; flex-direction: column; gap: 0.25rem; padding: 0.7rem 0.85rem; border-radius: var(--radius-sm);
     border: 1px solid var(--border-brass); background-color: var(--bg-card); color: var(--ink-primary); text-align: start; cursor: pointer;
-    transition: transform 140ms var(--ease-out-quint), border-color 160ms var(--ease-out-quint);
+    transition: transform 180ms var(--ease-spring-spatial, cubic-bezier(0.34, 1.45, 0.64, 1)), border-color 160ms var(--ease-effects, cubic-bezier(0.2, 0, 0, 1));
   }
-  .cross-chip:hover { border-color: var(--brand-indigo); }
+  .cross-chip:hover { border-color: var(--brand-indigo); transform: translateY(-1px); }
   .cross-chip:active { transform: scale(0.97); }
   .cross-chip strong { color: var(--brand-indigo); font-size: 0.9rem; }
   .cross-chip span { font-size: 0.84rem; color: var(--ink-secondary); }
+
+  @media (prefers-reduced-motion: reduce) {
+    .lesson-pill, .beat-slot, .provenance-toggle, .cross-chip { transition-duration: 0.01ms !important; }
+  }
+  :global([data-reduced-motion='true']) .lesson-pill,
+  :global([data-reduced-motion='true']) .beat-slot,
+  :global([data-reduced-motion='true']) .provenance-toggle,
+  :global([data-reduced-motion='true']) .cross-chip { transition-duration: 0.01ms !important; }
 </style>

@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" role="img" aria-labelledby="title-17 desc-17">
+  <title id="title-17">Ain-i-Akbari Agrarian Revenue Folio &amp; Persian-Wheel Irrigation</title>
+  <desc id="desc-17">Archival plate reconstructing a 1590s Mughal kitābkhāna folio of the Ain-i-Akbari with Nastaliq revenue tables (Zabt and Dahsala), opaque-watercolour agrarian field scene with a Persian wheel (saqiya), and gilded marginal border.</desc>
+  <defs>
+    <linearGradient id="folioGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6E5B6"/>
+      <stop offset="100%" stop-color="#DFC484"/>
+    </linearGradient>
+    <linearGradient id="lapisSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E437A"/>
+      <stop offset="100%" stop-color="#4875AE"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="560" fill="#FBF7EE"/>
+  <rect x="18" y="18" width="764" height="524" fill="none" stroke="#9E7B2F" stroke-width="2"/>
+  <rect x="24" y="24" width="752" height="512" fill="none" stroke="#1B365D" stroke-width="1"/>
+
+  <text x="44" y="54" font-family="Georgia, serif" font-size="11" letter-spacing="2.4" fill="#9E7B2F" font-weight="bold">PLATE XVII · MUGHAL STATE ARCHIVES · c. 1590–1598 CE</text>
+  <text x="44" y="82" font-family="Georgia, serif" font-size="22" fill="#1B365D" font-weight="bold">Ain-i-Akbari Folio &amp; Agrarian Survey (Zabt)</text>
+  <line x1="44" y1="94" x2="756" y2="94" stroke="#9E7B2F" stroke-width="1.2"/>
+
+  <!-- Left: Kitabkhana Illuminated Folio -->
+  <g transform="translate(46, 114)">
+    <rect x="0" y="0" width="336" height="344" rx="4" fill="url(#folioGold)" stroke="#8A641E" stroke-width="2"/>
+    <rect x="14" y="14" width="308" height="316" fill="#FBF5E6" stroke="#1B365D" stroke-width="1.4"/>
+
+    <!-- Top Text Cartouche -->
+    <rect x="28" y="26" width="280" height="44" fill="#FAF0D7" stroke="#9E7B2F"/>
+    <text x="168" y="44" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#1B365D" font-weight="bold">BOOK III · AIN-I-AKBARI (ABU’L FAZL, c. 1595)</text>
+    <text x="168" y="60" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5A4223">Land classification: Polaj, Parauti, Chachar, Banjar</text>
+
+    <!-- Miniature Agrarian Panel: Lapis Sky, Terraced Fields, Saqiya Wheel -->
+    <g transform="translate(28, 82)">
+      <rect x="0" y="0" width="280" height="196" fill="#D5D8B3" stroke="#7A5A2F" stroke-width="1.4"/>
+      <rect x="0" y="0" width="280" height="44" fill="url(#lapisSky)"/>
+      <!-- Gold Sun & Mughal Stylized Clouds -->
+      <circle cx="240" cy="22" r="10" fill="#F3C64F"/>
+      <path d="M 36 22 Q 52 10 68 22 T 100 22" fill="none" stroke="#E8DEC8" stroke-width="2"/>
+
+      <!-- Irrigated Crop Plots -->
+      <path d="M 0 118 L 280 96 L 280 196 L 0 196 Z" fill="#829D5C" stroke="#4D6133"/>
+      <line x1="16" y1="140" x2="180" y2="124" stroke="#4D6133" stroke-width="1.5"/>
+      <line x1="16" y1="162" x2="180" y2="146" stroke="#4D6133" stroke-width="1.5"/>
+
+      <!-- Persian Wheel (Rahat / Saqiya) -->
+      <g transform="translate(216, 118)">
+        <circle cx="0" cy="0" r="28" fill="none" stroke="#6E4420" stroke-width="3.2"/>
+        <circle cx="0" cy="0" r="5" fill="#6E4420"/>
+        <path d="M -28 0 L 28 0 M 0 -28 L 0 28 M -20 -20 L 20 20 M -20 20 L 20 -20" stroke="#6E4420" stroke-width="1.6"/>
+        <!-- Clay Water Pots -->
+        <circle cx="0" cy="-28" r="4" fill="#B84A27"/>
+        <circle cx="28" cy="0" r="4" fill="#B84A27"/>
+        <circle cx="0" cy="28" r="4" fill="#B84A27"/>
+        <circle cx="-28" cy="0" r="4" fill="#B84A27"/>
+        <!-- Wooden Irrigation Channel -->
+        <rect x="-126" y="22" width="108" height="7" fill="#46729E" stroke="#2D4A66"/>
+      </g>
+    </g>
+
+    <!-- Bottom Revenue Register Summary -->
+    <rect x="28" y="286" width="280" height="32" fill="#FAF0D7" stroke="#9E7B2F"/>
+    <text x="168" y="306" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#1B365D" font-weight="bold">Measured in Bigha-i-Ilahi · Bamboo Jarib with Iron Rings</text>
+  </g>
+
+  <!-- Right: Revenue Table & Administrative Architecture -->
+  <g transform="translate(402, 114)">
+    <rect x="0" y="0" width="354" height="344" rx="4" fill="#F4EDE0" stroke="#9E7B2F" stroke-width="1.4"/>
+    <text x="177" y="24" text-anchor="middle" font-family="Georgia, serif" font-size="12" fill="#1B365D" font-weight="bold">DAHSALA &amp; AGRARIAN GAZETTEER</text>
+    <line x1="16" y1="34" x2="338" y2="34" stroke="#D1C2A5"/>
+
+    <!-- Structured Land Categories Table -->
+    <g transform="translate(18, 48)" font-family="sans-serif">
+      <rect x="0" y="0" width="318" height="24" fill="#1B365D"/>
+      <text x="10" y="16" font-size="9.5" fill="#FBF7EE" font-weight="bold">LAND CLASS</text>
+      <text x="112" y="16" font-size="9.5" fill="#FBF7EE" font-weight="bold">CULTIVATION CYCLE</text>
+
+      <rect x="0" y="24" width="318" height="28" fill="#FBF7EE" stroke="#D1C2A5"/>
+      <text x="10" y="42" font-size="9.5" fill="#1B365D" font-weight="bold">Polaj</text>
+      <text x="112" y="42" font-size="9" fill="#3D3122">Annually cropped, never left fallow</text>
+
+      <rect x="0" y="52" width="318" height="28" fill="#F4EDE0" stroke="#D1C2A5"/>
+      <text x="10" y="70" font-size="9.5" fill="#1B365D" font-weight="bold">Parauti</text>
+      <text x="112" y="70" font-size="9" fill="#3D3122">Rested 1–2 years to recover fertility</text>
+
+      <rect x="0" y="80" width="318" height="28" fill="#FBF7EE" stroke="#D1C2A5"/>
+      <text x="10" y="98" font-size="9.5" fill="#1B365D" font-weight="bold">Chachar</text>
+      <text x="112" y="98" font-size="9" fill="#3D3122">Fallow 3–4 years; graded tax relief</text>
+
+      <rect x="0" y="108" width="318" height="28" fill="#F4EDE0" stroke="#D1C2A5"/>
+      <text x="10" y="126" font-size="9.5" fill="#1B365D" font-weight="bold">Banjar</text>
+      <text x="112" y="126" font-size="9" fill="#3D3122">Uncultivated 5+ years; lowest slab</text>
+    </g>
+
+    <text x="18" y="212" font-family="sans-serif" font-size="10" fill="#1B365D" font-weight="bold">Key Agrarian Terms (16th–17th Century):</text>
+    <text x="18" y="230" font-family="sans-serif" font-size="9" fill="#3D3122">• Khud-kashta (resident) vs. Pahi-kashta (non-resident) peasants</text>
+    <text x="18" y="246" font-family="sans-serif" font-size="9" fill="#3D3122">• Jins-i-kamil (cash crops: cotton, sugarcane, indigo)</text>
+    <text x="18" y="262" font-family="sans-serif" font-size="9" fill="#3D3122">• Dastur schedules calculated silver jama per bigha</text>
+    <text x="18" y="278" font-family="sans-serif" font-size="9" fill="#3D3122">• Village panchayat &amp; muqaddam managed collective ponds</text>
+    <text x="18" y="294" font-family="sans-serif" font-size="9" fill="#3D3122">• Illustrated Akbarnama folios preserved in V&amp;A London</text>
+    <text x="18" y="310" font-family="sans-serif" font-size="9" fill="#3D3122">  (MS I.S. 2-1896) alongside imperial Dastur registers</text>
+  </g>
+
+  <line x1="44" y1="478" x2="756" y2="478" stroke="#D1C2A5"/>
+  <text x="44" y="502" font-family="monospace" font-size="10.5" fill="#5A4A35">ACCESSION: OI-ARCH-017 | ARCHIVE: FATEHPUR SIKRI / LAHORE IMPERIAL ATELIER | LICENSE: CC0-1.0</text>
+  <text x="44" y="520" font-family="sans-serif" font-size="10" fill="#7A6542">Open Itihasa Clean-Room Archival Reconstruction · Mughal Kitabkhana &amp; Revenue Gazetteer</text>
+</svg>

@@ -1,0 +1,80 @@
+{
+  "chapterId": "c10-ch01-nationalism-europe",
+  "basemap": "world-trade-routes",
+  "center": [12.0, 46.5],
+  "scale": 820,
+  "points": [
+    {
+      "id": "mp-eu-paris",
+      "name": "Paris (1789 & 1848)",
+      "lat": 48.8566,
+      "lon": 2.3522,
+      "category": "capital",
+      "era": "Revolutionary France",
+      "year": 1789,
+      "description": "Birthplace of the 1789 Declaration of Rights and the February 1848 uprising that sparked revolutions across Europe.",
+      "significance": "Catalyst for popular sovereignty and metric/legal reforms."
+    },
+    {
+      "id": "mp-eu-vienna",
+      "name": "Vienna (1815 Congress)",
+      "lat": 48.2082,
+      "lon": 16.3738,
+      "category": "capital",
+      "era": "Conservative Order",
+      "year": 1815,
+      "description": "Seat of Chancellor Metternich where victorious monarchies signed the 1815 Treaty of Vienna restoring conservative dynasties.",
+      "significance": "Redrew European borders to contain France and suppress liberal movements."
+    },
+    {
+      "id": "mp-eu-frankfurt",
+      "name": "Frankfurt am Main (1848–1849)",
+      "lat": 50.1109,
+      "lon": 8.6821,
+      "category": "monument",
+      "era": "1848 Liberal Revolution",
+      "year": 1848,
+      "description": "Site of St. Paul's Church (Paulskirche), where 831 elected deputies drafted the 28 March 1849 German constitution.",
+      "plateId": "europe-1848-charter",
+      "significance": "Landmark parliamentary blueprint for German unity and fundamental rights."
+    },
+    {
+      "id": "mp-eu-turin",
+      "name": "Turin / Piedmont-Sardinia (1861)",
+      "lat": 45.0703,
+      "lon": 7.6869,
+      "category": "capital",
+      "era": "Italian Unification",
+      "year": 1861,
+      "description": "Capital of Piedmont-Sardinia from which Count Cavour orchestrated alliances uniting northern and southern Italy under Victor Emmanuel II.",
+      "significance": "Anchor of the 1861 proclamation of the Kingdom of Italy."
+    },
+    {
+      "id": "mp-eu-sarajevo",
+      "name": "Sarajevo / Balkan Frontier (1871–1914)",
+      "lat": 43.8563,
+      "lon": 18.4131,
+      "category": "settlement",
+      "era": "Balkan Nationalism",
+      "year": 1914,
+      "description": "Multi-ethnic Balkan crossroads where Ottoman decline, Slavic nationalism, and Great Power rivalries converged before 1914.",
+      "significance": "Illustrates how aggressive nationalism and imperial alliances triggered World War I."
+    }
+  ],
+  "routes": [
+    {
+      "id": "rt-eu-1848-wave",
+      "name": "1848 Revolutionary Diffusion Corridor (Paris–Frankfurt–Vienna–Milan)",
+      "kind": "overland",
+      "coordinates": [
+        [2.3522, 48.8566],
+        [8.6821, 50.1109],
+        [16.3738, 48.2082],
+        [9.19, 45.4642]
+      ],
+      "era": "1848 CE",
+      "commodities": ["Constitutional Pamphlets", "Broadsheets"],
+      "description": "News of the February 1848 Paris uprising travelled along print and rail corridors within weeks to Frankfurt, Vienna, and Milan."
+    }
+  ]
+}

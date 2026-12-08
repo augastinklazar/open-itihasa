@@ -1,0 +1,437 @@
+{
+  "chapterId": "c12-t07-vijayanagara",
+  "version": "2026-27.4",
+  "crossChapterLinks": [
+    {
+      "chapterId": "c9-p2-ch03-resistance-resilience",
+      "grade": 9,
+      "slug": "resistance-and-resilience",
+      "title": "Resistance and Resilience (1000-1700 CE)",
+      "relation": "Connects Vijayanagara's southern architecture and agrarian tanks with wider Deccan statecraft."
+    },
+    {
+      "chapterId": "c12-t05-eyes-of-travellers",
+      "grade": 12,
+      "slug": "through-the-eyes-of-travellers",
+      "title": "Through the Eyes of Travellers",
+      "relation": "Compares Abdur Razzaq and Domingo Paes's Vijayanagara logs with Ibn Battuta and Bernier."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c12-vij-lesson-0",
+      "chapterId": "c12-t07-vijayanagara",
+      "grade": 12,
+      "slug": "imperial-capital-vijayanagara",
+      "lessonIndex": 0,
+      "kind": "concept",
+      "title": "Mackenzie's Map & Seven Rings of Stone",
+      "subtitle": "How water engineering and outer farm walls turned an arid granite basin into an empire",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1336–1500 CE & 1800 CE",
+        "region": "Hampi, Tungabhadra Basin (Karnataka)",
+        "yearsAgoLabel": "About 500–690 years ago",
+        "hookQuestion": "How do you keep a city of hundreds of thousands fed during a months-long desert siege?"
+      },
+      "blocks": [
+        {
+          "id": "c12-vij-l0-b1",
+          "kind": "story-beat",
+          "heading": "Rediscovering the City of Victory",
+          "body": "Founded in 1336 by Harihara and Bukka, Vijayanagara fell into ruin after 1565—yet Virupaksha temple priests preserved its memory. In 1800, engineer Colin Mackenzie drafted Hampi's first modern map by pairing field measurements with local traditions, inscriptions, and accounts by foreign envoys like Abdur Razzaq.",
+          "glossaryTerms": ["Vijayanagara"],
+          "audioNarration": "Founded in 1336 by Harihara and Bukka, Vijayanagara fell into ruin after 1565—yet Virupaksha temple priests preserved its memory. In 1800, engineer Colin Mackenzie drafted Hampi's first modern map by pairing field measurements with local traditions, inscriptions, and accounts by foreign envoys like Abdur Razzaq."
+        },
+        {
+          "id": "c12-vij-l0-b2",
+          "kind": "story-beat",
+          "heading": "Farms Inside Seven Fort Walls",
+          "body": "Hampi sat in an arid granite zone along the Tungabhadra. Engineers built the Kamalapuram tank and Hiriya canal, while wedge-shaped mortarless granite walls formed seven concentric rings—described by Abdur Razzaq in 1443 as enclosing whole irrigated agricultural fields so besieging armies could not starve the city.",
+          "glossaryTerms": ["Vijayanagara"],
+          "audioNarration": "Hampi sat in an arid granite zone along the Tungabhadra. Engineers built the Kamalapuram tank and Hiriya canal, while wedge-shaped mortarless granite walls formed seven concentric rings—described by Abdur Razzaq in 1443 as enclosing whole irrigated agricultural fields so besieging armies could not starve the city."
+        },
+        {
+          "id": "c12-vij-l0-voice1",
+          "kind": "primary-voice",
+          "speaker": "Abdur Razzaq Samarqandi (Timurid Envoy)",
+          "dateLabel": "1443 CE",
+          "originalQuote": "Between the first, second, and third fortification walls lie cultivated fields, gardens, and dwellings, watered by channels cut from the river.",
+          "plainEnglish": "A Persian ambassador noted that Vijayanagara's outer walls deliberately sheltered farmland and orchards alongside urban streets.",
+          "whyItMatters": "Explains why medieval sieges elsewhere starved cities in weeks, whereas Vijayanagara engineered urban food security into its fortification plan."
+        },
+        {
+          "id": "c12-vij-l0-qc1",
+          "kind": "quick-check",
+          "question": "Why did Vijayanagara's builders fit wedge-shaped granite blocks together without using mortar?",
+          "options": [
+            "Precision-cut wedge blocks locked naturally under gravity, creating durable ramparts around packed earth rubble",
+            "Because stone blocks were imported from Rome by sea",
+            "Because mortar did not exist anywhere in Eurasia"
+          ],
+          "answer": "Precision-cut wedge blocks locked naturally under gravity, creating durable ramparts around packed earth rubble",
+          "encouragingFeedback": "Sharp structural insight! Dry-fitted wedge masonry let massive fort walls withstand weight and erosion for centuries.",
+          "examPrecisionNote": "CUET 314 Anchor: Four Vijayanagara dynasties—Sangama (1336–1485), Saluva (1485–1503), Tuluva (1503–1570), Aravidu (post-1570)."
+        }
+      ],
+      "retentionPrompt": "Catch the mortarless-wall glitch and assemble Colin Mackenzie's 1800 Hampi survey note.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c12-vij-tg-02"
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c12-vij-bf-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c12-vij-l0-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Founded in 1336 CE by Harihara and Bukka, Vijayanagara was surveyed in 1800 CE by Colin Mackenzie using ruins and priest accounts.",
+          "The Hiriya canal, Kamalapuram tank, and stepped masonry tanks sustained a major capital in an arid granite zone.",
+          "Seven mortarless granite fort rings enclosed agricultural fields to protect harvests during prolonged sieges."
+        ],
+        "examPrecisionNote": "UPSC Prelims Note: Also remember Colin Mackenzie became the first Surveyor-General of India in 1815."
+      }
+    },
+    {
+      "id": "c12-vij-lesson-1",
+      "chapterId": "c12-t07-vijayanagara",
+      "grade": 12,
+      "slug": "imperial-capital-vijayanagara",
+      "lessonIndex": 1,
+      "kind": "concept",
+      "title": "Krishnadevaraya, Amara-Nayakas & Goa Horses",
+      "subtitle": "How maritime cavalry trade and regional military governors powered Tuluva expansion—until 1565",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1509–1565 CE",
+        "region": "Hampi, Goa, Talikota & Penukonda",
+        "yearsAgoLabel": "About 460–515 years ago",
+        "hookQuestion": "Why did a South Indian emperor write a Telugu poem advising kings to treat foreign horse merchants like prized allies?"
+      },
+      "blocks": [
+        {
+          "id": "c12-vij-l1-b1",
+          "kind": "story-beat",
+          "heading": "Tuluva Zenith & Horse Diplomacy",
+          "body": "Under Tuluva emperor Krishnadevaraya (1509–1529), Vijayanagara expanded across the Raichur doab and defeated Orissa. In his Telugu treatise Amuktamalyada, he urged kings to welcome overseas merchants at ports like Goa so Arabian warhorses never reached rival Deccan Sultanates first, while building Nagalapuram township and temple gopurams.",
+          "glossaryTerms": ["Vijayanagara"],
+          "audioNarration": "Under Tuluva emperor Krishnadevaraya (1509–1529), Vijayanagara expanded across the Raichur doab and defeated Orissa. In his Telugu treatise Amuktamalyada, he urged kings to welcome overseas merchants at ports like Goa so Arabian warhorses never reached rival Deccan Sultanates first, while building Nagalapuram township and temple gopurams."
+        },
+        {
+          "id": "c12-vij-l1-b2",
+          "kind": "story-beat",
+          "heading": "Amara-Nayakas & the 1565 Turning Point",
+          "body": "Much like Sultanate iqta holders, military commanders called Amara-Nayakas received revenue districts to fund horses, elephants, and tank repairs. Yet after Krishnadevaraya died, regent Rama Raya's risky interference in Sultanate rivalries united Bijapur, Ahmadnagar, and Golconda—crushing Vijayanagara at Rakshasi-Tangadi (Talikota) on 23 January 1565.",
+          "glossaryTerms": ["Amara-Nayaka"],
+          "audioNarration": "Much like Sultanate iqta holders, military commanders called Amara-Nayakas received revenue districts to fund horses, elephants, and tank repairs. Yet after Krishnadevaraya died, regent Rama Raya's risky interference in Sultanate rivalries united Bijapur, Ahmadnagar, and Golconda—crushing Vijayanagara at Rakshasi-Tangadi (Talikota) on 23 January 1565."
+        },
+        {
+          "id": "c12-vij-l1-map1",
+          "kind": "map-story",
+          "title": "From Goa Horse Ports to Hampi, Talikota & Penukonda",
+          "basemap": "india-physical-relief",
+          "intro": "Track how cavalry supply corridors, the 1565 battlefield, and Aravidu-Nayaka relocations reshaped South India.",
+          "layers": [
+            {
+              "id": "vijayanagara-corridor",
+              "label": "Trade & Relocation Arc",
+              "caption": "Goa supplied warhorses to Hampi; after Talikota (1565), Aravidus moved south to Penukonda and Nayakas ruled Thanjavur.",
+              "showRivers": true,
+              "showPoints": true,
+              "showRoutes": true
+            }
+          ],
+          "points": [
+            {
+              "id": "mp-c12-goa",
+              "name": "Goa",
+              "lat": 15.4909,
+              "lon": 73.8278,
+              "category": "port",
+              "era": "16th c. CE",
+              "year": 1510,
+              "description": "West coast horse-import hub feeding Vijayanagara cavalry."
+            },
+            {
+              "id": "mp-c12-hampi",
+              "name": "Vijayanagara (Hampi)",
+              "lat": 15.335,
+              "lon": 76.46,
+              "category": "capital",
+              "era": "1336–1565 CE",
+              "year": 1509,
+              "description": "Imperial capital on the Tungabhadra."
+            },
+            {
+              "id": "mp-c12-talikota",
+              "name": "Rakshasi-Tangadi (Talikota)",
+              "lat": 16.47,
+              "lon": 76.31,
+              "category": "battle",
+              "era": "1565 CE",
+              "year": 1565,
+              "description": "Battlefield where Deccan Sultanate coalition defeated Rama Raya."
+            },
+            {
+              "id": "mp-c12-penukonda",
+              "name": "Penukonda",
+              "lat": 14.083,
+              "lon": 77.593,
+              "category": "capital",
+              "era": "Post-1565",
+              "year": 1567,
+              "description": "Southern refuge capital of the Aravidu dynasty."
+            }
+          ],
+          "routes": [
+            {
+              "id": "rt-c12-goa-hampi-penukonda",
+              "name": "Goa–Hampi–Penukonda Corridor",
+              "kind": "overland",
+              "coordinates": [
+                [73.8278, 15.4909],
+                [76.46, 15.335],
+                [77.593, 14.083],
+                [79.1378, 10.787]
+              ],
+              "era": "16th Century CE",
+              "commodities": ["Warhorses", "Textiles"],
+              "description": "Western supply link and post-1565 southward shift."
+            }
+          ]
+        },
+        {
+          "id": "c12-vij-l1-qc1",
+          "kind": "quick-check",
+          "question": "What happened to the Amara-Nayaka governors after the 1565 Battle of Rakshasi-Tangadi weakened central Vijayanagara?",
+          "options": [
+            "Many powerful Nayakas carved out autonomous successor kingdoms in Madurai, Thanjavur, and Gingee while preserving royal architectural traditions",
+            "Every Nayaka sailed away to Portugal",
+            "Amara-Nayakas dismantled all South Indian irrigation tanks"
+          ],
+          "answer": "Many powerful Nayakas carved out autonomous successor kingdoms in Madurai, Thanjavur, and Gingee while preserving royal architectural traditions",
+          "encouragingFeedback": "Exact political continuity! Even after Hampi's sack, Vijayanagara's administrative and temple culture thrived southward.",
+          "examPrecisionNote": "CUET 314 Key: Kudirai Chettis (local horse merchants) earlier controlled coastal horse trade before Portuguese arrival in 1498–1510."
+        }
+      ],
+      "retentionPrompt": "Trace the post-1565 relocation chain and weigh Krishnadevaraya's Goa horse-trade dilemma.",
+      "retentionCards": [
+        {
+          "type": "domino-chain",
+          "cardId": "c12-vij-dc-02"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c12-vij-dil-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c12-vij-l1-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Krishnadevaraya (1509–29) combined military victory with Amuktamalyada statecraft and overseas Goa horse trade.",
+          "Amara-Nayaka commanders collected agrarian dues to maintain cavalry, elephants, and local irrigation tanks.",
+          "After the 1565 defeat at Rakshasi-Tangadi, Aravidus moved south to Penukonda while Nayakas founded autonomous courts."
+        ],
+        "examPrecisionNote": "UPSC Prelims Contrast: Compare Krishnadevaraya's careful alliance diplomacy with Rama Raya's reckless 1550s balance-of-power gambits that provoked the 1565 coalition."
+      }
+    },
+    {
+      "id": "c12-vij-lesson-2",
+      "chapterId": "c12-t07-vijayanagara",
+      "grade": 12,
+      "slug": "imperial-capital-vijayanagara",
+      "lessonIndex": 2,
+      "kind": "concept",
+      "title": "Sacred Centre, Lotus Mahal & Mahanavami Dibba",
+      "subtitle": "Reading Hampi's royal pageants, raya gopurams, and Indo-Islamic arched architecture",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "15th–16th Century CE",
+        "region": "Hampi Royal Centre & Sacred Centre",
+        "yearsAgoLabel": "About 500 years ago",
+        "hookQuestion": "Why does a Hindu king's pavilion in Hampi display Deccan Sultanate cusped arches beneath Dravida towers?"
+      },
+      "blocks": [
+        {
+          "id": "c12-vij-l2-b1",
+          "kind": "story-beat",
+          "heading": "Royal Pageants & Raya Gopurams",
+          "body": "Hampi combined a Sacred Centre (Virupaksha and Vitthala temples with towering raya gopurams and the granite Garuda stone chariot) and a Royal Centre featuring the 40-foot Mahanavami Dibba platform—where Domingo Paes watched kings review Amara-Nayaka tributes, parades, and autumn festivals atop vanished wooden pavilions.",
+          "glossaryTerms": ["Vijayanagara"],
+          "audioNarration": "Hampi combined a Sacred Centre (Virupaksha and Vitthala temples with towering raya gopurams and the granite Garuda stone chariot) and a Royal Centre featuring the 40-foot Mahanavami Dibba platform—where Domingo Paes watched kings review Amara-Nayaka tributes, parades, and autumn festivals atop vanished wooden pavilions."
+        },
+        {
+          "id": "c12-vij-l2-b2",
+          "kind": "story-beat",
+          "heading": "Cosmopolitan Stones in the Zenana",
+          "body": "Inside the Royal Centre, secular pavilions abandoned rigid isolation: the two-storey Lotus Mahal and nearby Elephant Stables blended Sultanate cusped arches and vaulted domes with stepped Dravida roof towers. Vijayanagara kings even styled themselves 'Hindu Suratrana'—literally Sultan among Hindu kings—showing shared courtly vocabulary.",
+          "glossaryTerms": ["Vijayanagara", "Amara-Nayaka"],
+          "audioNarration": "Inside the Royal Centre, secular pavilions abandoned rigid isolation: the two-storey Lotus Mahal and nearby Elephant Stables blended Sultanate cusped arches and vaulted domes with stepped Dravida roof towers. Vijayanagara kings even styled themselves 'Hindu Suratrana'—literally Sultan among Hindu kings—showing shared courtly vocabulary."
+        },
+        {
+          "id": "c12-vij-l2-lens1",
+          "kind": "artifact-lens",
+          "title": "Inspect Hampi's Lotus Mahal & Vitthala Garuda Stone Chariot",
+          "plateId": "vijayanagara-lotus-mahal",
+          "intro": "Examine the architectural fusion inside the Zenana Enclosure beside Tuluva temple sculpture.",
+          "pins": [
+            {
+              "id": "pin-c12-vij-cusped",
+              "x": 268,
+              "y": 270,
+              "label": "Indo-Islamic Cusped Arches",
+              "insight": "Built of brick and lime plaster, multi-lobed foliated arches show Vijayanagara patrons actively borrowing Deccan Sultanate vaulting.",
+              "examNote": "Modern 19th-century name 'Lotus Mahal' may have been a royal council pavilion rather than strictly a women's retreat."
+            },
+            {
+              "id": "pin-c12-vij-dravida",
+              "x": 268,
+              "y": 175,
+              "label": "Stepped Pyramidal Dravida Towers",
+              "insight": "Dravida stepped superstructures above Sultanate arcades embody Vijayanagara's hybrid cosmopolitan royal aesthetic.",
+              "examNote": "Contrast secular lime-plaster brick halls with granite Sacred Centre shrines."
+            },
+            {
+              "id": "pin-c12-vij-chariot",
+              "x": 629,
+              "y": 235,
+              "label": "Vitthala Garuda Stone Chariot",
+              "insight": "A granite shrine sculpted like a temple processional ratha with carved wheels along a colonnaded bazaar street.",
+              "examNote": "Vitthala worship also reflects cultural links across Maharashtra (Pandharpur) and Karnataka."
+            }
+          ]
+        },
+        {
+          "id": "c12-vij-l2-qc1",
+          "kind": "quick-check",
+          "question": "Why does the Hazara Rama Temple standing inside the Royal Centre complicate a neat separation between 'Royal' and 'Sacred' zones at Hampi?",
+          "options": [
+            "Royal rituals drew legitimacy from temple worship, and temples like Hazara Rama stood right inside the royal compound while bazaars lined sacred streets",
+            "Hazara Rama was built exclusively for Portuguese merchants",
+            "No temples existed anywhere inside Vijayanagara"
+          ],
+          "answer": "Royal rituals drew legitimacy from temple worship, and temples like Hazara Rama stood right inside the royal compound while bazaars lined sacred streets",
+          "encouragingFeedback": "Exact spatial observation! Sacred authority and royal politics overlapped tightly across Hampi's landscape.",
+          "examPrecisionNote": "CUET 314 Nuance: Virupaksha (Shiva) and Pampadevi anchored the northern Sacred Centre, yet Vaishnava Vitthala and Hazara Rama temples flourished under Tuluvas too."
+        }
+      ],
+      "retentionPrompt": "Verify Indo-Islamic synthesis at Hampi and sync Krishnadevaraya's reign with 1526 Panipat.",
+      "retentionCards": [
+        {
+          "type": "bias-decoder",
+          "cardId": "corr-c12-t7-02"
+        },
+        {
+          "type": "meanwhile-world",
+          "cardId": "c12-vij-mw-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c12-vij-l2-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Tuluva emperors built monumental raya gopurams, colonnaded bazaars, and the Vitthala stone chariot alongside the Mahanavami Dibba.",
+          "The Lotus Mahal and Elephant Stables showcase creative Indo-Islamic synthesis alongside the royal title 'Hindu Suratrana'.",
+          "Temples inside the Royal Centre (Hazara Rama) show sacred legitimacy and civic sovereignty worked together."
+        ],
+        "examPrecisionNote": "UPSC Prelims Key: Raya gopurams often dwarfed the original inner sanctum (garbhagriha), projecting royal reach from miles away."
+      }
+    },
+    {
+      "id": "c12-vij-lesson-3",
+      "chapterId": "c12-t07-vijayanagara",
+      "grade": 12,
+      "slug": "imperial-capital-vijayanagara",
+      "lessonIndex": 3,
+      "kind": "synthesis",
+      "title": "Synthesis Lab: Reconstructing Hampi Beyond Ruins",
+      "subtitle": "Weighing vanished wooden superstructures, 19th-century nicknames, and UNESCO grid surveys",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1336–1565 CE & 1800–1986 CE",
+        "region": "Hampi UNESCO World Heritage Grid",
+        "yearsAgoLabel": "From 1336 to 1986 UNESCO listing",
+        "hookQuestion": "What vanishes when an ancient city's wooden halls burn—and how do stone foundations help archaeologists rebuild them?"
+      },
+      "blocks": [
+        {
+          "id": "c12-vij-l3-b1",
+          "kind": "story-beat",
+          "heading": "Reading What Disappeared",
+          "body": "Stone temples and granite bases survive at Hampi, yet timber halls atop the Mahanavami Dibba and thatched artisan quarters decayed long ago. Only by pairing 1976–86 archaeological grid surveys with Chinese porcelain sherds, Portuguese accounts, and Mackenzie's 1800 plan can historians reconstruct everyday urban life.",
+          "glossaryTerms": ["Vijayanagara"],
+          "audioNarration": "Stone temples and granite bases survive at Hampi, yet timber halls atop the Mahanavami Dibba and thatched artisan quarters decayed long ago. Only by pairing 1976–86 archaeological grid surveys with Chinese porcelain sherds, Portuguese accounts, and Mackenzie's 1800 plan can historians reconstruct everyday urban life."
+        },
+        {
+          "id": "c12-vij-l3-flow1",
+          "kind": "cause-flow",
+          "title": "How Hampi Reached Global Heritage Recognition",
+          "steps": [
+            {
+              "stage": "Cause",
+              "label": "Post-1565 Abandonment & Memory",
+              "detail": "Hampi's royal centre was abandoned after Talikota, yet Virupaksha priests kept oral memory alive."
+            },
+            {
+              "stage": "Turning Point",
+              "label": "1800 Mackenzie Map & 1976–86 Grid Surveys",
+              "detail": "Square-by-square surface mapping documented roads, canals, porcelain trade sherds, and non-elite neighbourhoods."
+            },
+            {
+              "stage": "Outcome",
+              "label": "1986 UNESCO World Heritage Site (#241)",
+              "detail": "Hampi stands preserved as an integrated hydraulic, sacred, and cosmopolitan capital rather than isolated temples."
+            }
+          ]
+        },
+        {
+          "id": "c12-vij-l3-qc1",
+          "kind": "quick-check",
+          "question": "What does finding Chinese celadon and blue-and-white porcelain sherds in Hampi's urban core confirm?",
+          "options": [
+            "Non-royal wealthy urban households and merchants participated in long-distance Indian Ocean trade alongside royal courts",
+            "Chinese emperors ruled Vijayanagara directly in 1520",
+            "Porcelain was manufactured only in Hampi's granite quarries"
+          ],
+          "answer": "Non-royal wealthy urban households and merchants participated in long-distance Indian Ocean trade alongside royal courts",
+          "encouragingFeedback": "Sharp material-culture inference! Ceramic trade debris maps affluent urban neighbourhoods beyond palaces.",
+          "examPrecisionNote": "Exam Synthesis: Always distinguish durable stone platforms (Mahanavami Dibba) from perishable timber superstructures and ordinary houses."
+        }
+      ],
+      "retentionPrompt": "Corroborate Abdur Razzaq's farms, order Hampi's timeline, and question Victorian monument names.",
+      "retentionCards": [
+        {
+          "type": "bias-decoder",
+          "cardId": "corr-c12-t7-01"
+        },
+        {
+          "type": "stratigraphy-dig",
+          "cardId": "strata-01"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c12-vij-dil-03"
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c12-vij-bf-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c12-vij-l3-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Reconstructing Hampi combines archaeology (grid surveys, porcelain sherds, canal ruins) with Persian, Portuguese, and Telugu texts.",
+          "Because wooden upper pavilions and mud homes perished, stone foundations carry only part of the city's human story.",
+          "Scholars verify 19th-century romantic monument labels cautiously against spatial and epigraphic evidence."
+        ],
+        "examPrecisionNote": "Cross-Chapter Link: Compare Vijayanagara's foreign chronicles with Theme 5 travellers and its Deccan resilience with Class 9."
+      }
+    }
+  ]
+}

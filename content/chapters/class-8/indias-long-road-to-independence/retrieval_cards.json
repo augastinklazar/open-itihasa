@@ -1,0 +1,107 @@
+{
+  "chapterId": "c8-p2-ch02-long-road-independence",
+  "cards": [
+    {
+      "id": "rc-c8p2c2-01",
+      "prompt": "Why did Mahatma Gandhi choose salt as the central symbol of Civil Disobedience in March 1930?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "Salt was taxed under an 1882 colonial monopoly yet needed daily by every household across caste, region, and income.",
+        "Salt could only be produced inside Bombay textile mills.",
+        "Salt exports funded British railways in Europe.",
+        "Salt was unknown in coastal Gujarat before 1930."
+      ],
+      "answer": "Salt was taxed under an 1882 colonial monopoly yet needed daily by every household across caste, region, and income.",
+      "explanation": "Targeting the 1882 Salt Act allowed peaceful, visible law-breaking across coastal and inland India alike.",
+      "bigSix": "significance",
+      "competencyCode": "NCF-C1.6",
+      "examTags": ["NCF-SE-2026"]
+    },
+    {
+      "id": "rc-c8p2c2-02",
+      "prompt": "What were 'Prati Sarkars' during the 1942 Quit India movement?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "Parallel citizen-run local administrations (such as in Satara and Tamluk) that organised village courts and relief after colonial offices withdrew",
+        "British military courts set up in London",
+        "Special tariffs placed on Lancashire wool",
+        "Monastic libraries built under Gupta rulers"
+      ],
+      "answer": "Parallel citizen-run local administrations (such as in Satara and Tamluk) that organised village courts and relief after colonial offices withdrew",
+      "explanation": "In Satara (Maharashtra) and Midnapore/Tamluk (Bengal), activists ran nyayadan mandal village courts and grain distribution.",
+      "bigSix": "evidence",
+      "competencyCode": "NCF-C1.6",
+      "examTags": ["NCF-SE-2026", "Under-Revision"]
+    },
+    {
+      "id": "rc-c8p2c2-03",
+      "prompt": "Order these milestones chronologically: (I) Lahore Purna Swaraj Declaration, (II) Swadeshi Movement against Bengal Partition, (III) Quit India Resolution, (IV) Adoption of the Constitution of India.",
+      "questionType": "chronology",
+      "difficulty": "standard",
+      "options": [
+        "II -> I -> III -> IV",
+        "I -> II -> III -> IV",
+        "II -> III -> I -> IV",
+        "I -> III -> II -> IV"
+      ],
+      "answer": "II -> I -> III -> IV",
+      "explanation": "Swadeshi began in 1905, Lahore Purna Swaraj in Dec 1929, Quit India in Aug 1942, and Constitution adoption on 26 Nov 1949.",
+      "bigSix": "continuity_change",
+      "competencyCode": "NCF-C1.6",
+      "examTags": ["NCF-SE-2026"]
+    },
+    {
+      "id": "rc-c8p2c2-04",
+      "prompt": "Assertion (A): The Constituent Assembly met across 11 sessions and 165 days between 1946 and 1949 before adopting the Constitution. Reason (R): Framing a democratic republic required careful debate over Fundamental Rights, federalism, minority safeguards, and universal adult franchise.",
+      "questionType": "assertion_reason",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "answer": "Both A and R are true, and R is the correct explanation of A.",
+      "explanation": "Open parliamentary deliberation built broad consensus on rights and federal balance despite Partition's turmoil.",
+      "bigSix": "ethical_dimension",
+      "competencyCode": "SEIXAS-SIGNIFICANCE",
+      "examTags": ["NCF-SE-2026"]
+    },
+    {
+      "id": "rc-c8p2c2-05",
+      "prompt": "How did Civil Disobedience (1930) differ strategically from Non-Cooperation (1920–22)?",
+      "questionType": "source_inference",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Non-Cooperation boycotted colonial institutions and foreign goods, whereas Civil Disobedience added open, peaceful refusal to obey specific colonial laws like the Salt Act.",
+        "Non-Cooperation used coastal salt pans while Civil Disobedience banned all marches.",
+        "Civil Disobedience took place in 1885 before the Congress existed.",
+        "Both were secret petitions signed solely in London."
+      ],
+      "answer": "Non-Cooperation boycotted colonial institutions and foreign goods, whereas Civil Disobedience added open, peaceful refusal to obey specific colonial laws like the Salt Act.",
+      "explanation": "Openly breaking unjust laws—salt tax, forest rules, chowkidari tax—marked the step from withdrawal to active defiance.",
+      "bigSix": "cause_consequence",
+      "competencyCode": "SEIXAS-SIGNIFICANCE",
+      "examTags": ["NCF-SE-2026"]
+    },
+    {
+      "id": "rc-c8p2c2-06",
+      "prompt": "Which coastal site in Gujarat served as the 24-day destination of the March–April 1930 Salt March?",
+      "questionType": "map_identification",
+      "difficulty": "standard",
+      "options": [
+        "Dandi",
+        "Satara",
+        "Amritsar",
+        "Calcutta"
+      ],
+      "answer": "Dandi",
+      "explanation": "Dandi (20.88°N, 72.80°E) on the south Gujarat coast was reached on 6 April 1930 after a 385 km march from Sabarmati.",
+      "bigSix": "evidence",
+      "competencyCode": "NCF-C1.6",
+      "examTags": ["NCF-SE-2026"]
+    }
+  ]
+}

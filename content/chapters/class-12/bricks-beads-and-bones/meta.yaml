@@ -31,6 +31,22 @@ plateIds:
   - lothal-dockyard-plan
   - dholavira-reservoirs
 estimatedMinutes: 45
+citations:
+  - title: "Further Excavations at Mohenjo-daro (1927–1931) & Dholavira: A Harappan City"
+    authorOrBody: "E.J.H. Mackay; R.S. Bisht / Archaeological Survey of India (ASI)"
+    archiveOrPublisher: "Archaeological Survey of India / UNESCO World Heritage Centre (#1645)"
+    yearOrEdition: "1938 / 2015 (UNESCO 2021)"
+    url: "https://whc.unesco.org/en/list/1645/"
+  - title: "Ancient Trade between India and Mesopotamia: Meluhha, Magan, and Dilmun in Cuneiform Sources"
+    authorOrBody: "Shereen Ratnagar; Gregory L. Possehl"
+    archiveOrPublisher: "Oxford University Press / University of Pennsylvania Museum Press"
+    yearOrEdition: "2004 / 2002"
+    url: "https://asi.nic.in/"
+  - title: "Excavations at Lothal (1955–62), Memoirs of the Archaeological Survey of India No. 78"
+    authorOrBody: "S.R. Rao"
+    archiveOrPublisher: "Archaeological Survey of India, New Delhi"
+    yearOrEdition: "1979–1985"
+    url: "https://asi.nic.in/"
 examTags:
   - CBSE-Board-12
   - CUET-314

@@ -1,0 +1,80 @@
+{
+  "chapterId": "c12-t03-kinship-caste-class",
+  "basemap": "india-physical-relief",
+  "center": [77.5, 22.5],
+  "scale": 920,
+  "points": [
+    {
+      "id": "mp-c12-hastinapur",
+      "name": "Hastinapur (Meerut, UP)",
+      "lat": 29.158,
+      "lon": 78.021,
+      "category": "settlement",
+      "era": "PGW to NBPW",
+      "year": -900,
+      "description": "Excavated by B.B. Lal (1950–52); Period II revealed Painted Grey Ware, iron objects, and mud-brick dwellings contrasting with later epic urban descriptions.",
+      "plateId": "vedic-pgw-kashi-jar",
+      "significance": "Anchors literary-archaeological dialogue on early Ganga society."
+    },
+    {
+      "id": "mp-c12-nasik",
+      "name": "Nasik (Pandavleni Caves)",
+      "lat": 19.941,
+      "lon": 73.749,
+      "category": "inscription",
+      "era": "Satavahana Dynasty",
+      "year": 130,
+      "description": "Prakrit inscriptions of Gotamiputa Satakani and mother Gautami Balasiri documenting metronymics, natal gotra retention, and royal patronage.",
+      "significance": "Key epigraphic evidence complicating Brahmanical gotra exogamy norms."
+    },
+    {
+      "id": "mp-c12-mandasor",
+      "name": "Mandasor (Dashapura, MP)",
+      "lat": 24.073,
+      "lon": 75.07,
+      "category": "inscription",
+      "era": "Gupta Era (437–473 CE)",
+      "year": 473,
+      "description": "Sanskrit stone inscription recording a guild (shreni) of silk weavers who migrated from Lata (Gujarat), diversified into music and astronomy, and built a Sun temple.",
+      "significance": "Proves occupational mobility and collective civic power of jati guilds."
+    },
+    {
+      "id": "mp-c12-pune-bori",
+      "name": "Pune (Bhandarkar Oriental Research Institute)",
+      "lat": 18.518,
+      "lon": 73.829,
+      "category": "monument",
+      "era": "1919–1966 CE",
+      "year": 1919,
+      "description": "Research institute where V.S. Sukthankar and colleagues collated 1,259 regional manuscripts to produce the 19-volume Critical Edition of the Mahabharata.",
+      "significance": "Landmark in modern Indian comparative philology and textual criticism."
+    },
+    {
+      "id": "mp-c12-kashi",
+      "name": "Varanasi / Kashi",
+      "lat": 25.3176,
+      "lon": 82.9739,
+      "category": "settlement",
+      "era": "Early Historic",
+      "year": -600,
+      "description": "Middle Ganga urban hub represented in Pali Jatakas and Black-and-Red/NBPW strata, illuminating gahapati merchants and urban social contrasts.",
+      "plateId": "vedic-pgw-kashi-jar",
+      "significance": "Illustrates non-Brahmanical perspectives on caste, wealth, and kinship."
+    }
+  ],
+  "routes": [
+    {
+      "id": "rt-c12-lata-mandasor",
+      "name": "Lata (Gujarat) to Dashapura (Mandasor) Guild Migration",
+      "kind": "overland",
+      "coordinates": [
+        [72.831, 21.17],
+        [73.2, 22.3],
+        [75.07, 24.073]
+      ],
+      "era": "c. 5th Century CE",
+      "commodities": ["Silk Textiles", "Artisan Skills"],
+      "description": "Documented migration of the Lata silk-weavers shreni into Malwa recorded in the 473 CE Mandasor inscription."
+    }
+  ]
+}

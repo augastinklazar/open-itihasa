@@ -1,0 +1,92 @@
+{
+  "chapterId": "c7-p1-ch07-gupta-era",
+  "cards": [
+    {
+      "id": "rc-c7-gp-01",
+      "prompt": "Who composed the Sanskrit Prayaga Prashasti inscribed on the Ashokan pillar at Allahabad?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": ["Harishena", "Kalidasa", "Aryabhata", "Banabhatta"],
+      "answer": "Harishena",
+      "explanation": "Harishena, court poet and minister (sandhivigrahika) under Samudragupta, composed the Prayaga Prashasti.",
+      "bigSix": "evidence",
+      "competencyCode": "NCF-C2.1",
+      "examTags": ["NCF-Class-7", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c7-gp-02",
+      "prompt": "Which astronomical discoveries were recorded by Aryabhata in his 499 CE treatise Aryabhatiya?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "Earth rotates on its axis causing day and night, and lunar/solar eclipses are caused by shadows",
+        "Steam engines should drive ocean barges across the Ganga",
+        "Sunspots control silver karshapana weights",
+        "All stars sit inside the Himalayas"
+      ],
+      "answer": "Earth rotates on its axis causing day and night, and lunar/solar eclipses are caused by shadows",
+      "explanation": "Aryabhata offered mathematical explanations for Earth's axial spin and eclipses alongside trigonometry and pi.",
+      "bigSix": "significance",
+      "competencyCode": "NCF-C2.1",
+      "examTags": ["NCF-Class-7", "UPSC-Foundation"]
+    },
+    {
+      "id": "rc-c7-gp-03",
+      "prompt": "What remarkable property characterizes the 7.2-metre Mehrauli Iron Pillar erected in Delhi during the Gupta period?",
+      "questionType": "source_inference",
+      "difficulty": "standard",
+      "options": [
+        "Its forged iron composition forms a protective passive film that has resisted rust for over 1,600 years",
+        "It was cast from hollow aluminium tubes imported from Europe",
+        "It dissolves in water every monsoon season",
+        "It carries only Harappan unicorn pictographs"
+      ],
+      "answer": "Its forged iron composition forms a protective passive film that has resisted rust for over 1,600 years",
+      "explanation": "High phosphorus content and low sulphur/manganese forge-welding produced an extraordinarily corrosion-resistant protective layer.",
+      "bigSix": "evidence",
+      "competencyCode": "NCF-C2.1",
+      "examTags": ["NCF-Class-7", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c7-gp-04",
+      "prompt": "Which UNESCO-listed monastic university in Bihar was first endowed by Gupta ruler Kumaragupta I in the 5th century CE?",
+      "questionType": "map_identification",
+      "difficulty": "standard",
+      "options": ["Nalanda Mahavihara", "Dholavira", "Hampi", "Mamallapuram"],
+      "answer": "Nalanda Mahavihara",
+      "explanation": "Nalanda Mahavihara (UNESCO WHC #1502) received village endowments starting under Kumaragupta I (c. 427 CE).",
+      "bigSix": "significance",
+      "competencyCode": "NCF-C2.1",
+      "examTags": ["NCF-Class-7", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c7-gp-05",
+      "prompt": "Arrange these Gupta-era milestones in chronological order (earliest to latest): 1. Aryabhata writes Aryabhatiya (499 CE), 2. Chandragupta I starts Gupta Era (319 CE), 3. Faxian visits India (399–414 CE).",
+      "questionType": "chronology",
+      "difficulty": "cuet_upsc",
+      "options": ["2 → 3 → 1", "3 → 2 → 1", "1 → 2 → 3", "2 → 1 → 3"],
+      "answer": "2 → 3 → 1",
+      "explanation": "Chandragupta I (319 CE) preceded Faxian's visit during Chandragupta II's reign (399–414 CE) and Aryabhata (499 CE).",
+      "bigSix": "continuity_change",
+      "competencyCode": "SEIXAS-EVIDENCE",
+      "examTags": ["UPSC-Foundation"]
+    },
+    {
+      "id": "rc-c7-gp-06",
+      "prompt": "Assertion (A): Samudragupta governed northern kingdoms differently from defeated southern kings.\nReason (R): According to the Prayaga Prashasti, he annexed northern Aryavarta states directly, whereas southern Dakshinapatha rulers were captured and reinstated upon paying tribute.",
+      "questionType": "assertion_reason",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "answer": "Both A and R are true, and R is the correct explanation of A.",
+      "explanation": "Pragmatic southern capture-and-release diplomacy avoided overstretching Gupta garrisons across distant Deccan routes.",
+      "bigSix": "cause_consequence",
+      "competencyCode": "SEIXAS-EVIDENCE",
+      "examTags": ["UPSC-Foundation"]
+    }
+  ]
+}

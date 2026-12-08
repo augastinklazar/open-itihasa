@@ -1,0 +1,49 @@
+id: c12-t04-thinkers-beliefs-buildings
+slug: thinkers-beliefs-and-buildings
+grade: 12
+book: "Themes in Indian History Part I"
+chapterNumber: "Theme 4"
+title: "Thinkers, Beliefs and Buildings"
+subtitle: "Sanchi Stupa Preservation, Jaina & Buddhist Debates, and Puranic Temples (CUET 314 / UPSC)"
+theme: "Cultural Developments (c. 600 BCE-600 CE)"
+era: "Philosophical Traditions & Stupa Architecture (c. 600 BCE–600 CE)"
+yearRange: [-600, 600]
+region: "Sanchi, Amaravati, Lumbini, Vaishali, Sarnath & Ellora"
+syllabus_track: ncf_se_2026
+edition_status: active
+competencies:
+  - CBSE-12-T4
+  - CUET-314-U4
+  - SEIXAS-CONTINUITY
+archetypes:
+  - source-detective
+  - map-cartography
+  - timeline
+  - retrieval
+bigSixFocus:
+  - continuity_change
+  - evidence
+  - significance
+plateIds:
+  - sanchi-torana
+  - bhimbetka-rock-shelter
+estimatedMinutes: 45
+citations:
+  - title: "The Monuments of Sanchi (3 Volumes)"
+    authorOrBody: "Sir John Marshall, Alfred Foucher & N.G. Majumdar (dedicated to Sultan Jehan Begum)"
+    archiveOrPublisher: "Archaeological Survey of India / UNESCO WHC #524"
+    yearOrEdition: "1940 (UNESCO 1989)"
+    url: "https://whc.unesco.org/en/list/524/"
+  - title: "Buddhist Suttas & Vinaya Texts (Pali Tipitaka)"
+    authorOrBody: "T.W. Rhys Davids & Hermann Oldenberg (trans.)"
+    archiveOrPublisher: "Oxford University Press / Pali Text Society"
+    yearOrEdition: "1881–1900"
+  - title: "Buddhist Monuments of Amaravati & Sculptural Transfers to Madras and London"
+    authorOrBody: "Colin Mackenzie; Walter Elliot; Robert Knox"
+    archiveOrPublisher: "British Museum Press / Government Museum, Chennai"
+    yearOrEdition: "1992"
+    url: "https://www.britishmuseum.org/"
+examTags:
+  - CBSE-Board-12
+  - CUET-314
+  - UPSC-Prelims

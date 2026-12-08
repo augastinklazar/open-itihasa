@@ -1,0 +1,83 @@
+{
+  "chapterId": "c6-ch08-unity-in-diversity",
+  "basemap": "india-soi-verified",
+  "center": [79.0, 22.0],
+  "scale": 1250,
+  "points": [
+    {
+      "id": "mp-ud-varanasi",
+      "name": "Varanasi (Banarasi Brocade)",
+      "lat": 25.3176,
+      "lon": 82.9739,
+      "category": "trade_hub",
+      "era": "Historic to Modern",
+      "year": 1600,
+      "description": "Renowned handloom weaving hub for Banarasi silk brocade and Awadhi-Bhojpuri literary traditions.",
+      "plateId": "calico-weaver-loom",
+      "significance": "Showcases intricate pit-loom brocade craftsmanship."
+    },
+    {
+      "id": "mp-ud-masulipatnam",
+      "name": "Masulipatnam / Coromandel Coast",
+      "lat": 16.1875,
+      "lon": 81.1389,
+      "category": "port",
+      "era": "17th–19th Century CE",
+      "year": 1700,
+      "description": "Coastal textile centre celebrated for mordant-dyed Kalamkari and chintz cottons.",
+      "plateId": "calico-weaver-loom",
+      "significance": "Linked local dye chemistry to Indian Ocean markets."
+    },
+    {
+      "id": "mp-ud-kanchipuram",
+      "name": "Kanchipuram & Thanjavur (Pongal / Kanjeevaram)",
+      "lat": 12.8342,
+      "lon": 79.7036,
+      "category": "settlement",
+      "era": "Ancient to Modern",
+      "year": 1150,
+      "description": "Tamil weaving and literary centre where Kamba Ramayanam and Pongal harvest traditions flourished.",
+      "significance": "Exemplifies Tamil literary and silk-loom heritage."
+    },
+    {
+      "id": "mp-ud-sualkuchi",
+      "name": "Sualkuchi & Guwahati (Magh Bihu / Muga Silk)",
+      "lat": 26.1667,
+      "lon": 91.5667,
+      "category": "trade_hub",
+      "era": "Medieval to Modern",
+      "year": 1500,
+      "description": "Brahmaputra valley silk hub famed for golden Muga silk and joyful Magh Bihu harvest feasts.",
+      "significance": "Highlights northeastern textile biodiversity and festive calendars."
+    },
+    {
+      "id": "mp-ud-patan",
+      "name": "Patan & Kutch (Patola / Uttarayan)",
+      "lat": 23.8493,
+      "lon": 72.1266,
+      "category": "trade_hub",
+      "era": "Medieval to Modern",
+      "year": 1400,
+      "description": "Gujarat centre of double-ikat Patola weaving, Bandhani tie-dye, and Uttarayan kite celebrations.",
+      "plateId": "calico-weaver-loom",
+      "significance": "Showcases western Indian textile math and seasonal joy."
+    }
+  ],
+  "routes": [
+    {
+      "id": "rt-ud-craft-network",
+      "name": "Pan-Indian Textile & Story Exchange Network",
+      "kind": "overland",
+      "coordinates": [
+        [72.1266, 23.8493],
+        [82.9739, 25.3176],
+        [91.5667, 26.1667],
+        [81.1389, 16.1875],
+        [79.7036, 12.8342]
+      ],
+      "era": "Ancient to Modern",
+      "commodities": ["Handloom silks & cottons", "Spices & millets", "Regional manuscripts"],
+      "description": "Illustrates how artisans, spices, fabrics, and epics circulated across all corners of India."
+    }
+  ]
+}

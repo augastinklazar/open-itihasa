@@ -28,6 +28,11 @@
       "title": "A Third-Class Train & Three Local Tests",
       "subtitle": "How peasant depositions and non-violent arbitration turned elite politics into a mass movement",
       "durationMin": 6,
+      "contentAdvisory": {
+        "required": true,
+        "summary": "Introduces colonial repression following the 1919 Rowlatt protests alongside Gandhian mass satyagraha (1915–1922) in a calm archival frame without gamifying violence.",
+        "reflectionPrompt": "Why did Mahatma Gandhi insist on strict non-violent discipline at Chauri Chaura (1922) even when halting at the height of mass mobilisation?"
+      },
       "anchor": {
         "eraLabel": "1915–1922 CE",
         "region": "Varanasi, Champaran, Gujarat & Gorakhpur",
@@ -453,6 +458,11 @@
       "title": "Synthesis Lab: Reading Archives Against the Grain",
       "subtitle": "Triangulating Fortnightly Reports, private telegrams, vernacular broadsheets, and memoirs",
       "durationMin": 6,
+      "contentAdvisory": {
+        "required": true,
+        "summary": "Synthesises primary testimony from 1930 Dharasana lathi charges, 1942 wartime repression, and 1946–48 communal peace missions strictly as archival reflection, never as competitive score gameplay.",
+        "reflectionPrompt": "Reflect in your Field Journal on why historians weighing human suffering and state coercion must read official police dispatches alongside independent eyewitness journalism."
+      },
       "anchor": {
         "eraLabel": "1915–1948 CE",
         "region": "Pan-Indian & Imperial Archives",

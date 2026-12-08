@@ -1,0 +1,167 @@
+{
+  "chapterId": "c8-p1-ch04-colonial-era",
+  "sources": [
+    {
+      "id": "src-calico-pitloom-deind",
+      "title": "Indian Pit-Loom Weaving & the British Calico Acts (1700–1830 CE)",
+      "type": "artifact",
+      "dateLabel": "1700–1830 CE",
+      "origin": "Dhaka, Masulipatnam, Surat & London",
+      "plateId": "calico-weaver-loom",
+      "excerpt": "Before mechanised British mills, Indian ground pit looms used natural earth humidity to weave fine Dhaka muslin and mordant-dyed Coromandel chintz. Britain's 1700 and 1721 Calico Acts barred dyed Indian cottons domestically, spurring British factory mechanisation that later reversed textile exports into India under East India Company tariff policies.",
+      "translationNote": "Clean-room economic synthesis of 18th-century Indian textile crafts, Parliamentary Calico Acts, and Bengal trade returns.",
+      "provenance": "Comparative study of Coromandel chintz specimens (Met Museum), English statutory law (1700/1721), and East India Company commercial despatches.",
+      "sourceCitation": "British Parliament, Calico Acts (11 & 12 Will. III c. 10, 1700; 7 Geo. I st. 1 c. 7, 1721); India Office Records, Bengal Commercial Despatches (British Library).",
+      "reliabilityPrompt": "Why did Britain ban Indian dyed cottons in 1700 and 1721 before preaching 'free trade' in the 1830s?",
+      "biasIndicators": [
+        "Company commercial reports often blamed Indian weavers' 'tradition' rather than tariff asymmetries and dadan coercion.",
+        "Parliamentary debates protected domestic British woollen and silk lobbies."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-pitloom-treadle",
+          "x": 290,
+          "y": 290,
+          "radius": 38,
+          "label": "Earth Treadle Pit & Ground Humidity",
+          "detail": "Sitting at ground level with feet inside a damp treadle pit kept ultra-fine cotton warp threads supple without snapping.",
+          "bigSix": "evidence",
+          "clue": "Inspect pit-loom ergonomics"
+        },
+        {
+          "id": "hs-chintz-swatch",
+          "x": 610,
+          "y": 236,
+          "radius": 40,
+          "label": "Mordant-Dyed Coromandel Chintz",
+          "detail": "Indian dyers mastered colourfast madder red and indigo chemistry long before European workshops could replicate it.",
+          "bigSix": "significance",
+          "clue": "Examine floral mordant swatch"
+        },
+        {
+          "id": "hs-calico-timeline",
+          "x": 610,
+          "y": 395,
+          "radius": 40,
+          "label": "1700 & 1721 Calico Protectionism",
+          "detail": "British import bans sheltered infant Lancashire spinning and weaving industries until factory exports undercut Indian handlooms.",
+          "bigSix": "cause_consequence",
+          "clue": "Read the trade reversal notes"
+        }
+      ],
+      "bigSix": ["evidence", "cause_consequence"]
+    },
+    {
+      "id": "src-azamgarh-1857",
+      "title": "The Azamgarh Proclamation (25 August 1857 CE)",
+      "type": "newspaper",
+      "dateLabel": "25 August 1857 CE",
+      "origin": "Azamgarh / Delhi Gazette (29 September 1857)",
+      "plateId": "revolt-1857-proclamation",
+      "excerpt": "Issued in August 1857 and preserved through an English translation printed in the Delhi Gazette on 29 September 1857, the proclamation addressed five civic groups—zamindars crushed by jama auctions, merchants choked by Company monopolies, public servants barred from senior posts, artisans displaced by imported cloth, and religious scholars.",
+      "translationNote": "Clean-room historical synthesis of the 25 August 1857 Azamgarh Proclamation (ishtahar).",
+      "provenance": "Rebel Urdu/Persian manifesto translated and printed by British intelligence in the Delhi Gazette, 29 September 1857.",
+      "sourceCitation": "Azamgarh Proclamation (25 Aug 1857), English translation in Delhi Gazette (29 Sep 1857), preserved in National Archives of India / Foreign Dept. records.",
+      "reliabilityPrompt": "Why do historians rely on a colonial newspaper translation (Delhi Gazette) to read an anti-colonial rebel manifesto?",
+      "biasIndicators": [
+        "Original Urdu/Persian copies were largely destroyed or seized, leaving colonial intelligence translations as surviving witnesses.",
+        "Written to rally elite and artisan coalitions, emphasizing unity while promising restored status."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-azm-sections",
+          "x": 250,
+          "y": 325,
+          "radius": 46,
+          "label": "Five Civic Sections of the Ishtahar",
+          "detail": "Separate clauses appealed to zamindars, merchants, public servants, artisans, and scholars—proving 1857 went far beyond a military mutiny.",
+          "bigSix": "perspective",
+          "clue": "Read all five civic sections"
+        },
+        {
+          "id": "hs-azm-nodes",
+          "x": 615,
+          "y": 230,
+          "radius": 42,
+          "label": "North Indian Uprising Network",
+          "detail": "Proclamations and sepoys moved swiftly along Meerut, Delhi, Lucknow, Kanpur, Jhansi, and Azamgarh corridors.",
+          "bigSix": "cause_consequence",
+          "clue": "Trace communication nodes"
+        },
+        {
+          "id": "hs-azm-provenance",
+          "x": 615,
+          "y": 395,
+          "radius": 38,
+          "label": "Trauma-Informed Archival Provenance",
+          "detail": "Historians read surviving rebel texts alongside colonial records to reconstruct human grievances without sensationalising violence.",
+          "bigSix": "ethical_dimension",
+          "clue": "Check archival provenance note"
+        }
+      ],
+      "bigSix": ["evidence", "perspective", "ethical_dimension"]
+    }
+  ],
+  "corroborations": [
+    {
+      "id": "corrob-c8p1c4-01",
+      "prompt": "Compare Section IV of the 1857 Azamgarh Proclamation with the 1700/1721 Calico Acts: How do both sources explain artisan participation in anti-colonial resistance?",
+      "sourceIds": ["src-calico-pitloom-deind", "src-azamgarh-1857"],
+      "claim": "British protectionism and Company tariff policies displaced Indian handloom weavers, creating deep economic grievances by 1857.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "The Calico Acts and later unequal tariffs reversed India's textile trade balance, directly motivating the Proclamation's promise to protect weavers from imported cloth.",
+          "isCorrect": true,
+          "feedback": "Correct. Connecting 18th-century British statutes to 1857 rebel manifestos links global trade history with local livelihoods.",
+          "bigSixTag": "cause_consequence"
+        },
+        {
+          "id": "opt-b",
+          "text": "Indian weavers welcomed Lancashire machine imports because they disliked cotton.",
+          "isCorrect": false,
+          "feedback": "Cheap factory cloth under unequal tariffs severely undercut Indian spinners and pit-loom weavers.",
+          "bigSixTag": "evidence"
+        },
+        {
+          "id": "opt-c",
+          "text": "The Azamgarh Proclamation never mentioned merchants or artisans.",
+          "isCorrect": false,
+          "feedback": "Sections II and IV explicitly addressed merchants and weavers affected by Company monopolies and foreign cloth.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "NCF-SE-2026"
+    },
+    {
+      "id": "corrob-c8p1c4-02",
+      "prompt": "Why does reading the 29 September 1857 Delhi Gazette translation of the Azamgarh Proclamation require careful source criticism?",
+      "sourceIds": ["src-azamgarh-1857"],
+      "claim": "Surviving rebel texts often reach us filtered through colonial translation and intelligence archives.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Because it is a British-printed English translation of an Urdu manifesto, historians verify its political terms carefully against independent Indian and regional accounts.",
+          "isCorrect": true,
+          "feedback": "Correct. Knowing who translated and published a document helps separate rebel intentions from colonial framing.",
+          "bigSixTag": "perspective"
+        },
+        {
+          "id": "opt-b",
+          "text": "Because the Delhi Gazette was written in 1700 CE before Bengal Diwani.",
+          "isCorrect": false,
+          "feedback": "The Delhi Gazette published the translation on 29 September 1857, a month after the 25 August proclamation.",
+          "bigSixTag": "evidence"
+        },
+        {
+          "id": "opt-c",
+          "text": "Because newspapers cannot preserve historical political claims.",
+          "isCorrect": false,
+          "feedback": "Newspapers and gazettes are vital primary sources when cross-checked for editorial bias and translation accuracy.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "UPSC-Foundation"
+    }
+  ]
+}

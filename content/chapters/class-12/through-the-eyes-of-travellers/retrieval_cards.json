@@ -1,0 +1,141 @@
+{
+  "chapterId": "c12-t05-eyes-of-travellers",
+  "cards": [
+    {
+      "id": "rc-c12-t5-01",
+      "prompt": "What were the three 'barriers' Al-Biruni identified in Kitab-ul-Hind (c. 1030 CE) that obstructed cross-cultural understanding of Indian texts?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "The vast linguistic difficulty of Sanskrit, sharp differences in religious beliefs, and insular self-absorption among local scholars",
+        "Lack of paper mills, ocean storms, and absence of grammar books",
+        "Prohibition of Arabic scripts across Punjab",
+        "Destruction of every manuscript by European merchants"
+      ],
+      "answer": "The vast linguistic difficulty of Sanskrit, sharp differences in religious beliefs, and insular self-absorption among local scholars",
+      "explanation": "Al-Biruni carefully diagnosed Sanskrit's huge synonym range, religious divergence, and scholarly insularity—yet still translated Sanskrit works patiently.",
+      "bigSix": "perspective",
+      "competencyCode": "CUET-314-U5",
+      "examTags": ["CBSE-Board-12", "CUET-314"]
+    },
+    {
+      "id": "rc-c12-t5-02",
+      "prompt": "How did Al-Biruni critically evaluate the Brahmanical concept of ritual 'pollution' in Kitab-ul-Hind?",
+      "questionType": "source_inference",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "He accepted that four social classes existed (comparing them to ancient Persia), yet rejected ritual impurity as contrary to natural laws of purification",
+        "He praised caste pollution as an ideal model for Central Asia",
+        "He claimed India had only two social classes",
+        "He refused to discuss varna in his book"
+      ],
+      "answer": "He accepted that four social classes existed (comparing them to ancient Persia), yet rejected ritual impurity as contrary to natural laws of purification",
+      "explanation": "Al-Biruni noted the sun purifies air and salt keeps sea water clean—arguing natural processes restore purity rather than eternal impurity.",
+      "bigSix": "perspective",
+      "competencyCode": "CUET-314-U5",
+      "examTags": ["CBSE-Board-12", "CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c12-t5-03",
+      "prompt": "In Ibn Battuta's Rihla, why was the 'dawa' postal system even faster than the 'uluq' horse post?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "Dawa stationed foot runners with brass bells every third of a mile (three per mile), relaying dispatches nonstop faster than horses stationed four miles apart",
+        "Dawa used steam locomotives between Sind and Delhi",
+        "Uluq couriers refused to ride outside Delhi's walls",
+        "Dawa operated only via carrier pigeons"
+      ],
+      "answer": "Dawa stationed foot runners with brass bells every third of a mile (three per mile), relaying dispatches nonstop faster than horses stationed four miles apart",
+      "explanation": "Fresh foot runners hearing the approaching bell sprinted immediately—cutting a 50-day journey from Sind to Delhi down to five days.",
+      "bigSix": "evidence",
+      "competencyCode": "CUET-314-U5",
+      "examTags": ["CBSE-Board-12", "CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c12-t5-04",
+      "prompt": "Assertion (A): Historians treat François Bernier's claim of 'crown ownership of all land' in Mughal India with deep scepticism. Reason (R): Bernier ignored Mughal revenue records showing inheritable peasant occupancy rights and contradicted himself by describing thriving urban merchants and craft workshops.",
+      "questionType": "assertion_reason",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "answer": "Both A and R are true, and R is the correct explanation of A.",
+      "explanation": "Bernier's polemic aimed to warn King Louis XIV against absolute land confiscation, yet later shaped Montesquieu and Karl Marx.",
+      "bigSix": "perspective",
+      "competencyCode": "CUET-314-U5",
+      "examTags": ["CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c12-t5-05",
+      "prompt": "Which 14th-century urban feature of Daulatabad did Ibn Battuta highlight under 'Tarababad'?",
+      "questionType": "recall",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "A spacious decorated marketplace for male and female singers featuring shops, a central cupola, and Friday mosque concerts",
+        "A British textile warehouse managed by East India Company factors",
+        "A Buddhist monastery carved by Mauryan masons",
+        "An iron smelting furnace run by Santhals"
+      ],
+      "answer": "A spacious decorated marketplace for male and female singers featuring shops, a central cupola, and Friday mosque concerts",
+      "explanation": "Ibn Battuta's Rihla offers rare urban snapshots of Delhi's 28 gates and Daulatabad's vibrant cultural marketplaces.",
+      "bigSix": "evidence",
+      "competencyCode": "CBSE-12-T5",
+      "examTags": ["CBSE-Board-12", "CUET-314"]
+    },
+    {
+      "id": "rc-c12-t5-06",
+      "prompt": "What did François Bernier's own account of Mughal imperial karkhanas and global bullion flows reveal despite his gloom over 'no middle state'?",
+      "questionType": "source_inference",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Gold and silver poured into India from across Eurasia to buy fine Indian textiles, and skilled artisans laboured across urban workshops",
+        "Mughal India exported gold bullion to buy French wheat",
+        "Zero towns existed in North India during Aurangzeb's reign",
+        "All craft production had ceased before 1656"
+      ],
+      "answer": "Gold and silver poured into India from across Eurasia to buy fine Indian textiles, and skilled artisans laboured across urban workshops",
+      "explanation": "Bernier described India as a sink of world precious metals because European and Asian merchants eagerly bought Indian cotton and silk.",
+      "bigSix": "evidence",
+      "competencyCode": "CUET-314-U5",
+      "examTags": ["CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c12-t5-07",
+      "prompt": "Arrange these three travellers to India in exact chronological order of their arrival or composition: (1) François Bernier, (2) Al-Biruni, (3) Ibn Battuta.",
+      "questionType": "chronology",
+      "difficulty": "standard",
+      "options": [
+        "2 → 3 → 1",
+        "3 → 2 → 1",
+        "2 → 1 → 3",
+        "1 → 2 → 3"
+      ],
+      "answer": "2 → 3 → 1",
+      "explanation": "Al-Biruni came in 1017 / wrote c. 1030 CE, Ibn Battuta arrived in Sind in 1333 CE, and François Bernier stayed in India during 1656–1668 CE.",
+      "bigSix": "continuity_change",
+      "competencyCode": "CUET-314-U5",
+      "examTags": ["CBSE-Board-12", "CUET-314"]
+    },
+    {
+      "id": "rc-c12-t5-08",
+      "prompt": "From which North African port city did Ibn Battuta set out in 1325 CE before reaching Sind in 1333 and sailing from Calicut toward China?",
+      "questionType": "map_identification",
+      "difficulty": "standard",
+      "options": [
+        "Tangier (Morocco)",
+        "Khwarizm (Uzbekistan)",
+        "Paris (France)",
+        "Alexandria (Egypt)"
+      ],
+      "answer": "Tangier (Morocco)",
+      "explanation": "Born in Tangier in 1304, Ibn Battuta travelled across North Africa, West Asia, Central Asia, India, and maritime Southeast Asia.",
+      "bigSix": "significance",
+      "competencyCode": "CBSE-12-T5",
+      "examTags": ["CBSE-Board-12", "CUET-314"]
+    }
+  ]
+}

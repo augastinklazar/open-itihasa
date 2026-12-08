@@ -1,0 +1,104 @@
+{
+  "chapterId": "c8-p2-ch02-long-road-independence",
+  "basemap": "india-soi-verified",
+  "center": [78.5, 22.0],
+  "scale": 1200,
+  "points": [
+    {
+      "id": "pt-bombay-1885-1942",
+      "name": "Mumbai (Bombay — 1885 INC & 1942 Quit India)",
+      "lat": 19.076,
+      "lon": 72.8777,
+      "category": "congress_session",
+      "era": "1885–1946 CE",
+      "year": 1942,
+      "description": "Site of the first INC session (Dec 1885), the 8 August 1942 Quit India resolution at Gowalia Tank, and the 1946 Royal Indian Navy strike.",
+      "isBoardMapPoint": true,
+      "boardPrompt": "Locate Mumbai (Bombay), where the Indian National Congress formed in 1885 and launched Quit India in 1942.",
+      "significance": "Anchored constitutional, mass nationalist, and working-class politics."
+    },
+    {
+      "id": "pt-calcutta-swadeshi",
+      "name": "Kolkata (Calcutta — Swadeshi 1905)",
+      "lat": 22.5726,
+      "lon": 88.3639,
+      "category": "congress_session",
+      "era": "1905–1920 CE",
+      "year": 1905,
+      "description": "Epicentre of the 1905 Swadeshi-Boycott movement against the Partition of Bengal and the September 1920 Non-Cooperation session.",
+      "isBoardMapPoint": true,
+      "boardPrompt": "Locate Kolkata (Calcutta), heart of the 1905 Swadeshi movement.",
+      "significance": "Linked national education, handloom promotion, and vernacular press resistance."
+    },
+    {
+      "id": "pt-amritsar-1919",
+      "name": "Amritsar (Jallianwala Bagh, 1919)",
+      "lat": 31.634,
+      "lon": 74.8723,
+      "category": "monument",
+      "era": "April 1919 CE",
+      "year": 1919,
+      "description": "Site of the 13 April 1919 Jallianwala Bagh firing following Rowlatt Act protests across Punjab.",
+      "isBoardMapPoint": true,
+      "boardPrompt": "Locate Amritsar, site of the April 1919 Jallianwala Bagh tragedy.",
+      "significance": "Exposed the brutality of unchecked colonial emergency laws."
+    },
+    {
+      "id": "pt-dandi-1930",
+      "name": "Dandi (Salt Satyagraha, 1930)",
+      "lat": 20.8842,
+      "lon": 72.7967,
+      "category": "satyagraha",
+      "era": "April 1930 CE",
+      "year": 1930,
+      "description": "Coastal village in Gujarat where Mahatma Gandhi concluded the 385 km Salt March on 6 April 1930.",
+      "isBoardMapPoint": true,
+      "boardPrompt": "Locate Dandi on the Gujarat coast, terminus of the 1930 Salt March.",
+      "plateId": "dandi-salt-march-1930",
+      "significance": "Inaugurated nationwide Civil Disobedience."
+    },
+    {
+      "id": "pt-satara-prati",
+      "name": "Satara (Prati Sarkar, 1943–46)",
+      "lat": 17.6805,
+      "lon": 74.0183,
+      "category": "satyagraha",
+      "era": "1942–1946 CE",
+      "year": 1943,
+      "description": "District in Maharashtra where Quit India activists ran a parallel citizen government (Prati Sarkar) with nyayadan mandal village courts.",
+      "isBoardMapPoint": false,
+      "significance": "Demonstrated grassroots self-governance during Quit India."
+    },
+    {
+      "id": "pt-delhi-constitution",
+      "name": "New Delhi (Constituent Assembly, 1946–50)",
+      "lat": 28.6139,
+      "lon": 77.209,
+      "category": "capital",
+      "era": "1946–1950 CE",
+      "year": 1949,
+      "description": "Parliament House seat where the Constituent Assembly drafted and adopted India's Constitution on 26 November 1949.",
+      "isBoardMapPoint": true,
+      "boardPrompt": "Locate New Delhi, where the Constituent Assembly framed the Constitution of India.",
+      "plateId": "constitution-calligraphy-1949",
+      "significance": "Established the Sovereign Democratic Republic on 26 January 1950."
+    }
+  ],
+  "routes": [
+    {
+      "id": "route-sabarmati-dandi-c8",
+      "name": "1930 Dandi Salt March Route",
+      "kind": "overland",
+      "coordinates": [
+        [72.58, 23.06],
+        [72.86, 22.69],
+        [72.99, 21.7],
+        [72.8311, 21.1702],
+        [72.7967, 20.8842]
+      ],
+      "era": "12 March – 6 April 1930",
+      "commodities": ["Coastal salt", "Non-violent pledges", "Press dispatches"],
+      "description": "24-day, 385 km march from Sabarmati Ashram to Dandi."
+    }
+  ]
+}

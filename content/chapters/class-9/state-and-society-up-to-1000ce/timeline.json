@@ -1,0 +1,104 @@
+{
+  "chapterId": "c9-p1-ch05-state-society-1000ce",
+  "events": [
+    {
+      "id": "ev-mahajanapadas-600bce",
+      "year": -600,
+      "yearLabel": "c. 600–400 BCE",
+      "title": "Mahajanapadas, Gana-Sanghas & Second Urbanisation",
+      "summary": "Iron ploughshares, NBPW pottery, and punch-marked silver karshapanas support sixteen major states—from monarchies like Magadha to collective gana-sangha assemblies like the Vajjis.",
+      "region": "Ganga Basin & North-West",
+      "bigSix": ["cause_consequence", "continuity_change"],
+      "causes": ["Agricultural surplus from alluvial iron-plough farming"],
+      "consequences": ["Walled cities, standing armies, and regular taxation"]
+    },
+    {
+      "id": "ev-maurya-261bce",
+      "year": -261,
+      "yearLabel": "c. 321–185 BCE",
+      "title": "Mauryan Empire & Ashokan Prakrit Rock Edicts",
+      "summary": "Centred at Pataliputra, Ashoka responds to the Kalinga war (c. 261 BCE) by carving Prakrit Dhamma edicts across India and sending emissaries across the Hellenistic and Asian world.",
+      "region": "Pan-Indian Subcontinent",
+      "bigSix": ["evidence", "ethical_dimension"],
+      "plateId": "ashoka-rock-edict",
+      "causes": ["Need to govern diverse provinces peacefully after Kalinga"],
+      "consequences": ["Earliest surviving pan-Indian public epigraphy and emblem heritage"]
+    },
+    {
+      "id": "ev-sangam-kushan-100ce",
+      "year": 100,
+      "yearLabel": "c. 200 BCE–300 CE",
+      "title": "Kushans, Satavahanas & Sangam Monsoon Ports",
+      "summary": "Kushans bridge Central Asia and Mathura while Satavahanas issue Deccan land grants; in Tamilakam, Sangam poets celebrate Chera, Chola, and Pandya ports trading with Rome via monsoon winds.",
+      "region": "North-West, Deccan & Tamilakam",
+      "bigSix": ["continuity_change", "significance"],
+      "causes": ["Mastery of seasonal monsoon navigation and urban guild networks"],
+      "consequences": ["Booming maritime trade, Gandhara-Mathura art, and Sangam anthologies"]
+    },
+    {
+      "id": "ev-gupta-nalanda-430ce",
+      "year": 430,
+      "yearLabel": "c. 320–650 CE",
+      "title": "Gupta Polity, Prayaga Prashasti & Nalanda Mahavihara",
+      "summary": "Samudragupta's Prayaga Prashasti and Lyrist gold dinars mark classical Sanskrit court culture; Kumaragupta I endows Nalanda Mahavihara, visited later by Xuanzang and Yijing.",
+      "region": "Middle Ganga Plain (Bihar & UP)",
+      "bigSix": ["evidence", "significance"],
+      "plateId": "nalanda-gupta-coin",
+      "causes": ["Expansion of agrahara endowments and trans-Asian scholarly exchange"],
+      "consequences": ["Flourishing mathematics, astronomy, literature, and samanta regionalisation"]
+    },
+    {
+      "id": "ev-kanauj-uttaramerur-921ce",
+      "year": 921,
+      "yearLabel": "c. 606–1000 CE",
+      "title": "Harsha, Tripartite Struggle & Chola Uttaramerur Sabha",
+      "summary": "After Harshavardhana (606–647), Palas, Pratiharas, and Rashtrakutas contest Kannauj, while Parantaka Chola I's 919–921 CE Uttaramerur inscriptions codify elected village assemblies.",
+      "region": "Kannauj, Deccan & Tamil Nadu",
+      "bigSix": ["continuity_change", "evidence"],
+      "causes": ["Shift of political gravity from single imperial capitals to regional kingdoms"],
+      "consequences": ["Distinct regional temple-town economies and local sabha governance"]
+    }
+  ],
+  "motifMatches": [
+    {
+      "id": "motif-girnar-dam",
+      "prompt": "Match the Girnar rock boulder to why three different dynasties carved on the same stone.",
+      "leftItem": "Ashoka, Saka ruler Rudradaman (150 CE) & Skandagupta (455 CE)",
+      "rightItem": "Maintaining public edicts and repairing Gujarat's Sudarshana Lake dam",
+      "eraLabel": "250 BCE–455 CE",
+      "explanation": "Girnar uniquely preserves 700 years of continuous administrative attention to water and law on one rock.",
+      "plateId": "ashoka-rock-edict"
+    },
+    {
+      "id": "motif-nalanda-courtyard",
+      "prompt": "Match Nalanda's brick vihara plan to its residential scholarly life.",
+      "leftItem": "Eleven aligned brick monastery quadrangles facing Temple 3",
+      "rightItem": "Housing thousands of international students sustained by village grants",
+      "eraLabel": "5th–12th Century CE",
+      "explanation": "Xuanzang (637–642 CE) and Yijing (673 CE) described debates, libraries, and free student lodging funded by 100+ endowed villages.",
+      "plateId": "nalanda-gupta-coin"
+    }
+  ],
+  "continuityCards": [
+    {
+      "id": "cc-guilds-and-sabhas",
+      "theme": "Self-Governing Civic Bodies",
+      "statement": "From 6th-century BCE gana-sangha assemblies and Satavahana artisan shrenis to 10th-century Chola sabhas at Uttaramerur, collective councils played vital roles beneath royal courts.",
+      "classification": "continuity",
+      "periodStart": "600 BCE",
+      "periodEnd": "1000 CE",
+      "evidence": "Buddhist/Jain canonical assemblies, Karle-Nasik guild caves, and 919–921 CE Uttaramerur temple inscriptions.",
+      "bigSix": "continuity_change"
+    },
+    {
+      "id": "cc-samanta-regionalisation",
+      "theme": "Imperial to Regional Polity",
+      "statement": "Tax-free agrahara grants and tributary alliances from Gupta times onward empowered regional samantas—reshaping India into competing regional kingdoms (Palas, Pratiharas, Rashtrakutas, Cholas) by 1000 CE.",
+      "classification": "change",
+      "periodStart": "320 CE",
+      "periodEnd": "1000 CE",
+      "evidence": "Copper-plate charters and the 8th–10th century Tripartite Struggle for Kannauj.",
+      "bigSix": "continuity_change"
+    }
+  ]
+}

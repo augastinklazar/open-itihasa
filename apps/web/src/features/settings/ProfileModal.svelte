@@ -267,6 +267,7 @@
     display: grid;
     place-items: center;
     padding: 1rem;
+    animation: oiProfileBackdrop 180ms var(--ease-effects) both;
   }
 
   .modal-panel {
@@ -276,6 +277,23 @@
     display: flex;
     flex-direction: column;
     gap: 1rem;
+    animation: oiProfileEnter 320ms var(--ease-spring-spatial) both;
+  }
+
+  @keyframes oiProfileBackdrop {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+
+  @keyframes oiProfileEnter {
+    from {
+      opacity: 0;
+      transform: translateY(14px) scale(0.97);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
   }
 
   .modal-head {

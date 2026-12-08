@@ -1,0 +1,94 @@
+{
+  "chapterId": "c7-p2-ch03-empires-6th-10th",
+  "basemap": "india-physical-relief",
+  "center": [78.5, 20.5],
+  "scale": 1200,
+  "points": [
+    {
+      "id": "mp-ek-kannauj",
+      "name": "Kannauj (Kanyakubja)",
+      "lat": 27.0514,
+      "lon": 79.9137,
+      "category": "capital",
+      "era": "Harsha & Tripartite Struggle",
+      "year": 606,
+      "description": "Harshavardhana's imperial capital and later prize contested for two centuries by Palas, Pratiharas, and Rashtrakutas.",
+      "significance": "Symbolic and commercial pivot of northern India."
+    },
+    {
+      "id": "mp-ek-vikramashila",
+      "name": "Vikramashila & Nalanda",
+      "lat": 25.32,
+      "lon": 87.28,
+      "category": "monument",
+      "era": "Pala Empire",
+      "year": 800,
+      "description": "Major Buddhist monastic university founded by Pala ruler Dharmapala alongside enduring Nalanda.",
+      "plateId": "nalanda-gupta-coin",
+      "significance": "Centre of Vajrayana scholarship and Tibetan exchanges."
+    },
+    {
+      "id": "mp-ek-aihole",
+      "name": "Aihole / Badami (Chalukyas)",
+      "lat": 16.019,
+      "lon": 75.882,
+      "category": "inscription",
+      "era": "Badami Chalukyas",
+      "year": 634,
+      "description": "Home to Ravikirti's 634 CE Sanskrit Prashasti at Meguti temple recording Pulakeshin II's victory over Harsha.",
+      "significance": "Cradle of Deccan temple architecture and epigraphy."
+    },
+    {
+      "id": "mp-ek-ellora",
+      "name": "Ellora Kailasanatha (Rashtrakutas)",
+      "lat": 20.0268,
+      "lon": 75.1771,
+      "category": "monument",
+      "era": "Rashtrakuta Empire",
+      "year": 760,
+      "description": "Monolithic Cave 16 carved top-down from a single basalt cliff under Rashtrakuta King Krishna I (UNESCO WHC #243).",
+      "significance": "Multi-faith rock-cut marvel (Buddhist, Hindu, Jain)."
+    },
+    {
+      "id": "mp-ek-mamallapuram",
+      "name": "Mamallapuram & Kanchipuram (Pallavas)",
+      "lat": 12.6208,
+      "lon": 80.1945,
+      "category": "monument",
+      "era": "Pallava Dynasty",
+      "year": 700,
+      "description": "Pallava seaport featuring monolithic Pancha Rathas and structural Shore Temple (UNESCO WHC #249).",
+      "significance": "Milestone of Dravida stone temple architecture."
+    },
+    {
+      "id": "mp-ek-uttaramerur",
+      "name": "Uttaramerur (Chola Sabha)",
+      "lat": 12.6167,
+      "lon": 79.75,
+      "category": "inscription",
+      "era": "Early Imperial Cholas",
+      "year": 919,
+      "description": "Site of Parantaka I's 919 & 921 CE inscriptions detailing Kudavolai ward elections and village committees.",
+      "plateId": "chola-nataraja-bronze",
+      "significance": "Landmark evidence of grassroots Chola local self-government."
+    }
+  ],
+  "routes": [
+    {
+      "id": "rt-ek-tripartite-axis",
+      "name": "Kannauj–Deccan–Tamilakam Cultural & Power Axis",
+      "kind": "overland",
+      "coordinates": [
+        [79.9137, 27.0514],
+        [87.28, 25.32],
+        [75.1771, 20.0268],
+        [75.882, 16.019],
+        [80.1945, 12.6208],
+        [79.75, 12.6167]
+      ],
+      "era": "c. 600–950 CE",
+      "commodities": ["Manuscripts", "Temple masons", "Spices", "Horses"],
+      "description": "Traces political rivalries and artistic exchanges across northern, Deccan, and southern kingdoms."
+    }
+  ]
+}

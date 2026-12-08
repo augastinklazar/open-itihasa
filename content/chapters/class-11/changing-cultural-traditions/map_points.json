@@ -1,0 +1,81 @@
+{
+  "chapterId": "c11-t05-changing-cultural-traditions",
+  "basemap": "world-trade-routes",
+  "center": [10.0, 45.5],
+  "scale": 780,
+  "points": [
+    {
+      "id": "mp-ren-florence",
+      "name": "Florence (Renaissance Republic)",
+      "lat": 43.7696,
+      "lon": 11.2558,
+      "category": "capital",
+      "era": "Italian Humanism",
+      "year": 1434,
+      "description": "Wool and banking republic where Medici patronage supported Donatello, Brunelleschi, Leonardo da Vinci, and Michelangelo.",
+      "significance": "Epicentre of Italian civic humanism and linear perspective art."
+    },
+    {
+      "id": "mp-ren-venice",
+      "name": "Venice (Aldine Press & Fedele)",
+      "lat": 45.4408,
+      "lon": 12.3155,
+      "category": "port",
+      "era": "Humanist Print Hub",
+      "year": 1495,
+      "description": "Maritime republic hosting Aldus Manutius's Greek-Latin press (octavo books) and Venetian humanist Cassandra Fedele.",
+      "significance": "Leading European printing capital around 1500 CE."
+    },
+    {
+      "id": "mp-ren-padua",
+      "name": "Padua (University & Anatomy)",
+      "lat": 45.4064,
+      "lon": 11.8768,
+      "category": "settlement",
+      "era": "Scientific Revolution",
+      "year": 1543,
+      "description": "Venetian university town where Andreas Vesalius performed human dissections and Galileo later taught astronomy.",
+      "significance": "Anchored empirical medical and astronomical observation."
+    },
+    {
+      "id": "mp-ren-mainz",
+      "name": "Mainz (Gutenberg Press, c. 1455)",
+      "lat": 49.9929,
+      "lon": 8.2473,
+      "category": "trade_hub",
+      "era": "Print Revolution",
+      "year": 1455,
+      "description": "Rhine workshop where Johann Gutenberg printed the 42-line Bible with cast-metal movable type.",
+      "plateId": "gutenberg-renaissance-folio",
+      "significance": "Sparked rapid print diffusion across Europe."
+    },
+    {
+      "id": "mp-ren-wittenberg",
+      "name": "Wittenberg (Reformation, 1517)",
+      "lat": 51.8671,
+      "lon": 12.6484,
+      "category": "monument",
+      "era": "Protestant Reformation",
+      "year": 1517,
+      "description": "University town where Martin Luther challenged Church indulgences in October 1517, igniting Protestant print debates.",
+      "significance": "Demonstrated how cheap printed pamphlets fractured religious authority."
+    }
+  ],
+  "routes": [
+    {
+      "id": "rt-ren-knowledge-bridge",
+      "name": "Cordoba–Padua–Venice–Mainz Scholarly & Print Corridor",
+      "kind": "overland",
+      "coordinates": [
+        [-4.7794, 37.8882],
+        [11.8768, 45.4064],
+        [12.3155, 45.4408],
+        [8.2473, 49.9929],
+        [12.6484, 51.8671]
+      ],
+      "era": "12th–16th Century CE",
+      "commodities": ["Arabic-Latin Translations", "Greek Manuscripts", "Printed Octavos"],
+      "description": "Intellectual transmission corridor linking Iberian/Arab scholarship to Italian universities and German printing presses."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+id: "c8-p1-ch04-colonial-era"
+slug: "colonial-era-in-india"
+grade: 8
+book: "Exploring Society: India and Beyond (Part 1)"
+chapterNumber: "Part 1 Ch. 4"
+title: "The Colonial Era in India"
+subtitle: "From Trading Factories to Diwani Extraction, Deindustrialisation & the 1857 Uprising"
+theme: "Tapestry of the Past"
+era: "1600 CE - 1858 CE"
+yearRange: [1600, 1858]
+region: "Bengal, Deccan, Madras, Awadh, and Northern India"
+syllabus_track: "ncf_se_2026"
+edition_status: "active"
+competencies:
+  - "NCF-C1.6"
+  - "SEIXAS-CAUSE"
+  - "SEIXAS-ETHICS"
+archetypes:
+  - "source-detective"
+  - "timeline"
+  - "retrieval"
+  - "chronicle"
+bigSixFocus:
+  - "cause_consequence"
+  - "ethical_dimension"
+  - "evidence"
+plateIds:
+  - "calico-weaver-loom"
+  - "revolt-1857-proclamation"
+content_advisory:
+  required: true
+  summary: "Examines colonial famines (including the 1769–70 Bengal famine), weaver displacement, agrarian coercion, and the violence of the 1857 Uprising and reprisals strictly through archival provenance and civic reflection, never as scoreable combat."
+  reflectionPrompt: "How did colonial tax policies, trade laws like the Calico Acts, and resistance from the 1855 Santhal Hul to 1857 reshape ordinary Indians' survival and political consciousness?"
+estimatedMinutes: 35
+citations:
+  - title: "East India Company Bengal Revenue Despatches & 1770 Famine Correspondence (IOR/E/4/621)"
+    authorOrBody: "East India Company Court of Directors & Fort William Council"
+    archiveOrPublisher: "British Library, India Office Records"
+    yearOrEdition: "1769–1772 CE"
+    url: "https://www.bl.uk/collection-guides/india-office-records"
+  - title: "The Azamgarh Proclamation (25 August 1857, tr. Delhi Gazette 29 Sep 1857)"
+    authorOrBody: "Attributed to Firoz Shah / Rebel Leadership"
+    archiveOrPublisher: "National Archives of India / Delhi Gazette Archive"
+    yearOrEdition: "1857 CE"
+  - title: "Fifth Report from the Select Committee on the Affairs of the East India Company (1812)"
+    authorOrBody: "British Parliamentary Papers"
+    archiveOrPublisher: "House of Commons, London"
+    yearOrEdition: "1812"
+examTags:
+  - "NCF-SE-2026"
+  - "UPSC-Foundation"

@@ -1,0 +1,455 @@
+{
+  "chapterId": "c12-t04-thinkers-beliefs-buildings",
+  "version": "2026-27.4",
+  "crossChapterLinks": [
+    {
+      "chapterId": "c12-t02-kings-farmers-towns",
+      "grade": 12,
+      "slug": "kings-farmers-and-towns",
+      "title": "Kings, Farmers and Towns",
+      "relation": "Shows how Sanchi's short Brahmi 'danam' donor lines helped James Prinsep crack ancient Indian scripts."
+    },
+    {
+      "chapterId": "c7-p1-ch05-rise-of-empires",
+      "grade": 7,
+      "slug": "rise-of-empires",
+      "title": "The Rise of Empires",
+      "relation": "Connects Ashokan patronage of Barabar caves, Sarnath, and early stupa cores to later Satavahana expansions."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c12-tbb-lesson-0",
+      "chapterId": "c12-t04-thinkers-beliefs-buildings",
+      "grade": 12,
+      "slug": "thinkers-beliefs-and-buildings",
+      "lessonIndex": 0,
+      "kind": "concept",
+      "title": "How Two Women Rulers Saved Sanchi",
+      "subtitle": "Contrasting Sanchi's survival under Bhopal's Begums with Amaravati's 19th-century dispersal",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1797–1919 CE & c. 250 BCE–100 CE",
+        "region": "Sanchi (Bhopal) & Amaravati (Andhra)",
+        "yearsAgoLabel": "Preserved 1868–1919",
+        "hookQuestion": "Why did Sanchi's carved stone arches stay home while Amaravati's sculptures scattered across continents?"
+      },
+      "blocks": [
+        {
+          "id": "c12-tbb-l0-b1",
+          "kind": "story-beat",
+          "heading": "Amaravati Lost, Sanchi Defended",
+          "body": "After local builders and colonial officials unearthed Amaravati Stupa in Andhra, its carved marble slabs were hauled off to Calcutta, Madras, and London. Yet when Europeans asked to remove Sanchi's gateways in 1868, Bhopal rulers Shahjehan Begum and Sultan Jehan Begum refused—sending plaster casts instead.",
+          "glossaryTerms": ["Stupa"],
+          "audioNarration": "After local builders and colonial officials unearthed Amaravati Stupa in Andhra, its carved marble slabs were hauled off to Calcutta, Madras, and London. Yet when Europeans asked to remove Sanchi's gateways in 1868, Bhopal rulers Shahjehan Begum and Sultan Jehan Begum refused—sending plaster casts instead."
+        },
+        {
+          "id": "c12-tbb-l0-b2",
+          "kind": "story-beat",
+          "heading": "Building Sanchi Together",
+          "body": "Sultan Jehan Begum also funded Sanchi's site museum and John Marshall's three-volume study. Over two thousand years earlier, Sanchi itself grew from shared devotion: over 630 Brahmi inscriptions show kings, Vidisha ivory-carvers, merchants, monks, and nuns pooling gifts to raise railings and gateways.",
+          "glossaryTerms": ["Stupa", "Epigraphy"],
+          "audioNarration": "Sultan Jehan Begum also funded Sanchi's site museum and John Marshall's three-volume study. Over two thousand years earlier, Sanchi itself grew from shared devotion: over 630 Brahmi inscriptions show kings, Vidisha ivory-carvers, merchants, monks, and nuns pooling gifts to raise railings and gateways."
+        },
+        {
+          "id": "c12-tbb-l0-lens1",
+          "kind": "artifact-lens",
+          "title": "Explore Sanchi Stupa No. 1 Architecture & Votive Donors",
+          "plateId": "sanchi-torana",
+          "intro": "Inspect the hemispherical anda dome, harmika balcony, triple chhatravali, and Vidisha-carved gateways.",
+          "pins": [
+            {
+              "id": "pin-c12-tbb-anda",
+              "x": 344,
+              "y": 205,
+              "label": "Anda, Harmika & Chhatravali",
+              "insight": "Built over sacred relics, the dome (anda) is crowned by the square harmika balcony and yashti mast holding triple umbrellas.",
+              "examNote": "Originally a Mauryan brick stupa, enlarged in stone with four carved toranas around 1st c. BCE–CE."
+            },
+            {
+              "id": "pin-c12-tbb-votive",
+              "x": 644,
+              "y": 390,
+              "label": "630+ Collective Votive Records",
+              "insight": "Unlike monuments built solely by kings, Sanchi railings record donations by bhikkhus, bhikkhunis, women, and Vidisha ivory-carvers.",
+              "examNote": "Shahjehan Begum and Sultan Jehan Begum preserved these in situ; UNESCO inscribed Sanchi (#524) in 1989."
+            }
+          ]
+        },
+        {
+          "id": "c12-tbb-l0-qc1",
+          "kind": "quick-check",
+          "question": "Why did archaeologist H.H. Cole argue in the late 19th century that Sanchi's model—not Amaravati's—should guide heritage policy?",
+          "options": [
+            "Originals belong on their ancient sites where they were built, while distant museums should display plaster-cast copies",
+            "Every Indian monument should be shipped to London for safekeeping",
+            "Sanchi's gateways were made of modern wood rather than sandstone"
+          ],
+          "answer": "Originals belong on their ancient sites where they were built, while distant museums should display plaster-cast copies",
+          "encouragingFeedback": "Spot on! Cole's in-situ preservation plea echoed what the Begums of Bhopal had already enforced at Sanchi.",
+          "examPrecisionNote": "CUET 314 Contrast: Amaravati was discovered earlier (1797 Mackenzie; 1854 Elliot marbles) before conservation policy matured; Sanchi benefited from Bhopal's Begums."
+        }
+      ],
+      "retentionPrompt": "Catch the 1868 Sanchi conservation glitch and weigh Bhopal's heritage dilemma.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c12-tbb-tg-01"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c12-tbb-dil-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c12-tbb-l0-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Bhopal's Begums preserved Sanchi Stupa's original gateways in situ by offering plaster casts and funding restoration.",
+          "Over 630 votive inscriptions prove guilds, merchants, monks, and nuns co-funded Sanchi's stone railings and gateways.",
+          "Amaravati's dispersed marble slabs illustrate the cost of 19th-century removal before in-situ conservation norms."
+        ],
+        "examPrecisionNote": "CUET 314 Anchor: John Marshall dedicated his 1940 Monuments of Sanchi to Sultan Jehan Begum."
+      }
+    },
+    {
+      "id": "c12-tbb-lesson-1",
+      "chapterId": "c12-t04-thinkers-beliefs-buildings",
+      "grade": 12,
+      "slug": "thinkers-beliefs-and-buildings",
+      "lessonIndex": 1,
+      "kind": "concept",
+      "title": "Kutagarashalas, Jaina Vows & the Sangha",
+      "subtitle": "Mid-first millennium BCE debates on sacrifice, ahimsa, karma, and women's voices in the Therigatha",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "c. 6th–3rd Century BCE",
+        "region": "Ganga Valley (Lumbini, Vaishali, Bodh Gaya, Sarnath)",
+        "yearsAgoLabel": "About 2,500 years ago",
+        "hookQuestion": "What drew thousands of listeners to pointed-roofed debate huts across northern India?"
+      },
+      "blocks": [
+        {
+          "id": "c12-tbb-l1-b1",
+          "kind": "story-beat",
+          "heading": "Debates Under Pointed Roofs",
+          "body": "Across the mid-first millennium BCE, travelling teachers debated life's purpose inside kutagarashalas—huts with pointed roofs. While Upanishads questioned ritual sacrifice, Vardhamana Mahavira (24th Tirthankara) taught that stones, water, and plants all hold life, urging strict ahimsa, truthfulness, non-stealing, celibacy, and non-possession.",
+          "glossaryTerms": ["Tirthankara"],
+          "audioNarration": "Across the mid-first millennium BCE, travelling teachers debated life's purpose inside kutagarashalas—huts with pointed roofs. While Upanishads questioned ritual sacrifice, Vardhamana Mahavira (24th Tirthankara) taught that stones, water, and plants all hold life, urging strict ahimsa, truthfulness, non-stealing, celibacy, and non-possession."
+        },
+        {
+          "id": "c12-tbb-l1-b2",
+          "kind": "story-beat",
+          "heading": "The Sangha & Therigatha Voices",
+          "body": "Siddhartha Gautama taught the Middle Path to end suffering (dukkha) and founded the democratic Sangha, making choices by consensus or vote. Initially open only to men, Ananda persuaded the Buddha to admit Mahapajapati Gotami—opening paths for nuns (bhikkhunis) whose spiritual poems live in the Therigatha.",
+          "glossaryTerms": ["Gana-Sangha", "Prakrit"],
+          "audioNarration": "Siddhartha Gautama taught the Middle Path to end suffering (dukkha) and founded the democratic Sangha, making choices by consensus or vote. Initially open only to men, Ananda persuaded the Buddha to admit Mahapajapati Gotami—opening paths for nuns (bhikkhunis) whose spiritual poems live in the Therigatha."
+        },
+        {
+          "id": "c12-tbb-l1-voice1",
+          "kind": "primary-voice",
+          "speaker": "Tipitaka Compilation (Vinaya, Sutta & Abhidhamma)",
+          "dateLabel": "c. 5th–1st Century BCE",
+          "originalQuote": "Collected in three baskets after the Buddha's parinibbana: Vinaya rules for monastic life, Sutta discourses on dhamma, and Abhidhamma philosophical analysis.",
+          "plainEnglish": "Monks memorised teachings across three structured collections—rules, sermons, and philosophy—before writing them down in Sri Lanka.",
+          "whyItMatters": "Reveals both early Sangha equality across varnas and how monastic rules balanced asceticism with lay community support."
+        },
+        {
+          "id": "c12-tbb-l1-qc1",
+          "kind": "quick-check",
+          "question": "How did Jaina philosophy understand the physical world around human beings?",
+          "options": [
+            "Every stone, water drop, plant, and insect possesses life, making non-injury (ahimsa) the central ethical duty",
+            "Only royal priests hold souls capable of liberation",
+            "Sacrificing cattle was required for every Jaina householder"
+          ],
+          "answer": "Every stone, water drop, plant, and insect possesses life, making non-injury (ahimsa) the central ethical duty",
+          "encouragingFeedback": "Precise doctrinal understanding! Jaina emphasis on ahimsa across all living forms deeply influenced Indian ethical thought.",
+          "examPrecisionNote": "CUET 314 Matrix: Tipitaka = Vinaya (rules), Sutta (teachings), Abhidhamma (philosophy); Mahapajapati Gotami = first Buddhist bhikkhuni."
+        }
+      ],
+      "retentionPrompt": "Assemble the 1919 Sanchi heritage report and sync 1st-century BCE Indo-Roman corridors.",
+      "retentionCards": [
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c12-tbb-bf-01"
+        },
+        {
+          "type": "meanwhile-world",
+          "cardId": "c12-tbb-mw-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c12-tbb-l1-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Sixth-century BCE kutagarashala debates spanned Upanishadic inquiry, Ajivikas, Jainism, and Buddhism.",
+          "Mahavira (24th Tirthankara) anchored Jaina ethics in universal life and five monastic vows led by ahimsa.",
+          "The Buddhist Sangha operated by consensus and admitted women through Mahapajapati Gotami, preserving Therigatha poetry."
+        ],
+        "examPrecisionNote": "UPSC Prelims Fact: As Buddhism spread to Central and East Asia, pilgrims Faxian and Xuanzang travelled to India seeking authentic Vinaya texts."
+      }
+    },
+    {
+      "id": "c12-tbb-lesson-2",
+      "chapterId": "c12-t04-thinkers-beliefs-buildings",
+      "grade": 12,
+      "slug": "thinkers-beliefs-and-buildings",
+      "lessonIndex": 2,
+      "kind": "concept",
+      "title": "Symbols, Bodhisattvas & Living Rock Temples",
+      "subtitle": "Reading Sanchi's aniconic reliefs, Mahayana sculptures, and Puranic garbhagriha architecture",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "c. 2nd c. BCE–8th c. CE",
+        "region": "Sanchi, Mathura, Deogarh & Ellora",
+        "yearsAgoLabel": "About 1,900 years ago",
+        "hookQuestion": "How did sculptors carve the Buddha without showing a human face—and why did images later multiply?"
+      },
+      "blocks": [
+        {
+          "id": "c12-tbb-l2-b1",
+          "kind": "story-beat",
+          "heading": "Aniconic Presence & Folk Spirits",
+          "body": "Early sculptors at Sanchi never carved the Buddha in human body. Instead, an empty seat beneath a Bodhi tree marked Enlightenment, the Dharmachakra wheel signalled his First Sermon, and the Stupa marked Mahaparinibbana—interwoven with auspicious Shalabhanjika tree-nymphs and Gajalakshmi motifs from popular tradition.",
+          "glossaryTerms": ["Stupa"],
+          "audioNarration": "Early sculptors at Sanchi never carved the Buddha in human body. Instead, an empty seat beneath a Bodhi tree marked Enlightenment, the Dharmachakra wheel signalled his First Sermon, and the Stupa marked Mahaparinibbana—interwoven with auspicious Shalabhanjika tree-nymphs and Gajalakshmi motifs from popular tradition."
+        },
+        {
+          "id": "c12-tbb-l2-b2",
+          "kind": "story-beat",
+          "heading": "Mahayana Images & Puranic Shrines",
+          "body": "From the first century CE, Mahayana Buddhism championed compassionate Bodhisattvas and devotional Buddha statues. Simultaneously, Puranic worship of Vishnu's avatars and Shiva lingas moved from tiny square garbhagriha sanctums (like Deogarh) to towering shikharas and Ellora's eighth-century rock-cut Kailasanatha temple carved top-down from stone.",
+          "glossaryTerms": ["Tirthankara"],
+          "audioNarration": "From the first century CE, Mahayana Buddhism championed compassionate Bodhisattvas and devotional Buddha statues. Simultaneously, Puranic worship of Vishnu's avatars and Shiva lingas moved from tiny square garbhagriha sanctums (like Deogarh) to towering shikharas and Ellora's eighth-century rock-cut Kailasanatha temple carved top-down from stone."
+        },
+        {
+          "id": "c12-tbb-l2-lens1",
+          "kind": "artifact-lens",
+          "title": "Decode Sanchi's Aniconic Symbols & Torana Stories",
+          "plateId": "sanchi-torana",
+          "intro": "Zoom into the northern Torana and symbolic panels to compare aniconic storytelling with popular motifs.",
+          "pins": [
+            {
+              "id": "pin-c12-tbb-torana",
+              "x": 175,
+              "y": 215,
+              "label": "Northern Torana & Shalabhanjika",
+              "insight": "A woman swinging from a tree makes it bloom—representing pre-Buddhist auspiciousness welded smoothly onto Buddhist gateways.",
+              "examNote": "James Fergusson initially misread Sanchi as tree/serpent worship before scholars matched reliefs to Vessantara Jataka."
+            },
+            {
+              "id": "pin-c12-tbb-symbols",
+              "x": 615,
+              "y": 245,
+              "label": "Dharmachakra, Bodhi Seat & Stupa",
+              "insight": "Each emblem stood for a decisive chapter of the Buddha's life without violating early aniconic convention.",
+              "examNote": "Later Mahayana art shifted toward Gandhara and Mathura Buddha icons."
+            }
+          ]
+        },
+        {
+          "id": "c12-tbb-l2-map1",
+          "kind": "map-story",
+          "title": "From Barabar Caves to Sanchi, Amaravati & Ellora",
+          "basemap": "india-physical-relief",
+          "intro": "Trace a millennium of stupa, cave, and temple innovation across Bihar, UP, MP, Maharashtra, and Andhra.",
+          "layers": [
+            {
+              "id": "sacred-sites",
+              "label": "Stupas & Rock Caves",
+              "caption": "Barabar Ajivika caves (3rd c. BCE), Sanchi & Amaravati stupas, and Ellora monolithic Kailasanatha (8th c. CE).",
+              "showRivers": true,
+              "showPoints": true,
+              "showRoutes": true
+            }
+          ],
+          "points": [
+            {
+              "id": "mp-c12-sanchi",
+              "name": "Sanchi",
+              "lat": 23.4793,
+              "lon": 77.7397,
+              "category": "monument",
+              "era": "Mauryan–Satavahana",
+              "year": -100,
+              "description": "UNESCO Great Stupa No. 1 preserved through Bhopal Begums' patronage."
+            },
+            {
+              "id": "mp-c12-amaravati",
+              "name": "Amaravati",
+              "lat": 16.573,
+              "lon": 80.358,
+              "category": "monument",
+              "era": "Satavahana",
+              "year": 150,
+              "description": "Great Krishna-valley stupa whose limestone reliefs were scattered in the 19th century."
+            },
+            {
+              "id": "mp-c12-barabar",
+              "name": "Barabar Hills",
+              "lat": 25.005,
+              "lon": 85.063,
+              "category": "monument",
+              "era": "Mauryan",
+              "year": -250,
+              "description": "Earliest surviving rock-cut caves donated by Ashoka to Ajivika ascetics."
+            },
+            {
+              "id": "mp-c12-ellora",
+              "name": "Ellora",
+              "lat": 20.0268,
+              "lon": 75.1771,
+              "category": "monument",
+              "era": "Rashtrakuta",
+              "year": 760,
+              "description": "Monolithic Kailasanatha Temple carved top-down from basalt cliffs alongside Buddhist and Jaina caves."
+            }
+          ],
+          "routes": [
+            {
+              "id": "rt-c12-sacred-pilgrimage",
+              "name": "Sacred Architecture Belt",
+              "kind": "overland",
+              "coordinates": [
+                [85.063, 25.005],
+                [83.021, 25.381],
+                [77.7397, 23.4793],
+                [75.1771, 20.0268],
+                [80.358, 16.573]
+              ],
+              "era": "c. 250 BCE–760 CE",
+              "commodities": ["Pilgrims", "Guild Carvers"],
+              "description": "Corridor linking Mauryan rock caves, Sarnath, Sanchi, Ellora, and Amaravati."
+            }
+          ]
+        },
+        {
+          "id": "c12-tbb-l2-qc1",
+          "kind": "quick-check",
+          "question": "Why did an inscription at Ellora's Kailasanatha Temple express amazement on behalf of the chief sculptor?",
+          "options": [
+            "Carving an entire courtyard and multi-storey temple downward out of a single living basalt cliff was an extraordinary engineering feat",
+            "Because the temple was floated across the Arabian Sea from Greece",
+            "Because no iron chisels existed in the 8th century CE"
+          ],
+          "answer": "Carving an entire courtyard and multi-storey temple downward out of a single living basalt cliff was an extraordinary engineering feat",
+          "encouragingFeedback": "Exactly! Unlike additive masonry, monolithic excavation allowed zero structural mistakes from top to base.",
+          "examPrecisionNote": "Architectural Progression: Barabar Caves (3rd c. BCE) → Sanchi Toranas (1st c. BCE–CE) → Deogarh Dashavatara Garbhagriha (5th–6th c. CE) → Ellora Kailasanatha (8th c. CE)."
+        }
+      ],
+      "retentionPrompt": "Catch the aniconic sculpture glitch and evaluate the Shalabhanjika interpretation.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c12-tbb-tg-02"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c12-tbb-dil-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c12-tbb-l2-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Early Sanchi art depicted the Buddha aniconically (Bodhi tree, wheel, stupa) while integrating auspicious Shalabhanjika motifs.",
+          "Mahayana Buddhism foregrounded Bodhisattvas and sculpted Buddha images across Gandhara and Mathura.",
+          "Puranic Vaishnava and Shaiva worship fostered garbhagriha shrines, shikharas, and Ellora's monolithic Kailasanatha."
+        ],
+        "examPrecisionNote": "UPSC Prelims Key: Vaishnavism highlights ten avatars (dashavatara) uniting diverse regional traditions under shared devotion."
+      }
+    },
+    {
+      "id": "c12-tbb-lesson-3",
+      "chapterId": "c12-t04-thinkers-beliefs-buildings",
+      "grade": 12,
+      "slug": "thinkers-beliefs-and-buildings",
+      "lessonIndex": 3,
+      "kind": "synthesis",
+      "title": "Synthesis Lab: Reading Stones Through Texts",
+      "subtitle": "Unlearning 19th-century European visual bias and tracing living architectural traditions",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "c. 600 BCE–800 CE & Modern Art History",
+        "region": "Sanchi, Amaravati, Elephanta & Ellora",
+        "yearsAgoLabel": "Across 1,400 years of sacred art",
+        "hookQuestion": "How do texts and monuments keep each other from being misread?"
+      },
+      "blocks": [
+        {
+          "id": "c12-tbb-l3-b1",
+          "kind": "story-beat",
+          "heading": "Why Visual Clues Need Textual Keys",
+          "body": "When European scholars first visited Sanchi, Elephanta, and Ellora, they lacked Pali and Sanskrit context—mistaking Sanchi for tree worship and dismissing multi-armed deities. Matching carvings against Jatakas, Puranas, and Bhimbetka's deep rock-shelter heritage unlocked India's symbolic grammar while underscoring why in-situ conservation matters.",
+          "glossaryTerms": ["Stupa", "Microlith"],
+          "audioNarration": "When European scholars first visited Sanchi, Elephanta, and Ellora, they lacked Pali and Sanskrit context—mistaking Sanchi for tree worship and dismissing multi-armed deities. Matching carvings against Jatakas, Puranas, and Bhimbetka's deep rock-shelter heritage unlocked India's symbolic grammar while underscoring why in-situ conservation matters."
+        },
+        {
+          "id": "c12-tbb-l3-flow1",
+          "kind": "cause-flow",
+          "title": "How Historians Decode Unfamiliar Sacred Art",
+          "steps": [
+            {
+              "stage": "Cause",
+              "label": "External Aesthetic Preconception",
+              "detail": "19th-century visitors measured Indian sculptures against static classical Greek figures and misread unfamiliar symbols."
+            },
+            {
+              "stage": "Turning Point",
+              "label": "Text-to-Image Correlation",
+              "detail": "Matching Sanchi panels with Pali Jatakas and Ellora reliefs with Puranic myths decoded symbolic gestures."
+            },
+            {
+              "stage": "Outcome",
+              "label": "Contextual Heritage Stewardship",
+              "detail": "Scholars recognised both rich cultural syncretism and the duty to protect monuments in situ like Bhopal's Begums did."
+            }
+          ]
+        },
+        {
+          "id": "c12-tbb-l3-qc1",
+          "kind": "quick-check",
+          "question": "What does pairing James Fergusson's early misreading of Sanchi with later Jataka scholarship prove?",
+          "options": [
+            "Visual evidence without textual familiarity can mislead observers, whereas pairing art with regional literature reveals true meaning",
+            "Sculptures at Sanchi carry no historical meaning at all",
+            "Only European Greek statues can be dated accurately"
+          ],
+          "answer": "Visual evidence without textual familiarity can mislead observers, whereas pairing art with regional literature reveals true meaning",
+          "encouragingFeedback": "Sound methodological synthesis! Texts and material monuments illuminate one another when studied together.",
+          "examPrecisionNote": "NCERT Visual-Textual Rule: Even after text matching, some carved scenes (like popular folk rituals) preserve traditions never written down—reminding us of silent oral worlds."
+        }
+      ],
+      "retentionPrompt": "Compare Amaravati and Sanchi conservation, order the monuments, and judge 19th-century art bias.",
+      "retentionCards": [
+        {
+          "type": "bias-decoder",
+          "cardId": "corr-c12-t4-01"
+        },
+        {
+          "type": "stratigraphy-dig",
+          "cardId": "strata-01"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c12-tbb-dil-03"
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c12-tbb-bf-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c12-tbb-l3-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Reading architecture alongside Pali, Prakrit, and Sanskrit texts corrects early Eurocentric misinterpretations.",
+          "Sanchi's survival through Bhopal patronage stands as a landmark against colonial sculptural dispersal at Amaravati.",
+          "From Barabar's caves to Ellora's Kailasanatha, monuments trace shifting ideas of devotion, patronage, and craftsmanship."
+        ],
+        "examPrecisionNote": "Cross-Chapter Link: Connect Sanchi donor scripts with Class 12 Theme 2 epigraphy and Ashoka's early patron role in Class 7."
+      }
+    }
+  ]
+}

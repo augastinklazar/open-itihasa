@@ -11,6 +11,7 @@
       "excerpt": "Forts are the true essence of the kingdom. Commanders must never be appointed by hereditary right; garrison troops and sabnis accountants must be rotated regularly. Teak and mango groves within fort territories must be conserved for naval timber and siege repair rather than felled carelessly.",
       "translationNote": "Clean-room historical synthesis of Ramachandrapant Amatya's Marathi treatise Ajnapatra.",
       "provenance": "Marathi statecraft prose composed for Rajaram's son Sambhaji II, codifying Shivaji Maharaj's fort, treasury, and ecological rules.",
+      "sourceCitation": "Ramachandrapant Amatya, Ajnapatra (1715 CE), Kolhapur State Archives; tr. S.V. Puntambekar, Journal of Indian History, 1929.",
       "reliabilityPrompt": "Why does an official administrative manual tell us what rulers wanted to prevent as much as what actually happened?",
       "biasIndicators": [
         "Normative manuals state ideal rules precisely because officials sometimes broke them.",
@@ -60,6 +61,7 @@
       "excerpt": "Built on the rocky Kurte islet using molten lead poured into stone joints beneath massive bastion walls, Sindhudurg anchored coastal squadrons of fast oar-and-sail galbats and two-masted gurabs. Under Admiral Kanhoji Angre, Maratha ships challenged European cartaz and dastak toll permits across the Konkan littoral.",
       "translationNote": "Synthesis of 17th–18th century Marathi maritime correspondence and Bombay Presidency shipping dispatches.",
       "provenance": "Comparative reading of Maratha naval records and European East India Company coastal logs.",
+      "sourceCitation": "Bombay Presidency Marine Consultations & Maharashtra State Archives, Fort St. George / Karwar & Surat Factory Records (1664–1729).",
       "reliabilityPrompt": "Why do European East India Company logs label Maratha captains 'pirates' while Maratha records call the same patrols lawful sovereign customs?",
       "biasIndicators": [
         "Competing maritime powers used legal vocabulary to delegitimize rival customs duties.",
@@ -109,6 +111,7 @@
       "excerpt": "Composed at Gingee seventeen years after Shivaji Maharaj's passing, the bakhar describes the eight-minister council governing civil finance, justice, diplomacy, and religious affairs, alongside strict discipline prohibiting camp plunder and protecting women, mosques, and cultivators during campaigns.",
       "translationNote": "Clean-room paraphrase of Sabhasad Bakhar composed under Rajaram Chhatrapati.",
       "provenance": "Earliest extant Marathi chronicle (bakhar) written from memory at the southern refugee capital of Gingee.",
+      "sourceCitation": "Krishnaji Anant Sabhasad, Sabhasad Bakhar (Gingee, 1697 CE); tr. S.N. Sen, Siva Chhatrapati, University of Calcutta, 1920.",
       "reliabilityPrompt": "How should historians treat a chronicle written 17 years after the events during a wartime siege?",
       "biasIndicators": [
         "Written during wartime at Gingee to inspire loyalty and preserve administrative precedent.",

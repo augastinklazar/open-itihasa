@@ -1,0 +1,47 @@
+id: "c9-p1-ch04-early-humans"
+slug: "early-humans-and-civilisation"
+grade: 9
+book: "Understanding Society: India and Beyond (Part 1)"
+chapterNumber: "Part 1 Ch. 4"
+title: "Early Humans and Beginning of Civilisation"
+subtitle: "From Stone Toolmakers and Bhimbetka Shelters to Mehrgarh Farms and Bronze Age Cities"
+theme: "Foundations of Human History"
+era: "c. 300,000 BCE - 2000 BCE"
+yearRange: [-10000, -2000]
+region: "Afro-Eurasia, Vindhya Range (Bhimbetka), Mehrgarh, and Mesopotamia"
+syllabus_track: "ncf_se_2026"
+edition_status: "active"
+competencies:
+  - "NCF-S1.1"
+  - "SEIXAS-EVIDENCE"
+archetypes:
+  - "map-cartography"
+  - "timeline"
+  - "retrieval"
+  - "source-detective"
+  - "chronicle"
+bigSixFocus:
+  - "evidence"
+  - "continuity_change"
+  - "cause_consequence"
+plateIds:
+  - "bhimbetka-rock-shelter"
+  - "uruk-cuneiform-tablet"
+estimatedMinutes: 35
+citations:
+  - title: "Rock Shelters of Bhimbetka (UNESCO WHC Dossier #925 & Shelter III F-23 Stratigraphy)"
+    authorOrBody: "UNESCO World Heritage Centre / V.N. Misra & V.S. Wakankar"
+    archiveOrPublisher: "UNESCO WHC & Archaeological Survey of India"
+    yearOrEdition: "2003 (Excavations 1973–1977)"
+    url: "https://whc.unesco.org/en/list/925/"
+  - title: "Mehrgarh: Neolithic to Chalcolithic Stratigraphy on the Kachi Plain"
+    authorOrBody: "Jean-Francois Jarrige & Richard H. Meadow"
+    archiveOrPublisher: "Department of Archaeology, Government of Pakistan / Peabody Museum, Harvard"
+    yearOrEdition: "1980 / 1995"
+  - title: "Archaic Bookkeeping: Early Writing and Techniques of Economic Administration in the Ancient Near East"
+    authorOrBody: "Hans J. Nissen, Peter Damerow & Robert K. Englund"
+    archiveOrPublisher: "University of Chicago Press"
+    yearOrEdition: "1993"
+examTags:
+  - "NCF-SE-2026"
+  - "Secondary-Stage"

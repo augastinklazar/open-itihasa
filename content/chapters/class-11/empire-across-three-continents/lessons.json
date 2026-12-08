@@ -1,0 +1,416 @@
+{
+  "chapterId": "c11-t02-empire-three-continents",
+  "version": "2026-27.4",
+  "crossChapterLinks": [
+    {
+      "chapterId": "c11-t01-writing-city-life",
+      "grade": 11,
+      "slug": "writing-and-city-life",
+      "title": "Writing and City Life",
+      "relation": "Compares Bronze Age Mesopotamian clay archives with Roman papyrus and Vindolanda ink tablets."
+    },
+    {
+      "chapterId": "c11-t03-nomadic-empires",
+      "grade": 11,
+      "slug": "nomadic-empires",
+      "title": "Nomadic Empires",
+      "relation": "Contrasts Rome's city-anchored Mediterranean empire with Mongol steppe mobility."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c11-rom-lesson-0",
+      "chapterId": "c11-t02-empire-three-continents",
+      "grade": 11,
+      "slug": "empire-across-three-continents",
+      "lessonIndex": 0,
+      "kind": "concept",
+      "title": "Augustus, the Principate & Provincial Cities",
+      "subtitle": "How Rome governed Europe, North Africa, and West Asia through urban elites and law",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "27 BCE – 212 CE",
+        "region": "Rome, Alexandria, Carthage & Antioch",
+        "yearsAgoLabel": "About 2,000 years ago",
+        "hookQuestion": "How did an empire spanning Britain to the Euphrates govern millions before telegraphs or modern bureaucracy?"
+      },
+      "blocks": [
+        {
+          "id": "c11-rom-l0-b1",
+          "kind": "story-beat",
+          "heading": "The First Citizen and Three Pillars",
+          "body": "In 27 BCE, Octavian adopted the title Augustus and founded the Principate—calling himself 'First Citizen' (Princeps) while commanding the army. Three institutions shaped Roman politics: the Emperor, the aristocratic Senate, and a professional paid army. Unlike Iran's Sasanian empire, Rome governed diverse provinces through self-governing cities.",
+          "glossaryTerms": ["Principate"],
+          "audioNarration": "In 27 BCE, Octavian adopted the title Augustus and founded the Principate—calling himself 'First Citizen' (Princeps) while commanding the army. Three institutions shaped Roman politics: the Emperor, the aristocratic Senate, and a professional paid army. Unlike Iran's Sasanian empire, Rome governed diverse provinces through self-governing cities."
+        },
+        {
+          "id": "c11-rom-l0-b2",
+          "kind": "story-beat",
+          "heading": "Papyrus Records and 212 CE Citizenship",
+          "body": "Three kinds of sources unlock Rome: literary histories, Nile papyri and stone inscriptions, and material remains. In 212 CE, Emperor Caracalla's Constitutio Antoniniana granted Roman citizenship to almost all free provincials—expanding taxes and legal reach, though sharp divides separated wealthy honestiores from poorer humiliores.",
+          "glossaryTerms": ["Constitutio Antoniniana", "Papyrus"],
+          "audioNarration": "Three kinds of sources unlock Rome: literary histories, Nile papyri and stone inscriptions, and material remains. In 212 CE, Emperor Caracalla's Constitutio Antoniniana granted Roman citizenship to almost all free provincials—expanding taxes and legal reach, though sharp divides separated wealthy honestiores from poorer humiliores."
+        },
+        {
+          "id": "c11-rom-l0-voice1",
+          "kind": "primary-voice",
+          "speaker": "Claudia Severa at Vindolanda (Tab. Vindol. 291)",
+          "dateLabel": "c. 100 CE",
+          "originalQuote": "On the third day before the Ides of September, sister, for the celebration of my birthday, I warmly invite you to come to us, making the day more enjoyable by your presence.",
+          "plainEnglish": "Written in ink on a thin wooden leaf-tablet in northern Britain, an officer's wife invites her friend to a birthday gathering.",
+          "whyItMatters": "Frontier wooden tablets and Pompeian wall graffiti prove literacy reached far beyond Rome's male Senate elite."
+        },
+        {
+          "id": "c11-rom-l0-qc1",
+          "kind": "quick-check",
+          "question": "Why did the Roman Empire rely heavily on urban centres like Carthage, Alexandria, and Antioch to administer its provinces?",
+          "options": [
+            "Local city magistrates collected imperial taxes and maintained courts on Rome's behalf across vast territories",
+            "Rome forbade rural villagers from growing wheat or olives",
+            "Provincial cities elected the Roman emperor every four years"
+          ],
+          "answer": "Local city magistrates collected imperial taxes and maintained courts on Rome's behalf across vast territories",
+          "encouragingFeedback": "Spot on! City-based self-government let a relatively small imperial bureaucracy rule fifty million people across three continents.",
+          "examPrecisionNote": "Key Contrast: Rome ruled a culturally diverse Mediterranean basin, unlike Sasanian Iran's more linguistically unified core."
+        }
+      ],
+      "retentionPrompt": "Spot a Vindolanda writing anachronism and weigh Augustus's 27 BCE dilemma.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c11-rom-tg-01"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c11-rom-dil-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c11-rom-l0-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Augustus's 27 BCE Principate balanced Senate forms with supreme imperial command over a paid army.",
+          "Literary texts, Egyptian papyri, Vindolanda wooden tablets, and archaeology illuminate everyday provincial life.",
+          "Caracalla's 212 CE Constitutio Antoniniana broadened free citizenship without ending class inequality or slavery."
+        ],
+        "examPrecisionNote": "CUET / CBSE Tip: Distinguish Roman Principate (27 BCE–284 CE) from Late Antiquity reforms under Diocletian and Constantine."
+      }
+    },
+    {
+      "id": "c11-rom-lesson-1",
+      "chapterId": "c11-t02-empire-three-continents",
+      "grade": 11,
+      "slug": "empire-across-three-continents",
+      "lessonIndex": 1,
+      "kind": "concept",
+      "title": "Amphorae, Monsoon Trade & Enslaved Labour",
+      "subtitle": "How Dressel 2-4 jars linked Spanish estates to Rome's Monte Testaccio and India's Arikamedu",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1st c. BCE – 2nd c. CE",
+        "region": "Spain, Rome, Red Sea & Coromandel Coast",
+        "yearsAgoLabel": "About 1,950 years ago",
+        "hookQuestion": "What can an artificial hill of 53 million broken clay jars in Rome tell us about ancient globalisation?"
+      },
+      "blocks": [
+        {
+          "id": "c11-rom-l1-b1",
+          "kind": "story-beat",
+          "heading": "Liquid Cargo From Spain to South India",
+          "body": "Roman commerce moved wheat, Spanish olive oil, and Campanian wine inside twin-handled ceramic amphorae like Dressel 2-4. Emptied jars built Rome's Monte Testaccio mound, while Red Sea monsoon vessels carried wine amphorae and gold aurei to Muziris and Arikamedu (Poduke) to exchange for black pepper and textiles.",
+          "glossaryTerms": ["Amphora", "Arikamedu"],
+          "audioNarration": "Roman commerce moved wheat, Spanish olive oil, and Campanian wine inside twin-handled ceramic amphorae like Dressel 2-4. Emptied jars built Rome's Monte Testaccio mound, while Red Sea monsoon vessels carried wine amphorae and gold aurei to Muziris and Arikamedu (Poduke) to exchange for black pepper and textiles."
+        },
+        {
+          "id": "c11-rom-l1-lens1",
+          "kind": "artifact-lens",
+          "title": "Inspect the Dressel 2–4 Amphora & Monsoon Corridor",
+          "plateId": "roman-amphora-mediterranean",
+          "intro": "Examine the measured amphora silhouette and the Ostia–Alexandria–Arikamedu trade route.",
+          "pins": [
+            {
+              "id": "pin-rom-amp",
+              "x": 214,
+              "y": 240,
+              "label": "Bifid Handles & Solid Toe",
+              "insight": "Twin-rod handles and a narrow solid spike let sailors wedge amphorae securely in multi-tier cargo racks.",
+              "examNote": "Dressel 20 carried Spanish olive oil; Dressel 2-4 carried wine across the Mediterranean and Indian Ocean."
+            },
+            {
+              "id": "pin-rom-arikamedu",
+              "x": 579,
+              "y": 200,
+              "label": "Berenike–Muziris–Arikamedu Link",
+              "insight": "Excavations at Arikamedu (1945–50) uncovered Roman amphorae and Arretine ware matching the 1st-century CE Periplus.",
+              "examNote": "Pliny's Naturalis Historia noted Rome's heavy bullion outflow for Indian pepper and gems."
+            }
+          ]
+        },
+        {
+          "id": "c11-rom-l1-b2",
+          "kind": "story-beat",
+          "heading": "Gender, Slavery, and Estate Control",
+          "body": "Beneath Roman engineering lay coerced labour. Enslaved captives powered mines, watermills, and Sicilian villas; after conquests slowed, landlords turned to slave-breeding and indebted tenant coloni. Meanwhile, Roman women retained independent property rights after marriage, even as fathers held legal authority over households.",
+          "glossaryTerms": ["Slavery", "Coloni"],
+          "audioNarration": "Beneath Roman engineering lay coerced labour. Enslaved captives powered mines, watermills, and Sicilian villas; after conquests slowed, landlords turned to slave-breeding and indebted tenant coloni. Meanwhile, Roman women retained independent property rights after marriage, even as fathers held legal authority over households."
+        },
+        {
+          "id": "c11-rom-l1-qc1",
+          "kind": "quick-check",
+          "question": "What happened to the supply of enslaved labour in the Roman Empire once major foreign wars slowed after the 1st century CE?",
+          "options": [
+            "Landlords relied increasingly on slave-breeding, wage workers, and indebted rural tenants (coloni)",
+            "All Mediterranean estates closed immediately",
+            "Every enslaved worker was elected to the Roman Senate"
+          ],
+          "answer": "Landlords relied increasingly on slave-breeding, wage workers, and indebted rural tenants (coloni)",
+          "encouragingFeedback": "Exact! Historians also document water-powered mills and hydraulic gold-mining in Spain using disciplined work-gangs.",
+          "examPrecisionNote": "Also note Roman women's legal autonomy: wives kept control over parental dowry property rather than losing it to husbands."
+        }
+      ],
+      "retentionPrompt": "Compare Indo-Roman trade with Kushana India and trace the monsoon trade domino chain.",
+      "retentionCards": [
+        {
+          "type": "meanwhile-world",
+          "cardId": "c11-rom-mw-01"
+        },
+        {
+          "type": "domino-chain",
+          "cardId": "c11-rom-dc-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c11-rom-l1-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Dressel 2-4 amphorae, Monte Testaccio, and Arikamedu sherds document vast Mediterranean and Indo-Roman commerce.",
+          "Hydraulic mining, watermills, and estate accounting coexisted with heavy dependence on enslaved and tenant labour.",
+          "Roman married women retained independent property rights even within patriarchal family law."
+        ],
+        "examPrecisionNote": "Source Check: Pair Pliny's Naturalis Historia and the Periplus with Arikamedu archaeological strata."
+      }
+    },
+    {
+      "id": "c11-rom-lesson-2",
+      "chapterId": "c11-t02-empire-three-continents",
+      "grade": 11,
+      "slug": "empire-across-three-continents",
+      "lessonIndex": 2,
+      "kind": "concept",
+      "title": "Third-Century Crisis & Late Antiquity Transformation",
+      "subtitle": "From denarius inflation to Diocletian, Constantine's solidus, and Justinian's law code",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "235–630 CE",
+        "region": "Tetrarchy, Constantinople & Mediterranean",
+        "yearsAgoLabel": "1,750 to 1,400 years ago",
+        "hookQuestion": "Why did Rome's silver currency collapse in the 200s CE—and how did the eastern empire thrive for centuries longer?"
+      },
+      "blocks": [
+        {
+          "id": "c11-rom-l2-b1",
+          "kind": "story-beat",
+          "heading": "The Third-Century Storm (235–284 CE)",
+          "body": "Between 235 and 284 CE, twenty-five emperors rose and fell amid civil wars, Sasanian Persian invasions, Germanic raids across the Rhine-Danube, and severe inflation as silver denarii lost purity. Emperor Diocletian stabilised borders by separating civil and military offices and dividing rule under the Tetrarchy.",
+          "glossaryTerms": ["Crisis of the Third Century"],
+          "audioNarration": "Between 235 and 284 CE, twenty-five emperors rose and fell amid civil wars, Sasanian Persian invasions, Germanic raids across the Rhine-Danube, and severe inflation as silver denarii lost purity. Emperor Diocletian stabilised borders by separating civil and military offices and dividing rule under the Tetrarchy."
+        },
+        {
+          "id": "c11-rom-l2-map1",
+          "kind": "map-story",
+          "title": "Three-Continent Geography & Trade",
+          "basemap": "world-trade-routes",
+          "intro": "Inspect Rome, Vindolanda, Alexandria, Constantinople, and Arikamedu to visualise Rome's three-continent reach and Indian Ocean ties.",
+          "layers": [
+            {
+              "id": "rom-network",
+              "label": "Imperial Cities & Trade Hubs",
+              "caption": "From Britain's Vindolanda frontier to Rome, Constantinople, Alexandria, and South India's Arikamedu.",
+              "showPoints": true,
+              "showRoutes": true
+            }
+          ],
+          "points": [
+            {
+              "id": "mp-rom-rome",
+              "name": "Rome & Ostia",
+              "lat": 41.9028,
+              "lon": 12.4964,
+              "category": "capital",
+              "era": "Principate",
+              "year": -27,
+              "description": "Capital fed by Mediterranean grain and oil amphorae."
+            },
+            {
+              "id": "mp-rom-constantinople",
+              "name": "Constantinople",
+              "lat": 41.0082,
+              "lon": 28.9784,
+              "category": "capital",
+              "era": "Late Antiquity",
+              "year": 330,
+              "description": "Constantine's eastern capital anchoring Late Antique Roman law and gold coinage."
+            },
+            {
+              "id": "mp-rom-arikamedu",
+              "name": "Arikamedu (Poduke)",
+              "lat": 11.902,
+              "lon": 79.821,
+              "category": "port",
+              "era": "Indo-Roman Trade",
+              "year": 50,
+              "description": "Coromandel port yielding Roman wine amphorae and Arretine pottery.",
+              "plateId": "roman-amphora-mediterranean"
+            }
+          ],
+          "routes": [
+            {
+              "id": "rt-rom-monsoon-amphora",
+              "name": "Mediterranean–Arikamedu Corridor",
+              "kind": "maritime",
+              "coordinates": [
+                [12.4964, 41.9028],
+                [29.9187, 31.2001],
+                [35.473, 23.91],
+                [76.21, 10.16],
+                [79.821, 11.902]
+              ],
+              "era": "1st–2nd c. CE",
+              "commodities": ["Wine Amphorae", "Pepper"],
+              "description": "Maritime trade link tying the Mediterranean to India's coast."
+            }
+          ]
+        },
+        {
+          "id": "c11-rom-l2-b2",
+          "kind": "story-beat",
+          "heading": "Constantine's Solidus and Late Antiquity",
+          "body": "Constantine built a second capital at Constantinople and minted the pure 4.5-gram gold solidus around 312 CE, restoring monetary stability even after western provinces fragmented in the fifth century. In the 530s CE, Justinian codified Roman law, while Christianity transformed public monuments and civic charities.",
+          "glossaryTerms": ["Solidus", "Late Antiquity"],
+          "audioNarration": "Constantine built a second capital at Constantinople and minted the pure 4.5-gram gold solidus around 312 CE, restoring monetary stability even after western provinces fragmented in the fifth century. In the 530s CE, Justinian codified Roman law, while Christianity transformed public monuments and civic charities."
+        },
+        {
+          "id": "c11-rom-l2-qc1",
+          "kind": "quick-check",
+          "question": "Which monetary innovation by Emperor Constantine restored stable currency across the eastern Roman world?",
+          "options": [
+            "Minting the pure 4.5-gram gold solidus",
+            "Returning to Mesopotamian clay ration tallies",
+            "Doubling the weight of bronze sestertii"
+          ],
+          "answer": "Minting the pure 4.5-gram gold solidus",
+          "encouragingFeedback": "Spot on! The gold solidus held its purity and international prestige for over seven centuries.",
+          "examPrecisionNote": "Diocletian's administrative division + Constantine's solidus and Constantinople foundation define Late Antiquity (4th–7th c. CE)."
+        }
+      ],
+      "retentionPrompt": "Trace the gold solidus domino chain and weigh Constantine's 312 CE monetary dilemma.",
+      "retentionCards": [
+        {
+          "type": "domino-chain",
+          "cardId": "c11-rom-dc-01"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c11-rom-dil-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c11-rom-l2-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "The Crisis of the Third Century (235–284 CE) brought rapid coups, frontier invasions, and silver denarius inflation.",
+          "Diocletian reorganised provinces while Constantine introduced the pure gold solidus and founded Constantinople.",
+          "Late Antiquity saw western fragmentation alongside thriving eastern Roman law, trade, and Christian civic institutions."
+        ],
+        "examPrecisionNote": "Chronology Check: 27 BCE (Principate) → 212 CE (Caracalla) → 235–284 CE (Crisis) → 312 CE (Solidus) → 527–565 CE (Justinian)."
+      }
+    },
+    {
+      "id": "c11-rom-lesson-3",
+      "chapterId": "c11-t02-empire-three-continents",
+      "grade": 11,
+      "slug": "empire-across-three-continents",
+      "lessonIndex": 3,
+      "kind": "synthesis",
+      "title": "Chapter Synthesis Lab: Sources, Trade & Resilience",
+      "subtitle": "Corroborate papyri, wooden tablets, and amphorae across six Roman centuries",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "27 BCE – 630 CE",
+        "region": "Three Continents & Indian Ocean",
+        "yearsAgoLabel": "Six-Century Synthesis",
+        "hookQuestion": "How did Rome bind diverse Mediterranean peoples into one economic system—and why did its eastern half outlast the west?"
+      },
+      "blocks": [
+        {
+          "id": "c11-rom-l3-b1",
+          "kind": "story-beat",
+          "heading": "Reading Empire Beyond Marble Statues",
+          "body": "Roman emperors broadcast power on triumphal arches, yet real history lies in Vindolanda wooden letters, Egyptian papyrus tax rolls, and Arikamedu amphora shards. Cities collected revenue, enslaved workers powered estates, and eastern gold coinage sustained Roman law well into Late Antiquity.",
+          "glossaryTerms": ["Principate", "Solidus", "Late Antiquity"],
+          "audioNarration": "Roman emperors broadcast power on triumphal arches, yet real history lies in Vindolanda wooden letters, Egyptian papyrus tax rolls, and Arikamedu amphora shards. Cities collected revenue, enslaved workers powered estates, and eastern gold coinage sustained Roman law well into Late Antiquity."
+        },
+        {
+          "id": "c11-rom-l3-flow1",
+          "kind": "cause-flow",
+          "title": "From Principate to Late Antiquity",
+          "steps": [
+            {
+              "stage": "Cause",
+              "label": "Urban Administration & Monsoon Trade",
+              "detail": "Provincial cities, amphora shipping, and 212 CE citizenship integrated a three-continent economy."
+            },
+            {
+              "stage": "Turning Point",
+              "label": "3rd-Century Crisis & Silver Collapse",
+              "detail": "Civil wars, Sasanian conflict, and denarius inflation forced administrative and military restructuring."
+            },
+            {
+              "stage": "Outcome",
+              "label": "Eastern Continuity in Constantinople",
+              "detail": "The gold solidus, Constantinople's location, and Justinian's law code preserved Roman statecraft for centuries."
+            }
+          ]
+        },
+        {
+          "id": "c11-rom-l3-qc1",
+          "kind": "quick-check",
+          "question": "Why do historians rely on Egyptian papyri and Vindolanda wooden tablets alongside Roman senators' books?",
+          "options": [
+            "Documentary fragments capture ordinary wages, taxes, women's letters, and frontier supply without senatorial political bias",
+            "Senators wrote exclusively in Sumerian cuneiform",
+            "Papyri list only victorious emperors' birthdays"
+          ],
+          "answer": "Documentary fragments capture ordinary wages, taxes, women's letters, and frontier supply without senatorial political bias",
+          "encouragingFeedback": "Locked in! Corroborating elite narratives with everyday documents is the core of Roman social history.",
+          "examPrecisionNote": "Cross-Chapter Link: Next, contrast Rome's urban empire with mobile Mongol steppe networks in Class 11 Theme 3."
+        }
+      ],
+      "retentionPrompt": "Corroborate Indo-Roman sources, assemble the 212 CE edict, and inspect the Dressel 2–4 amphora.",
+      "retentionCards": [
+        {
+          "type": "bias-decoder",
+          "cardId": "corr-c11-rom-trade"
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c11-rom-bf-01"
+        },
+        {
+          "type": "artifact-xray",
+          "cardId": "src-c11-rom-amphora-periplus"
+        }
+      ],
+      "takeaway": {
+        "id": "c11-rom-l3-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Rome governed three continents through self-governing cities, paid armies, and expanding free citizenship (212 CE).",
+          "Dressel 2-4 amphorae, Monte Testaccio, and Arikamedu link Mediterranean estates directly to Indian Ocean monsoon trade.",
+          "Diocletian's reforms, Constantine's gold solidus, and Justinian's law code enabled eastern continuity through Late Antiquity."
+        ],
+        "examPrecisionNote": "Comparative Cue: Contrast Rome's reliance on urban elites and slavery with nomadic steppe confederations in Theme 3."
+      }
+    }
+  ]
+}

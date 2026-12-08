@@ -1,0 +1,447 @@
+{
+  "chapterId": "c6-ch05-india-that-is-bharat",
+  "version": "2026-27.4",
+  "crossChapterLinks": [
+    {
+      "chapterId": "c6-ch04-timeline-sources",
+      "grade": 6,
+      "slug": "timeline-and-sources-of-history",
+      "title": "Timeline and Sources of History",
+      "relation": "Uses epigraphy and stratigraphic excavations to test ancient place names."
+    },
+    {
+      "chapterId": "c7-p1-ch08-land-becomes-sacred",
+      "grade": 7,
+      "slug": "how-the-land-becomes-sacred",
+      "title": "How the Land Becomes Sacred",
+      "relation": "Shows how river and pilgrimage circuits strengthened Bharata's shared geography."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c6-bh-lesson-0",
+      "chapterId": "c6-ch05-india-that-is-bharat",
+      "grade": 6,
+      "slug": "india-that-is-bharat",
+      "lessonIndex": 0,
+      "kind": "concept",
+      "title": "Sapta Sindhu, Bharata & Jambudvipa",
+      "subtitle": "How ancient Indians named their rivers, communities, and natural borders",
+      "durationMin": 5,
+      "anchor": {
+        "eraLabel": "c. 1500 BCE – 400 CE",
+        "region": "Punjab, Ganga Plains & Deccan",
+        "yearsAgoLabel": "3,500 to 1,600 years ago",
+        "hookQuestion": "How did 'Bharata' grow from a Vedic clan name into a map of the whole subcontinent?"
+      },
+      "blocks": [
+        {
+          "id": "c6-bh-l0-b1",
+          "kind": "story-beat",
+          "heading": "Seven Rivers and a Clan Name",
+          "body": "Over three millennia ago, hymns of the Rigveda praised Sapta Sindhu—the land of seven northwestern rivers. Those hymns also named a prominent community called the Bharatas. Over centuries, 'Bharata' expanded as Janapada towns spread eastward across the Upper Ganga plains.",
+          "glossaryTerms": ["Janapada"],
+          "audioNarration": "Over three millennia ago, hymns of the Rigveda praised Sapta Sindhu—the land of seven northwestern rivers. Those hymns also named a prominent community called the Bharatas. Over centuries, 'Bharata' expanded as Janapada towns spread eastward across the Upper Ganga plains."
+        },
+        {
+          "id": "c6-bh-l0-lens1",
+          "kind": "artifact-lens",
+          "title": "Inspect Hastinapur's Painted Grey Ware Stratum",
+          "plateId": "vedic-pgw-kashi-jar",
+          "intro": "Tap the ceramic dish and soil column excavated by B. B. Lal to connect early northern settlements with material evidence.",
+          "pins": [
+            {
+              "id": "pin-bh-pgw",
+              "x": 250,
+              "y": 240,
+              "label": "Painted Grey Ware Dish",
+              "insight": "Smooth grey pottery with black geometric lines marks early Iron Age settlements across Haryana and western Uttar Pradesh.",
+              "examNote": "Dated c. 1200–600 BCE at Hastinapur (Period II)."
+            },
+            {
+              "id": "pin-bh-col",
+              "x": 580,
+              "y": 290,
+              "label": "Upper Ganga Sequence",
+              "insight": "Stratigraphy traces towns growing from Ochre Coloured Pottery to PGW and later urban NBPW.",
+              "examNote": "Excavated by ASI Director-General B. B. Lal (1950–52)."
+            }
+          ]
+        },
+        {
+          "id": "c6-bh-l0-voice1",
+          "kind": "primary-voice",
+          "speaker": "Vishnu Purana (Book II, Chapter 3)",
+          "dateLabel": "Early Centuries CE",
+          "originalQuote": "The country that lies north of the ocean and south of the snowy mountains is called Bharata; there dwell the descendants of Bharata.",
+          "plainEnglish": "Ancient Sanskrit writers defined Bharata by natural geography—everything stretching from the Himalayas down to the Indian Ocean.",
+          "whyItMatters": "Long before modern borders, mountains and seas formed a clear mental map of the subcontinent."
+        },
+        {
+          "id": "c6-bh-l0-qc1",
+          "kind": "quick-check",
+          "question": "Which natural landmarks define 'Bharata' in the famous Vishnu Purana verse?",
+          "options": [
+            "The snowy Himalayas to the north and the ocean to the south",
+            "Only the desert dunes of Rajasthan",
+            "The Tigris and Euphrates rivers in Iraq"
+          ],
+          "answer": "The snowy Himalayas to the north and the ocean to the south",
+          "encouragingFeedback": "Spot on! The verse pairs Himalayas and oceans as Bharata's unmistakable natural frame.",
+          "examPrecisionNote": "Ashoka's Minor Rock Edicts earlier used 'Jambudvipa' across northern and southern India."
+        }
+      ],
+      "retentionPrompt": "Trace the natural frame of Bharata and assemble Ashoka's Jambudvipa edict.",
+      "retentionCards": [
+        {
+          "type": "domino-chain",
+          "cardId": "c6-bh-dc-02"
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c6-bh-bf-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c6-bh-l0-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Rigvedic hymns praised Sapta Sindhu and the Bharatas; Painted Grey Ware strata reflect Iron Age Ganga towns.",
+          "Ashokan edicts (c. 258 BCE) used 'Jambudvipa' across north and south India.",
+          "The Vishnu Purana defined Bharata as the entire land between the Himalayas and the southern ocean."
+        ],
+        "examPrecisionNote": "NCERT Key: Both Jambudvipa (Mauryan epigraphy) and Bharata-varsha (Mahabharata & Puranas) express subcontinental geographic unity."
+      }
+    },
+    {
+      "id": "c6-bh-lesson-1",
+      "chapterId": "c6-ch05-india-that-is-bharat",
+      "grade": 6,
+      "slug": "india-that-is-bharat",
+      "lessonIndex": 1,
+      "kind": "concept",
+      "title": "From Sindhu to Hindush, India & Yindu",
+      "subtitle": "How travellers' accents reshaped one river's name across three empires",
+      "durationMin": 5,
+      "anchor": {
+        "eraLabel": "c. 518 BCE – 645 CE",
+        "region": "Indus Basin, Persia, Greece & China",
+        "yearsAgoLabel": "2,540 to 1,380 years ago",
+        "hookQuestion": "How did one river—Sindhu—give birth to 'Hind', 'India', and 'Yindu'?"
+      },
+      "blocks": [
+        {
+          "id": "c6-bh-l1-b1",
+          "kind": "story-beat",
+          "heading": "Why Foreign Visitors Started at the Indus",
+          "body": "Ancient travellers approaching India from Persia, Greece, or Central Asia crossed the mighty Sindhu (Indus) river first. Around 518 BCE, Persian Emperor Darius I carved the name 'Hindush' in stone—because Old Persian speakers naturally pronounced initial 's' sounds as 'h'.",
+          "glossaryTerms": [],
+          "audioNarration": "Ancient travellers approaching India from Persia, Greece, or Central Asia crossed the mighty Sindhu (Indus) river first. Around 518 BCE, Persian Emperor Darius I carved the name 'Hindush' in stone—because Old Persian speakers naturally pronounced initial 's' sounds as 'h'."
+        },
+        {
+          "id": "c6-bh-l1-flow1",
+          "kind": "cause-flow",
+          "title": "The Phonetic Journey of 'Sindhu'",
+          "steps": [
+            {
+              "stage": "Cause",
+              "label": "Sanskrit river name 'Sindhu'",
+              "detail": "Northwestern river boundary encountered first by overland travellers and imperial envoys."
+            },
+            {
+              "stage": "Turning Point",
+              "label": "Persian 'Hindush' & Greek 'Indoi'",
+              "detail": "Persian turned 's' to 'h'; Ionian Greek dropped the 'h' completely, forming 'Indos' and 'India'."
+            },
+            {
+              "stage": "Outcome",
+              "label": "Global family of names",
+              "detail": "Arabic 'Al-Hind', Persian 'Hindustan', English 'India', and Xuanzang's Chinese 'Yindu' all share this root."
+            }
+          ]
+        },
+        {
+          "id": "c6-bh-l1-b2",
+          "kind": "story-beat",
+          "heading": "Xuanzang's Chinese Journey",
+          "body": "Centuries later, between 629 and 645 CE, Chinese monk Xuanzang crossed deserts and snow passes to study at Nalanda. Earlier Chinese books called India Shendu or Tianzhu. Xuanzang standardized 'Yindu', explaining it came from Sindhu and shone like moonlight.",
+          "glossaryTerms": ["Nalanda"],
+          "audioNarration": "Centuries later, between 629 and 645 CE, Chinese monk Xuanzang crossed deserts and snow passes to study at Nalanda. Earlier Chinese books called India Shendu or Tianzhu. Xuanzang standardized 'Yindu', explaining it came from Sindhu and shone like moonlight."
+        },
+        {
+          "id": "c6-bh-l1-qc1",
+          "kind": "quick-check",
+          "question": "Why did ancient Greek writers drop the 'H' from Persian 'Hindush' when writing 'India'?",
+          "options": [
+            "Their Ionian Greek dialect did not pronounce an initial 'h' sound",
+            "They wanted to honour a different river in southern Kerala",
+            "Greek scribes lacked vowels in their alphabet"
+          ],
+          "answer": "Their Ionian Greek dialect did not pronounce an initial 'h' sound",
+          "encouragingFeedback": "Exactly right! Sound changes as words cross languages explain how Sindhu became India.",
+          "examPrecisionNote": "Darius I's Naqsh-e-Rustam inscription (c. 518 BCE) documents 'Hindush' decades before Herodotus wrote 'India'."
+        }
+      ],
+      "retentionPrompt": "Catch a Tang travel glitch and trace how Persian and Greek adapted Sindhu.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c6-bh-tg-02"
+        },
+        {
+          "type": "domino-chain",
+          "cardId": "c6-bh-dc-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c6-bh-l1-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Persian scribes under Darius I (c. 518 BCE) turned Sanskrit 'Sindhu' into 'Hindush'.",
+          "Greek writers dropped the initial 'h' to produce 'Indoi' and 'India'.",
+          "Chinese scholar Xuanzang (629–645 CE) standardized 'Yindu' from the same Indus root."
+        ],
+        "examPrecisionNote": "UPSC Key: Earlier Chinese sources used 'Shendu' and 'Tianzhu' before Xuanzang popularized 'Yindu'."
+      }
+    },
+    {
+      "id": "c6-bh-lesson-2",
+      "chapterId": "c6-ch05-india-that-is-bharat",
+      "grade": 6,
+      "slug": "india-that-is-bharat",
+      "lessonIndex": 2,
+      "kind": "concept",
+      "title": "Mapping Unity Across Epics & Edicts",
+      "subtitle": "Tracing Jambudvipa and Bharata from Punjab to Karnataka",
+      "durationMin": 5,
+      "anchor": {
+        "eraLabel": "c. 1200 BCE – 1950 CE",
+        "region": "Indus, Upper Ganga & Deccan",
+        "yearsAgoLabel": "3,200 to 75 years ago",
+        "hookQuestion": "How did stone edicts in Karnataka and pottery in Uttar Pradesh reflect one connected landscape?"
+      },
+      "blocks": [
+        {
+          "id": "c6-bh-l2-b1",
+          "kind": "story-beat",
+          "heading": "North and South Share One Map",
+          "body": "When Ashoka carved Minor Rock Edict I at Brahmagiri and Maski in Karnataka, he used the name Jambudvipa—expecting southern listeners to recognize themselves inside one realm. Epics like the Mahabharata likewise wove regions from Gandhara to Kalinga and Kamarupa into Bharata.",
+          "glossaryTerms": ["Epigraphy", "Prakrit"],
+          "audioNarration": "When Ashoka carved Minor Rock Edict I at Brahmagiri and Maski in Karnataka, he used the name Jambudvipa—expecting southern listeners to recognize themselves inside one realm. Epics like the Mahabharata likewise wove regions from Gandhara to Kalinga and Kamarupa into Bharata."
+        },
+        {
+          "id": "c6-bh-l2-map1",
+          "kind": "map-story",
+          "title": "From Sapta Sindhu to Brahmagiri",
+          "basemap": "india-physical-relief",
+          "intro": "Toggle map layers to connect northern river basins with southern Ashokan Jambudvipa edicts.",
+          "layers": [
+            {
+              "id": "bh-sites",
+              "label": "Key Geographic Anchors",
+              "caption": "Sapta Sindhu, Hastinapura, Kashi, and Brahmagiri span the entire subcontinent.",
+              "showRivers": true,
+              "showRelief": true,
+              "showPoints": true,
+              "showRoutes": false
+            },
+            {
+              "id": "bh-spine",
+              "label": "Subcontinental Corridor",
+              "caption": "Cultural, trade, and epigraphic links connected northern rivers to southern Deccan hills.",
+              "showRivers": true,
+              "showRelief": true,
+              "showPoints": true,
+              "showRoutes": true
+            }
+          ],
+          "points": [
+            {
+              "id": "mp-bh-sindhu",
+              "name": "Sapta Sindhu Basin",
+              "lat": 31.5,
+              "lon": 73.0,
+              "category": "settlement",
+              "era": "Vedic Era",
+              "year": -1200,
+              "description": "Land of seven rivers; origin of Hindush, India, and Yindu.",
+              "significance": "Northwestern gateway of South Asian naming."
+            },
+            {
+              "id": "mp-bh-hastinapur",
+              "name": "Hastinapura",
+              "lat": 29.16,
+              "lon": 78.02,
+              "category": "settlement",
+              "era": "PGW Iron Age",
+              "year": -1000,
+              "description": "Upper Ganga settlement excavated by ASI (1950–52).",
+              "plateId": "vedic-pgw-kashi-jar",
+              "significance": "Material anchor of early Ganga kingdoms."
+            },
+            {
+              "id": "mp-bh-brahmagiri",
+              "name": "Brahmagiri (Karnataka)",
+              "lat": 14.81,
+              "lon": 76.81,
+              "category": "inscription",
+              "era": "Mauryan",
+              "year": -258,
+              "description": "Ashokan Minor Rock Edict mentioning Jambudvipa.",
+              "plateId": "ashoka-rock-edict",
+              "significance": "Southern epigraphic witness to subcontinental identity."
+            }
+          ],
+          "routes": [
+            {
+              "id": "rt-bh-sindhu-ganga",
+              "name": "Sapta Sindhu to Deccan Spine",
+              "kind": "overland",
+              "coordinates": [
+                [73.0, 31.5],
+                [78.02, 29.16],
+                [82.9739, 25.3176],
+                [76.81, 14.81]
+              ],
+              "era": "c. 1200 BCE–650 CE",
+              "commodities": ["Pilgrim routes", "PGW wares", "Prakrit edicts"],
+              "description": "Cultural corridor across northern and southern India."
+            }
+          ]
+        },
+        {
+          "id": "c6-bh-l2-lens1",
+          "kind": "artifact-lens",
+          "title": "Read 'Jambudvipa' on Mauryan Stone",
+          "plateId": "ashoka-rock-edict",
+          "intro": "Inspect how Brahmi epigraphy preserved India's early geographic vocabulary in durable stone.",
+          "pins": [
+            {
+              "id": "pin-bh-jb",
+              "x": 240,
+              "y": 175,
+              "label": "Brahmi 'Jambudvipa' Term",
+              "insight": "In Minor Rock Edict I, Ashoka addressed all inhabitants of Jambudvipa—linking north and south.",
+              "examNote": "Recovered across Maski, Brahmagiri, and Rupnath."
+            },
+            {
+              "id": "pin-bh-pillars",
+              "x": 585,
+              "y": 165,
+              "label": "Subcontinental Communications",
+              "insight": "Uniform Chunar sandstone monuments and Prakrit phrasing reinforced shared civic horizons.",
+              "examNote": "Complemented later Puranic descriptions of Bharata."
+            }
+          ]
+        },
+        {
+          "id": "c6-bh-l2-qc1",
+          "kind": "quick-check",
+          "question": "What does the discovery of Ashokan edicts naming 'Jambudvipa' in Karnataka show?",
+          "options": [
+            "The idea of an interconnected subcontinent stretched across northern and southern India by 258 BCE",
+            "Jambudvipa was only the name of a single market street in Taxila",
+            "Southern India had no contact with Mauryan Prakrit scripts"
+          ],
+          "answer": "The idea of an interconnected subcontinent stretched across northern and southern India by 258 BCE",
+          "encouragingFeedback": "Well reasoned! Inscriptions in Karnataka using Jambudvipa prove wide geographic awareness.",
+          "examPrecisionNote": "Brahmagiri (Chitradurga) and Maski (Raichur) are key southern Mauryan epigraphic sites."
+        }
+      ],
+      "retentionPrompt": "Compare Xuanzang's China and assemble his Silk Road note.",
+      "retentionCards": [
+        {
+          "type": "meanwhile-world",
+          "cardId": "c6-bh-mw-02"
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c6-bh-bf-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c6-bh-l2-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Ashokan edicts at Brahmagiri and Maski carried 'Jambudvipa' into peninsular India.",
+          "Ancient texts and epigraphy wove distant river valleys and coasts into one shared map.",
+          "Archaeology at Hastinapura and Kashi grounds early geographic traditions in Iron Age strata."
+        ],
+        "examPrecisionNote": "UPSC Key: Distinguish internal self-names (Bharata, Jambudvipa) from river-derived external names (Hindush, India, Yindu)."
+      }
+    },
+    {
+      "id": "c6-bh-lesson-3",
+      "chapterId": "c6-ch05-india-that-is-bharat",
+      "grade": 6,
+      "slug": "india-that-is-bharat",
+      "lessonIndex": 3,
+      "kind": "synthesis",
+      "title": "Chapter Synthesis Lab: India, That Is Bharat",
+      "subtitle": "Uniting insider heritage and global names in Article 1 of the Constitution",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "c. 1500 BCE – 1950 CE",
+        "region": "New Delhi & Indian Subcontinent",
+        "yearsAgoLabel": "From Rigveda to 1950 CE",
+        "hookQuestion": "Why did the Constituent Assembly honour both 'India' and 'Bharat' in the Constitution's opening sentence?"
+      },
+      "blocks": [
+        {
+          "id": "c6-bh-l3-b1",
+          "kind": "story-beat",
+          "heading": "Two Streams Become One Sentence",
+          "body": "When India's Constituent Assembly debated the Republic's name in 1949, members remembered both deep threads: 'Bharat' from Rigvedic and Puranic memory, and 'India' born from the river Sindhu via Persian and Greek exchanges. Opening Article 1 with 'India, that is Bharat' honoured both.",
+          "glossaryTerms": ["Constituent Assembly"],
+          "audioNarration": "When India's Constituent Assembly debated the Republic's name in 1949, members remembered both deep threads: 'Bharat' from Rigvedic and Puranic memory, and 'India' born from the river Sindhu via Persian and Greek exchanges. Opening Article 1 with 'India, that is Bharat' honoured both."
+        },
+        {
+          "id": "c6-bh-l3-qc1",
+          "kind": "quick-check",
+          "question": "How does Article 1 of the Constitution of India reflect two millennia of historical naming?",
+          "options": [
+            "It unites the international Sindhu-derived name 'India' with the ancient indigenous name 'Bharat'",
+            "It replaces all historical geography with a brand-new colonial term",
+            "It restricts the nation's heritage to a single river delta"
+          ],
+          "answer": "It unites the international Sindhu-derived name 'India' with the ancient indigenous name 'Bharat'",
+          "encouragingFeedback": "Spot on! Both names carry deep, authentic Indian geographic roots.",
+          "examPrecisionNote": "Constituent Assembly Debates (September 1949) formally adopted 'India, that is Bharat, shall be a Union of States.'"
+        }
+      ],
+      "retentionPrompt": "Take the 1949 clerk's decision, decode linguistic evidence, and pinpoint Brahmagiri.",
+      "retentionCards": [
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c6-bh-dil-01"
+        },
+        {
+          "type": "bias-decoder",
+          "cardId": "corr-c6-bh-01"
+        },
+        {
+          "type": "route-weaver",
+          "customCard": {
+            "prompt": "Pinpoint Brahmagiri in Karnataka, where an Ashokan edict used the term 'Jambudvipa'.",
+            "basemap": "india-physical-relief",
+            "mode": "pinpoint",
+            "targetPointId": "mp-bh-brahmagiri",
+            "toleranceKm": 160,
+            "takeaway": "Brahmagiri confirms Mauryan epigraphic outreach across the Deccan using 'Jambudvipa'.",
+            "examFact": "Brahmagiri (Chitradurga district) preserves Minor Rock Edict I in Brahmi script."
+          }
+        }
+      ],
+      "takeaway": {
+        "id": "c6-bh-l3-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Indigenous names—Sapta Sindhu, Bharata, Jambudvipa—framed the subcontinent from Himalayas to seas.",
+          "Persian 'Hindush', Greek 'India', and Chinese 'Yindu' all grew from encounters along the river Sindhu.",
+          "Article 1 ('India, that is Bharat') preserves both historical traditions side by side."
+        ],
+        "examPrecisionNote": "Cross-Chapter Link: Next, explore how sacred rivers and pilgrimage circuits deepened this geographic unity in Class 7."
+      }
+    }
+  ]
+}

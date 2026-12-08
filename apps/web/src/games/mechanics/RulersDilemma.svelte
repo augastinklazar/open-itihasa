@@ -426,12 +426,17 @@
   .meter-delta.is-pos { color: var(--accent-emerald); }
   .meter-delta.is-neg { color: var(--accent-terracotta-ink); }
   .meter-track { height: 9px; border-radius: 999px; background: var(--bg-card); border: 1px solid var(--border-manuscript); overflow: hidden; }
-  .meter-fill { height: 100%; transition: width 320ms cubic-bezier(0.2, 0.8, 0.2, 1); }
+  .meter-fill { height: 100%; transition: width 360ms var(--ease-spring-spatial, cubic-bezier(0.34, 1.45, 0.64, 1)); }
   .meter-indigo { background: var(--brand-indigo); }
   .meter-brass { background: var(--accent-brass); }
   .meter-emerald { background: var(--accent-emerald); }
   .meter-terracotta { background: var(--accent-terracotta); }
-  .reigns-card { position: relative; display: grid; gap: 0.85rem; padding: 1.25rem; cursor: grab; touch-action: pan-y; user-select: none; transition: transform 180ms cubic-bezier(0.2, 0.8, 0.2, 1), border-color 150ms ease; }
+  .reigns-card { position: relative; min-width: 0; display: grid; gap: 0.85rem; padding: 1.25rem; cursor: grab; touch-action: pan-y; user-select: none; transition: transform 240ms var(--ease-spring-spatial, cubic-bezier(0.34, 1.45, 0.64, 1)), border-color 160ms var(--ease-effects, cubic-bezier(0.2, 0, 0, 1)); }
+  @media (prefers-reduced-motion: reduce) {
+    .meter-fill, .reigns-card { transition-duration: 0.01ms !important; }
+  }
+  :global([data-reduced-motion='true']) .meter-fill,
+  :global([data-reduced-motion='true']) .reigns-card { transition-duration: 0.01ms !important; }
   .reigns-card:active { cursor: grabbing; }
   .reigns-card.is-left { border-color: var(--accent-terracotta); }
   .reigns-card.is-right { border-color: var(--brand-indigo); }

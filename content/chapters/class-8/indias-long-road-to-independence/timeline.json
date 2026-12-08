@@ -1,0 +1,104 @@
+{
+  "chapterId": "c8-p2-ch02-long-road-independence",
+  "events": [
+    {
+      "id": "ev-inc-swadeshi-1885",
+      "year": 1885,
+      "yearLabel": "1885–1908 CE",
+      "title": "Indian National Congress & Swadeshi Movement",
+      "summary": "Founded in Bombay (1885), nationalist politics broadens sharply during the 1905 Swadeshi response to Bengal's partition, championing indigenous industry and national schools.",
+      "region": "Bombay, Bengal, Maharashtra & Punjab",
+      "bigSix": ["continuity_change", "significance"],
+      "causes": ["Economic drain critiques and the 1905 Partition of Bengal"],
+      "consequences": ["Rise of mass boycotts, Swadeshi enterprises, and assertive nationalism"]
+    },
+    {
+      "id": "ev-1919-1922",
+      "year": 1919,
+      "yearLabel": "1919–1922 CE",
+      "title": "Rowlatt Satyagraha, Amritsar & Non-Cooperation",
+      "summary": "Following the 1919 Rowlatt Act and the 13 April Jallianwala Bagh tragedy, Gandhian Non-Cooperation and the Khilafat alliance mobilise boycotts of colonial courts, schools, and cloth.",
+      "region": "Pan-Indian Subcontinent",
+      "bigSix": ["ethical_dimension", "cause_consequence"],
+      "causes": ["Post-WWI inflation, influenza hardship, and emergency detention without trial"],
+      "consequences": ["Transformation of nationalism into a mass rural-urban movement"]
+    },
+    {
+      "id": "ev-dandi-1930",
+      "year": 1930,
+      "yearLabel": "12 March – 6 April 1930 CE",
+      "title": "Purna Swaraj & the Dandi Salt March",
+      "summary": "After declaring Purna Swaraj at Lahore (Dec 1929), Gandhi walks 385 km from Sabarmati to Dandi to break the Salt Tax, sparking nationwide Civil Disobedience.",
+      "region": "Gujarat & Coastal India",
+      "bigSix": ["significance", "evidence"],
+      "plateId": "dandi-salt-march-1930",
+      "causes": ["Rejection of colonial salt monopoly and demand for complete independence"],
+      "consequences": ["Massive participation of women, peasants, and coastal satyagrahis"]
+    },
+    {
+      "id": "ev-quit-india-1942",
+      "year": 1942,
+      "yearLabel": "1942–1946 CE",
+      "title": "Quit India, Prati Sarkars & Azad Hind Fauj",
+      "summary": "The 8 August 1942 Quit India resolution sparks strikes and parallel governments in Satara and Tamluk, while Subhas Chandra Bose's INA (1943) and the 1946 naval strike shake imperial authority.",
+      "region": "Bombay, Satara, Bengal & South-East Asia",
+      "bigSix": ["cause_consequence", "perspective"],
+      "causes": ["Wartime hardship and breakdown of the 1942 Cripps Mission"],
+      "consequences": ["Clear realisation in London that colonial rule could no longer be sustained"]
+    },
+    {
+      "id": "ev-independence-1947",
+      "year": 1947,
+      "yearLabel": "1947–1950 CE",
+      "title": "Independence, Partition & Republican Constitution",
+      "summary": "India attains independence on 15 August 1947 alongside the painful displacement of Partition; the Constituent Assembly adopts the Constitution on 26 November 1949 (enforced 26 Jan 1950).",
+      "region": "New Delhi & Subcontinent",
+      "bigSix": ["ethical_dimension", "significance"],
+      "plateId": "constitution-calligraphy-1949",
+      "causes": ["Decades of mass resistance and Constituent Assembly deliberations (1946–49)"],
+      "consequences": ["Sovereign Democratic Republic founded on universal adult franchise"]
+    }
+  ],
+  "motifMatches": [
+    {
+      "id": "motif-salt-1930",
+      "prompt": "Match the 1930 Dandi Salt March tactic to its unifying political effect.",
+      "leftItem": "Defying the 1882 Salt Act at coastal evaporation pans",
+      "rightItem": "Turning an everyday kitchen necessity into peaceful civil disobedience",
+      "eraLabel": "1930 CE",
+      "explanation": "Salt crossed caste, region, and income boundaries, drawing entire families into non-violent protest.",
+      "plateId": "dandi-salt-march-1930"
+    },
+    {
+      "id": "motif-preamble-1949",
+      "prompt": "Match the 1949 Constitution folio to its democratic principle.",
+      "leftItem": "Preamble opening: 'We, the People of India'",
+      "rightItem": "Grounding sovereignty in citizens rather than colonial statutes",
+      "eraLabel": "26 November 1949",
+      "explanation": "Universal adult franchise gave every adult citizen an equal political voice from 1950 onward.",
+      "plateId": "constitution-calligraphy-1949"
+    }
+  ],
+  "continuityCards": [
+    {
+      "id": "cc-mass-participation",
+      "theme": "Broadening Civic Participation",
+      "statement": "Between 1905 Swadeshi, 1920 Non-Cooperation, 1930 Dandi, and 1942 Quit India, India's freedom movement expanded steadily from urban assemblies to peasants, artisans, students, and women.",
+      "classification": "continuity",
+      "periodStart": "1905 CE",
+      "periodEnd": "1947 CE",
+      "evidence": "District police reports and nationalist broadsheets document widening rural and female mobilisation.",
+      "bigSix": "continuity_change"
+    },
+    {
+      "id": "cc-subject-to-citizen",
+      "theme": "Constitutional Sovereignty",
+      "statement": "The Constituent Assembly transformed Indians from colonial subjects without trial rights (such as under the 1919 Rowlatt Act) into equal citizens of a republic with Fundamental Rights.",
+      "classification": "change",
+      "periodStart": "1919 CE",
+      "periodEnd": "1950 CE",
+      "evidence": "Constitution of India (adopted 26 Nov 1949; enforced 26 Jan 1950) guarantees Fundamental Rights and universal suffrage.",
+      "bigSix": "continuity_change"
+    }
+  ]
+}

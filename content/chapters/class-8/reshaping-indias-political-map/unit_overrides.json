@@ -1,0 +1,194 @@
+{
+  "chapterId": "c8-p1-ch02-reshaping-political-map",
+  "sparkHook": "Between 1206 and 1707 CE, Sultanates, Vijayanagara, and Mughal surveys redrew India's map. How did measured fields and alliances sustain power?",
+  "eraTag": "1206–1707 CE",
+  "crossLinks": [
+    {
+      "chapterId": "c8-p1-ch03-rise-of-marathas",
+      "grade": 8,
+      "slug": "rise-of-the-marathas",
+      "title": "The Rise of the Marathas",
+      "relation": "Continues the 17th-century political shift into Sahyadri hill forts and Maratha Swarajya."
+    },
+    {
+      "chapterId": "c9-p2-ch03-resistance-resilience",
+      "grade": 9,
+      "slug": "resistance-and-resilience",
+      "title": "Resistance and Resilience (1000-1700 CE)",
+      "relation": "Deepens comparative study of Vijayanagara canals, Ahom Paiks, and regional state endurance."
+    }
+  ],
+  "timeGlitches": [
+    {
+      "id": "c8p1c2-tg-01",
+      "statement": "In 1580 CE, Raja Todar Mal surveyed Mughal fields using satellite laser telemetry.",
+      "glitchToken": "satellite laser telemetry",
+      "correction": "Todar Mal standardised bamboo jarib rods linked with iron rings to measure fields into bigha-i-ilahi.",
+      "eraLabel": "1580 CE",
+      "takeaway": "Rigid bamboo-and-iron jaribs prevented rope stretching and enabled fair ten-year Dahsala tax averages.",
+      "examFact": "Abu'l Fazl documented Todar Mal's 1580 Dahsala system in Book III of the Ain-i-Akbari.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c8p1c2-tg-02",
+      "statement": "In the 1330s CE, Delhi Sultanate officials dispatched orders across provinces via steam locomotives.",
+      "glitchToken": "steam locomotives",
+      "correction": "Ibn Battuta described rapid horse relays (uluq) and foot-runners (dawa) carrying Sultanate dispatches.",
+      "eraLabel": "1333 CE",
+      "takeaway": "Pre-modern empires relied on organised animal and runner relay stations for rapid communication.",
+      "examFact": "Ibn Battuta noted dawa foot-runners posted every third of a mile along major Sultanate highways.",
+      "bigSixTag": "evidence"
+    }
+  ],
+  "dominoChains": [
+    {
+      "id": "c8p1c2-dc-01",
+      "title": "Dahsala Revenue Stabilisation",
+      "cause": "Rope shrinkage and annual price swings cause local tax disputes",
+      "catalyst": "Todar Mal introduces bamboo jaribs and ten-year price averages",
+      "consequence": "Cash assessments stabilise and fallow land is gradually reclaimed",
+      "distractors": [
+        "All silver rupees are melted into temple bells",
+        "Farmers abandon irrigated winter wheat across the Doab"
+      ],
+      "takeaway": "Standardised measurement and graded fallow rebates aligned peasant recovery with imperial revenue.",
+      "examFact": "Ain-i-Akbari graded land into Polaj, Parauti, Chachar, and Banjar based on fallow duration.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c8p1c2-dc-02",
+      "title": "Deccan Architectural & Trade Synthesis",
+      "cause": "Vijayanagara and Deccan Sultanates compete over fertile Raichur Doab",
+      "catalyst": "Envoys, horse merchants, and builders move across court borders",
+      "consequence": "Royal pavilions like Lotus Mahal blend Sultanate and Dravida forms",
+      "distractors": [
+        "Hampi walls are dismantled to build ocean frigates",
+        "Tungabhadra canals freeze solid every January"
+      ],
+      "takeaway": "Political rivalry across the Deccan coexisted with vigorous architectural and commercial exchange.",
+      "examFact": "Timurid envoy Abdur Razzaq visited Vijayanagara in 1443 CE during Deva Raya II's reign.",
+      "bigSixTag": "continuity_change"
+    }
+  ],
+  "meanwhileWorld": [
+    {
+      "id": "c8p1c2-mw-01",
+      "anchorTitle": "Akbar's Dahsala Reform & Ain-i-Akbari",
+      "anchorYearLabel": "1580–1595 CE",
+      "anchorRegion": "Agra / Fatehpur Sikri",
+      "prompt": "While Akbar and Abu'l Fazl compiled the Ain-i-Akbari in the 1590s, what reshaped Europe?",
+      "contemporaryMatch": "Print culture and Renaissance scholarship flourish across European cities",
+      "distractors": [
+        "Harappan cities lay out 1:2:4 brick drains",
+        "Ashoka carves Brahmi edicts at Girnar",
+        "Gandhi leads the 1930 Dandi Salt March"
+      ],
+      "takeaway": "The late 16th century saw detailed bureaucratic gazetteers in Mughal India alongside expanding print culture in Europe.",
+      "examFact": "Ain-i-Akbari (c. 1595) systematically tabulated crop prices, troop quotas, and regional subas.",
+      "bigSixTag": "continuity_change"
+    },
+    {
+      "id": "c8p1c2-mw-02",
+      "anchorTitle": "Ibn Battuta Arrives at the Delhi Sultanate",
+      "anchorYearLabel": "1333 CE",
+      "anchorRegion": "Delhi & Daulatabad",
+      "prompt": "When Moroccan traveller Ibn Battuta reached Delhi in 1333 CE, what arose in South India?",
+      "contemporaryMatch": "Harihara and Bukka lay the foundations of Vijayanagara in 1336 CE",
+      "distractors": [
+        "Mesopotamian scribes press proto-cuneiform onto clay",
+        "British Parliament passes the 1721 Calico Act",
+        "The Constituent Assembly adopts India's Constitution"
+      ],
+      "takeaway": "The 1330s marked both peak Sultanate reach and the birth of Vijayanagara in the south.",
+      "examFact": "Muhammad bin Tughlaq's northern-to-Deccan overstretch created openings for Bahmani (1347) and Vijayanagara (1336).",
+      "bigSixTag": "significance"
+    }
+  ],
+  "broadsheetForges": [
+    {
+      "id": "c8p1c2-bf-01",
+      "prompt": "Assemble the 1580 CE imperial revenue decree from Fatehpur Sikri.",
+      "correctHeadline": "Dahsala Survey Standardises Ten-Year Crop Averages Across Subas",
+      "correctLocation": "Fatehpur Sikri / Agra",
+      "correctQuote": "Bamboo jarib rods replace shrinking cords; Banjar land receives rebates.",
+      "headlineDistractors": [
+        "Permanent Settlement Auctions Bengal Zamindaris",
+        "Rowlatt Act Permits Detention Without Trial"
+      ],
+      "locationDistractors": [
+        "Mohenjo-daro Citadel, Lower Indus",
+        "Dandi Salt Pans, Gujarat"
+      ],
+      "quoteDistractors": [
+        "All coastal ships must purchase Company cartaz passes.",
+        "Clay ration bowls feed Uruk temple workers."
+      ],
+      "takeaway": "Todar Mal's Zabt-Dahsala reform linked accurate land measurement with predictable cash tax schedules.",
+      "examFact": "Ten-year yield and price data (1570–1580) formed the baseline of the Ain-i-Dahsala.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c8p1c2-bf-02",
+      "prompt": "Assemble the 1520s report on Vijayanagara's urban and hydraulic infrastructure.",
+      "correctHeadline": "Seven Fort Rings Shield Irrigated Gardens and Hampi Bazaars",
+      "correctLocation": "Vijayanagara, Tungabhadra Basin",
+      "correctQuote": "River canals feed orchards and rice fields right inside the outer walls.",
+      "headlineDistractors": [
+        "British Parliament Enacts Second Calico Ban",
+        "Chhatrapati Shivaji Crowned at Raigad"
+      ],
+      "locationDistractors": [
+        "Sabarmati Ashram, Ahmedabad",
+        "Hastinapur PGW Mound, Upper Doab"
+      ],
+      "quoteDistractors": [
+        "Two-masted gurabs patrol Konkan reefs.",
+        "Punched silver karshapanas pay Magadha troops."
+      ],
+      "takeaway": "Hampi combined fortified stone rings with Tungabhadra canal agriculture to sustain a vast urban population.",
+      "examFact": "Portuguese visitors Domingo Paes and Fernao Nuniz corroborated Abdur Razzaq's account of Hampi's fortified fields.",
+      "bigSixTag": "significance"
+    }
+  ],
+  "dilemmaCards": [
+    {
+      "id": "c8p1c2-dil-01",
+      "roleTitle": "Imperial Revenue Surveyor (1580 CE)",
+      "scenario": "Monsoon moisture shrinks hemp survey cords, inflating measured bighas and sparking villager protests in the Doab.",
+      "leftChoice": "Switch to iron-linked bamboo jaribs and verify ten-year yields",
+      "rightChoice": "Ignore complaints and collect higher taxes from shrunken cords",
+      "leftEffects": { "legitimacy": 14, "treasury": -4, "stability": 16 },
+      "rightEffects": { "legitimacy": -16, "treasury": 8, "stability": -14 },
+      "historicalPath": "left",
+      "takeaway": "Standardising the jarib rod built peasant trust and made Mughal cash assessments sustainable.",
+      "examFact": "Bamboo rods linked with iron rings eliminated wet-dry length distortion.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c8p1c2-dil-02",
+      "roleTitle": "Vijayanagara Hydraulic Engineer",
+      "scenario": "A rival army threatens Hampi's outskirts. Urban granaries hold limited stock unless irrigated fields remain safe.",
+      "leftChoice": "Extend outer stone walls around canal-fed farmland",
+      "rightChoice": "Leave farmland unguarded and hoard grain solely in the citadel",
+      "leftEffects": { "legitimacy": 14, "treasury": -8, "stability": 16 },
+      "rightEffects": { "legitimacy": -12, "treasury": 4, "stability": -16 },
+      "historicalPath": "left",
+      "takeaway": "Enclosing irrigated agriculture inside Hampi's outer walls protected food supplies during sieges.",
+      "examFact": "Abdur Razzaq noted fields and gardens flourishing between Hampi's outer and inner stone walls.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c8p1c2-dil-03",
+      "roleTitle": "Ahom Frontier Commander (1671 CE)",
+      "scenario": "A larger river fleet advances up the Brahmaputra. Local villagers offer to build overnight earthen mud-ramps along river narrows.",
+      "leftChoice": "Mobilise Paik squads to fortify Saraighat narrows overnight",
+      "rightChoice": "Fight an exposed pitched battle on wide open plains",
+      "leftEffects": { "legitimacy": 15, "treasury": 5, "stability": 16 },
+      "rightEffects": { "legitimacy": -14, "treasury": -10, "stability": -18 },
+      "historicalPath": "left",
+      "takeaway": "Ahom Paik logistics and river-chokepoint geography defeated numerically larger imperial forces at Saraighat.",
+      "examFact": "Lachit Borphukan's 1671 victory at Saraighat secured Ahom sovereignty in the Brahmaputra Valley.",
+      "bigSixTag": "significance"
+    }
+  ]
+}

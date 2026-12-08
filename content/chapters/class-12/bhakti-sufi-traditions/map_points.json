@@ -1,0 +1,95 @@
+{
+  "chapterId": "c12-t06-bhakti-sufi-traditions",
+  "basemap": "india-physical-relief",
+  "center": [78.0, 22.0],
+  "scale": 920,
+  "points": [
+    {
+      "id": "mp-c12-thanjavur",
+      "name": "Thanjavur (Chola Capital)",
+      "lat": 10.787,
+      "lon": 79.1378,
+      "category": "capital",
+      "era": "Chola Era (10th–12th c. CE)",
+      "year": 1010,
+      "description": "Hub of imperial Chola bronze casting and Brihadisvara temple inscriptions recording Tamil Tevaram reciters and endowments.",
+      "plateId": "chola-nataraja-bronze",
+      "significance": "Illustrates state integration of Alvar and Nayanar devotional traditions."
+    },
+    {
+      "id": "mp-c12-kalyana",
+      "name": "Basavakalyana (Karnataka)",
+      "lat": 17.874,
+      "lon": 76.95,
+      "category": "settlement",
+      "era": "12th Century CE",
+      "year": 1150,
+      "description": "Centre of Basavanna's Virashaiva (Lingayat) movement, Anubhava Mantapa dialogues, and Kannada vachana literature rejecting caste.",
+      "significance": "Landmark anti-caste devotional reform movement in Deccan."
+    },
+    {
+      "id": "mp-c12-ajmer",
+      "name": "Ajmer (Dargah of Muinuddin Chishti)",
+      "lat": 26.456,
+      "lon": 74.628,
+      "category": "monument",
+      "era": "12th–16th Century CE",
+      "year": 1192,
+      "description": "Earliest major Indian Chishti shrine (Gharib Nawaz); visited by Muhammad bin Tughlaq and Akbar (14 pilgrimages, donating giant deg cauldrons).",
+      "significance": "Pivot of Chishti ziyarat pilgrimage across northern India."
+    },
+    {
+      "id": "mp-c12-delhi-nizamuddin",
+      "name": "Delhi (Nizamuddin Auliya Khanqah)",
+      "lat": 28.591,
+      "lon": 77.241,
+      "category": "monument",
+      "era": "13th–14th Century CE",
+      "year": 1307,
+      "description": "Ghiyaspur hospice of Hazrat Nizamuddin Auliya (1238–1325), chronicled in Amir Hasan Sijzi's Fawa'id al-Fu'ad and Amir Khusrau's qawwali.",
+      "significance": "Core centre of Chishti Sama, langar charity, and spiritual autonomy."
+    },
+    {
+      "id": "mp-c12-varanasi-kabir",
+      "name": "Varanasi (Kashi)",
+      "lat": 25.3176,
+      "lon": 82.9739,
+      "category": "settlement",
+      "era": "15th–16th Century CE",
+      "year": 1450,
+      "description": "Artisan-weaver home of Kabir and Ravidas, whose Nirguna verses spread via oral singing to Punjab and Rajasthan.",
+      "plateId": "kabir-bhakti-manuscript",
+      "significance": "Epicentre of North Indian Nirguna sant poetry."
+    },
+    {
+      "id": "mp-c12-amritsar",
+      "name": "Amritsar (Harmandir Sahib)",
+      "lat": 31.62,
+      "lon": 74.8765,
+      "category": "monument",
+      "era": "1604 CE",
+      "year": 1604,
+      "description": "Site where fifth Sikh Guru, Guru Arjan, compiled and installed the Adi Granth preserving Sikh Gurus' hymns alongside Kabir, Farid, Ravidas, and Namdev.",
+      "plateId": "kabir-bhakti-manuscript",
+      "significance": "Canonical Nirguna manuscript synthesis in Gurmukhi."
+    }
+  ],
+  "routes": [
+    {
+      "id": "rt-c12-bhakti-sufi-network",
+      "name": "Subcontinental Devotional & Manuscript Corridors",
+      "kind": "overland",
+      "coordinates": [
+        [79.1378, 10.787],
+        [76.95, 17.874],
+        [74.628, 26.456],
+        [77.241, 28.591],
+        [82.9739, 25.3176],
+        [74.8765, 31.62]
+      ],
+      "era": "c. 700–1700 CE",
+      "commodities": ["Hymn Manuscripts", "Vachanas", "Sufi Malfuzat"],
+      "description": "Cultural corridors carrying Alvar-Nayanar hymns, Virashaiva vachanas, Chishti ziyarat, and Sant poetry across languages."
+    }
+  ]
+}

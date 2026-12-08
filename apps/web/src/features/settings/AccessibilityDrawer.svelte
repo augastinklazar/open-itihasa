@@ -233,6 +233,7 @@
     background-color: rgba(11, 15, 20, 0.7);
     display: flex;
     justify-content: flex-end;
+    animation: oiDrawerBackdrop 180ms var(--ease-effects) both;
   }
 
   .drawer-panel {
@@ -243,6 +244,38 @@
     display: flex;
     flex-direction: column;
     gap: 1rem;
+    animation: oiDrawerSlide 320ms var(--ease-drawer) both;
+  }
+
+  @keyframes oiDrawerBackdrop {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+
+  @keyframes oiDrawerSlide {
+    from {
+      opacity: 0;
+      transform: translateX(22px);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+
+  :global([dir='rtl']) .drawer-panel {
+    animation-name: oiDrawerSlideRtl;
+  }
+
+  @keyframes oiDrawerSlideRtl {
+    from {
+      opacity: 0;
+      transform: translateX(-22px);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
   }
 
   .drawer-head {

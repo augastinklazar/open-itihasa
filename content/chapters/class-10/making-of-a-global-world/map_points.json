@@ -1,0 +1,93 @@
+{
+  "chapterId": "c10-ch03-making-global-world",
+  "basemap": "world-trade-routes",
+  "center": [20.0, 15.0],
+  "scale": 210,
+  "points": [
+    {
+      "id": "mp-gw-potosi",
+      "name": "Potosi Silver Mines (Andes)",
+      "lat": -19.5836,
+      "lon": -65.7531,
+      "category": "trade_hub",
+      "era": "16th-Century Silver Network",
+      "year": 1545,
+      "description": "High-altitude silver mountain in present-day Bolivia whose output financed Spanish empires and flowed onward to India and Ming China.",
+      "significance": "Linked Andean labour directly to Asian textile and porcelain markets."
+    },
+    {
+      "id": "mp-gw-masulipatnam",
+      "name": "Masulipatnam / Coromandel Coast",
+      "lat": 16.1875,
+      "lon": 81.1389,
+      "category": "port",
+      "era": "Early Modern Indian Ocean",
+      "year": 1650,
+      "description": "Major Coromandel port exporting mordant-dyed chintz and calicos across Southeast Asia, the Middle East, and Europe.",
+      "plateId": "calico-weaver-loom",
+      "significance": "Demonstrates India's pre-industrial export leadership."
+    },
+    {
+      "id": "mp-gw-mauritius",
+      "name": "Port Louis, Mauritius (Indentured Diaspora)",
+      "lat": -20.1609,
+      "lon": 57.5012,
+      "category": "port",
+      "era": "19th-Century Labour Migration",
+      "year": 1834,
+      "description": "First major sugar-colony destination receiving Indian indentured labourers via the Aapravasi Ghat depot starting in 1834.",
+      "significance": "UNESCO World Heritage memorial of indentured migration and cultural fusion."
+    },
+    {
+      "id": "mp-gw-trinidad",
+      "name": "Port of Spain, Trinidad (Caribbean)",
+      "lat": 10.6549,
+      "lon": -61.5019,
+      "category": "port",
+      "era": "19th-Century Labour Migration",
+      "year": 1845,
+      "description": "Caribbean plantation hub where Indian indentured workers forged new cultural forms like Hosay and Chutney music.",
+      "significance": "Illustrates survival and hybridity under colonial contract systems."
+    },
+    {
+      "id": "mp-gw-bretton-woods",
+      "name": "Bretton Woods, New Hampshire",
+      "lat": 44.2584,
+      "lon": -71.4417,
+      "category": "settlement",
+      "era": "Post-1944 Global Economy",
+      "year": 1944,
+      "description": "Site of the July 1944 conference of 44 Allied nations establishing the IMF and International Bank for Reconstruction and Development (World Bank).",
+      "significance": "Anchored post-WWII fixed exchange rates and global financial institutions."
+    }
+  ],
+  "routes": [
+    {
+      "id": "rt-gw-silver-silk",
+      "name": "Trans-Oceanic Silver & Textile Circuit (Potosi–Manila–Coromandel)",
+      "kind": "maritime",
+      "coordinates": [
+        [-65.7531, -19.5836],
+        [-99.8237, 16.8531],
+        [120.9842, 14.5995],
+        [81.1389, 16.1875]
+      ],
+      "era": "16th–18th Century CE",
+      "commodities": ["Andean Silver", "Indian Chintz", "Silk", "Spices"],
+      "description": "Early modern bullion and textile link integrating the Americas, East Asia, and the Indian Ocean."
+    },
+    {
+      "id": "rt-gw-indentured-corridor",
+      "name": "Indian Indentured Migration Corridor (Calcutta–Mauritius–Trinidad)",
+      "kind": "maritime",
+      "coordinates": [
+        [88.3639, 22.5726],
+        [57.5012, -20.1609],
+        [-61.5019, 10.6549]
+      ],
+      "era": "1834–1917 CE",
+      "commodities": ["Indentured Contracts", "Sugar Plantation Labour"],
+      "description": "Maritime corridor carrying over one million Indian contract workers to Indian Ocean and Caribbean estates."
+    }
+  ]
+}

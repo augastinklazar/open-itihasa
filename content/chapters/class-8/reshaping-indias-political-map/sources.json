@@ -1,0 +1,167 @@
+{
+  "chapterId": "c8-p1-ch02-reshaping-political-map",
+  "sources": [
+    {
+      "id": "src-ain-zabt-dahsala",
+      "title": "Abu'l Fazl's Ain-i-Akbari on Land Classification & Dahsala Revenue (c. 1595 CE)",
+      "type": "manuscript",
+      "dateLabel": "c. 1590–1598 CE",
+      "origin": "Agra / Fatehpur Sikri / Lahore",
+      "plateId": "mughal-ain-miniature",
+      "excerpt": "Book III of the Ain-i-Akbari records how Raja Todar Mal's 1580 Dahsala system averaged ten years of crop yields and local market prices. Cultivated land was surveyed with iron-linked bamboo jaribs and graded into Polaj (annually cropped), Parauti (rested 1–2 years), Chachar (fallow 3–4 years), and Banjar (uncultivated 5+ years).",
+      "translationNote": "Clean-room historical synthesis of Ain-i-Akbari Book III (Ain-i-Dahsala) and imperial measurement reforms.",
+      "provenance": "Persian imperial administrative gazetteer compiled by Abu'l Fazl Allami as the third volume of the Akbarnama.",
+      "sourceCitation": "Abu'l Fazl Allami, Ain-i-Akbari, Book III (c. 1595 CE), tr. H.S. Jarrett & Jadunath Sarkar, Royal Asiatic Society of Bengal, 1949.",
+      "reliabilityPrompt": "Why must historians remember that the Ain-i-Akbari describes the Mughal court's ideal measurement system in core northern subas?",
+      "biasIndicators": [
+        "Official gazetteers focus on core provinces where zabt surveys operated, giving thinner detail on forested or hilly frontier zones.",
+        "Written by Akbar's senior minister to celebrate imperial order and administrative harmony."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-ain-saqiya",
+          "x": 290,
+          "y": 314,
+          "radius": 38,
+          "label": "Persian Wheel (Saqiya / Rahat) Irrigation",
+          "detail": "Gear-driven wooden wheels lifted groundwater into field channels, supporting high-value winter crops like wheat, sugarcane, and indigo.",
+          "bigSix": "cause_consequence",
+          "clue": "Inspect irrigation hardware"
+        },
+        {
+          "id": "hs-ain-jarib",
+          "x": 214,
+          "y": 416,
+          "radius": 36,
+          "label": "Bamboo Jarib & Bigha-i-Ilahi",
+          "detail": "Replacing stretchable rope cords with iron-ringed bamboo rods stopped measurement drift during humid monsoon surveys.",
+          "bigSix": "evidence",
+          "clue": "Check survey standardisation"
+        },
+        {
+          "id": "hs-ain-table",
+          "x": 579,
+          "y": 236,
+          "radius": 42,
+          "label": "Fourfold Land Fertility Classification",
+          "detail": "Polaj paid full rates, while Parauti, Chachar, and Banjar received graded tax reductions until soil recovered fertility.",
+          "bigSix": "continuity_change",
+          "clue": "Read the land class table"
+        }
+      ],
+      "bigSix": ["evidence", "cause_consequence"]
+    },
+    {
+      "id": "src-ibn-battuta-paes-urban",
+      "title": "Ibn Battuta (1330s) & Domingo Paes (1520s) on Delhi and Vijayanagara Networks",
+      "type": "official_dispatch",
+      "dateLabel": "1333–1522 CE",
+      "origin": "Delhi & Hampi (Vijayanagara)",
+      "plateId": "vijayanagara-lotus-mahal",
+      "excerpt": "Ibn Battuta's Rihla describes the Delhi Sultanate's rapid horse (uluq) and foot-runner (dawa) postal relays linking Daulatabad to Delhi and thriving river trade. Nearly two centuries later, Portuguese traveller Domingo Paes compared Hampi's fortified markets, stone-lined canals, and multi-storey royal pavilions to Rome in scale.",
+      "translationNote": "Clean-room synthesis comparing Ibn Battuta's Arabic Rihla and Domingo Paes's Portuguese chronicle of Krishnadevaraya's Hampi.",
+      "provenance": "Independent Arabic and European eyewitness travel accounts corroborated by Sultanate and Vijayanagara architectural remains.",
+      "sourceCitation": "Ibn Battuta, Rihla (tr. H.A.R. Gibb, Hakluyt Society, 1971); Domingo Paes in R. Sewell, A Forgotten Empire (1900).",
+      "reliabilityPrompt": "How does comparing travellers from different centuries and regions help check exaggeration in political chronicles?",
+      "biasIndicators": [
+        "Travellers frequently relied on court interpreters and focused on capital cities rather than distant villages.",
+        "Foreign observers compared unfamiliar Indian institutions to their own Mediterranean or Islamic reference cities."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-lotus-arches",
+          "x": 395,
+          "y": 295,
+          "radius": 38,
+          "label": "Deccan-Sultanate Structural Synthesis",
+          "detail": "Cusped arches in Hampi's Lotus Mahal reveal artistic exchange between Vijayanagara and neighbouring Deccan Sultanates.",
+          "bigSix": "continuity_change",
+          "clue": "Spot shared architectural idioms"
+        },
+        {
+          "id": "hs-lotus-roof",
+          "x": 400,
+          "y": 145,
+          "radius": 36,
+          "label": "Stepped Pyramidal Pavilion Towers",
+          "detail": "Dravida-style stepped towers crown a secular court pavilion built within the fortified Royal Centre.",
+          "bigSix": "evidence",
+          "clue": "Examine upper roof tiers"
+        },
+        {
+          "id": "hs-vithala-granite",
+          "x": 635,
+          "y": 385,
+          "radius": 36,
+          "label": "Hampi Granite Masonry & Canal Zone",
+          "detail": "Vijayanagara's wealth funded monumental stone carving alongside Tungabhadra canal agriculture.",
+          "bigSix": "significance",
+          "clue": "Link craft scale to agrarian base"
+        }
+      ],
+      "bigSix": ["evidence", "perspective", "continuity_change"]
+    }
+  ],
+  "corroborations": [
+    {
+      "id": "corrob-c8p1c2-01",
+      "prompt": "Compare Abu'l Fazl's Ain-i-Akbari with physical irrigation and survey records: Why did Todar Mal replace hemp rope measuring cords with iron-linked bamboo jaribs?",
+      "sourceIds": ["src-ain-zabt-dahsala"],
+      "claim": "Standardised rigid measuring rods prevented seasonal measurement distortion and tax disputes.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Hemp ropes shrank or stretched with humidity, whereas bamboo rods joined with iron rings kept bigha measurements consistent across seasons.",
+          "isCorrect": true,
+          "feedback": "Correct. Eliminating rope shrinkage made ten-year Dahsala yield averages far more reliable for both peasants and revenue clerks.",
+          "bigSixTag": "evidence"
+        },
+        {
+          "id": "opt-b",
+          "text": "Bamboo rods were used only to measure ship masts at Surat.",
+          "isCorrect": false,
+          "feedback": "Jarib rods were specifically agrarian land-survey instruments across northern Mughal provinces.",
+          "bigSixTag": "evidence"
+        },
+        {
+          "id": "opt-c",
+          "text": "Akbar banned all land measurements and taxed villages solely by headcount.",
+          "isCorrect": false,
+          "feedback": "The Zabt system relied explicitly on measured area per crop in bigha-i-ilahi.",
+          "bigSixTag": "cause_consequence"
+        }
+      ],
+      "examTag": "NCF-SE-2026"
+    },
+    {
+      "id": "corrob-c8p1c2-02",
+      "prompt": "Cross-check Ibn Battuta's account of Delhi postal relays with Domingo Paes's description of Hampi: What broader pattern explains 14th–16th century political durability?",
+      "sourceIds": ["src-ibn-battuta-paes-urban", "src-ain-zabt-dahsala"],
+      "claim": "State power between 1206 and 1707 depended on communication relays, urban craft markets, and agricultural surpluses.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Both northern Sultanates and southern Vijayanagara invested in rapid courier/road links, irrigated crops, and fortified bazaar cities.",
+          "isCorrect": true,
+          "feedback": "Correct. Long-distance administration and urban prosperity rested on infrastructure, credit, and agrarian surveys.",
+          "bigSixTag": "continuity_change"
+        },
+        {
+          "id": "opt-b",
+          "text": "Neither Delhi nor Vijayanagara possessed walled cities or coinage before 1650.",
+          "isCorrect": false,
+          "feedback": "Both minted standardised gold/silver/copper coinages and built monumental multi-ring fortifications.",
+          "bigSixTag": "evidence"
+        },
+        {
+          "id": "opt-c",
+          "text": "Vijayanagara prohibited all foreign horse traders and stone architecture.",
+          "isCorrect": false,
+          "feedback": "Vijayanagara imported warhorses via western ports and patronised major granite temple complexes.",
+          "bigSixTag": "perspective"
+        }
+      ],
+      "examTag": "UPSC-Foundation"
+    }
+  ]
+}

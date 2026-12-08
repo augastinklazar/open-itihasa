@@ -1,0 +1,51 @@
+id: "c11-t06-displacing-indigenous"
+slug: "displacing-indigenous-peoples"
+grade: 11
+book: "Themes in World History"
+chapterNumber: "Theme 6"
+title: "Displacing Indigenous Peoples"
+subtitle: "Settler Colonialism, Treaties, Terra Nullius & Constitutional Recognition (1770s–1990s)"
+theme: "Towards Modernisation"
+era: "1770s CE to 1990s CE"
+yearRange: [1770, 1993]
+region: "North America, Canada & Australia"
+syllabus_track: "ncf_se_2026"
+edition_status: "active"
+competencies:
+  - "CBSE-11-T6"
+  - "SEIXAS-ETHICS"
+  - "SEIXAS-PERSPECTIVES"
+archetypes:
+  - "source-detective"
+  - "retrieval"
+bigSixFocus:
+  - "ethical_dimension"
+  - "perspective"
+  - "evidence"
+  - "continuity_change"
+plateIds:
+  - "modern-east-asia-rail"
+  - "europe-1848-charter"
+content_advisory:
+  required: true
+  summary: "Examines forced Indigenous land dispossession, the 1838 Cherokee Trail of Tears, Canadian residential-school assimilation under the 1876 Indian Act, and Australia's terra nullius doctrine strictly through legal archives and treaty testimony, never as scoreable gameplay."
+  reflectionPrompt: "How did overturning the legal fiction of terra nullius in Mabo (1992) and honouring treaty testimonies reshape constitutional accountability in settler states?"
+estimatedMinutes: 40
+examTags:
+  - "CBSE-11"
+  - "Trauma-Informed"
+citations:
+  - title: "Indian Removal Act of 1830 (21st Congress, Ch. 148) & Cherokee Nation Memorials"
+    authorOrBody: "United States Congress & Cherokee National Council (Principal Chief John Ross)"
+    archiveOrPublisher: "National Archives and Records Administration (NARA) & Library of Congress"
+    yearOrEdition: "1830–1838"
+    url: "https://www.archives.gov/"
+  - title: "Mabo and Others v Queensland (No 2) [1992] HCA 23 (Overturning Terra Nullius)"
+    authorOrBody: "High Court of Australia (Eddie Koiki Mabo et al.)"
+    archiveOrPublisher: "Australian Institute of Aboriginal and Torres Strait Islander Studies (AIATSIS) & High Court Archives"
+    yearOrEdition: "3 June 1992"
+    url: "https://aiatsis.gov.au/"
+  - title: "The Indian Act of 1876 & Truth and Reconciliation Commission Final Summary"
+    authorOrBody: "Parliament of Canada / Truth and Reconciliation Commission of Canada"
+    archiveOrPublisher: "Library and Archives Canada / NCTR"
+    yearOrEdition: "1876 / 2015"

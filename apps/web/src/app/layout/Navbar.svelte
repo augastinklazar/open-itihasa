@@ -120,7 +120,7 @@
 
 <header class="masthead glass-header no-print">
   <div class="container-lab masthead-bar">
-    <a href={routeHref({ name: 'home' })} class="brand-link" aria-label="Open Itihasa Home">
+    <a href={routeHref({ name: 'home' })} class="brand-link">
       <span class="brand-emblem" aria-hidden="true">❖</span>
       <span class="brand-stack">
         <span class="brand-title">OPEN ITIHASA</span>
@@ -148,6 +148,7 @@
 
       <span
         class="stat-chip"
+        role="group"
         aria-label={`${stats?.xp ?? 0} total XP and ${stats?.streakDays ?? 0} day streak`}
       >
         <span class="stat-xp" aria-hidden="true">★</span>
@@ -372,7 +373,7 @@
     background-color: var(--accent-terracotta);
     transform: scaleX(0);
     transform-origin: center;
-    transition: transform 200ms var(--ease-out-quint);
+    transition: transform 280ms var(--ease-spring-spatial);
   }
 
   .nav-link:hover {
@@ -407,6 +408,7 @@
     background-color: var(--bg-card);
     color: var(--ink-primary);
     font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
     font-size: 0.76rem;
     font-weight: 500;
     white-space: nowrap;
@@ -446,7 +448,7 @@
     user-select: none;
     white-space: nowrap;
     transition: background-color var(--transition-fast), border-color var(--transition-fast),
-      transform 140ms var(--ease-out-quint);
+      transform 220ms var(--ease-spring-spatial);
   }
 
   .studio-trigger:hover,
@@ -480,7 +482,7 @@
     flex-direction: column;
     gap: 0.25rem;
     transform-origin: top right;
-    animation: studioPopoverIn 160ms var(--ease-out-quint) both;
+    animation: studioPopoverIn 220ms var(--ease-spring-spatial) both;
   }
 
   :global([dir='rtl']) .studio-popover {

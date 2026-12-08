@@ -1,0 +1,133 @@
+{
+  "chapterId": "c6-ch05-india-that-is-bharat",
+  "sources": [
+    {
+      "id": "src-c6-bharat-pgw",
+      "title": "Hastinapur Painted Grey Ware (PGW) Bowl & Upper Ganga Early Iron Age Column",
+      "type": "artifact",
+      "dateLabel": "c. 1200–600 BCE",
+      "origin": "Hastinapura & Kashi, Upper Ganga-Yamuna Doab",
+      "plateId": "vedic-pgw-kashi-jar",
+      "excerpt": "Fine wheel-thrown grey dishes decorated with black manganese spirals mark Period II at Hastinapura alongside early iron implements, matching the geography of early Janapadas from Sapta Sindhu to the Ganga plain.",
+      "translationNote": "Ceramic sequence established by B. B. Lal's 1950–52 ASI excavations across the Upper Ganga basin.",
+      "provenance": "Archaeological Survey of India excavations at Hastinapura (UP) and Kashi.",
+      "sourceCitation": "B. B. Lal, 'Excavation at Hastinapura', Ancient India Nos. 10 & 11 (ASI, 1954–55).",
+      "reliabilityPrompt": "Why do archaeologists pair Vedic and epic geography (like Sapta Sindhu and Bharata) with excavated Painted Grey Ware strata instead of treating texts alone?",
+      "biasIndicators": [
+        "Deluxe grey tableware represents settled communities in the Ganga-Yamuna Doab more clearly than pastoral camps.",
+        "Literary verses passed orally for centuries before manuscript compilation."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-bharat-pgw-bowl",
+          "x": 250,
+          "y": 240,
+          "radius": 52,
+          "label": "Painted Grey Ware Dish",
+          "detail": "Kiln-fired in reducing atmospheres to achieve smooth ash-grey colour, with crisp black geometric bands.",
+          "bigSix": "evidence",
+          "clue": "Compare PGW with earlier Ochre Coloured Pottery and later NBPW."
+        },
+        {
+          "id": "hs-bharat-strata",
+          "x": 580,
+          "y": 290,
+          "radius": 55,
+          "label": "Hastinapur–Kashi Stratigraphy",
+          "detail": "Three distinct periods chart settlement expansion from northwestern rivers eastward across the Ganga plains.",
+          "bigSix": "continuity_change",
+          "clue": "Track how eastern settlements grew denser during the Iron Age."
+        }
+      ],
+      "bigSix": ["evidence", "continuity_change"]
+    },
+    {
+      "id": "src-c6-bharat-jambudvipa",
+      "title": "Ashokan Minor Rock Edict I ('Jambudvipa') & Classical Geographic Descriptions",
+      "type": "inscription",
+      "dateLabel": "c. 258 BCE & Early Centuries CE",
+      "origin": "Brahmagiri / Maski (Karnataka) & Puranic Tradition",
+      "plateId": "ashoka-rock-edict",
+      "excerpt": "In his Brahmi Minor Rock Edicts, Emperor Ashoka addresses the entire expanse of Jambudvipa; later, the Vishnu Purana defines Bharata as the realm lying north of the ocean and south of the snowy Himalayas.",
+      "translationNote": "Clean-room synthesis of Ashokan Prakrit epigraphy and H. H. Wilson's Vishnu Purana translation.",
+      "provenance": "ASI Epigraphic Corpus (Brahmagiri, Maski) and Sanskrit Puranic manuscripts.",
+      "sourceCitation": "E. Hultzsch, Corpus Inscriptionum Indicarum Vol. I (ASI, 1925); H. H. Wilson, Vishnu Purana II.3.1 (1840).",
+      "reliabilityPrompt": "How does finding 'Jambudvipa' carved on stone in Karnataka prove the idea of a connected subcontinent existed over 2,200 years ago?",
+      "biasIndicators": [
+        "Inscriptions capture imperial and scholarly geographic terms rather than every local village dialect.",
+        "External labels like 'Hindush' and 'Indoi' initially named northwestern borderlands before expanding to the whole subcontinent."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-jb-brahmi",
+          "x": 240,
+          "y": 175,
+          "radius": 45,
+          "label": "Prakrit Term 'Jambudvipa'",
+          "detail": "Ashoka used 'Jambudvipa' across distant edicts from central India to Karnataka to signify one connected realm.",
+          "bigSix": "perspective",
+          "clue": "Notice the geographic breadth implied in Minor Rock Edict I."
+        },
+        {
+          "id": "hs-jb-pillar",
+          "x": 585,
+          "y": 165,
+          "radius": 45,
+          "label": "Pan-Subcontinental Network",
+          "detail": "Shared scripts and trunk highways helped scholars, pilgrims, and merchants imagine Bharata from the Himalayas to the sea.",
+          "bigSix": "significance",
+          "clue": "Link coastal ports and mountain passes into one spatial picture."
+        }
+      ],
+      "bigSix": ["perspective", "evidence", "significance"]
+    }
+  ],
+  "corroborations": [
+    {
+      "id": "corr-c6-bh-01",
+      "prompt": "Why do Persian 'Hindush', Greek 'Indoi', and Chinese 'Yindu' sound different yet point back to the same Indian river?",
+      "sourceIds": ["src-c6-bharat-pgw", "src-c6-bharat-jambudvipa"],
+      "claim": "External names for India evolved through sound shifts applied to the river name Sindhu.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Old Persian shifted initial 's' in Sindhu to 'h' (Hindush), Greek dropped the 'h' (Indoi/India), and Chinese Xuanzang standardized Yindu.",
+          "isCorrect": true,
+          "feedback": "Correct! Phonetic shifts across Persian, Greek, and Chinese languages explain how one river name produced Hind, India, and Yindu.",
+          "bigSixTag": "perspective"
+        },
+        {
+          "id": "opt-b",
+          "text": "Each empire invented a completely unrelated word with no connection to geography.",
+          "isCorrect": false,
+          "feedback": "Incorrect. Linguistic records confirm all three trace back to the Sanskrit name Sindhu (Indus).",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "NCF-C1.2"
+    },
+    {
+      "id": "corr-c6-bh-02",
+      "prompt": "Which pair of sources shows that an overarching geographic identity ('Jambudvipa' / 'Bharata') existed in India long before modern nation-states?",
+      "sourceIds": ["src-c6-bharat-jambudvipa"],
+      "claim": "Both Mauryan epigraphy and Puranic verse defined the subcontinent by natural Himalayan and oceanic boundaries.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Ashoka's 3rd-century BCE edicts using 'Jambudvipa' and the Vishnu Purana defining Bharata between the Himalayas and the ocean.",
+          "isCorrect": true,
+          "feedback": "Exact! Epigraphic and literary traditions independently describe the entire land between mountains and seas.",
+          "bigSixTag": "continuity_change"
+        },
+        {
+          "id": "opt-b",
+          "text": "British East India Company railway maps printed in 1853 CE.",
+          "isCorrect": false,
+          "feedback": "Incorrect. Indigenous names like Bharata and Jambudvipa predate colonial railway surveys by nearly two millennia.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "SEIXAS-PERSPECTIVES"
+    }
+  ]
+}

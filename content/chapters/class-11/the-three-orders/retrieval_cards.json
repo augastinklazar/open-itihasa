@@ -1,0 +1,102 @@
+{
+  "chapterId": "c11-t04-three-orders",
+  "cards": [
+    {
+      "id": "rc-c11-ord-01",
+      "prompt": "Which scholar pioneered the study of geography, rural technology, and collective mentalities in his classic 1939–40 work Feudal Society?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "Marc Bloch",
+        "Otto von Bismarck",
+        "Jean-François Champollion",
+        "James Hargreaves"
+      ],
+      "answer": "Marc Bloch",
+      "explanation": "Co-founder of the Annales school, Marc Bloch analysed medieval European society from soil and kinship up to kingship.",
+      "bigSix": "evidence",
+      "competencyCode": "CBSE-11-T4",
+      "examTags": ["CBSE-11"]
+    },
+    {
+      "id": "rc-c11-ord-02",
+      "prompt": "Why did medieval European peasants adopt three-field crop rotation after c. 1000 CE?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "Dividing land into autumn grain, spring legumes/oats, and one-third fallow boosted yields and kept soil fertile",
+        "Royal decrees banned growing wheat anywhere in France",
+        "The Black Death doubled the rural labour force in 1050 CE",
+        "Farmers stopped using horses and iron ploughs"
+      ],
+      "answer": "Dividing land into autumn grain, spring legumes/oats, and one-third fallow boosted yields and kept soil fertile",
+      "explanation": "Legumes like peas and beans fixed nitrogen in the soil while spring oats fed plough horses.",
+      "bigSix": "cause_consequence",
+      "competencyCode": "CBSE-11-T4",
+      "examTags": ["CBSE-11"]
+    },
+    {
+      "id": "rc-c11-ord-03",
+      "prompt": "Assertion (A): In medieval France, the royal 'taille' tax fell almost entirely upon the Third Order (the peasantry).\nReason (R): The First Order (clergy) and Second Order (nobility) enjoyed broad tax exemptions while collecting tithes and manorial dues.",
+      "questionType": "assertion_reason",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "answer": "Both A and R are true, and R is the correct explanation of A.",
+      "explanation": "Exemptions for nobles and clergy concentrated direct tax burdens on villagers—a grievance lasting until 1789.",
+      "bigSix": "perspective",
+      "competencyCode": "CBSE-11-T4",
+      "examTags": ["CBSE-11"]
+    },
+    {
+      "id": "rc-c11-ord-04",
+      "prompt": "What did the medieval proverb 'Town air makes free' mean for serfs fleeing manorial estates?",
+      "questionType": "source_inference",
+      "difficulty": "standard",
+      "options": [
+        "Serfs who lived undetected inside chartered towns for a year and a day could claim legal freedom from their lord",
+        "Town guilds required every newcomer to work unpaid on manor farms forever",
+        "Cathedrals banned all craftspeople from owning silver coins",
+        "Every European city sat atop high Alpine peaks"
+      ],
+      "answer": "Serfs who lived undetected inside chartered towns for a year and a day could claim legal freedom from their lord",
+      "explanation": "Chartered communes offered paid guild work and municipal citizenship outside lords' feudal courts.",
+      "bigSix": "continuity_change",
+      "competencyCode": "SEIXAS-CONTINUITY",
+      "examTags": ["CBSE-11"]
+    },
+    {
+      "id": "rc-c11-ord-05",
+      "prompt": "Arrange these medieval European developments chronologically: 1. Black Death arrives in Europe, 2. Abbey of Cluny founded, 3. English Peasants' Revolt, 4. Estates General convened by Philip IV.",
+      "questionType": "chronology",
+      "difficulty": "standard",
+      "options": ["2 → 4 → 1 → 3", "4 → 2 → 1 → 3", "2 → 1 → 4 → 3", "1 → 2 → 3 → 4"],
+      "answer": "2 → 4 → 1 → 3",
+      "explanation": "Cluny (910) → Estates General (1302) → Black Death (1347) → English Peasants' Revolt (1381).",
+      "bigSix": "continuity_change",
+      "competencyCode": "CBSE-11-T4",
+      "examTags": ["CBSE-11"]
+    },
+    {
+      "id": "rc-c11-ord-06",
+      "prompt": "How did 14th-century demographic collapse and gunpowder warfare reshape European kingship by 1500?",
+      "questionType": "source_inference",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Monarchs built centrally taxed standing armies with artillery, reducing dependence on feudal noble cavalry",
+        "Kings dismantled all stone castles and abolished taxation",
+        "The Abbey of Cluny conquered England and Spain",
+        "All European towns vanished back into two-field villages"
+      ],
+      "answer": "Monarchs built centrally taxed standing armies with artillery, reducing dependence on feudal noble cavalry",
+      "explanation": "Called the 'New Monarchs' (like Louis XI in France and Henry VII in England), rulers relied on professional infantry, cannon, and salaried courts.",
+      "bigSix": "cause_consequence",
+      "competencyCode": "SEIXAS-CONTINUITY",
+      "examTags": ["CBSE-11"]
+    }
+  ]
+}

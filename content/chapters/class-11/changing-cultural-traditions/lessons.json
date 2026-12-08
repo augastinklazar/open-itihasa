@@ -1,0 +1,416 @@
+{
+  "chapterId": "c11-t05-changing-cultural-traditions",
+  "version": "2026-27.4",
+  "crossChapterLinks": [
+    {
+      "chapterId": "c11-t04-three-orders",
+      "grade": 11,
+      "slug": "the-three-orders",
+      "title": "The Three Orders",
+      "relation": "Traces how medieval guild cities and universities laid foundations for Renaissance humanism."
+    },
+    {
+      "chapterId": "c10-ch05-print-culture",
+      "grade": 10,
+      "slug": "print-culture-modern-world",
+      "title": "Print Culture and the Modern World",
+      "relation": "Deepens study of Gutenberg's Mainz press, Reformation pamphlets, and global print culture."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c11-ren-lesson-0",
+      "chapterId": "c11-t05-changing-cultural-traditions",
+      "grade": 11,
+      "slug": "changing-cultural-traditions",
+      "lessonIndex": 0,
+      "kind": "concept",
+      "title": "Humanism, Italian Cities & the Arab Bridge",
+      "subtitle": "How Bologna, Florence, and Baghdad-Cordoba translations revived civic learning",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1300–1500 CE",
+        "region": "Florence, Venice, Padua & Cordoba",
+        "yearsAgoLabel": "About 600 years ago",
+        "hookQuestion": "Did Europe's Renaissance really start out of nowhere—or did medieval cities and Arab scholars build the bridge?"
+      },
+      "blocks": [
+        {
+          "id": "c11-ren-l0-b1",
+          "kind": "story-beat",
+          "heading": "Studia Humanitatis in Italian City-States",
+          "body": "Prosperous Italian city-states like Florence, Venice, and Bologna required skilled lawyers and civic writers. Inspired by Francesco Petrarch, scholars launched studia humanitatis—grammar, rhetoric, poetry, history, and moral philosophy—using classical Roman and Greek texts to debate human agency rather than only monastic theology.",
+          "glossaryTerms": ["Humanism"],
+          "audioNarration": "Prosperous Italian city-states like Florence, Venice, and Bologna required skilled lawyers and civic writers. Inspired by Francesco Petrarch, scholars launched studia humanitatis—grammar, rhetoric, poetry, history, and moral philosophy—using classical Roman and Greek texts to debate human agency rather than only monastic theology."
+        },
+        {
+          "id": "c11-ren-l0-b2",
+          "kind": "story-beat",
+          "heading": "The Arab Translation Bridge and Historiography",
+          "body": "Swiss historian Jacob Burckhardt painted the 14th-century Renaissance as a sudden break from medieval 'darkness'. Later scholar Peter Burke challenged that exaggeration: European universities relied heavily on Arabic-to-Latin translations of Aristotle, Ptolemy, Ibn Sina (Avicenna), and Ibn Rushd (Averroes) from Baghdad and Spain.",
+          "glossaryTerms": ["Renaissance"],
+          "audioNarration": "Swiss historian Jacob Burckhardt painted the 14th-century Renaissance as a sudden break from medieval 'darkness'. Later scholar Peter Burke challenged that exaggeration: European universities relied heavily on Arabic-to-Latin translations of Aristotle, Ptolemy, Ibn Sina (Avicenna), and Ibn Rushd (Averroes) from Baghdad and Spain."
+        },
+        {
+          "id": "c11-ren-l0-voice1",
+          "kind": "primary-voice",
+          "speaker": "Cassandra Fedele, Venetian Humanist Scholar",
+          "dateLabel": "Late 1480s CE",
+          "originalQuote": "Even though the study of letters promises and offers no public reward or office for women, every woman ought to seek and embrace these studies.",
+          "plainEnglish": "A celebrated Venetian scholar defends women's equal capacity for classical philosophy even though male academies barred women from public office.",
+          "whyItMatters": "Reminds historians that Renaissance civic freedoms expanded primarily for propertied men while women like Fedele and Isabella d'Este fought for recognition."
+        },
+        {
+          "id": "c11-ren-l0-qc1",
+          "kind": "quick-check",
+          "question": "Why do modern historians reject the idea that Renaissance Italians rediscovered ancient science all by themselves?",
+          "options": [
+            "Arab scholars in Baghdad and Spain translated, preserved, and expanded Greek medicine and philosophy centuries before Latin versions reached Italy",
+            "Gutenberg printed Arabic translations in 1100 CE",
+            "No Italian city-state had a university before 1600"
+          ],
+          "answer": "Arab scholars in Baghdad and Spain translated, preserved, and expanded Greek medicine and philosophy centuries before Latin versions reached Italy",
+          "encouragingFeedback": "Spot on! Ibn Sina's medical Canon and Ibn Rushd's philosophy shaped European universities profoundly.",
+          "examPrecisionNote": "Also remember realism in Renaissance art: Donatello's sculpture, Leonardo da Vinci's anatomy sketches, and Brunelleschi's geometry."
+        }
+      ],
+      "retentionPrompt": "Trace the Arab-to-Padua translation chain and weigh an academy dean's dilemma on women scholars.",
+      "retentionCards": [
+        {
+          "type": "domino-chain",
+          "cardId": "c11-ren-dc-01"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c11-ren-dil-03"
+        }
+      ],
+      "takeaway": {
+        "id": "c11-ren-l0-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Italian city-states promoted studia humanitatis—rhetoric, history, and moral philosophy—centred on human civic agency.",
+          "Modern historians revise Burckhardt by highlighting medieval roots and crucial Arab-Greek scholarly translations.",
+          "Women scholars like Cassandra Fedele mastered classical learning despite exclusion from universities and civic offices."
+        ],
+        "examPrecisionNote": "Exam Tip: Compare Renaissance 'civic humanism' with art techniques like linear perspective and anatomical realism."
+      }
+    },
+    {
+      "id": "c11-ren-lesson-1",
+      "chapterId": "c11-t05-changing-cultural-traditions",
+      "grade": 11,
+      "slug": "changing-cultural-traditions",
+      "lessonIndex": 1,
+      "kind": "concept",
+      "title": "Gutenberg, Aldine Octavos & the 1517 Reformation",
+      "subtitle": "How movable metal type multiplied books and sparked Protestant and Catholic debates",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1455–1560 CE",
+        "region": "Mainz, Venice & Wittenberg",
+        "yearsAgoLabel": "About 550 years ago",
+        "hookQuestion": "How did cast metal letters turn a monk's protest in a small German town into a continent-wide split?"
+      },
+      "blocks": [
+        {
+          "id": "c11-ren-l1-b1",
+          "kind": "story-beat",
+          "heading": "Mainz 42-Line Folios to Venice Pocket Books",
+          "body": "Around 1455 in Mainz, Johann Gutenberg combined lead-tin-antimony movable type, oil-based ink, and a screw press to print ~180 copies of the 42-line Bible. Decades later in Venice, Aldus Manutius invented italic type and compact octavos—letting students afford and carry classical and humanist books anywhere.",
+          "glossaryTerms": ["Movable Type"],
+          "audioNarration": "Around 1455 in Mainz, Johann Gutenberg combined lead-tin-antimony movable type, oil-based ink, and a screw press to print ~180 copies of the 42-line Bible. Decades later in Venice, Aldus Manutius invented italic type and compact octavos—letting students afford and carry classical and humanist books anywhere."
+        },
+        {
+          "id": "c11-ren-l1-lens1",
+          "kind": "artifact-lens",
+          "title": "Inspect the Mainz 42-Line Folio & Humanist Print Shift",
+          "plateId": "gutenberg-renaissance-folio",
+          "intro": "Examine the 43 x 30 cm printed folio spread and compare medieval manuscript layout with humanist printing.",
+          "pins": [
+            {
+              "id": "pin-ren-folio",
+              "x": 224,
+              "y": 240,
+              "label": "42-Line Royal Folio",
+              "insight": "Two crisp columns of metal-set type left space for hand-painted rubricated initials—bridging scribe craft and press speed.",
+              "examNote": "Gutenberg adapted olive/wine screw presses with durable lead-tin-antimony alloy punches."
+            },
+            {
+              "id": "pin-ren-humanist",
+              "x": 589,
+              "y": 335,
+              "label": "Reformation & Print Networks",
+              "insight": "Cheap vernacular pamphlets carried Martin Luther's 1517 theses across Europe far faster than Latin manuscripts.",
+              "examNote": "Printing forced both Protestants and Counter-Reformation Jesuits to compete via books and schools."
+            }
+          ]
+        },
+        {
+          "id": "c11-ren-l1-b2",
+          "kind": "story-beat",
+          "heading": "1517 Wittenberg and Rival Reforms",
+          "body": "In October 1517, German monk Martin Luther challenged the sale of Church indulgences, arguing salvation depended on faith and personal reading of scripture. Vernacular German Bibles and pamphlets fuelled the Protestant Reformation, prompting the Catholic Counter-Reformation (Jesuits, Council of Trent, and book censorship).",
+          "glossaryTerms": ["Reformation"],
+          "audioNarration": "In October 1517, German monk Martin Luther challenged the sale of Church indulgences, arguing salvation depended on faith and personal reading of scripture. Vernacular German Bibles and pamphlets fuelled the Protestant Reformation, prompting the Catholic Counter-Reformation (Jesuits, Council of Trent, and book censorship)."
+        },
+        {
+          "id": "c11-ren-l1-qc1",
+          "kind": "quick-check",
+          "question": "Why did printing technology amplify Martin Luther's 1517 protest far more powerfully than earlier medieval critiques?",
+          "options": [
+            "German translations of his theses and vernacular Bibles were reproduced rapidly in cheap pamphlets across hundreds of towns",
+            "Gutenberg printed only secret handwritten scrolls for kings",
+            "The Pope distributed Luther's pamphlets in Rome voluntarily"
+          ],
+          "answer": "German translations of his theses and vernacular Bibles were reproduced rapidly in cheap pamphlets across hundreds of towns",
+          "encouragingFeedback": "Exact! Vernacular print turned theological debate into public argument among townspeople and artisans.",
+          "examPrecisionNote": "Also remember Thomas More's Utopia (1516) and Erasmus's humanist critiques of clerical corruption."
+        }
+      ],
+      "retentionPrompt": "Catch a Gutenberg printing glitch and trace how movable type fuelled the 1517 Reformation.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c11-ren-tg-02"
+        },
+        {
+          "type": "domino-chain",
+          "cardId": "c11-ren-dc-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c11-ren-l1-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Gutenberg's c. 1455 Mainz press and Aldus Manutius's Venetian pocket octavos made books portable and affordable.",
+          "Martin Luther's 1517 protest against indulgences spread rapidly via vernacular pamphlets and German Bibles.",
+          "The Catholic Counter-Reformation answered with Jesuit education, doctrinal reform, and an Index of Prohibited Books."
+        ],
+        "examPrecisionNote": "Cross-Link: Compare 15th-century European metal type with earlier 868 CE Chinese woodblocks in Class 10 Print Culture."
+      }
+    },
+    {
+      "id": "c11-ren-lesson-2",
+      "chapterId": "c11-t05-changing-cultural-traditions",
+      "grade": 11,
+      "slug": "changing-cultural-traditions",
+      "lessonIndex": 2,
+      "kind": "concept",
+      "title": "1543: Copernicus, Vesalius & Empirical Science",
+      "subtitle": "How direct human dissection and heliocentric mathematics overturned ancient dogma",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1543–1650 CE",
+        "region": "Padua, Nuremberg, Basel & Florence",
+        "yearsAgoLabel": "About 480 years ago",
+        "hookQuestion": "How did two books published in the very same year—1543—remake both the cosmos and human medicine?"
+      },
+      "blocks": [
+        {
+          "id": "c11-ren-l2-b1",
+          "kind": "story-beat",
+          "heading": "Copernicus, Vesalius, and 1543",
+          "body": "Two books published in 1543 shattered old certainties. In Nuremberg, Nicolaus Copernicus published De revolutionibus, arguing Earth revolves around the Sun. In Basel, Paduan surgeon Andreas Vesalius published De humani corporis fabrica, using direct human dissection to correct centuries of medical errors inherited from Galen.",
+          "glossaryTerms": ["Heliocentrism"],
+          "audioNarration": "Two books published in 1543 shattered old certainties. In Nuremberg, Nicolaus Copernicus published De revolutionibus, arguing Earth revolves around the Sun. In Basel, Paduan surgeon Andreas Vesalius published De humani corporis fabrica, using direct human dissection to correct centuries of medical errors inherited from Galen."
+        },
+        {
+          "id": "c11-ren-l2-map1",
+          "kind": "map-story",
+          "title": "From Cordoba & Florence to Padua, Mainz & Wittenberg",
+          "basemap": "world-trade-routes",
+          "intro": "Trace the scholarly and printing network linking Iberian translations to Italian universities and German presses.",
+          "layers": [
+            {
+              "id": "ren-network",
+              "label": "Humanist & Print Centres",
+              "caption": "Florence, Venice, Padua, Mainz (1455), and Wittenberg (1517).",
+              "showPoints": true,
+              "showRoutes": true
+            }
+          ],
+          "points": [
+            {
+              "id": "mp-ren-florence",
+              "name": "Florence",
+              "lat": 43.7696,
+              "lon": 11.2558,
+              "category": "capital",
+              "era": "Humanism",
+              "year": 1434,
+              "description": "Banking republic fostering classical humanism and perspective art."
+            },
+            {
+              "id": "mp-ren-padua",
+              "name": "Padua",
+              "lat": 45.4064,
+              "lon": 11.8768,
+              "category": "settlement",
+              "era": "Empirical Science",
+              "year": 1543,
+              "description": "University centre of Vesalius's anatomical dissections and Galileo's telescope."
+            },
+            {
+              "id": "mp-ren-mainz",
+              "name": "Mainz (1455)",
+              "lat": 49.9929,
+              "lon": 8.2473,
+              "category": "trade_hub",
+              "era": "Print Revolution",
+              "year": 1455,
+              "description": "Birthplace of Gutenberg's 42-line movable metal-type Bible.",
+              "plateId": "gutenberg-renaissance-folio"
+            }
+          ],
+          "routes": [
+            {
+              "id": "rt-ren-knowledge-bridge",
+              "name": "Cordoba–Padua–Mainz Knowledge Corridor",
+              "kind": "overland",
+              "coordinates": [
+                [-4.7794, 37.8882],
+                [11.8768, 45.4064],
+                [12.3155, 45.4408],
+                [8.2473, 49.9929],
+                [12.6484, 51.8671]
+              ],
+              "era": "12th–16th c. CE",
+              "commodities": ["Translations", "Printed Books"],
+              "description": "Corridor connecting Iberian/Arab scholarship to Italian universities and German presses."
+            }
+          ]
+        },
+        {
+          "id": "c11-ren-l2-b2",
+          "kind": "story-beat",
+          "heading": "Telescopes and Repeatable Experiments",
+          "body": "Copernicus hesitated to publish out of fear of ridicule, yet Johannes Kepler calculated elliptical orbits and Galileo Galilei aimed a telescope at Jupiter's moons in 1610. Even after Galileo's 1633 trial, scientific societies in London and Paris made observation and experiment permanent pillars of inquiry.",
+          "glossaryTerms": ["Scientific Revolution"],
+          "audioNarration": "Copernicus hesitated to publish out of fear of ridicule, yet Johannes Kepler calculated elliptical orbits and Galileo Galilei aimed a telescope at Jupiter's moons in 1610. Even after Galileo's 1633 trial, scientific societies in London and Paris made observation and experiment permanent pillars of inquiry."
+        },
+        {
+          "id": "c11-ren-l2-qc1",
+          "kind": "quick-check",
+          "question": "How did Andreas Vesalius's 1543 anatomy book change European medicine?",
+          "options": [
+            "He performed direct human dissections and published accurate woodcuts instead of repeating unverified claims from ancient texts",
+            "He banned surgical instruments inside Paduan universities",
+            "He taught that Earth stood motionless at the centre of the sky"
+          ],
+          "answer": "He performed direct human dissections and published accurate woodcuts instead of repeating unverified claims from ancient texts",
+          "encouragingFeedback": "Spot on! Direct observation paired with printed anatomical plates allowed doctors everywhere to verify findings.",
+          "examPrecisionNote": "Also remember William Harvey's later proof of blood circulation (1628) and Galileo's telescopic observations (1610)."
+        }
+      ],
+      "retentionPrompt": "Catch a 1543 anatomy glitch and weigh Vesalius's Paduan dilemma.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c11-ren-tg-01"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c11-ren-dil-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c11-ren-l2-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "In 1543, Copernicus proposed a Sun-centred universe while Vesalius pioneered empirical human anatomy.",
+          "Kepler's planetary laws, Galileo's 1610 telescope, and Harvey's blood-circulation studies advanced experimental science.",
+          "Printed diagrams and scientific academies turned private curiosity into verifiable public knowledge."
+        ],
+        "examPrecisionNote": "Remember: Galileo's 1633 Inquisition trial slowed Italian publishing yet could not stop empirical astronomy across Europe."
+      }
+    },
+    {
+      "id": "c11-ren-lesson-3",
+      "chapterId": "c11-t05-changing-cultural-traditions",
+      "grade": 11,
+      "slug": "changing-cultural-traditions",
+      "lessonIndex": 3,
+      "kind": "synthesis",
+      "title": "Chapter Synthesis Lab: Humanism, Print & Inquiry",
+      "subtitle": "Synthesise 14th–17th century cultural shifts without falling for 'Dark Ages' myths",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1300–1650 CE",
+        "region": "Europe & Mediterranean",
+        "yearsAgoLabel": "Three-Century Synthesis",
+        "hookQuestion": "How did translation, movable type, and empirical testing transform European traditions—and who remained excluded?"
+      },
+      "blocks": [
+        {
+          "id": "c11-ren-l3-b1",
+          "kind": "story-beat",
+          "heading": "Connecting Humanism, Print, and Science",
+          "body": "Europe's cultural transformation combined multiple streams: medieval towns and universities, Arab translations of Greek science, Gutenberg's press and Aldine octavos, Reformation pamphlets, and the 1543 breakthroughs of Copernicus and Vesalius. Yet Cassandra Fedele's voice reminds us that women still fought against institutional barriers.",
+          "glossaryTerms": ["Humanism", "Movable Type", "Heliocentrism"],
+          "audioNarration": "Europe's cultural transformation combined multiple streams: medieval towns and universities, Arab translations of Greek science, Gutenberg's press and Aldine octavos, Reformation pamphlets, and the 1543 breakthroughs of Copernicus and Vesalius. Yet Cassandra Fedele's voice reminds us that women still fought against institutional barriers."
+        },
+        {
+          "id": "c11-ren-l3-flow1",
+          "kind": "cause-flow",
+          "title": "From Translation to Empirical Science",
+          "steps": [
+            {
+              "stage": "Cause",
+              "label": "City-States & Arab-Greek Translations",
+              "detail": "Italian urban commerce and Arabic-to-Latin texts fed studia humanitatis across Bologna, Padua, and Florence."
+            },
+            {
+              "stage": "Turning Point",
+              "label": "1455 Print & 1517 Reformation",
+              "detail": "Movable metal type and pocket octavos spread classical learning and vernacular Reformation debates rapidly."
+            },
+            {
+              "stage": "Outcome",
+              "label": "1543 Scientific Revolution",
+              "detail": "Copernicus, Vesalius, and Galileo grounded astronomy and medicine in observation and mathematics."
+            }
+          ]
+        },
+        {
+          "id": "c11-ren-l3-qc1",
+          "kind": "quick-check",
+          "question": "Which balanced conclusion best addresses Jacob Burckhardt's 1860 claim about the Renaissance?",
+          "options": [
+            "Italian cities sparked major artistic and humanist shifts, yet they built on medieval foundations, Arab scholarship, and remained unequal for women",
+            "The Renaissance happened solely because no books existed in Europe before 1500",
+            "Every European peasant learned Greek at Oxford in 1400"
+          ],
+          "answer": "Italian cities sparked major artistic and humanist shifts, yet they built on medieval foundations, Arab scholarship, and remained unequal for women",
+          "encouragingFeedback": "Locked in! That historiographical synthesis captures Burke, Kelly, and primary sources together.",
+          "examPrecisionNote": "Cross-Chapter Link: Next, turn to Theme 6 to see how European overseas empires later justified displacing Indigenous peoples."
+        }
+      ],
+      "retentionPrompt": "Corroborate Arab-Renaissance sources, assemble the 1543 dispatch, and inspect the Mainz 42-line folio.",
+      "retentionCards": [
+        {
+          "type": "bias-decoder",
+          "cardId": "corr-c11-ren-arab"
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c11-ren-bf-01"
+        },
+        {
+          "type": "artifact-xray",
+          "cardId": "src-c11-ren-gutenberg-aldus"
+        }
+      ],
+      "takeaway": {
+        "id": "c11-ren-l3-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Renaissance humanism grew from Italian city-states, medieval universities, and vital Arab-to-Latin translations.",
+          "Gutenberg's 1455 press and Aldine octavos accelerated both humanist learning and the 1517 Reformation.",
+          "Copernicus and Vesalius (1543) inaugurated empirical science, while women scholars contested civic exclusion."
+        ],
+        "examPrecisionNote": "CBSE Essay Tip: Always cite Burckhardt (1860) vs. Peter Burke, Cassandra Fedele, Gutenberg (1455), Luther (1517), and 1543."
+      }
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "chapterId": "c12-t05-eyes-of-travellers",
+  "sources": [
+    {
+      "id": "src-c12-albiruni-kitab",
+      "title": "Al-Biruni's Kitab-ul-Hind: Barriers, Translation & Caste Comparison",
+      "type": "manuscript",
+      "dateLabel": "c. 1030 CE",
+      "origin": "Khwarizm / Punjab / Ghazni",
+      "plateId": "kabir-bhakti-manuscript",
+      "excerpt": "Written in lucid Arabic across eighty geometric chapters, Kitab-ul-Hind begins each topic with a question, presents Sanskritic traditions (Patanjali, Puranas, Gita), and compares them with Greek and Persian models—likening varna to fourfold Sasanian Persian ranks while rejecting natural impurity.",
+      "translationNote": "Al-Biruni learned Sanskrit in Punjab, translating Euclid and Patanjali while observing Brahmanical norms.",
+      "provenance": "Kitab-ul-Hind (Tahqiq ma li-l-Hind), Arabic MS corpus; Edward C. Sachau translation (1888/1910).",
+      "sourceCitation": "Abu Rayhan al-Biruni, Alberuni's India, trans. Edward C. Sachau, 2 vols. (London: Kegan Paul, 1910).",
+      "reliabilityPrompt": "Why did Al-Biruni rely so heavily on Sanskrit normative texts rather than interviewing lower-caste artisans directly?",
+      "biasIndicators": [
+        "Al-Biruni depended mainly on Brahmanical Sanskrit works (Vedas, Puranas, Manusmriti) for his social model.",
+        "He wrote specifically for readers in the Islamicate world accustomed to Greek and Persian philosophical comparisons."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-c12-t5-manuscript-trad",
+          "x": 195,
+          "y": 190,
+          "radius": 58,
+          "label": "Scholarly Manuscript Transmission",
+          "detail": "Just as regional devotional manuscripts crossed scripts, Al-Biruni translated Sanskrit astronomical and philosophical treatises into Arabic.",
+          "bigSix": "evidence",
+          "clue": "Inspect the manuscript folio layout on the left."
+        },
+        {
+          "id": "hs-c12-t5-philology",
+          "x": 605,
+          "y": 240,
+          "radius": 56,
+          "label": "Comparative Textual Lens",
+          "detail": "Relying exclusively on Sanskrit texts led Al-Biruni to overlook flexible lived jati practices visible in regional archives.",
+          "bigSix": "perspective",
+          "clue": "Examine the textual tradition blocks on the right."
+        }
+      ],
+      "bigSix": ["perspective", "evidence"]
+    },
+    {
+      "id": "src-c12-battuta-rihla",
+      "title": "Ibn Battuta's Rihla: Delhi Markets, Coconuts & Postal Relays",
+      "type": "manuscript",
+      "dateLabel": "1333–1355 CE",
+      "origin": "Tangier (Morocco) -> Sind, Delhi, Daulatabad & Malabar",
+      "plateId": "roman-amphora-mediterranean",
+      "excerpt": "Entering Sind in 1333, Ibn Battuta served Muhammad bin Tughlaq as Qazi of Delhi, describing the city's twenty-eight gates, Daulatabad's Tarababad music market, unfamiliar coconuts and paan, and an astonishing postal relay where foot runners (dawa) outpaced mounted uluq couriers.",
+      "translationNote": "Dictated in Fez to Ibn Juzayy upon Battuta's return after nearly three decades of Afro-Eurasian travel.",
+      "provenance": "Rihla of Ibn Battuta; H.A.R. Gibb translation (Hakluyt Society, 1958–2000).",
+      "sourceCitation": "Ibn Battuta, The Travels of Ibn Battuta, A.D. 1325–1354, trans. H.A.R. Gibb, 5 vols. (Hakluyt Society, 1958–2000).",
+      "reliabilityPrompt": "Why did Ibn Battuta spend pages explaining coconuts and betel leaves to his North African audience?",
+      "biasIndicators": [
+        "Travel writers use familiar Mediterranean analogies (comparing coconuts to human heads and dates) to make unfamiliar flora intelligible.",
+        "Courtly patronage shaped his focus on Sultanate politics, urban qazis, and elite households."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-c12-t5-indian-ocean",
+          "x": 575,
+          "y": 140,
+          "radius": 62,
+          "label": "Afro-Eurasian Maritime Corridors",
+          "detail": "Earlier Red Sea–Malabar sea lanes carried Roman amphorae; by the 14th century, Ibn Battuta sailed the same monsoon routes toward Calicut and China.",
+          "bigSix": "continuity_change",
+          "clue": "Trace the maritime corridor schematic at upper right."
+        }
+      ],
+      "bigSix": ["evidence", "continuity_change"]
+    },
+    {
+      "id": "src-c12-bernier-mogul",
+      "title": "François Bernier's Travels: Crown Land Myth & Karkhana Reality",
+      "type": "manuscript",
+      "dateLabel": "1656–1668 CE (pub. 1670)",
+      "origin": "Paris / Agra & Delhi Mughal Courts",
+      "plateId": "roman-amphora-mediterranean",
+      "excerpt": "Dedicated to Louis XIV, Bernier claimed Mughal emperors owned all land—warning French ministers against royal land monopolies—yet elsewhere noted bustling imperial karkhanas, wealthy Hindu and Muslim merchant families, and global silver bullion flowing into India for cotton and silk.",
+      "translationNote": "Contrasts Bernier's polemical thesis against his own empirical observations and Mughal Ain-i-Akbari revenue records.",
+      "provenance": "Travels in the Mogul Empire, 1656–1668; Archibald Constable edition (1891).",
+      "sourceCitation": "Francois Bernier, Travels in the Mogul Empire, A.D. 1656–1668, trans. Archibald Constable (London: Archibald Constable / OUP, 1891).",
+      "reliabilityPrompt": "How did Bernier's warning to King Louis XIV later distort European theory from Montesquieu to Karl Marx?",
+      "biasIndicators": [
+        "Bernier used Mughal India as a cautionary polemic against absolutist land confiscation in France.",
+        "Abu'l Fazl's Ain-i-Akbari shows land revenue was a tax on crops, not universal state confiscation of peasant plots."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-c12-t5-trade-balance",
+          "x": 575,
+          "y": 325,
+          "radius": 58,
+          "label": "Bullion Inflow & Urban Workshops",
+          "detail": "Bernier himself recorded that gold and silver from Europe and Asia poured into Indian ports to purchase fine cloth—undercutting his claim of stagnant poverty.",
+          "bigSix": "perspective",
+          "clue": "Read the exchange notes in the lower right panel."
+        }
+      ],
+      "bigSix": ["perspective", "evidence"]
+    }
+  ],
+  "corroborations": [
+    {
+      "id": "corr-c12-t5-01",
+      "prompt": "Cross-examine François Bernier's claim of 'no private property in Mughal India' with Abu'l Fazl's Ain-i-Akbari and Bernier's own city descriptions.",
+      "sourceIds": ["src-c12-bernier-mogul", "src-c12-albiruni-kitab"],
+      "claim": "Claim: Bernier's assertion that the Mughal emperor owned every acre and left 'no middle state' accurately describes 17th-century India.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Refuted: Bernier framed Mughal India as a warning for French royal policy; Abu'l Fazl shows peasants held inheritable occupancy rights, and Bernier himself described wealthy merchants and craft karkhanas.",
+          "isCorrect": true,
+          "feedback": "Exact source-criticism logic! Montesquieu and Marx later built 'Oriental Despotism' and 'Asiatic Mode of Production' upon Bernier's flawed premise.",
+          "bigSixTag": "perspective"
+        },
+        {
+          "id": "opt-b",
+          "text": "Confirmed: No urban artisans, merchant bankers, or thriving towns existed under Shah Jahan or Aurangzeb.",
+          "isCorrect": false,
+          "feedback": "Incorrect. Roughly 15% of the Mughal population lived in towns, and Indian textiles drew bullion from across Eurasia.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "CUET-314-U5"
+    },
+    {
+      "id": "corr-c12-t5-02",
+      "prompt": "Compare how Al-Biruni (11th c.) and Ibn Battuta (14th c.) approached Indian society differently.",
+      "sourceIds": ["src-c12-albiruni-kitab", "src-c12-battuta-rihla"],
+      "claim": "Claim: Both Al-Biruni and Ibn Battuta relied primarily on translating classical Sanskrit philosophy rather than observing street life.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Refuted: Al-Biruni worked mainly through Sanskrit textual scholarship and Brahman interlocutors, whereas Ibn Battuta wrote vivid empirical observations of cities, postal relays, markets, and sea ports.",
+          "isCorrect": true,
+          "feedback": "Spot on! Al-Biruni's analytical Kitab-ul-Hind contrasts sharply with Ibn Battuta's experiential Rihla.",
+          "bigSixTag": "evidence"
+        },
+        {
+          "id": "opt-b",
+          "text": "Confirmed: Ibn Battuta translated the Rigveda into Moroccan Arabic while living in Ghazni.",
+          "isCorrect": false,
+          "feedback": "Incorrect. Ibn Battuta arrived in Sind in 1333 and focused on judicial, urban, and maritime life.",
+          "bigSixTag": "perspective"
+        }
+      ],
+      "examTag": "UPSC-Prelims"
+    }
+  ]
+}

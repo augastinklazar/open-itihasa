@@ -1,0 +1,141 @@
+{
+  "chapterId": "c12-t06-bhakti-sufi-traditions",
+  "cards": [
+    {
+      "id": "rc-c12-t6-01",
+      "prompt": "Why was the Alvar anthology Nalayira Divyaprabandham frequently hailed as the 'Tamil Veda'?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "Its 4,000 devotional compositions by twelve Alvars were revered as equal in sacred status to the Sanskrit Vedas",
+        "It was written in Sanskrit inside Delhi Sultanate courts",
+        "It prohibited all women saints from composing hymns",
+        "It contained Mauryan tax tables"
+      ],
+      "answer": "Its 4,000 devotional compositions by twelve Alvars were revered as equal in sacred status to the Sanskrit Vedas",
+      "explanation": "Alvars (Vishnu devotees) and Nayanars (Shiva devotees) elevated Tamil devotional song to canonical parity with Sanskrit scriptures.",
+      "bigSix": "significance",
+      "competencyCode": "CUET-314-U8",
+      "examTags": ["CBSE-Board-12", "CUET-314"]
+    },
+    {
+      "id": "rc-c12-t6-02",
+      "prompt": "Which social and ritual practices did Basavanna's 12th-century Virashaiva (Lingayat) movement explicitly challenge in Karnataka?",
+      "questionType": "recall",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Caste hierarchy, Brahmanical ritual pollution, cremation (preferring ceremonial burial), and bans on widow remarriage",
+        "Use of the Kannada language in devotional poetry",
+        "Worship of Shiva in any form",
+        "Participation of women in vachana debates"
+      ],
+      "answer": "Caste hierarchy, Brahmanical ritual pollution, cremation (preferring ceremonial burial), and bans on widow remarriage",
+      "explanation": "Virashaivas rejected Dharmashastra caste and rebirth hierarchies, encouraging post-puberty marriage and widow remarriage.",
+      "bigSix": "continuity_change",
+      "competencyCode": "CUET-314-U8",
+      "examTags": ["CBSE-Board-12", "CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c12-t6-03",
+      "prompt": "Why do historians cross-reference the Bijak, Adi Granth (1604), and Kabir Granthavali when studying Kabir?",
+      "questionType": "source_inference",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Comparing all three regional streams reveals how Kabir's oral songs adapted across dialects and sects—making it impossible to treat any single later sect as his sole voice",
+        "Each book contains entirely unrelated Mauryan stone edicts",
+        "Kabir personally signed all three manuscripts in Latin",
+        "Adi Granth excluded all non-Sikh poets"
+      ],
+      "answer": "Comparing all three regional streams reveals how Kabir's oral songs adapted across dialects and sects—making it impossible to treat any single later sect as his sole voice",
+      "explanation": "Kabir used Nirguna names drawn from both Islamic (Allah, Pir) and Vedantic/Yogic (Alakh, Nirakar, Shabd) vocabularies.",
+      "bigSix": "evidence",
+      "competencyCode": "CUET-314-U8",
+      "examTags": ["CBSE-Board-12", "CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c12-t6-04",
+      "prompt": "Assertion (A): In medieval Sufi history, contemporary malfuzat collections like Fawa'id al-Fu'ad are prized alongside court chronicles. Reason (R): Recorded directly from Shaikh Nizamuddin Auliya's conversations (1307–1322), Fawa'id al-Fu'ad captures everyday visitors, langar charity, and Chishti independence from Sultans without centuries of later miracle embellishment.",
+      "questionType": "assertion_reason",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "answer": "Both A and R are true, and R is the correct explanation of A.",
+      "explanation": "Amir Hasan Sijzi's contemporary malfuzat preserves grounded daily life inside the Ghiyaspur khanqah.",
+      "bigSix": "evidence",
+      "competencyCode": "CUET-314-U8",
+      "examTags": ["CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c12-t6-05",
+      "prompt": "How did Tamil Bhakti women saints Karaikkal Ammaiyar and Andal differ in their devotional expression?",
+      "questionType": "recall",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Andal expressed loving devotion to Vishnu as his beloved, whereas Karaikkal Ammaiyar adopted extreme asceticism devoted to Shiva",
+        "Both rejected music and poetry entirely",
+        "Andal wrote in Persian while Karaikkal Ammaiyar wrote in Gurmukhi",
+        "Neither woman's verses survived in Tamil anthologies"
+      ],
+      "answer": "Andal expressed loving devotion to Vishnu as his beloved, whereas Karaikkal Ammaiyar adopted extreme asceticism devoted to Shiva",
+      "explanation": "Andal (Alvar) and Karaikkal Ammaiyar (Nayanar) illustrate diverse paths within Tamil bhakti challenging conventional social roles.",
+      "bigSix": "perspective",
+      "competencyCode": "CBSE-12-T6",
+      "examTags": ["CBSE-Board-12", "CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c12-t6-06",
+      "prompt": "What does Akbar's fourteen pilgrimages to Khwaja Muinuddin Chishti's Ajmer dargah and his gifts of huge cooking cauldrons (degs) illustrate?",
+      "questionType": "source_inference",
+      "difficulty": "standard",
+      "options": [
+        "How Mughal rulers sought spiritual blessing and broad popular legitimacy by patronising revered Chishti shrines",
+        "That Akbar abandoned Fatehpur Sikri permanently to become a Chola bronze smith",
+        "That Chishti shrines banned all royal visitors",
+        "That Ajmer lay outside the Mughal Empire"
+      ],
+      "answer": "How Mughal rulers sought spiritual blessing and broad popular legitimacy by patronising revered Chishti shrines",
+      "explanation": "Akbar visited Ajmer 14 times (1562–1579), linking imperial sovereignty to Chishti spiritual prestige and charity.",
+      "bigSix": "cause_consequence",
+      "competencyCode": "CUET-314-U8",
+      "examTags": ["CBSE-Board-12", "CUET-314"]
+    },
+    {
+      "id": "rc-c12-t6-07",
+      "prompt": "Arrange these Bhakti and Sufi milestones in chronological order: (1) Compilation of Adi Granth by Guru Arjan, (2) Alvar & Nayanar Tamil hymns, (3) Basavanna's Virashaiva vachanas, (4) Nizamuddin Auliya's Fawa'id al-Fu'ad recorded.",
+      "questionType": "chronology",
+      "difficulty": "standard",
+      "options": [
+        "2 → 3 → 4 → 1",
+        "3 → 2 → 4 → 1",
+        "2 → 4 → 3 → 1",
+        "1 → 2 → 3 → 4"
+      ],
+      "answer": "2 → 3 → 4 → 1",
+      "explanation": "Alvars/Nayanars flourished c. 6th–9th c. CE, Basavanna in the 12th c., Fawa'id al-Fu'ad in 1307–1322 CE, and the Adi Granth in 1604 CE.",
+      "bigSix": "continuity_change",
+      "competencyCode": "CUET-314-U8",
+      "examTags": ["CBSE-Board-12", "CUET-314"]
+    },
+    {
+      "id": "rc-c12-t6-08",
+      "prompt": "In which city did fifth Sikh Guru, Guru Arjan, compile and install the Adi Granth in 1604 CE?",
+      "questionType": "map_identification",
+      "difficulty": "standard",
+      "options": [
+        "Amritsar",
+        "Basavakalyana",
+        "Thanjavur",
+        "Ajmer"
+      ],
+      "answer": "Amritsar",
+      "explanation": "Installed at Harmandir Sahib in Amritsar in 1604, the Adi Granth preserved hymns of Sikh Gurus and Bhagats across northern India.",
+      "bigSix": "significance",
+      "competencyCode": "CBSE-12-T6",
+      "examTags": ["CBSE-Board-12", "CUET-314"]
+    }
+  ]
+}

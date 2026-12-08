@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" role="img" aria-labelledby="title-19 desc-19">
+  <title id="title-19">1857 Azamgarh Proclamation Broadside &amp; North Indian Centres</title>
+  <desc id="desc-19">Archival plate reconstructing the 25 August 1857 Azamgarh Proclamation (Ishtahar) preserved via the 29 September 1857 Delhi Gazette translation, detailing its five civic sections and major 1857 uprisings across Meerut, Delhi, Kanpur, Lucknow, and Jhansi.</desc>
+  <rect width="800" height="560" fill="#FBF7EE"/>
+  <rect x="18" y="18" width="764" height="524" fill="none" stroke="#9E7B2F" stroke-width="2"/>
+  <rect x="24" y="24" width="752" height="512" fill="none" stroke="#1B365D" stroke-width="1"/>
+
+  <text x="44" y="54" font-family="Georgia, serif" font-size="11" letter-spacing="2.4" fill="#9E7B2F" font-weight="bold">PLATE XIX · 1857 ARCHIVAL PROCLAMATION · 25 AUGUST 1857</text>
+  <text x="44" y="82" font-family="Georgia, serif" font-size="22" fill="#1B365D" font-weight="bold">Azamgarh Proclamation &amp; Rebel Civic Manifesto</text>
+  <line x1="44" y1="94" x2="756" y2="94" stroke="#9E7B2F" stroke-width="1.2"/>
+
+  <!-- Left: Broadside Proclamation Reconstruction -->
+  <g transform="translate(46, 114)">
+    <rect x="0" y="0" width="410" height="344" rx="4" fill="#EFE4CC" stroke="#5E462B" stroke-width="2"/>
+    <rect x="14" y="14" width="382" height="316" fill="none" stroke="#8E2D1A" stroke-width="1.2"/>
+
+    <text x="205" y="40" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#8E2D1A" font-weight="bold">THE AZAMGARH PROCLAMATION</text>
+    <text x="205" y="56" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#3D3122">ISSUED 25 AUGUST 1857 · DELHI GAZETTE TRANSLATION (29 SEP 1857)</text>
+    <line x1="28" y1="66" x2="382" y2="66" stroke="#8E2D1A" stroke-width="1"/>
+
+    <text x="28" y="86" font-family="Georgia, serif" font-style="italic" font-size="10" fill="#241B10">“Both Hindoos and Mahommedans are being ruined under</text>
+    <text x="28" y="100" font-family="Georgia, serif" font-style="italic" font-size="10" fill="#241B10">the tyranny and oppression of the treacherous English...”</text>
+
+    <!-- Five Civic Sections of the Ishtahar -->
+    <g transform="translate(28, 116)" font-family="sans-serif">
+      <rect x="0" y="0" width="354" height="34" fill="#FBF7EE" stroke="#9E7B2F"/>
+      <text x="10" y="14" font-size="9.5" fill="#1B365D" font-weight="bold">Section I · Zamindars</text>
+      <text x="10" y="27" font-size="8.8" fill="#3D3122">End excessive jama auctions; guarantee light, fixed assessment</text>
+
+      <rect x="0" y="40" width="354" height="34" fill="#FBF7EE" stroke="#9E7B2F"/>
+      <text x="10" y="54" font-size="9.5" fill="#1B365D" font-weight="bold">Section II · Merchants</text>
+      <text x="10" y="67" font-size="8.8" fill="#3D3122">Lift Company trade monopolies; restore indigo &amp; shawl commerce</text>
+
+      <rect x="0" y="80" width="354" height="34" fill="#FBF7EE" stroke="#9E7B2F"/>
+      <text x="10" y="94" font-size="9.5" fill="#1B365D" font-weight="bold">Section III · Public Servants</text>
+      <text x="10" y="107" font-size="8.8" fill="#3D3122">Open senior civil &amp; military posts with dignified pay to Indians</text>
+
+      <rect x="0" y="120" width="354" height="34" fill="#FBF7EE" stroke="#9E7B2F"/>
+      <text x="10" y="134" font-size="9.5" fill="#1B365D" font-weight="bold">Section IV · Artisans &amp; Weavers</text>
+      <text x="10" y="147" font-size="8.8" fill="#3D3122">Protect indigenous craftspeople displaced by factory imports</text>
+
+      <rect x="0" y="160" width="354" height="34" fill="#FBF7EE" stroke="#9E7B2F"/>
+      <text x="10" y="174" font-size="9.5" fill="#1B365D" font-weight="bold">Section V · Pundits &amp; Fakirs</text>
+      <text x="10" y="187" font-size="8.8" fill="#3D3122">Safeguard endowments and inter-community religious autonomy</text>
+    </g>
+  </g>
+
+  <!-- Right: Communication Corridors & Source Provenance -->
+  <g transform="translate(476, 114)">
+    <rect x="0" y="0" width="280" height="344" rx="4" fill="#F4EDE0" stroke="#9E7B2F" stroke-width="1.4"/>
+    <text x="140" y="24" text-anchor="middle" font-family="Georgia, serif" font-size="12" fill="#1B365D" font-weight="bold">KEY 1857 ARCHIVAL NODES</text>
+    <line x1="16" y1="34" x2="264" y2="34" stroke="#D1C2A5"/>
+
+    <!-- Schematic Communication Graph -->
+    <g transform="translate(24, 52)">
+      <line x1="56" y1="22" x2="118" y2="52" stroke="#8E2D1A" stroke-width="1.6" stroke-dasharray="4 2"/>
+      <line x1="56" y1="22" x2="178" y2="96" stroke="#8E2D1A" stroke-width="1.6" stroke-dasharray="4 2"/>
+      <line x1="118" y1="52" x2="178" y2="96" stroke="#1B365D" stroke-width="1.6"/>
+      <line x1="178" y1="96" x2="96" y2="148" stroke="#1B365D" stroke-width="1.6"/>
+      <line x1="178" y1="96" x2="220" y2="132" stroke="#1B365D" stroke-width="1.6"/>
+
+      <circle cx="56" cy="22" r="6" fill="#8E2D1A"/>
+      <text x="68" y="25" font-family="sans-serif" font-size="9" fill="#1B365D" font-weight="bold">Delhi (Bahadur Shah)</text>
+
+      <circle cx="118" cy="52" r="6" fill="#8E2D1A"/>
+      <text x="128" y="55" font-family="sans-serif" font-size="9" fill="#1B365D" font-weight="bold">Meerut (10 May)</text>
+
+      <circle cx="178" cy="96" r="6" fill="#1B365D"/>
+      <text x="120" y="92" font-family="sans-serif" font-size="9" fill="#1B365D" font-weight="bold">Lucknow / Awadh</text>
+
+      <circle cx="220" cy="132" r="6" fill="#9E7B2F"/>
+      <text x="172" y="150" font-family="sans-serif" font-size="9" fill="#3D3122" font-weight="bold">Azamgarh</text>
+
+      <circle cx="96" cy="148" r="6" fill="#8E2D1A"/>
+      <text x="20" y="152" font-family="sans-serif" font-size="9" fill="#1B365D" font-weight="bold">Jhansi / Kanpur</text>
+    </g>
+
+    <line x1="16" y1="224" x2="264" y2="224" stroke="#D1C2A5"/>
+    <text x="18" y="244" font-family="sans-serif" font-size="10" fill="#1B365D" font-weight="bold">Trauma-Informed Source Note:</text>
+    <text x="18" y="262" font-family="sans-serif" font-size="9" fill="#3D3122">• Original Urdu/Persian broadsides were seized</text>
+    <text x="18" y="277" font-family="sans-serif" font-size="9" fill="#3D3122">• Preserved through British intelligence translations</text>
+    <text x="18" y="292" font-family="sans-serif" font-size="9" fill="#3D3122">• Attributed to Prince Firoz Shah; highlights</text>
+    <text x="18" y="307" font-family="sans-serif" font-size="9" fill="#3D3122">  cross-caste and interfaith political appeal</text>
+    <text x="18" y="326" font-family="sans-serif" font-size="9" fill="#8E2D1A" font-weight="bold">• Studied through archival provenance, not combat</text>
+  </g>
+
+  <line x1="44" y1="478" x2="756" y2="478" stroke="#D1C2A5"/>
+  <text x="44" y="502" font-family="monospace" font-size="10.5" fill="#5A4A35">ACCESSION: OI-ARCH-019 | PROVENANCE: DELHI GAZETTE (SEP 1857) / NAI | LICENSE: CC0-1.0</text>
+  <text x="44" y="520" font-family="sans-serif" font-size="10" fill="#7A6542">Open Itihasa Clean-Room Archival Reconstruction · NCERT Class 8 &amp; Class 12 Theme 10</text>
+</svg>

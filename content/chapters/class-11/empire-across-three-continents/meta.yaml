@@ -1,0 +1,44 @@
+id: "c11-t02-empire-three-continents"
+slug: "empire-across-three-continents"
+grade: 11
+book: "Themes in World History"
+chapterNumber: "Theme 2"
+title: "An Empire Across Three Continents"
+subtitle: "Roman Principate, Mediterranean Amphorae, Labour & Late Antiquity (27 BCE–630 CE)"
+theme: "Empires"
+era: "27 BCE to 630 CE"
+yearRange: [-27, 630]
+region: "Mediterranean Basin, Europe, North Africa & West Asia"
+syllabus_track: "ncf_se_2026"
+edition_status: "active"
+competencies:
+  - "CBSE-11-T2"
+  - "SEIXAS-CAUSE"
+archetypes:
+  - "map-cartography"
+  - "source-detective"
+  - "retrieval"
+bigSixFocus:
+  - "cause_consequence"
+  - "evidence"
+  - "continuity_change"
+  - "perspective"
+plateIds:
+  - "roman-amphora-mediterranean"
+estimatedMinutes: 35
+examTags:
+  - "CBSE-11"
+citations:
+  - title: "Roman Dressel 2-4 Amphora & Vindolanda Ink Tablets (Corpus of Frontier Letters)"
+    authorOrBody: "Department of Greece and Rome / Britain, Europe and Prehistory"
+    archiveOrPublisher: "The British Museum (London)"
+    yearOrEdition: "1st Century BCE – 2nd Century CE"
+    url: "https://www.britishmuseum.org/"
+  - title: "Constitutio Antoniniana (P.Giss. 40 I, Edict of Caracalla, 212 CE)"
+    authorOrBody: "Emperor Marcus Aurelius Severus Antoninus (Caracalla)"
+    archiveOrPublisher: "Universitätsbibliothek Giessen Papyrus Collection"
+    yearOrEdition: "212 CE"
+  - title: "The Periplus Maris Erythraei (The Periplus of the Erythraean Sea)"
+    authorOrBody: "Anonymous Roman-Egyptian Merchant (ed. Lionel Casson)"
+    archiveOrPublisher: "Princeton University Press"
+    yearOrEdition: "1989"

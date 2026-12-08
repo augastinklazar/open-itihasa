@@ -1,0 +1,153 @@
+{
+  "chapterId": "c12-t07-vijayanagara",
+  "sources": [
+    {
+      "id": "src-c12-razzaq-forts",
+      "title": "Abdur Razzaq's Seven-Wall Fortification & Lotus Mahal Synthesis",
+      "type": "monument",
+      "dateLabel": "1443 CE & 15th–16th Century CE",
+      "origin": "Hampi (Royal Centre & Zenana Enclosure)",
+      "plateId": "vijayanagara-lotus-mahal",
+      "excerpt": "Persian envoy Abdur Razzaq (1443) recorded seven concentric dry-fitted granite fortification lines enclosing gardens, fields, and aqueducts alongside the royal centre—where buildings like the Lotus Mahal blended Sultanate multi-lobed cusped arches with stepped Dravida roof towers.",
+      "translationNote": "Cross-references Abdur Razzaq's Matla-us-Sadain embassy log with John Fritz & George Michell's architectural survey.",
+      "provenance": "UNESCO World Heritage Site #241 (Hampi, 1986); Royal Centre & Zenana Enclosure, Hampi.",
+      "sourceCitation": "Abdur Razzaq Samarqandi, Matla-us-Sadain (1443), in Elliot & Dowson / R.H. Major; John M. Fritz & George Michell, City of Victory: Vijayanagara (1991).",
+      "reliabilityPrompt": "Why does the Lotus Mahal refute any claim that Vijayanagara and Deccan Sultanate cultures existed in watertight isolation?",
+      "biasIndicators": [
+        "19th-century antiquarians gave romantic modern names like 'Lotus Mahal' and 'Elephant Stables' whose exact original royal functions remain debated.",
+        "Foreign envoys concentrated on royal processions and fort rings rather than rural village life."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-c12-t7-cusped",
+          "x": 268,
+          "y": 270,
+          "radius": 62,
+          "label": "Indo-Islamic Cusped Arches",
+          "detail": "Foliated multi-lobed plaster-and-brick arches reflect active architectural exchange between Vijayanagara builders and neighbouring Deccan Sultanates.",
+          "bigSix": "continuity_change",
+          "clue": "Inspect the lower-storey foliated arches of the Lotus Mahal."
+        },
+        {
+          "id": "hs-c12-t7-dravida",
+          "x": 268,
+          "y": 175,
+          "radius": 56,
+          "label": "Stepped Pyramidal Superstructure",
+          "detail": "Nine stepped Dravida pyramidal towers crown the Indo-Islamic arcade, creating a distinctive cosmopolitan royal style.",
+          "bigSix": "significance",
+          "clue": "Look at the stepped roof towers above the upper eave."
+        }
+      ],
+      "bigSix": ["evidence", "continuity_change"]
+    },
+    {
+      "id": "src-c12-paes-mahanavami",
+      "title": "Domingo Paes on the Mahanavami Dibba, Bazaars & Krishnadevaraya",
+      "type": "manuscript",
+      "dateLabel": "c. 1520–1522 CE",
+      "origin": "Vijayanagara Royal Centre & Virupaksha-Vitthala Precinct",
+      "plateId": "vijayanagara-lotus-mahal",
+      "excerpt": "Portuguese traveller Domingo Paes compared Vijayanagara's expanse to Rome, detailing Krishnadevaraya's commanding royal presence, bustling bazaars supplied with Portuguese warhorses, monumental raya gopurams, and the carved Mahanavami Dibba platform hosting nine-day autumn royal ceremonies.",
+      "translationNote": "Synthesises Portuguese eyewitness accounts (Paes and Fernao Nuniz) with Krishnadevaraya's Telugu Amuktamalyada.",
+      "provenance": "Biblioteca Nationale (Paris MS) translated in Robert Sewell, A Forgotten Empire (1900).",
+      "sourceCitation": "Domingo Paes, Narrative of Vijayanagar (c. 1520), in Robert Sewell, A Forgotten Empire (London: Swan Sonnenschein, 1900).",
+      "reliabilityPrompt": "What clues in Paes's description and Krishnadevaraya's Amuktamalyada explain why Vijayanagara courted foreign horse traders so eagerly?",
+      "biasIndicators": [
+        "Portuguese observers highlighted coastal horse trade and military display to impress Lisbon's royal court.",
+        "Wooden upper pavilions atop the stone Mahanavami Dibba decayed, leaving modern archaeologists debating exact ritual choreography."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-c12-t7-chariot",
+          "x": 629,
+          "y": 235,
+          "radius": 58,
+          "label": "Vitthala Garuda Stone Chariot",
+          "detail": "Carved in the Sacred Centre alongside musical pillars and towering raya gopurams, demonstrating Tuluva monumental patronage.",
+          "bigSix": "significance",
+          "clue": "Inspect the granite Garuda chariot and carved wheels on the right."
+        }
+      ],
+      "bigSix": ["evidence", "significance"]
+    },
+    {
+      "id": "src-c12-mackenzie-survey",
+      "title": "Colin Mackenzie's 1800 Map & Tungabhadra Hydraulic Plan",
+      "type": "map",
+      "dateLabel": "1800 CE & 1976–1986 CE",
+      "origin": "Hampi / East India Company Survey & ASI Mapping Project",
+      "plateId": "vijayanagara-lotus-mahal",
+      "excerpt": "In 1800, Colonel Colin Mackenzie drafted the first topographic plan of Hampi ruins by combining field measurements with interviews of Virupaksha and Pampadevi temple priests—later extended by 1976–86 square-grid archaeological surveys mapping canals, Hiriya dam channels, and bazaars.",
+      "translationNote": "Traces how Hampi moved from local shrine memory to systematic modern cartography and UNESCO protection.",
+      "provenance": "Colin Mackenzie Manuscripts (1800) & ASI Hampi Mapping Project (UNESCO WHC #241, 1986).",
+      "sourceCitation": "Colin Mackenzie Survey Plan (1800), British Library / ASI; UNESCO WHC #241 Hampi Nomination Dossier (1986).",
+      "reliabilityPrompt": "Why did 20th-century archaeologists divide Hampi into 25-square-kilometre grid squares rather than excavating only major temples?",
+      "biasIndicators": [
+        "Early Company surveys focused first on prominent shrines until later grid-mapping uncovered roads, potteries, and urban quarters.",
+        "Oral memories preserved in 1800 could compress three centuries of dynastic shifts into timeless legend."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-c12-t7-mackenzie-note",
+          "x": 629,
+          "y": 395,
+          "radius": 52,
+          "label": "Tungabhadra Canals & 1800 Survey",
+          "detail": "Mackenzie's 1800 documentation and later ASI grid mapping revealed the Hiriya canal and Kamalapuram tank feeding fields inside outer fort rings.",
+          "bigSix": "evidence",
+          "clue": "Read the Tuluva Architectural Notes at bottom right."
+        }
+      ],
+      "bigSix": ["evidence", "cause_consequence"]
+    }
+  ],
+  "corroborations": [
+    {
+      "id": "corr-c12-t7-01",
+      "prompt": "Compare Abdur Razzaq's 1443 account of seven fortification walls with archaeological field surveys.",
+      "sourceIds": ["src-c12-razzaq-forts", "src-c12-mackenzie-survey"],
+      "claim": "Claim: Abdur Razzaq invented agricultural fields inside Vijayanagara's fort walls out of poetic exaggeration.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Refuted: Archaeological surveys confirm extensive canal-irrigated fields, Hiriya aqueducts, and granaries between the first, second, and third concentric stone walls to withstand long sieges.",
+          "isCorrect": true,
+          "feedback": "Exact archaeological corroboration! Enclosing farmland prevented besieging armies from starving the capital.",
+          "bigSixTag": "evidence"
+        },
+        {
+          "id": "opt-b",
+          "text": "Confirmed: Vijayanagara was built on wet alluvial Bengal swamps with zero fortifications.",
+          "isCorrect": false,
+          "feedback": "Incorrect. Hampi sits in an arid rocky granite basin and relied on engineered tanks and dry-fitted wedge-stone walls.",
+          "bigSixTag": "cause_consequence"
+        }
+      ],
+      "examTag": "CUET-314-U7"
+    },
+    {
+      "id": "corr-c12-t7-02",
+      "prompt": "Evaluate the relationship between Vijayanagara emperors and neighbouring Deccan Sultanates.",
+      "sourceIds": ["src-c12-razzaq-forts", "src-c12-paes-mahanavami"],
+      "claim": "Claim: Vijayanagara and the Deccan Sultanates experienced exclusively religious warfare with zero architectural, diplomatic, or commercial interaction.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Refuted: Kings adopted titles like 'Hindu Suratrana' (Sultan among Hindu kings), Krishnadevaraya mediated Sultanate succession disputes, and the Lotus Mahal blended Sultanate arches with Dravida towers.",
+          "isCorrect": true,
+          "feedback": "Nuanced historical synthesis! Political rivalry coexisted with deep cultural, diplomatic, and architectural exchange.",
+          "bigSixTag": "perspective"
+        },
+        {
+          "id": "opt-b",
+          "text": "Confirmed: No Indo-Islamic architectural arches exist anywhere inside Vijayanagara's Royal Centre.",
+          "isCorrect": false,
+          "feedback": "Incorrect. The Lotus Mahal, Elephant Stables, and Queen's Bath clearly showcase Indo-Islamic arched and vaulted construction.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "UPSC-Prelims"
+    }
+  ]
+}

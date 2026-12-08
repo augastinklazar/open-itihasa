@@ -1,0 +1,107 @@
+{
+  "chapterId": "c8-p2-ch08-cultural-currents",
+  "cards": [
+    {
+      "id": "rc-c8p2c8-01",
+      "prompt": "Why was Guru Arjan Dev's 1604 CE compilation of the Adi Granth historically remarkable beyond Sikhism alone?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "It preserved hymns of the Sikh Gurus alongside verses by Bhakti and Sufi saints from across India, including Kabir, Namdev, Ravidas, and Baba Farid.",
+        "It prohibited all music and ragas in Gurmukhi manuscripts.",
+        "It was written exclusively in Sanskrit for Mughal tax clerks.",
+        "It banned women's participation in devotional singing."
+      ],
+      "answer": "It preserved hymns of the Sikh Gurus alongside verses by Bhakti and Sufi saints from across India, including Kabir, Namdev, Ravidas, and Baba Farid.",
+      "explanation": "Organised by musical ragas, the 1604 Adi Granth preserved plural medieval voices with high textual fidelity.",
+      "bigSix": "evidence",
+      "competencyCode": "NCF-C2.3",
+      "examTags": ["NCF-SE-2026", "Under-Revision"]
+    },
+    {
+      "id": "rc-c8p2c8-02",
+      "prompt": "What cultural institutions did Sankardev establish in 15th–16th century Assam?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "Monastic Satras and community Namghar prayer halls featuring Ankiya Nat dramas and Borgeet hymns",
+        "Hill forts along the Konkan coast",
+        "Permanent Settlement tax courts in Bengal",
+        "Port dockyards in Lothal"
+      ],
+      "answer": "Monastic Satras and community Namghar prayer halls featuring Ankiya Nat dramas and Borgeet hymns",
+      "explanation": "Sankardev's Ekasarana movement shaped Assamese literature, Sattriya dance, and inclusive village Namghars.",
+      "bigSix": "significance",
+      "competencyCode": "NCF-C2.3",
+      "examTags": ["NCF-SE-2026"]
+    },
+    {
+      "id": "rc-c8p2c8-03",
+      "prompt": "Order these literary-cultural milestones chronologically: (I) Jnaneshwar's Marathi Jnaneshwari, (II) Compilation of the Adi Granth at Amritsar, (III) Amir Hasan Sijzi's Fawa'id al-Fu'ad in Delhi, (IV) Tulsidas's Awadhi Ramcharitmanas.",
+      "questionType": "chronology",
+      "difficulty": "standard",
+      "options": [
+        "I -> III -> IV -> II",
+        "III -> I -> IV -> II",
+        "I -> IV -> III -> II",
+        "IV -> I -> III -> II"
+      ],
+      "answer": "I -> III -> IV -> II",
+      "explanation": "Jnaneshwari dates to 1290 CE, Fawa'id al-Fu'ad to 1308–22 CE, Ramcharitmanas to 1574–76 CE, and the Adi Granth to 1604 CE.",
+      "bigSix": "continuity_change",
+      "competencyCode": "NCF-C2.3",
+      "examTags": ["NCF-SE-2026"]
+    },
+    {
+      "id": "rc-c8p2c8-04",
+      "prompt": "Assertion (A): Bhakti and Sufi poets composed extensively in spoken regional languages rather than solely Sanskrit or classical Persian. Reason (R): Singing in Marathi, Hindavi, Kashmiri, Punjabi, and Assamese allowed artisans, women, and villagers to engage directly with spiritual and social ethics.",
+      "questionType": "assertion_reason",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "answer": "Both A and R are true, and R is the correct explanation of A.",
+      "explanation": "Vernacular expression democratised philosophy and music across working communities.",
+      "bigSix": "perspective",
+      "competencyCode": "SEIXAS-PERSPECTIVES",
+      "examTags": ["NCF-SE-2026"]
+    },
+    {
+      "id": "rc-c8p2c8-05",
+      "prompt": "What does comparing the Varanasi Bijak, the 1604 Adi Granth, and Rajasthan's Panchvani pothis reveal about Kabir's verses?",
+      "questionType": "source_inference",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Kabir's poetry circulated widely through oral singing across distant regions before scribes compiled distinct regional anthologies.",
+        "Kabir lived in 19th-century London.",
+        "Kabir's poems were forbidden outside royal palaces.",
+        "All three manuscripts were printed by steam press in 1450."
+      ],
+      "answer": "Kabir's poetry circulated widely through oral singing across distant regions before scribes compiled distinct regional anthologies.",
+      "explanation": "Dialect shifts across UP, Punjab, and Rajasthan mirror living musical transmission.",
+      "bigSix": "evidence",
+      "competencyCode": "SEIXAS-PERSPECTIVES",
+      "examTags": ["NCF-SE-2026", "Under-Revision"]
+    },
+    {
+      "id": "rc-c8p2c8-06",
+      "prompt": "Which Assam river-island and valley region preserves Sankardev's 15th–16th century Satra monastic and cultural traditions?",
+      "questionType": "map_identification",
+      "difficulty": "standard",
+      "options": [
+        "Majuli / Brahmaputra Valley",
+        "Pandharpur / Bhima Basin",
+        "Hampi / Tungabhadra Basin",
+        "Dandi / Gulf of Khambhat"
+      ],
+      "answer": "Majuli / Brahmaputra Valley",
+      "explanation": "Majuli and Bordowa in Assam's Brahmaputra Valley remain major centres of Sankardev's Satra, Borgeet, and Sattriya traditions.",
+      "bigSix": "evidence",
+      "competencyCode": "NCF-C2.3",
+      "examTags": ["NCF-SE-2026"]
+    }
+  ]
+}

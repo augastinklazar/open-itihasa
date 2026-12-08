@@ -1,0 +1,94 @@
+{
+  "chapterId": "c8-p2-ch08-cultural-currents",
+  "events": [
+    {
+      "id": "ev-jnaneshwar-1290",
+      "year": 1290,
+      "yearLabel": "1290–1350 CE",
+      "title": "Marathi Warkari Poetry & Delhi Chishti Khanqah",
+      "summary": "Jnaneshwar composes the Marathi Jnaneshwari (1290) and Namdev sings across Maharashtra and Punjab, while Nizamuddin Auliya and Amir Khusrau foster Hindavi poetry and qawwali in Delhi.",
+      "region": "Maharashtra & Delhi",
+      "bigSix": ["perspective", "continuity_change"],
+      "causes": ["Shift from elite Sanskrit/Persian exclusivity toward spoken regional languages"],
+      "consequences": ["Inclusive devotional gatherings open to artisans and women"]
+    },
+    {
+      "id": "ev-lalded-kabir-1450",
+      "year": 1450,
+      "yearLabel": "14th–15th Century CE",
+      "title": "Lal Ded, Kabir, Ravidas & Guru Nanak",
+      "summary": "Kashmiri poet Lal Ded's vakhs, Varanasi weaver Kabir's dohas, Ravidas's hymns, and Guru Nanak's teachings emphasise inner integrity, equality, and shared human dignity.",
+      "region": "Kashmir, Varanasi & Punjab",
+      "bigSix": ["evidence", "significance"],
+      "plateId": "kabir-bhakti-manuscript",
+      "causes": ["Critique of rigid caste barriers and outward ritualism"],
+      "consequences": ["Vibrant oral song traditions crossing religious boundaries"]
+    },
+    {
+      "id": "ev-sankardev-mirabai-1525",
+      "year": 1525,
+      "yearLabel": "15th–16th Century CE",
+      "title": "Sankardev in Assam, Mirabai in Rajasthan & Purandara Dasa in Hampi",
+      "summary": "Sankardev organises Assamese Namghars and Borgeet dramas, Mirabai composes fearless bhajans, Tulsidas writes the Awadhi Ramcharitmanas (1574), and Purandara Dasa structures Carnatic music.",
+      "region": "Assam, Rajasthan, Awadh & Karnataka",
+      "bigSix": ["continuity_change", "significance"],
+      "plateId": "vijayanagara-lotus-mahal",
+      "causes": ["Flourishing regional patronage and community prayer halls"],
+      "consequences": ["Foundations of modern Assamese, Hindi, Marathi, and Carnatic cultural traditions"]
+    },
+    {
+      "id": "ev-adi-granth-1604",
+      "year": 1604,
+      "yearLabel": "1604 CE",
+      "title": "Guru Arjan Dev Compiles the Adi Granth at Amritsar",
+      "summary": "Guru Arjan Dev codifies Sikh Gurus' hymns alongside verses of Kabir, Namdev, Ravidas, and Sufi Baba Farid in Gurmukhi, creating a landmark written witness to India's plural cultural currents.",
+      "region": "Amritsar, Punjab",
+      "bigSix": ["evidence", "perspective"],
+      "plateId": "kabir-bhakti-manuscript",
+      "causes": ["Need to preserve authentic devotional texts against interpolated variants"],
+      "consequences": ["Enduring written canon preserving multi-regional saint-poets"]
+    }
+  ],
+  "motifMatches": [
+    {
+      "id": "motif-pothi-transmission",
+      "prompt": "Match the pothi manuscript cord binding to why Bhakti poetry crossed India.",
+      "leftItem": "Loose rag-paper sheets strung on a central cord",
+      "rightItem": "Portable songbooks carried by wandering singers and Satra performers",
+      "eraLabel": "15th–17th Century CE",
+      "explanation": "Compact pothi bundles helped preserve oral melodies across Varanasi, Rajasthan, Assam, and Punjab.",
+      "plateId": "kabir-bhakti-manuscript"
+    },
+    {
+      "id": "motif-carnatic-fusion",
+      "prompt": "Match 15th–16th century court life in Hampi to its lasting artistic legacy.",
+      "leftItem": "Haridasa padams and structured raga-tala lessons",
+      "rightItem": "Foundation of modern South Indian Carnatic music teaching",
+      "eraLabel": "16th Century CE",
+      "explanation": "Purandara Dasa's graded sarali varisai exercises remain standard Carnatic music training today.",
+      "plateId": "vijayanagara-lotus-mahal"
+    }
+  ],
+  "continuityCards": [
+    {
+      "id": "cc-vernacular-democratisation",
+      "theme": "Language & Access",
+      "statement": "Between 1200 and 1700 CE, devotional poets elevated spoken Marathi, Hindavi, Punjabi, Kashmiri, Assamese, and Kannada into major literary languages.",
+      "classification": "change",
+      "periodStart": "1200 CE",
+      "periodEnd": "1700 CE",
+      "evidence": "Jnaneshwari (1290), Fawa'id al-Fu'ad, Bijak, Ramcharitmanas (1574), and the Adi Granth (1604).",
+      "bigSix": "continuity_change"
+    },
+    {
+      "id": "cc-community-kitchen-song",
+      "theme": "Shared Civic Spaces",
+      "statement": "From Chishti khanqahs and Pandharpur pilgrimage walks to Sikh langars and Assamese Namghars, shared meals and group singing fostered social solidarity across castes.",
+      "classification": "continuity",
+      "periodStart": "1250 CE",
+      "periodEnd": "1700 CE",
+      "evidence": "Malfuzat accounts, Warkari archives, and Assamese Satra records document open communal gatherings.",
+      "bigSix": "continuity_change"
+    }
+  ]
+}

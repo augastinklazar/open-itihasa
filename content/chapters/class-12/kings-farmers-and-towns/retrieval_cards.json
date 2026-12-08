@@ -1,0 +1,141 @@
+{
+  "chapterId": "c12-t02-kings-farmers-towns",
+  "cards": [
+    {
+      "id": "rc-c12-t2-01",
+      "prompt": "How did James Prinsep break the code of Ashokan Brahmi inscriptions in 1837–38?",
+      "questionType": "source_inference",
+      "difficulty": "standard",
+      "options": [
+        "By comparing short votive inscriptions at Sanchi ending in 'danam' (gift) and matching Devanampiya Piyadassi with Sri Lankan Pali chronicles",
+        "By discovering a bilingual Latin-Sanskrit tablet at Pataliputra",
+        "By translating Harappan steatite seals into Prakrit",
+        "By excavating Rudradaman's coin dies at Taxila"
+      ],
+      "answer": "By comparing short votive inscriptions at Sanchi ending in 'danam' (gift) and matching Devanampiya Piyadassi with Sri Lankan Pali chronicles",
+      "explanation": "Prinsep matched recurring letter forms in short Sanchi donor inscriptions with Prakrit grammar and used Mahavamsa/Dipavamsa clues to identify Piyadassi as Ashoka.",
+      "bigSix": "evidence",
+      "competencyCode": "CUET-314-U2",
+      "examTags": ["CBSE-Board-12", "CUET-314"]
+    },
+    {
+      "id": "rc-c12-t2-02",
+      "prompt": "Why were Kharoshthi inscriptions deciphered alongside Indo-Greek coins in north-western India?",
+      "questionType": "source_inference",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Bilingual Indo-Greek coins carried kings' names in both Greek and Kharoshthi scripts, letting scholars match sound values like 'Apollodotos'",
+        "Kharoshthi was written identically to modern English print",
+        "Indo-Greek kings banned all coins in Afghanistan",
+        "Kharoshthi appeared exclusively on Tamil Sangam palm leaves"
+      ],
+      "answer": "Bilingual Indo-Greek coins carried kings' names in both Greek and Kharoshthi scripts, letting scholars match sound values like 'Apollodotos'",
+      "explanation": "By comparing Greek legends with Kharoshthi equivalents on Indo-Greek coins (e.g., Menander, Apollodotos), Prinsep identified Prakrit letter sounds.",
+      "bigSix": "evidence",
+      "competencyCode": "CUET-314-U2",
+      "examTags": ["CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c12-t2-03",
+      "prompt": "Which of the following pairs of Tamilakam social terms and meanings from Sangam texts is accurately matched?",
+      "questionType": "recall",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Vellalar — large landowners; Uzhavar — ploughmen; Adimai — enslaved workers",
+        "Vellalar — Roman sea captains; Adimai — goldsmith guilds",
+        "Gahapati — Mauryan cavalry commander; Shreni — Vedic sacrifice",
+        "Uzhavar — copper-plate scribes; Agrahara — coastal lighthouse"
+      ],
+      "answer": "Vellalar — large landowners; Uzhavar — ploughmen; Adimai — enslaved workers",
+      "explanation": "Early Tamil Sangam texts classify rural society into Vellalar (large landholders), Uzhavar (ploughmen), and Adimai (slaves).",
+      "bigSix": "perspective",
+      "competencyCode": "CBSE-12-T2",
+      "examTags": ["CBSE-Board-12", "CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c12-t2-04",
+      "prompt": "Assertion (A): Prabhavati Gupta's Poona copper-plate grant is a critical corrective to normative Dharmashastra rules. Reason (R): While Sanskrit legal texts generally barred women from independent access to land, the Vakataka queen regent actively granted village Danguna with her own authority.",
+      "questionType": "assertion_reason",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "answer": "Both A and R are true, and R is the correct explanation of A.",
+      "explanation": "Prabhavati Gupta's charter shows that elite royal women could exercise direct land-granting power despite restrictive Dharmashastra norms.",
+      "bigSix": "perspective",
+      "competencyCode": "SEIXAS-EVIDENCE",
+      "examTags": ["CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c12-t2-05",
+      "prompt": "Which ruler's c. 150 CE Sanskrit rock inscription at Girnar records the repair of the Sudarshana Lake originally built under the Mauryas?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "Shaka ruler Rudradaman",
+        "Kushana emperor Kanishka",
+        "Satavahana king Gotamiputa Satakani",
+        "Gupta emperor Samudragupta"
+      ],
+      "answer": "Shaka ruler Rudradaman",
+      "explanation": "Rudradaman's Junagadh/Girnar inscription (c. 150 CE) highlights his repair of Sudarshana embankment without imposing forced labour or new taxes.",
+      "bigSix": "continuity_change",
+      "competencyCode": "CUET-314-U2",
+      "examTags": ["CBSE-Board-12", "CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c12-t2-06",
+      "prompt": "What are the major limitations of epigraphy noted by historians studying 600 BCE–600 CE?",
+      "questionType": "source_inference",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Faint letters, damaged stones, missing everyday peasant viewpoints, and political bias in royal grants or prashastis",
+        "Every inscription was written only on perishable banana leaves",
+        "Archaeologists have never found any coins or towns from this period",
+        "Inscriptions were forged exclusively in the 19th century"
+      ],
+      "answer": "Faint letters, damaged stones, missing everyday peasant viewpoints, and political bias in royal grants or prashastis",
+      "explanation": "Epigraphists face technical gaps (erosion, uncertain terms) and content bias because inscriptions mostly reflect elite donors and kings.",
+      "bigSix": "evidence",
+      "competencyCode": "CBSE-12-T2",
+      "examTags": ["CBSE-Board-12", "CUET-314"]
+    },
+    {
+      "id": "rc-c12-t2-07",
+      "prompt": "Arrange these epigraphic and numismatic milestones in chronological order: (1) Harishena's Prayaga Prashasti, (2) Ashokan Dhamma Edicts, (3) Rudradaman's Girnar Sanskrit Inscription, (4) James Prinsep's Brahmi decipherment.",
+      "questionType": "chronology",
+      "difficulty": "standard",
+      "options": [
+        "2 → 3 → 1 → 4",
+        "3 → 2 → 1 → 4",
+        "2 → 1 → 3 → 4",
+        "1 → 2 → 3 → 4"
+      ],
+      "answer": "2 → 3 → 1 → 4",
+      "explanation": "Ashokan edicts date to c. 268–232 BCE, Rudradaman's Girnar inscription to c. 150 CE, Samudragupta's Prayaga Prashasti to c. 350 CE, and Prinsep's decipherment to 1837–38 CE.",
+      "bigSix": "continuity_change",
+      "competencyCode": "CUET-314-U2",
+      "examTags": ["CBSE-Board-12", "CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c12-t2-08",
+      "prompt": "Which Coromandel coastal site yielded Dressel 2–4 Roman wine amphorae and Arretine ware confirming monsoon trade with the Mediterranean?",
+      "questionType": "map_identification",
+      "difficulty": "standard",
+      "options": [
+        "Arikamedu (Poduke)",
+        "Taxila",
+        "Prayaga",
+        "Girnar"
+      ],
+      "answer": "Arikamedu (Poduke)",
+      "explanation": "Excavated near Puducherry, Arikamedu (Poduke in the Periplus) preserves Roman amphorae, Mediterranean glassware, and local bead workshops.",
+      "bigSix": "significance",
+      "competencyCode": "CBSE-12-T2",
+      "examTags": ["CUET-314", "UPSC-Prelims"]
+    }
+  ]
+}

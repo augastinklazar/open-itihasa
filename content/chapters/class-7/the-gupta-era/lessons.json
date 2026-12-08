@@ -1,0 +1,445 @@
+{
+  "chapterId": "c7-p1-ch07-gupta-era",
+  "version": "2026-27.4",
+  "crossChapterLinks": [
+    {
+      "chapterId": "c7-p1-ch06-age-of-reorganisation",
+      "grade": 7,
+      "slug": "age-of-reorganisation",
+      "title": "The Age of Reorganisation",
+      "relation": "Shows how post-Mauryan Sanskrit epigraphy and coinage paved the way for Gupta classicism."
+    },
+    {
+      "chapterId": "c7-p2-ch03-empires-6th-10th",
+      "grade": 7,
+      "slug": "empires-and-kingdoms-6th-10th",
+      "title": "Empires and Kingdoms: 6th to 10th Centuries",
+      "relation": "Traces how Harsha and the Palas continued Nalanda patronage after Gupta rule."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c7-gp-lesson-0",
+      "chapterId": "c7-p1-ch07-gupta-era",
+      "grade": 7,
+      "slug": "the-gupta-era",
+      "lessonIndex": 0,
+      "kind": "concept",
+      "title": "Samudragupta, Prayaga Prashasti & Coins",
+      "subtitle": "Reading royal prashastis, gold dinars, and pragmatic southern diplomacy",
+      "durationMin": 5,
+      "anchor": {
+        "eraLabel": "c. 320–415 CE",
+        "region": "Prayaga, Pataliputra & Ujjayini",
+        "yearsAgoLabel": "About 1,660 years ago",
+        "hookQuestion": "How did Gupta rulers govern north and south differently—and what did their gold coins celebrate?"
+      },
+      "blocks": [
+        {
+          "id": "c7-gp-l0-b1",
+          "kind": "story-beat",
+          "heading": "Two Emperors on One Sandstone Shaft",
+          "body": "Around 319 CE, Chandragupta I launched the Gupta dynasty in Magadha. His son Samudragupta expanded power across northern India—and carved Harishena's Sanskrit Prashasti directly onto Emperor Ashoka's older stone pillar at Prayaga, turning a single column into a layered history book.",
+          "glossaryTerms": ["Prashasti"],
+          "audioNarration": "Around 319 CE, Chandragupta I launched the Gupta dynasty in Magadha. His son Samudragupta expanded power across northern India—and carved Harishena's Sanskrit Prashasti directly onto Emperor Ashoka's older stone pillar at Prayaga, turning a single column into a layered history book."
+        },
+        {
+          "id": "c7-gp-l0-lens1",
+          "kind": "artifact-lens",
+          "title": "Read Two Centuries of Brahmi on One Pillar",
+          "plateId": "ashoka-rock-edict",
+          "intro": "Tap the script face and Chunar shaft to compare Mauryan Prakrit edicts with Gupta Sanskrit praise.",
+          "pins": [
+            {
+              "id": "pin-gp-script",
+              "x": 240,
+              "y": 175,
+              "label": "Mauryan & Gupta Brahmi Layers",
+              "insight": "Over six centuries, angular Mauryan Brahmi strokes evolved into rounded Gupta Brahmi used in Harishena's Prashasti.",
+              "examNote": "Shows script evolution and continuous political memory on the Allahabad Pillar."
+            },
+            {
+              "id": "pin-gp-pillar",
+              "x": 585,
+              "y": 165,
+              "label": "Chunar Monumental Continuity",
+              "insight": "Samudragupta's court deliberately placed its record beside Ashoka's decrees at a sacred river confluence.",
+              "examNote": "Prashastis praised kings, so historians cross-check them with coins and archaeology."
+            }
+          ]
+        },
+        {
+          "id": "c7-gp-l0-b2",
+          "kind": "story-beat",
+          "heading": "Poet-King Gold Coins",
+          "body": "Samudragupta issued striking gold Dinar coins showing him playing a seven-stringed veena alongside Sanskrit titles celebrating him as 'Kaviraja'—king of poets. Meanwhile, his Prashasti notes pragmatic policy: annexing northern plains directly while reinstating defeated southern kings as tribute-paying allies.",
+          "glossaryTerms": ["Dinar", "Prashasti"],
+          "audioNarration": "Samudragupta issued striking gold Dinar coins showing him playing a seven-stringed veena alongside Sanskrit titles celebrating him as 'Kaviraja'—king of poets. Meanwhile, his Prashasti notes pragmatic policy: annexing northern plains directly while reinstating defeated southern kings as tribute-paying allies."
+        },
+        {
+          "id": "c7-gp-l0-qc1",
+          "kind": "quick-check",
+          "question": "How did Samudragupta's treatment of defeated southern (Dakshinapatha) kings differ from northern (Aryavarta) rulers?",
+          "options": [
+            "He reinstated southern rulers in exchange for tribute, whereas northern kingdoms were annexed directly",
+            "He moved southern capitals physically onto Ganga barges",
+            "He banned all trade along the Deccan roads"
+          ],
+          "answer": "He reinstated southern rulers in exchange for tribute, whereas northern kingdoms were annexed directly",
+          "encouragingFeedback": "Spot on! Capture-and-release (grahana-moksha) avoided overstretching troops far from Magadha.",
+          "examPrecisionNote": "Harishena's Prayaga Prashasti lists 12 Dakshinapatha rulers and 9 Aryavarta kings defeated by Samudragupta."
+        }
+      ],
+      "retentionPrompt": "Take Samudragupta's southern strategy choice and compare world empires.",
+      "retentionCards": [
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c7-gp-dil-01"
+        },
+        {
+          "type": "meanwhile-world",
+          "cardId": "c7-gp-mw-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c7-gp-l0-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Chandragupta I founded the Gupta Era (319–320 CE); Samudragupta expanded reach across India.",
+          "Harishena's Prayaga Prashasti on the Allahabad Pillar distinguishes direct northern rule from southern tribute diplomacy.",
+          "Gold Dinar coins celebrated artistic and musical culture alongside royal authority."
+        ],
+        "examPrecisionNote": "UPSC Key: Read prashastis critically—they reflect ideal court self-presentation and must be corroborated with coins and Faxian's account."
+      }
+    },
+    {
+      "id": "c7-gp-lesson-1",
+      "chapterId": "c7-p1-ch07-gupta-era",
+      "grade": 7,
+      "slug": "the-gupta-era",
+      "lessonIndex": 1,
+      "kind": "concept",
+      "title": "Nalanda, Faxian & Everyday Civic Life",
+      "subtitle": "Chandragupta II, charitable hospitals, and Kumaragupta's international university",
+      "durationMin": 5,
+      "anchor": {
+        "eraLabel": "c. 375–455 CE",
+        "region": "Pataliputra, Nalanda & Malwa",
+        "yearsAgoLabel": "About 1,600 years ago",
+        "hookQuestion": "What amazed Chinese traveller Faxian about Gupta highways, hospitals, and daily markets?"
+      },
+      "blocks": [
+        {
+          "id": "c7-gp-l1-b1",
+          "kind": "story-beat",
+          "heading": "An Outsider Walks Gupta Roads",
+          "body": "Under Chandragupta II Vikramaditya, Chinese Buddhist monk Faxian travelled across northern India between 399 and 414 CE. He recorded safe highways, prosperous towns, and free charitable hospitals in Pataliputra—noting too that everyday shoppers paid with tiny cowrie shells while merchants settled big deals in gold.",
+          "glossaryTerms": [],
+          "audioNarration": "Under Chandragupta II Vikramaditya, Chinese Buddhist monk Faxian travelled across northern India between 399 and 414 CE. He recorded safe highways, prosperous towns, and free charitable hospitals in Pataliputra—noting too that everyday shoppers paid with tiny cowrie shells while merchants settled big deals in gold."
+        },
+        {
+          "id": "c7-gp-l1-lens1",
+          "kind": "artifact-lens",
+          "title": "Inspect Gupta Coins & Nalanda Mahavihara Quadrangles",
+          "plateId": "nalanda-gupta-coin",
+          "intro": "Tap the Lyrist gold dinar and Nalanda brick monastery plan (UNESCO WHC #1502).",
+          "pins": [
+            {
+              "id": "pin-gp-veena",
+              "x": 215,
+              "y": 245,
+              "label": "Lyrist Gold Dinar",
+              "insight": "Minting high-purity gold dinars reflects thriving trade and court patronage under Samudragupta and Chandragupta II.",
+              "examNote": "Gupta rulers issued Archer, Ashvamedha, Lion-Slayer, and Lyrist gold coin types."
+            },
+            {
+              "id": "pin-gp-nalanda",
+              "x": 575,
+              "y": 285,
+              "label": "Nalanda Brick Quadrangles",
+              "insight": "Endowed under Kumaragupta I (c. 427 CE), brick monasteries and courtyards hosted scholars from across Asia.",
+              "examNote": "Supported by tax-free Agrahara village revenues."
+            }
+          ]
+        },
+        {
+          "id": "c7-gp-l1-map1",
+          "kind": "map-story",
+          "title": "Centres of Gupta Learning, Art & Metallurgy",
+          "basemap": "india-physical-relief",
+          "intro": "Toggle layers to explore Mehrauli, Ujjayini, Prayaga, Pataliputra, Nalanda, and Ajanta.",
+          "layers": [
+            {
+              "id": "gp-sites",
+              "label": "Monument & Scholarly Hubs",
+              "caption": "From Delhi's iron pillar to Ajanta murals and Nalanda quadrangles, creativity spanned multiple regions.",
+              "showRivers": true,
+              "showRelief": true,
+              "showPoints": true,
+              "showRoutes": false
+            },
+            {
+              "id": "gp-corridor",
+              "label": "Faxian & Scholarly Corridor",
+              "caption": "Monks, poets, and astronomers travelled safely between Malwa and Magadha.",
+              "showRivers": true,
+              "showRelief": true,
+              "showPoints": true,
+              "showRoutes": true
+            }
+          ],
+          "points": [
+            {
+              "id": "mp-gp-mehrauli",
+              "name": "Mehrauli Iron Pillar (Delhi)",
+              "lat": 28.5245,
+              "lon": 77.1855,
+              "category": "monument",
+              "era": "Gupta Era",
+              "year": 400,
+              "description": "Rust-resistant 7.2 m forged iron pillar of King Chandra.",
+              "significance": "Benchmark of ancient metallurgy."
+            },
+            {
+              "id": "mp-gp-prayagraj",
+              "name": "Prayaga Pillar",
+              "lat": 25.4358,
+              "lon": 81.8463,
+              "category": "inscription",
+              "era": "Gupta Era",
+              "year": 360,
+              "description": "Harishena's Prayaga Prashasti site.",
+              "plateId": "ashoka-rock-edict",
+              "significance": "Primary record of Samudragupta."
+            },
+            {
+              "id": "mp-gp-nalanda",
+              "name": "Nalanda Mahavihara",
+              "lat": 25.1357,
+              "lon": 85.4439,
+              "category": "monument",
+              "era": "Gupta–Pala Era",
+              "year": 427,
+              "description": "International monastic university (UNESCO WHC #1502).",
+              "plateId": "nalanda-gupta-coin",
+              "significance": "Premier Asian learning hub."
+            },
+            {
+              "id": "mp-gp-ajanta",
+              "name": "Ajanta Caves",
+              "lat": 20.5519,
+              "lon": 75.7033,
+              "category": "monument",
+              "era": "Vakataka–Gupta",
+              "year": 470,
+              "description": "Painted rock-cut Buddhist sanctuaries (UNESCO WHC #242).",
+              "significance": "Masterpieces of classical mural painting."
+            }
+          ],
+          "routes": [
+            {
+              "id": "rt-gp-faxian-route",
+              "name": "Classical Learning Corridor",
+              "kind": "overland",
+              "coordinates": [
+                [77.1855, 28.5245],
+                [75.7885, 23.1765],
+                [81.8463, 25.4358],
+                [85.1589, 25.6127],
+                [85.4439, 25.1357]
+              ],
+              "era": "c. 320–550 CE",
+              "commodities": ["Manuscripts", "Gold dinars"],
+              "description": "Northern scholarly and commercial spine."
+            }
+          ]
+        },
+        {
+          "id": "c7-gp-l1-qc1",
+          "kind": "quick-check",
+          "question": "How did Nalanda Mahavihara finance free lodging, meals, and libraries for international students?",
+          "options": [
+            "Tax-free Agrahara village revenues granted by Kumaragupta I and later monarchs",
+            "Charging heavy silver toll fees at the Ganga dockyard",
+            "Selling steam locomotives to Central Asia"
+          ],
+          "answer": "Tax-free Agrahara village revenues granted by Kumaragupta I and later monarchs",
+          "encouragingFeedback": "Spot on! Village land grants let scholars focus on astronomy, medicine, logic, and grammar.",
+          "examPrecisionNote": "UNESCO WHC #1502: Nalanda thrived from the 5th to late 12th century CE."
+        }
+      ],
+      "retentionPrompt": "Rebuild Nalanda's endowment chain and assemble Faxian's travel dispatch.",
+      "retentionCards": [
+        {
+          "type": "domino-chain",
+          "cardId": "c7-gp-dc-01"
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c7-gp-bf-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c7-gp-l1-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Faxian (399–414 CE) documented safe roads, free hospitals, and everyday cowrie-shell markets under Chandragupta II.",
+          "Kumaragupta I endowed Nalanda Mahavihara (c. 427 CE) via Agrahara village grants.",
+          "Ajanta murals (Vakataka-Gupta horizon) and Udayagiri caves mark classical artistic heights."
+        ],
+        "examPrecisionNote": "NCERT Key: Notice Faxian also mentions social exclusions (like outcaste groups outside town gates)—evidence of complexity alongside prosperity."
+      }
+    },
+    {
+      "id": "c7-gp-lesson-2",
+      "chapterId": "c7-p1-ch07-gupta-era",
+      "grade": 7,
+      "slug": "the-gupta-era",
+      "lessonIndex": 2,
+      "kind": "concept",
+      "title": "Aryabhata, Kalidasa & Rustless Iron",
+      "subtitle": "Scientific, literary, and metallurgical breakthroughs of the classical age",
+      "durationMin": 5,
+      "anchor": {
+        "eraLabel": "c. 400–550 CE",
+        "region": "Kusumapura, Delhi & Ujjayini",
+        "yearsAgoLabel": "About 1,525 years ago",
+        "hookQuestion": "How did Aryabhata explain eclipses and Earth's rotation without telescopes—and why hasn't Delhi's iron pillar rusted?"
+      },
+      "blocks": [
+        {
+          "id": "c7-gp-l2-b1",
+          "kind": "story-beat",
+          "heading": "Mathematics, Stars, and Living Poetry",
+          "body": "In 499 CE at Kusumapura, twenty-three-year-old Aryabhata wrote the Aryabhatiya—showing Earth spins on its axis and that lunar and solar eclipses come from shadows, not demons. Alongside astronomers like Varahamihira and medical texts of Sushruta, poet Kalidasa crafted timeless plays like Abhijnanashakuntalam.",
+          "glossaryTerms": [],
+          "audioNarration": "In 499 CE at Kusumapura, twenty-three-year-old Aryabhata wrote the Aryabhatiya—showing Earth spins on its axis and that lunar and solar eclipses come from shadows, not demons. Alongside astronomers like Varahamihira and medical texts of Sushruta, poet Kalidasa crafted timeless plays like Abhijnanashakuntalam."
+        },
+        {
+          "id": "c7-gp-l2-voice1",
+          "kind": "primary-voice",
+          "speaker": "Aryabhata (Aryabhatiya, Golapada)",
+          "dateLabel": "499 CE",
+          "originalQuote": "Just as a person in a boat moving forward sees stationary objects on the bank moving backward, so the fixed stars appear to move westward as Earth rotates eastward.",
+          "plainEnglish": "Aryabhata used an everyday riverboat ride to explain relative motion and prove Earth spins daily on its own axis.",
+          "whyItMatters": "Centuries before modern observatories, Indian mathematicians combined observation with crisp geometry."
+        },
+        {
+          "id": "c7-gp-l2-b2",
+          "kind": "story-beat",
+          "heading": "Six Tonnes of Unrusted Iron",
+          "body": "Near Delhi stands the 7.2-metre Mehrauli Iron Pillar erected for King Chandra (Chandragupta II). Smiths forge-welded phosphorus-rich wrought iron that formed a thin invisible protective film in Delhi's air—keeping inscriptions crisp through more than sixteen hundred monsoons.",
+          "glossaryTerms": ["Epigraphy"],
+          "audioNarration": "Near Delhi stands the 7.2-metre Mehrauli Iron Pillar erected for King Chandra (Chandragupta II). Smiths forge-welded phosphorus-rich wrought iron that formed a thin invisible protective film in Delhi's air—keeping inscriptions crisp through more than sixteen hundred monsoons."
+        },
+        {
+          "id": "c7-gp-l2-qc1",
+          "kind": "quick-check",
+          "question": "What analogy did Aryabhata use in 499 CE to explain why stars appear to move across the night sky?",
+          "options": [
+            "A passenger in a moving boat seeing stationary trees on the riverbank seem to move backward",
+            "Iron pillars spinning inside the Bay of Bengal",
+            "Silk weavers pulling white clouds across the moon"
+          ],
+          "answer": "A passenger in a moving boat seeing stationary trees on the riverbank seem to move backward",
+          "encouragingFeedback": "Spot on! Clear everyday analogies made complex astronomy intuitive.",
+          "examPrecisionNote": "Aryabhatiya also gave a remarkably accurate value for pi (3.1416) and sine tables."
+        }
+      ],
+      "retentionPrompt": "Catch an astronomy myth and assemble Aryabhata's 499 CE bulletin.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c7-gp-tg-01"
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c7-gp-bf-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c7-gp-l2-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Aryabhata (499 CE) explained Earth's rotation, shadow-based eclipses, and decimal place-value mathematics.",
+          "Varahamihira, Kalidasa, and classical Ayurveda collections flourished in cities like Ujjayini and Pataliputra.",
+          "The Mehrauli Iron Pillar showcases extraordinary corrosion-resistant forge-welding metallurgy."
+        ],
+        "examPrecisionNote": "CUET Key: Decimal place-value arithmetic and zero notation travelled from Indian mathematics via Arabic scholars ('Hindsa') to Europe."
+      }
+    },
+    {
+      "id": "c7-gp-lesson-3",
+      "chapterId": "c7-p1-ch07-gupta-era",
+      "grade": 7,
+      "slug": "the-gupta-era",
+      "lessonIndex": 3,
+      "kind": "synthesis",
+      "title": "Chapter Synthesis Lab: Tireless Creativity",
+      "subtitle": "Balancing classical achievements with critical source reading",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "c. 320–550 CE",
+        "region": "Northern India & Peninsula",
+        "yearsAgoLabel": "1,700 to 1,470 years ago",
+        "hookQuestion": "Why do historians celebrate Gupta science and art while carefully testing court prashastis?"
+      },
+      "blocks": [
+        {
+          "id": "c7-gp-l3-b1",
+          "kind": "story-beat",
+          "heading": "Achievements and Critical Balance",
+          "body": "After Skandagupta defended northern borders against early Huna raids, Gupta central power slowly waned in the sixth century. Yet its legacy—decimal numerals, Aryabhata's astronomy, Kalidasa's plays, Nalanda's classrooms, and Mehrauli's rustless iron—endured across Asia and the world.",
+          "glossaryTerms": ["Nalanda", "Dinar"],
+          "audioNarration": "After Skandagupta defended northern borders against early Huna raids, Gupta central power slowly waned in the sixth century. Yet its legacy—decimal numerals, Aryabhata's astronomy, Kalidasa's plays, Nalanda's classrooms, and Mehrauli's rustless iron—endured across Asia and the world."
+        },
+        {
+          "id": "c7-gp-l3-qc1",
+          "kind": "quick-check",
+          "question": "Why should students study both royal coins/prashastis and Faxian's travelogue when evaluating the Gupta Era?",
+          "options": [
+            "Comparing court praise with an outsider's observations reveals both brilliant achievements and social inequalities",
+            "Because Faxian wrote in Sanskrit poetry on the Allahabad Pillar",
+            "Because no archaeological remains survive from 320–550 CE"
+          ],
+          "answer": "Comparing court praise with an outsider's observations reveals both brilliant achievements and social inequalities",
+          "encouragingFeedback": "Well reasoned! Great historians celebrate real breakthroughs without ignoring social complexity.",
+          "examPrecisionNote": "Cross-check elite achievements (science, art, gold dinars) against social realities recorded by Faxian."
+        }
+      ],
+      "retentionPrompt": "Take the science patron's choice, corroborate Gupta sources, and pinpoint Nalanda.",
+      "retentionCards": [
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c7-gp-dil-03"
+        },
+        {
+          "type": "bias-decoder",
+          "cardId": "corr-c7-gp-01"
+        },
+        {
+          "type": "route-weaver",
+          "customCard": {
+            "prompt": "Pinpoint Nalanda Mahavihara in Bihar, endowed in the 5th century CE under Kumaragupta I.",
+            "basemap": "india-physical-relief",
+            "mode": "pinpoint",
+            "targetPointId": "mp-gp-nalanda",
+            "toleranceKm": 160,
+            "takeaway": "Nalanda Mahavihara (UNESCO WHC #1502) drew students across Asia for over seven centuries.",
+            "examFact": "Excavations by ASI uncovered eleven brick monastic quadrangles and temples at Nalanda."
+          }
+        }
+      ],
+      "takeaway": {
+        "id": "c7-gp-l3-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Gupta diplomacy, gold dinars, and urban patronage nurtured classical art, literature, and science.",
+          "Aryabhata, Kalidasa, Nalanda Mahavihara, and the Mehrauli Iron Pillar left lasting global legacies.",
+          "Corroborating prashastis with Faxian's travelogue and archaeology ensures balanced historical judgement."
+        ],
+        "examPrecisionNote": "Cross-Chapter Link: Next, discover how sacred rivers and pilgrimage circuits knit India's geography together in Part 1 Ch. 8."
+      }
+    }
+  ]
+}

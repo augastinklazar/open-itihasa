@@ -1,0 +1,153 @@
+{
+  "chapterId": "c11-t02-empire-three-continents",
+  "sources": [
+    {
+      "id": "src-c11-rom-amphora-periplus",
+      "title": "Dressel 2–4 Wine Amphora & 1st-Century CE Periplus of the Erythraean Sea",
+      "type": "artifact",
+      "dateLabel": "1st Century BCE – 2nd Century CE",
+      "origin": "Ostia, Berenike & Arikamedu (Poduke)",
+      "plateId": "roman-amphora-mediterranean",
+      "excerpt": "Ships departing Berenike on the Red Sea carried Italian and Laodicean wine in twin-handled Dressel 2-4 terracotta amphorae, glassware, and Roman gold coins to Muziris and Poduke (Arikamedu), returning with Malabar black pepper, ivory, and fine Indian cottons.",
+      "translationNote": "Clean-room museum synthesis pairing Dressel 2-4 ceramic typology with the 1st-century CE Greek maritime handbook.",
+      "provenance": "The British Museum Mediterranean Collections; Arikamedu excavations (Mortimer Wheeler 1945 & J.-M. Casal 1947–50); Monte Testaccio Rome.",
+      "sourceCitation": "Lionel Casson, The Periplus Maris Erythraei (Princeton University Press, 1989); The British Museum Greek & Roman Amphora Corpus.",
+      "reliabilityPrompt": "How do terracotta amphora sherds found at Arikamedu corroborate Greek merchant texts about Roman-Indian monsoon trade?",
+      "biasIndicators": [
+        "Roman elite writers like Pliny complained of bullion flowing east to India while enjoying luxury pepper and silk",
+        "Durable ceramic amphorae survive far better than perishable Indian textiles or spices in archaeological strata"
+      ],
+      "hotspots": [
+        {
+          "id": "hs-rom-amphora",
+          "x": 214,
+          "y": 240,
+          "radius": 58,
+          "label": "Dressel 2–4 Amphora Form",
+          "detail": "Bifid double-rod handles and solid spike toes allowed crews to rack hundreds of 95 cm wine jars tightly inside wooden ship hulls.",
+          "bigSix": "evidence",
+          "clue": "Inspect the measured terracotta amphora elevation on the left."
+        },
+        {
+          "id": "hs-rom-corridor",
+          "x": 579,
+          "y": 200,
+          "radius": 54,
+          "label": "Red Sea–Arikamedu Monsoon Route",
+          "detail": "Monsoon winds carried Roman merchant vessels from Alexandria and Berenike to Muziris and Arikamedu within a single sailing season.",
+          "bigSix": "significance",
+          "clue": "Trace the maritime corridor across the top right panel."
+        }
+      ],
+      "bigSix": ["evidence", "significance", "cause_consequence"]
+    },
+    {
+      "id": "src-c11-rom-caracalla-212",
+      "title": "Constitutio Antoniniana (Edict of Caracalla, 212 CE) & Papyrus P.Giss. 40",
+      "type": "inscription",
+      "dateLabel": "212 CE",
+      "origin": "Rome / Roman Egypt (Apollonopolite Nome)",
+      "plateId": "roman-amphora-mediterranean",
+      "excerpt": "Therefore I grant to all those who reside across the Roman world citizenship of the Romans, with the local civic laws of every community remaining intact—so that shared civic obligations and imperial taxes unite the provinces.",
+      "translationNote": "Clean-room rendering of the Greek papyrus fragment P.Giss. 40 preserving Caracalla's 212 CE edict.",
+      "provenance": "Universitätsbibliothek Giessen Papyrus Collection (found in Roman Egypt, preserved by arid Nile valley soil).",
+      "sourceCitation": "P.Giss. 40 I (Constitutio Antoniniana, 212 CE), Giessen University Papyrus Collection; Cassius Dio, Roman History Book 78.",
+      "reliabilityPrompt": "Why did Roman Egypt's dry climate preserve papyrus tax and citizenship records that rotted away in wetter European provinces?",
+      "biasIndicators": [
+        "Imperial preamble stresses pious gratitude to the gods while historian Cassius Dio notes the fiscal motive of doubling inheritance-tax payers",
+        "Citizenship did not abolish sharp legal divides between wealthy honestiores and poorer humiliores"
+      ],
+      "hotspots": [
+        {
+          "id": "hs-rom-alexandria",
+          "x": 500,
+          "y": 184,
+          "radius": 44,
+          "label": "Alexandria & Nile Papyri",
+          "detail": "Egyptian papyrus reeds supplied the entire empire's writing rolls, preserving thousands of private contracts, censuses, and imperial edicts.",
+          "bigSix": "evidence",
+          "clue": "Locate Alexandria along the maritime route."
+        }
+      ],
+      "bigSix": ["evidence", "perspective", "cause_consequence"]
+    },
+    {
+      "id": "src-c11-rom-vindolanda",
+      "title": "Vindolanda Wooden Ink Tablets & Frontier Supply Lists",
+      "type": "manuscript",
+      "dateLabel": "c. 97–105 CE",
+      "origin": "Vindolanda Fort, Northern Britain",
+      "plateId": "roman-amphora-mediterranean",
+      "excerpt": "Claudia Severa to her Lepidina, warm greetings: On 11 September, sister, for the celebration of my birthday, I warmly invite you to join us, making the day happier by your presence. Alongside personal invitations, quartermasters logged grain rations, Celtic beer, and footwear.",
+      "translationNote": "Clean-room synthesis of Tabulae Vindolandenses military accounts and Claudia Severa's birthday letter (Tab. Vindol. 291).",
+      "provenance": "Waterlogged anaerobic trenches at Vindolanda south of Hadrian's Wall; curated at the British Museum.",
+      "sourceCitation": "The British Museum, Vindolanda Tablets (Tab. Vindol. II 291, Claudia Severa letter, c. 100 CE); Alan Bowman, Life and Letters on the Roman Frontier (1994).",
+      "reliabilityPrompt": "What do Vindolanda wooden tablets tell historians about literacy and everyday military supply beyond Rome's capital?",
+      "biasIndicators": [
+        "Commander-family letters highlight officer households more richly than enslaved camp attendants",
+        "Anaerobic peat preserved northern frontier wood while Mediterranean archives depended on Egyptian papyrus"
+      ],
+      "hotspots": [
+        {
+          "id": "hs-rom-evidence-box",
+          "x": 579,
+          "y": 356,
+          "radius": 54,
+          "label": "Archaeological & Textual Synthesis",
+          "detail": "Combining amphora sherds, papyri, and Vindolanda ink tablets lets historians verify Roman prices, literacy, and currency stability.",
+          "bigSix": "evidence",
+          "clue": "Read the archaeological summary at lower right."
+        }
+      ],
+      "bigSix": ["evidence", "perspective"]
+    }
+  ],
+  "corroborations": [
+    {
+      "id": "corr-c11-rom-trade",
+      "prompt": "Corroborate the Arikamedu amphora evidence with the Periplus of the Erythraean Sea to evaluate Roman trade reach.",
+      "sourceIds": ["src-c11-rom-amphora-periplus", "src-c11-rom-caracalla-212"],
+      "claim": "The Roman Empire operated as a closed Mediterranean economy with no regular direct sea trade beyond Egypt.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Refuted: Dressel 2-4 wine amphorae at Arikamedu and the Periplus confirm direct monsoon voyages linking Red Sea ports to western and eastern India.",
+          "isCorrect": true,
+          "feedback": "Exact! Archaeology in Puducherry and Kerala confirms the 1st-century CE sailing schedules recorded in Greek merchant guides.",
+          "bigSixTag": "evidence"
+        },
+        {
+          "id": "opt-b",
+          "text": "Confirmed: Roman merchants sailed only across Italy and never crossed the Red Sea.",
+          "isCorrect": false,
+          "feedback": "Contradicted by both the Periplus and physical finds of Mediterranean amphorae and Roman gold coins across South India.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "CBSE-11"
+    },
+    {
+      "id": "corr-c11-rom-citizenship",
+      "prompt": "Compare Caracalla's 212 CE citizenship edict with Roman social hierarchy records.",
+      "sourceIds": ["src-c11-rom-caracalla-212", "src-c11-rom-vindolanda"],
+      "claim": "Granting citizenship in 212 CE ended all legal, economic, and class inequalities across the Roman Empire.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Refuted: Citizenship widened tax obligations and legal standing among free provincials, yet slavery and the divide between wealthy honestiores and poorer humiliores persisted.",
+          "isCorrect": true,
+          "feedback": "Sharp historical judgement! Legal citizenship expanded under Caracalla without dismantling Roman class stratification or enslaved labour.",
+          "bigSixTag": "perspective"
+        },
+        {
+          "id": "opt-b",
+          "text": "Confirmed: The Constitutio Antoniniana immediately freed every enslaved worker in Spanish mines.",
+          "isCorrect": false,
+          "feedback": "Incorrect. The 212 CE edict applied only to free inhabitants of the empire, leaving slavery intact.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "SEIXAS-CAUSE"
+    }
+  ]
+}

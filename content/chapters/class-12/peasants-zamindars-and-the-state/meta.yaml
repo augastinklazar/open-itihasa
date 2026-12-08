@@ -1,0 +1,44 @@
+id: c12-t08-peasants-zamindars-state
+slug: peasants-zamindars-and-the-state
+grade: 12
+book: "Themes in Indian History Part II"
+chapterNumber: "Theme 8"
+title: "Peasants, Zamindars and the State"
+subtitle: "Ain-i-Akbari Agrarian Gazetteers, Village Panchayats & Silver Flows (CUET 314 / UPSC)"
+theme: "Agrarian Society and the Mughal Empire"
+era: "Mughal Agrarian Economy & Ain-i-Akbari (16th–17th Century CE)"
+yearRange: [1526, 1707]
+region: "Indo-Gangetic Plain, Fatehpur Sikri, Lahore, Bengal & Deccan"
+syllabus_track: ncf_se_2026
+edition_status: active
+competencies:
+  - CBSE-12-T8
+  - CUET-314-U8
+  - SEIXAS-CAUSE
+archetypes:
+  - source-detective
+  - retrieval
+bigSixFocus:
+  - cause_consequence
+  - evidence
+  - perspective
+plateIds:
+  - mughal-ain-miniature
+estimatedMinutes: 45
+citations:
+  - title: "The Ain-i-Akbari (3 Volumes, c. 1598 CE)"
+    authorOrBody: "Abu'l Fazl Allami (trans. H. Blochmann & H.S. Jarrett)"
+    archiveOrPublisher: "Asiatic Society of Bengal, Calcutta"
+    yearOrEdition: "1873 / 1891–1894"
+  - title: "The Agrarian System of Mughal India (1556–1707)"
+    authorOrBody: "Irfan Habib"
+    archiveOrPublisher: "Oxford University Press, New Delhi"
+    yearOrEdition: "1999 (2nd rev. ed.)"
+  - title: "The Economy of the Mughal Empire c. 1595: A Statistical Study"
+    authorOrBody: "Shireen Moosvi"
+    archiveOrPublisher: "Oxford University Press, New Delhi"
+    yearOrEdition: "1987"
+examTags:
+  - CBSE-Board-12
+  - CUET-314
+  - UPSC-Prelims

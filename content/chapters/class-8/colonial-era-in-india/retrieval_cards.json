@@ -1,0 +1,107 @@
+{
+  "chapterId": "c8-p1-ch04-colonial-era",
+  "cards": [
+    {
+      "id": "rc-c8p1c4-01",
+      "prompt": "What did the British Calico Acts of 1700 and 1721 prohibit?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "The import and domestic wear of dyed or printed Indian cotton textiles in Britain to shield English wool and silk industries",
+        "The export of Lancashire steam engines to France",
+        "The cultivation of rice in the Kaveri delta",
+        "The printing of newspapers in Calcutta"
+      ],
+      "answer": "The import and domestic wear of dyed or printed Indian cotton textiles in Britain to shield English wool and silk industries",
+      "explanation": "Early 18th-century British protectionism restricted Indian calicoes until British factory mills gained cost superiority.",
+      "bigSix": "cause_consequence",
+      "competencyCode": "NCF-C1.6",
+      "examTags": ["NCF-SE-2026"]
+    },
+    {
+      "id": "rc-c8p1c4-02",
+      "prompt": "Why did the 1765 grant of Bengal Diwani mark a major turning point for the East India Company?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "It gave the Company legal authority to collect Bengal's vast land revenue directly, financing its trade and army from Indian taxes rather than imported silver",
+        "It forced the Company to leave Calcutta permanently",
+        "It transferred Bengal directly to Portuguese merchants",
+        "It abolished all land taxes across India"
+      ],
+      "answer": "It gave the Company legal authority to collect Bengal's vast land revenue directly, financing its trade and army from Indian taxes rather than imported silver",
+      "explanation": "With Diwani revenues, the Company bought Indian textiles and tea using local taxes—a mechanism historians call the 'drain of wealth'.",
+      "bigSix": "cause_consequence",
+      "competencyCode": "NCF-C1.6",
+      "examTags": ["NCF-SE-2026", "UPSC-Foundation"]
+    },
+    {
+      "id": "rc-c8p1c4-03",
+      "prompt": "Order these colonial-era events chronologically: (I) Santhal Hul led by Sidhu and Kanhu, (II) Permanent Settlement in Bengal, (III) Diwani of Bengal granted to the Company, (IV) Government of India Act transfers power to the British Crown.",
+      "questionType": "chronology",
+      "difficulty": "standard",
+      "options": [
+        "III -> II -> I -> IV",
+        "II -> III -> I -> IV",
+        "III -> I -> II -> IV",
+        "I -> III -> II -> IV"
+      ],
+      "answer": "III -> II -> I -> IV",
+      "explanation": "Bengal Diwani occurred in 1765, Permanent Settlement in 1793, the Santhal Hul in 1855, and the Crown transfer in 1858.",
+      "bigSix": "continuity_change",
+      "competencyCode": "NCF-C1.6",
+      "examTags": ["NCF-SE-2026"]
+    },
+    {
+      "id": "rc-c8p1c4-04",
+      "prompt": "Assertion (A): Rigid revenue collection by the East India Company deepened the devastation of the 1769–70 Bengal famine. Reason (R): Company officials maintained or raised tax collections despite severe monsoon crop failure and rural grain scarcity.",
+      "questionType": "assertion_reason",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "answer": "Both A and R are true, and R is the correct explanation of A.",
+      "explanation": "India Office Records (IOR/E/4/621) confirm Company revenue demands remained rigid even as millions perished in 1769–70.",
+      "bigSix": "ethical_dimension",
+      "competencyCode": "SEIXAS-ETHICS",
+      "examTags": ["UPSC-Foundation"]
+    },
+    {
+      "id": "rc-c8p1c4-05",
+      "prompt": "What do the five sections of the 25 August 1857 Azamgarh Proclamation reveal about the 1857 Uprising?",
+      "questionType": "source_inference",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "It appealed broadly across zamindars, merchants, artisans, public servants, and religious leaders by linking economic ruin and political dignity.",
+        "It addressed only artillery officers stationed inside Meerut.",
+        "It praised British Permanent Settlement auctions.",
+        "It called for expanding Lancashire cloth imports."
+      ],
+      "answer": "It appealed broadly across zamindars, merchants, artisans, public servants, and religious leaders by linking economic ruin and political dignity.",
+      "explanation": "The Azamgarh Proclamation demonstrates civilian, economic, and cross-community dimensions of 1857.",
+      "bigSix": "perspective",
+      "competencyCode": "SEIXAS-CAUSE",
+      "examTags": ["UPSC-Foundation", "NCF-SE-2026"]
+    },
+    {
+      "id": "rc-c8p1c4-06",
+      "prompt": "Which region in the Rajmahal Hills became the centre of the 1855–56 Santhal Hul led by Sidhu and Kanhu Murmu?",
+      "questionType": "map_identification",
+      "difficulty": "standard",
+      "options": [
+        "Damin-i-Koh",
+        "Sindhudurg",
+        "Gingee",
+        "Kheda"
+      ],
+      "answer": "Damin-i-Koh",
+      "explanation": "Demarcated in 1832 in the Rajmahal Hills (modern Jharkhand), Damin-i-Koh witnessed the 1855 Santhal Hul.",
+      "bigSix": "evidence",
+      "competencyCode": "NCF-C1.6",
+      "examTags": ["NCF-SE-2026"]
+    }
+  ]
+}

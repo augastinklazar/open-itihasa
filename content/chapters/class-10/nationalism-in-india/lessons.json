@@ -1,6 +1,6 @@
 {
   "chapterId": "c10-ch02-nationalism-india",
-  "version": "2026-27.3",
+  "version": "2026-27.4",
   "crossChapterLinks": [
     {
       "chapterId": "c10-ch05-print-culture",
@@ -273,6 +273,11 @@
       "title": "Non-Cooperation, Khilafat & Divergent Hopes",
       "subtitle": "How towns, Awadh peasants, and plantation workers read Swaraj differently",
       "durationMin": 5,
+      "contentAdvisory": {
+        "required": true,
+        "summary": "Continues the 1919–1922 unit examining colonial repression, Chauri Chaura's violent escalation, and Gandhi's suspension of mass protest through calm archival synthesis, never gamified violence scoring.",
+        "reflectionPrompt": "Why did Mahatma Gandhi insist that unarmed mass civil disobedience could not survive if protests turned violent at Chauri Chaura?"
+      },
       "anchor": {
         "eraLabel": "1920–1922 CE",
         "region": "Calcutta, Nagpur, Awadh & Assam",
@@ -435,6 +440,11 @@
       "title": "Purna Swaraj, the Salt March & Poona Pact",
       "subtitle": "How breaking a kitchen-salt tax launched nationwide Civil Disobedience",
       "durationMin": 6,
+      "contentAdvisory": {
+        "required": true,
+        "summary": "Covers 1930–1932 civil disobedience, police lathi-charges on peaceful marchers, and Poona Pact negotiations through documentary reflection without arcade multipliers or combat scoring.",
+        "reflectionPrompt": "How did disciplined non-violence at Dandi and Dharasana shift moral authority in public reporting across India and abroad?"
+      },
       "anchor": {
         "eraLabel": "1927–1932 CE",
         "region": "Madras, Lahore, Sabarmati & Dandi",
@@ -648,6 +658,11 @@
       "title": "Chapter Synthesis Lab: CBSE Board Map & Dispatches",
       "subtitle": "Master all 8 mandatory Board Map sites and connect print culture to Swaraj",
       "durationMin": 6,
+      "contentAdvisory": {
+        "required": true,
+        "summary": "Synthesises all 8 CBSE Board Map locations—including Amritsar (1919)—in a calm, non-gamified documentary review mode with zero violence scoring.",
+        "reflectionPrompt": "Looking across 1917 to 1932, how did civilian testimonies, non-violent discipline, and constitutional negotiations reshape Indian civic life?"
+      },
       "anchor": {
         "eraLabel": "1917–1934 CE",
         "region": "Pan-Indian Subcontinent",

@@ -1,0 +1,107 @@
+{
+  "chapterId": "c8-p1-ch02-reshaping-political-map",
+  "cards": [
+    {
+      "id": "rc-c8p1c2-01",
+      "prompt": "In Raja Todar Mal's Mughal revenue classification recorded in the Ain-i-Akbari, what distinguished 'Polaj' from 'Parauti' land?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "Polaj was cultivated continuously every year, whereas Parauti was left fallow for one or two years to recover fertility.",
+        "Polaj grew only cotton, whereas Parauti grew only indigo.",
+        "Polaj belonged to port cities, whereas Parauti lay in mountain passes.",
+        "Polaj paid tax in salt, whereas Parauti paid tax in horses."
+      ],
+      "answer": "Polaj was cultivated continuously every year, whereas Parauti was left fallow for one or two years to recover fertility.",
+      "explanation": "Ain-i-Akbari graded arable fields into Polaj (annual), Parauti (1–2 yr fallow), Chachar (3–4 yr fallow), and Banjar (5+ yr uncultivated).",
+      "bigSix": "evidence",
+      "competencyCode": "NCF-C1.5",
+      "examTags": ["NCF-SE-2026"]
+    },
+    {
+      "id": "rc-c8p1c2-02",
+      "prompt": "What did the two numbers 'zat' and 'sawar' indicate for a Mughal Mansabdar?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "Zat marked personal rank and salary in the imperial hierarchy, while sawar fixed the number of cavalry troopers the officer had to maintain.",
+        "Zat measured land area in bighas, while sawar counted irrigation wells.",
+        "Zat named the officer's province, while sawar recorded the year of birth.",
+        "Both referred to silver coins minted in Surat."
+      ],
+      "answer": "Zat marked personal rank and salary in the imperial hierarchy, while sawar fixed the number of cavalry troopers the officer had to maintain.",
+      "explanation": "Dual zat and sawar ranks let the Mughal court adjust military obligations independently of personal court status.",
+      "bigSix": "cause_consequence",
+      "competencyCode": "NCF-C1.5",
+      "examTags": ["NCF-SE-2026", "UPSC-Foundation"]
+    },
+    {
+      "id": "rc-c8p1c2-03",
+      "prompt": "Order these political milestones chronologically: (I) Founding of Vijayanagara, (II) First Battle of Panipat, (III) Todar Mal's Dahsala Reform, (IV) Battle of Saraighat.",
+      "questionType": "chronology",
+      "difficulty": "standard",
+      "options": [
+        "I -> II -> III -> IV",
+        "II -> I -> III -> IV",
+        "I -> III -> II -> IV",
+        "III -> I -> II -> IV"
+      ],
+      "answer": "I -> II -> III -> IV",
+      "explanation": "Vijayanagara was founded in 1336 CE, Panipat took place in 1526 CE, Dahsala began in 1580 CE, and the Ahom victory at Saraighat occurred in 1671 CE.",
+      "bigSix": "continuity_change",
+      "competencyCode": "NCF-C1.5",
+      "examTags": ["NCF-SE-2026"]
+    },
+    {
+      "id": "rc-c8p1c2-04",
+      "prompt": "Assertion (A): In the 1580s, Mughal surveyors replaced hemp measuring ropes with bamboo rods (jarib) linked by iron rings. Reason (R): Hemp ropes shrank when wet and stretched when dry, causing inaccurate land area readings.",
+      "questionType": "assertion_reason",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "answer": "Both A and R are true, and R is the correct explanation of A.",
+      "explanation": "Rigid bamboo-and-iron jaribs eliminated moisture-driven measurement errors in the Zabt revenue system.",
+      "bigSix": "evidence",
+      "competencyCode": "SEIXAS-EVIDENCE",
+      "examTags": ["UPSC-Foundation"]
+    },
+    {
+      "id": "rc-c8p1c2-05",
+      "prompt": "How does the Lotus Mahal pavilion at Hampi challenge the idea that Vijayanagara and Deccan Sultanates were isolated cultural worlds?",
+      "questionType": "source_inference",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "It pairs multi-lobed Indo-Islamic cusped arches with stepped Dravida roof tiers, showing shared architectural design despite political rivalry.",
+        "It was shipped pre-built from Lisbon in 1520.",
+        "It contains inscriptions banning all foreign travellers from Hampi.",
+        "It served solely as a Buddhist stupa."
+      ],
+      "answer": "It pairs multi-lobed Indo-Islamic cusped arches with stepped Dravida roof tiers, showing shared architectural design despite political rivalry.",
+      "explanation": "Material architecture confirms active craft and diplomatic circulation across the Deccan.",
+      "bigSix": "continuity_change",
+      "competencyCode": "SEIXAS-EVIDENCE",
+      "examTags": ["UPSC-Foundation", "NCF-SE-2026"]
+    },
+    {
+      "id": "rc-c8p1c2-06",
+      "prompt": "Which fortified capital on the Tungabhadra River enclosed irrigated gardens and markets within seven concentric rings of walls?",
+      "questionType": "map_identification",
+      "difficulty": "standard",
+      "options": [
+        "Vijayanagara (Hampi)",
+        "Gargaon",
+        "Fatehpur Sikri",
+        "Mandla"
+      ],
+      "answer": "Vijayanagara (Hampi)",
+      "explanation": "Abdur Razzaq (1443) documented Vijayanagara's seven defensive rings protecting farmland and urban bazaars along the Tungabhadra.",
+      "bigSix": "evidence",
+      "competencyCode": "NCF-C1.5",
+      "examTags": ["NCF-SE-2026"]
+    }
+  ]
+}

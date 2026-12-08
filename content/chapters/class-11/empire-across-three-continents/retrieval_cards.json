@@ -1,0 +1,102 @@
+{
+  "chapterId": "c11-t02-empire-three-continents",
+  "cards": [
+    {
+      "id": "rc-c11-rom-01",
+      "prompt": "Why did Octavian (Augustus) name his new political regime the 'Principate' in 27 BCE rather than declaring himself an absolute king?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "Styling himself 'Princeps' (First Citizen) preserved republican illusions for the Senate while concentrating real army control in his hands",
+        "Rome had never used a Senate before 27 BCE",
+        "He wanted to hand power immediately to Persian Sasanian satraps",
+        "Roman law forbade any emperor from commanding legions"
+      ],
+      "answer": "Styling himself 'Princeps' (First Citizen) preserved republican illusions for the Senate while concentrating real army control in his hands",
+      "explanation": "After Julius Caesar's assassination, Augustus avoided the title 'rex' (king) and governed through Senate titles plus military command.",
+      "bigSix": "cause_consequence",
+      "competencyCode": "CBSE-11-T2",
+      "examTags": ["CBSE-11"]
+    },
+    {
+      "id": "rc-c11-rom-02",
+      "prompt": "What does the discovery of Roman Dressel 2-4 amphorae at Arikamedu (Puducherry) and Monte Testaccio (Rome) demonstrate?",
+      "questionType": "source_inference",
+      "difficulty": "standard",
+      "options": [
+        "Standardised terracotta transport jars carried vast long-distance shipments of Mediterranean wine and olive oil",
+        "Romans transported all liquid wine inside dry Egyptian papyrus envelopes",
+        "Arikamedu was the capital of Augustus's western legions",
+        "Roman shipping ceased entirely before 100 CE"
+      ],
+      "answer": "Standardised terracotta transport jars carried vast long-distance shipments of Mediterranean wine and olive oil",
+      "explanation": "Ceramic amphorae with pointed toes racked securely inside hulls, leaving durable evidence from Spain to South India.",
+      "bigSix": "evidence",
+      "competencyCode": "CBSE-11-T2",
+      "examTags": ["CBSE-11"]
+    },
+    {
+      "id": "rc-c11-rom-03",
+      "prompt": "Assertion (A): During the Crisis of the Third Century (235–284 CE), Rome's silver denarius lost value rapidly.\nReason (R): Twenty-five emperors rose and fell in forty-seven years amid civil wars, frontier raids, and depleted Spanish silver mines.",
+      "questionType": "assertion_reason",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "answer": "Both A and R are true, and R is the correct explanation of A.",
+      "explanation": "Constant military spending and mine exhaustion drove silver debasement until Diocletian's reforms and Constantine's gold solidus.",
+      "bigSix": "cause_consequence",
+      "competencyCode": "SEIXAS-CAUSE",
+      "examTags": ["CBSE-11"]
+    },
+    {
+      "id": "rc-c11-rom-04",
+      "prompt": "Where did archaeologists recover hundreds of 1st–2nd century CE wooden ink tablets—including Claudia Severa's birthday invitation—preserved in waterlogged soil?",
+      "questionType": "map_identification",
+      "difficulty": "standard",
+      "options": [
+        "Vindolanda, near Hadrian's Wall in northern Britain",
+        "Arikamedu, on the Coromandel coast",
+        "Carthage, in North Africa",
+        "Potosi, in the Andes"
+      ],
+      "answer": "Vindolanda, near Hadrian's Wall in northern Britain",
+      "explanation": "Anaerobic trenches at Vindolanda preserved thin birch and alder leaf-tablets recording army rations and officers' family correspondence.",
+      "bigSix": "evidence",
+      "competencyCode": "CBSE-11-T2",
+      "examTags": ["CBSE-11"]
+    },
+    {
+      "id": "rc-c11-rom-05",
+      "prompt": "Arrange these Roman milestones from earliest to latest: 1. Constantine introduces the gold solidus, 2. Augustus establishes the Principate, 3. Caracalla issues the Constitutio Antoniniana, 4. Justinian codifies Roman law.",
+      "questionType": "chronology",
+      "difficulty": "standard",
+      "options": ["2 → 3 → 1 → 4", "3 → 2 → 1 → 4", "2 → 1 → 3 → 4", "1 → 2 → 3 → 4"],
+      "answer": "2 → 3 → 1 → 4",
+      "explanation": "Principate (27 BCE) → Constitutio Antoniniana (212 CE) → Gold solidus (c. 312 CE) → Justinian's reign (527–565 CE).",
+      "bigSix": "continuity_change",
+      "competencyCode": "CBSE-11-T2",
+      "examTags": ["CBSE-11"]
+    },
+    {
+      "id": "rc-c11-rom-06",
+      "prompt": "How did Late Antiquity (4th–7th centuries CE) transform rather than merely 'end' the Roman world?",
+      "questionType": "source_inference",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "While western provinces fractured into Germanic kingdoms, the eastern empire thrived with the gold solidus, Christian civic life, and Justinian's legal corpus",
+        "Every city across Spain, Egypt, and Anatolia was abandoned in 312 CE",
+        "Latin and Greek ceased to be written anywhere in the Mediterranean",
+        "The Sasanian Empire conquered Britain in 476 CE"
+      ],
+      "answer": "While western provinces fractured into Germanic kingdoms, the eastern empire thrived with the gold solidus, Christian civic life, and Justinian's legal corpus",
+      "explanation": "Modern historians define Late Antiquity as a dynamic period of religious, legal, and urban continuity rather than simple collapse.",
+      "bigSix": "continuity_change",
+      "competencyCode": "CBSE-11-T2",
+      "examTags": ["CBSE-11"]
+    }
+  ]
+}

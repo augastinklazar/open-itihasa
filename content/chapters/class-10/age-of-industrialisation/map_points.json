@@ -1,0 +1,79 @@
+{
+  "chapterId": "c10-ch04-age-of-industrialisation",
+  "basemap": "world-trade-routes",
+  "center": [40.0, 34.0],
+  "scale": 340,
+  "points": [
+    {
+      "id": "mp-ind-lancashire",
+      "name": "Manchester / Lancashire",
+      "lat": 53.4808,
+      "lon": -2.2426,
+      "category": "trade_hub",
+      "era": "Industrial Britain",
+      "year": 1785,
+      "description": "Heartland of British cotton spinning and steam-powered mills that reversed global cotton flows after the 1760s.",
+      "significance": "Transformed raw cotton imported from America and India into global exports."
+    },
+    {
+      "id": "mp-ind-surat",
+      "name": "Surat (Gujarat Port)",
+      "lat": 21.1702,
+      "lon": 72.8311,
+      "category": "port",
+      "era": "Pre-Colonial Trade",
+      "year": 1700,
+      "description": "Premier Mughal port linking Gujarat textiles to the Red Sea and Persian Gulf before European company ports eclipsed it after 1750.",
+      "plateId": "calico-weaver-loom",
+      "significance": "Illustrates the shift from Indian merchant ports to Calcutta and Bombay."
+    },
+    {
+      "id": "mp-ind-dhaka",
+      "name": "Dhaka (Bengal Muslin Hub)",
+      "lat": 23.8103,
+      "lon": 90.4125,
+      "category": "settlement",
+      "era": "Company Gomastha Era",
+      "year": 1765,
+      "description": "Renowned muslin-weaving centre where East India Company gomasthas enforced exclusive advance contracts after 1765.",
+      "significance": "Anchor for examining artisan resistance and deindustrialisation debates."
+    },
+    {
+      "id": "mp-ind-bombay",
+      "name": "Bombay / Mumbai (1854 Mill)",
+      "lat": 19.076,
+      "lon": 72.8777,
+      "category": "port",
+      "era": "Indian Mill Industry",
+      "year": 1854,
+      "description": "Site of India's first modern steam-powered cotton mill founded by Cowasjee Nanabhoy Davar in July 1854.",
+      "significance": "Marked the rise of Indian-owned cotton textiles and Ratnagiri worker migration."
+    },
+    {
+      "id": "mp-ind-jamshedpur",
+      "name": "Jamshedpur (TISCO, 1912)",
+      "lat": 22.8046,
+      "lon": 86.2029,
+      "category": "settlement",
+      "era": "Heavy Industry",
+      "year": 1912,
+      "description": "Steel town founded by the Tata family in Singhbhum-Chota Nagpur, supplying steel rails and wartime material from 1912.",
+      "significance": "Cornerstone of early 20th-century Indian heavy manufacturing."
+    }
+  ],
+  "routes": [
+    {
+      "id": "rt-ind-cotton-reversal",
+      "name": "Colonial Cotton Reversal (Bombay–Suez–Manchester)",
+      "kind": "maritime",
+      "coordinates": [
+        [72.8777, 19.076],
+        [32.5498, 29.9668],
+        [-2.2426, 53.4808]
+      ],
+      "era": "19th Century CE",
+      "commodities": ["Raw Cotton", "Lancashire Piece-Goods"],
+      "description": "Colonial corridor shipping raw Indian cotton to Lancashire and returning machine-made cloth to Indian bazaars."
+    }
+  ]
+}

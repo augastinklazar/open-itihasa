@@ -1,0 +1,48 @@
+id: "c8-p1-ch02-reshaping-political-map"
+slug: "reshaping-indias-political-map"
+grade: 8
+book: "Exploring Society: India and Beyond (Part 1)"
+chapterNumber: "Part 1 Ch. 2"
+title: "Reshaping India's Political Map"
+subtitle: "Sultanates, Vijayanagara, Mughal Agrarian Surveys, and Regional Polities (1206–1707 CE)"
+theme: "Tapestry of the Past"
+era: "1206 CE - 1707 CE"
+yearRange: [1206, 1707]
+region: "Indo-Gangetic Plain, Deccan, Tungabhadra Basin, and Brahmaputra Valley"
+syllabus_track: "ncf_se_2026"
+edition_status: "active"
+competencies:
+  - "NCF-C1.5"
+  - "SEIXAS-CAUSE"
+  - "SEIXAS-EVIDENCE"
+archetypes:
+  - "map-cartography"
+  - "timeline"
+  - "retrieval"
+  - "source-detective"
+  - "chronicle"
+bigSixFocus:
+  - "cause_consequence"
+  - "evidence"
+  - "continuity_change"
+plateIds:
+  - "mughal-ain-miniature"
+  - "vijayanagara-lotus-mahal"
+estimatedMinutes: 30
+citations:
+  - title: "Ain-i-Akbari (Book III: Agrarian Revenue, Zabt & Dahsala System, c. 1595 CE)"
+    authorOrBody: "Abu'l Fazl Allami (tr. H.S. Jarrett, rev. Jadunath Sarkar)"
+    archiveOrPublisher: "Royal Asiatic Society of Bengal, Calcutta"
+    yearOrEdition: "1595 CE (1949 rev. edition)"
+    url: "https://archive.org/details/ainiakbari00abugoog"
+  - title: "The Travels of Ibn Battuta (Rihla, Delhi Sultanate 1333–1342 CE)"
+    authorOrBody: "Ibn Battuta (tr. H.A.R. Gibb)"
+    archiveOrPublisher: "Hakluyt Society / Cambridge University Press"
+    yearOrEdition: "1971"
+  - title: "A Forgotten Empire (Vijayanagara): Chronicles of Paes and Nuniz"
+    authorOrBody: "Robert Sewell (citing Domingo Paes & Fernao Nuniz)"
+    archiveOrPublisher: "Swan Sonnenschein & Co., London / ASI Hampi"
+    yearOrEdition: "1900"
+examTags:
+  - "NCF-SE-2026"
+  - "Middle-Stage"

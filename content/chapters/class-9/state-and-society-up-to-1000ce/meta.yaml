@@ -1,0 +1,49 @@
+id: "c9-p1-ch05-state-society-1000ce"
+slug: "state-and-society-up-to-1000ce"
+grade: 9
+book: "Understanding Society: India and Beyond (Part 1)"
+chapterNumber: "Part 1 Ch. 5"
+title: "State and Society up to 1000 CE"
+subtitle: "Mahajanapadas, Mauryan Edicts, Sangam Trade, Gupta Polity, Nalanda & Early Assemblies"
+theme: "India and the World"
+era: "c. 600 BCE - 1000 CE"
+yearRange: [-600, 1000]
+region: "Ganga Basin, Deccan, Tamilakam, Nalanda, and Kannauj"
+syllabus_track: "ncf_se_2026"
+edition_status: "active"
+competencies:
+  - "NCF-S1.2"
+  - "SEIXAS-CAUSE"
+  - "SEIXAS-CONTINUITY"
+archetypes:
+  - "map-cartography"
+  - "source-detective"
+  - "retrieval"
+  - "timeline"
+  - "chronicle"
+bigSixFocus:
+  - "cause_consequence"
+  - "continuity_change"
+  - "evidence"
+plateIds:
+  - "ashoka-rock-edict"
+  - "nalanda-gupta-coin"
+estimatedMinutes: 35
+citations:
+  - title: "Inscriptions of Asoka (Corpus Inscriptionum Indicarum, Vol. I)"
+    authorOrBody: "E. Hultzsch (ed.) / Archaeological Survey of India"
+    archiveOrPublisher: "Clarendon Press / ASI, Oxford & New Delhi"
+    yearOrEdition: "1925"
+    url: "https://archive.org/details/InscriptionsOfAsoka"
+  - title: "Archaeological Site of Nalanda Mahavihara (UNESCO WHC #1502) & Allahabad Pillar Prayaga Prashasti (CII Vol. III)"
+    authorOrBody: "UNESCO World Heritage Centre / J.F. Fleet (ASI)"
+    archiveOrPublisher: "UNESCO WHC & Archaeological Survey of India"
+    yearOrEdition: "2016 / 1888"
+    url: "https://whc.unesco.org/en/list/1502/"
+  - title: "Early India: From the Origins to AD 1300"
+    authorOrBody: "Romila Thapar"
+    archiveOrPublisher: "University of California Press / Penguin India"
+    yearOrEdition: "2002"
+examTags:
+  - "NCF-SE-2026"
+  - "Secondary-Stage"

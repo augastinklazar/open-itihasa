@@ -1,0 +1,91 @@
+{
+  "chapterId": "c12-t03-kinship-caste-class",
+  "events": [
+    {
+      "id": "ev-c12-t3-pgw",
+      "year": -900,
+      "yearLabel": "c. 1000–600 BCE",
+      "title": "Hastinapur Period II (Painted Grey Ware)",
+      "summary": "Early Iron Age mud-brick settlements along the Upper Ganga Doab documented by B.B. Lal, forming the material backdrop for early oral epic traditions.",
+      "region": "Upper Ganga Doab",
+      "bigSix": ["evidence", "continuity_change"],
+      "plateId": "vedic-pgw-kashi-jar"
+    },
+    {
+      "id": "ev-c12-t3-dharmasutras",
+      "year": -500,
+      "yearLabel": "c. 500 BCE–200 CE",
+      "title": "Dharmasutras, Manusmriti & Mahabharata Growth",
+      "summary": "Normative Sanskrit texts codify patriliny, eight marriage forms, and varna-jati rules while the Mahabharata expands from ~10,000 to 100,000 verses.",
+      "region": "North India",
+      "bigSix": ["perspective", "continuity_change"]
+    },
+    {
+      "id": "ev-c12-t3-satavahana",
+      "year": 130,
+      "yearLabel": "c. 2nd Century CE",
+      "title": "Satavahana Metronymic Inscriptions at Nasik",
+      "summary": "Gotamiputa Satakani's inscriptions demonstrate rulers using mothers' gotras and queens retaining natal gotras despite normative marriage texts.",
+      "region": "Deccan (Maharashtra–Andhra)",
+      "bigSix": ["evidence", "perspective"]
+    },
+    {
+      "id": "ev-c12-t3-mandasor",
+      "year": 473,
+      "yearLabel": "437 / 473 CE",
+      "title": "Mandasor Silk-Weavers Guild Inscription",
+      "summary": "Weavers migrating from Lata to Dashapura build a Sun temple and diversify trades, proving jati and occupational categories remained adaptable.",
+      "region": "Malwa (Madhya Pradesh)",
+      "bigSix": ["significance", "cause_consequence"]
+    },
+    {
+      "id": "ev-c12-t3-bori",
+      "year": 1919,
+      "yearLabel": "1919–1966 CE",
+      "title": "BORI Critical Edition of the Mahabharata",
+      "summary": "V.S. Sukthankar and BORI scholars collate 1,259 manuscripts across Indian scripts into 19 volumes, separating shared core verses from regional variants.",
+      "region": "Pune, Maharashtra",
+      "bigSix": ["evidence", "significance"]
+    }
+  ],
+  "motifMatches": [
+    {
+      "id": "mm-c12-t3-01",
+      "prompt": "Match the Sanskrit kinship term to its social meaning",
+      "leftItem": "Kula / Jnati / Vamsha",
+      "rightItem": "Family / larger network of kinfolk / lineage",
+      "eraLabel": "c. 500 BCE–500 CE",
+      "explanation": "Sanskrit texts distinguish immediate household (kula), wider kin (jnati), and generational descent (vamsha)."
+    },
+    {
+      "id": "mm-c12-t3-02",
+      "prompt": "Match the non-normative social text or figure to its viewpoint",
+      "leftItem": "Buddhist Sutta Pitaka (Majjhima Nikaya)",
+      "rightItem": "Argues wealth and conduct—not birth in a varna—determine social power and service",
+      "eraLabel": "c. 4th–2nd Century BCE",
+      "explanation": "Pali Buddhist dialogues provide an essential counter-perspective to Brahmanical varna hierarchy."
+    }
+  ],
+  "continuityCards": [
+    {
+      "id": "cc-c12-t3-01",
+      "theme": "Dynamic Textual Transmission",
+      "statement": "The Mahabharata evolved continuously across a millennium through both bards (sutas) and Brahmana compilers, absorbing regional stories and didactic chapters.",
+      "classification": "change",
+      "periodStart": "500 BCE",
+      "periodEnd": "400 CE",
+      "evidence": "BORI Critical Edition apparatus records hundreds of regional variations across north and south Indian manuscripts.",
+      "bigSix": "continuity_change"
+    },
+    {
+      "id": "cc-c12-t3-02",
+      "theme": "Patrilineal Succession Amid Diverse Marriage Customs",
+      "statement": "While patrilineal inheritance remained widespread among elites, regional practices—such as Satavahana metronymics or cross-cousin marriage in South India—persisted.",
+      "classification": "continuity",
+      "periodStart": "600 BCE",
+      "periodEnd": "600 CE",
+      "evidence": "Baudhayana Dharmasutra itself noted southern cross-cousin marriage customs differing from northern rules.",
+      "bigSix": "perspective"
+    }
+  ]
+}

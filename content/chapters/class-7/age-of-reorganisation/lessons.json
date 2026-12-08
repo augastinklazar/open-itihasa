@@ -1,0 +1,429 @@
+{
+  "chapterId": "c7-p1-ch06-age-of-reorganisation",
+  "version": "2026-27.4",
+  "crossChapterLinks": [
+    {
+      "chapterId": "c7-p1-ch05-rise-of-empires",
+      "grade": 7,
+      "slug": "rise-of-empires",
+      "title": "The Rise of Empires",
+      "relation": "Shows how regional dynasties inherited Mauryan trunk roads, dams, and stone carving."
+    },
+    {
+      "chapterId": "c7-p1-ch07-gupta-era",
+      "grade": 7,
+      "slug": "the-gupta-era",
+      "title": "The Gupta Era: An Age of Tireless Creativity",
+      "relation": "Traces how post-Mauryan guilds, Sanskrit inscriptions, and coinage set the stage for Gupta classicism."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c7-reorg-lesson-0",
+      "chapterId": "c7-p1-ch06-age-of-reorganisation",
+      "grade": 7,
+      "slug": "age-of-reorganisation",
+      "lessonIndex": 0,
+      "kind": "concept",
+      "title": "Shungas, Satavahanas & Kalinga Guilds",
+      "subtitle": "Regional kingdoms, Kharavela's Hathigumpha, and Sanchi's donor gateways",
+      "durationMin": 5,
+      "anchor": {
+        "eraLabel": "c. 185 BCE – 200 CE",
+        "region": "Malwa, Deccan & Kalinga",
+        "yearsAgoLabel": "2,200 to 1,820 years ago",
+        "hookQuestion": "Did ending Mauryan rule stop monument building and trade—or did regional guilds flourish even more?"
+      },
+      "blocks": [
+        {
+          "id": "c7-reorg-l0-b1",
+          "kind": "story-beat",
+          "heading": "New Kingdoms Across Old Highways",
+          "body": "After the last Mauryan ruler fell around 185 BCE, regional states stepped forward: Shungas in central India, Chedi King Kharavela in Kalinga, and Satavahanas across the Deccan. Yet trade highways stayed busy—proof sits on Sanchi's carved gateways funded by ordinary guilds and townsfolk.",
+          "glossaryTerms": ["Stupa"],
+          "audioNarration": "After the last Mauryan ruler fell around 185 BCE, regional states stepped forward: Shungas in central India, Chedi King Kharavela in Kalinga, and Satavahanas across the Deccan. Yet trade highways stayed busy—proof sits on Sanchi's carved gateways funded by ordinary guilds and townsfolk."
+        },
+        {
+          "id": "c7-reorg-l0-lens1",
+          "kind": "artifact-lens",
+          "title": "Inspect Post-Mauryan Guild Patronage at Sanchi",
+          "plateId": "sanchi-torana",
+          "intro": "Tap the carved gateway architraves and Vidisha guild pillar to see post-Mauryan prosperity in stone.",
+          "pins": [
+            {
+              "id": "pin-reorg-torana",
+              "x": 400,
+              "y": 140,
+              "label": "Carved Stone Gateways",
+              "insight": "Built during the Shunga-Satavahana transition, adding intricate sandstone narrative reliefs around the Mauryan brick stupa.",
+              "examNote": "UNESCO WHC #524; shows unbroken architectural craft after 185 BCE."
+            },
+            {
+              "id": "pin-reorg-guild",
+              "x": 275,
+              "y": 310,
+              "label": "Vidisha Ivory-Carvers Label",
+              "insight": "Over 600 Prakrit inscriptions record contributions from guilds, merchants, monks, and women donors.",
+              "examNote": "Demonstrates buoyant urban wealth outside imperial courts."
+            }
+          ]
+        },
+        {
+          "id": "c7-reorg-l0-qc1",
+          "kind": "quick-check",
+          "question": "What does King Kharavela's Hathigumpha inscription at Udayagiri record alongside Sanchi's guild slabs?",
+          "options": [
+            "Vibrant regional kingdoms in Kalinga and central India repairing canals, patronizing assemblies, and supporting craft towns",
+            "Complete abandonment of every city in Odisha and Madhya Pradesh",
+            "Banning all Prakrit inscriptions after 185 BCE"
+          ],
+          "answer": "Vibrant regional kingdoms in Kalinga and central India repairing canals, patronizing assemblies, and supporting craft towns",
+          "encouragingFeedback": "Spot on! Regional dynasties competed creatively through public works, festivals, and architecture.",
+          "examPrecisionNote": "Hathigumpha (Udayagiri near Bhubaneswar) details Kharavela's welfare works and Jain patronage in Prakrit."
+        }
+      ],
+      "retentionPrompt": "Trace how merchant guilds kept monument building alive after 185 BCE.",
+      "retentionCards": [
+        {
+          "type": "domino-chain",
+          "cardId": "c7-reorg-dc-02"
+        },
+        {
+          "type": "bias-decoder",
+          "cardId": "corr-c7-reorg-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c7-reorg-l0-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Post-Mauryan fragmentation gave rise to dynamic regional polities: Shungas, Chedis (Kharavela), and Satavahanas.",
+          "Craft guilds and ordinary householders financed monumental gateways at Bharhut and Sanchi.",
+          "Satavahana monarchs like Gautamiputra Satakarni linked Deccan valleys with coastal trade."
+        ],
+        "examPrecisionNote": "UPSC Key: Satavahana rulers recorded maternal lineage names (e.g., Gautamiputra) and issued lead, copper, potin, and silver coins."
+      }
+    },
+    {
+      "id": "c7-reorg-lesson-1",
+      "chapterId": "c7-p1-ch06-age-of-reorganisation",
+      "grade": 7,
+      "slug": "age-of-reorganisation",
+      "lessonIndex": 1,
+      "kind": "concept",
+      "title": "Indo-Greeks, Shakas & Kushan Synthesis",
+      "subtitle": "Heliodorus at Vidisha, Rudradaman at Junagadh, and Gandhara-Mathura art",
+      "durationMin": 5,
+      "anchor": {
+        "eraLabel": "c. 180 BCE – 250 CE",
+        "region": "Taxila, Mathura, Vidisha & Saurashtra",
+        "yearsAgoLabel": "2,200 to 1,770 years ago",
+        "hookQuestion": "How did incoming Central Asian and Greek rulers reshape Indian art, coinage, and Sanskrit prose?"
+      },
+      "blocks": [
+        {
+          "id": "c7-reorg-l1-b1",
+          "kind": "story-beat",
+          "heading": "Crossroads of Cultures",
+          "body": "Overland passes brought Indo-Greeks, Shakas, and Kushans into northwestern India—and into deep cultural dialogue. Around 113 BCE, Greek envoy Heliodorus erected a Brahmi-inscribed pillar in Vidisha. Later, Shaka ruler Rudradaman composed ornate Sanskrit at Junagadh, while Kushan Emperor Kanishka nurtured Gandhara and Mathura sculpture.",
+          "glossaryTerms": ["Epigraphy", "Numismatics"],
+          "audioNarration": "Overland passes brought Indo-Greeks, Shakas, and Kushans into northwestern India—and into deep cultural dialogue. Around 113 BCE, Greek envoy Heliodorus erected a Brahmi-inscribed pillar in Vidisha. Later, Shaka ruler Rudradaman composed ornate Sanskrit at Junagadh, while Kushan Emperor Kanishka nurtured Gandhara and Mathura sculpture."
+        },
+        {
+          "id": "c7-reorg-l1-voice1",
+          "kind": "primary-voice",
+          "speaker": "Junagadh Rock Inscription of Rudradaman I",
+          "dateLabel": "c. 150 CE",
+          "originalQuote": "When a fierce storm breached the embankment of Sudarshana Lake, the king repaired the dam from his own treasury without imposing extra taxes or forced labour.",
+          "plainEnglish": "Written in polished classical Sanskrit, the Shaka ruler highlighted public infrastructure care alongside Mauryan inscriptions on the very same rock.",
+          "whyItMatters": "Shows how rulers of Central Asian descent embraced Sanskrit literary culture and Indian civic ideals."
+        },
+        {
+          "id": "c7-reorg-l1-qc1",
+          "kind": "quick-check",
+          "question": "How did Gandhara sculpture differ from Mathura sculpture during the Kushan age?",
+          "options": [
+            "Gandhara blended Greco-Roman features on grey schist, while Mathura carved warm indigenous red sandstone",
+            "Gandhara carved only wooden boats while Mathura worked only in glass",
+            "Neither school produced sculptures of the Buddha"
+          ],
+          "answer": "Gandhara blended Greco-Roman features on grey schist, while Mathura carved warm indigenous red sandstone",
+          "encouragingFeedback": "Spot on! Both regional schools flourished simultaneously under Kushan Silk Road networks.",
+          "examPrecisionNote": "Kanishka I (c. 127 CE onward) also patronized the Fourth Buddhist Council in Kashmir."
+        }
+      ],
+      "retentionPrompt": "Assemble Rudradaman's dam report and compare Han-Roman Eurasia.",
+      "retentionCards": [
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c7-reorg-bf-01"
+        },
+        {
+          "type": "meanwhile-world",
+          "cardId": "c7-reorg-mw-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c7-reorg-l1-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Heliodorus's Besnagar Pillar (c. 113 BCE) proves early Indo-Greek participation in Indian religious life.",
+          "Rudradaman's 150 CE Junagadh record is a landmark in classical Sanskrit prose and dam maintenance.",
+          "Kushan rule fostered parallel sculptural revolutions at Gandhara and Mathura."
+        ],
+        "examPrecisionNote": "CUET Key: Indo-Greeks introduced die-struck royal portrait coins in India; Kushans issued high-purity gold dinars."
+      }
+    },
+    {
+      "id": "c7-reorg-lesson-2",
+      "chapterId": "c7-p1-ch06-age-of-reorganisation",
+      "grade": 7,
+      "slug": "age-of-reorganisation",
+      "lessonIndex": 2,
+      "kind": "concept",
+      "title": "Sangam Kingdoms, Kallanai & Sea Trade",
+      "subtitle": "Cheras, Cholas, Pandyas, Kaveri hydrology, and Indo-Roman monsoon voyages",
+      "durationMin": 5,
+      "anchor": {
+        "eraLabel": "c. 3rd Century BCE – 3rd Century CE",
+        "region": "Tamilakam & Indian Ocean Coast",
+        "yearsAgoLabel": "About 2,000 years ago",
+        "hookQuestion": "How did Tamil poets, Kaveri stone dams, and Roman wine jars end up in the same historical story?"
+      },
+      "blocks": [
+        {
+          "id": "c7-reorg-l2-b1",
+          "kind": "story-beat",
+          "heading": "Three Crowned Kingdoms of the South",
+          "body": "Across southern India, ancient Tamil Sangam poet-academies celebrated three enduring dynasties: Cheras along the Malabar pepper coast, Pandyas in pearl-rich Madurai, and Cholas in the fertile Kaveri delta—where King Karikala built the stone Kallanai dam to turn monsoon floods into year-round rice harvests.",
+          "glossaryTerms": ["Sangam"],
+          "audioNarration": "Across southern India, ancient Tamil Sangam poet-academies celebrated three enduring dynasties: Cheras along the Malabar pepper coast, Pandyas in pearl-rich Madurai, and Cholas in the fertile Kaveri delta—where King Karikala built the stone Kallanai dam to turn monsoon floods into year-round rice harvests."
+        },
+        {
+          "id": "c7-reorg-l2-map1",
+          "kind": "map-story",
+          "title": "Reorganised Kingdoms & Maritime Ports",
+          "basemap": "india-physical-relief",
+          "intro": "Toggle layers to see northern Kushan centres, Deccan Satavahana cities, and southern Sangam ports.",
+          "layers": [
+            {
+              "id": "reorg-hubs",
+              "label": "Regional Capitals & Ports",
+              "caption": "From Mathura and Junagadh to Paithan, Kallanai, and Arikamedu, multiple centres thrived.",
+              "showRivers": true,
+              "showRelief": true,
+              "showPoints": true,
+              "showRoutes": false
+            },
+            {
+              "id": "reorg-routes",
+              "label": "Trans-Regional Trade Web",
+              "caption": "Inland highways met Arabian Sea and Bay of Bengal monsoon shipping.",
+              "showRivers": true,
+              "showRelief": true,
+              "showPoints": true,
+              "showRoutes": true
+            }
+          ],
+          "points": [
+            {
+              "id": "mp-reorg-vidisha",
+              "name": "Vidisha & Sanchi",
+              "lat": 23.52,
+              "lon": 77.81,
+              "category": "monument",
+              "era": "Shunga",
+              "year": -113,
+              "description": "Heliodorus Pillar and Sanchi Stupa gateways.",
+              "plateId": "sanchi-torana",
+              "significance": "Cultural synthesis and guild art."
+            },
+            {
+              "id": "mp-reorg-paithan",
+              "name": "Paithan (Satavahana)",
+              "lat": 19.475,
+              "lon": 75.385,
+              "category": "capital",
+              "era": "Satavahana",
+              "year": 120,
+              "description": "Deccan Satavahana capital linking inland textiles to ports.",
+              "significance": "Heart of trans-Deccan trade."
+            },
+            {
+              "id": "mp-reorg-kallanai",
+              "name": "Kallanai (Kaveri Delta)",
+              "lat": 10.831,
+              "lon": 78.818,
+              "category": "monument",
+              "era": "Sangam Chola",
+              "year": 150,
+              "description": "Karikala Chola's stone weir still irrigating the delta.",
+              "plateId": "chola-nataraja-bronze",
+              "significance": "Landmark hydraulic engineering."
+            },
+            {
+              "id": "mp-reorg-arikamedu",
+              "name": "Arikamedu",
+              "lat": 11.9,
+              "lon": 79.82,
+              "category": "port",
+              "era": "Sangam Maritime",
+              "year": 50,
+              "description": "Port yielding Roman amphorae and Tamil-Brahmi pottery.",
+              "significance": "Direct proof of Indo-Roman sea commerce."
+            }
+          ],
+          "routes": [
+            {
+              "id": "rt-reorg-transpeninsular",
+              "name": "Kushan–Satavahana–Sangam Web",
+              "kind": "overland",
+              "coordinates": [
+                [77.6737, 27.4924],
+                [77.81, 23.52],
+                [75.385, 19.475],
+                [78.818, 10.831],
+                [79.82, 11.9]
+              ],
+              "era": "c. 185 BCE–300 CE",
+              "commodities": ["Pepper", "Roman gold", "Textiles"],
+              "description": "Linked northern, Deccan, and southern markets."
+            }
+          ]
+        },
+        {
+          "id": "c7-reorg-l2-lens1",
+          "kind": "artifact-lens",
+          "title": "Trace Kaveri Delta Craft & Hydraulic Continuity",
+          "plateId": "chola-nataraja-bronze",
+          "intro": "Explore how early Sangam hydraulic security laid the economic base for later Chola metalwork and temple towns.",
+          "pins": [
+            {
+              "id": "pin-reorg-kaveri",
+              "x": 570,
+              "y": 310,
+              "label": "Kaveri Granary Base",
+              "insight": "Karikala's Kallanai turned seasonal monsoon surges into dependable delta rice surpluses.",
+              "examNote": "Sangam text Pattinappalai vividly describes Puhar (Kaveripattinam) harbour."
+            },
+            {
+              "id": "pin-reorg-bronze",
+              "x": 240,
+              "y": 290,
+              "label": "Metal & Maritime Heritage",
+              "insight": "Thriving ports like Puhar, Muziris, and Arikamedu sustained specialized south Indian artisans.",
+              "examNote": "Roman aureus/denarius hoards across Tamil Nadu confirm massive pepper exports."
+            }
+          ]
+        },
+        {
+          "id": "c7-reorg-l2-qc1",
+          "kind": "quick-check",
+          "question": "What archaeological evidence at Arikamedu and Muziris confirms Sangam-era sea trade with the Mediterranean?",
+          "options": [
+            "Roman terracotta wine amphorae and hoards of gold/silver coins alongside Tamil-Brahmi pottery",
+            "Steamship propellers from 1850",
+            "Mesopotamian clay ziggurat bricks"
+          ],
+          "answer": "Roman terracotta wine amphorae and hoards of gold/silver coins alongside Tamil-Brahmi pottery",
+          "encouragingFeedback": "Exactly! Excavated Mediterranean jars match Sangam verses describing Yavana ships docking for black pepper.",
+          "examPrecisionNote": "Arikamedu (Puducherry) and Pattanam/Muziris (Kerala) are premier Indo-Roman port excavations."
+        }
+      ],
+      "retentionPrompt": "Trace the monsoon trade chain and assemble a Sangam harbour log.",
+      "retentionCards": [
+        {
+          "type": "domino-chain",
+          "cardId": "c7-reorg-dc-01"
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c7-reorg-bf-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c7-reorg-l2-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Chera, Chola, and Pandya realms flourished in Tamilakam, celebrated in classical Sangam poetry.",
+          "Karikala Chola's Kallanai stone dam harnessed Kaveri floods for lasting delta agriculture.",
+          "Ports like Muziris and Arikamedu traded pepper, pearls, and textiles with the Roman world."
+        ],
+        "examPrecisionNote": "UPSC Key: Tamil-Brahmi inscriptions on pottery and caves prove early literacy across Sangam Tamilakam."
+      }
+    },
+    {
+      "id": "c7-reorg-lesson-3",
+      "chapterId": "c7-p1-ch06-age-of-reorganisation",
+      "grade": 7,
+      "slug": "age-of-reorganisation",
+      "lessonIndex": 3,
+      "kind": "synthesis",
+      "title": "Chapter Synthesis Lab: Creative Reorganisation",
+      "subtitle": "Why political pluralism sparked art, dams, and oceanic commerce",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "c. 185 BCE – 300 CE",
+        "region": "Subcontinent & Indian Ocean",
+        "yearsAgoLabel": "2,200 to 1,720 years ago",
+        "hookQuestion": "How did an age without one single emperor produce Sanchi, Kallanai, Gandhara art, and global sea trade?"
+      },
+      "blocks": [
+        {
+          "id": "c7-reorg-l3-b1",
+          "kind": "story-beat",
+          "heading": "Reorganisation, Not Collapse",
+          "body": "Between the Mauryas and the Guptas, no single throne ruled all of India. Yet regional kingdoms, merchant guilds, and foreign settlers actively cross-pollinated: Sanskrit prose matured, Sanchi's gateways rose, Kallanai watered the Kaveri, and monsoon fleets linked Tamilakam to Rome.",
+          "glossaryTerms": ["Amphora", "Denarius"],
+          "audioNarration": "Between the Mauryas and the Guptas, no single throne ruled all of India. Yet regional kingdoms, merchant guilds, and foreign settlers actively cross-pollinated: Sanskrit prose matured, Sanchi's gateways rose, Kallanai watered the Kaveri, and monsoon fleets linked Tamilakam to Rome."
+        },
+        {
+          "id": "c7-reorg-l3-qc1",
+          "kind": "quick-check",
+          "question": "Why is 'Age of Reorganisation' a more accurate label than 'Dark Age' for 185 BCE–300 CE?",
+          "options": [
+            "Regional states, craft guilds, hydraulic engineering, Sanskrit-Tamil literature, and transoceanic trade all expanded briskly",
+            "Because no coins or inscriptions were produced during those five centuries",
+            "Because cities only existed in Afghanistan"
+          ],
+          "answer": "Regional states, craft guilds, hydraulic engineering, Sanskrit-Tamil literature, and transoceanic trade all expanded briskly",
+          "encouragingFeedback": "Well reasoned! Decentralisation often sparks fierce creative and commercial competition.",
+          "examPrecisionNote": "Next in Part 1 Ch. 7: Discover how the Gupta Era synthesized these regional advances into classical science, coins, and art."
+        }
+      ],
+      "retentionPrompt": "Decide Rudradaman's tax policy, test cross-cultural evidence, and pinpoint Kallanai.",
+      "retentionCards": [
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c7-reorg-dil-01"
+        },
+        {
+          "type": "bias-decoder",
+          "cardId": "corr-c7-reorg-02"
+        },
+        {
+          "type": "route-weaver",
+          "customCard": {
+            "prompt": "Pinpoint Kallanai in the Kaveri delta, where Karikala Chola built his ancient stone diversion dam.",
+            "basemap": "india-physical-relief",
+            "mode": "pinpoint",
+            "targetPointId": "mp-reorg-kallanai",
+            "toleranceKm": 160,
+            "takeaway": "Kallanai across the Kaveri demonstrates enduring Sangam-era hydraulic ingenuity.",
+            "examFact": "Kallanai (Grand Anicut) sits near Tiruchirappalli where the Kaveri splits into delta branches."
+          }
+        }
+      ],
+      "takeaway": {
+        "id": "c7-reorg-l3-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Shungas, Chedis, Satavahanas, Indo-Greeks, Shakas, Kushans, and Sangam kingdoms shaped a multipolar India.",
+          "Guild patronage, Gandhara-Mathura art, and Rudradaman's Sanskrit prose show rich cultural exchange.",
+          "Kallanai irrigation and Indo-Roman monsoon voyages powered enduring regional prosperity."
+        ],
+        "examPrecisionNote": "Cross-Chapter Link: Continue to Part 1 Ch. 7 ('The Gupta Era') to explore Nalanda, Aryabhata, and classical art."
+      }
+    }
+  ]
+}

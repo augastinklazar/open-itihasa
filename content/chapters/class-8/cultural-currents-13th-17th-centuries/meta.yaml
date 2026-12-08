@@ -1,0 +1,51 @@
+id: "c8-p2-ch08-cultural-currents"
+slug: "cultural-currents-13th-17th-centuries"
+grade: 8
+book: "Exploring Society: India and Beyond (Part 2)"
+chapterNumber: "Part 2 Ch. 8"
+title: "Cultural Currents (13th-17th Centuries)"
+subtitle: "Bhakti Voices, Sufi Khanqahs, Regional Literatures & Musical Synthesis"
+theme: "Our Cultural Heritage and Knowledge Traditions"
+era: "1200 CE - 1700 CE"
+yearRange: [1200, 1700]
+region: "Pandharpur, Delhi, Varanasi, Amritsar, Assam, Kashmir, and Hampi"
+syllabus_track: "ncf_se_2026"
+edition_status: "under_revision"
+statusNote: "Advisory: Part 2 volume under revision following NCERT's Supreme Court Judiciary-chapter recall; Bhakti and regional literary sources remain verified."
+competencies:
+  - "NCF-C2.3"
+  - "SEIXAS-PERSPECTIVES"
+archetypes:
+  - "source-detective"
+  - "timeline"
+  - "retrieval"
+  - "chronicle"
+  - "map-cartography"
+bigSixFocus:
+  - "perspective"
+  - "continuity_change"
+  - "evidence"
+plateIds:
+  - "kabir-bhakti-manuscript"
+  - "vijayanagara-lotus-mahal"
+estimatedMinutes: 30
+citations:
+  - title: "The Bijak of Kabir & North Indian Bhakti Manuscript Traditions (Adi Granth 1604 / Panchvani)"
+    authorOrBody: "Linda Hess & Shukdev Singh (tr.); Guru Arjan Dev (1604 Adi Granth)"
+    archiveOrPublisher: "Oxford University Press / Shiromani Gurdwara Parbandhak Committee"
+    yearOrEdition: "1604 CE (2002 critical edition)"
+  - title: "Nizam ad-din Awliya: Morals for the Heart (Fawa'id al-Fu'ad, 1308–1322)"
+    authorOrBody: "Bruce B. Lawrence (tr.) / Nizamuddin Auliya & Amir Hasan Sijzi"
+    archiveOrPublisher: "Paulist Press (Classics of Western Spirituality)"
+    yearOrEdition: "1322 CE (1992 translation)"
+  - title: "Sufis of Bijapur, 1300–1700: Social Roles of Sufis in Medieval India"
+    authorOrBody: "Richard M. Eaton"
+    archiveOrPublisher: "Princeton University Press"
+    yearOrEdition: "1978"
+  - title: "Sankaradeva: His Life and Times (Ekasarana Dharma & Assam Satras)"
+    authorOrBody: "Maheswar Neog"
+    archiveOrPublisher: "Motilal Banarsidass / Gauhati University"
+    yearOrEdition: "1965"
+examTags:
+  - "NCF-SE-2026"
+  - "Under-Revision"

@@ -1,0 +1,194 @@
+{
+  "chapterId": "c6-ch07-cultural-roots",
+  "sparkHook": "Why did sages dissolve salt in water, monks teach in street Prakrit, and sculptors carve tree spirits on stupa gates?",
+  "eraTag": "c. 1500–200 BCE",
+  "crossLinks": [
+    {
+      "chapterId": "c6-ch08-unity-in-diversity",
+      "grade": 6,
+      "slug": "unity-in-diversity",
+      "title": "Unity in Diversity, or 'Many in the One'",
+      "relation": "Traces how philosophical pluralism translated into shared festivals, textiles, and epic retellings."
+    },
+    {
+      "chapterId": "c7-p1-ch04-new-beginnings",
+      "grade": 7,
+      "slug": "new-beginnings-cities-and-states",
+      "title": "New Beginnings: Cities and States",
+      "relation": "Examines the urban Mahajanapada towns where Buddhist and Jain assemblies flourished."
+    }
+  ],
+  "timeGlitches": [
+    {
+      "id": "c6-cr-tg-01",
+      "statement": "Around 528 BCE, Siddhartha Gautama printed pocket paper pamphlets in Sarnath to teach the Eightfold Path.",
+      "glitchToken": "printed pocket paper pamphlets",
+      "correction": "The Buddha taught orally in Magadhi/Pali; his followers preserved discourses orally in councils before writing them on palm leaves centuries later.",
+      "eraLabel": "c. 528 BCE",
+      "takeaway": "Early Buddhist teachings travelled orally through monastic sanghas centuries before paper printing.",
+      "examFact": "The Pali Tripitaka was preserved orally for centuries before being written down in Sri Lanka (1st c. BCE).",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c6-cr-tg-02",
+      "statement": "In the 7th century BCE, Upanishadic scholars forbade women like Gargi from asking questions in royal assemblies.",
+      "glitchToken": "forbade women like Gargi from asking",
+      "correction": "The Brihadaranyaka Upanishad famously records women philosophers like Gargi Vachaknavi and Maitreyi questioning sages publicly.",
+      "eraLabel": "c. 700 BCE",
+      "takeaway": "Upanishadic texts preserve lively debates featuring women thinkers such as Gargi and Maitreyi.",
+      "examFact": "Gargi debated Yajnavalkya in King Janaka's Videha assembly in the Brihadaranyaka Upanishad.",
+      "bigSixTag": "perspective"
+    }
+  ],
+  "dominoChains": [
+    {
+      "id": "c6-cr-dc-01",
+      "title": "How Spoken Languages Broadened Ethics",
+      "cause": "Vedic ritual manuals grow complex and limited to specialist Sanskrit chanters",
+      "catalyst": "Buddha and Mahavira preach compassion and ahimsa in everyday Pali and Prakrit",
+      "consequence": "Artisans, merchants, and householders join monastic sanghas across cities",
+      "distractors": [
+        "All Ganga towns close their bazaars permanently",
+        "Bronze tools replace iron ploughs across Bihar"
+      ],
+      "takeaway": "Preaching in everyday Pali and Prakrit opened Shramana ethics to broad urban and rural communities.",
+      "examFact": "Craft guilds and householders funded stupas like Sanchi and Bharhut through small collective donations.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c6-cr-dc-02",
+      "title": "Blending Folk Ecology With Monastic Art",
+      "cause": "Local villages revere sacred trees, rivers, and forest guardian spirits",
+      "catalyst": "Stone carvers decorate Sanchi gateways with shalabhanjika tree motifs and Jataka stories",
+      "consequence": "Living ecological reverence weaves directly into India's classical monument heritage",
+      "distractors": [
+        "Forest groves are paved over with kiln bricks",
+        "Carvers eliminate every animal and plant figure"
+      ],
+      "takeaway": "Folk nature traditions and classical monastic art enriched each other rather than existing apart.",
+      "examFact": "Yakshis and bodhi trees on Sanchi toranas bridge pre-Buddhist folk nature cults and Buddhist memory.",
+      "bigSixTag": "continuity_change"
+    }
+  ],
+  "meanwhileWorld": [
+    {
+      "id": "c6-cr-mw-01",
+      "anchorTitle": "Buddha, Mahavira & Upanishadic Debates in India",
+      "anchorYearLabel": "c. 550–500 BCE",
+      "anchorRegion": "Eastern Ganga Plain",
+      "prompt": "During the 6th century BCE, as Buddha and Mahavira taught in India, who shaped ethics in China?",
+      "contemporaryMatch": "Confucius and Laozi teach moral harmony and the Way (Dao) in China",
+      "distractors": [
+        "Mughal painters illustrate the Ain-i-Akbari",
+        "Roman legions build Hadrian's Wall in Britain",
+        "Harappans construct Lothal's brick tidal dock"
+      ],
+      "takeaway": "The 6th century BCE saw simultaneous ethical awakenings in India, China, and Greece.",
+      "examFact": "Historians sometimes call the mid-1st millennium BCE the 'Axial Age' of philosophical renewal.",
+      "bigSixTag": "significance"
+    },
+    {
+      "id": "c6-cr-mw-02",
+      "anchorTitle": "Carving of Sanchi Stupa Stone Gateways",
+      "anchorYearLabel": "c. 100 BCE – 50 CE",
+      "anchorRegion": "Malwa / Vidisha",
+      "prompt": "Around the 1st century BCE, while guilds carved Sanchi's stone toranas, what connected Mediterranean to South India?",
+      "contemporaryMatch": "Roman ships ride monsoon winds to trade wine amphorae at Arikamedu and Muziris",
+      "distractors": [
+        "Meiji engineers open the Shimbashi railway",
+        "Bhimbetka Paleolithic toolmakers chip quartzite cores",
+        "Gandhi leads the 1930 Dandi Salt March"
+      ],
+      "takeaway": "Sanchi's post-Mauryan prosperity coincided with booming Indo-Roman monsoon trade.",
+      "examFact": "Vidisha's ivory-workers guild financed stone relief work on Sanchi's Southern Torana.",
+      "bigSixTag": "continuity_change"
+    }
+  ],
+  "broadsheetForges": [
+    {
+      "id": "c6-cr-bf-01",
+      "prompt": "Assemble the record of Sarnath's first Buddhist discourse.",
+      "correctHeadline": "Siddhartha Gautama Teaches Middle Path at Sarnath Deer Park",
+      "correctLocation": "Sarnath, near Kashi",
+      "correctQuote": "Avoid extremes of indulgence and harsh self-torture; practice compassion and mindfulness.",
+      "headlineDistractors": [
+        "British Salt Act Criminalizes Sea Panning",
+        "Darius I Carves Hindush at Naqsh-e-Rustam"
+      ],
+      "locationDistractors": [
+        "Lothal Tidal Dock, Gujarat",
+        "Frankfurt Paulskirche, Germany"
+      ],
+      "quoteDistractors": [
+        "Sixteen sandstone tanks caught seasonal rains.",
+        "Ten-year price tables standardized zabt taxes."
+      ],
+      "takeaway": "Sarnath marks the turning of the Dharmachakra and the birth of the Buddhist Sangha.",
+      "examFact": "Buddhist tradition remembers the Sarnath sermon as Dharmachakrapravartana.",
+      "bigSixTag": "significance"
+    },
+    {
+      "id": "c6-cr-bf-02",
+      "prompt": "Assemble the philosophical bulletin on Jain ethics.",
+      "correctHeadline": "Vardhamana Mahavira Champions Ahimsa and Many-Sided Truth",
+      "correctLocation": "Vaishali / Kundagrama, Bihar",
+      "correctQuote": "Harm no living being in thought, word, or deed, and respect varied viewpoints.",
+      "headlineDistractors": [
+        "East India Company Auctions Bengal Estates",
+        "Rajendra Chola Sends Fleet Across Sumatra"
+      ],
+      "locationDistractors": [
+        "Mainz Printing Workshop, Rhineland",
+        "Khadir Bet, Great Rann of Kutch"
+      ],
+      "quoteDistractors": [
+        "Uniform 1:2:4 bricks sealed every street drain.",
+        "Movable metal letters pressed forty-two lines."
+      ],
+      "takeaway": "Jain ethics anchored non-violence (ahimsa) and intellectual humility (anekantavada) across India.",
+      "examFact": "Mahavira was the 24th Jain Tirthankara, born at Kundagrama near Vaishali in the 6th century BCE.",
+      "bigSixTag": "perspective"
+    }
+  ],
+  "dilemmaCards": [
+    {
+      "id": "c6-cr-dil-01",
+      "roleTitle": "Videha Assembly Moderator",
+      "scenario": "Elders argue over whether a young woman scholar, Gargi, should be allowed to cross-examine senior sages in King Janaka's philosophical court.",
+      "leftChoice": "Welcome Gargi's questions as essential to testing truth openly",
+      "rightChoice": "Bar women and younger seekers from speaking in the assembly",
+      "leftEffects": { "legitimacy": 16, "treasury": 0, "stability": 14 },
+      "rightEffects": { "legitimacy": -16, "treasury": 0, "stability": -12 },
+      "historicalPath": "left",
+      "takeaway": "Upanishadic assemblies valued sharp questioning from diverse voices including Gargi and Maitreyi.",
+      "examFact": "The Brihadaranyaka Upanishad records Gargi's famous debate with Yajnavalkya.",
+      "bigSixTag": "perspective"
+    },
+    {
+      "id": "c6-cr-dil-02",
+      "roleTitle": "6th-Century BCE Monastery Teacher",
+      "scenario": "Town weavers and potters ask to learn your ethical teachings, though they only understand everyday Magadhi Prakrit and cannot read formal Sanskrit.",
+      "leftChoice": "Preach in everyday spoken Prakrit so all householders can participate",
+      "rightChoice": "Restrict lessons strictly to specialists trained in formal chants",
+      "leftEffects": { "legitimacy": 16, "treasury": 4, "stability": 15 },
+      "rightEffects": { "legitimacy": -15, "treasury": -4, "stability": -12 },
+      "historicalPath": "left",
+      "takeaway": "Teaching in Pali and Prakrit transformed ethical philosophy into a mass movement.",
+      "examFact": "Buddhist and Jain canons were first transmitted in Pali and Ardhamagadhi Prakrit.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c6-cr-dil-03",
+      "roleTitle": "Sanchi Stone Guild Master",
+      "scenario": "A donor asks whether to carve only geometric wheels on the stupa gateway or include traditional village tree-spirits (yakshis) and forest animals.",
+      "leftChoice": "Carve both Dharmachakra emblems and local yakshi tree-spirits together",
+      "rightChoice": "Chisel away every folk forest symbol from the stone gateway",
+      "leftEffects": { "legitimacy": 14, "treasury": 6, "stability": 14 },
+      "rightEffects": { "legitimacy": -14, "treasury": -4, "stability": -10 },
+      "historicalPath": "left",
+      "takeaway": "Sanchi's art endures precisely because it united monastic ideals with living folk traditions.",
+      "examFact": "Sanchi Stupa's four toranas feature yakshis, elephants, lions, and Jataka reliefs.",
+      "bigSixTag": "continuity_change"
+    }
+  ]
+}

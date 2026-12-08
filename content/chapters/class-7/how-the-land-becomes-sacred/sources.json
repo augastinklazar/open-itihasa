@@ -1,0 +1,132 @@
+{
+  "chapterId": "c7-p1-ch08-land-becomes-sacred",
+  "sources": [
+    {
+      "id": "src-c7-sc-sanchi-pilgrimage",
+      "title": "Sanchi Hilltop Sanctuary & Subcontinental Donor Pilgrimage Network",
+      "type": "monument",
+      "dateLabel": "c. 3rd Century BCE – 12th Century CE",
+      "origin": "Sanchi / Vidisha (Madhya Pradesh)",
+      "plateId": "sanchi-torana",
+      "excerpt": "Perched along the Betwa river crossroads linking north India to the Deccan, Sanchi's stupas and viharas drew travelling monks, nuns, and lay pilgrims from Ujjayini, Mathura, and southern towns for more than fourteen centuries.",
+      "translationNote": "Archaeological synthesis of pilgrimage votive inscriptions and sacred landscape placement.",
+      "provenance": "Sanchi UNESCO WHC #524 & ASI Epigraphy.",
+      "sourceCitation": "UNESCO WHC No. 524; Diana L. Eck, India: A Sacred Geography (2012).",
+      "reliabilityPrompt": "Why were major sacred sites like Sanchi, Bodh Gaya, and Prayagraj frequently located along river junctions or mountain crossroads?",
+      "biasIndicators": [
+        "Stone stupas and temples survive clearly, whereas humble wooden rest-houses (dharmashalas) along pilgrim footpaths vanished.",
+        "Written pilgrim guides focus on major circuits while local village sacred groves relied on oral stewardship."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-sc-pradakshina",
+          "x": 400,
+          "y": 350,
+          "radius": 52,
+          "label": "Circumambulatory Path (Pradakshinapatha)",
+          "detail": "Pilgrims walked clockwise around the stupa dome, turning physical movement across space into spiritual reflection.",
+          "bigSix": "perspective",
+          "clue": "Connect walking around a shrine with walking across subcontinental circuits."
+        },
+        {
+          "id": "hs-sc-donors",
+          "x": 275,
+          "y": 310,
+          "radius": 45,
+          "label": "Travellers' Votive Carvings",
+          "detail": "Short Brahmi inscriptions name distant donor hometowns, mapping ancient pilgrimage networks across India.",
+          "bigSix": "evidence",
+          "clue": "Inscriptions prove pilgrims travelled hundreds of kilometres."
+        }
+      ],
+      "bigSix": ["perspective", "evidence", "continuity_change"]
+    },
+    {
+      "id": "src-c7-sc-nalanda-sacred-circuit",
+      "title": "Magadha Sacred & Scholarly Circuit (Bodh Gaya – Rajgir – Nalanda)",
+      "type": "monument",
+      "dateLabel": "c. 5th–12th Century CE",
+      "origin": "Nalanda & Bodh Gaya (Bihar)",
+      "plateId": "nalanda-gupta-coin",
+      "excerpt": "Chinese monks Faxian (5th c. CE) and Xuanzang (7th c. CE) traced sacred Buddhist geographies across Lumbini, Bodh Gaya's Mahabodhi tree, Sarnath, and Nalanda Mahavihara—showing how natural trees, riverbanks, and monasteries anchored trans-Asian pilgrimage.",
+      "translationNote": "Historical synthesis of UNESCO WHC #1056 (Bodh Gaya) and #1502 (Nalanda) pilgrimage routes.",
+      "provenance": "ASI Archaeological Surveys of Bodh Gaya and Nalanda; Tang & Jin travelogues.",
+      "sourceCitation": "UNESCO WHC No. 1056 (Mahabodhi, 2002) & No. 1502 (Nalanda, 2016); Madhav Gadgil & V. D. Vartak on Sacred Groves (1976).",
+      "reliabilityPrompt": "What connects the sacred Bodhi tree at Bodh Gaya with community-protected Devrai, Kavu, and Sarna sacred groves across India?",
+      "biasIndicators": [
+        "Foreign Buddhist chronicles highlight monastic landmarks more than rural tribal sacred-grove traditions."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-sc-nalanda-plan",
+          "x": 575,
+          "y": 285,
+          "radius": 55,
+          "label": "Pilgrimage & Learning Complex",
+          "detail": "Monasteries and water tanks around Nalanda hosted pilgrims from Sri Lanka, Tibet, China, and Java.",
+          "bigSix": "significance",
+          "clue": "Sacred journeys carried manuscripts and artistic styles across Asia."
+        },
+        {
+          "id": "hs-sc-sacred-ecology",
+          "x": 215,
+          "y": 245,
+          "radius": 45,
+          "label": "Patronage of Living Shrines",
+          "detail": "Royal endowments and village stewardship alike preserved sacred trees, ponds, and rest-houses along pilgrim tracks.",
+          "bigSix": "continuity_change",
+          "clue": "Compare royal temple patronage with rural sacred-grove protection."
+        }
+      ],
+      "bigSix": ["significance", "continuity_change"]
+    }
+  ],
+  "corroborations": [
+    {
+      "id": "corr-c7-sc-01",
+      "prompt": "How do India's sacred groves (Devrai, Kavu, Oran, Sarna) connect cultural heritage with modern ecology?",
+      "sourceIds": ["src-c7-sc-sanchi-pilgrimage", "src-c7-sc-nalanda-sacred-circuit"],
+      "claim": "Viewing patches of forest and water springs as sacred functioned as community-led ecological conservation.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Social rules prohibiting logging and hunting inside sacred groves preserved endemic biodiversity, medicinal herbs, and clean springs for centuries.",
+          "isCorrect": true,
+          "feedback": "Correct! Biologists Madhav Gadgil and V. D. Vartak documented how sacred groves act as living biodiversity refuges.",
+          "bigSixTag": "continuity_change"
+        },
+        {
+          "id": "opt-b",
+          "text": "Sacred groves were clear-cut every decade to build brick factories.",
+          "isCorrect": false,
+          "feedback": "Incorrect. Cultural reverence protected sacred groves specifically from logging and extraction.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "NCF-C2.2"
+    },
+    {
+      "id": "corr-c7-sc-02",
+      "prompt": "Why do historians study multi-faith pilgrimage routes—Buddhist, Jain, Hindu, Sikh, and Sufi—when examining Indian cultural integration?",
+      "sourceIds": ["src-c7-sc-sanchi-pilgrimage", "src-c7-sc-nalanda-sacred-circuit"],
+      "claim": "Pilgrimage networks connected distant mountains, rivers, and coasts into a shared cultural geography.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Travelling across north-south and east-west pilgrimage circuits fostered shared hospitality, language exchange, and awareness of diverse landscapes.",
+          "isCorrect": true,
+          "feedback": "Exact! Long-distance pilgrimage wove local places into a pan-Indian mental map.",
+          "bigSixTag": "perspective"
+        },
+        {
+          "id": "opt-b",
+          "text": "Pilgrims travelled only by railway after 1950.",
+          "isCorrect": false,
+          "feedback": "Incorrect. Pilgrims walked across mountain and river networks for over two millennia before railways.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "SEIXAS-PERSPECTIVES"
+    }
+  ]
+}

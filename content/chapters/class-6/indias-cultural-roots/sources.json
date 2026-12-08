@@ -1,0 +1,133 @@
+{
+  "chapterId": "c6-ch07-cultural-roots",
+  "sources": [
+    {
+      "id": "src-c6-cr-vedic-pgw",
+      "title": "Rigvedic Pluralism & Upper Ganga Painted Grey Ware Settlement Horizon",
+      "type": "manuscript",
+      "dateLabel": "c. 1500–600 BCE",
+      "origin": "Sapta Sindhu & Upper Ganga-Yamuna Doab (Kashi / Hastinapur)",
+      "plateId": "vedic-pgw-kashi-jar",
+      "excerpt": "Composed and memorized with strict pitch accents across centuries before being written down, Rigvedic hymns declare 'Ekam sat vipra bahudha vadanti'—truth is one, though wise teachers describe it in many ways—paralleling early Iron Age settlements.",
+      "translationNote": "Rigveda Mandala 1, Hymn 164.46 alongside ASI Painted Grey Ware (Period II) stratigraphic context.",
+      "provenance": "Oral Vedic Shakha transmission corpus & ASI Upper Ganga ceramic stratigraphy.",
+      "sourceCitation": "Upinder Singh, A History of Ancient and Early Medieval India (2008); B. B. Lal, Ancient India Nos. 10–11 (ASI, 1954–55).",
+      "reliabilityPrompt": "How did oral memorization rules preserve Vedic verses accurately for over a thousand years before palm-leaf writing?",
+      "biasIndicators": [
+        "Vedic hymns reflect priestly and warrior-pastoral elites more clearly than non-Vedic forest or artisan groups.",
+        "Oral recitations were committed to manuscripts many centuries after their composition."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-cr-pgw-dish",
+          "x": 250,
+          "y": 240,
+          "radius": 50,
+          "label": "Upper Ganga Ceramic Horizon",
+          "detail": "Painted Grey Ware settlements at Hastinapur and Kashi coincide with late Vedic and Upanishadic philosophical centres.",
+          "bigSix": "evidence",
+          "clue": "Connect Kashi and Videha with Upanishadic royal courts."
+        },
+        {
+          "id": "hs-cr-strata",
+          "x": 580,
+          "y": 290,
+          "radius": 52,
+          "label": "Transition to Urban NBPW",
+          "detail": "Moving up the stratigraphic column into NBPW cities mirrors the rise of Buddhism and Jainism in thriving urban towns.",
+          "bigSix": "continuity_change",
+          "clue": "Notice how urban markets fostered debate among diverse thinkers."
+        }
+      ],
+      "bigSix": ["perspective", "evidence", "continuity_change"]
+    },
+    {
+      "id": "src-c6-cr-sanchi-shramana",
+      "title": "Sanchi Stupa No. 1 Gateways & Shramana Ethical Carvings",
+      "type": "monument",
+      "dateLabel": "c. 3rd Century BCE – 1st Century CE",
+      "origin": "Sanchi / Vidisha (Madhya Pradesh)",
+      "plateId": "sanchi-torana",
+      "excerpt": "Carved sandstone toranas at Sanchi depict Jataka tales of compassion alongside folk tree-spirits (yakshis) and collective guild gifts, illustrating how Buddhist and Shramana values blended with popular Indian traditions.",
+      "translationNote": "Clean-room iconographic reading of Sanchi Stupa No. 1 gateways documented by ASI.",
+      "provenance": "Buddhist Monuments at Sanchi, UNESCO World Heritage Site No. 524.",
+      "sourceCitation": "Sir John Marshall & A. Foucher, The Monuments of Sanchi (ASI, 1940); UNESCO WHC No. 524.",
+      "reliabilityPrompt": "Why do yakshis (tree spirits) and elephants appear beside Buddhist emblems on Sanchi's gateways?",
+      "biasIndicators": [
+        "Stone monuments preserve prosperous urban donor traditions while humble wooden shrines perished.",
+        "Early Buddhist art used aniconic symbols (wheel, Bodhi tree, footprints) before sculpted Buddha statues appeared."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-cr-sanchi-wheel",
+          "x": 400,
+          "y": 140,
+          "radius": 44,
+          "label": "Dharmachakra (Wheel of Dhamma)",
+          "detail": "Symbolizes the Buddha's first teaching at Sarnath setting the wheel of ethical conduct in motion.",
+          "bigSix": "significance",
+          "clue": "Recall the Four Noble Truths and Eightfold Path."
+        },
+        {
+          "id": "hs-cr-sanchi-yakshi",
+          "x": 275,
+          "y": 310,
+          "radius": 42,
+          "label": "Shalabhanjika Tree-Spirit & Guild Reliefs",
+          "detail": "Folk reverence for fertile trees and forest life was woven directly into sandstone monastic brackets.",
+          "bigSix": "continuity_change",
+          "clue": "Observe how folk motifs merged with monastic art."
+        }
+      ],
+      "bigSix": ["evidence", "continuity_change", "perspective"]
+    }
+  ],
+  "corroborations": [
+    {
+      "id": "corr-c6-cr-01",
+      "prompt": "What do Sanchi Stupa's shalabhanjika tree-spirit brackets and Upanishadic dialogues together reveal about India's cultural roots?",
+      "sourceIds": ["src-c6-cr-vedic-pgw", "src-c6-cr-sanchi-shramana"],
+      "claim": "India's philosophical traditions evolved through dialogue with—and absorption of—diverse folk and regional practices.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Vedic, Upanishadic, Buddhist, Jain, and local nature traditions borrowed symbols and debated shared ethical questions over centuries.",
+          "isCorrect": true,
+          "feedback": "Correct! Sanchi weaves folk tree reverence with Buddhist symbolism, echoing centuries of cultural exchange.",
+          "bigSixTag": "continuity_change"
+        },
+        {
+          "id": "opt-b",
+          "text": "Monastic builders destroyed every folk motif and used only abstract geometry.",
+          "isCorrect": false,
+          "feedback": "Incorrect. Sanchi's toranas famously preserve vibrant yakshis, animals, and folk scenes.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "NCF-C2.1"
+    },
+    {
+      "id": "corr-c6-cr-02",
+      "prompt": "Why did both Siddhartha Gautama (Buddha) and Vardhamana Mahavira teach in everyday Prakrit/Pali rather than restricting philosophy to ritual Sanskrit?",
+      "sourceIds": ["src-c6-cr-sanchi-shramana"],
+      "claim": "Accessible spoken languages opened ethical reflection to merchants, artisans, women, and householders.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Teaching in local spoken languages made non-violence, mindfulness, and monastic debate accessible beyond hereditary ritual specialists.",
+          "isCorrect": true,
+          "feedback": "Exact! Everyday language and rejection of rigid birth-privilege widened community participation.",
+          "bigSixTag": "perspective"
+        },
+        {
+          "id": "opt-b",
+          "text": "Because spoken Prakrit was legally required by imperial police in 550 BCE.",
+          "isCorrect": false,
+          "feedback": "Incorrect. The Mauryan Empire did not exist in the 6th century BCE; teachers chose spoken tongues to reach ordinary people.",
+          "bigSixTag": "cause_consequence"
+        }
+      ],
+      "examTag": "SEIXAS-PERSPECTIVES"
+    }
+  ]
+}

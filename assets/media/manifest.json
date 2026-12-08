@@ -1,5 +1,5 @@
 {
-  "version": "2026-27.1",
+  "version": "2026-27.2",
   "plates": [
     {
       "id": "harappan-unicorn-seal",
@@ -56,7 +56,11 @@
       "era": "c. 268–232 BCE",
       "region": "Girnar (Gujarat) & Sarnath (Uttar Pradesh)",
       "chapterIds": [
+        "c6-ch04-timeline-sources",
+        "c6-ch05-india-that-is-bharat",
         "c7-p1-ch05-rise-of-empires",
+        "c7-p1-ch07-gupta-era",
+        "c9-p1-ch05-state-society-1000ce",
         "c12-t02-kings-farmers-towns"
       ],
       "license": "CC0-1.0",
@@ -73,7 +77,12 @@
       "region": "Vidisha / Sanchi (Madhya Pradesh)",
       "chapterIds": [
         "c6-ch07-cultural-roots",
+        "c6-ch08-unity-in-diversity",
+        "c7-p1-ch05-rise-of-empires",
         "c7-p1-ch06-age-of-reorganisation",
+        "c7-p1-ch08-land-becomes-sacred",
+        "c8-p2-ch03-indian-architecture",
+        "c12-t03-kinship-caste-class",
         "c12-t04-thinkers-beliefs-buildings"
       ],
       "license": "CC0-1.0",
@@ -89,9 +98,13 @@
       "era": "c. 985–1044 CE",
       "region": "Kaveri Delta / Thanjavur (Tamil Nadu)",
       "chapterIds": [
+        "c7-p1-ch06-age-of-reorganisation",
         "c7-p2-ch03-empires-6th-10th",
         "c7-p2-ch04-turning-tides",
-        "c8-p2-ch03-indian-architecture"
+        "c7-p2-ch05-home-to-many",
+        "c8-p2-ch03-indian-architecture",
+        "c9-p2-ch03-resistance-resilience",
+        "c12-t06-bhakti-sufi-traditions"
       ],
       "license": "CC-BY-SA-4.0",
       "source_url": "https://commons.wikimedia.org/wiki/Category:Chola_bronzes",
@@ -106,7 +119,9 @@
       "era": "14th–16th Century CE",
       "region": "Tungabhadra Basin / Hampi (Karnataka)",
       "chapterIds": [
+        "c8-p1-ch02-reshaping-political-map",
         "c8-p2-ch03-indian-architecture",
+        "c8-p2-ch08-cultural-currents",
         "c9-p2-ch03-resistance-resilience",
         "c12-t07-vijayanagara"
       ],
@@ -139,7 +154,10 @@
       "era": "1818–1905 CE",
       "region": "Calcutta, Poona & Madras Presidencies",
       "chapterIds": [
-        "c10-ch05-print-culture"
+        "c10-ch02-nationalism-india",
+        "c10-ch04-age-of-industrialisation",
+        "c10-ch05-print-culture",
+        "c12-t11-mahatma-gandhi"
       ],
       "license": "CC0-1.0",
       "source_url": "https://commons.wikimedia.org/wiki/Category:History_of_printing_in_India",
@@ -171,6 +189,7 @@
       "era": "c. 3200–2400 BCE",
       "region": "Southern Mesopotamia (Uruk)",
       "chapterIds": [
+        "c9-p1-ch04-early-humans",
         "c11-t01-writing-city-life"
       ],
       "license": "CC0-1.0",
@@ -195,6 +214,213 @@
       "attribution": "Open Itihasa Cartography & Archival Illustration Desk (Original composite study of Magadhan coinage, Singhbhum iron implements, and river transport)",
       "accession_id": "OI-ARCH-012",
       "alt_text": "Three-panel archival plate showing an irregular cut-silver punch-marked karshapana coin bearing five Mauryan-era symbols, a socketed forged iron ploughshare from the Singhbhum ore belt, and a flat-bottomed Ganga river cargo barge."
+    },
+    {
+      "id": "bhimbetka-rock-shelter",
+      "file": "plates/bhimbetka-rock-shelter.svg",
+      "title": "Bhimbetka Vindhyan Rock Shelter & Mineral Pigment Stratigraphy",
+      "era": "c. 10,000–1500 BCE",
+      "region": "Raisen / Vindhya Range (Madhya Pradesh)",
+      "chapterIds": [
+        "c6-ch04-timeline-sources",
+        "c9-p1-ch04-early-humans",
+        "c12-t04-thinkers-beliefs-buildings"
+      ],
+      "license": "CC0-1.0",
+      "source_url": "https://whc.unesco.org/en/list/925/",
+      "attribution": "Open Itihasa Cartography & Archival Illustration Desk (Clean-room reconstruction after UNESCO WHC #925 and ASI Bhimbetka Shelter III F-23 survey)",
+      "accession_id": "OI-ARCH-013",
+      "alt_text": "Archival museum plate of a quartzite Bhimbetka rock shelter displaying superimposed Mesolithic red hematite bison and hunter motifs, linked white-ochre dancers, geometric chert microlith blades, and a mineral pigment palette with a 5 cm scale bar."
+    },
+    {
+      "id": "vedic-pgw-kashi-jar",
+      "file": "plates/vedic-pgw-kashi-jar.svg",
+      "title": "Painted Grey Ware (PGW) Bowl & Early Iron Age Ganga Stratigraphy",
+      "era": "c. 1200–500 BCE",
+      "region": "Upper Ganga-Yamuna Doab & Kashi (UP)",
+      "chapterIds": [
+        "c6-ch05-india-that-is-bharat",
+        "c6-ch07-cultural-roots",
+        "c7-p1-ch04-new-beginnings",
+        "c12-t03-kinship-caste-class"
+      ],
+      "license": "CC0-1.0",
+      "source_url": "https://commons.wikimedia.org/wiki/Category:Painted_Grey_Ware_culture",
+      "attribution": "Open Itihasa Cartography & Archival Illustration Desk (Clean-room ceramic profile and Hastinapur-Kashi stratigraphic column after ASI 1950–52 excavations)",
+      "accession_id": "OI-ARCH-014",
+      "alt_text": "Archival ceramic plate depicting the interior and cross-sectional profile of a wheel-thrown Painted Grey Ware dish with black manganese spirals and a 10 cm scale bar, paired with the three-period OCP, PGW/BRW, and NBPW stratigraphic column from Hastinapur and Kashi."
+    },
+    {
+      "id": "nalanda-gupta-coin",
+      "file": "plates/nalanda-gupta-coin.svg",
+      "title": "Gupta Gold Dinar (Lyrist Type) & Nalanda Mahavihara Quadrangle Plan",
+      "era": "c. 335–650 CE",
+      "region": "Middle Ganga Plain / Nalanda (Bihar)",
+      "chapterIds": [
+        "c7-p1-ch07-gupta-era",
+        "c7-p1-ch08-land-becomes-sacred",
+        "c7-p2-ch03-empires-6th-10th",
+        "c9-p1-ch05-state-society-1000ce"
+      ],
+      "license": "CC0-1.0",
+      "source_url": "https://whc.unesco.org/en/list/1502/",
+      "attribution": "Open Itihasa Cartography & Archival Illustration Desk (Clean-room study after Gupta gold dinar corpus and ASI/UNESCO WHC #1502 Nalanda Mahavihara plan)",
+      "accession_id": "OI-ARCH-015",
+      "alt_text": "Museum plate showing obverse and reverse faces of Samudragupta's gold dinar with the king playing a seven-stringed veena and Gupta Brahmi legend, paired with a 2 cm scale bar and the ASI brick quadrangle plan of Nalanda Mahavihara."
+    },
+    {
+      "id": "kabir-bhakti-manuscript",
+      "file": "plates/kabir-bhakti-manuscript.svg",
+      "title": "17th-Century Bhakti Manuscript Folio & Devotional Transmission",
+      "era": "15th–17th Century CE",
+      "region": "Varanasi, Amritsar & Rajasthan",
+      "chapterIds": [
+        "c7-p2-ch04-turning-tides",
+        "c7-p2-ch05-home-to-many",
+        "c8-p2-ch08-cultural-currents",
+        "c11-t03-nomadic-empires",
+        "c12-t05-eyes-of-travellers",
+        "c12-t06-bhakti-sufi-traditions"
+      ],
+      "license": "CC0-1.0",
+      "source_url": "https://commons.wikimedia.org/wiki/Category:Kabir",
+      "attribution": "Open Itihasa Cartography & Archival Illustration Desk (Clean-room pothi manuscript reconstruction comparing Bijak, Adi Granth 1604, and Kabir Granthavali traditions)",
+      "accession_id": "OI-ARCH-016",
+      "alt_text": "Archival plate reconstructing a 17th-century North Indian rag-paper pothi manuscript folio of Kabir's verses framed in double red and ochre rules with a central binding hole, paired with a comparison of the Bijak, Adi Granth, and Panchvani collections."
+    },
+    {
+      "id": "mughal-ain-miniature",
+      "file": "plates/mughal-ain-miniature.svg",
+      "title": "Ain-i-Akbari Agrarian Revenue Folio & Persian-Wheel Irrigation",
+      "era": "c. 1590–1598 CE",
+      "region": "Fatehpur Sikri / Lahore / Agra (Indo-Gangetic Plain)",
+      "chapterIds": [
+        "c8-p1-ch02-reshaping-political-map",
+        "c12-t08-peasants-zamindars-state",
+        "c12-t09-colonialism-countryside"
+      ],
+      "license": "CC0-1.0",
+      "source_url": "https://collections.vam.ac.uk/item/O9408",
+      "attribution": "Open Itihasa Cartography & Archival Illustration Desk (Clean-room folio diagram inspired by Victoria & Albert Museum Akbarnama MS I.S. 2-1896 and Ain-i-Akbari Book III)",
+      "accession_id": "OI-ARCH-017",
+      "alt_text": "Museum plate reconstructing a 1590s Mughal kitabkhana folio featuring an illuminated lapis-sky agrarian scene with a wooden Persian-wheel saqiya irrigating fields, paired with the fourfold Polaj, Parauti, Chachar, and Banjar revenue classification table."
+    },
+    {
+      "id": "calico-weaver-loom",
+      "file": "plates/calico-weaver-loom.svg",
+      "title": "Indian Pit-Loom Weaver & Coromandel Chintz Trade Specimen",
+      "era": "17th–19th Century CE",
+      "region": "Masulipatnam, Surat & Dhaka",
+      "chapterIds": [
+        "c6-ch08-unity-in-diversity",
+        "c8-p1-ch04-colonial-era",
+        "c10-ch03-making-global-world",
+        "c10-ch04-age-of-industrialisation",
+        "c12-t09-colonialism-countryside"
+      ],
+      "license": "CC0-1.0",
+      "source_url": "https://www.metmuseum.org/art/collection/search/453160",
+      "attribution": "Open Itihasa Cartography & Archival Illustration Desk (Original mechanical diagram of a ground pit loom and Coromandel mordant-dyed chintz study)",
+      "accession_id": "OI-ARCH-018",
+      "alt_text": "Technical museum plate presenting a cross-sectional diagram of a traditional Indian ground pit loom with warp beam, treadle pit, suspended reed, and flying shuttle alongside a madder-and-indigo Coromandel chintz floral swatch and notes on the 1700 and 1721 Calico Acts."
+    },
+    {
+      "id": "revolt-1857-proclamation",
+      "file": "plates/revolt-1857-proclamation.svg",
+      "title": "1857 Azamgarh Proclamation Broadside & North Indian Centres",
+      "era": "25 August 1857 CE",
+      "region": "Delhi, Awadh, Azamgarh & Central India",
+      "chapterIds": [
+        "c8-p1-ch04-colonial-era",
+        "c12-t10-rebels-and-raj"
+      ],
+      "license": "CC0-1.0",
+      "source_url": "https://commons.wikimedia.org/wiki/Category:Indian_Rebellion_of_1857",
+      "attribution": "Open Itihasa Cartography & Archival Illustration Desk (Clean-room archival summary of the 25 August 1857 Azamgarh Proclamation preserved in the Delhi Gazette)",
+      "accession_id": "OI-ARCH-019",
+      "alt_text": "Archival broadside reconstructing the five civic sections of the 25 August 1857 Azamgarh Proclamation addressed to zamindars, merchants, public servants, artisans, and religious scholars, paired with a schematic of Delhi, Meerut, Lucknow, Jhansi, and Azamgarh nodes."
+    },
+    {
+      "id": "europe-1848-charter",
+      "file": "plates/europe-1848-charter.svg",
+      "title": "1848 Frankfurt Paulskirche Constitutional Charter & European Allegory",
+      "era": "1789–1871 CE",
+      "region": "Frankfurt am Main & Continental Europe",
+      "chapterIds": [
+        "c10-ch01-nationalism-europe",
+        "c10-ch03-making-global-world",
+        "c11-t06-displacing-indigenous"
+      ],
+      "license": "CC0-1.0",
+      "source_url": "https://commons.wikimedia.org/wiki/Category:Paulskirchenverfassung",
+      "attribution": "Open Itihasa Cartography & Archival Illustration Desk (Clean-room diagram of the 1849 Frankfurt Paulskirche constitutional architecture and European chronology)",
+      "accession_id": "OI-ARCH-020",
+      "alt_text": "Archival plate depicting the 28 March 1849 Frankfurt Paulskirche constitutional charter outlining the Volkshaus, Staatenhaus, and fundamental rights catalogue, paired with a scale emblem and a 1789–1871 chronology covering the Zollverein and 1848 revolutions."
+    },
+    {
+      "id": "roman-amphora-mediterranean",
+      "file": "plates/roman-amphora-mediterranean.svg",
+      "title": "Roman Dressel 2-4 Amphora & Red Sea–Arikamedu Maritime Trade",
+      "era": "1st Century BCE – 2nd Century CE",
+      "region": "Mediterranean Basin, Red Sea & Coromandel Coast",
+      "chapterIds": [
+        "c11-t02-empire-three-continents",
+        "c11-t03-nomadic-empires",
+        "c12-t05-eyes-of-travellers"
+      ],
+      "license": "CC0-1.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Amphorae_in_the_British_Museum.jpg",
+      "attribution": "Open Itihasa Cartography & Archival Illustration Desk (Clean-room measured elevation of a Dressel 2-4 amphora and Arikamedu-Mediterranean trade corridor)",
+      "accession_id": "OI-ARCH-021",
+      "alt_text": "Museum plate showing a measured 95 cm Dressel 2-4 terracotta wine amphora with bifid double-rod handles, carinated shoulder, solid spike toe, and a 20 cm scale bar beside a route diagram from Ostia and Alexandria through Berenike to Muziris and Arikamedu."
+    },
+    {
+      "id": "gutenberg-renaissance-folio",
+      "file": "plates/gutenberg-renaissance-folio.svg",
+      "title": "Mainz 42-Line Royal Folio & European Knowledge Transition",
+      "era": "11th–16th Century CE",
+      "region": "Mainz, Florence & Western Europe",
+      "chapterIds": [
+        "c11-t04-three-orders",
+        "c11-t05-changing-cultural-traditions"
+      ],
+      "license": "CC0-1.0",
+      "source_url": "https://www.loc.gov/exhibits/gutenberg-bible/",
+      "attribution": "Open Itihasa Cartography & Archival Illustration Desk (Clean-room royal folio layout after Library of Congress / Mainz 42-line exemplar c. 1455)",
+      "accession_id": "OI-ARCH-022",
+      "alt_text": "Archival plate reconstructing a 43 by 30 cm Mainz 42-line two-column royal folio spread with an illuminated rubricated initial, paired with a structural comparison between the feudal Three Orders and Renaissance humanist print networks."
+    },
+    {
+      "id": "modern-east-asia-rail",
+      "file": "plates/modern-east-asia-rail.svg",
+      "title": "1872 Shimbashi–Yokohama Railway & East Asian Modernisation",
+      "era": "1868–1949 CE",
+      "region": "Tokyo–Yokohama, East Asia & Settler Frontiers",
+      "chapterIds": [
+        "c11-t06-displacing-indigenous",
+        "c11-t07-paths-modernisation"
+      ],
+      "license": "CC0-1.0",
+      "source_url": "https://commons.wikimedia.org/wiki/Category:Old_Shimbashi_Station",
+      "attribution": "Open Itihasa Cartography & Archival Illustration Desk (Original technical diagram of the 1872 Shimbashi–Yokohama 1067 mm gauge line and East Asian modernisation milestones)",
+      "accession_id": "OI-ARCH-023",
+      "alt_text": "Technical museum plate illustrating an 1872 steam locomotive elevation on the 29 km Shimbashi–Yokohama 1067 mm gauge railway alongside comparative milestones of Meiji Japan, Republican and post-1949 China, and railway settler-frontier displacement."
+    },
+    {
+      "id": "constitution-calligraphy-1949",
+      "file": "plates/constitution-calligraphy-1949.svg",
+      "title": "Illuminated Constitution of India Folio & Constituent Assembly (1946–1949)",
+      "era": "9 Dec 1946 – 26 Nov 1949 CE",
+      "region": "New Delhi / Santiniketan (India)",
+      "chapterIds": [
+        "c8-p2-ch02-long-road-independence",
+        "c12-t12-framing-constitution"
+      ],
+      "license": "CC0-1.0",
+      "source_url": "https://commons.wikimedia.org/wiki/Category:Constitution_of_India",
+      "attribution": "Open Itihasa Cartography & Archival Illustration Desk (Clean-room reconstruction inspired by Prem Behari Narain Raizada calligraphy and Nandalal Bose border design)",
+      "accession_id": "OI-ARCH-024",
+      "alt_text": "Archival museum plate reconstructing the illuminated Preamble folio of the Constitution of India adopted on 26 November 1949 with gold-bordered lotus medallions and italic calligraphy, paired with a 1946–1950 Constituent Assembly milestone register."
     }
   ]
 }

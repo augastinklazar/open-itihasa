@@ -1,0 +1,48 @@
+id: c7-p1-ch06-age-of-reorganisation
+slug: age-of-reorganisation
+grade: 7
+book: "Exploring Society: India and Beyond (Part 1)"
+chapterNumber: "Part 1 Ch. 6"
+title: "The Age of Reorganisation"
+subtitle: "Shungas, Satavahanas, Kharavela, Kushans & Sangam Kingdoms (c. 185 BCE–300 CE)"
+theme: "Tapestry of the Past"
+era: "Post-Mauryan & Sangam Era (c. 185 BCE – 300 CE)"
+yearRange: [-185, 300]
+region: "Deccan, Malwa, Northwest & Tamilakam"
+syllabus_track: ncf_se_2026
+edition_status: active
+competencies:
+  - NCF-C1.4
+  - SEIXAS-CONTINUITY
+archetypes:
+  - map-cartography
+  - timeline
+  - retrieval
+bigSixFocus:
+  - continuity_change
+  - evidence
+  - perspective
+plateIds:
+  - sanchi-torana
+  - chola-nataraja-bronze
+citations:
+  - title: "Hathigumpha Inscription of Kharavela & Junagadh Rock Inscription of Rudradaman (Epigraphia Indica Vol. VIII & XX)"
+    authorOrBody: "F. Kielhorn / K. P. Jayaswal & R. D. Banerji"
+    archiveOrPublisher: "Archaeological Survey of India (Epigraphia Indica)"
+    yearOrEdition: "1905 / 1929"
+    url: "https://asi.nic.in/"
+  - title: "Buddhist Monuments at Sanchi (World Heritage Site No. 524)"
+    authorOrBody: "Sir John Marshall / UNESCO World Heritage Centre"
+    archiveOrPublisher: "UNESCO / ASI"
+    yearOrEdition: "1989"
+    url: "https://whc.unesco.org/en/list/524/"
+  - title: "A History of South India from Prehistoric Times to the Fall of Vijayanagar"
+    authorOrBody: "K. A. Nilakanta Sastri"
+    archiveOrPublisher: "Oxford University Press"
+    yearOrEdition: "1955 / 4th ed."
+    url: "https://global.oup.com/"
+estimatedMinutes: 30
+examTags:
+  - NCF-SE-2026
+  - Middle-Stage
+  - UPSC-Foundation

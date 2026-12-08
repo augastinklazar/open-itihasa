@@ -1,0 +1,93 @@
+{
+  "chapterId": "c9-p1-ch04-early-humans",
+  "events": [
+    {
+      "id": "ev-bhimbetka-10000bce",
+      "year": -10000,
+      "yearLabel": "c. 10,000–4000 BCE",
+      "title": "Mesolithic Microliths & Bhimbetka Rock Art",
+      "summary": "Following earlier Palaeolithic occupation in Shelter III F-23, Mesolithic groups craft geometric chert microliths and paint hunting and communal dance scenes in red hematite and white kaolin.",
+      "region": "Vindhya Range (Madhya Pradesh)",
+      "bigSix": ["evidence", "continuity_change"],
+      "plateId": "bhimbetka-rock-shelter",
+      "causes": ["Holocene warming and shifting woodland game habitats"],
+      "consequences": ["Composite microlith tools and rich symbolic rock art"]
+    },
+    {
+      "id": "ev-mehrgarh-7000bce",
+      "year": -7000,
+      "yearLabel": "c. 7000–5500 BCE",
+      "title": "Neolithic Farming & Granaries at Mehrgarh",
+      "summary": "Communities on the Kachi Plain domesticate barley, wheat, and zebu cattle, building compartmented mud-brick storage structures centuries before fired pottery spreads.",
+      "region": "Kachi Plain (Balochistan) & Fertile Crescent",
+      "bigSix": ["cause_consequence", "significance"],
+      "causes": ["Seasonal wild-grain harvesting evolving into deliberate sowing and herding"],
+      "consequences": ["Sedentary villages, population growth, and surplus storage"]
+    },
+    {
+      "id": "ev-uruk-3200bce",
+      "year": -3200,
+      "yearLabel": "c. 3500–2800 BCE",
+      "title": "Urban Revolution & Proto-Cuneiform at Uruk",
+      "summary": "Canal irrigation along the Tigris-Euphrates supports dense cities; temple scribes press wedge-shaped barley tallies and sexagesimal numbers onto wet clay tablets.",
+      "region": "Southern Mesopotamia",
+      "bigSix": ["evidence", "cause_consequence"],
+      "plateId": "uruk-cuneiform-tablet",
+      "causes": ["Need to track grain rations, herds, and canal labour across large cities"],
+      "consequences": ["Earliest surviving phonetic-administrative writing system"]
+    },
+    {
+      "id": "ev-bronze-trade-2500bce",
+      "year": -2500,
+      "yearLabel": "c. 2600–1900 BCE",
+      "title": "Harappan, Egyptian & Mesopotamian Bronze Age Networks",
+      "summary": "Planned Indus cities (Mohenjo-daro, Dholavira, Lothal) trade carnelian and timber via Dilmun and Magan with Mesopotamia while Old Kingdom Egypt raises monumental stone complexes.",
+      "region": "Indus Basin, Gulf & Nile Valley",
+      "bigSix": ["continuity_change", "significance"],
+      "causes": ["Uneven distribution of copper, tin, lapis lazuli, and carnelian ores"],
+      "consequences": ["Standardised weights, seals, and long-distance maritime commerce"]
+    }
+  ],
+  "motifMatches": [
+    {
+      "id": "motif-microlith-haft",
+      "prompt": "Match Mesolithic geometric microliths to how they improved hunting efficiency.",
+      "leftItem": "Tiny 1–3 cm chert lunates and trapezes",
+      "rightItem": "Hafted into wooden or bone shafts as replaceable composite barbs",
+      "eraLabel": "c. 10,000–4000 BCE",
+      "explanation": "Lighter composite weapons suited agile woodland hunting after the Ice Age.",
+      "plateId": "bhimbetka-rock-shelter"
+    },
+    {
+      "id": "motif-cuneiform-ration",
+      "prompt": "Match Uruk's earliest clay tablets to their primary everyday function.",
+      "leftItem": "Ruled clay registers with barley sheaves and base-60 numerals",
+      "rightItem": "Auditing temple grain rations and work crew distributions",
+      "eraLabel": "c. 3200 BCE",
+      "explanation": "Economic bookkeeping drove the transition from tokens to proto-cuneiform script.",
+      "plateId": "uruk-cuneiform-tablet"
+    }
+  ],
+  "continuityCards": [
+    {
+      "id": "cc-stone-to-bronze",
+      "theme": "Tool Technology",
+      "statement": "Human toolkits evolved gradually across millennia—from heavy Palaeolithic hand-axes and Mesolithic composite microliths to Chalcolithic copper and alloyed tin-bronze.",
+      "classification": "change",
+      "periodStart": "10,000 BCE",
+      "periodEnd": "2000 BCE",
+      "evidence": "Bhimbetka Shelter III F-23 strata and Mature Harappan bronze/copper metallurgy.",
+      "bigSix": "continuity_change"
+    },
+    {
+      "id": "cc-river-floodplain-cities",
+      "theme": "Environmental Foundations",
+      "statement": "Independent Bronze Age urban civilisations in Mesopotamia, Egypt, and the Indus basin all relied on annual river silt replenishment and water management.",
+      "classification": "continuity",
+      "periodStart": "3500 BCE",
+      "periodEnd": "1900 BCE",
+      "evidence": "Euphrates-Tigris canals, Nile inundation calendars, and Harappan wells/reservoirs.",
+      "bigSix": "continuity_change"
+    }
+  ]
+}

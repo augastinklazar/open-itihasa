@@ -1,0 +1,476 @@
+{
+  "chapterId": "c12-t06-bhakti-sufi-traditions",
+  "version": "2026-27.4",
+  "crossChapterLinks": [
+    {
+      "chapterId": "c12-t05-eyes-of-travellers",
+      "grade": 12,
+      "slug": "through-the-eyes-of-travellers",
+      "title": "Through the Eyes of Travellers",
+      "relation": "Connects Ibn Battuta's Delhi Sultanate world with Chishti khanqahs and vernacular devotional mobility."
+    },
+    {
+      "chapterId": "c9-p2-ch03-resistance-resilience",
+      "grade": 9,
+      "slug": "resistance-and-resilience",
+      "title": "Resistance and Resilience (1000-1700 CE)",
+      "relation": "Deepens Guru Nanak and Guru Gobind Singh's Sikh community evolution through 1604–1706 scripture."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c12-bs-lesson-0",
+      "chapterId": "c12-t06-bhakti-sufi-traditions",
+      "grade": 12,
+      "slug": "bhakti-sufi-traditions",
+      "lessonIndex": 0,
+      "kind": "concept",
+      "title": "Tamil Hymns, Chola Bronzes & Basavanna",
+      "subtitle": "How Alvars, Nayanars, and Virashaivas transformed temple languages and social boundaries",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "c. 6th–12th Century CE",
+        "region": "Tamilakam & Karnataka",
+        "yearsAgoLabel": "About 1,100 years ago",
+        "hookQuestion": "How did vernacular songs by wandering saints reshape royal Chola temples and Kannada society?"
+      },
+      "blocks": [
+        {
+          "id": "c12-bs-l0-b1",
+          "kind": "story-beat",
+          "heading": "The Tamil Veda & Women Saints",
+          "body": "Between the sixth and ninth centuries, twelve Alvars (Vishnu devotees) and sixty-three Nayanars (Shiva devotees) sang in everyday Tamil, opposing caste pride. Women saints Andal and Karaikkal Ammaiyar carved bold devotional paths, while the Nalayira Divyaprabandham earned reverence equal to the Sanskrit Vedas.",
+          "glossaryTerms": ["Bhakti"],
+          "audioNarration": "Between the sixth and ninth centuries, twelve Alvars (Vishnu devotees) and sixty-three Nayanars (Shiva devotees) sang in everyday Tamil, opposing caste pride. Women saints Andal and Karaikkal Ammaiyar carved bold devotional paths, while the Nalayira Divyaprabandham earned reverence equal to the Sanskrit Vedas."
+        },
+        {
+          "id": "c12-bs-l0-b2",
+          "kind": "story-beat",
+          "heading": "Chola Bronzes & Virashaiva Vachanas",
+          "body": "Chola kings anchored royal authority in Bhakti—Parantaka I consecrated metal saint bronzes around 945 CE, and Rajaraja I supported Tevaram chanting at Thanjavur. Later in twelfth-century Karnataka, Basavanna's Virashaivas rejected caste, pollution, and child marriage through crisp Kannada vachanas.",
+          "glossaryTerms": ["Bhakti", "Tank Committee"],
+          "audioNarration": "Chola kings anchored royal authority in Bhakti—Parantaka I consecrated metal saint bronzes around 945 CE, and Rajaraja I supported Tevaram chanting at Thanjavur. Later in twelfth-century Karnataka, Basavanna's Virashaivas rejected caste, pollution, and child marriage through crisp Kannada vachanas."
+        },
+        {
+          "id": "c12-bs-l0-lens1",
+          "kind": "artifact-lens",
+          "title": "Inspect Chola Lost-Wax Bronzes & Brihadisvara Temple",
+          "plateId": "chola-nataraja-bronze",
+          "intro": "Examine how royal Chola metallurgy and temple endowments carried Bhakti saints into public civic ritual.",
+          "pins": [
+            {
+              "id": "pin-c12-bs-nataraja",
+              "x": 226,
+              "y": 287,
+              "label": "Processional Saint & Nataraja Bronzes",
+              "insight": "Parantaka I installed metal images of Appar, Sambandar, and Sundarar in Shiva temples so they travelled in street processions.",
+              "examNote": "Cast using lost-wax (cire-perdue) technique; Tevaram hymns were sung during royal rituals."
+            },
+            {
+              "id": "pin-c12-bs-vimana",
+              "x": 588,
+              "y": 245,
+              "label": "Thanjavur Imperial Patronage",
+              "insight": "Massive stone temples at Thanjavur and Gangaikondacholapuram linked Chola kingship directly to popular Shaiva devotion.",
+              "examNote": "Contrast Chola state-temple patronage with Karnataka's Virashaiva critique of priestly temples."
+            }
+          ]
+        },
+        {
+          "id": "c12-bs-l0-qc1",
+          "kind": "quick-check",
+          "question": "Why did Chola monarchs patronise Nayanar and Alvar temple hymns even though early saints had questioned orthodoxy?",
+          "options": [
+            "Supporting widely beloved Tamil saints and temple traditions strengthened royal legitimacy among peasants and merchant assemblies",
+            "Because Tamil hymns banned all temple construction",
+            "Because Chola rulers forbade Sanskrit completely"
+          ],
+          "answer": "Supporting widely beloved Tamil saints and temple traditions strengthened royal legitimacy among peasants and merchant assemblies",
+          "encouragingFeedback": "Sharp political insight! Royal patronage bridged elite temple ritual and popular Tamil devotion.",
+          "examPrecisionNote": "CUET 314 Key: Compare the 'Great' Sanskritic and 'Little' local traditions (Robert Redfield's model) interacting dynamically across Jagannatha (Puri) and Chola temples."
+        }
+      ],
+      "retentionPrompt": "Catch the Chola bronze glitch and weigh a royal temple patronage dilemma.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c12-bs-tg-02"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c12-bs-dil-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c12-bs-l0-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Alvar and Nayanar hymns (including Andal and Karaikkal Ammaiyar) elevated Tamil devotional literature to 'Tamil Veda' status.",
+          "Chola rulers consecrated processional saint bronzes and endowed Tevaram chanting to link sovereignty with popular devotion.",
+          "Basavanna's 12th-century Virashaivas composed Kannada vachanas challenging caste, ritual pollution, and post-death rules."
+        ],
+        "examPrecisionNote": "UPSC Prelims Note: Tondaradippodi and Tiruppan Alvar hailed from marginalised backgrounds, showing broad social reach in Tamil bhakti."
+      }
+    },
+    {
+      "id": "c12-bs-lesson-1",
+      "chapterId": "c12-t06-bhakti-sufi-traditions",
+      "grade": 12,
+      "slug": "bhakti-sufi-traditions",
+      "lessonIndex": 1,
+      "kind": "concept",
+      "title": "Chishti Khanqahs, Sama & Malfuzat Archives",
+      "subtitle": "How Sufi hospices blended open kitchens, vernacular poetry, and careful autonomy from Sultans",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "c. 12th–16th Century CE",
+        "region": "Ajmer, Delhi, Pakpattan & Gulbarga",
+        "yearsAgoLabel": "About 700 years ago",
+        "hookQuestion": "Why did Sultans and emperors seek blessings at Chishti shrines even when shaikhs shunned royal office?"
+      },
+      "blocks": [
+        {
+          "id": "c12-bs-l1-b1",
+          "kind": "story-beat",
+          "heading": "Inside the Open Khanqah",
+          "body": "Chishti Sufi hospices—from Muinuddin Chishti in Ajmer to Shaikh Nizamuddin Auliya in Delhi—centred on a jama'at khana hall where travellers, poets, artisans, and yogis lived together. Shared open kitchens (langar) ran on unsolicited gifts (futuh), distributed promptly rather than hoarded.",
+          "glossaryTerms": ["Sufi"],
+          "audioNarration": "Chishti Sufi hospices—from Muinuddin Chishti in Ajmer to Shaikh Nizamuddin Auliya in Delhi—centred on a jama'at khana hall where travellers, poets, artisans, and yogis lived together. Shared open kitchens (langar) ran on unsolicited gifts (futuh), distributed promptly rather than hoarded."
+        },
+        {
+          "id": "c12-bs-l1-b2",
+          "kind": "story-beat",
+          "heading": "Sama, Hindavi Verse & Royal Visits",
+          "body": "Chishtis embraced sama devotional music and regional languages—from Baba Farid's Punjabi verses and Amir Khusrau's qaul to Dakhani women's spinning songs and Malik Muhammad Jayasi's Awadhi Padmavat. Sultans and Akbar visited Ajmer dargahs for legitimacy, yet Chishti masters guarded moral distance.",
+          "glossaryTerms": ["Sufi"],
+          "audioNarration": "Chishtis embraced sama devotional music and regional languages—from Baba Farid's Punjabi verses and Amir Khusrau's qaul to Dakhani women's spinning songs and Malik Muhammad Jayasi's Awadhi Padmavat. Sultans and Akbar visited Ajmer dargahs for legitimacy, yet Chishti masters guarded moral distance."
+        },
+        {
+          "id": "c12-bs-l1-voice1",
+          "kind": "primary-voice",
+          "speaker": "Amir Hasan Sijzi, Fawa'id al-Fu'ad",
+          "dateLabel": "1307–1322 CE",
+          "originalQuote": "Every morning at Ghiyaspur khanqah, travellers, Hindu jogis, and qalandars entered freely to discuss spiritual discipline, while unsolicited charity passed straight to the kitchen.",
+          "plainEnglish": "Contemporary table notes show Nizamuddin Auliya's Delhi hospice functioning as an open, pluralist sanctuary.",
+          "whyItMatters": "Proves Chishti Sufism engaged directly with everyday local dialects and yogic practices—contrasting with later miracle-heavy tazkira biographies."
+        },
+        {
+          "id": "c12-bs-l1-qc1",
+          "kind": "quick-check",
+          "question": "Why did rulers such as Muhammad bin Tughlaq and Emperor Akbar undertake public pilgrimages (ziyarat) to Ajmer?",
+          "options": [
+            "Associating with revered Chishti shrines conferred moral authority across diverse Muslim and non-Muslim subjects",
+            "Because Ajmer housed the Mughal naval dockyard",
+            "To ban qawwali and sama music permanently"
+          ],
+          "answer": "Associating with revered Chishti shrines conferred moral authority across diverse Muslim and non-Muslim subjects",
+          "encouragingFeedback": "Exact political-cultural synthesis! Akbar walked to Ajmer and gifted two massive cooking cauldrons (degs).",
+          "examPrecisionNote": "CUET 314 Sufi Genre Triad: Malfuzat (recorded conversations), Maktubat (letters), and Tazkiras (later biographical accounts)."
+        }
+      ],
+      "retentionPrompt": "Assemble the Fawa'id al-Fu'ad chronicle and weigh the Delhi Chishti court dilemma.",
+      "retentionCards": [
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c12-bs-bf-02"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c12-bs-dil-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c12-bs-l1-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Chishti khanqahs fostered open community life (langar), dialogue with yogis, and spiritual autonomy from Sultans.",
+          "Sama music and regional dialects (Punjabi, Hindavi, Dakhani, Awadhi) rooted Sufi devotion across Indian villages.",
+          "Ziyarat pilgrimages connected imperial rulers like Akbar to Chishti shrines, while malfuzat preserve reliable contemporary records."
+        ],
+        "examPrecisionNote": "UPSC Prelims Anchor: Five great Chishti teachers—Muinuddin (Ajmer), Qutbuddin Bakhtiyar Kaki (Delhi), Fariduddin Ganj-i-Shakar (Ajodhan), Nizamuddin Auliya (Delhi), Nasiruddin Chiragh-i-Dehli."
+      }
+    },
+    {
+      "id": "c12-bs-lesson-2",
+      "chapterId": "c12-t06-bhakti-sufi-traditions",
+      "grade": 12,
+      "slug": "bhakti-sufi-traditions",
+      "lessonIndex": 2,
+      "kind": "concept",
+      "title": "Kabir, Guru Nanak & Mirabai Across Streams",
+      "subtitle": "Tracing Nirguna and Saguna vernacular poetry from oral singing to the 1604 Adi Granth",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "15th–17th Century CE",
+        "region": "Varanasi, Amritsar & Rajasthan",
+        "yearsAgoLabel": "About 420–550 years ago",
+        "hookQuestion": "How did songs composed by weavers, leatherworkers, and a princess survive across three separate manuscript streams?"
+      },
+      "blocks": [
+        {
+          "id": "c12-bs-l2-b1",
+          "kind": "story-beat",
+          "heading": "Formless Devotion & Sharp Satire",
+          "body": "Fifteenth-century Varanasi weaver Kabir challenged ritual pride across faiths, drawing equally on Vedantic, Yogic (shabd, alakh), and Islamic (Allah, pir) terms. Similarly, Baba Guru Nanak (1469–1539) championed Nirguna bhakti, community singing (shabad), and shared meals (sangat and pangat) across social lines.",
+          "glossaryTerms": ["Bhakti", "Khalsa"],
+          "audioNarration": "Fifteenth-century Varanasi weaver Kabir challenged ritual pride across faiths, drawing equally on Vedantic, Yogic (shabd, alakh), and Islamic (Allah, pir) terms. Similarly, Baba Guru Nanak (1469–1539) championed Nirguna bhakti, community singing (shabad), and shared meals (sangat and pangat) across social lines."
+        },
+        {
+          "id": "c12-bs-l2-b2",
+          "kind": "story-beat",
+          "heading": "Three Archives & Saguna Defiance",
+          "body": "Kabir's oral verses entered three manuscript streams: Varanasi's Bijak, Rajasthan's Kabir Granthavali (Panchvani), and the 1604 Adi Granth compiled by Guru Arjan alongside Baba Farid, Namdev, and Ravidas. Meanwhile, Saguna poet Mirabai defied Rajput royal expectations to follow Ravidas's path and sing to Krishna.",
+          "glossaryTerms": ["Bhakti"],
+          "audioNarration": "Kabir's oral verses entered three manuscript streams: Varanasi's Bijak, Rajasthan's Kabir Granthavali (Panchvani), and the 1604 Adi Granth compiled by Guru Arjan alongside Baba Farid, Namdev, and Ravidas. Meanwhile, Saguna poet Mirabai defied Rajput royal expectations to follow Ravidas's path and sing to Krishna."
+        },
+        {
+          "id": "c12-bs-l2-lens1",
+          "kind": "artifact-lens",
+          "title": "Inspect Kabir's Pothi Folio & Three Manuscript Traditions",
+          "plateId": "kabir-bhakti-manuscript",
+          "intro": "Examine how oral vernacular songs travelled from looms and bazaars into regional pothi collections.",
+          "pins": [
+            {
+              "id": "pin-c12-bs-pothi",
+              "x": 238,
+              "y": 280,
+              "label": "Pothi Binding & Vernacular Verse",
+              "insight": "Hand-made rag-paper folios preserved couplets (dohas) and inverted-meaning riddles (ulatbansi) across North Indian dialects.",
+              "examNote": "Notice how manuscript variants reflect oral performance before scribal compilation."
+            },
+            {
+              "id": "pin-c12-bs-streams",
+              "x": 605,
+              "y": 250,
+              "label": "Bijak, Adi Granth (1604) & Panchvani",
+              "insight": "Guru Arjan preserved over 500 hymns of Kabir alongside Sikh Gurus and Bhagats; later in 1706, Guru Gobind Singh finalised Guru Granth Sahib.",
+              "examNote": "Cross-sectarian inclusion inside the Adi Granth makes it a benchmark 1604 dated archive."
+            }
+          ]
+        },
+        {
+          "id": "c12-bs-l2-map1",
+          "kind": "map-story",
+          "title": "Bhakti-Sufi Sacred Geography (8th–17th Century)",
+          "basemap": "india-physical-relief",
+          "intro": "Connect southern temple hubs with Karnataka vachana towns, Chishti shrines, Varanasi, and Amritsar.",
+          "layers": [
+            {
+              "id": "devotional-hubs",
+              "label": "Bhakti & Sufi Centres",
+              "caption": "Regional vernacular movements connected Tamilakam, Karnataka, Rajasthan, Delhi, Varanasi, and Punjab.",
+              "showRivers": true,
+              "showPoints": true,
+              "showRoutes": true
+            }
+          ],
+          "points": [
+            {
+              "id": "mp-c12-thanjavur",
+              "name": "Thanjavur",
+              "lat": 10.787,
+              "lon": 79.1378,
+              "category": "capital",
+              "era": "Chola",
+              "year": 1010,
+              "description": "Chola centre patronising Tamil Tevaram hymns and saint bronzes."
+            },
+            {
+              "id": "mp-c12-kalyana",
+              "name": "Basavakalyana",
+              "lat": 17.874,
+              "lon": 76.95,
+              "category": "settlement",
+              "era": "12th c. CE",
+              "year": 1150,
+              "description": "Virashaiva centre of Basavanna's Kannada vachanas."
+            },
+            {
+              "id": "mp-c12-ajmer",
+              "name": "Ajmer",
+              "lat": 26.456,
+              "lon": 74.628,
+              "category": "monument",
+              "era": "12th–16th c. CE",
+              "year": 1192,
+              "description": "Dargah of Khwaja Muinuddin Chishti."
+            },
+            {
+              "id": "mp-c12-delhi-nizamuddin",
+              "name": "Delhi (Nizamuddin)",
+              "lat": 28.591,
+              "lon": 77.241,
+              "category": "monument",
+              "era": "13th–14th c. CE",
+              "year": 1307,
+              "description": "Ghiyaspur khanqah of Nizamuddin Auliya."
+            },
+            {
+              "id": "mp-c12-varanasi-kabir",
+              "name": "Varanasi",
+              "lat": 25.3176,
+              "lon": 82.9739,
+              "category": "settlement",
+              "era": "15th c. CE",
+              "year": 1450,
+              "description": "Weaver-sant hub of Kabir and Ravidas."
+            },
+            {
+              "id": "mp-c12-amritsar",
+              "name": "Amritsar",
+              "lat": 31.62,
+              "lon": 74.8765,
+              "category": "monument",
+              "era": "1604 CE",
+              "year": 1604,
+              "description": "Compilation site of the Adi Granth by Guru Arjan."
+            }
+          ],
+          "routes": [
+            {
+              "id": "rt-c12-bhakti-sufi-network",
+              "name": "Devotional Manuscript Corridors",
+              "kind": "overland",
+              "coordinates": [
+                [79.1378, 10.787],
+                [76.95, 17.874],
+                [74.628, 26.456],
+                [77.241, 28.591],
+                [82.9739, 25.3176],
+                [74.8765, 31.62]
+              ],
+              "era": "c. 700–1700 CE",
+              "commodities": ["Manuscripts", "Oral Hymns"],
+              "description": "Trans-regional devotional circulation linking South, Deccan, and North India."
+            }
+          ]
+        },
+        {
+          "id": "c12-bs-l2-qc1",
+          "kind": "quick-check",
+          "question": "Why does the inclusion of Ravidas, Kabir, Namdev, and Baba Farid inside the 1604 Adi Granth matter to historians?",
+          "options": [
+            "It provides a precisely dated early manuscript archive documenting cross-regional Nirguna and Sufi devotional circulation across castes",
+            "It proves Kabir and Farid lived together in Amritsar in 1604",
+            "It shows Gurmukhi manuscripts omitted all vernacular Indian poets"
+          ],
+          "answer": "It provides a precisely dated early manuscript archive documenting cross-regional Nirguna and Sufi devotional circulation across castes",
+          "encouragingFeedback": "Exact archival reasoning! Having a 1604 dated compilation helps scholars cross-check earlier oral traditions.",
+          "examPrecisionNote": "CUET 314 / UPSC Fact: Mirabai's preceptor was Raidas (Ravidas), a leatherworker-sant from Banaras, underscoring cross-caste spiritual lineage."
+        }
+      ],
+      "retentionPrompt": "Spot the 1604 manuscript glitch and assemble the Amritsar Adi Granth record.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c12-bs-tg-01"
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c12-bs-bf-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c12-bs-l2-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Kabir and Guru Nanak led Nirguna bhakti—critiquing empty ritual and caste pride while blending diverse spiritual idioms.",
+          "Kabir's oral verses crystallised across three manuscript traditions: Bijak, Adi Granth (1604), and Kabir Granthavali.",
+          "Mirabai's Krishna bhajans illustrate Saguna devotion challenging elite Rajput norms through vernacular song."
+        ],
+        "examPrecisionNote": "CUET 314 Anchor: Guru Nanak rejected austerity and caste barriers, institutionalising sangat (congregation) and Guru Angad's succession."
+      }
+    },
+    {
+      "id": "c12-bs-lesson-3",
+      "chapterId": "c12-t06-bhakti-sufi-traditions",
+      "grade": 12,
+      "slug": "bhakti-sufi-traditions",
+      "lessonIndex": 3,
+      "kind": "synthesis",
+      "title": "Synthesis Lab: Oral Songs vs. Hagiographies",
+      "subtitle": "Separating contemporary devotional verse from later sectarian biographies across a millennium",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "c. 8th–18th Century CE",
+        "region": "Pan-Indian Devotional Archive",
+        "yearsAgoLabel": "Across 1,000 years of transmission",
+        "hookQuestion": "How do historians read devotional poems and saint biographies without flattening sectarian edits?"
+      },
+      "blocks": [
+        {
+          "id": "c12-bs-l3-b1",
+          "kind": "story-beat",
+          "heading": "Testing Hagiographies Against Verse",
+          "body": "Medieval devotional records come in varied genres: temple inscriptions, contemporary malfuzat conversations, oral-to-scribal songbooks, and late hagiographies or tazkiras. Because later followers often smoothed away radical edges—or claimed Kabir for one exclusive sect—historians compare multiple manuscript streams to preserve plural voices.",
+          "glossaryTerms": ["Bhakti", "Sufi"],
+          "audioNarration": "Medieval devotional records come in varied genres: temple inscriptions, contemporary malfuzat conversations, oral-to-scribal songbooks, and late hagiographies or tazkiras. Because later followers often smoothed away radical edges—or claimed Kabir for one exclusive sect—historians compare multiple manuscript streams to preserve plural voices."
+        },
+        {
+          "id": "c12-bs-l3-flow1",
+          "kind": "cause-flow",
+          "title": "Reconstructing Devotional History Responsibly",
+          "steps": [
+            {
+              "stage": "Cause",
+              "label": "Oral & Vernacular Performance",
+              "detail": "Sants, bhikkhus, and Sufis sang in local languages so artisans, women, and peasants could participate directly."
+            },
+            {
+              "stage": "Turning Point",
+              "label": "Scribal & Temple Codification",
+              "detail": "Patrons and sects compiled pothis, Gurmukhi Adi Granth, or temple bronze endowments with distinct editorial lenses."
+            },
+            {
+              "stage": "Outcome",
+              "label": "Comparative Source Criticism",
+              "detail": "Cross-checking Bijak, Adi Granth, Fawa'id al-Fu'ad, and inscriptions separates living diversity from later myths."
+            }
+          ]
+        },
+        {
+          "id": "c12-bs-l3-qc1",
+          "kind": "quick-check",
+          "question": "What mistake do historians avoid by reading Sufi malfuzat and Bhakti poems side-by-side with later hagiographies?",
+          "options": [
+            "Projecting later sectarian boundaries or miracle legends backward onto earlier open oral traditions",
+            "Assuming Mirabai and Basavanna lived in the same century",
+            "Ignoring regional languages like Tamil, Kannada, and Punjabi"
+          ],
+          "answer": "Projecting later sectarian boundaries or miracle legends backward onto earlier open oral traditions",
+          "encouragingFeedback": "Sound archival discipline! Dating each genre prevents anachronistic sectarian claims.",
+          "examPrecisionNote": "Exam Synthesis: Pair Chola inscriptions + Tamil Tevaram (South), Basavanna vachanas (Deccan), Fawa'id al-Fu'ad (Delhi), and 1604 Adi Granth (Punjab)."
+        }
+      ],
+      "retentionPrompt": "Test Kabir's three-stream evidence, order the millennium, and weigh Mirabai's textual dilemma.",
+      "retentionCards": [
+        {
+          "type": "bias-decoder",
+          "cardId": "corr-c12-t6-01"
+        },
+        {
+          "type": "stratigraphy-dig",
+          "cardId": "strata-01"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c12-bs-dil-03"
+        },
+        {
+          "type": "bias-decoder",
+          "cardId": "corr-c12-t6-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c12-bs-l3-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Across a millennium, Bhakti and Sufi movements expanded vernacular sacred expression to women and marginalised communities.",
+          "Political powers engaged differently—from Chola saint-bronze patronage and Mughal Ajmer pilgrimages to Chishti autonomy.",
+          "Comparing oral songbooks, contemporary malfuzat, and inscriptions exposes how later hagiographies edited the past."
+        ],
+        "examPrecisionNote": "Cross-Chapter Link: Connect Delhi Sultanate Chishti hospices with Ibn Battuta's Rihla (Theme 5) and Sikh history in Class 9."
+      }
+    }
+  ]
+}

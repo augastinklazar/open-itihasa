@@ -1,0 +1,132 @@
+{
+  "chapterId": "c7-p2-ch04-turning-tides",
+  "sources": [
+    {
+      "id": "src-c7-tt-chola-bronze",
+      "title": "Chola Lost-Wax Bronze Casting & 1010 CE Brihadisvara Temple Inscriptions",
+      "type": "artifact",
+      "dateLabel": "c. 985–1044 CE",
+      "origin": "Thanjavur & Gangaikondacholapuram (Tamil Nadu)",
+      "plateId": "chola-nataraja-bronze",
+      "excerpt": "Chola artisans sculpted beeswax figures encased in fine clay, melted out the wax, and poured molten bronze (madhuchista vidhana), while Rajaraja I's 1010 CE Brihadisvara temple walls inscribed detailed records of musicians, weavers, lands, and Rajendra I's 1025 CE Srivijaya sea expedition.",
+      "translationNote": "Metallurgical and epigraphic synthesis of Great Living Chola Temples (UNESCO WHC #250).",
+      "provenance": "Brihadisvara Temple inscriptions, Thanjavur (ASI / UNESCO WHC #250).",
+      "sourceCitation": "UNESCO WHC No. 250; K. A. Nilakanta Sastri, The Cholas (1955).",
+      "reliabilityPrompt": "Why do Chola temple walls list not just kings' victories, but also salaries for lamp-lighters, drummers, weavers, and village tank loans?",
+      "biasIndicators": [
+        "Royal praśastis celebrate military triumphs like Rajendra I's 1025 CE naval raid while downplaying the heavy local taxes required for temple upkeep.",
+        "Stone temple archives survive intact while wooden ships of the Chola navy perished."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-tt-nataraja",
+          "x": 240,
+          "y": 290,
+          "radius": 52,
+          "label": "Lost-Wax Nataraja Bronze",
+          "detail": "Each bronze was unique because the clay mould had to be broken open after casting—balancing poised rhythm and metallurgical precision.",
+          "bigSix": "significance",
+          "clue": "Review the four-step madhuchista vidhana casting sequence."
+        },
+        {
+          "id": "hs-tt-vimana",
+          "x": 570,
+          "y": 295,
+          "radius": 58,
+          "label": "66 m Brihadisvara Vimana & Epigraphy",
+          "detail": "Completed in 1010 CE, its granite base acts as a stone archive recording temple economy, musicians, and maritime reach.",
+          "bigSix": "evidence",
+          "clue": "Chola temples functioned simultaneously as shrines, banks, and archives."
+        }
+      ],
+      "bigSix": ["evidence", "significance", "continuity_change"]
+    },
+    {
+      "id": "src-c7-tt-bhakti-vachana",
+      "title": "12th-Century Vernacular Bhakti & Pothi Manuscript Transmission",
+      "type": "manuscript",
+      "dateLabel": "12th Century CE onward",
+      "origin": "Kalyana (Karnataka) & Regional Manuscript Traditions",
+      "plateId": "kabir-bhakti-manuscript",
+      "excerpt": "Before North Indian saint-poets like Kabir, 12th-century thinkers in Karnataka—Basavanna, Allama Prabhu, and Akka Mahadevi—composed spoken Kannada Vachanas debating caste equality, honest labour (kayaka), and inner devotion, later preserved across regional pothi manuscripts.",
+      "translationNote": "Literary comparison linking 12th-century Kannada Virashaiva Vachanas to later pan-Indian Bhakti manuscript traditions.",
+      "provenance": "Kannada Vachana collections & comparative Bhakti pothi manuscript corpus.",
+      "sourceCitation": "A. K. Ramanujan (trans.), Speaking of Siva (Penguin / Sahitya Akademi, 1973).",
+      "reliabilityPrompt": "Why did Bhakti poet-saints compose in spoken Kannada, Tamil, and Marathi rather than confining ideas to Sanskrit court poetry?",
+      "biasIndicators": [
+        "Oral verses were gathered into written anthologies generations after the poets lived, creating minor regional variants."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-tt-folio",
+          "x": 255,
+          "y": 270,
+          "radius": 55,
+          "label": "Vernacular Oral-to-Pothi Stream",
+          "detail": "Everyday metaphors from weaving, farming, and potting carried devotional equality across towns and villages.",
+          "bigSix": "perspective",
+          "clue": "Compare 12th-century Vachanas with later Kabir and Mirabai songs."
+        },
+        {
+          "id": "hs-tt-lineages",
+          "x": 585,
+          "y": 280,
+          "radius": 52,
+          "label": "Multiple Regional Anthologies",
+          "detail": "Oral memorization alongside palm-leaf and rag-paper pothis preserved voices of women and artisan saints.",
+          "bigSix": "continuity_change",
+          "clue": "Notice how everyday language kept devotional poetry alive."
+        }
+      ],
+      "bigSix": ["perspective", "continuity_change"]
+    }
+  ],
+  "corroborations": [
+    {
+      "id": "corr-c7-tt-01",
+      "prompt": "What does combining Chola stone inscriptions with Southeast Asian records reveal about Rajendra I's 1025 CE naval expedition?",
+      "sourceIds": ["src-c7-tt-chola-bronze"],
+      "claim": "Chola naval projection protected commercial sea lanes linking Tamil merchant guilds to China and Srivijaya.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Merchant guilds like Ayyavole 500 and Manigramam traded across the Bay of Bengal; Chola fleets intervened when Srivijaya choked direct China-India access.",
+          "isCorrect": true,
+          "feedback": "Correct! Epigraphy in Thanjavur, Nagapattinam, and Sumatra shows trade diplomacy and naval rivalry intertwined.",
+          "bigSixTag": "cause_consequence"
+        },
+        {
+          "id": "opt-b",
+          "text": "Chola sailors banned all Tamil merchants from owning boats.",
+          "isCorrect": false,
+          "feedback": "Incorrect. Tamil guild inscriptions exist across Thailand, Sumatra, and coastal China.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "UPSC-Foundation"
+    },
+    {
+      "id": "corr-c7-tt-02",
+      "prompt": "Why did 12th-century Virashaiva Vachanas in Karnataka challenge older social hierarchies?",
+      "sourceIds": ["src-c7-tt-bhakti-vachana"],
+      "claim": "Bhakti poet-saints affirmed equality of all sincere workers regardless of birth or gender.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Basavanna and Akka Mahadevi taught in spoken Kannada that honest labour and inner devotion mattered far more than ritual status or wealth.",
+          "isCorrect": true,
+          "feedback": "Exact! Their Anubhava Mantapa gathered artisans, farmers, and women poets in open debate.",
+          "bigSixTag": "perspective"
+        },
+        {
+          "id": "opt-b",
+          "text": "They forbade weavers and potters from attending assemblies.",
+          "isCorrect": false,
+          "feedback": "Incorrect. Artisans like Madara Chennaiah and Jedara Dasimayya were leading Vachana poets.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "NCF-C1.5"
+    }
+  ]
+}

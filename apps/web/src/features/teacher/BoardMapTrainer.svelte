@@ -52,6 +52,17 @@
   let reflectionSaved = $state(false);
   let reflectionSaving = $state(false);
 
+  function tr(key: string, fallback: string, params?: Record<string, string | number>): string {
+    const res = t(key, params, $i18n.dict);
+    if (res !== key) return res;
+    if (!params) return fallback;
+    let out = fallback;
+    for (const [k, v] of Object.entries(params)) {
+      out = out.replaceAll(`{${k}}`, String(v));
+    }
+    return out;
+  }
+
   $effect(() => {
     void activeOutcome;
     examExpanded = settings.learningMode === 'exam';
@@ -80,7 +91,9 @@
       .catch((err) => {
         if (cancelled) return;
         loadError =
-          err instanceof Error ? err.message : 'Could not load CBSE Class 10 Board Map data.';
+          err instanceof Error
+            ? err.message
+            : tr('boardMap.loadError', 'Could not load CBSE Class 10 Board Map data.');
         loading = false;
       });
 
@@ -241,10 +254,10 @@
   <header class="hero-card folio-card">
     <div class="hero-top">
       <div>
-        <span class="brass-badge">CBSE Class 10 History • 2-Mark Board Map Wedge</span>
-        <h1 id="board-map-heading">8-Point CBSE Board Map Trainer</h1>
+        <span class="brass-badge">{tr('boardMap.badge', 'CBSE Class 10 History · 2-Mark Board Map Wedge')}</span>
+        <h1 id="board-map-heading">{t('boardMap.title', undefined, $i18n.dict)}</h1>
         <p class="subtitle">
-          Nationalism in India (1917–1932) — Survey of India Verified Political Boundary
+          {t('boardMap.subtitle', undefined, $i18n.dict)}
         </p>
       </div>
       <div class="hero-actions no-print">
@@ -257,47 +270,52 @@
             lessonIndex: 0,
           })}
         >
-          Open Chapter Lessons
+          {tr('boardMap.openLessonsBtn', 'Open Chapter Lessons')}
         </a>
         <a
           class="btn-secondary"
           href={routeHref({ name: 'teacher', grade: CHAPTER_GRADE, slug: CHAPTER_SLUG })}
         >
-          40-Min Teacher Kit
+          {tr('boardMap.teacherKitBtn', '40-Min Teacher Kit')}
         </a>
         <button type="button" class="btn-primary" onclick={printChecklist}>
-          Print 8-Point Checklist
+          {tr('boardMap.printChecklistBtn', 'Print 8-Point Checklist')}
         </button>
       </div>
     </div>
 
     <div class="status-strip">
-      <span class="brass-badge">Best Map Accuracy: {bestAccuracy}%</span>
-      <span class="brass-badge">
-        Solved: {solvedPointIds.length} / {boardPoints.length} Sites
+      <span class="brass-badge tabular-num">
+        {t('boardMap.scoreLabel', undefined, $i18n.dict)}: {bestAccuracy}%
+      </span>
+      <span class="brass-badge tabular-num">
+        {tr('boardMap.solvedCounter', 'Solved: {solved} / {total} Sites', {
+          solved: solvedPointIds.length,
+          total: boardPoints.length,
+        })}
       </span>
       {#if specimenUnlocked}
         <span class="brass-badge unlocked-pill">
-          ✓ Sangrahalaya Unlocked: Dandi Salt-Pan Dispatch
+          ✓ {tr('boardMap.unlockedPill', 'Sangrahalaya Unlocked: Dandi Salt-Pan Dispatch')}
         </span>
         <a class="link-inline no-print" href={routeHref({ name: 'museum' })}>
-          View in Sangrahalaya →
+          {tr('boardMap.viewInMuseum', 'View in Sangrahalaya →')}
         </a>
       {:else}
         <span class="brass-badge">
-          Reach ≥50% accuracy to unlock the Dandi Salt-Pan Museum Plate
+          {tr('boardMap.unlockHint', 'Reach ≥50% accuracy to unlock the Dandi Salt-Pan Museum Plate')}
         </span>
       {/if}
     </div>
   </header>
 
   {#if loading}
-    <div class="folio-card" role="status">Loading CBSE 8-Point Board Map data...</div>
+    <div class="folio-card" role="status">{tr('boardMap.loading', 'Loading CBSE 8-Point Board Map data…')}</div>
   {:else if loadError}
     <div class="advisory-banner" role="alert">{loadError}</div>
   {:else if chapterMeta && mapData}
     <div class="mode-bar folio-card no-print">
-      <div class="mode-tabs" role="tablist" aria-label="Board Map Study Mode">
+      <div class="mode-tabs" role="tablist" aria-label={tr('boardMap.studyModeAria', 'Board Map Study Mode')}>
         <button
           type="button"
           role="tab"
@@ -309,7 +327,7 @@
             activeOutcome = null;
           }}
         >
-          Pinpoint Drill (8 Sites)
+          {tr('boardMap.drillTab', 'Pinpoint Drill (8 Sites)')}
         </button>
         <button
           type="button"
@@ -322,19 +340,20 @@
             activeOutcome = null;
           }}
         >
-          Reference Map Overview
+          {tr('boardMap.overviewTab', 'Reference Map Overview')}
         </button>
       </div>
 
       {#if mode === 'drill'}
-        <div class="site-pills" role="group" aria-label="Select Board Map point">
+        <div class="site-pills" role="group" aria-label={tr('boardMap.selectSiteAria', 'Select Board Map point')}>
           {#each boardPoints as pt, idx (pt.id)}
             {@const isSolved = solvedPointIds.includes(pt.id)}
             <button
               type="button"
-              class="site-pill"
+              class="site-pill tabular-num"
               class:current={idx === activePointIndex}
               class:solved={isSolved}
+              aria-pressed={idx === activePointIndex}
               onclick={() => {
                 activePointIndex = idx;
                 activeOutcome = null;
@@ -348,7 +367,7 @@
     </div>
 
     {#if mode === 'drill' && activeCard}
-      <div class="folio-card drill-stage">
+      <div class="folio-card drill-stage mode-reveal">
         {#key activeCard.id}
           <RouteWeaver
             card={activeCard}
@@ -358,8 +377,8 @@
         {/key}
       </div>
     {:else if mode === 'overview'}
-      <div class="folio-card overview-stage">
-        <h2>Survey of India Verified Reference Map (1917–1930)</h2>
+      <div class="folio-card overview-stage mode-reveal">
+        <h2>{tr('boardMap.overviewHeading', 'Survey of India Verified Reference Map (1917–1930)')}</h2>
         <TopoMapCanvas
           basemap="india-soi-verified"
           points={mapData.points}
@@ -372,44 +391,44 @@
     {/if}
 
     {#if specimenUnlocked}
-      <aside class="folio-card specimen-banner no-print" aria-label="Unlocked Museum Specimen">
+      <aside class="folio-card specimen-banner no-print" aria-label={tr('boardMap.unlockedSpecimenAria', 'Unlocked Museum Specimen')}>
         <img
           src={plateImageUrl(SPECIMEN_PLATE_ID)}
           alt="Dandi Salt-Pan Dispatch archival plate"
           class="specimen-thumb"
         />
         <div>
-          <span class="brass-badge">Unlocked via Board Map Trainer</span>
-          <h3>Dandi Salt-Pan Dispatch &amp; Coastal Satyagraha Route (1930)</h3>
+          <span class="brass-badge">{tr('boardMap.unlockedViaTrainer', 'Unlocked via Board Map Trainer')}</span>
+          <h3>{tr('boardMap.dandiSpecimenTitle', 'Dandi Salt-Pan Dispatch & Coastal Satyagraha Route (1930)')}</h3>
           <p>
-            Added to your Sangrahalaya collection. Inspect its accession metadata and write a curation note anytime.
+            {tr('boardMap.dandiSpecimenDesc', 'Added to your Sangrahalaya collection. Inspect its accession metadata and write a curation note anytime.')}
           </p>
         </div>
       </aside>
     {/if}
 
     <!-- Trauma-Informed Jallianwala Bagh Reflection Note -->
-    <section class="advisory-banner" aria-label="Trauma-Informed Documentary Reflection">
-      <h2>Trauma-Informed Reflection: 1919 Amritsar &amp; Documentary Ethics</h2>
+    <section class="advisory-banner" aria-label={tr('boardMap.reflectionAria', 'Trauma-Informed Documentary Reflection')}>
+      <h2>{tr('boardMap.reflectionHeading', 'Trauma-Informed Reflection: 1919 Amritsar & Documentary Ethics')}</h2>
       <p>
         {chapterMeta.content_advisory?.summary ??
           'Jallianwala Bagh (13 April 1919) is studied through primary documentary testimony, press censorship orders, and civic accountability — never as scoreable conflict gameplay.'}
       </p>
       <p class="prompt-text">
-        <strong>Reflection Prompt:</strong>
+        <strong>{tr('boardMap.reflectionPromptLabel', 'Reflection Prompt')}:</strong>
         {chapterMeta.content_advisory?.reflectionPrompt ??
           'How did eyewitness accounts of 1919 and the non-violent discipline of 1930 reshape ordinary citizens’ ideas of civic rights?'}
       </p>
 
       <div class="reflection-box no-print">
         <label for="jallianwala-reflection" class="sr-only">
-          Write your historical reflection note for your Field Journal
+          {tr('boardMap.reflectionInputLabel', 'Write your historical reflection note for your Field Journal')}
         </label>
         <textarea
           id="jallianwala-reflection"
           rows="3"
           bind:value={reflectionText}
-          placeholder="Optional Field Journal note (ungraded): Note one documentary or ethical insight from 1919–1930..."
+          placeholder={tr('boardMap.reflectionPlaceholder', 'Optional Field Journal note (ungraded): Note one documentary or ethical insight from 1919–1930...')}
         ></textarea>
         <div class="reflection-actions">
           <button
@@ -418,55 +437,71 @@
             disabled={reflectionSaving || reflectionText.trim().length === 0}
             onclick={() => void saveReflection()}
           >
-            {reflectionSaving ? 'Saving...' : 'Save Reflection to Field Journal'}
+            {reflectionSaving
+              ? tr('boardMap.savingReflection', 'Saving…')
+              : tr('boardMap.saveReflectionBtn', 'Save Reflection to Field Journal')}
           </button>
           {#if reflectionSaved}
-            <span class="saved-confirm">✓ Saved to Field Journal</span>
+            <span class="saved-confirm" role="status">✓ {tr('boardMap.savedReflection', 'Saved to Field Journal')}</span>
           {/if}
         </div>
       </div>
     </section>
 
     <!-- Printable 8-Point CBSE Board Map Checklist -->
-    <section class="folio-card printable-sheet" aria-label="Official 8-Point CBSE Board Map Checklist">
+    <section class="folio-card printable-sheet" aria-label={tr('boardMap.checklistAria', 'Official 8-Point CBSE Board Map Checklist')}>
       <div class="checklist-header">
         <div>
-          <h2>Official 8-Point CBSE Class 10 History Board Map Checklist</h2>
+          <h2>{tr('boardMap.checklistTitle', 'Official 8-Point CBSE Class 10 History Board Map Checklist')}</h2>
           <p class="checklist-note">
-            Survey of India verified alignment • Locate and label all 3 INC Sessions &amp; 5 Satyagraha / Historical Centres
+            {tr('boardMap.checklistNote', 'Survey of India verified alignment • Locate and label all 3 INC Sessions & 5 Satyagraha / Historical Centres')}
           </p>
         </div>
         <button type="button" class="btn-secondary no-print" onclick={printChecklist}>
-          Print Checklist
+          {tr('boardMap.printSheetBtn', 'Print Checklist')}
         </button>
       </div>
 
       <div class="checklist-grid">
         <div>
-          <h3>A. Indian National Congress Sessions (3)</h3>
+          <h3>{tr('boardMap.incSessionsHeading', 'A. Indian National Congress Sessions (3)')}</h3>
           <ol class="board-list">
             {#each mapData.points.filter((p) => p.category === 'congress_session') as pt (pt.id)}
               <li>
                 <strong>{pt.name}</strong>
                 <span>{pt.boardPrompt ?? pt.description}</span>
-                <small>{pt.lat.toFixed(2)}°N, {pt.lon.toFixed(2)}°E — {pt.description}</small>
+                <small class="tabular-num">{pt.lat.toFixed(2)}°N, {pt.lon.toFixed(2)}°E — {pt.description}</small>
               </li>
             {/each}
           </ol>
         </div>
         <div>
-          <h3>B. Important Centres of Indian National Movement (5)</h3>
+          <h3>{tr('boardMap.centresHeading', 'B. Important Centres of Indian National Movement (5)')}</h3>
           <ol class="board-list">
             {#each mapData.points.filter((p) => p.category !== 'congress_session') as pt (pt.id)}
               <li>
                 <strong>{pt.name}</strong>
                 <span>{pt.boardPrompt ?? pt.description}</span>
-                <small>{pt.lat.toFixed(2)}°N, {pt.lon.toFixed(2)}°E — {pt.description}</small>
+                <small class="tabular-num">{pt.lat.toFixed(2)}°N, {pt.lon.toFixed(2)}°E — {pt.description}</small>
               </li>
             {/each}
           </ol>
         </div>
       </div>
+
+      {#if chapterMeta.citations && chapterMeta.citations.length > 0}
+        <div class="citations-footer">
+          <h3>{tr('teacher.citationsHeading', 'Scholarly & Archival Citations')}</h3>
+          <ul class="citations-list">
+            {#each chapterMeta.citations as cit, idx (`${cit.title}-${idx}`)}
+              <li>
+                <strong>{cit.title}</strong> — {cit.authorOrBody}
+                <span>({cit.archiveOrPublisher}, {cit.yearOrEdition})</span>
+              </li>
+            {/each}
+          </ul>
+        </div>
+      {/if}
     </section>
   {/if}
 </section>
@@ -475,19 +510,19 @@
   open={Boolean(activeOutcome)}
   tone={activeOutcome?.correct ? 'correct' : 'shield'}
   role="status"
-  ariaLabel="Board Map feedback"
+  ariaLabel={tr('boardMap.feedbackAria', 'Board Map feedback')}
   onClose={handleContinue}
 >
   {#if activeOutcome}
     <div class="drawer-copy">
       <div class="verdict-row">
-        <span class="verdict-icon" aria-hidden="true">
+        <span class="verdict-icon" class:is-shield={!activeOutcome.correct} aria-hidden="true">
           {activeOutcome.correct ? '✓' : '🛡'}
         </span>
         <strong class="verdict-title">
           {activeOutcome.correct
-            ? 'Site Verified on Board Map!'
-            : 'Revision Shield — Check the Coordinates'}
+            ? t('boardMap.correctFeedback', undefined, $i18n.dict)
+            : t('boardMap.retryFeedback', undefined, $i18n.dict)}
         </strong>
         {#if activeOutcome.bigSixTag}
           <span class="brass-badge">{t(`bigSix.${activeOutcome.bigSixTag}`, undefined, $i18n.dict)}</span>
@@ -506,7 +541,7 @@
               examExpanded = !examExpanded;
             }}
           >
-            <span>Board Map Note (NCERT / CBSE)</span>
+            <span>{tr('boardMap.examNoteToggle', 'Board Map Note (NCERT / CBSE)')}</span>
             <span aria-hidden="true">{examExpanded ? '▲' : '▼'}</span>
           </button>
           {#if examExpanded}
@@ -519,16 +554,21 @@
 
   {#snippet actions()}
     <button type="button" class="btn-primary" onclick={handleContinue}>
-      Next Site →
+      {tr('boardMap.nextSiteBtn', 'Next Site →')}
     </button>
   {/snippet}
 </Drawer>
 
 <style>
+  .tabular-num {
+    font-variant-numeric: tabular-nums;
+  }
+
   .board-trainer {
     display: flex;
     flex-direction: column;
     gap: 1.15rem;
+    min-width: 0;
   }
 
   .hero-top {
@@ -571,6 +611,9 @@
   .link-inline {
     font-weight: 600;
     font-size: 0.9rem;
+    min-height: var(--touch-target);
+    display: inline-flex;
+    align-items: center;
   }
 
   .mode-bar {
@@ -598,19 +641,25 @@
   .site-pills {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.4rem;
+    gap: 0.45rem;
   }
 
   .site-pill {
-    min-height: 36px;
-    padding: 0.25rem 0.65rem;
+    min-height: var(--touch-target);
+    padding: 0.35rem 0.78rem;
     border-radius: 999px;
     border: 1px solid var(--border-manuscript);
     background-color: var(--bg-elevated);
     color: var(--ink-primary);
-    font-size: 0.82rem;
+    font-size: 0.84rem;
     font-weight: 600;
     cursor: pointer;
+    transition: border-color var(--transition-fast), background-color var(--transition-fast),
+      transform 140ms var(--ease-out-quint);
+  }
+
+  .site-pill:active {
+    transform: scale(0.97);
   }
 
   .site-pill.current {
@@ -625,6 +674,21 @@
 
   :global([data-theme='high-contrast']) .site-pill.current {
     color: #0b0f14;
+  }
+
+  .mode-reveal {
+    animation: modeReveal 240ms var(--ease-out-quint) both;
+  }
+
+  @keyframes modeReveal {
+    from {
+      opacity: 0;
+      transform: translateY(6px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
   }
 
   .overview-stage h2 {
@@ -701,7 +765,7 @@
 
   .checklist-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
     gap: 1.25rem;
   }
 
@@ -721,6 +785,26 @@
 
   .board-list small {
     color: var(--ink-muted);
+  }
+
+  .citations-footer {
+    margin-top: 1rem;
+    padding-top: 0.85rem;
+    border-top: 1px solid var(--border-manuscript);
+  }
+
+  .citations-footer h3 {
+    font-size: 0.96rem;
+    margin: 0 0 0.45rem;
+  }
+
+  .citations-list {
+    margin: 0;
+    padding-inline-start: 1.2rem;
+    display: grid;
+    gap: 0.3rem;
+    font-size: 0.84rem;
+    color: var(--ink-secondary);
   }
 
   .drawer-copy {
@@ -747,6 +831,10 @@
     color: #ffffff;
   }
 
+  .verdict-icon.is-shield {
+    background-color: var(--accent-terracotta);
+  }
+
   .verdict-title {
     font-size: 1.02rem;
     color: var(--ink-primary);
@@ -769,15 +857,15 @@
     display: inline-flex;
     align-items: center;
     gap: 0.4rem;
-    padding: 0.25rem 0.65rem;
+    padding: 0.35rem 0.78rem;
     border-radius: 999px;
     border: 1px solid var(--border-brass);
     background-color: var(--bg-card);
     color: var(--brand-indigo);
-    font-size: 0.8rem;
+    font-size: 0.82rem;
     font-weight: 700;
     cursor: pointer;
-    min-height: 34px;
+    min-height: var(--touch-target);
   }
 
   .exam-fact-body {

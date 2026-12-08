@@ -1,0 +1,456 @@
+{
+  "chapterId": "c6-ch07-cultural-roots",
+  "version": "2026-27.4",
+  "crossChapterLinks": [
+    {
+      "chapterId": "c6-ch08-unity-in-diversity",
+      "grade": 6,
+      "slug": "unity-in-diversity",
+      "title": "Unity in Diversity, or 'Many in the One'",
+      "relation": "Shows how ancient plural philosophical roots grew into shared regional festivals and epics."
+    },
+    {
+      "chapterId": "c7-p1-ch04-new-beginnings",
+      "grade": 7,
+      "slug": "new-beginnings-cities-and-states",
+      "title": "New Beginnings: Cities and States",
+      "relation": "Explores the Mahajanapada cities where Shramana debates thrived."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c6-cr-lesson-0",
+      "chapterId": "c6-ch07-cultural-roots",
+      "grade": 6,
+      "slug": "indias-cultural-roots",
+      "lessonIndex": 0,
+      "kind": "concept",
+      "title": "Vedic Hymns & Upanishadic Questions",
+      "subtitle": "From oral poetry of nature to inward debates on truth and self",
+      "durationMin": 5,
+      "anchor": {
+        "eraLabel": "c. 1500–500 BCE",
+        "region": "Sapta Sindhu & Upper Ganga",
+        "yearsAgoLabel": "3,500 to 2,500 years ago",
+        "hookQuestion": "Why did ancient Indian sages answer questions with salt in water instead of simple yes-or-no rules?"
+      },
+      "blocks": [
+        {
+          "id": "c6-cr-l0-b1",
+          "kind": "story-beat",
+          "heading": "Precision Without Paper",
+          "body": "For centuries before books existed, teachers preserved the four Vedas—Rig, Sama, Yajur, and Atharva—through exact spoken rhythm and pitch. One famous Rigvedic verse declared that truth is one, though wise poets speak of it in many ways.",
+          "glossaryTerms": [],
+          "audioNarration": "For centuries before books existed, teachers preserved the four Vedas—Rig, Sama, Yajur, and Atharva—through exact spoken rhythm and pitch. One famous Rigvedic verse declared that truth is one, though wise poets speak of it in many ways."
+        },
+        {
+          "id": "c6-cr-l0-b2",
+          "kind": "story-beat",
+          "heading": "Turning Inward in the Upanishads",
+          "body": "Around 800–500 BCE, thinkers in the Upanishads began asking deeper questions in lively dialogues. Scholars like Gargi challenged senior sages in royal courts, while Uddalaka Aruni stirred salt into water to show his son Shvetaketu how an unseen unity pervades all life.",
+          "glossaryTerms": [],
+          "audioNarration": "Around 800–500 BCE, thinkers in the Upanishads began asking deeper questions in lively dialogues. Scholars like Gargi challenged senior sages in royal courts, while Uddalaka Aruni stirred salt into water to show his son Shvetaketu how an unseen unity pervades all life."
+        },
+        {
+          "id": "c6-cr-l0-lens1",
+          "kind": "artifact-lens",
+          "title": "Examine the Material World of Early Thinkers",
+          "plateId": "vedic-pgw-kashi-jar",
+          "intro": "Tap the Painted Grey Ware ceramic profile and soil sequence from Hastinapur and Kashi.",
+          "pins": [
+            {
+              "id": "pin-cr-pgw",
+              "x": 250,
+              "y": 240,
+              "label": "Painted Grey Ware Bowl",
+              "insight": "Everyday iron-age towns across Kuru-Panchala and Kashi hosted the courts where Upanishadic debates occurred.",
+              "examNote": "Kashi (Varanasi) was a renowned centre of Upanishadic and early Buddhist dialogue."
+            },
+            {
+              "id": "pin-cr-strata",
+              "x": 580,
+              "y": 290,
+              "label": "Rise of NBPW Cities",
+              "insight": "Upper strata show towns expanding into bustling urban markets around 600 BCE.",
+              "examNote": "Urban growth coincided with new philosophical schools."
+            }
+          ]
+        },
+        {
+          "id": "c6-cr-l0-qc1",
+          "kind": "quick-check",
+          "question": "What marks the key intellectual shift from early ritual hymns to the Upanishads?",
+          "options": [
+            "Open philosophical dialogue exploring inner self-knowledge, questioning, and cosmic unity",
+            "Stopping all conversation between teachers and students",
+            "Replacing spoken languages with steatite seals"
+          ],
+          "answer": "Open philosophical dialogue exploring inner self-knowledge, questioning, and cosmic unity",
+          "encouragingFeedback": "Spot on! Upanishad literally means 'sitting near' a teacher for thoughtful dialogue.",
+          "examPrecisionNote": "Key Upanishadic dialogues feature Gargi, Maitreyi, Nachiketa, and Uddalaka Aruni."
+        }
+      ],
+      "retentionPrompt": "Test Gargi's debate record and compare simultaneous 6th-century BCE thinkers.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c6-cr-tg-02"
+        },
+        {
+          "type": "meanwhile-world",
+          "cardId": "c6-cr-mw-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c6-cr-l0-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Four Vedas were preserved orally with extraordinary phonetic accuracy across generations.",
+          "Rigveda 1.164.46 expressed pluralism: truth is one, described by sages in many ways.",
+          "Upanishadic dialogues—including women scholars like Gargi—shifted focus toward inner inquiry and ethics."
+        ],
+        "examPrecisionNote": "NCERT Key: 'Upanishad' refers to sitting close to a teacher; key concepts include Atman (inner self) and Brahman (ultimate reality)."
+      }
+    },
+    {
+      "id": "c6-cr-lesson-1",
+      "chapterId": "c6-ch07-cultural-roots",
+      "grade": 6,
+      "slug": "indias-cultural-roots",
+      "lessonIndex": 1,
+      "kind": "concept",
+      "title": "The Buddha, Mahavira & Shramana Ethics",
+      "subtitle": "Compassion, ahimsa, and everyday languages in 6th-century BCE India",
+      "durationMin": 5,
+      "anchor": {
+        "eraLabel": "c. 6th Century BCE",
+        "region": "Lumbini, Bodh Gaya, Sarnath & Vaishali",
+        "yearsAgoLabel": "About 2,550 years ago",
+        "hookQuestion": "Why did merchants, farmers, and artisans flock to teachers speaking everyday Pali and Prakrit?"
+      },
+      "blocks": [
+        {
+          "id": "c6-cr-l1-b1",
+          "kind": "story-beat",
+          "heading": "Siddhartha Gautama's Middle Path",
+          "body": "Born at Lumbini, Siddhartha Gautama left royal comfort after seeing aging, sickness, and death. Awakening beneath the Bodhi tree at Bodh Gaya, he taught at Sarnath that craving causes suffering—and urged a balanced Middle Path of right speech, mindfulness, and compassion.",
+          "glossaryTerms": [],
+          "audioNarration": "Born at Lumbini, Siddhartha Gautama left royal comfort after seeing aging, sickness, and death. Awakening beneath the Bodhi tree at Bodh Gaya, he taught at Sarnath that craving causes suffering—and urged a balanced Middle Path of right speech, mindfulness, and compassion."
+        },
+        {
+          "id": "c6-cr-l1-b2",
+          "kind": "story-beat",
+          "heading": "Mahavira's Ahimsa and Many-Sided Truth",
+          "body": "Around the same time near Vaishali, Vardhamana Mahavira became the twenty-fourth Tirthankara of Jainism. He taught strict non-violence toward all living beings—Ahimsa—alongside non-possession and Anekantavada: the humble reminder that no single viewpoint captures every angle of truth.",
+          "glossaryTerms": ["Tirthankara"],
+          "audioNarration": "Around the same time near Vaishali, Vardhamana Mahavira became the twenty-fourth Tirthankara of Jainism. He taught strict non-violence toward all living beings—Ahimsa—alongside non-possession and Anekantavada: the humble reminder that no single viewpoint captures every angle of truth."
+        },
+        {
+          "id": "c6-cr-l1-map1",
+          "kind": "map-story",
+          "title": "Heartland of the Shramana Movements",
+          "basemap": "india-physical-relief",
+          "intro": "Toggle layers to locate Lumbini, Bodh Gaya, Sarnath, Vaishali, and Sanchi along the Ganga-Malwa network.",
+          "layers": [
+            {
+              "id": "cr-sites",
+              "label": "Sacred & Debate Hubs",
+              "caption": "Buddhist and Jain centres grew amid bustling towns of the middle Ganga plain.",
+              "showRivers": true,
+              "showRelief": true,
+              "showPoints": true,
+              "showRoutes": false
+            },
+            {
+              "id": "cr-corridor",
+              "label": "Monastic Circuit",
+              "caption": "Monks, nuns, and lay merchants carried ideas from Bihar to central India.",
+              "showRivers": true,
+              "showRelief": true,
+              "showPoints": true,
+              "showRoutes": true
+            }
+          ],
+          "points": [
+            {
+              "id": "mp-cr-lumbini",
+              "name": "Lumbini",
+              "lat": 27.4698,
+              "lon": 83.2757,
+              "category": "monument",
+              "era": "6th Century BCE",
+              "year": -563,
+              "description": "Birthplace of Siddhartha Gautama (UNESCO WHC #666).",
+              "significance": "Marked later by Ashoka's Rummindei Pillar."
+            },
+            {
+              "id": "mp-cr-bodhgaya",
+              "name": "Bodh Gaya",
+              "lat": 24.6951,
+              "lon": 84.9914,
+              "category": "monument",
+              "era": "6th Century BCE",
+              "year": -528,
+              "description": "Awakening site beneath the Bodhi Tree (UNESCO WHC #1056).",
+              "significance": "Core centre of global Buddhist pilgrimage."
+            },
+            {
+              "id": "mp-cr-sarnath",
+              "name": "Sarnath",
+              "lat": 25.3811,
+              "lon": 83.0214,
+              "category": "monument",
+              "era": "6th Century BCE",
+              "year": -528,
+              "description": "Deer park of the Buddha's first discourse.",
+              "plateId": "vedic-pgw-kashi-jar",
+              "significance": "Founded the monastic Sangha."
+            },
+            {
+              "id": "mp-cr-vaishali",
+              "name": "Vaishali",
+              "lat": 25.9915,
+              "lon": 85.1286,
+              "category": "settlement",
+              "era": "6th Century BCE",
+              "year": -540,
+              "description": "Vajji capital near Mahavira's birthplace at Kundagrama.",
+              "significance": "Crucial centre for Jain and Buddhist assemblies."
+            },
+            {
+              "id": "mp-cr-sanchi",
+              "name": "Sanchi",
+              "lat": 23.4793,
+              "lon": 77.7398,
+              "category": "monument",
+              "era": "3rd c. BCE–1st c. CE",
+              "year": -100,
+              "description": "Monastic complex with Stupa No. 1 and carved gateways.",
+              "plateId": "sanchi-torana",
+              "significance": "UNESCO WHC #524."
+            }
+          ],
+          "routes": [
+            {
+              "id": "rt-cr-shramana-circuit",
+              "name": "Ganga–Malwa Monastic Corridor",
+              "kind": "overland",
+              "coordinates": [
+                [83.2757, 27.4698],
+                [85.1286, 25.9915],
+                [84.9914, 24.6951],
+                [83.0214, 25.3811],
+                [77.7398, 23.4793]
+              ],
+              "era": "c. 600 BCE–100 CE",
+              "commodities": ["Teachings", "Manuscripts"],
+              "description": "Linked Shramana hubs to central India."
+            }
+          ]
+        },
+        {
+          "id": "c6-cr-l1-qc1",
+          "kind": "quick-check",
+          "question": "How does Jain Anekantavada encourage peaceful debate?",
+          "options": [
+            "It teaches that reality has many sides, so no single speaker holds the whole truth",
+            "It demands burning opposing manuscripts",
+            "It requires every debate to happen only in stone"
+          ],
+          "answer": "It teaches that reality has many sides, so no single speaker holds the whole truth",
+          "encouragingFeedback": "Spot on! Like the parable of blindfolded observers touching an elephant, multiple viewpoints add clarity.",
+          "examPrecisionNote": "Ahimsa (non-violence), Satya (truth), Asteya (non-stealing), Brahmacharya, and Aparigraha (non-possession) form the five Jain vows."
+        }
+      ],
+      "retentionPrompt": "Rebuild the language-access chain and assemble Sarnath's first sermon log.",
+      "retentionCards": [
+        {
+          "type": "domino-chain",
+          "cardId": "c6-cr-dc-01"
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c6-cr-bf-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c6-cr-l1-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Siddhartha Gautama taught the Four Noble Truths and Middle Path in everyday Pali.",
+          "Vardhamana Mahavira (24th Tirthankara) taught Ahimsa, Aparigraha, and Anekantavada in Prakrit.",
+          "Both Shramana traditions opened ethical life and community assemblies beyond hereditary privilege."
+        ],
+        "examPrecisionNote": "UPSC Key: Charvaka (Lokayata) thinkers also existed alongside Vedic, Buddhist, and Jain schools, arguing for material observation."
+      }
+    },
+    {
+      "id": "c6-cr-lesson-2",
+      "chapterId": "c6-ch07-cultural-roots",
+      "grade": 6,
+      "slug": "indias-cultural-roots",
+      "lessonIndex": 2,
+      "kind": "concept",
+      "title": "Folk Traditions, Sacred Groves & Sanchi",
+      "subtitle": "How village nature reverence braided into classical stone art",
+      "durationMin": 5,
+      "anchor": {
+        "eraLabel": "c. 3rd Century BCE – 1st Century CE",
+        "region": "Vidisha, Forests & Village Groves",
+        "yearsAgoLabel": "2,300 to 1,950 years ago",
+        "hookQuestion": "Why did monastic stone carvers place village tree-spirits right beside Buddhist emblems?"
+      },
+      "blocks": [
+        {
+          "id": "c6-cr-l2-b1",
+          "kind": "story-beat",
+          "heading": "Many Roots, One Banyan Tree",
+          "body": "Indian culture never grew from cities alone. Tribal and rural communities protected sacred groves of trees, springs, and local guardian deities through oral song and taboo. When artisans carved Sanchi's stone Stupa gateways, they wove joyful tree-spirits and forest animals straight onto monastic architecture.",
+          "glossaryTerms": ["Stupa"],
+          "audioNarration": "Indian culture never grew from cities alone. Tribal and rural communities protected sacred groves of trees, springs, and local guardian deities through oral song and taboo. When artisans carved Sanchi's stone Stupa gateways, they wove joyful tree-spirits and forest animals straight onto monastic architecture."
+        },
+        {
+          "id": "c6-cr-l2-lens1",
+          "kind": "artifact-lens",
+          "title": "Spot Classical & Folk Roots Together at Sanchi",
+          "plateId": "sanchi-torana",
+          "intro": "Inspect two features on Sanchi Stupa No. 1 to see folk reverence meeting monastic symbolism.",
+          "pins": [
+            {
+              "id": "pin-cr-wheel",
+              "x": 400,
+              "y": 140,
+              "label": "Dharmachakra Wheel",
+              "insight": "Represents the Buddha's ethical path—aniconic art used before sculpted statues became common.",
+              "examNote": "Crowned by the Triratna (Buddha, Dhamma, Sangha)."
+            },
+            {
+              "id": "pin-cr-yakshi",
+              "x": 275,
+              "y": 310,
+              "label": "Shalabhanjika Tree Bracket",
+              "insight": "Village traditions of tree-spirits (yakshis) bringing life and blossoms were honoured by Buddhist patrons.",
+              "examNote": "Carved by Vidisha ivory-worker guilds."
+            }
+          ]
+        },
+        {
+          "id": "c6-cr-l2-qc1",
+          "kind": "quick-check",
+          "question": "What do Sanchi's yakshi tree-spirit carvings show about classical and folk cultures in ancient India?",
+          "options": [
+            "Classical monuments absorbed and honoured rural nature traditions rather than erasing them",
+            "Folk communities had zero influence on carved stone architecture",
+            "Only foreign Roman emperors sculpted trees in India"
+          ],
+          "answer": "Classical monuments absorbed and honoured rural nature traditions rather than erasing them",
+          "encouragingFeedback": "Exactly right! Cultural borrowing flowed both ways between villages and monastic centres.",
+          "examPrecisionNote": "Sacred groves (known later as devrai, kavu, or sarna) preserved biodiversity across millennia."
+        }
+      ],
+      "retentionPrompt": "Check folk-monastic fusion and catch an oral-vs-print glitch.",
+      "retentionCards": [
+        {
+          "type": "domino-chain",
+          "cardId": "c6-cr-dc-02"
+        },
+        {
+          "type": "time-glitch",
+          "cardId": "c6-cr-tg-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c6-cr-l2-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Tribal and rural sacred groves sustained ecological care and nature-focused storytelling.",
+          "Carved yakshis and trees on Sanchi Stupa No. 1 demonstrate active dialogue between folk and monastic traditions.",
+          "Thinkers across Vedic, Shramana, Charvaka, and folk streams enriched one shared heritage."
+        ],
+        "examPrecisionNote": "NCERT Key: Metaphor of a banyan tree—deep roots (Vedic, tribal/folk) and branching trunks (Upanishads, Buddhism, Jainism) nourished each other."
+      }
+    },
+    {
+      "id": "c6-cr-lesson-3",
+      "chapterId": "c6-ch07-cultural-roots",
+      "grade": 6,
+      "slug": "indias-cultural-roots",
+      "lessonIndex": 3,
+      "kind": "synthesis",
+      "title": "Chapter Synthesis Lab: Dialogue Across Traditions",
+      "subtitle": "Connecting ancient pluralism to diversity in modern India",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "c. 1500 BCE – 100 CE",
+        "region": "Pan-Indian Subcontinent",
+        "yearsAgoLabel": "3,500 to 1,950 years ago",
+        "hookQuestion": "How did open debate allow sharply different philosophies to share the same towns and centuries?"
+      },
+      "blocks": [
+        {
+          "id": "c6-cr-l3-b1",
+          "kind": "story-beat",
+          "heading": "Unity Built From Many Voices",
+          "body": "Ancient India's thinkers did not agree on everything—Charvaka skeptics doubted rebirth, Buddhists rejected rigid birth-caste, Jains stressed extreme Ahimsa, and Vedic schools preserved sacred hymns. Yet shared debate traditions and Sanchi-like civic patronage knit them into one cultural tapestry.",
+          "glossaryTerms": ["Stupa"],
+          "audioNarration": "Ancient India's thinkers did not agree on everything—Charvaka skeptics doubted rebirth, Buddhists rejected rigid birth-caste, Jains stressed extreme Ahimsa, and Vedic schools preserved sacred hymns. Yet shared debate traditions and Sanchi-like civic patronage knit them into one cultural tapestry."
+        },
+        {
+          "id": "c6-cr-l3-voice1",
+          "kind": "primary-voice",
+          "speaker": "Rigveda Mandala 1, Hymn 164.46 (and Jain/Buddhist Parallels)",
+          "dateLabel": "c. 1200 BCE",
+          "originalQuote": "Ekam sat vipra bahudha vadanti — Truth is one; the wise express it in many ways.",
+          "plainEnglish": "An early Indian ideal recognized that different paths, words, and communities could point toward ethical truth without uniformity.",
+          "whyItMatters": "This pluralist spirit echoes across Upanishadic debates, Jain Anekantavada, and Ashokan religious tolerance."
+        },
+        {
+          "id": "c6-cr-l3-qc1",
+          "kind": "quick-check",
+          "question": "Which shared attitude allowed Vedic, Upanishadic, Buddhist, Jain, and Charvaka thinkers to debate across the same cities?",
+          "options": [
+            "Respect for public philosophical dialogue alongside everyday vernacular communication",
+            "Banning all travellers from crossing kingdom borders",
+            "Enforcing identical rituals across every village"
+          ],
+          "answer": "Respect for public philosophical dialogue alongside everyday vernacular communication",
+          "encouragingFeedback": "Well reasoned! Debate courtyards and spoken languages kept ideas circulating peacefully.",
+          "examPrecisionNote": "Compare Rigvedic pluralism with Ashoka's Major Rock Edict XII urging respect for all sects."
+        }
+      ],
+      "retentionPrompt": "Make the teacher's language choice, decode Shramana accessibility, and pinpoint Sarnath.",
+      "retentionCards": [
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c6-cr-dil-02"
+        },
+        {
+          "type": "bias-decoder",
+          "cardId": "corr-c6-cr-02"
+        },
+        {
+          "type": "route-weaver",
+          "customCard": {
+            "prompt": "Pinpoint Sarnath near Varanasi, where the Buddha gave his first sermon.",
+            "basemap": "india-physical-relief",
+            "mode": "pinpoint",
+            "targetPointId": "mp-cr-sarnath",
+            "toleranceKm": 160,
+            "takeaway": "Sarnath's deer park marks the turning of the wheel of Dhamma and origin of the Sangha.",
+            "examFact": "Ashoka later erected the polished four-lion pillar capital at Sarnath."
+          }
+        }
+      ],
+      "takeaway": {
+        "id": "c6-cr-l3-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Vedic oral mastery and Upanishadic questioning laid deep foundations for inquiry.",
+          "Buddhism and Jainism made ethics, compassion, and ahimsa accessible in spoken Pali and Prakrit.",
+          "Folk sacred-grove traditions and classical philosophy merged visibly in monuments like Sanchi."
+        ],
+        "examPrecisionNote": "Cross-Chapter Link: Explore how this pluralism lives on in food, textiles, festivals, and epics in Theme C Ch. 8."
+      }
+    }
+  ]
+}

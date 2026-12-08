@@ -1,0 +1,194 @@
+{
+  "chapterId": "c8-p2-ch08-cultural-currents",
+  "sparkHook": "From Pandharpur abhangs and Delhi khanqahs to Kabir's pothis and Assam's Satras, how did spoken poetry reshape Indian culture?",
+  "eraTag": "1200–1700 CE",
+  "crossLinks": [
+    {
+      "chapterId": "c8-p2-ch03-indian-architecture",
+      "grade": 8,
+      "slug": "journey-through-indian-architecture",
+      "title": "A Journey Through Indian Architecture",
+      "relation": "Shows the temples, khanqahs, and court halls where devotional music and poetry echoed."
+    },
+    {
+      "chapterId": "c9-p2-ch03-resistance-resilience",
+      "grade": 9,
+      "slug": "resistance-and-resilience",
+      "title": "Resistance and Resilience (1000-1700 CE)",
+      "relation": "Connects Guru Nanak and Bhakti ethics to the 1699 Khalsa and regional community solidarity."
+    }
+  ],
+  "timeGlitches": [
+    {
+      "id": "c8p2c8-tg-01",
+      "statement": "In 1604 CE at Amritsar, Guru Arjan Dev recorded the Adi Granth onto vinyl gramophone discs.",
+      "glitchToken": "vinyl gramophone discs",
+      "correction": "Guru Arjan Dev compiled the Adi Granth in Gurmukhi script on rag-paper pothi folios arranged by musical raga.",
+      "eraLabel": "1604 CE",
+      "takeaway": "Organising the 1604 Adi Granth by classical raga preserved both poetry and melodic performance.",
+      "examFact": "The Adi Granth included hymns of Kabir, Namdev, Ravidas, and Baba Farid alongside Sikh Gurus.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c8p2c8-tg-02",
+      "statement": "Around 1310 CE in Delhi, Amir Khusrau broadcast Hindavi qawwalis over FM radio transmitters.",
+      "glitchToken": "FM radio transmitters",
+      "correction": "Qawwali and Persian-Hindavi lyrics spread live through Chishti khanqah gatherings and handwritten malfuzat collections.",
+      "eraLabel": "c. 1310 CE",
+      "takeaway": "Live assemblies at khanqahs and dargahs carried poetic-musical idioms across regions.",
+      "examFact": "Amir Hasan Sijzi recorded Nizamuddin Auliya's conversations in Fawa'id al-Fu'ad (1308–1322).",
+      "bigSixTag": "evidence"
+    }
+  ],
+  "dominoChains": [
+    {
+      "id": "c8p2c8-dc-01",
+      "title": "Vernacular Poetry & Social Access",
+      "cause": "Formal Sanskrit and Persian court texts exclude non-literate artisans",
+      "catalyst": "Bhakti and Sufi poets compose in Marathi, Hindavi, Kashmiri, and Assamese",
+      "consequence": "Weavers, potters, women, and villagers join spiritual and ethical debate",
+      "distractors": [
+        "All regional languages vanish from India after 1500",
+        "Only royal generals are permitted inside Namghars"
+      ],
+      "takeaway": "Switching to spoken regional languages widened cultural participation across caste and gender lines.",
+      "examFact": "Jnaneshwar (1290), Lal Ded, Kabir, Mirabai, and Sankardev all composed in living regional tongues.",
+      "bigSixTag": "continuity_change"
+    },
+    {
+      "id": "c8p2c8-dc-02",
+      "title": "From Oral Song to Pothi Archives",
+      "cause": "Travelling singers adapt Kabir and Namdev verses across provinces",
+      "catalyst": "Communities compile pothi anthologies like Bijak, Panchvani, and Adi Granth",
+      "consequence": "Cross-regional devotional poetry survives intact for centuries",
+      "distractors": [
+        "Sikh scribes destroy all verses by non-Punjabi saints",
+        "Assamese Satras ban drama and music"
+      ],
+      "takeaway": "Written pothi compilations preserved oral devotional repertoires across northern and eastern India.",
+      "examFact": "Comparing Bijak (UP), Adi Granth (Punjab, 1604), and Granthavali (Rajasthan) anchors textual criticism.",
+      "bigSixTag": "evidence"
+    }
+  ],
+  "meanwhileWorld": [
+    {
+      "id": "c8p2c8-mw-01",
+      "anchorTitle": "Guru Arjan Dev Compiles the Adi Granth",
+      "anchorYearLabel": "1604 CE",
+      "anchorRegion": "Amritsar, Punjab",
+      "prompt": "In 1604 CE, as the Adi Granth codified vernacular hymns in Amritsar, what flourished in England?",
+      "contemporaryMatch": "Shakespeare writes dramas in spoken Early Modern English for London playhouses",
+      "distractors": [
+        "Sumerians invent wedge-shaped clay tablets at Uruk",
+        "Ashoka carves Rock Edict XIII at Dhauli",
+        "The Constituent Assembly adopts India's Preamble"
+      ],
+      "takeaway": "Around 1600 CE, both India and Europe experienced extraordinary flowering of vernacular literature and performance.",
+      "examFact": "Shakespeare's plays, Tulsidas's Ramcharitmanas (1574), and the Adi Granth (1604) all elevated everyday spoken languages.",
+      "bigSixTag": "continuity_change"
+    },
+    {
+      "id": "c8p2c8-mw-02",
+      "anchorTitle": "Nizamuddin Auliya's Khanqah & Fawa'id al-Fu'ad",
+      "anchorYearLabel": "1308–1322 CE",
+      "anchorRegion": "Delhi",
+      "prompt": "While Amir Hasan Sijzi recorded Nizamuddin Auliya's talks in 1308–22, what poet wrote in Italy?",
+      "contemporaryMatch": "Dante Alighieri writes the Divine Comedy in spoken Italian instead of Latin",
+      "distractors": [
+        "Harappans construct Lothal's tidal brick dockyard",
+        "Gandhi walks 385 km from Sabarmati to Dandi",
+        "Parliament passes the 1721 Calico Act"
+      ],
+      "takeaway": "In the early 1300s, both Indian and Italian writers turned spoken regional languages into enduring poetry.",
+      "examFact": "Jnaneshwar (1290) and Amir Khusrau (c. 1300) parallelled Dante's vernacular shift in Europe.",
+      "bigSixTag": "perspective"
+    }
+  ],
+  "broadsheetForges": [
+    {
+      "id": "c8p2c8-bf-01",
+      "prompt": "Assemble the archival note on Kabir's three manuscript traditions.",
+      "correctHeadline": "Bijak, 1604 Adi Granth, and Panchvani Preserve Weaver-Poet's Verses",
+      "correctLocation": "Varanasi, Amritsar & Rajasthan",
+      "correctQuote": "Do not ask a seeker's caste; ask only for wisdom and truth.",
+      "headlineDistractors": [
+        "East India Company Acquires Diwani of Bengal",
+        "British Parliament Enacts 1721 Calico Ban"
+      ],
+      "locationDistractors": [
+        "Dandi Coast, Gujarat",
+        "Meerut Cantonment, North India"
+      ],
+      "quoteDistractors": [
+        "Bamboo jaribs measure ten-year crop yields.",
+        "Seven stone rings shield Tungabhadra canals."
+      ],
+      "takeaway": "Kabir's Hindavi verse moved across regions via travelling singers and pothi anthologies.",
+      "examFact": "The 1604 Adi Granth preserved over 500 compositions of Kabir, Namdev, Ravidas, and Farid.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c8p2c8-bf-02",
+      "prompt": "Assemble the cultural note on Sankardev's Ekasarana movement in Assam.",
+      "correctHeadline": "Satras and Namghars Unite Assam Through Borgeet and Ankiya Nat",
+      "correctLocation": "Majuli & Bordowa, Assam",
+      "correctQuote": "Community prayer halls welcome villagers into shared song and drama.",
+      "headlineDistractors": [
+        "Permanent Settlement Auctions Estates",
+        "Thanjavur Raises 66-Metre Granite Vimana"
+      ],
+      "locationDistractors": [
+        "Mohenjo-daro Citadel, Sindh",
+        "Sanchi Torana, Madhya Pradesh"
+      ],
+      "quoteDistractors": [
+        "Silver karshapanas pay Magadha garrisons.",
+        "Two-masted gurabs patrol Konkan reefs."
+      ],
+      "takeaway": "Sankardev's Namghars blended Assamese vernacular poetry, dance, and civic equality.",
+      "examFact": "Borgeet songs and Sattriya performance traditions continue unbroken in Assam's Satras.",
+      "bigSixTag": "significance"
+    }
+  ],
+  "dilemmaCards": [
+    {
+      "id": "c8p2c8-dil-01",
+      "roleTitle": "15th-Century Devotional Poet",
+      "scenario": "Scholars advise you to write exclusively in elite court grammar. Your neighbours are weavers and farmers who speak local dialects.",
+      "leftChoice": "Compose in everyday spoken regional language set to popular ragas",
+      "rightChoice": "Restrict verses to obscure court syntax understood by few",
+      "leftEffects": { "legitimacy": 18, "treasury": 0, "stability": 15 },
+      "rightEffects": { "legitimacy": -14, "treasury": 5, "stability": -12 },
+      "historicalPath": "left",
+      "takeaway": "Vernacular poetry turned everyday working communities into active bearers of philosophy.",
+      "examFact": "Kabir, Mirabai, Tukaram, and Lal Ded reached millions through spoken idioms.",
+      "bigSixTag": "perspective"
+    },
+    {
+      "id": "c8p2c8-dil-02",
+      "roleTitle": "Chishti Hospice Keeper (1315 CE)",
+      "scenario": "Travellers of differing faiths, crafts, and social ranks arrive at the khanqah. How should the community kitchen (langar) run?",
+      "leftChoice": "Seat everyone together and share simple meals regardless of status",
+      "rightChoice": "Serve only wealthy patrons with private dining invitations",
+      "leftEffects": { "legitimacy": 16, "treasury": -4, "stability": 16 },
+      "rightEffects": { "legitimacy": -16, "treasury": 6, "stability": -14 },
+      "historicalPath": "left",
+      "takeaway": "Open khanqah and Sikh langar kitchens practised hospitality without caste or wealth hierarchy.",
+      "examFact": "Fawa'id al-Fu'ad documents Nizamuddin Auliya's emphasis on selfless service.",
+      "bigSixTag": "ethical_dimension"
+    },
+    {
+      "id": "c8p2c8-dil-03",
+      "roleTitle": "Anthology Scribe at Amritsar (1604 CE)",
+      "scenario": "Unverified verses circulate under famous saints' names. How do you protect textual integrity while preserving diverse regional voices?",
+      "leftChoice": "Verify manuscripts carefully and organise authentic hymns by raga",
+      "rightChoice": "Exclude all saints from outside Punjab to simplify copying",
+      "leftEffects": { "legitimacy": 18, "treasury": 0, "stability": 16 },
+      "rightEffects": { "legitimacy": -16, "treasury": 0, "stability": -12 },
+      "historicalPath": "left",
+      "takeaway": "Careful editorial curation in 1604 preserved plural voices from Maharashtra, UP, and Punjab.",
+      "examFact": "Guru Arjan Dev compiled the Adi Granth in 1604 CE with Bhai Gurdas as scribe.",
+      "bigSixTag": "evidence"
+    }
+  ]
+}

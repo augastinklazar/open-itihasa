@@ -83,10 +83,14 @@ const offlineShim = `<script>
   function normalizeKey(input) {
     var url = typeof input === 'string' ? input : (input && input.url ? input.url : '');
     url = url.split('?')[0].split('#')[0];
-    var idx = url.indexOf('/content/');
-    if (idx === -1) idx = url.indexOf('/maps/');
-    if (idx === -1) idx = url.indexOf('/media/');
-    if (idx !== -1) return url.slice(idx + 1);
+    var bestIdx = Math.max(
+      url.lastIndexOf('/content/'),
+      url.lastIndexOf('/maps/'),
+      url.lastIndexOf('/media/')
+    );
+    if (bestIdx !== -1) return url.slice(bestIdx + 1);
+    var relMatch = url.match(/(?:^|\\/)((?:content|maps|media)\\/.*)$/);
+    if (relMatch) return relMatch[1];
     return url.replace(/^\\.\\//, '').replace(/^\\//, '');
   }
   function contentType(key) {
@@ -128,6 +132,18 @@ const offlineShim = `<script>
   }
 })();
 </script>`;
+
+const iconSvgPath = path.join(publicDir, 'icons', 'icon.svg');
+if (fs.existsSync(iconSvgPath)) {
+  const iconSvg = fs.readFileSync(iconSvgPath, 'utf8');
+  const iconDataUri = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(iconSvg)}`;
+  html = html.replace(
+    /<link\s+rel="icon"[^>]*href=["'](?:\.\/|\/)?icons\/icon\.svg["'][^>]*\/?>/i,
+    `<link rel="icon" type="image/svg+xml" href="${iconDataUri}" />`,
+  );
+} else {
+  html = html.replace(/<link\s+rel="icon"[^>]*href=["'](?:\.\/|\/)?icons\/icon\.svg["'][^>]*\/?>\s*/i, '');
+}
 
 html = html.replace('<head>', `<head>\n${offlineShim}`);
 

@@ -1,0 +1,102 @@
+{
+  "chapterId": "c10-ch04-age-of-industrialisation",
+  "cards": [
+    {
+      "id": "rc-c10-ind-01",
+      "prompt": "What do historians mean by 'proto-industrialisation' in 17th- and 18th-century Europe?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "Large-scale rural household production organised by urban merchants for international markets before factories existed",
+        "The immediate closure of every countryside cottage workshop in 1700",
+        "Automated steam railways linking Manchester to Bombay",
+        "State-owned steel plants built in 1912"
+      ],
+      "answer": "Large-scale rural household production organised by urban merchants for international markets before factories existed",
+      "explanation": "Blocked by urban craft guilds, merchants gave advances to peasant households to spin and weave in the countryside.",
+      "bigSix": "continuity_change",
+      "competencyCode": "CBSE-10-H4",
+      "examTags": ["CBSE-Periodic-Assessment-Only"]
+    },
+    {
+      "id": "rc-c10-ind-02",
+      "prompt": "Why did East India Company gomasthas clash frequently with Bengal weavers after 1765?",
+      "questionType": "source_inference",
+      "difficulty": "standard",
+      "options": [
+        "Salaried outsiders enforced monopoly contracts, punished delays, and barred weavers from selling to higher bidders",
+        "Gomasthas doubled the prices paid to village weavers voluntarily",
+        "Gomasthas banned cotton planting across Bengal",
+        "Weavers demanded exclusive British factory steam engines"
+      ],
+      "answer": "Salaried outsiders enforced monopoly contracts, punished delays, and barred weavers from selling to higher bidders",
+      "explanation": "Unlike earlier local merchant brokers, Company gomasthas had no social ties to weaving villages and used sepoys to enforce compliance.",
+      "bigSix": "perspective",
+      "competencyCode": "CBSE-10-H4",
+      "examTags": ["CBSE-Periodic-Assessment-Only"]
+    },
+    {
+      "id": "rc-c10-ind-03",
+      "prompt": "Assertion (A): Between 1900 and 1940, Indian handloom cloth output expanded substantially despite factory competition.\nReason (R): Weavers adopted fly shuttles and concentrated on coarse cloth and intricate bordered saris that mill looms could not easily imitate.",
+      "questionType": "assertion_reason",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "answer": "Both A and R are true, and R is the correct explanation of A.",
+      "explanation": "Coarse cotton demand among poorer buyers and specialised bordered saris among richer buyers shielded handlooms while fly shuttles lifted productivity.",
+      "bigSix": "continuity_change",
+      "competencyCode": "SEIXAS-CAUSE",
+      "examTags": ["CBSE-Periodic-Assessment-Only", "UPSC-Foundation"]
+    },
+    {
+      "id": "rc-c10-ind-04",
+      "prompt": "Who established India's first modern cotton textile mill in Bombay in July 1854?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "Cowasjee Nanabhoy Davar",
+        "James Hargreaves",
+        "Richard Arkwright",
+        "Lord Lytton"
+      ],
+      "answer": "Cowasjee Nanabhoy Davar",
+      "explanation": "Cowasjee Nanabhoy Davar founded the Bombay Spinning and Weaving Company in 1854, drawing early capital from China trade profits.",
+      "bigSix": "significance",
+      "competencyCode": "CBSE-10-H4",
+      "examTags": ["CBSE-Periodic-Assessment-Only"]
+    },
+    {
+      "id": "rc-c10-ind-05",
+      "prompt": "Arrange these industrial milestones chronologically: 1. First Bombay cotton mill, 2. British Calico Act, 3. Spinning Jenny invented, 4. TISCO begins steel production.",
+      "questionType": "chronology",
+      "difficulty": "standard",
+      "options": ["2 → 3 → 1 → 4", "3 → 2 → 1 → 4", "2 → 1 → 3 → 4", "1 → 2 → 3 → 4"],
+      "answer": "2 → 3 → 1 → 4",
+      "explanation": "Calico Acts (1700/1721) → Spinning Jenny (1764) → Bombay cotton mill (1854) → TISCO Jamshedpur (1912).",
+      "bigSix": "continuity_change",
+      "competencyCode": "CBSE-10-H4",
+      "examTags": ["CBSE-Periodic-Assessment-Only"]
+    },
+    {
+      "id": "rc-c10-ind-06",
+      "prompt": "Why did both British exporters and Indian swadeshi mills print deities, royal portraits, and patriotic slogans on cloth labels?",
+      "questionType": "source_inference",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Visual familiarity and trusted cultural or nationalist symbols reassured buyers across linguistic regions about cloth quality",
+        "Colonial law prohibited plain black-and-white text on cotton bales",
+        "Labels were used solely as postage stamps",
+        "Handloom weavers refused to use ink or paper"
+      ],
+      "answer": "Visual familiarity and trusted cultural or nationalist symbols reassured buyers across linguistic regions about cloth quality",
+      "explanation": "Calendar art and illustrated labels built instant consumer recognition and linked everyday shopping to either royal prestige or swadeshi pride.",
+      "bigSix": "evidence",
+      "competencyCode": "CBSE-10-H4",
+      "examTags": ["CBSE-Periodic-Assessment-Only"]
+    }
+  ]
+}

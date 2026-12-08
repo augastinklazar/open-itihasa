@@ -1,0 +1,98 @@
+{
+  "chapterId": "c9-p1-ch04-early-humans",
+  "basemap": "world-trade-routes",
+  "center": [56.0, 26.0],
+  "scale": 420,
+  "points": [
+    {
+      "id": "pt-bhimbetka",
+      "name": "Bhimbetka Rock Shelters (Madhya Pradesh)",
+      "lat": 22.9372,
+      "lon": 77.6125,
+      "category": "monument",
+      "era": "Palaeolithic to Mesolithic (c. 10,000–1500 BCE)",
+      "year": -10000,
+      "description": "UNESCO WHC #925 sandstone shelters preserving 4-metre tool stratigraphy and hematite-kaolin rock paintings.",
+      "isBoardMapPoint": false,
+      "plateId": "bhimbetka-rock-shelter",
+      "significance": "Key evidence of early South Asian symbolic art and microlithic technology."
+    },
+    {
+      "id": "pt-mehrgarh",
+      "name": "Mehrgarh (Kachi Plain, Balochistan)",
+      "lat": 29.3833,
+      "lon": 67.6167,
+      "category": "settlement",
+      "era": "Neolithic (c. 7000–2500 BCE)",
+      "year": -7000,
+      "description": "Early farming village cultivating barley and wheat, herding zebu cattle, and building mud-brick compartmented granaries.",
+      "isBoardMapPoint": false,
+      "significance": "Oldest well-dated Neolithic agricultural precursor to the Indus Civilisation."
+    },
+    {
+      "id": "pt-mohenjodaro",
+      "name": "Mohenjo-daro (Lower Indus Basin)",
+      "lat": 27.3242,
+      "lon": 68.1357,
+      "category": "settlement",
+      "era": "Mature Harappan (c. 2600–1900 BCE)",
+      "year": -2500,
+      "description": "Planned Bronze Age metropolis featuring 1:2:4 baked-brick drainage, the Great Bath, and steatite seals.",
+      "isBoardMapPoint": false,
+      "significance": "Benchmark of urban sanitation and standardised weights."
+    },
+    {
+      "id": "pt-uruk",
+      "name": "Uruk (Southern Mesopotamia)",
+      "lat": 31.3222,
+      "lon": 45.6361,
+      "category": "capital",
+      "era": "Bronze Age (c. 3500–2400 BCE)",
+      "year": -3200,
+      "description": "Early Mesopotamian city where proto-cuneiform barley accounting tablets and stepped ziggurats emerged.",
+      "isBoardMapPoint": false,
+      "plateId": "uruk-cuneiform-tablet",
+      "significance": "Earliest documented urban writing system."
+    },
+    {
+      "id": "pt-jericho-fertile",
+      "name": "Jericho / Levant (Fertile Crescent)",
+      "lat": 31.8667,
+      "lon": 35.45,
+      "category": "settlement",
+      "era": "Pre-Pottery Neolithic (c. 9000–7000 BCE)",
+      "year": -8500,
+      "description": "Early walled Neolithic settlement growing domesticated emmer wheat and barley near perennial springs.",
+      "isBoardMapPoint": false,
+      "significance": "Illustrates early sedentary transition in West Asia."
+    },
+    {
+      "id": "pt-memphis-nile",
+      "name": "Memphis & Nile Valley (Egypt)",
+      "lat": 29.8447,
+      "lon": 31.2508,
+      "category": "capital",
+      "era": "Old Kingdom Bronze Age (c. 2686–2181 BCE)",
+      "year": -2600,
+      "description": "Nile floodplain kingdom uniting hieroglyphic administration, annual flood agriculture, and monumental stonework.",
+      "isBoardMapPoint": false,
+      "significance": "Parallel river-valley state formation contemporary with Harappa and Mesopotamia."
+    }
+  ],
+  "routes": [
+    {
+      "id": "route-bronze-exchange",
+      "name": "Meluhha–Dilmun–Mesopotamia Bronze Age Corridor",
+      "kind": "maritime",
+      "coordinates": [
+        [72.2494, 22.5214],
+        [67.6167, 29.3833],
+        [50.5577, 26.2285],
+        [45.6361, 31.3222]
+      ],
+      "era": "c. 2600–1900 BCE",
+      "commodities": ["Carnelian beads", "Lapis lazuli", "Copper", "Barley & wool"],
+      "description": "Gulf maritime and overland trade linking Indus settlements with Dilmun, Magan, and Mesopotamia."
+    }
+  ]
+}

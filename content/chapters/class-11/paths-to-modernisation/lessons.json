@@ -1,0 +1,426 @@
+{
+  "chapterId": "c11-t07-paths-modernisation",
+  "version": "2026-27.4",
+  "crossChapterLinks": [
+    {
+      "chapterId": "c11-t06-displacing-indigenous",
+      "grade": 11,
+      "slug": "displacing-indigenous-peoples",
+      "title": "Displacing Indigenous Peoples",
+      "relation": "Contrasts Western settler frontiers with East Asian state modernisation."
+    },
+    {
+      "chapterId": "c10-ch01-nationalism-europe",
+      "grade": 10,
+      "slug": "rise-of-nationalism-in-europe",
+      "title": "The Rise of Nationalism in Europe",
+      "relation": "Connects Bismarck's 1871 Prussian model to Japan's 1889 Meiji Constitution."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c11-mod-lesson-0",
+      "chapterId": "c11-t07-paths-modernisation",
+      "grade": 11,
+      "slug": "paths-to-modernisation",
+      "lessonIndex": 0,
+      "kind": "concept",
+      "title": "Meiji Japan: Railways, Schools & 1889 Constitution",
+      "subtitle": "How Japan industrialised rapidly after 1868—and the tensions beneath state success",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1853–1905 CE",
+        "region": "Tokyo, Yokohama & Hokkaido",
+        "yearsAgoLabel": "About 155 years ago",
+        "hookQuestion": "How did Japan transform from isolated Tokugawa domains into an industrial power within thirty years?"
+      },
+      "blocks": [
+        {
+          "id": "c11-mod-l0-b1",
+          "kind": "story-beat",
+          "heading": "1868 Restoration and Fukoku Kyohei",
+          "body": "After US gunboats forced Japan open in 1853, reformers overthrew the Tokugawa shogunate in 1868 and restored authority to Emperor Meiji. Under Fukoku Kyohei ('Enrich the country, strengthen the army'), they ended feudal domains, launched compulsory schooling (1872), and opened the Shimbashi–Yokohama railway.",
+          "glossaryTerms": ["Meiji Restoration"],
+          "audioNarration": "After US gunboats forced Japan open in 1853, reformers overthrew the Tokugawa shogunate in 1868 and restored authority to Emperor Meiji. Under Fukoku Kyohei ('Enrich the country, strengthen the army'), they ended feudal domains, launched compulsory schooling (1872), and opened the Shimbashi–Yokohama railway."
+        },
+        {
+          "id": "c11-mod-l0-lens1",
+          "kind": "artifact-lens",
+          "title": "Inspect the 1872 Shimbashi–Yokohama Railway Plate",
+          "plateId": "modern-east-asia-rail",
+          "intro": "Examine the steam locomotive elevation, 29 km route metrics, and comparative East Asian panels.",
+          "pins": [
+            {
+              "id": "pin-mod-rail",
+              "x": 248,
+              "y": 230,
+              "label": "14 October 1872 Opening",
+              "insight": "The 29 km 1067 mm gauge line cut Tokyo–Yokohama travel to 53 minutes and trained Japanese engineers in Western clock timetables.",
+              "examNote": "Meiji infrastructure paired railways with telegraphs, postal networks, and zaibatsu firms."
+            },
+            {
+              "id": "pin-mod-schools",
+              "x": 248,
+              "y": 386,
+              "label": "Schools & 1889 Constitution",
+              "insight": "Compulsory schooling lifted literacy while the Prussian-inspired 1889 Constitution created a Diet yet shielded military ministers.",
+              "examNote": "Also remember MP Tanaka Shozo's early protest against Ashio copper-mine river pollution."
+            }
+          ]
+        },
+        {
+          "id": "c11-mod-l0-b2",
+          "kind": "story-beat",
+          "heading": "Zaibatsu, Ecology, and Imperial Expansion",
+          "body": "State-backed family conglomerates (zaibatsu) like Mitsubishi built ships and steel, while MP Tanaka Shozo protested toxic copper-mine runoff poisoning farmers. Yet keeping army ministers independent of parliament under the 1889 Constitution paved the way for aggressive empire-building in Taiwan, Korea, and China.",
+          "glossaryTerms": ["Zaibatsu"],
+          "audioNarration": "State-backed family conglomerates (zaibatsu) like Mitsubishi built ships and steel, while MP Tanaka Shozo protested toxic copper-mine runoff poisoning farmers. Yet keeping army ministers independent of parliament under the 1889 Constitution paved the way for aggressive empire-building in Taiwan, Korea, and China."
+        },
+        {
+          "id": "c11-mod-l0-qc1",
+          "kind": "quick-check",
+          "question": "Why did Japan's 1889 Meiji Constitution leave parliament vulnerable to military dominance in the 1930s?",
+          "options": [
+            "Army and navy ministers answered directly to the Emperor rather than the elected Imperial Diet",
+            "The constitution banned railway construction across Tokyo",
+            "Samurai lords retained private armies inside Kyoto"
+          ],
+          "answer": "Army and navy ministers answered directly to the Emperor rather than the elected Imperial Diet",
+          "encouragingFeedback": "Exact! That Prussian-modelled loophole allowed military leaders to topple civilian cabinets in the 1930s.",
+          "examPrecisionNote": "Also note Meiji Japan's 'double-sided' modernisation: universal education + civic energy alongside imperial militarism."
+        }
+      ],
+      "retentionPrompt": "Spot an 1872 railway anachronism and weigh Tanaka Shozo's pollution dilemma.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c11-mod-tg-01"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c11-mod-dil-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c11-mod-l0-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "The 1868 Meiji Restoration abolished feudal domains and pursued Fukoku Kyohei through schools and industry.",
+          "The 1872 Shimbashi–Yokohama railway and zaibatsu firms drove rapid transformation alongside ecological protests.",
+          "The 1889 Meiji Constitution established a Diet yet shielded military power, enabling later imperial expansion."
+        ],
+        "examPrecisionNote": "Compare 1868–1872 Japan with Bismarck's 1871 Germany in Class 10 Ch. 1."
+      }
+    },
+    {
+      "id": "c11-mod-lesson-1",
+      "chapterId": "c11-t07-paths-modernisation",
+      "grade": 11,
+      "slug": "paths-to-modernisation",
+      "lessonIndex": 1,
+      "kind": "concept",
+      "title": "China's Revolutions: 1911, May Fourth & 1949",
+      "subtitle": "From Qing collapse and Sun Yat-sen's Three Principles to Mao Zedong and post-1978 reform",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1911–1980s CE",
+        "region": "Beijing, Nanjing, Yan'an & Shenzhen",
+        "yearsAgoLabel": "115 to 45 years ago",
+        "hookQuestion": "Why did China require forty years of revolution—not a single palace coup—to rebuild national unity?"
+      },
+      "blocks": [
+        {
+          "id": "c11-mod-l1-b1",
+          "kind": "story-beat",
+          "heading": "From 1911 Xinhai to May Fourth (1919)",
+          "body": "Weakened by Opium Wars and unequal concessions, the Qing Dynasty fell in the 1911 Xinhai Revolution led by Sun Yat-sen's Three Principles (Nationalism, Democracy, People's Livelihood). When the 1919 Versailles Treaty handed Shandong rights to Japan, Beijing students sparked the May Fourth Movement demanding science and democracy.",
+          "glossaryTerms": ["May Fourth Movement"],
+          "audioNarration": "Weakened by Opium Wars and unequal concessions, the Qing Dynasty fell in the 1911 Xinhai Revolution led by Sun Yat-sen's Three Principles (Nationalism, Democracy, People's Livelihood). When the 1919 Versailles Treaty handed Shandong rights to Japan, Beijing students sparked the May Fourth Movement demanding science and democracy."
+        },
+        {
+          "id": "c11-mod-l1-voice1",
+          "kind": "primary-voice",
+          "speaker": "Peking Student Manifesto (May Fourth Movement)",
+          "dateLabel": "4 May 1919",
+          "originalQuote": "China's land may be conquered, but it cannot be given away. Rather than accept diplomatic surrender at Paris, citizens must awaken to defend national sovereignty.",
+          "plainEnglish": "Students rejected secret diplomatic deals at Versailles and called for cultural renewal through modern vernacular writing, science, and civic action.",
+          "whyItMatters": "Catalysed both modern Chinese feminism/literature and the 1921 founding of the Chinese Communist Party alongside Guomindang nationalists."
+        },
+        {
+          "id": "c11-mod-l1-b2",
+          "kind": "story-beat",
+          "heading": "1949 PRC to Deng Xiaoping's 1978 Reform",
+          "body": "After years of Guomindang–Communist rivalry and resisting Japanese invasion, Mao Zedong proclaimed the People's Republic of China in 1949. Following land reform—and the severe upheavals of the Great Leap Forward and Cultural Revolution—Deng Xiaoping launched 1978 market reforms and coastal zones, transforming global trade.",
+          "glossaryTerms": ["Xinhai Revolution"],
+          "audioNarration": "After years of Guomindang–Communist rivalry and resisting Japanese invasion, Mao Zedong proclaimed the People's Republic of China in 1949. Following land reform—and the severe upheavals of the Great Leap Forward and Cultural Revolution—Deng Xiaoping launched 1978 market reforms and coastal zones, transforming global trade."
+        },
+        {
+          "id": "c11-mod-l1-qc1",
+          "kind": "quick-check",
+          "question": "How did Mao Zedong's strategy in the 1930s–1940s differ from earlier urban-focused revolutionary models?",
+          "options": [
+            "He mobilised China's vast rural peasantry through land reform and disciplined guerrilla bases such as Yan'an",
+            "He relied solely on Shanghai stock-market bankers",
+            "He restored the Qing emperor in Nanjing"
+          ],
+          "answer": "He mobilised China's vast rural peasantry through land reform and disciplined guerrilla bases such as Yan'an",
+          "encouragingFeedback": "Spot on! Building peasant-backed base areas during the Long March and anti-Japanese war won wide rural support.",
+          "examPrecisionNote": "Contrast pre-1978 state communes and Cultural Revolution turmoil with post-1978 Deng Xiaoping Four Modernisations."
+        }
+      ],
+      "retentionPrompt": "Compare May 1919 Beijing with Amritsar and weigh Deng Xiaoping's 1978 reform turn.",
+      "retentionCards": [
+        {
+          "type": "meanwhile-world",
+          "cardId": "c11-mod-mw-02"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c11-mod-dil-03"
+        }
+      ],
+      "takeaway": {
+        "id": "c11-mod-l1-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "The 1911 Xinhai Revolution ended imperial rule under Sun Yat-sen's Three Principles (Nationalism, Democracy, Livelihood).",
+          "The 1919 May Fourth Movement protested Versailles concessions and promoted science, vernacular prose, and social reform.",
+          "After 1949 PRC creation and Mao-era upheavals, post-1978 market reforms turned China into an industrial giant."
+        ],
+        "examPrecisionNote": "Be ready to explain Sun Yat-sen's San Min Chu I and why peasant support proved decisive by 1949."
+      }
+    },
+    {
+      "id": "c11-mod-lesson-2",
+      "chapterId": "c11-t07-paths-modernisation",
+      "grade": 11,
+      "slug": "paths-to-modernisation",
+      "lessonIndex": 2,
+      "kind": "concept",
+      "title": "Post-1945 Japan, Korea & Taiwan: Plural Modernities",
+      "subtitle": "How pacifist reconstruction and East Asian civic movements forged distinct modern paths",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1945–1990s CE",
+        "region": "Tokyo, Seoul & Taipei",
+        "yearsAgoLabel": "80 to 30 years ago",
+        "hookQuestion": "How did war-devastated Japan rebuild in under two decades—and what do Korea and Taiwan add to the story?"
+      },
+      "blocks": [
+        {
+          "id": "c11-mod-l2-b1",
+          "kind": "story-beat",
+          "heading": "Japan's Pacifist Miracle and 1964 Shinkansen",
+          "body": "After 1945 surrender, Japan's 1947 Constitution enacted Article 9 renouncing war, broke up zaibatsu cartels, and passed land reforms. Channeling talent into civilian electronics, cars, and the 1964 Shinkansen bullet train, Japan boomed—while 1970s citizen protests against industrial pollution forced strict environmental standards.",
+          "glossaryTerms": ["Article 9"],
+          "audioNarration": "After 1945 surrender, Japan's 1947 Constitution enacted Article 9 renouncing war, broke up zaibatsu cartels, and passed land reforms. Channeling talent into civilian electronics, cars, and the 1964 Shinkansen bullet train, Japan boomed—while 1970s citizen protests against industrial pollution forced strict environmental standards."
+        },
+        {
+          "id": "c11-mod-l2-map1",
+          "kind": "map-story",
+          "title": "East Asian Modernisation Hubs",
+          "basemap": "world-trade-routes",
+          "intro": "Explore Tokyo, Beijing, Nanjing, Seoul, and Taipei to compare four neighbouring modernisations.",
+          "layers": [
+            {
+              "id": "mod-east-asia",
+              "label": "East Asian Capitals & Ports",
+              "caption": "Tokyo (1872/1964), Beijing (1919/1949), Nanjing (1912), Seoul, and Taipei.",
+              "showPoints": true,
+              "showRoutes": true
+            }
+          ],
+          "points": [
+            {
+              "id": "mp-mod-tokyo",
+              "name": "Tokyo / Shimbashi",
+              "lat": 35.6662,
+              "lon": 139.761,
+              "category": "capital",
+              "era": "Meiji & Post-War Japan",
+              "year": 1872,
+              "description": "Hub of Japan's 1872 railway and 1964 Shinkansen.",
+              "plateId": "modern-east-asia-rail"
+            },
+            {
+              "id": "mp-mod-beijing",
+              "name": "Beijing",
+              "lat": 39.9042,
+              "lon": 116.4074,
+              "category": "capital",
+              "era": "May Fourth & PRC",
+              "year": 1919,
+              "description": "Site of the 1919 May Fourth protests and 1949 PRC proclamation."
+            },
+            {
+              "id": "mp-mod-seoul",
+              "name": "Seoul",
+              "lat": 37.5665,
+              "lon": 126.978,
+              "category": "capital",
+              "era": "Korean Path",
+              "year": 1965,
+              "description": "South Korean capital linking export industry to 1987 civic democratisation."
+            },
+            {
+              "id": "mp-mod-taipei",
+              "name": "Taipei",
+              "lat": 25.033,
+              "lon": 121.5654,
+              "category": "port",
+              "era": "Taiwan Path",
+              "year": 1953,
+              "description": "Capital combining 1950s land reform with small-firm export growth and democracy."
+            }
+          ],
+          "routes": [
+            {
+              "id": "rt-mod-east-asia-rail",
+              "name": "East Asian Industrial & Maritime Corridor",
+              "kind": "maritime",
+              "coordinates": [
+                [139.761, 35.6662],
+                [126.978, 37.5665],
+                [121.5654, 25.033],
+                [118.7969, 32.0603],
+                [116.4074, 39.9042]
+              ],
+              "era": "1868–1990s CE",
+              "commodities": ["Rails", "Electronics", "Textiles"],
+              "description": "Maritime corridor connecting modernising East Asian economies."
+            }
+          ]
+        },
+        {
+          "id": "c11-mod-l2-b2",
+          "kind": "story-beat",
+          "heading": "Korea and Taiwan: Multiple East Asian Paths",
+          "body": "After 1950s war and division, South Korea paired export-oriented conglomerates with intense student and worker movements winning multi-party democracy in 1987. Taiwan combined thorough 1950s land reform with nimble small enterprises before lifting martial law in 1987—proving East Asia forged diverse modernities.",
+          "glossaryTerms": ["Modernisation"],
+          "audioNarration": "After 1950s war and division, South Korea paired export-oriented conglomerates with intense student and worker movements winning multi-party democracy in 1987. Taiwan combined thorough 1950s land reform with nimble small enterprises before lifting martial law in 1987—proving East Asia forged diverse modernities."
+        },
+        {
+          "id": "c11-mod-l2-qc1",
+          "kind": "quick-check",
+          "question": "How did citizens in post-war Japan respond when rapid 1960s industrial growth caused severe mercury and air pollution?",
+          "options": [
+            "Grassroots victims' groups and courts forced strict national environmental protection laws by the early 1970s",
+            "Japan repealed Article 9 and banned electric railways",
+            "Citizens stopped attending primary school"
+          ],
+          "answer": "Grassroots victims' groups and courts forced strict national environmental protection laws by the early 1970s",
+          "encouragingFeedback": "Spot on! Civic action over Minamata disease and air pollution reshaped Japan's environmental regulations.",
+          "examPrecisionNote": "Also remember how South Korea (1987) and Taiwan (1987) transitioned from authoritarian rule to democracy after rapid growth."
+        }
+      ],
+      "retentionPrompt": "Assemble the 1872 Shimbashi launch dispatch and trace China's 1911–1949 domino chain.",
+      "retentionCards": [
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c11-mod-bf-01"
+        },
+        {
+          "type": "domino-chain",
+          "cardId": "c11-mod-dc-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c11-mod-l2-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Japan's 1947 Constitution (Article 9), land reform, and 1964 Shinkansen anchored post-war peaceful growth.",
+          "Citizen protests over industrial pollution forced Japan to enact strict environmental safeguards.",
+          "South Korea and Taiwan combined land reform, export industry, and 1987 democratic transitions."
+        ],
+        "examPrecisionNote": "Big Six Synthesis: No single 'Western' or 'Asian' path exists—local history and civic action shape every outcome."
+      }
+    },
+    {
+      "id": "c11-mod-lesson-3",
+      "chapterId": "c11-t07-paths-modernisation",
+      "grade": 11,
+      "slug": "paths-to-modernisation",
+      "lessonIndex": 3,
+      "kind": "synthesis",
+      "title": "Chapter Synthesis Lab: Comparing East Asian Paths",
+      "subtitle": "Synthesise Meiji Japan, Revolutionary China, Korea & Taiwan across 1868–1990s",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1850s–1990s CE",
+        "region": "East Asia",
+        "yearsAgoLabel": "140-Year Comparative Synthesis",
+        "hookQuestion": "What does comparing Japan and China teach us about modernisation, sovereignty, and democracy?"
+      },
+      "blocks": [
+        {
+          "id": "c11-mod-l3-b1",
+          "kind": "story-beat",
+          "heading": "Why History Has No Single Modern Script",
+          "body": "Japan preserved sovereignty in 1868 through top-down Meiji reforms before militarism led to 1945 ruin and peaceful post-war recovery. China endured imperial breakdown, 1911 and 1949 revolutions, and 1978 market opening. Together with Korea and Taiwan, East Asia proves modernisation is shaped by struggle and choice.",
+          "glossaryTerms": ["Meiji Restoration", "May Fourth Movement", "Article 9"],
+          "audioNarration": "Japan preserved sovereignty in 1868 through top-down Meiji reforms before militarism led to 1945 ruin and peaceful post-war recovery. China endured imperial breakdown, 1911 and 1949 revolutions, and 1978 market opening. Together with Korea and Taiwan, East Asia proves modernisation is shaped by struggle and choice."
+        },
+        {
+          "id": "c11-mod-l3-flow1",
+          "kind": "cause-flow",
+          "title": "Divergent Paths Under Western Pressure",
+          "steps": [
+            {
+              "stage": "Cause",
+              "label": "19th-Century Western Gunboats & Treaties",
+              "detail": "Opium Wars in China and Perry's 1853 fleet in Japan challenged sovereignty across East Asia."
+            },
+            {
+              "stage": "Turning Point",
+              "label": "1868 Meiji vs. 1911–1949 China",
+              "detail": "Japan built centralised schools and railways swiftly; China underwent dynastic collapse, May Fourth, and peasant revolution."
+            },
+            {
+              "stage": "Outcome",
+              "label": "Plural East Asian Modernities",
+              "detail": "Post-1945 Japan, post-1978 China, Korea, and Taiwan forged distinct industrial and political models."
+            }
+          ]
+        },
+        {
+          "id": "c11-mod-l3-qc1",
+          "kind": "quick-check",
+          "question": "Which conclusion best captures the central theme of 'Paths to Modernisation'?",
+          "options": [
+            "Societies adapt global technology and institutions through varied political paths shaped by local history, sovereignty, and civic struggles",
+            "Every modern nation must copy the 1889 Prussian-Meiji military cabinet model",
+            "China and Japan achieved identical political constitutions in 1949"
+          ],
+          "answer": "Societies adapt global technology and institutions through varied political paths shaped by local history, sovereignty, and civic struggles",
+          "encouragingFeedback": "Locked in! You have completed all Class 11 World History themes with comparative mastery.",
+          "examPrecisionNote": "Cross-Chapter Link: Review Class 10 Ch. 1 (Europe) and Class 11 Theme 6 (Settler Frontiers) to connect global modernities."
+        }
+      ],
+      "retentionPrompt": "Corroborate Japan vs. China modernisation evidence, assemble the 1919 May Fourth manifesto, and inspect the 1872 railway plate.",
+      "retentionCards": [
+        {
+          "type": "bias-decoder",
+          "cardId": "corr-c11-mod-paths"
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c11-mod-bf-02"
+        },
+        {
+          "type": "artifact-xray",
+          "cardId": "src-c11-mod-shimbashi-1872"
+        }
+      ],
+      "takeaway": {
+        "id": "c11-mod-l3-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Meiji Japan combined rapid schooling and railways (1872) with imperial militarism before post-1945 Article 9 recovery.",
+          "China moved from the 1911 Xinhai Revolution and 1919 May Fourth movement through 1949 socialism to 1978 market opening.",
+          "Japan, China, Korea, and Taiwan demonstrate that modernisation follows multiple trajectories, not one Western script."
+        ],
+        "examPrecisionNote": "CBSE Essay Tip: Always compare both similarities (literacy, land reform, infrastructure) and differences (Japan's top-down 1868 vs. China's 1911–49 revolutions)."
+      }
+    }
+  ]
+}

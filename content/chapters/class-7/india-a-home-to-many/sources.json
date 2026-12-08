@@ -1,0 +1,132 @@
+{
+  "chapterId": "c7-p2-ch05-home-to-many",
+  "sources": [
+    {
+      "id": "src-c7-hm-malabar-plates",
+      "title": "Malabar Copper-Plate Guild Charters (Tharisapalli 849 CE & Cochin c. 1000 CE)",
+      "type": "inscription",
+      "dateLabel": "849 & c. 1000 CE",
+      "origin": "Kollam (Quilon) & Kodungallur / Kochi, Malabar Coast",
+      "plateId": "chola-nataraja-bronze",
+      "excerpt": "South Indian royal copper-plate grants like the 849 CE Tharisapalli Plates (for St. Thomas Christian leader Mar Sapir Iso) and Bhaskara Ravi Varman's c. 1000 CE Cochin Plates (to Jewish guild leader Joseph Rabban) conferred land, tax exemptions, and Anjuvannam guild rights—witnessed in Vatteluttu Tamil-Malayalam alongside Arabic, Pahlavi, and Hebrew signatures.",
+      "translationNote": "Epigraphic synthesis of Kerala Chera copper-plate charters published in Epigraphia Indica Vols. III & IV.",
+      "provenance": "Paradesi Synagogue Kochi & Kottayam/Thiruvalla church archives (ASI Epigraphia Indica).",
+      "sourceCitation": "E. Hultzsch, Epigraphia Indica Vol. III (1894); A. Sreedhara Menon, A Survey of Kerala History (1967).",
+      "reliabilityPrompt": "Why are multilingual witness signatures (Arabic, Pahlavi, Hebrew, Vatteluttu) on an 849 CE copper plate such powerful proof of medieval coastal pluralism?",
+      "biasIndicators": [
+        "Copper-plate charters highlight prosperous merchant guild elites (Anjuvannam, Manigramam) more clearly than ordinary sailors or dockworkers.",
+        "Literary settlement chronicles like Qissa-i Sanjan were written centuries after the arrival they commemorate."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-hm-guild",
+          "x": 570,
+          "y": 310,
+          "radius": 52,
+          "label": "Royal Charter & Guild Architecture",
+          "detail": "Temple-and-port town charters secured land rights, bell/lamp privileges, and safe warehousing for Christian, Jewish, and Muslim guilds.",
+          "bigSix": "evidence",
+          "clue": "Royal seals protected minority merchant quarters permanently."
+        },
+        {
+          "id": "hs-hm-craft",
+          "x": 240,
+          "y": 290,
+          "radius": 50,
+          "label": "Cosmopolitan Indian Ocean Craft",
+          "detail": "Malabar pepper, bronze metalwork, and timber ships linked South Indian kings directly with West Asian and Mediterranean networks.",
+          "bigSix": "continuity_change",
+          "clue": "Trace maritime connections shared across faiths."
+        }
+      ],
+      "bigSix": ["evidence", "perspective", "continuity_change"]
+    },
+    {
+      "id": "src-c7-hm-plural-manuscripts",
+      "title": "Qissa-i Sanjan, Bhakti-Sufi Manuscripts & Shared Vernacular Culture",
+      "type": "manuscript",
+      "dateLabel": "c. 10th–17th Century CE",
+      "origin": "Sanjan (Gujarat), Varanasi & Multiregional Archives",
+      "plateId": "kabir-bhakti-manuscript",
+      "excerpt": "Written down in Persian verse in 1599–1600 CE, the Qissa-i Sanjan preserves the Parsi memory of Jadi Rana granting refuge in Gujarat; across north and west India, Bhakti and Sufi pothi manuscripts similarly wove Sanskrit, Persian, Awadhi, and Gujarati idioms into shared spiritual expression.",
+      "translationNote": "Comparative literary synthesis linking Parsi refuge traditions with vernacular Bhakti-Sufi manuscripts.",
+      "provenance": "Sanjan Zoroastrian literary tradition & comparative Bhakti-Sufi manuscript corpus.",
+      "sourceCitation": "J. S. Palsetia, The Parsis of India (Brill, 2001); Comparative Kabir-Sufi Manuscript Corpus.",
+      "reliabilityPrompt": "How does the famous Parsi metaphor of sugar dissolving into a bowl of milk—without spilling over—capture cultural integration in India?",
+      "biasIndicators": [
+        "Later literary epics like Qissa-i Sanjan compress complex generations of migration into memorable symbolic dialogue."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-hm-pothi",
+          "x": 255,
+          "y": 270,
+          "radius": 55,
+          "label": "Multilingual Manuscript Exchange",
+          "detail": "Regional rag-paper manuscripts blended vocabulary from Persian, Arabic, Sanskrit, and local dialects seamlessly.",
+          "bigSix": "perspective",
+          "clue": "Notice how shared idioms grew across everyday markets."
+        },
+        {
+          "id": "hs-hm-traditions",
+          "x": 585,
+          "y": 280,
+          "radius": 52,
+          "label": "Parallel Community Archives",
+          "detail": "Just as Parsi families preserved Avestan and Gujarati works, Bhakti and Sufi orders preserved cross-community verses.",
+          "bigSix": "continuity_change",
+          "clue": "Compare oral and written preservation across diasporas."
+        }
+      ],
+      "bigSix": ["perspective", "continuity_change"]
+    }
+  ],
+  "corroborations": [
+    {
+      "id": "corr-c7-hm-01",
+      "prompt": "What do the 849 CE Tharisapalli Plates and c. 1000 CE Cochin Jewish Plates prove together?",
+      "sourceIds": ["src-c7-hm-malabar-plates"],
+      "claim": "Medieval Kerala monarchs granted formal legal charters and guild leadership to Christian and Jewish communities.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Chera kings used durable copper-plate charters to protect Christian and Jewish communities' property, tax rights, and Anjuvannam guild participation.",
+          "isCorrect": true,
+          "feedback": "Correct! Epigraphic evidence confirms formal civic integration alongside cosmopolitan witness signatures.",
+          "bigSixTag": "evidence"
+        },
+        {
+          "id": "opt-b",
+          "text": "Overseas merchants were forbidden from owning ships or settling on the Malabar coast.",
+          "isCorrect": false,
+          "feedback": "Incorrect. Coastal towns actively welcomed diverse guilds for pepper and Indian Ocean commerce.",
+          "bigSixTag": "perspective"
+        }
+      ],
+      "examTag": "NCF-C2.3"
+    },
+    {
+      "id": "corr-c7-hm-02",
+      "prompt": "How did communities like the Parsis at Sanjan and Bene Israel in Konkan maintain distinct heritage while becoming deeply Indian?",
+      "sourceIds": ["src-c7-hm-malabar-plates", "src-c7-hm-plural-manuscripts"],
+      "claim": "Newcomer diasporas retained core spiritual traditions while adopting regional Indian languages, dress, and civic roles.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "They preserved sacred prayers (such as Zoroastrian fire temples or synagogue liturgy) while speaking Gujarati or Marathi and contributing to local crafts and trade.",
+          "isCorrect": true,
+          "feedback": "Exact! Cultural integration worked without forcing communities to erase their ancestral faiths.",
+          "bigSixTag": "continuity_change"
+        },
+        {
+          "id": "opt-b",
+          "text": "They lived permanently on anchored boats without ever stepping ashore.",
+          "isCorrect": false,
+          "feedback": "Incorrect. Parsis, Cochin Jews, Bene Israel, Syrian Christians, and Arab-Malabar Mappilas built enduring towns and institutions ashore.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "SEIXAS-PERSPECTIVES"
+    }
+  ]
+}

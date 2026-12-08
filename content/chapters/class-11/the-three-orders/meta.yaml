@@ -1,0 +1,44 @@
+id: "c11-t04-three-orders"
+slug: "the-three-orders"
+grade: 11
+book: "Themes in World History"
+chapterNumber: "Theme 4"
+title: "The Three Orders"
+subtitle: "Feudal Manors, Cluniac Monasteries, Agrarian Technology & 14th-Century Crisis (c. 800–1500 CE)"
+theme: "Changing Traditions"
+era: "9th to 16th Century CE"
+yearRange: [800, 1500]
+region: "Western Europe (France, England & Italy)"
+syllabus_track: "ncf_se_2026"
+edition_status: "active"
+competencies:
+  - "CBSE-11-T4"
+  - "SEIXAS-CONTINUITY"
+archetypes:
+  - "source-detective"
+  - "timeline"
+  - "retrieval"
+bigSixFocus:
+  - "continuity_change"
+  - "cause_consequence"
+  - "evidence"
+  - "perspective"
+plateIds:
+  - "gutenberg-renaissance-folio"
+estimatedMinutes: 35
+examTags:
+  - "CBSE-11"
+citations:
+  - title: "Feudal Society (La Société féodale, 1939–1940, trans. L. A. Manyon)"
+    authorOrBody: "Marc Bloch"
+    archiveOrPublisher: "Routledge / University of Chicago Press"
+    yearOrEdition: "1961 (2nd ed.)"
+  - title: "Abbey of Cluny Charters & Benedictine Monastic Records (910–12th Century CE)"
+    authorOrBody: "Recueil des chartes de l'abbaye de Cluny"
+    archiveOrPublisher: "Bibliothèque nationale de France (BnF Gallica)"
+    yearOrEdition: "910 CE onwards"
+    url: "https://gallica.bnf.fr/"
+  - title: "The Peasants of Languedoc & English Manorial Rolls (13th–14th Century CE)"
+    authorOrBody: "Emmanuel Le Roy Ladurie / Georges Duby"
+    archiveOrPublisher: "University of Illinois Press / Harvard University Press"
+    yearOrEdition: "1974"

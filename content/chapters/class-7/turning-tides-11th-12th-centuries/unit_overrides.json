@@ -1,0 +1,194 @@
+{
+  "chapterId": "c7-p2-ch04-turning-tides",
+  "sparkHook": "Why did Chola fleets cross the Bay of Bengal while Basavanna sang in Kannada streets and knights clashed at Tarain?",
+  "eraTag": "c. 985–1206 CE",
+  "crossLinks": [
+    {
+      "chapterId": "c7-p2-ch03-empires-6th-10th",
+      "grade": 7,
+      "slug": "empires-and-kingdoms-6th-10th",
+      "title": "Empires and Kingdoms: 6th to 10th Centuries",
+      "relation": "Traces how early Chola Sabhas evolved into Rajaraja I and Rajendra I's imperial network."
+    },
+    {
+      "chapterId": "c9-p2-ch03-resistance-resilience",
+      "grade": 9,
+      "slug": "resistance-and-resilience",
+      "title": "Resistance and Resilience (1000-1700 CE)",
+      "relation": "Connects Kakatiya tank engineering, Hoysala art, and Chola bronzes to medieval civic endurance."
+    }
+  ],
+  "timeGlitches": [
+    {
+      "id": "c7-tt-tg-01",
+      "statement": "In 1010 CE, Chola temple masons stacked Brihadisvara's 66-metre granite tower using Portland cement and diesel cranes.",
+      "glitchToken": "Portland cement and diesel cranes",
+      "correction": "Builders interlocked dressed granite blocks without mortar using earthen ramps (charams) and timber levers.",
+      "eraLabel": "1010 CE",
+      "takeaway": "Brihadisvara's towering granite vimana relied on dry-stone interlocking engineering and earthen ramps, not modern cement.",
+      "examFact": "Rajaraja I completed Brihadisvara at Thanjavur around 1010 CE (UNESCO WHC #250).",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c7-tt-tg-02",
+      "statement": "In 1025 CE, Rajendra Chola I sailed coal-powered ironclads to Sri Lanka and Sumatra.",
+      "glitchToken": "coal-powered ironclads",
+      "correction": "Chola fleets sailed stitched-plank wooden vessels driven by monsoon winds and oars across the Bay of Bengal.",
+      "eraLabel": "1025 CE",
+      "takeaway": "Chola sea expeditions relied on seasonal monsoon sailing ships built from coastal timber.",
+      "examFact": "Rajendra I's 1025 CE expedition reached Kadaram and Srivijaya ports across the Strait of Malacca.",
+      "bigSixTag": "cause_consequence"
+    }
+  ],
+  "dominoChains": [
+    {
+      "id": "c7-tt-dc-01",
+      "title": "Kaveri Grain Surplus to Oceanic Reach",
+      "cause": "Chola irrigation tanks and canals sustain reliable double-crop delta harvests",
+      "catalyst": "Merchant guilds (Ayyavole 500, Manigramam) expand spice and cloth shipping across Asia",
+      "consequence": "Rajaraja I and Rajendra I fund monumental temples, bronzes, and naval protection fleets",
+      "distractors": [
+        "Thanjavur closes all agricultural canals",
+        "Tamil merchants stop sailing east of Sri Lanka"
+      ],
+      "takeaway": "Delta agricultural wealth and guild trade financed both Chola monuments and Bay of Bengal diplomacy.",
+      "examFact": "Chola inscriptions track guild charters from Tamil Nadu across Sri Lanka and Southeast Asia.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c7-tt-dc-02",
+      "title": "Vernacular Bhakti Challenges Inequality",
+      "cause": "Rigid caste hierarchies exclude artisans and women from elite ritual spaces",
+      "catalyst": "Basavanna and Akka Mahadevi compose accessible Kannada Vachanas at Anubhava Mantapa",
+      "consequence": "Devotional poetry affirms equal human dignity and honest everyday work (kayaka)",
+      "distractors": [
+        "Only royal Latin manuscripts are permitted in Karnataka",
+        "Working craftspeople are barred from poetry circles"
+      ],
+      "takeaway": "Vernacular Bhakti movements opened spiritual expression to working communities and women.",
+      "examFact": "12th-century Vachanas laid crucial groundwork for later Bhakti movements across India.",
+      "bigSixTag": "perspective"
+    }
+  ],
+  "meanwhileWorld": [
+    {
+      "id": "c7-tt-mw-01",
+      "anchorTitle": "Rajendra Chola's 1025 CE Fleet & Song Maritime Trade",
+      "anchorYearLabel": "1010–1030 CE",
+      "anchorRegion": "Bay of Bengal & East Asia",
+      "prompt": "Around 1015–1025 CE, as Chola envoys sailed toward East Asia, which Chinese dynasty oversaw booming ocean trade and movable clay type?",
+      "contemporaryMatch": "The Northern Song Dynasty in China issues paper currency and expands maritime trade",
+      "distractors": [
+        "Harappans weigh carnelian with chert cubes",
+        "Ashoka sends envoys to Seleucus Nicator",
+        "Meiji engineers open Japan's first steam rail"
+      ],
+      "takeaway": "Chola envoys reached Northern Song China precisely when Asian maritime commerce was surging.",
+      "examFact": "Song court chronicles record Chola diplomatic missions arriving in 1015, 1033, and 1077 CE.",
+      "bigSixTag": "significance"
+    },
+    {
+      "id": "c7-tt-mw-02",
+      "anchorTitle": "Hoysala Stonework, Kakatiya Tanks & 12th-Century Turning Tides",
+      "anchorYearLabel": "1160–1192 CE",
+      "anchorRegion": "India & Eurasia",
+      "prompt": "In the late 12th century, while Hoysalas built Belur-Halebidu and Ghuri fought at Tarain, what rose in Cambodia?",
+      "contemporaryMatch": "Khmer builders complete Angkor Wat and Angkor Thom across Southeast Asia",
+      "distractors": [
+        "British Parliament passes the 1721 Calico Act",
+        "Sumerians press proto-cuneiform clay tallies",
+        "Gandhi leads the 1930 Dandi march"
+      ],
+      "takeaway": "Monumental stone temple engineering peaked simultaneously across 12th-century India and Angkor in Cambodia.",
+      "examFact": "Indian architectural traditions had deep historical dialogues with Khmer and Javanese builders.",
+      "bigSixTag": "continuity_change"
+    }
+  ],
+  "broadsheetForges": [
+    {
+      "id": "c7-tt-bf-01",
+      "prompt": "Assemble the 1010 CE Chola architectural & guild record.",
+      "correctHeadline": "Brihadisvara Granite Tower Completed Alongside Lost-Wax Bronzes",
+      "correctLocation": "Thanjavur, Chola Heartland",
+      "correctQuote": "Temple walls register weavers, musicians, and tank loans across the delta.",
+      "headlineDistractors": [
+        "Dholavira Opens Sixteen Island Reservoirs",
+        "Constituent Assembly Adopts Preamble"
+      ],
+      "locationDistractors": [
+        "Lothal Tidal Dock, Gujarat",
+        "Mainz Print Shop, Rhineland"
+      ],
+      "quoteDistractors": [
+        "Steatite unicorn seals marked carnelian bales.",
+        "Ten-year price tables fixed Mughal taxes."
+      ],
+      "takeaway": "Brihadisvara's inscriptions reveal a busy economic and artistic hub behind the monumental tower.",
+      "examFact": "Brihadisvara (Thanjavur), Gangaikondacholapuram, and Darasuram form UNESCO WHC #250.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c7-tt-bf-02",
+      "prompt": "Assemble the 12th-century Deccan Bhakti bulletin.",
+      "correctHeadline": "Basavanna & Akka Mahadevi Champion Equality in Spoken Kannada Vachanas",
+      "correctLocation": "Basavakalyana, Karnataka",
+      "correctQuote": "Sincere daily labour and inner devotion outshine birth rank or temple gold.",
+      "headlineDistractors": [
+        "Darius I Carves Hindush at Naqsh-e-Rustam",
+        "Harishena Inscribes Prayaga Prashasti"
+      ],
+      "locationDistractors": [
+        "Bhimbetka Cliffs, Raisen",
+        "Sabarmati Ashram, Gujarat"
+      ],
+      "quoteDistractors": [
+        "Uniform 1:2:4 bricks sealed every drain.",
+        "British salt laws taxed coastal pans."
+      ],
+      "takeaway": "Vachana poets turned everyday craft metaphors into powerful calls for human dignity.",
+      "examFact": "Kayaka (honest work) and Dasoha (sharing with community) formed core Virashaiva ethical principles.",
+      "bigSixTag": "perspective"
+    }
+  ],
+  "dilemmaCards": [
+    {
+      "id": "c7-tt-dil-01",
+      "roleTitle": "Chola Maritime Envoy (1025 CE)",
+      "scenario": "Srivijaya ports block Tamil guild ships from sailing straight to Song China without heavy extra fees. Merchants plead for Chola state protection.",
+      "leftChoice": "Equip a monsoon naval mission to restore open sea access for Tamil guilds",
+      "rightChoice": "Abandon Bay of Bengal trade and tax farmers twice as hard inland",
+      "leftEffects": { "legitimacy": 14, "treasury": 14, "stability": 10 },
+      "rightEffects": { "legitimacy": -14, "treasury": -16, "stability": -12 },
+      "historicalPath": "left",
+      "takeaway": "Rajendra I's maritime expedition secured direct Chola-China commercial and diplomatic ties.",
+      "examFact": "Recorded in the Tiruvalangadu and Thanjavur inscriptions of Rajendra Chola I.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c7-tt-dil-02",
+      "roleTitle": "Kakatiya Tank Engineer",
+      "scenario": "Semi-arid Telangana hills get heavy rain only during brief monsoon weeks. Building one isolated pond risks overflowing and washing crops out.",
+      "leftChoice": "Link hillside reservoirs in cascading chain-tanks so overflow fills lower tanks",
+      "rightChoice": "Let monsoon runoff rush uncontrolled down dry gullies",
+      "leftEffects": { "legitimacy": 16, "treasury": 12, "stability": 18 },
+      "rightEffects": { "legitimacy": -14, "treasury": -14, "stability": -16 },
+      "historicalPath": "left",
+      "takeaway": "Kakatiya chain-tank irrigation sustained Deccan towns like Warangal and Motupalli trade.",
+      "examFact": "Ramappa Lake and Pakhal Lake exemplify Kakatiya water engineering (UNESCO WHC #1570 Ramappa).",
+      "bigSixTag": "continuity_change"
+    },
+    {
+      "id": "c7-tt-dil-03",
+      "roleTitle": "12th-Century Kalyana Assembly Host",
+      "scenario": "Traditionalists object when tanners, weavers, and women poets speak in the Anubhava Mantapa hall alongside trained scholars.",
+      "leftChoice": "Welcome every seeker and judge ideas by wisdom and sincere labour, not birth",
+      "rightChoice": "Bar artisans and women from speaking in poetic assemblies",
+      "leftEffects": { "legitimacy": 18, "treasury": 0, "stability": 14 },
+      "rightEffects": { "legitimacy": -18, "treasury": 0, "stability": -14 },
+      "historicalPath": "left",
+      "takeaway": "Open participation made 12th-century Kannada Vachanas a landmark of egalitarian social poetry.",
+      "examFact": "Basavanna's Anubhava Mantapa ('Hall of Spiritual Experience') welcomed voices across castes and genders.",
+      "bigSixTag": "ethical_dimension"
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "chapterId": "c11-t02-empire-three-continents",
+  "sparkHook": "How did wooden ink notes in rainy Britain, Egyptian papyrus contracts, and broken oil jars at Arikamedu reveal the inner machinery of Rome's three-continent empire?",
+  "eraTag": "27 BCE – 630 CE",
+  "crossLinks": [
+    {
+      "chapterId": "c11-t01-writing-city-life",
+      "grade": 11,
+      "slug": "writing-and-city-life",
+      "title": "Writing and City Life",
+      "relation": "Compares Mesopotamian clay accounting with Roman papyrus and wooden frontier tablets."
+    },
+    {
+      "chapterId": "c11-t03-nomadic-empires",
+      "grade": 11,
+      "slug": "nomadic-empires",
+      "title": "Nomadic Empires",
+      "relation": "Contrasts sedentary Mediterranean city-based empires with mobile Mongol steppe confederations."
+    }
+  ],
+  "timeGlitches": [
+    {
+      "id": "c11-rom-tg-01",
+      "statement": "Around 100 CE, auxiliary officers at Vindolanda near Hadrian's Wall filed daily grain accounts on printed paperback notebooks.",
+      "glitchToken": "printed paperback notebooks",
+      "correction": "Vindolanda soldiers wrote with carbon ink on thin postcard-sized birch and alder wooden leaf-tablets.",
+      "eraLabel": "c. 100 CE",
+      "takeaway": "Waterlogged soil at Vindolanda preserved hundreds of handwritten wooden ink tablets, not printed books.",
+      "examFact": "Claudia Severa's birthday invitation (Tab. Vindol. 291) is among the earliest surviving Latin letters by a woman.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c11-rom-tg-02",
+      "statement": "In 212 CE, Emperor Augustus issued the Constitutio Antoniniana to abolish Roman citizenship across Italy.",
+      "glitchToken": "Emperor Augustus",
+      "correction": "Emperor Caracalla issued the Constitutio Antoniniana in 212 CE, extending Roman citizenship to nearly all free provincials.",
+      "eraLabel": "212 CE",
+      "takeaway": "Caracalla's 212 CE edict widened free citizenship across three continents while expanding imperial tax liability.",
+      "examFact": "Augustus ruled 27 BCE–14 CE; Caracalla issued P.Giss. 40 in 212 CE.",
+      "bigSixTag": "continuity_change"
+    }
+  ],
+  "dominoChains": [
+    {
+      "id": "c11-rom-dc-01",
+      "title": "From Silver Crisis to the Gold Solidus",
+      "cause": "Spanish silver mines exhaust while 3rd-century wars drain state coffers",
+      "catalyst": "Emperors dilute silver denarii, triggering steep inflation",
+      "consequence": "Constantine mints the pure gold solidus, stabilising eastern trade",
+      "distractors": [
+        "Rome switches exclusively to Maldivian cowrie shells",
+        "Augustus closes all Mediterranean harbours in 27 BCE"
+      ],
+      "takeaway": "Currency collapse in the 200s CE pushed Constantine to rebuild imperial finance on a 4.5-gram gold coin.",
+      "examFact": "The gold solidus outlasted Rome's western provinces, circulating into Byzantine centuries.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c11-rom-dc-02",
+      "title": "Monsoon Winds Fuel Indo-Roman Trade",
+      "cause": "Roman urban demand rises for Malabar black pepper and Indian cottons",
+      "catalyst": "Mariners ride seasonal southwest and northeast monsoon winds",
+      "consequence": "Dressel 2-4 wine jars reach Arikamedu while aurei flow eastward",
+      "distractors": [
+        "Roman legions march overland across the Arctic to Madras",
+        "Sasanian ships ban Mediterranean oil jars in Spain"
+      ],
+      "takeaway": "Monsoon timing turned the Red Sea and Indian Ocean into a predictable seasonal trade corridor.",
+      "examFact": "Both the Periplus of the Erythraean Sea and Arikamedu archaeology confirm 1st-century CE voyages.",
+      "bigSixTag": "significance"
+    }
+  ],
+  "meanwhileWorld": [
+    {
+      "id": "c11-rom-mw-01",
+      "anchorTitle": "High Roman Empire & Indo-Roman Trade",
+      "anchorYearLabel": "1st–2nd Century CE",
+      "anchorRegion": "Mediterranean & Red Sea",
+      "prompt": "As Roman ships unloaded Dressel 2-4 wine jars at Arikamedu around 50–100 CE, which empire thrived in North India?",
+      "contemporaryMatch": "The Kushana Empire links Central Asian silk routes with Gandhara and Mathura",
+      "distractors": [
+        "Akbar compiles the Ain-i-Akbari at Fatehpur Sikri",
+        "Shivaji crowns himself Chhatrapati at Raigad",
+        "Uruk scribes bake proto-cuneiform barley ledgers"
+      ],
+      "takeaway": "Roman maritime merchants, South Indian ports, and Kushana Silk Road cities operated within one Eurasian trade web.",
+      "examFact": "Kushana gold dinars drew inspiration in weight from Roman gold aurei.",
+      "bigSixTag": "significance"
+    },
+    {
+      "id": "c11-rom-mw-02",
+      "anchorTitle": "Constantine & Late Antique Roman Law",
+      "anchorYearLabel": "4th–6th Century CE",
+      "anchorRegion": "Constantinople / Eastern Mediterranean",
+      "prompt": "Between the 320s and 550s CE, while Constantine and Justinian reshaped eastern Rome, what flourished in the Ganga basin?",
+      "contemporaryMatch": "The Gupta Empire mints gold dinars and patrons support Nalanda Mahavihara",
+      "distractors": [
+        "Harappan merchants weigh beads at Lothal dock",
+        "Gutenberg prints 42-line Bibles in Mainz",
+        "Genghis Khan convenes the 1206 quriltai"
+      ],
+      "takeaway": "Justinian's Constantinople and Gupta India both combined gold coinage, monumental architecture, and flourishing trade.",
+      "examFact": "Both empires maintained brisk Indian Ocean trade links even as western Europe fragmented.",
+      "bigSixTag": "continuity_change"
+    }
+  ],
+  "broadsheetForges": [
+    {
+      "id": "c11-rom-bf-01",
+      "prompt": "Assemble the 212 CE imperial proclamation from Rome.",
+      "correctHeadline": "Constitutio Antoniniana Grants Citizenship to Free Provincials",
+      "correctLocation": "Rome & Alexandria Chancellery",
+      "correctQuote": "Free residents across three continents enter shared Roman legal standing.",
+      "headlineDistractors": [
+        "Genghis Khan Establishes Yam Postal Stations",
+        "Davar Opens Bombay Cotton Mill"
+      ],
+      "locationDistractors": [
+        "Karakorum Steppe Capital",
+        "Sabarmati Ashram, Gujarat"
+      ],
+      "quoteDistractors": [
+        "Silver paiza tablets secured relay horses.",
+        "Seventy-eight marchers gathered coastal salt."
+      ],
+      "takeaway": "Caracalla's 212 CE decree broadened imperial citizenship while leaving slavery and class hierarchies intact.",
+      "examFact": "Surviving Greek text P.Giss. 40 preserves the 212 CE edict on Egyptian papyrus.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c11-rom-bf-02",
+      "prompt": "Assemble the 1st-century CE Arikamedu port manifest.",
+      "correctHeadline": "Red Sea Merchant Hulls Unload Dressel 2–4 Wine Jars at Poduke",
+      "correctLocation": "Arikamedu (Poduke), Coromandel Coast",
+      "correctQuote": "Mediterranean amphorae and Arretine bowls trade for pepper and muslin.",
+      "headlineDistractors": [
+        "Paulskirche Deputies Vote Fundamental Rights",
+        "Dunhuang Cave Seals Tang Woodblock Scroll"
+      ],
+      "locationDistractors": [
+        "Frankfurt am Main, Germany",
+        "Varanasi, Ganga Plain"
+      ],
+      "quoteDistractors": [
+        "Eighty-one deputies drafted a bicameral charter.",
+        "Wang Jie commissioned seven mulberry sheets."
+      ],
+      "takeaway": "Arikamedu excavations provide direct archaeological proof of Indo-Roman monsoon commerce.",
+      "examFact": "Mortimer Wheeler (1945) and J.-M. Casal (1947–50) excavated Roman amphorae at Arikamedu.",
+      "bigSixTag": "significance"
+    }
+  ],
+  "dilemmaCards": [
+    {
+      "id": "c11-rom-dil-01",
+      "roleTitle": "27 BCE Roman Statesman",
+      "scenario": "Civil war has exhausted Rome. Senators fear another royal dictator like Caesar, yet legions demand one commander. How do you structure rule?",
+      "leftChoice": "Keep Senate titles intact while holding supreme army command as Princeps",
+      "rightChoice": "Abolish the Senate openly and declare hereditary kingship",
+      "leftEffects": { "legitimacy": 16, "treasury": 10, "stability": 14 },
+      "rightEffects": { "legitimacy": -16, "treasury": -4, "stability": -14 },
+      "historicalPath": "left",
+      "takeaway": "Augustus's Principate achieved two centuries of relative stability by masking autocracy behind republican offices.",
+      "examFact": "Tacitus and Roman historians noted how Augustus drew all functions of Senate and magistrates into himself.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c11-rom-dil-02",
+      "roleTitle": "312 CE Imperial Mint Master",
+      "scenario": "Decades of coin debasement ruined confidence in silver denarii. Soldiers and merchants refuse light coins. What monetary reform do you adopt?",
+      "leftChoice": "Mint a pure 4.5-gram gold solidus backed by provincial taxation",
+      "rightChoice": "Issue thinner silver-plated bronze coins at triple quantity",
+      "leftEffects": { "legitimacy": 16, "treasury": 14, "stability": 14 },
+      "rightEffects": { "legitimacy": -14, "treasury": -14, "stability": -12 },
+      "historicalPath": "left",
+      "takeaway": "Constantine's gold solidus anchored Late Antique commerce for centuries across the Mediterranean.",
+      "examFact": "Minted around 312 CE, the solidus weighed roughly 4.5 grams of pure gold.",
+      "bigSixTag": "continuity_change"
+    },
+    {
+      "id": "c11-rom-dil-03",
+      "roleTitle": "2nd-Century Provincial Auditor",
+      "scenario": "Imperial stone monuments praise urban harmony, yet Vindolanda letters and mine reports show forced labour and peasant debt. How do you archive Rome?",
+      "leftChoice": "Pair imperial inscriptions with papyri, wooden tablets, and estate accounts",
+      "rightChoice": "Record only imperial victory arches from Italy",
+      "leftEffects": { "legitimacy": 15, "treasury": 0, "stability": 10 },
+      "rightEffects": { "legitimacy": -15, "treasury": 5, "stability": -8 },
+      "historicalPath": "left",
+      "takeaway": "Combining elite texts with papyri and archaeology reveals both Rome's urban reach and enslaved labour.",
+      "examFact": "Three pillars of Roman sources: literary texts, documentary papyri/inscriptions, and material remains.",
+      "bigSixTag": "evidence"
+    }
+  ]
+}

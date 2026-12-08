@@ -1,0 +1,143 @@
+{
+  "chapterId": "c6-ch04-timeline-sources",
+  "sources": [
+    {
+      "id": "src-c6-bhimbetka-shelter",
+      "title": "Bhimbetka Quartzite Rock Art & Mesolithic Microlith Assemblage",
+      "type": "artifact",
+      "dateLabel": "c. 10,000–1500 BCE",
+      "origin": "Bhimbetka Shelter III F-23, Raisen District (Madhya Pradesh)",
+      "plateId": "bhimbetka-rock-shelter",
+      "excerpt": "Superimposed paintings in natural red hematite and white mineral pigments depict hunters, wild bison, and linked community dancers above stratified floors containing geometric chert microliths.",
+      "translationNote": "Rock art phases are sequenced by pigment superposition and calibrated against excavated Mesolithic stone-tool strata.",
+      "provenance": "Vindhyan quartzite outcrops surveyed by V. S. Wakankar (1957) and excavated by ASI and Deccan College.",
+      "sourceCitation": "UNESCO World Heritage Centre, Rock Shelters of Bhimbetka (WHC No. 925, 2003); V. N. Misra (2001).",
+      "reliabilityPrompt": "When a rock shelter has no written dates on its walls, how do archaeologists establish which paintings are older?",
+      "biasIndicators": [
+        "Sheltered quartzite recesses preserve mineral pigments while open-air camps decay.",
+        "Visual hunting and dance scenes tell us about daily practices, not exact spoken languages or personal names."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-bhim-hematite",
+          "x": 270,
+          "y": 210,
+          "radius": 48,
+          "label": "Superimposed Hematite Motifs",
+          "detail": "Red iron-oxide (hematite) animals and hunters sit beneath later white ochre layers, proving multiple generations reused the wall.",
+          "bigSix": "evidence",
+          "clue": "Check overlapping pigment strokes to read relative age."
+        },
+        {
+          "id": "hs-bhim-microlith",
+          "x": 540,
+          "y": 395,
+          "radius": 45,
+          "label": "Geometric Chert Microliths",
+          "detail": "Tiny 1–3 cm blades hafted into wooden or bone handles show Mesolithic toolmakers economized sharp stone.",
+          "bigSix": "continuity_change",
+          "clue": "Compare blade size with heavy Lower Paleolithic handaxes."
+        },
+        {
+          "id": "hs-bhim-palette",
+          "x": 640,
+          "y": 250,
+          "radius": 40,
+          "label": "Ground Mineral Pigment Nodules",
+          "detail": "Facets worn onto excavated hematite pebbles confirm artists ground local stone and animal fat or plant gum to bind paint.",
+          "bigSix": "evidence",
+          "clue": "Excavated grinding stones link floor strata directly to wall paintings."
+        }
+      ],
+      "bigSix": ["evidence", "continuity_change"]
+    },
+    {
+      "id": "src-c6-girnar-edict",
+      "title": "Ashokan Brahmi Rock Edict & James Prinsep's 1837 Decipherment",
+      "type": "inscription",
+      "dateLabel": "c. 256 BCE / Deciphered 1837 CE",
+      "origin": "Girnar (Gujarat) & Asiatic Society, Calcutta",
+      "plateId": "ashoka-rock-edict",
+      "excerpt": "Inscribed in Prakrit using early Brahmi letters on durable granite boulders, the royal decrees of Devanampiya Piyadassi remained unreadable for centuries until James Prinsep matched letter values in 1837.",
+      "translationNote": "Epigraphic comparison across Sanchi votive labels, bilingual coins, and Pali chronicles unlocked Mauryan chronology.",
+      "provenance": "Girnar Major Rock Edict site (Junagadh) and ASI Epigraphy archives.",
+      "sourceCitation": "E. Hultzsch, Corpus Inscriptionum Indicarum Vol. I: Inscriptions of Asoka (ASI, 1925); James Prinsep, JASB (1837).",
+      "reliabilityPrompt": "Why do historians value stone inscriptions alongside archaeological soil layers when reconstructing a timeline?",
+      "biasIndicators": [
+        "Royal stone edicts survive far longer than palm-leaf accounts or bamboo records.",
+        "Inscriptions present official proclamations rather than ordinary household disagreements."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-ts-brahmi",
+          "x": 240,
+          "y": 175,
+          "radius": 45,
+          "label": "Early Brahmi Letter Forms",
+          "detail": "Consistent consonant-vowel strokes allowed epigraphists to trace how regional Indian scripts evolved from Brahmi.",
+          "bigSix": "continuity_change",
+          "clue": "Notice geometric clarity ideal for chiselling onto stone."
+        },
+        {
+          "id": "hs-ts-pillar",
+          "x": 585,
+          "y": 165,
+          "radius": 45,
+          "label": "Chunar Sandstone Monument",
+          "detail": "Stone pillars preserved royal regnal years, allowing historians to anchor written events onto absolute BCE dates.",
+          "bigSix": "evidence",
+          "clue": "Regnal years tie inscriptions to Greek synchronisms."
+        }
+      ],
+      "bigSix": ["evidence", "continuity_change"]
+    }
+  ],
+  "corroborations": [
+    {
+      "id": "corr-c6-ts-01",
+      "prompt": "A team finds pottery shards in an upper soil layer and stone blades two metres deeper. Which rule lets them sequence these clues accurately?",
+      "sourceIds": ["src-c6-bhimbetka-shelter", "src-c6-girnar-edict"],
+      "claim": "Undisturbed stratigraphy establishes relative chronology before laboratory radiocarbon dates are run.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Lower undisturbed soil strata accumulated earlier than upper strata, so deeper blades predate the pottery above them.",
+          "isCorrect": true,
+          "feedback": "Correct! Stratigraphy reads buried earth layers from bottom (oldest) to top (most recent).",
+          "bigSixTag": "evidence"
+        },
+        {
+          "id": "opt-b",
+          "text": "Objects made of heavy stone always sink below light clay pots regardless of age.",
+          "isCorrect": false,
+          "feedback": "Incorrect. Compacted living floors seal artifacts in chronological order unless later pits disturb the trench.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "NCF-C1.1"
+    },
+    {
+      "id": "corr-c6-ts-02",
+      "prompt": "Why did historians need both archaeological artifacts and Ashokan stone inscriptions to build an accurate Indian timeline?",
+      "sourceIds": ["src-c6-bhimbetka-shelter", "src-c6-girnar-edict"],
+      "claim": "Material archaeology illuminates pre-literate ages while epigraphy anchors historical names and regnal years.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Stone tools and paintings reveal millennia before writing, while dated inscriptions verify rulers, languages, and events.",
+          "isCorrect": true,
+          "feedback": "Exact! Prehistory relies on material remains, whereas epigraphy and texts anchor specific historical dates.",
+          "bigSixTag": "continuity_change"
+        },
+        {
+          "id": "opt-b",
+          "text": "Prehistoric people carved exact BCE calendar dates beside every cave bison.",
+          "isCorrect": false,
+          "feedback": "Incorrect. BCE/CE notation is a modern historical convention; prehistoric shelters have no written dates.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "SEIXAS-EVIDENCE"
+    }
+  ]
+}

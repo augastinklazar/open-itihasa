@@ -1,0 +1,194 @@
+{
+  "chapterId": "c12-t12-framing-constitution",
+  "sparkHook": "How did 165 days of fierce debate over separate electorates, provincial taxes, and Hindi turn into India's 1949 constitutional consensus?",
+  "eraTag": "9 Dec 1946 – 26 Jan 1950",
+  "crossLinks": [
+    {
+      "chapterId": "c12-t11-mahatma-gandhi",
+      "grade": 12,
+      "slug": "mahatma-gandhi-nationalist-movement",
+      "title": "Mahatma Gandhi and the Nationalist Movement",
+      "relation": "Shows how the 1930 Purna Swaraj pledge inspired choosing 26 January 1950 as Republic Day."
+    },
+    {
+      "chapterId": "c10-ch02-nationalism-india",
+      "grade": 10,
+      "slug": "nationalism-in-india",
+      "title": "Nationalism in India",
+      "relation": "Links 1930–32 mass struggles and the Poona Pact to Constituent Assembly debates on citizenship."
+    }
+  ],
+  "timeGlitches": [
+    {
+      "id": "c12-fc-tg-01",
+      "statement": "On 26 November 1949, Prem Behari Narain Raizada printed the original Constitution using laser typography in New Delhi.",
+      "glitchToken": "laser typography",
+      "correction": "Raizada hand-calligraphed all 1,17,369 English words in flowing italic ink on parchment over six months.",
+      "eraLabel": "1949–1950 CE",
+      "takeaway": "Prem Behari Narain Raizada and Vasant K. Vaidya hand-calligraphed the English and Hindi originals illuminated by Santiniketan artists.",
+      "examFact": "Raizada declined payment, asking only to sign his name on every page and his grandfather's on the last.",
+      "bigSixTag": "significance"
+    },
+    {
+      "id": "c12-fc-tg-02",
+      "statement": "On 13 December 1946, Jawaharlal Nehru delivered the Objectives Resolution via live television broadcast across Parliament.",
+      "glitchToken": "live television broadcast",
+      "correction": "Nehru spoke directly on the floor of Constitution Hall while stenographers recorded speeches verbatim for printed debates.",
+      "eraLabel": "December 1946",
+      "takeaway": "Verbal floor debates across 11 sessions were transcribed verbatim into 12 printed Constituent Assembly volumes.",
+      "examFact": "The Assembly sat for 165 plenary days spanning 2 years, 11 months, and 18 days.",
+      "bigSixTag": "evidence"
+    }
+  ],
+  "dominoChains": [
+    {
+      "id": "c12-fc-dc-01",
+      "title": "From Objectives Resolution to the Preamble",
+      "cause": "Constituent Assembly convenes in December 1946 amidst Partition turmoil",
+      "catalyst": "Nehru moves the Objectives Resolution pledging an Independent Sovereign Republic",
+      "consequence": "Adopted unanimously in Jan 1947, its ideals anchor the 1949 Preamble",
+      "distractors": [
+        "Assembly votes to keep British Cabinet Mission sovereignty",
+        "Preamble deletes Justice, Liberty, and Equality"
+      ],
+      "takeaway": "The Objectives Resolution established the moral compass of India's constitutional Preamble.",
+      "examFact": "Adopted on 22 January 1947; Preamble finalised during the final reading in October–November 1949.",
+      "bigSixTag": "significance"
+    },
+    {
+      "id": "c12-fc-dc-02",
+      "title": "Resolving the 1949 Language Impasse",
+      "cause": "Aggressive demands for immediate Hindi-only rule alarm southern and eastern delegates",
+      "catalyst": "T.A. Ramalingam Chettiar, Durgabai Deshmukh, and the Language Committee urge accommodation",
+      "consequence": "Munshi–Ayyangar formula pairs Hindi as official language with 15-year English transition",
+      "distractors": [
+        "All regional languages are banned from state assemblies",
+        "Constitution drops English immediately on 26 January 1950"
+      ],
+      "takeaway": "Patient committee mediation prevented linguistic division from fracturing the new Republic.",
+      "examFact": "The Constitution avoids calling any single tongue 'national language', naming Hindi (Devanagari) the Union's 'official language'.",
+      "bigSixTag": "cause_consequence"
+    }
+  ],
+  "meanwhileWorld": [
+    {
+      "id": "c12-fc-mw-01",
+      "anchorTitle": "Constituent Assembly Adopts Fundamental Rights Debates",
+      "anchorYearLabel": "1948 CE",
+      "anchorRegion": "New Delhi, India",
+      "prompt": "In December 1948, as India's Constituent Assembly debated Fundamental Rights, what milestone passed at the United Nations?",
+      "contemporaryMatch": "The UN General Assembly adopted the Universal Declaration of Human Rights (with Hansa Mehta shaping 'all human beings')",
+      "distractors": [
+        "Lord Cornwallis enacted Bengal's Permanent Settlement",
+        "James Prinsep deciphered Ashokan Brahmi edicts",
+        "Babur fought at Panipat"
+      ],
+      "takeaway": "Constituent Assembly member Hansa Mehta also helped ensure the 1948 UN Declaration read 'All human beings are born free and equal'.",
+      "examFact": "Hansa Mehta served both on India's Fundamental Rights Sub-Committee and the UN Commission on Human Rights.",
+      "bigSixTag": "significance"
+    },
+    {
+      "id": "c12-fc-mw-02",
+      "anchorTitle": "Republic of India Enforces the Constitution",
+      "anchorYearLabel": "26 January 1950",
+      "anchorRegion": "New Delhi & Pan-India",
+      "prompt": "On 26 January 1950, as India launched universal adult suffrage under its new Constitution, what began in East Asia?",
+      "contemporaryMatch": "Post-1949 People's Republic of China consolidated power while Cold War tensions rose in Korea",
+      "distractors": [
+        "Vijayanagara fought at Rakshasi-Tangadi",
+        "Abdur Razzaq visited Hampi",
+        "Santhals settled Damin-i-Koh"
+      ],
+      "takeaway": "India's democratic constitution launched universal adult suffrage at a moment when much of post-war Asia faced upheaval.",
+      "examFact": "Universal adult franchise granted voting rights to every adult citizen regardless of property, literacy, caste, or gender.",
+      "bigSixTag": "continuity_change"
+    }
+  ],
+  "broadsheetForges": [
+    {
+      "id": "c12-fc-bf-01",
+      "prompt": "Assemble the 26 November 1949 Constitution adoption dispatch.",
+      "correctHeadline": "Constituent Assembly Adopts Sovereign Democratic Constitution After 165 Days",
+      "correctLocation": "Constitution Hall, New Delhi",
+      "correctQuote": "We, the People of India, resolve to secure Justice, Liberty, Equality, and Fraternity.",
+      "headlineDistractors": [
+        "Fifth Report Debated in British Parliament",
+        "R.E.M. Wheeler Excavates Mohenjo-daro Strata"
+      ],
+      "locationDistractors": [
+        "Azamgarh, United Provinces",
+        "Calicut, Malabar Coast"
+      ],
+      "quoteDistractors": [
+        "Chert weights scaled binary up to 12,800.",
+        "Nine stepped Dravida towers topped the arcade."
+      ],
+      "takeaway": "26 November 1949 marked the adoption of a Constitution forged through open parliamentary debate.",
+      "examFact": "284 members signed the handwritten manuscript on 24 January 1950 before enforcement on 26 January.",
+      "bigSixTag": "significance"
+    },
+    {
+      "id": "c12-fc-bf-02",
+      "prompt": "Assemble the August 1947 Constituent Assembly debate summary on citizenship.",
+      "correctHeadline": "Assembly Rejects Separate Electorates in Favour of Shared Civic Rights",
+      "correctLocation": "Constituent Assembly Floor, New Delhi",
+      "correctQuote": "Begum Aizaz Rasul and Sardar Patel urge undivided citizenship alongside social safeguards.",
+      "headlineDistractors": [
+        "Burdwan Estates Auctioned Under Sunset Law",
+        "Guru Arjan Compiles Adi Granth"
+      ],
+      "locationDistractors": [
+        "Hastinapur, Meerut",
+        "Dandi Beach, Gujarat"
+      ],
+      "quoteDistractors": [
+        "Foot runners carried brass bells every third of a mile.",
+        "Polaj fields yielded crops every season."
+      ],
+      "takeaway": "Turning away from colonial separate electorates united minorities and reformers around universal franchise.",
+      "examFact": "Article 17 abolished untouchability legally, backed by reserved seats for Scheduled Castes and Scheduled Tribes.",
+      "bigSixTag": "perspective"
+    }
+  ],
+  "dilemmaCards": [
+    {
+      "id": "c12-fc-dil-01",
+      "roleTitle": "1948 Federalism Debater",
+      "scenario": "Partition crisis makes leaders demand a strong Centre, yet K. Santhanam warns provinces need reliable revenue to fund schools and clinics.",
+      "leftChoice": "Balance a strong Union for security with three legislative lists and Finance Commission sharing",
+      "rightChoice": "Eliminate all state legislatures and rule every district directly from Delhi",
+      "leftEffects": { "legitimacy": 18, "treasury": 5, "stability": 16 },
+      "rightEffects": { "legitimacy": -18, "treasury": -5, "stability": -18 },
+      "historicalPath": "left",
+      "takeaway": "India chose cooperative federalism—pairing strong Union crisis powers with distinct State List duties and fiscal transfers.",
+      "examFact": "Three lists—Union, State, and Concurrent—allocated clear responsibilities while Article 280 created the Finance Commission.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c12-fc-dil-02",
+      "roleTitle": "1949 Language Committee Mediator",
+      "scenario": "Passions flare: northern speakers demand Hindi immediately everywhere, while southern members warn non-Hindi speakers will be shut out.",
+      "leftChoice": "Impose Hindi nationwide overnight without an English transition",
+      "rightChoice": "Adopt Hindi as official language with a 15-year English transition and state freedom",
+      "leftEffects": { "legitimacy": -18, "treasury": 0, "stability": -20 },
+      "rightEffects": { "legitimacy": 18, "treasury": 0, "stability": 18 },
+      "historicalPath": "right",
+      "takeaway": "The Munshi–Ayyangar compromise preserved national cohesion by respecting India's multilingual reality.",
+      "examFact": "Later the Eighth Schedule expanded to recognise India's rich regional languages constitutionally.",
+      "bigSixTag": "perspective"
+    },
+    {
+      "id": "c12-fc-dil-03",
+      "roleTitle": "1947 Minority Rights Delegate",
+      "scenario": "Post-Partition trauma raises anxiety over representation. Should the Constitution keep colonial separate electorates or embrace universal adult franchise?",
+      "leftChoice": "End separate electorates while guaranteeing Fundamental Rights and SC/ST reservations",
+      "rightChoice": "Keep separate religious electorates permanently across every constituency",
+      "leftEffects": { "legitimacy": 18, "treasury": 0, "stability": 16 },
+      "rightEffects": { "legitimacy": -16, "treasury": 0, "stability": -16 },
+      "historicalPath": "left",
+      "takeaway": "Cross-community leaders backed undivided citizenship paired with constitutional equality and targeted reservations.",
+      "examFact": "N.G. Ranga urged protecting poor peasants as India's largest vulnerable group, while Jaipal Singh defended Adivasi rights.",
+      "bigSixTag": "ethical_dimension"
+    }
+  ]
+}

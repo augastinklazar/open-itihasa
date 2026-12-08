@@ -1,0 +1,46 @@
+id: c12-t05-eyes-of-travellers
+slug: through-the-eyes-of-travellers
+grade: 12
+book: "Themes in Indian History Part II"
+chapterNumber: "Theme 5"
+title: "Through the Eyes of Travellers"
+subtitle: "Al-Biruni, Ibn Battuta & François Bernier on Society and Bias (CUET 314 / UPSC)"
+theme: "Perceptions of Society (c. 10th-17th Century)"
+era: "Medieval & Early Modern Travelogues (c. 1017–1668 CE)"
+yearRange: [1017, 1668]
+region: "Khwarizm, Tangier, Delhi, Malabar, Agra & Paris"
+syllabus_track: ncf_se_2026
+edition_status: active
+competencies:
+  - CBSE-12-T5
+  - CUET-314-U5
+  - SEIXAS-PERSPECTIVES
+archetypes:
+  - source-detective
+  - map-cartography
+  - retrieval
+bigSixFocus:
+  - perspective
+  - evidence
+  - continuity_change
+plateIds:
+  - kabir-bhakti-manuscript
+  - roman-amphora-mediterranean
+estimatedMinutes: 45
+citations:
+  - title: "Alberuni's India (Kitab-ul-Hind / Tahqiq ma li-l-Hind, c. 1030 CE)"
+    authorOrBody: "Abu Rayhan al-Biruni (trans. Edward C. Sachau)"
+    archiveOrPublisher: "Trubner & Co. / Kegan Paul, London"
+    yearOrEdition: "1888 / 1910"
+  - title: "The Travels of Ibn Battuta, A.D. 1325–1354 (Rihla)"
+    authorOrBody: "Ibn Battuta (trans. H.A.R. Gibb & C.F. Beckingham)"
+    archiveOrPublisher: "Hakluyt Society, Cambridge / London"
+    yearOrEdition: "1958–2000"
+  - title: "Travels in the Mogul Empire, A.D. 1656–1668"
+    authorOrBody: "Francois Bernier (trans. Archibald Constable)"
+    archiveOrPublisher: "Oxford University Press / Westminster"
+    yearOrEdition: "1891"
+examTags:
+  - CBSE-Board-12
+  - CUET-314
+  - UPSC-Prelims

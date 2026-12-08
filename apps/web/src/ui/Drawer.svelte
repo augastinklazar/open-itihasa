@@ -70,11 +70,11 @@
     inset: 0;
     z-index: 55;
     background: rgba(15, 32, 58, 0.34);
-    animation: oiBackdropFade 180ms var(--ease-out-quint) both;
+    animation: oiBackdropFade 200ms var(--ease-effects) both;
   }
 
   .oi-drawer {
-    animation: oiDrawerSlideUp 280ms var(--ease-drawer) both;
+    animation: oiDrawerSlideUp 320ms var(--ease-drawer) both;
   }
 
   .oi-drawer-info {

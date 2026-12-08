@@ -105,7 +105,7 @@
   .glossary-popover {
     transform-origin: top left;
     background: linear-gradient(180deg, var(--bg-elevated) 0%, var(--bg-card) 100%);
-    animation: glossaryPopIn 220ms var(--ease-out-quint) both;
+    animation: glossaryPopIn 240ms var(--ease-spring-spatial, cubic-bezier(0.34, 1.45, 0.64, 1)) both;
   }
 
   :global([dir='rtl']) .glossary-popover {

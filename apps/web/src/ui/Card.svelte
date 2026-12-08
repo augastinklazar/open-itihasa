@@ -28,8 +28,8 @@
   .oi-card {
     border-radius: var(--radius-md);
     color: var(--ink-primary);
-    transition: transform 160ms var(--ease-out-quint), box-shadow 220ms var(--ease-out-quint),
-      border-color 180ms var(--ease-out-quint);
+    transition: transform 280ms var(--ease-spring-spatial), box-shadow var(--transition-med),
+      border-color var(--transition-fast);
   }
 
   .oi-card-folio {
@@ -54,10 +54,11 @@
   .oi-card-interactive:hover {
     border-color: var(--border-brass);
     box-shadow: var(--shadow-card);
+    transform: translateY(-2px);
   }
 
   .oi-card-interactive:active {
-    transform: scale(0.97);
+    transform: scale(0.975);
   }
 
   .oi-card-pad-sm {

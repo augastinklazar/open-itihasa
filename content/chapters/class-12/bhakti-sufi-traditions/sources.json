@@ -1,0 +1,163 @@
+{
+  "chapterId": "c12-t06-bhakti-sufi-traditions",
+  "sources": [
+    {
+      "id": "src-c12-kabir-three-streams",
+      "title": "Kabir's Three Manuscript Streams: Bijak, Adi Granth (1604) & Panchvani",
+      "type": "manuscript",
+      "dateLabel": "15th–17th Century CE",
+      "origin": "Varanasi (UP), Amritsar (Punjab) & Rajasthan",
+      "plateId": "kabir-bhakti-manuscript",
+      "excerpt": "Verses attributed to 15th-century Varanasi weaver Kabir survive across three distinct regional collections: the Kabir Bijak (eastern UP), the Kabir Granthavali (Dadupanthi Panchvani in Rajasthan), and the Adi Granth compiled by Guru Arjan in 1604—showing lively oral transmission across dialects.",
+      "translationNote": "Compares Eastern Awadhi/Bhojpuri idioms in Bijak with Punjabi-Gurmukhi and Rajasthani manuscript variations.",
+      "provenance": "Kabir Bijak (Kabir Panth), Guru Granth Sahib (1604 Adi Granth), and Dadupanthi Panchvani MSS.",
+      "sourceCitation": "Charlotte Vaudeville, A Weaver Named Kabir (OUP, 1993); Linda Hess & Shukdev Singh, The Bijak of Kabir (OUP, 2002); J.S. Grewal, The Sikhs of the Punjab (CUP, 1990).",
+      "reliabilityPrompt": "Why do scholars find subtle differences in wording and religious terminology across Kabir's Varanasi, Punjab, and Rajasthan manuscripts?",
+      "biasIndicators": [
+        "Devotional sects often adapted Kabir's orally transmitted dohas and shabdas into local dialects and doctrinal emphases.",
+        "Hagiographies about Kabir's life were written centuries later to resolve disputes over his birth and sect."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-c12-t6-pothi",
+          "x": 238,
+          "y": 280,
+          "radius": 60,
+          "label": "Pothi Manuscript Folio",
+          "detail": "Rag-paper pothis bound by a central cord brought oral vernacular hymns (like Kabir's ulatbansi upside-down poems) into permanent archives.",
+          "bigSix": "evidence",
+          "clue": "Inspect the central binding hole and red rubricated verses on the left."
+        },
+        {
+          "id": "hs-c12-t6-streams",
+          "x": 605,
+          "y": 250,
+          "radius": 62,
+          "label": "Bijak, Adi Granth & Panchvani",
+          "detail": "Guru Arjan's 1604 Adi Granth preserves over 500 hymns of Kabir alongside Namdev, Ravidas, and Chishti saint Baba Farid.",
+          "bigSix": "continuity_change",
+          "clue": "Compare the three regional manuscript blocks on the right."
+        }
+      ],
+      "bigSix": ["evidence", "continuity_change"]
+    },
+    {
+      "id": "src-c12-alvar-chola-temple",
+      "title": "Nalayira Divyaprabandham, Tevaram & Chola Bronze Patronage",
+      "type": "monument",
+      "dateLabel": "c. 6th–11th Century CE",
+      "origin": "Tamilakam / Thanjavur (Chola Realm)",
+      "plateId": "chola-nataraja-bronze",
+      "excerpt": "Alvar and Nayanar hymns—including Andal's Tiruppavai and Karaikkal Ammaiyar's songs—gained canonical stature alongside Sanskrit Vedas as the Nalayira Divyaprabandham ('Tamil Veda'). Around 945 CE, Chola ruler Parantaka I consecrated metal bronzes of Appar, Sambandar, and Sundarar inside Shiva temples.",
+      "translationNote": "Links early anti-caste Tamil devotional movements to royal Chola temple patronage and cire-perdue bronze casting.",
+      "provenance": "Tamil Tirumurai & Nalayira Divyaprabandham corpus; Chola Temple Inscriptions (ASI).",
+      "sourceCitation": "A.K. Ramanujan, Hymns for the Drowning (Princeton, 1981); Vidya Dehejia, Art of the Imperial Cholas (Columbia, 1990).",
+      "reliabilityPrompt": "Why did imperial Chola monarchs invest heavily in Tamil hymns and bronze images of Nayanar poet-saints?",
+      "biasIndicators": [
+        "Royal temple inscriptions highlight elite land gifts and state prestige while smoothing over early anti-establishment tensions in bhakti verse.",
+        "Hagiographical Periya Puranam stories reflect 12th-century Chola court synthesis."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-c12-t6-nataraja",
+          "x": 226,
+          "y": 287,
+          "radius": 64,
+          "label": "Cire-Perdue Processional Bronze",
+          "detail": "Lost-wax Chola bronzes allowed deities and Nayanar saints to join public temple processions accompanied by Tevaram Tamil chanting.",
+          "bigSix": "significance",
+          "clue": "Examine the lost-wax Nataraja inside its flaming prabhamandala on the left."
+        },
+        {
+          "id": "hs-c12-t6-vimana",
+          "x": 588,
+          "y": 245,
+          "radius": 58,
+          "label": "Brihadisvara Imperial Patronage",
+          "detail": "Rajaraja Chola I's Thanjavur temple inscription records dancers, musicians, and Tamil hymn reciters supported by royal agrarian endowments.",
+          "bigSix": "cause_consequence",
+          "clue": "Inspect the 66-metre Brihadisvara vimana diagram on the right."
+        }
+      ],
+      "bigSix": ["significance", "cause_consequence"]
+    },
+    {
+      "id": "src-c12-chishti-fawaid",
+      "title": "Fawa'id al-Fu'ad (Conversations of Shaikh Nizamuddin Auliya)",
+      "type": "manuscript",
+      "dateLabel": "1307–1322 CE",
+      "origin": "Ghiyaspur Khanqah, Delhi",
+      "plateId": "kabir-bhakti-manuscript",
+      "excerpt": "Compiled by poet Amir Hasan Sijzi, Fawa'id al-Fu'ad preserves the table conversations (malfuzat) of Chishti master Nizamuddin Auliya—documenting open langar kitchens, visits by yogis and ordinary artisans, and the Shaikh's refusal to hoard royal grants.",
+      "translationNote": "Illustrates the difference between primary Chishti malfuzat records and later tazkira biographies.",
+      "provenance": "Persian Malfuzat Archive (Delhi Sultanate); Bruce B. Lawrence English translation (1992).",
+      "sourceCitation": "Amir Hasan Sijzi, Fawa'id al-Fu'ad (Morals for the Heart), trans. Bruce B. Lawrence (New York: Paulist Press, 1992).",
+      "reliabilityPrompt": "Why do historians value contemporary malfuzat (table conversations) more highly than tazkiras written two centuries after a Sufi saint's death?",
+      "biasIndicators": [
+        "Malfuzat were recorded by devoted disciples who naturally emphasised the master's wisdom and generosity.",
+        "Later tazkiras often embellished miracle stories to boost a shrine's pilgrimage prestige."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-c12-t6-vernacular",
+          "x": 605,
+          "y": 420,
+          "radius": 48,
+          "label": "Vernacular & Spiritual Mobility",
+          "detail": "Both Chishti Hindavi poetry (Baba Farid in Punjab, Amir Khusrau in Delhi) and Bhakti sants bypassed elite court monopolies.",
+          "bigSix": "perspective",
+          "clue": "Check the Source Criticism summary at lower right."
+        }
+      ],
+      "bigSix": ["evidence", "perspective"]
+    }
+  ],
+  "corroborations": [
+    {
+      "id": "corr-c12-t6-01",
+      "prompt": "Compare the Kabir Bijak, Adi Granth (1604), and Kabir Granthavali traditions.",
+      "sourceIds": ["src-c12-kabir-three-streams", "src-c12-chishti-fawaid"],
+      "claim": "Claim: Because Kabir's verses vary slightly between Varanasi, Amritsar, and Rajasthan manuscripts, Kabir never composed oral poetry.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Refuted: Textual variation across the Bijak, Adi Granth, and Panchvani proves vibrant oral transmission across regions long before later scribes wrote them down.",
+          "isCorrect": true,
+          "feedback": "Exact textual historiography! Oral performance across dialects naturally creates regional recensions sharing core ideas and motifs.",
+          "bigSixTag": "evidence"
+        },
+        {
+          "id": "opt-b",
+          "text": "Confirmed: Kabir personally printed all three volumes on a European press in 1450.",
+          "isCorrect": false,
+          "feedback": "Incorrect. Kabir's compositions circulated orally for generations before late 16th–17th century manuscript compilations.",
+          "bigSixTag": "continuity_change"
+        }
+      ],
+      "examTag": "CUET-314-U8"
+    },
+    {
+      "id": "corr-c12-t6-02",
+      "prompt": "Evaluate how Sufis like Nizamuddin Auliya and Chola Bhakti patrons interacted differently with political rulers.",
+      "sourceIds": ["src-c12-alvar-chola-temple", "src-c12-chishti-fawaid"],
+      "claim": "Claim: Every medieval devotional saint sought direct royal court appointments and permanent temple tax estates.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Refuted: While Chola kings actively sponsored Nayanar-Alvar temples and bronzes, Chishti masters generally avoided court power and distributed unsolicited gifts immediately to visitors.",
+          "isCorrect": true,
+          "feedback": "Accurate nuance! Notice also how Sufis accepted unsolicited futuh for langar charity while keeping moral autonomy from Sultans.",
+          "bigSixTag": "perspective"
+        },
+        {
+          "id": "opt-b",
+          "text": "Confirmed: Chishti shaikhs refused to allow ordinary artisans or yogis into their khanqahs.",
+          "isCorrect": false,
+          "feedback": "Incorrect. Chishti khanqahs welcomed merchants, poets, artisans, and wandering yogis alike.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "UPSC-Prelims"
+    }
+  ]
+}

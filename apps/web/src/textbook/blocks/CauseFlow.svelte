@@ -172,7 +172,7 @@
     stroke-linecap: round;
     stroke-dasharray: 1;
     stroke-dashoffset: 1;
-    animation: causeLineDraw 420ms var(--ease-out-quint) forwards;
+    animation: causeLineDraw 440ms var(--ease-spring-spatial, cubic-bezier(0.34, 1.45, 0.64, 1)) forwards;
   }
 
   .rail-connector.is-turning .rail-line {
@@ -198,7 +198,8 @@
     border: 1px solid var(--border-manuscript);
     border-inline-start: 4px solid var(--accent-brass);
     background-color: var(--bg-folio);
-    transition: border-color 180ms var(--ease-out-quint), transform 180ms var(--ease-out-quint);
+    transition: border-color 180ms var(--ease-effects, cubic-bezier(0.2, 0, 0, 1)),
+      transform 220ms var(--ease-spring-spatial, cubic-bezier(0.34, 1.45, 0.64, 1));
   }
 
   .step-card.is-turning {

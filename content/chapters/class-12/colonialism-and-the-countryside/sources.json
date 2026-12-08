@@ -1,0 +1,143 @@
+{
+  "chapterId": "c12-t09-colonialism-countryside",
+  "sources": [
+    {
+      "id": "src-c12-fifth-report-1813",
+      "title": "The Fifth Report (1813) & Burdwan Sunset Law Auction Records (1797)",
+      "type": "official_dispatch",
+      "dateLabel": "1793–1813 CE",
+      "origin": "Burdwan (Bengal) & British Parliament, London",
+      "plateId": "mughal-ain-miniature",
+      "excerpt": "Submitted to Parliament in 1813 across 1,002 pages—with over 800 pages of collector reports, zamindar petitions, and revenue tables—the Fifth Report documented estates auctioned under Lord Cornwallis's 1793 Permanent Settlement Sunset Law, though 1797 Burdwan records show 95% of sales were fictitious benami repurchases by zamindars' own agents.",
+      "translationNote": "Contrasts Mughal flexible jama/hasil assessment against Cornwallis's rigid Permanent Settlement and Westminster political debates.",
+      "provenance": "Parliamentary Select Committee Fifth Report (1813); Burdwan Collectorate Records.",
+      "sourceCitation": "Walter Kelly Firminger (ed.), The Fifth Report from the Select Committee of the House of Commons on the Affairs of the East India Company, 1812 (Calcutta, 1917–18); Ranajit Guha, A Rule of Property for Bengal (1963).",
+      "reliabilityPrompt": "Why did British MPs opposing East India Company monopoly eagerly cite the Fifth Report's evidence of zamindar distress in 1813?",
+      "biasIndicators": [
+        "Written during fierce Westminster debates over ending the Company's Indian trade monopoly in the 1813 Charter Act.",
+        "Overstated the collapse of traditional zamindars by overlooking widespread benami self-purchases and jotedar obstruction."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-c12-t9-jama-shift",
+          "x": 579,
+          "y": 230,
+          "radius": 60,
+          "label": "From Soil-Graded Taxes to Sunset Law",
+          "detail": "Unlike Mughal Polaj–Banjar soil flexibility, the 1793 Permanent Settlement fixed a high cash jama forever and auctioned defaulting estates at sunset.",
+          "bigSix": "continuity_change",
+          "clue": "Inspect the land classification table on the upper right."
+        }
+      ],
+      "bigSix": ["evidence", "perspective"]
+    },
+    {
+      "id": "src-c12-buchanan-damin",
+      "title": "Francis Buchanan-Hamilton's Rajmahal Survey & Damin-i-Koh (1810–1856)",
+      "type": "official_dispatch",
+      "dateLabel": "1810–1856 CE",
+      "origin": "Bhagalpur & Rajmahal Hills (Jharkhand)",
+      "plateId": "calico-weaver-loom",
+      "excerpt": "Employed by the East India Company, physician Francis Buchanan-Hamilton surveyed Rajmahal forests in 1810–11—praising settled plough cultivation while noting Paharias viewed white visitors suspiciously; in 1832, officials demarcated Damin-i-Koh for Santhals, whose growing rents and diku debts sparked the 1855–56 Hul.",
+      "translationNote": "Cross-checks Company-commissioned survey journals against the outcomes of the Santhal Hul uprising.",
+      "provenance": "Francis Buchanan-Hamilton, Bhagalpur Journal (1810–11), British Library / Bihar & Orissa Research Society.",
+      "sourceCitation": "Francis Buchanan-Hamilton, An Account of the District of Bhagalpur in 1810–11 (Patna: Bihar & Orissa Research Society, 1939); Ranajit Guha, Elementary Aspects of Peasant Insurgency (1983).",
+      "reliabilityPrompt": "Why must historians treat Buchanan-Hamilton's judgements on 'unproductive forests' as reflections of Company revenue priorities?",
+      "biasIndicators": [
+        "Buchanan travelled on East India Company payroll seeking timber, minerals, and taxable cleared farmland.",
+        "He judged Paharia shifting hoe cultivation through British commercial improvement ideals."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-c12-t9-cotton-deindustrial",
+          "x": 245,
+          "y": 280,
+          "radius": 62,
+          "label": "Artisan & Rural Vulnerability",
+          "detail": "Just as Calico tariffs and Lancashire mills squeezed pit-loom weavers, Company land revenue and indigo/forest policies restructured rural livelihoods.",
+          "bigSix": "cause_consequence",
+          "clue": "Inspect the pit-loom diagram on the left."
+        }
+      ],
+      "bigSix": ["perspective", "cause_consequence"]
+    },
+    {
+      "id": "src-c12-deccan-riots-1878",
+      "title": "Deccan Riots Commission Report (1878) & Supa Bahi Khata Bonds",
+      "type": "official_dispatch",
+      "dateLabel": "1875–1878 CE",
+      "origin": "Supa, Poona & Ahmednagar Districts (Bombay Presidency)",
+      "plateId": "calico-weaver-loom",
+      "excerpt": "Following the 1861–65 American Civil War cotton boom and subsequent price crash, Ryotwari tax hikes drove Deccan peasants into sahukar debt under the 1859 Limitation Law. On 12 May 1875 at Supa, ryots burned moneylenders' debt bonds (bahi khatas)—yet the 1878 Parliamentary Commission blamed moneylenders rather than colonial land revenue.",
+      "translationNote": "Illustrates how official inquiry commissions frame causes to shield state fiscal policy from blame.",
+      "provenance": "Report of the Deccan Riots Commission (1878), National Archives of India / House of Commons Papers.",
+      "sourceCitation": "Government of Bombay, Report of the Deccan Riots Commission (1878), British Parliamentary Papers Vol. LVIII; Ravinder Kumar, Western India in the Nineteenth Century (1968).",
+      "reliabilityPrompt": "Why did the 1878 Deccan Riots Commission exonerate colonial Ryotwari revenue demands while blaming private sahukars?",
+      "biasIndicators": [
+        "Colonial officials refused to admit that high, rigid Ryotwari revenue assessments pushed ryots into moneylender debt.",
+        "Recorded testimonies came through magistrates and police interrogating rioters after suppression."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-c12-t9-cotton-boom",
+          "x": 610,
+          "y": 390,
+          "radius": 58,
+          "label": "Lancashire Cotton Boom & Bust",
+          "detail": "When the 1861–65 US Civil War cut Lancashire's Southern cotton, Bombay Deccan exports surged—only to crash in 1865 when American supplies resumed.",
+          "bigSix": "cause_consequence",
+          "clue": "Check the textile trade timeline at lower right."
+        }
+      ],
+      "bigSix": ["evidence", "cause_consequence"]
+    }
+  ],
+  "corroborations": [
+    {
+      "id": "corr-c12-t9-01",
+      "prompt": "Compare the Fifth Report (1813) with 1797 Burdwan auction records and district jotedar evidence.",
+      "sourceIds": ["src-c12-fifth-report-1813", "src-c12-buchanan-damin"],
+      "claim": "Claim: The Fifth Report proves every old Bengal zamindar family lost all land permanently at 1790s auctions.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Refuted: Burdwan records reveal ~95% of auction sales were fictitious (benami) repurchases by the Raja's agents, and the Fifth Report exaggerated ruin to attack Company rule.",
+          "isCorrect": true,
+          "feedback": "Exact archival critique! Knowing why Parliament commissioned the Fifth Report explains its dramatic framing.",
+          "bigSixTag": "evidence"
+        },
+        {
+          "id": "opt-b",
+          "text": "Confirmed: Zero zamindars ever used benami agents or village resistance to retain estates.",
+          "isCorrect": false,
+          "feedback": "Incorrect. Zamindars deployed benami purchases, lathiyals, and transferred shares to women family members exempt from seizure.",
+          "bigSixTag": "perspective"
+        }
+      ],
+      "examTag": "CUET-314-U10"
+    },
+    {
+      "id": "corr-c12-t9-02",
+      "prompt": "Evaluate the 1878 Deccan Riots Commission's official conclusion regarding the May 1875 Supa uprising.",
+      "sourceIds": ["src-c12-deccan-riots-1878", "src-c12-fifth-report-1813"],
+      "claim": "Claim: The 1878 Commission proved that colonial Ryotwari taxes played zero role in driving Bombay Deccan peasants into debt.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Refuted: The Commission deliberately blamed private sahukars alone to protect state tax policy, ignoring steep Ryotwari revenue hikes right as cotton prices crashed after 1865.",
+          "isCorrect": true,
+          "feedback": "Sharp source criticism! Historians read official commissions sceptically whenever colonial revenue policy is at stake.",
+          "bigSixTag": "cause_consequence"
+        },
+        {
+          "id": "opt-b",
+          "text": "Confirmed: Deccan peasants attacked British railway stations rather than moneylenders' bahi khatas.",
+          "isCorrect": false,
+          "feedback": "Incorrect. Ryots specifically targeted and burned debt bonds (bahi khatas) and deeds kept by sahukars.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "UPSC-Prelims"
+    }
+  ]
+}

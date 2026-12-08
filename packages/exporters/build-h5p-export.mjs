@@ -186,6 +186,15 @@ const standaloneHtml = `<!doctype html>
     const unitMeta = document.getElementById('unitMeta');
     const workspace = document.getElementById('workspace');
 
+    function escapeHtml(val) {
+      return String(val == null ? '' : val)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
     DATA.units.forEach((u, idx) => {
       const opt = document.createElement('option');
       opt.value = String(idx);
@@ -202,7 +211,7 @@ const standaloneHtml = `<!doctype html>
       if (u.contentAdvisory && u.contentAdvisory.required) {
         const adv = document.createElement('div');
         adv.className = 'advisory';
-        adv.innerHTML = '<strong>Reflective Advisory:</strong> ' + u.contentAdvisory.summary;
+        adv.innerHTML = '<strong>Reflective Advisory:</strong> ' + escapeHtml(u.contentAdvisory.summary);
         workspace.appendChild(adv);
       }
 
@@ -235,7 +244,7 @@ const standaloneHtml = `<!doctype html>
             btn.textContent = String(i + 1);
             btn.setAttribute('aria-label', hs.label);
             btn.onclick = () => {
-              detailBox.innerHTML = '<strong>' + hs.label + ':</strong> ' + hs.detail;
+              detailBox.innerHTML = '<strong>' + escapeHtml(hs.label) + ':</strong> ' + escapeHtml(hs.detail);
             };
             stage.appendChild(btn);
           });
@@ -253,7 +262,7 @@ const standaloneHtml = `<!doctype html>
       (u.corroborations || []).forEach((c) => {
         const sec = document.createElement('div');
         sec.className = 'card';
-        sec.innerHTML = '<h3>Corroboration Challenge</h3><p>' + c.prompt + '</p><p><em>Claim:</em> ' + c.claim + '</p>';
+        sec.innerHTML = '<h3>Corroboration Challenge</h3><p>' + escapeHtml(c.prompt) + '</p><p><em>Claim:</em> ' + escapeHtml(c.claim) + '</p>';
         const fb = document.createElement('div');
         fb.className = 'feedback';
         fb.style.display = 'none';
@@ -263,7 +272,7 @@ const standaloneHtml = `<!doctype html>
           btn.textContent = opt.text;
           btn.onclick = () => {
             fb.style.display = 'block';
-            fb.innerHTML = '<strong>' + (opt.isCorrect ? 'Verified: ' : 'Reconsider: ') + '</strong>' + opt.feedback;
+            fb.innerHTML = '<strong>' + (opt.isCorrect ? 'Verified: ' : 'Reconsider: ') + '</strong>' + escapeHtml(opt.feedback);
           };
           sec.appendChild(btn);
         });

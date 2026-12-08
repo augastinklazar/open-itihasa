@@ -262,18 +262,24 @@
 
   .astrolabe-outer {
     transform-origin: 260px 190px;
-    animation: hd-spin-cw 18s linear infinite;
-    transition: opacity 450ms ease-out;
+    animation: hd-spin-cw 22s linear infinite;
+    transition: opacity 450ms var(--ease-effects, cubic-bezier(0.2, 0, 0, 1)),
+      transform 520ms var(--ease-spring-spatial, cubic-bezier(0.34, 1.45, 0.64, 1));
   }
 
   .astrolabe-mid {
     transform-origin: 260px 190px;
-    animation: hd-spin-ccw 14s linear infinite;
-    transition: opacity 450ms ease-out;
+    animation: hd-spin-ccw 16s linear infinite;
+    transition: opacity 450ms var(--ease-effects, cubic-bezier(0.2, 0, 0, 1));
   }
 
   .astrolabe-core {
     transform-origin: 260px 190px;
+    transition: transform 420ms var(--ease-spring-spatial, cubic-bezier(0.34, 1.45, 0.64, 1));
+  }
+
+  .hero-diorama:hover .astrolabe-core {
+    transform: scale(1.06);
   }
 
   .monsoon-flow {
@@ -293,7 +299,8 @@
   .medallion-harappa,
   .medallion-sanchi,
   .medallion-dandi {
-    transition: transform 600ms cubic-bezier(0.23, 1, 0.32, 1), opacity 450ms ease-out;
+    transition: transform 560ms var(--ease-spring-spatial, cubic-bezier(0.34, 1.45, 0.64, 1)),
+      opacity 400ms var(--ease-effects, cubic-bezier(0.2, 0, 0, 1));
     opacity: 0.84;
   }
 
@@ -345,8 +352,12 @@
     }
     .medallion-harappa,
     .medallion-sanchi,
-    .medallion-dandi {
+    .medallion-dandi,
+    .astrolabe-core {
       transition-duration: 0.01ms !important;
+    }
+    .hero-diorama:hover .astrolabe-core {
+      transform: none;
     }
   }
 
@@ -360,7 +371,11 @@
 
   :global([data-reduced-motion="true"]) .medallion-harappa,
   :global([data-reduced-motion="true"]) .medallion-sanchi,
-  :global([data-reduced-motion="true"]) .medallion-dandi {
+  :global([data-reduced-motion="true"]) .medallion-dandi,
+  :global([data-reduced-motion="true"]) .astrolabe-core {
     transition-duration: 0.01ms !important;
+  }
+  :global([data-reduced-motion="true"]) .hero-diorama:hover .astrolabe-core {
+    transform: none;
   }
 </style>

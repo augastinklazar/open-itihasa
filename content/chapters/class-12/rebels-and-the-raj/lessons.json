@@ -1,0 +1,470 @@
+{
+  "chapterId": "c12-t10-rebels-and-raj",
+  "version": "2026-27.4",
+  "crossChapterLinks": [
+    {
+      "chapterId": "c12-t09-colonialism-countryside",
+      "grade": 12,
+      "slug": "colonialism-and-the-countryside",
+      "title": "Colonialism and the Countryside",
+      "relation": "Connects rural revenue dispossession in Bengal and Santhal Pargana with Awadh's 1856 Summary Settlement."
+    },
+    {
+      "chapterId": "c12-t11-mahatma-gandhi",
+      "grade": 12,
+      "slug": "mahatma-gandhi-nationalist-movement",
+      "title": "Mahatma Gandhi and the Nationalist Movement",
+      "relation": "Traces how Viceroy Linlithgow privately compared the 1942 Quit India surge to 1857."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c12-rar-lesson-0",
+      "chapterId": "c12-t10-rebels-and-raj",
+      "grade": 12,
+      "slug": "rebels-and-the-raj",
+      "lessonIndex": 0,
+      "kind": "concept",
+      "title": "May 1857: Signals, Awadh & Grassroots Leaders",
+      "subtitle": "How cantonment coordination, the 1856 Awadh annexation, and Shah Mal turned revolt into popular resistance",
+      "durationMin": 6,
+      "contentAdvisory": {
+        "required": true,
+        "summary": "Examines the May 1857 outbreak, colonial annexation of Awadh (1856), and grassroots mobilisation strictly through documentary records and historical reflection, without gamifying violence or loss of life.",
+        "reflectionPrompt": "Why did combining royal grievances in Lucknow with everyday village grievances at Barout make the 1857 uprising far broader than a barracks mutiny?"
+      },
+      "anchor": {
+        "eraLabel": "1856–1857 CE",
+        "region": "Meerut, Delhi, Awadh & Barout",
+        "yearsAgoLabel": "About 170 years ago",
+        "hookQuestion": "Why did an uprising that began in Meerut barracks draw whole villages in Awadh and Barout?"
+      },
+      "blocks": [
+        {
+          "id": "c12-rar-l0-b1",
+          "kind": "story-beat",
+          "heading": "Coordinated Signals to Delhi",
+          "body": "On 10 May 1857, sepoys at Meerut broke out—riding overnight to Delhi's Red Fort to seek aging Bahadur Shah Zafar's symbolic authority. Across North India, regular patterns—evening signal guns, seized treasuries, and sepoy panchayats—alongside mysterious chapatis travelling between villages point to active planning and rumours.",
+          "glossaryTerms": ["Azamgarh Proclamation"],
+          "audioNarration": "On 10 May 1857, sepoys at Meerut broke out—riding overnight to Delhi's Red Fort to seek aging Bahadur Shah Zafar's symbolic authority. Across North India, regular patterns—evening signal guns, seized treasuries, and sepoy panchayats—alongside mysterious chapatis travelling between villages point to active planning and rumours."
+        },
+        {
+          "id": "c12-rar-l0-b2",
+          "kind": "story-beat",
+          "heading": "Why Awadh & Barout Rose Together",
+          "body": "Lord Dalhousie's February 1856 annexation of Awadh exiled Nawab Wajid Ali Shah, while the Summary Settlement stripped taluqdars and raised peasant taxes—hitting Bengal Army sepoy households directly. Meanwhile, cultivator Shah Mal rallied 84 villages around Barout, and Maulvi Ahmadullah Shah ('Danka Shah') led Awadh forces at Chinhat.",
+          "glossaryTerms": ["Zamindar"],
+          "audioNarration": "Lord Dalhousie's February 1856 annexation of Awadh exiled Nawab Wajid Ali Shah, while the Summary Settlement stripped taluqdars and raised peasant taxes—hitting Bengal Army sepoy households directly. Meanwhile, cultivator Shah Mal rallied 84 villages around Barout, and Maulvi Ahmadullah Shah ('Danka Shah') led Awadh forces at Chinhat."
+        },
+        {
+          "id": "c12-rar-l0-map1",
+          "kind": "map-story",
+          "title": "Epicentres of 1857: Meerut, Delhi, Awadh & Jhansi",
+          "basemap": "india-physical-relief",
+          "intro": "Locate the primary 1857 centres uniting sepoys, princely courts, and peasant leaders across northern and central India.",
+          "layers": [
+            {
+              "id": "revolt-1857-sites",
+              "label": "1857 Nodes",
+              "caption": "From Meerut and Delhi across Barout and Jhansi to Lucknow and Azamgarh.",
+              "showRivers": true,
+              "showPoints": true,
+              "showRoutes": true
+            }
+          ],
+          "points": [
+            {
+              "id": "mp-c12-meerut",
+              "name": "Meerut",
+              "lat": 28.9845,
+              "lon": 77.7064,
+              "category": "battle",
+              "era": "10 May 1857",
+              "year": 1857,
+              "description": "Cantonment where sepoys revolted before marching overnight to Delhi."
+            },
+            {
+              "id": "mp-c12-delhi-1857",
+              "name": "Delhi (Red Fort)",
+              "lat": 28.6562,
+              "lon": 77.241,
+              "category": "capital",
+              "era": "1857 CE",
+              "year": 1857,
+              "description": "Symbolic imperial centre under Bahadur Shah Zafar."
+            },
+            {
+              "id": "mp-c12-barout",
+              "name": "Barout",
+              "lat": 29.098,
+              "lon": 77.261,
+              "category": "settlement",
+              "era": "1857 CE",
+              "year": 1857,
+              "description": "Cultivator Shah Mal mobilised 84 villages and set up a hall of justice."
+            },
+            {
+              "id": "mp-c12-lucknow",
+              "name": "Lucknow (Awadh)",
+              "lat": 26.8467,
+              "lon": 80.9462,
+              "category": "capital",
+              "era": "1856–1858 CE",
+              "year": 1857,
+              "description": "Capital of Awadh where Begum Hazrat Mahal, taluqdars, and peasants resisted."
+            },
+            {
+              "id": "mp-c12-azamgarh",
+              "name": "Azamgarh",
+              "lat": 26.0739,
+              "lon": 83.1859,
+              "category": "settlement",
+              "era": "Aug 1857",
+              "year": 1857,
+              "description": "Linked to the 25 August 1857 Azamgarh Proclamation."
+            },
+            {
+              "id": "mp-c12-jhansi",
+              "name": "Jhansi",
+              "lat": 25.4484,
+              "lon": 78.5685,
+              "category": "battle",
+              "era": "1857–1858 CE",
+              "year": 1858,
+              "description": "Fortress defended by Rani Lakshmibai against Doctrine of Lapse claims."
+            }
+          ],
+          "routes": [
+            {
+              "id": "rt-c12-1857-corridor",
+              "name": "1857 Communication Axis",
+              "kind": "overland",
+              "coordinates": [
+                [77.7064, 28.9845],
+                [77.241, 28.6562],
+                [78.5685, 25.4484],
+                [80.9462, 26.8467],
+                [83.1859, 26.0739]
+              ],
+              "era": "1857–1858 CE",
+              "commodities": ["Proclamations", "Dispatches"],
+              "description": "Corridor connecting Meerut, Delhi, Jhansi, Lucknow, and Azamgarh."
+            }
+          ]
+        },
+        {
+          "id": "c12-rar-l0-qc1",
+          "kind": "quick-check",
+          "question": "Why did British officials call Awadh 'the nursery of the Bengal Army' when explaining why the 1856 annexation sparked deep sepoy-peasant solidarity?",
+          "options": [
+            "Vast numbers of Bengal Army sepoys came from Awadh peasant villages directly hurt by Nawab Wajid Ali Shah's exile and the 1856 Summary Settlement",
+            "Because Awadh grew only ornamental garden flowers for Calcutta",
+            "Because British officers banned sepoys from visiting Delhi"
+          ],
+          "answer": "Vast numbers of Bengal Army sepoys came from Awadh peasant villages directly hurt by Nawab Wajid Ali Shah's exile and the 1856 Summary Settlement",
+          "encouragingFeedback": "Exact socio-military link! Sepoys felt every tax hike and insult suffered by their own village families back in Awadh.",
+          "examPrecisionNote": "CUET 314 Key: The 1856 Summary Settlement cut Awadh taluqdars' estates from ~67% down to 38% of villages."
+        }
+      ],
+      "retentionPrompt": "Catch the Barout communication glitch and connect Awadh's 1856 annexation to 1857.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c12-rar-tg-02"
+        },
+        {
+          "type": "domino-chain",
+          "cardId": "c12-rar-dc-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c12-rar-l0-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Sepoys from Meerut rode to Delhi on 10–11 May 1857 to rally around Bahadur Shah Zafar's symbolic authority.",
+          "Awadh's February 1856 annexation and the Summary Settlement fused taluqdar, peasant, and sepoy grievances.",
+          "Local leaders like Shah Mal (Barout) and Maulvi Ahmadullah Shah ('Danka Shah') anchored grassroots resistance alongside Begum Hazrat Mahal and Rani Lakshmibai."
+        ],
+        "examPrecisionNote": "UPSC Prelims Note: Also remember Resident Henry Lawrence and later Colin Campbell's campaigns in Lucknow alongside Kunwar Singh in Arrah (Bihar)."
+      }
+    },
+    {
+      "id": "c12-rar-lesson-1",
+      "chapterId": "c12-t10-rebels-and-raj",
+      "grade": 12,
+      "slug": "rebels-and-the-raj",
+      "lessonIndex": 1,
+      "kind": "concept",
+      "title": "The Azamgarh Proclamation & Rebel Vision",
+      "subtitle": "Reading the 25 August 1857 Ishtahar's interfaith unity and five-class economic pledges",
+      "durationMin": 6,
+      "contentAdvisory": {
+        "required": true,
+        "summary": "Analyses 1857 rebel civic manifestos (the Azamgarh Proclamation) preserved via colonial translations, focusing on political and economic arguments without dramatising combat.",
+        "reflectionPrompt": "Why did rebel authors address zamindars, merchants, clerks, weavers, and religious scholars separately in a single broadside?"
+      },
+      "anchor": {
+        "eraLabel": "August–September 1857 CE",
+        "region": "Azamgarh & Delhi Gazette Archive",
+        "yearsAgoLabel": "About 170 years ago",
+        "hookQuestion": "What alternative economic future did 1857 rebels promise India's weavers, merchants, and clerks?"
+      },
+      "blocks": [
+        {
+          "id": "c12-rar-l1-b1",
+          "kind": "story-beat",
+          "heading": "A Five-Part Civic Manifesto",
+          "body": "Issued on 25 August 1857 and attributed to Prince Firoz Shah, the Azamgarh Proclamation (Ishtahar) appealed jointly to 'Hindoos and Mahommedans'. Its five detailed sections pledged fair tax limits for zamindars, freed commerce for merchants, dignified posts for public servants, protection for weavers, and support for scholars.",
+          "glossaryTerms": ["Azamgarh Proclamation", "Broadsheet"],
+          "audioNarration": "Issued on 25 August 1857 and attributed to Prince Firoz Shah, the Azamgarh Proclamation (Ishtahar) appealed jointly to 'Hindoos and Mahommedans'. Its five detailed sections pledged fair tax limits for zamindars, freed commerce for merchants, dignified posts for public servants, protection for weavers, and support for scholars."
+        },
+        {
+          "id": "c12-rar-l1-b2",
+          "kind": "story-beat",
+          "heading": "Why It Survives Only in English",
+          "body": "Almost all original Urdu, Persian, and Hindi rebel broadsides were seized or burned after 1858. Historians read the Azamgarh Proclamation only because an English translation appeared in the Delhi Gazette on 29 September 1857—demonstrating how archival asymmetry forces careful reading between rebel intent and colonial transmission.",
+          "glossaryTerms": ["Azamgarh Proclamation", "Vernacular Press"],
+          "audioNarration": "Almost all original Urdu, Persian, and Hindi rebel broadsides were seized or burned after 1858. Historians read the Azamgarh Proclamation only because an English translation appeared in the Delhi Gazette on 29 September 1857—demonstrating how archival asymmetry forces careful reading between rebel intent and colonial transmission."
+        },
+        {
+          "id": "c12-rar-l1-lens1",
+          "kind": "artifact-lens",
+          "title": "Inspect the 25 August 1857 Azamgarh Proclamation Broadside",
+          "plateId": "revolt-1857-proclamation",
+          "intro": "Examine the five socio-economic pledges and archival provenance of the 1857 Ishtahar.",
+          "pins": [
+            {
+              "id": "pin-c12-rar-five",
+              "x": 251,
+              "y": 295,
+              "label": "Five Civic Sections of the Ishtahar",
+              "insight": "Section IV directly cites artisans and weavers ruined by cheap British machine imports—echoing real deindustrialisation pressures.",
+              "examNote": "Unlike pure religious calls, the Azamgarh Proclamation built a broad economic coalition."
+            },
+            {
+              "id": "pin-c12-rar-prov",
+              "x": 616,
+              "y": 385,
+              "label": "Colonial Translation Provenance",
+              "insight": "Surviving via the 29 Sep 1857 Delhi Gazette, it highlights how few rebel-authored papers escaped post-1858 confiscation.",
+              "examNote": "Contrast rebel Ishtahars with British Parliamentary Blue Books."
+            }
+          ]
+        },
+        {
+          "id": "c12-rar-l1-qc1",
+          "kind": "quick-check",
+          "question": "How did the Azamgarh Proclamation explicitly counter British efforts to divide Indians along religious lines?",
+          "options": [
+            "It addressed both Hindus and Muslims jointly as shared victims of East India Company monopolies, taxes, and displacement",
+            "It promised special monopolies only to European indigo planters",
+            "It banned artisans and merchants from public life"
+          ],
+          "answer": "It addressed both Hindus and Muslims jointly as shared victims of East India Company monopolies, taxes, and displacement",
+          "encouragingFeedback": "Exact textual evidence! Even where local riots erupted, rebel manifestos consistently invoked pre-British interfaith coexistence.",
+          "examPrecisionNote": "CUET 314 Fact: In December 1857 in Bareilly, British offers of Rs 50,000 to turn Hindus against Muslims failed completely."
+        }
+      ],
+      "retentionPrompt": "Catch the 1857 Ishtahar anachronism and assemble the Azamgarh manifesto summary.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c12-rar-tg-01"
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c12-rar-bf-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c12-rar-l1-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "The 25 August 1857 Azamgarh Proclamation appealed jointly to Hindus and Muslims with economic and civic promises.",
+          "Its five sections addressed zamindars, merchants, public servants, artisans/weavers, and religious scholars.",
+          "Surviving through a 29 September 1857 Delhi Gazette English translation, it exposes archival asymmetry in 1857 sources."
+        ],
+        "examPrecisionNote": "UPSC Prelims Key: Rebels tried setting up functioning courts and revenue departments in Delhi, Lucknow, and Kanpur despite wartime siege."
+      }
+    },
+    {
+      "id": "c12-rar-lesson-2",
+      "chapterId": "c12-t10-rebels-and-raj",
+      "grade": 12,
+      "slug": "rebels-and-the-raj",
+      "lessonIndex": 2,
+      "kind": "concept",
+      "title": "British Visual Propaganda & 1858 Crown Rule",
+      "subtitle": "Critically reading Barker, Paton, and Punch cartoons without erasing human dignity",
+      "durationMin": 6,
+      "contentAdvisory": {
+        "required": true,
+        "summary": "Critically examines Victorian war paintings (Barker's Relief of Lucknow, Paton's In Memoriam) and Punch magazine cartoons that justified fierce colonial reprisals in 1857–59, keeping focus strictly on media literacy and ethical reflection.",
+        "reflectionPrompt": "Reflect calmly on how wartime images in 1858 Britain shaped public emotion to demand harsh punishment while hiding the suffering of ordinary Indian families."
+      },
+      "anchor": {
+        "eraLabel": "1857–1859 CE",
+        "region": "London Illustrated Press & Allahabad",
+        "yearsAgoLabel": "About 168 years ago",
+        "hookQuestion": "How did paintings hung in London galleries turn wartime panic into public demand for imperial vengeance?"
+      },
+      "blocks": [
+        {
+          "id": "c12-rar-l2-b1",
+          "kind": "story-beat",
+          "heading": "Images Crafted for Emotion",
+          "body": "While British columns suppressed 1857 with martial-law courts and severe reprisals, London artists shaped metropolitan opinion. Thomas Jones Barker's 'Relief of Lucknow' (1859) placed British commanders calmly at the sunlit centre, while Joseph Noel Paton's 'In Memoriam' stirred fear to rally support for imperial rescue.",
+          "glossaryTerms": ["Broadsheet"],
+          "audioNarration": "While British columns suppressed 1857 with martial-law courts and severe reprisals, London artists shaped metropolitan opinion. Thomas Jones Barker's 'Relief of Lucknow' (1859) placed British commanders calmly at the sunlit centre, while Joseph Noel Paton's 'In Memoriam' stirred fear to rally support for imperial rescue."
+        },
+        {
+          "id": "c12-rar-l2-b2",
+          "kind": "story-beat",
+          "heading": "Punch Cartoons & the 1858 Shift",
+          "body": "Illustrated weeklies like Punch ran cartoons demanding fierce retribution ('Justice', 'The British Lion's Vengeance') and mocking Governor-General Canning's plea for clemency. Yet after suppression, the 1 November 1858 Queen's Proclamation ended East India Company rule—transferring India to the Crown and wooing princely allies.",
+          "glossaryTerms": ["Azamgarh Proclamation"],
+          "audioNarration": "Illustrated weeklies like Punch ran cartoons demanding fierce retribution ('Justice', 'The British Lion's Vengeance') and mocking Governor-General Canning's plea for clemency. Yet after suppression, the 1 November 1858 Queen's Proclamation ended East India Company rule—transferring India to the Crown and wooing princely allies."
+        },
+        {
+          "id": "c12-rar-l2-voice1",
+          "kind": "primary-voice",
+          "speaker": "Victorian Visual-Archive Analysis (Barker & Punch, 1857–59)",
+          "dateLabel": "1857–1859 CE",
+          "originalQuote": "Official canvases and Punch caricatures framed British military power as calm, righteous order while erasing both rebel civic manifestos and the devastation of Delhi and Awadh.",
+          "plainEnglish": "Victorian drawings were persuasive political art made to justify harsh suppression—never objective journalism.",
+          "whyItMatters": "Deconstructing propaganda teaches us to spot missing perspectives and protect historical dignity rather than repeating wartime stereotypes."
+        },
+        {
+          "id": "c12-rar-l2-qc1",
+          "kind": "quick-check",
+          "question": "Why did Punch magazine mock Governor-General Lord Canning as 'Clemency Canning' in late 1857?",
+          "options": [
+            "Canning urged restraint and fair trials instead of indiscriminate mass vengeance, clashing with London press fury",
+            "Canning joined Bahadur Shah Zafar inside Delhi's Red Fort",
+            "Canning abolished British newspapers in Calcutta"
+          ],
+          "answer": "Canning urged restraint and fair trials instead of indiscriminate mass vengeance, clashing with London press fury",
+          "encouragingFeedback": "Precise media-history reading! Even limited calls for legal restraint drew fierce ridicule in wartime London cartoons.",
+          "examPrecisionNote": "CUET 314 Contrast: Compare Barker's Relief of Lucknow (celebrating Campbell, Outram, Havelock) with Felice Beato's post-siege photographs of Secunder Bagh ruins."
+        }
+      ],
+      "retentionPrompt": "Assemble the 1858 visual-propaganda critique and evaluate Queen Victoria's Crown shift.",
+      "retentionCards": [
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c12-rar-bf-02"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c12-rar-dil-03"
+        }
+      ],
+      "takeaway": {
+        "id": "c12-rar-l2-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Paintings by Barker and Paton plus Punch cartoons functioned as wartime imperial propaganda shaping British domestic outrage.",
+          "Visual sources omitted both rebel civic grievances and the massive human toll of colonial punitive columns.",
+          "Queen Victoria's November 1858 Proclamation ended Company rule, initiating Crown governance and conservative princely alliances."
+        ],
+        "examPrecisionNote": "UPSC Prelims Note: Notice how British armies recruited heavily from Punjab and Nepal alongside martial-law powers (Act XIV of 1857) during suppression."
+      }
+    },
+    {
+      "id": "c12-rar-lesson-3",
+      "chapterId": "c12-t10-rebels-and-raj",
+      "grade": 12,
+      "slug": "rebels-and-the-raj",
+      "lessonIndex": 3,
+      "kind": "synthesis",
+      "title": "Synthesis Lab: Reading 1857 With Ethical Clarity",
+      "subtitle": "Balancing sparse rebel manuscripts, colonial intelligence files, and later nationalist memory",
+      "durationMin": 6,
+      "contentAdvisory": {
+        "required": true,
+        "summary": "Concludes Theme 10 with calm reflective Field Journal synthesis—comparing how 1857 was remembered in colonial archives, regional folk memory, and 20th-century nationalism without gamifying trauma.",
+        "reflectionPrompt": "Write two calm sentences in your Field Journal on why historians studying 1857 must honour human dignity while carefully testing visual propaganda and translated archives."
+      },
+      "anchor": {
+        "eraLabel": "1857–1858 CE & Historiography",
+        "region": "Delhi, Awadh & National Archives",
+        "yearsAgoLabel": "1857–58 to Modern Memory",
+        "hookQuestion": "How do historians reconstruct 1857 honestly when one side controlled almost all surviving printing presses?"
+      },
+      "blocks": [
+        {
+          "id": "c12-rar-l3-b1",
+          "kind": "story-beat",
+          "heading": "Archival Asymmetry & Folk Memory",
+          "body": "After 1858, victorious colonial officials filed mountains of Blue Books, intelligence reports, and paintings—while rebel perspectives survived mainly in confiscated Ishtahars, translated trial records, and regional Hindi/Awadhi folk ballads celebrating Rani Lakshmibai and Kunwar Singh. Honest history weighs both without turning war into spectacle.",
+          "glossaryTerms": ["Azamgarh Proclamation"],
+          "audioNarration": "After 1858, victorious colonial officials filed mountains of Blue Books, intelligence reports, and paintings—while rebel perspectives survived mainly in confiscated Ishtahars, translated trial records, and regional Hindi/Awadhi folk ballads celebrating Rani Lakshmibai and Kunwar Singh. Honest history weighs both without turning war into spectacle."
+        },
+        {
+          "id": "c12-rar-l3-flow1",
+          "kind": "cause-flow",
+          "title": "Ethical Source Synthesis on 1857",
+          "steps": [
+            {
+              "stage": "Cause",
+              "label": "Uneven Archival Survival",
+              "detail": "Colonial suppression destroyed most rebel presses while preserving thousands of British dispatches and London cartoons."
+            },
+            {
+              "stage": "Turning Point",
+              "label": "Reading Against the Grain",
+              "detail": "Historians extract rebel voices from translated Ishtahars (Azamgarh), court depositions, and subaltern records of Shah Mal."
+            },
+            {
+              "stage": "Outcome",
+              "label": "Dignified Historical Reckoning",
+              "detail": "Exposing propaganda and honouring every human cost lets learners examine 1857 critically and empathetically."
+            }
+          ]
+        },
+        {
+          "id": "c12-rar-l3-qc1",
+          "kind": "quick-check",
+          "question": "Why did Subhadra Kumari Chauhan's 20th-century poem on Rani Lakshmibai ('Khoob ladi mardani') matter to 1857 historiography?",
+          "options": [
+            "It shows how popular nationalist poetry kept regional resistance memories alive across generations even when colonial textbooks marginalised them",
+            "It was written in 1856 by Lord Dalhousie",
+            "It served as a British military map of Meerut"
+          ],
+          "answer": "It shows how popular nationalist poetry kept regional resistance memories alive across generations even when colonial textbooks marginalised them",
+          "encouragingFeedback": "Thoughtful synthesis! Distinguishing contemporary 1857 records from later nationalist memory enriches historical reflection.",
+          "examPrecisionNote": "Field Journal Reflection: Note how 20th-century freedom fighters drew inspiration from 1857 while choosing new non-violent and constitutional strategies."
+        }
+      ],
+      "retentionPrompt": "Test colonial visual bias, sequence 1856–1858 calmly, and reflect on ethical archival framing.",
+      "retentionCards": [
+        {
+          "type": "bias-decoder",
+          "cardId": "corr-c12-t10-02"
+        },
+        {
+          "type": "stratigraphy-dig",
+          "cardId": "strata-01"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c12-rar-dil-01"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c12-rar-dil-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c12-rar-l3-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "1857 combined sepoy grievances, Awadh's 1856 annexation shock, taluqdar losses, and grassroots leaders like Shah Mal.",
+          "Surviving translated manifestos like the Azamgarh Proclamation prove rebels held structured interfaith civic goals.",
+          "Ethical study critiques British visual propaganda while honouring human dignity in Field Journal reflection."
+        ],
+        "examPrecisionNote": "Cross-Chapter Link: Trace rural dispossession back to Theme 9 and compare 1942 imperial comparisons to 1857 in Theme 11."
+      }
+    }
+  ]
+}

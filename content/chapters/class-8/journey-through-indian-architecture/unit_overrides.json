@@ -1,0 +1,194 @@
+{
+  "chapterId": "c8-p2-ch03-indian-architecture",
+  "sparkHook": "From Sanchi's guild-carved toranas to Ellora's top-down basalt cliff and Hampi's arched roofs, how did stone and climate shape Indian architecture?",
+  "eraTag": "c. 250 BCE–1700 CE",
+  "crossLinks": [
+    {
+      "chapterId": "c8-p1-ch02-reshaping-political-map",
+      "grade": 8,
+      "slug": "reshaping-indias-political-map",
+      "title": "Reshaping India's Political Map",
+      "relation": "Connects Sultanate, Vijayanagara, and Mughal courts to their surviving monuments."
+    },
+    {
+      "chapterId": "c9-p2-ch03-resistance-resilience",
+      "grade": 9,
+      "slug": "resistance-and-resilience",
+      "title": "Resistance and Resilience (1000-1700 CE)",
+      "relation": "Links Thanjavur temples and Hampi canals to civic resilience across India."
+    }
+  ],
+  "timeGlitches": [
+    {
+      "id": "c8p2c3-tg-01",
+      "statement": "Around 1010 CE, Chola engineers lifted granite blocks onto Thanjavur's 66-metre vimana using diesel hydraulic cranes.",
+      "glitchToken": "diesel hydraulic cranes",
+      "correction": "Chola builders hauled granite along long earthen ramps and fitted blocks dry without mortar.",
+      "eraLabel": "c. 1010 CE",
+      "takeaway": "Monumental 11th-century granite towers relied on geometry, inclined ramps, and interlocking stone joints.",
+      "examFact": "Brihadisvara's vimana rises 66 metres (216 feet) in 13 diminishing Dravida tiers.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c8p2c3-tg-02",
+      "statement": "Around 100 BCE, Sanchi's four sandstone toranas were poured from reinforced Portland cement moulds.",
+      "glitchToken": "reinforced Portland cement moulds",
+      "correction": "Vidisha ivory-carvers and stonemasons sculpted interlocking sandstone posts and curved architraves by hand.",
+      "eraLabel": "c. 100 BCE",
+      "takeaway": "Sanchi's toranas translated timber joinery into hand-carved sandstone sponsored by urban guilds.",
+      "examFact": "An inscription on Sanchi's southern gateway credits Vidisha ivory-carvers for the stone relief.",
+      "bigSixTag": "evidence"
+    }
+  ],
+  "dominoChains": [
+    {
+      "id": "c8p2c3-dc-01",
+      "title": "Urban Guilds & Early Monumental Art",
+      "cause": "Trade guilds (shrenis) flourish across central Indian towns like Vidisha",
+      "catalyst": "Ivory carvers, merchants, and monks pool small donations at Sanchi",
+      "consequence": "Four intricately carved sandstone toranas enclose the Great Stupa",
+      "distractors": [
+        "All Vidisha guilds abandon stone carving for iron railways",
+        "Sanchi domes are dismantled and shipped overseas"
+      ],
+      "takeaway": "Collective civic patronage turned Sanchi into an open illustrated archive of early Indian society.",
+      "examFact": "UNESCO WHC #524 preserves hundreds of short Brahmi donative inscriptions at Sanchi.",
+      "bigSixTag": "significance"
+    },
+    {
+      "id": "c8p2c3-dc-02",
+      "title": "Climate-Smart Subterranean Stepwells",
+      "cause": "Semi-arid Gujarat experiences intense summer heat and brief monsoons",
+      "catalyst": "Chaulukya builders excavate seven-storey stepped wells like Rani ki Vav",
+      "consequence": "Cool shaded groundwater remains accessible year-round for travellers and towns",
+      "distractors": [
+        "Stepwells drain all Saraswati river water into the sea",
+        "Gujarat builders replace stone wells with wooden towers"
+      ],
+      "takeaway": "Stepwells (vavs) united monsoon hydrology, shaded civic resting halls, and fine stone sculpture.",
+      "examFact": "Rani ki Vav at Patan (11th c. CE) is inscribed as UNESCO WHC #922.",
+      "bigSixTag": "continuity_change"
+    }
+  ],
+  "meanwhileWorld": [
+    {
+      "id": "c8p2c3-mw-01",
+      "anchorTitle": "Brihadisvara Temple Completed at Thanjavur",
+      "anchorYearLabel": "c. 1010 CE",
+      "anchorRegion": "Kaveri Delta, Tamil Nadu",
+      "prompt": "Around 1010 CE, as Chola artisans raised the 66-metre Brihadisvara vimana, what unfolded in northern Europe?",
+      "contemporaryMatch": "Romanesque stone cathedrals and abbey workshops expand across medieval Europe",
+      "distractors": [
+        "Harappans lay out the Mohenjo-daro Great Bath",
+        "British Parliament passes the 1700 Calico Act",
+        "Mahatma Gandhi leads the 1930 Dandi Salt March"
+      ],
+      "takeaway": "The 11th century saw monumental stone sacred architecture rise independently in South India and Europe.",
+      "examFact": "Both Dravida vimanas and Romanesque stone vaults mastered load-bearing stone masonry without steel.",
+      "bigSixTag": "continuity_change"
+    },
+    {
+      "id": "c8p2c3-mw-02",
+      "anchorTitle": "Taj Mahal & Mughal Charbagh Synthesis",
+      "anchorYearLabel": "1632–1648 CE",
+      "anchorRegion": "Agra, Uttar Pradesh",
+      "prompt": "While Ustad Ahmad Lahori and artisans built the Taj Mahal (1632–48), what emerged in western India?",
+      "contemporaryMatch": "Young Shivaji Bhonsle begins consolidating Sahyadri hill forts like Torna",
+      "distractors": [
+        "Ashoka issues Rock Edict XIII after Kalinga",
+        "Uruk scribes invent cuneiform barley tablets",
+        "The Constituent Assembly adopts India's Preamble"
+      ],
+      "takeaway": "17th-century India simultaneously produced refined Mughal marble symmetry and rugged Sahyadri fort engineering.",
+      "examFact": "Torna was secured in 1646 CE while the Taj Mahal complex neared completion in Agra.",
+      "bigSixTag": "perspective"
+    }
+  ],
+  "broadsheetForges": [
+    {
+      "id": "c8p2c3-bf-01",
+      "prompt": "Assemble the epigraphic museum note on Sanchi Stupa No. 1.",
+      "correctHeadline": "Vidisha Guilds & Lay Donors Finance Carved Sandstone Toranas at Sanchi",
+      "correctLocation": "Sanchi / Vidisha, Madhya Pradesh",
+      "correctQuote": "Ivory-carvers translated delicate timber and ivory reliefs into enduring stone.",
+      "headlineDistractors": [
+        "Constituent Assembly Enforces Universal Suffrage",
+        "Todar Mal Issues Ten-Year Dahsala Rates"
+      ],
+      "locationDistractors": [
+        "Dandi Salt Pans, Gujarat",
+        "Gargaon Capital, Assam"
+      ],
+      "quoteDistractors": [
+        "Cusped Sultanate arches shelter a Zenana pavilion.",
+        "Seven subterranean floors cool Saraswati groundwater."
+      ],
+      "takeaway": "Sanchi's inscriptions document collective artisan and lay patronage in early historic India.",
+      "examFact": "Sanchi Stupa No. 1 is UNESCO World Heritage Site #524.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c8p2c3-bf-02",
+      "prompt": "Assemble the ASI survey summary of Thanjavur's Brihadisvara Temple.",
+      "correctHeadline": "Mortarless 66-Metre Granite Vimana Crowns Rajaraja I's Capital",
+      "correctLocation": "Thanjavur, Kaveri Delta",
+      "correctQuote": "Inscribed plinth walls record endowments, bronze icons, and temple staff stipends.",
+      "headlineDistractors": [
+        "British Parliament Enacts 1878 Vernacular Press Act",
+        "Santhal Hul Mobilises Across Damin-i-Koh"
+      ],
+      "locationDistractors": [
+        "Meerut Cantonment, North India",
+        "Mainz Printing House, Germany"
+      ],
+      "quoteDistractors": [
+        "Bamboo jaribs prevent wet-season survey drift.",
+        "Clay ration bowls feed Mesopotamian temple crews."
+      ],
+      "takeaway": "Chola temples united structural granite engineering, bronze craft, and public civic inscriptions.",
+      "examFact": "Completed c. 1010 CE; inscribed as part of the Great Living Chola Temples (UNESCO WHC #250).",
+      "bigSixTag": "significance"
+    }
+  ],
+  "dilemmaCards": [
+    {
+      "id": "c8p2c3-dil-01",
+      "roleTitle": "Guild Master at Sanchi (c. 50 BCE)",
+      "scenario": "Urban merchants and craft guilds contribute small sums for gateway carvings. How should the stonework acknowledge patronage?",
+      "leftChoice": "Carve individual donor names, towns, and craft guilds along railings",
+      "rightChoice": "Leave every sandstone pillar completely blank without donor records",
+      "leftEffects": { "legitimacy": 16, "treasury": 10, "stability": 14 },
+      "rightEffects": { "legitimacy": -12, "treasury": -8, "stability": -10 },
+      "historicalPath": "left",
+      "takeaway": "Carving Brahmi donor names encouraged broad civic pride and left priceless social evidence.",
+      "examFact": "Sanchi preserves donations from monks, nuns, weavers, bankers, and ivory-carvers.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c8p2c3-dil-02",
+      "roleTitle": "Rashtrakuta Master Sculptor at Ellora (c. 760 CE)",
+      "scenario": "Tasked with building Kailasa Temple on a steep Deccan basalt cliff, will you stack loose blocks or carve one rock top-down?",
+      "leftChoice": "Excavate vertically top-downwards out of the solid basalt cliff",
+      "rightChoice": "Import fragile river clay bricks up the basalt escarpment",
+      "leftEffects": { "legitimacy": 16, "treasury": 5, "stability": 16 },
+      "rightEffects": { "legitimacy": -10, "treasury": -12, "stability": -14 },
+      "historicalPath": "left",
+      "takeaway": "Top-down subtractive carving matched Deccan basalt geology to create Cave 16 without mortar.",
+      "examFact": "Commissioned by Rashtrakuta King Krishna I; requires exact architectural planning from the roof down.",
+      "bigSixTag": "significance"
+    },
+    {
+      "id": "c8p2c3-dil-03",
+      "roleTitle": "Royal Architect at Hampi (15th Century CE)",
+      "scenario": "Designing a breezy summer court pavilion inside Vijayanagara's Zenana, will you reject arches or blend styles?",
+      "leftChoice": "Blend cusped Indo-Islamic arches with stepped Dravida roof towers",
+      "rightChoice": "Seal all walls with solid granite slabs and zero ventilation",
+      "leftEffects": { "legitimacy": 14, "treasury": 6, "stability": 15 },
+      "rightEffects": { "legitimacy": -10, "treasury": -6, "stability": -12 },
+      "historicalPath": "left",
+      "takeaway": "Lotus Mahal proves Vijayanagara builders fused arcuate ventilation with regional roof aesthetics.",
+      "examFact": "Stucco-coated brick and lime mortar made Lotus Mahal distinct from granite temples nearby.",
+      "bigSixTag": "continuity_change"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "chapterId": "c7-p2-ch04-turning-tides",
+  "cards": [
+    {
+      "id": "rc-c7-tt-01",
+      "prompt": "Which Chola emperor completed the 66-metre granite Brihadisvara Temple at Thanjavur in 1010 CE?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": ["Rajaraja I", "Parantaka I", "Karikala Chola", "Harshavardhana"],
+      "answer": "Rajaraja I",
+      "explanation": "Rajaraja Chola I built Brihadisvara (Rajarajesvaram) at Thanjavur, completed around 1010 CE (UNESCO WHC #250).",
+      "bigSix": "significance",
+      "competencyCode": "NCF-C1.5",
+      "examTags": ["NCF-Class-7", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c7-tt-02",
+      "prompt": "Why did Rajendra Chola I launch a naval expedition across the Bay of Bengal against Srivijaya in 1025 CE?",
+      "questionType": "source_inference",
+      "difficulty": "standard",
+      "options": [
+        "To protect maritime trade corridors linking Tamil merchant guilds to Southeast Asia and Song China",
+        "To abolish all sea voyages from Nagapattinam",
+        "To search for European steamships",
+        "To conquer the Sahara desert"
+      ],
+      "answer": "To protect maritime trade corridors linking Tamil merchant guilds to Southeast Asia and Song China",
+      "explanation": "Tamil guilds such as Ayyavole 500 traded across the Malacca Strait; naval pressure kept sea lanes open.",
+      "bigSix": "cause_consequence",
+      "competencyCode": "NCF-C1.5",
+      "examTags": ["NCF-Class-7", "UPSC-Foundation"]
+    },
+    {
+      "id": "rc-c7-tt-03",
+      "prompt": "Which 11th-century Central Asian scholar mastered Sanskrit and wrote Kitab al-Hind (1030 CE) on Indian science, calendars, and customs?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": ["Al-Biruni", "Ibn Battuta", "Xuanzang", "Megasthenes"],
+      "answer": "Al-Biruni",
+      "explanation": "Al-Biruni spent years in northwestern India translating Sanskrit works (including Aryabhata and Patanjali) into Arabic.",
+      "bigSix": "perspective",
+      "competencyCode": "NCF-C1.5",
+      "examTags": ["NCF-Class-7", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c7-tt-04",
+      "prompt": "Which star-planned soapstone temples in Karnataka were built by the Hoysala dynasty during the 12th–13th centuries?",
+      "questionType": "map_identification",
+      "difficulty": "standard",
+      "options": ["Belur and Halebidu (Chennakeshava & Hoysalesvara)", "Sanchi and Bharhut", "Dholavira and Lothal", "Ajanta and Ellora"],
+      "answer": "Belur and Halebidu (Chennakeshava & Hoysalesvara)",
+      "explanation": "Hoysala artisans carved soft chloritic schist (soapstone) into intricate star-shaped shrines (UNESCO WHC #1670).",
+      "bigSix": "evidence",
+      "competencyCode": "NCF-C1.5",
+      "examTags": ["NCF-Class-7", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c7-tt-05",
+      "prompt": "Arrange these 11th–12th century events in chronological order (earliest to latest): 1. Second Battle of Tarain (1192 CE), 2. Completion of Brihadisvara Temple (1010 CE), 3. Rajendra Chola's Srivijaya naval expedition (1025 CE).",
+      "questionType": "chronology",
+      "difficulty": "cuet_upsc",
+      "options": ["2 → 3 → 1", "3 → 2 → 1", "1 → 2 → 3", "2 → 1 → 3"],
+      "answer": "2 → 3 → 1",
+      "explanation": "Brihadisvara (1010 CE) preceded Rajendra I's Srivijaya expedition (1025 CE) and the Second Battle of Tarain (1192 CE).",
+      "bigSix": "continuity_change",
+      "competencyCode": "SEIXAS-CONTINUITY",
+      "examTags": ["UPSC-Foundation"]
+    },
+    {
+      "id": "rc-c7-tt-06",
+      "prompt": "Assertion (A): Basavanna and Akka Mahadevi's 12th-century Kannada Vachanas reshaped social and spiritual debate in the Deccan.\nReason (R): Composed in everyday spoken Kannada, Vachanas rejected birth-caste discrimination and affirmed equal dignity for working artisans and women.",
+      "questionType": "assertion_reason",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "answer": "Both A and R are true, and R is the correct explanation of A.",
+      "explanation": "The Anubhava Mantapa fostered open, non-hierarchical spiritual dialogue in vernacular speech.",
+      "bigSix": "perspective",
+      "competencyCode": "SEIXAS-PERSPECTIVES",
+      "examTags": ["UPSC-Foundation"]
+    }
+  ]
+}

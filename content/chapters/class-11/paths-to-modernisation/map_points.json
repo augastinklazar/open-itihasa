@@ -1,0 +1,81 @@
+{
+  "chapterId": "c11-t07-paths-modernisation",
+  "basemap": "world-trade-routes",
+  "center": [125.0, 32.0],
+  "scale": 520,
+  "points": [
+    {
+      "id": "mp-mod-tokyo",
+      "name": "Tokyo / Old Shimbashi (1872 Railway)",
+      "lat": 35.6662,
+      "lon": 139.761,
+      "category": "capital",
+      "era": "Meiji Restoration & Post-1945",
+      "year": 1872,
+      "description": "Terminus of Japan's first 29 km Shimbashi–Yokohama railway (1872) and later hub of the 1964 Shinkansen bullet train.",
+      "plateId": "modern-east-asia-rail",
+      "significance": "Symbolises Japan's Meiji state modernisation and post-war pacifist reconstruction."
+    },
+    {
+      "id": "mp-mod-beijing",
+      "name": "Beijing (May Fourth 1919 & 1949 PRC)",
+      "lat": 39.9042,
+      "lon": 116.4074,
+      "category": "capital",
+      "era": "Modern China",
+      "year": 1919,
+      "description": "Capital where Peking University students launched the 4 May 1919 protests and where the People's Republic of China was proclaimed on 1 October 1949.",
+      "significance": "Heart of China's cultural awakening and revolutionary state-building."
+    },
+    {
+      "id": "mp-mod-nanjing",
+      "name": "Nanjing (1911–1912 Republic)",
+      "lat": 32.0603,
+      "lon": 118.7969,
+      "category": "capital",
+      "era": "Xinhai Revolution",
+      "year": 1912,
+      "description": "Provisional Republican capital where Sun Yat-sen assumed office after the 1911 Xinhai Revolution ended Qing imperial rule.",
+      "significance": "Marks China's transition from dynastic empire to republic."
+    },
+    {
+      "id": "mp-mod-seoul",
+      "name": "Seoul (Korean Modernisation)",
+      "lat": 37.5665,
+      "lon": 126.978,
+      "category": "capital",
+      "era": "Post-War Industrialisation",
+      "year": 1965,
+      "description": "Capital of South Korea, highlighting post-colonial recovery, rapid export-led growth, and 1987 democratisation.",
+      "significance": "Illustrates a distinct East Asian path combining heavy industry with civic democracy."
+    },
+    {
+      "id": "mp-mod-taipei",
+      "name": "Taipei (Taiwan Land & Export Reform)",
+      "lat": 25.033,
+      "lon": 121.5654,
+      "category": "port",
+      "era": "East Asian Modernisation",
+      "year": 1953,
+      "description": "Island hub combining post-1949 agrarian land reform, small-enterprise manufacturing, and eventual multi-party democracy.",
+      "significance": "Expands Theme 7's comparative East Asian lens beyond China and Japan alone."
+    }
+  ],
+  "routes": [
+    {
+      "id": "rt-mod-east-asia-rail",
+      "name": "Shimbashi–Yokohama & East Asian Maritime Corridor",
+      "kind": "maritime",
+      "coordinates": [
+        [139.761, 35.6662],
+        [126.978, 37.5665],
+        [121.5654, 25.033],
+        [118.7969, 32.0603],
+        [116.4074, 39.9042]
+      ],
+      "era": "1868–1990s CE",
+      "commodities": ["Steel Rails", "Silk & Tea", "Industrial Exports"],
+      "description": "Maritime and rail network connecting Meiji Japan, Korea, Taiwan, and coastal China across modernising East Asia."
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "chapterId": "c7-p1-ch08-land-becomes-sacred",
+  "events": [
+    {
+      "id": "ev-sc-nadistuti",
+      "year": -1200,
+      "yearLabel": "c. 1500–1000 BCE",
+      "title": "Nadistuti Sukta Celebrates India's Rivers",
+      "summary": "Rigveda Hymn 10.75 invokes Ganga, Yamuna, Sarasvati, Sutlej, and Sindhu as nourishing sacred streams.",
+      "region": "Northern River Plains",
+      "bigSix": ["evidence", "continuity_change"]
+    },
+    {
+      "id": "ev-sc-buddhist-jain-tirthas",
+      "year": -500,
+      "yearLabel": "c. 6th–3rd Century BCE",
+      "title": "Buddhist & Jain Pilgrimage Circuits Take Shape",
+      "summary": "Lumbini, Bodh Gaya, Sarnath, Kushinagar, Shatrunjaya, and Sammed Shikharji become enduring pan-Indian tirthas.",
+      "region": "Bihar, UP, Gujarat & Jharkhand",
+      "bigSix": ["significance", "perspective"],
+      "plateId": "sanchi-torana"
+    },
+    {
+      "id": "ev-sc-char-dham",
+      "year": 800,
+      "yearLabel": "c. 8th–10th Century CE",
+      "title": "Four-Corner Pilgrimage Integration",
+      "summary": "Char Dham (Badrinath, Puri, Rameswaram, Dwarka), 12 Jyotirlingas, and 51 Shakti Peethas weave corners of India together.",
+      "region": "Pan-Indian Subcontinent",
+      "bigSix": ["continuity_change", "perspective"]
+    },
+    {
+      "id": "ev-sc-takhts-groves",
+      "year": 1600,
+      "yearLabel": "Medieval to Present",
+      "title": "Sikh Takhts, Sufi Shrines & Living Sacred Groves",
+      "summary": "Sikh pilgrimage Takhts, Sufi hospices, and community-guarded Devrai/Kavu/Oran forests sustain pluralism and ecology.",
+      "region": "Punjab, Deccan, Kerala & Rajasthan",
+      "bigSix": ["continuity_change", "evidence"],
+      "plateId": "nalanda-gupta-coin"
+    }
+  ],
+  "motifMatches": [
+    {
+      "id": "mm-sc-01",
+      "prompt": "Match the Indian region to its traditional community-protected sacred grove name",
+      "leftItem": "Devrai & Sarpa Kavu",
+      "rightItem": "Maharashtra/Goa (Devrai) and Kerala (Sarpa Kavu) old-growth biodiversity patches",
+      "eraLabel": "Living Ecological Tradition",
+      "explanation": "Both systems rely on local community respect rather than fences to protect ancient trees and springs.",
+      "plateId": "sanchi-torana"
+    },
+    {
+      "id": "mm-sc-02",
+      "prompt": "Match the spiritual tradition to its major pilgrimage sites",
+      "leftItem": "Buddhist & Jain Tirtha Circuits",
+      "rightItem": "Bodh Gaya/Sarnath/Sanchi (Buddhist) and Shatrunjaya/Sammed Shikharji (Jain)",
+      "eraLabel": "Ancient to Present",
+      "explanation": "Sacred geography spans every major Indian spiritual tradition across hills, rivers, and coasts.",
+      "plateId": "nalanda-gupta-coin"
+    }
+  ],
+  "continuityCards": [
+    {
+      "id": "cc-sc-01",
+      "theme": "Reverence for Rivers & Springs",
+      "statement": "From the Vedic Nadistuti hymn to modern river confluences at Prayagraj, Haridwar, Nashik, and Kaveri, water sources anchor sacred geography.",
+      "classification": "continuity",
+      "periodStart": "1500 BCE",
+      "periodEnd": "Present",
+      "evidence": "Continuous pilgrimage festivals and river-bank rest-houses across India.",
+      "bigSix": "continuity_change"
+    },
+    {
+      "id": "cc-sc-02",
+      "theme": "Sacred Groves as Modern Biodiversity Refuges",
+      "statement": "Where surrounding forests were cleared for farms and towns, traditional Devrai, Kavu, Oran, and Sarna groves became rare climate and species sanctuaries.",
+      "classification": "change",
+      "periodStart": "Pre-industrial",
+      "periodEnd": "21st Century",
+      "evidence": "Ecological surveys by M. Gadgil and V. D. Vartak documenting rare endemic trees inside sacred groves.",
+      "bigSix": "significance"
+    }
+  ]
+}

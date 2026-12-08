@@ -1,0 +1,194 @@
+{
+  "chapterId": "c12-t07-vijayanagara",
+  "sparkHook": "Why did Vijayanagara's seven granite fort walls enclose whole irrigated farms—and why does Hampi's Lotus Mahal wear Sultanate arches?",
+  "eraTag": "1336–1565 CE & 1800 Survey",
+  "crossLinks": [
+    {
+      "chapterId": "c9-p2-ch03-resistance-resilience",
+      "grade": 9,
+      "slug": "resistance-and-resilience",
+      "title": "Resistance and Resilience (1000-1700 CE)",
+      "relation": "Connects Vijayanagara's southern architecture and agrarian tanks with wider Deccan statecraft."
+    },
+    {
+      "chapterId": "c12-t05-eyes-of-travellers",
+      "grade": 12,
+      "slug": "through-the-eyes-of-travellers",
+      "title": "Through the Eyes of Travellers",
+      "relation": "Compares Abdur Razzaq and Domingo Paes's Vijayanagara logs with Ibn Battuta and Bernier."
+    }
+  ],
+  "timeGlitches": [
+    {
+      "id": "c12-vij-tg-01",
+      "statement": "In 1800 CE, Colin Mackenzie mapped Hampi's Tungabhadra ruins using aerial drone photogrammetry before interviewing temple priests.",
+      "glitchToken": "aerial drone photogrammetry",
+      "correction": "Mackenzie surveyed Hampi on foot with measuring chains and watercolour sketches while consulting Virupaksha priests.",
+      "eraLabel": "1800 CE",
+      "takeaway": "Colin Mackenzie's 1800 survey combined on-ground cartography with local shrine memories and manuscripts.",
+      "examFact": "Mackenzie later became the first Surveyor-General of India in 1815.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c12-vij-tg-02",
+      "statement": "Vijayanagara engineers bonded the city's seven concentric granite fort walls using Portland reinforced concrete.",
+      "glitchToken": "Portland reinforced concrete",
+      "correction": "Builders laid wedge-shaped granite blocks tightly without mortar, locking them cleanly by weight and earthen rubble cores.",
+      "eraLabel": "15th Century CE",
+      "takeaway": "Abdur Razzaq recorded seven mortarless granite fort rings enclosing farms, gardens, and palaces.",
+      "examFact": "Wedge-shaped granite blocks naturally tightened under gravity without cement or mortar.",
+      "bigSixTag": "significance"
+    }
+  ],
+  "dominoChains": [
+    {
+      "id": "c12-vij-dc-01",
+      "title": "Siege Resilience in an Arid Basin",
+      "cause": "Hampi sits in a dry granite zone exposed to prolonged Deccan sieges",
+      "catalyst": "Engineers build the Hiriya canal, Kamalapuram tank, and wide outer walls",
+      "consequence": "Irrigated rice fields inside the fort rings prevent starvation during blockades",
+      "distractors": [
+        "Vijayanagara abandons masonry walls completely",
+        "Farmers move the capital to the Ganga delta"
+      ],
+      "takeaway": "Vijayanagara fused hydraulic engineering with military fortification to sustain an imperial metropolis.",
+      "examFact": "Abdur Razzaq (1443) and Domingo Paes (1520) both marvelled at the green fields inside the walls.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c12-vij-dc-02",
+      "title": "From Goa Horse Trade to Amara-Nayaka Autonomy",
+      "cause": "Vijayanagara relies on imported cavalry horses and Amara-Nayaka governors",
+      "catalyst": "Rama Raya's coalition defeat at Talikota (1565) shatters central command",
+      "consequence": "Aravidus shift south to Penukonda while regional Nayakas forge autonomous states",
+      "distractors": [
+        "Krishnadevaraya bans all horse imports from Goa",
+        "Hampi becomes an active Mughal naval base in 1570"
+      ],
+      "takeaway": "After 1565, central authority relocated southward while former Amara-Nayakas sustained Vijayanagara culture in Tamil Nadu.",
+      "examFact": "Madurai, Thanjavur, and Gingee Nayakas emerged from Vijayanagara's military-governor system.",
+      "bigSixTag": "continuity_change"
+    }
+  ],
+  "meanwhileWorld": [
+    {
+      "id": "c12-vij-mw-01",
+      "anchorTitle": "Abdur Razzaq Surveys Vijayanagara Fortifications",
+      "anchorYearLabel": "1443 CE",
+      "anchorRegion": "Hampi, South India",
+      "prompt": "In 1443 CE, as Timurid envoy Abdur Razzaq visited Hampi, what technological revolution began in Mainz, Germany?",
+      "contemporaryMatch": "Johannes Gutenberg developed European movable-type printing in Mainz by the late 1440s",
+      "distractors": [
+        "Lord Cornwallis enacted Bengal's Permanent Settlement",
+        "James Prinsep deciphered Ashokan Brahmi edicts",
+        "Gandhi marched from Sabarmati to Dandi"
+      ],
+      "takeaway": "Abdur Razzaq's Timurid diplomatic mission unfolded alongside mid-15th-century Eurasian cultural transformations.",
+      "examFact": "Abdur Razzaq served Shah Rukh of Herat before visiting Calicut and Vijayanagara in 1442–43.",
+      "bigSixTag": "continuity_change"
+    },
+    {
+      "id": "c12-vij-mw-02",
+      "anchorTitle": "Krishnadevaraya's Reign & Goa Horse Trade",
+      "anchorYearLabel": "1509–1529 CE",
+      "anchorRegion": "Peninsular India",
+      "prompt": "Between 1509 and 1529, as Krishnadevaraya built Vitthala temple pavilions, what major empire began in North India?",
+      "contemporaryMatch": "Babur defeated Ibrahim Lodi at Panipat in 1526 to establish Mughal rule in northern India",
+      "distractors": [
+        "Santhal villagers launched the Hul uprising in 1855",
+        "Ashoka carved Major Rock Edict XIII",
+        "John Marshall announced Harappa's Bronze Age cities"
+      ],
+      "takeaway": "Krishnadevaraya's Tuluva golden age overlapped directly with Babur's 1526 campaign in North India.",
+      "examFact": "Portuguese visitors Domingo Paes and Duarte Barbosa wrote during Krishnadevaraya's peak years.",
+      "bigSixTag": "significance"
+    }
+  ],
+  "broadsheetForges": [
+    {
+      "id": "c12-vij-bf-01",
+      "prompt": "Assemble the 1520 Portuguese dispatch from Krishnadevaraya's capital.",
+      "correctHeadline": "Seven-Walled Hampi Rivals Rome with Canal Fields and Horse Markets",
+      "correctLocation": "Vijayanagara, Tungabhadra Basin",
+      "correctQuote": "Carved Mahanavami Dibba hosts autumn pageants while Goa traders supply cavalry mounts.",
+      "headlineDistractors": [
+        "Adi Granth Installed in Gurmukhi at Amritsar",
+        "Fifth Report Critiques Bengal Zamindar Auctions"
+      ],
+      "locationDistractors": [
+        "Hastinapur, Meerut District",
+        "Barout, Uttar Pradesh"
+      ],
+      "quoteDistractors": [
+        "Binaries of chert cubes weighed Gulf carnelian.",
+        "Foot runners carried bells every third of a mile."
+      ],
+      "takeaway": "Domingo Paes's 1520 narrative illuminates Hampi's urban scale, royal ritual, and maritime links.",
+      "examFact": "Paes specifically praised Krishnadevaraya's Nava-ratna courtly and civic patronage.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c12-vij-bf-02",
+      "prompt": "Assemble the 1800 East India Company archaeological field note.",
+      "correctHeadline": "Colin Mackenzie Drafts Inaugural Topographic Map of Hampi Ruins",
+      "correctLocation": "Hampi & Virupaksha Precinct, Karnataka",
+      "correctQuote": "Local shrine priests preserve historical memories alongside granite canal channels.",
+      "headlineDistractors": [
+        "R.E.M. Wheeler Introduces Stratigraphy at Mohenjo-daro",
+        "Deccan Riots Burn Debt Bonds at Supa"
+      ],
+      "locationDistractors": [
+        "Dandi Beach, Gujarat",
+        "Mandasor, Malwa"
+      ],
+      "quoteDistractors": [
+        "Polaj fields yielded crops every season.",
+        "Constituent Assembly debated Fundamental Rights."
+      ],
+      "takeaway": "Mackenzie's 1800 survey launched modern historical reconstruction of Vijayanagara.",
+      "examFact": "UNESCO inscribed the Group of Monuments at Hampi as World Heritage Site #241 in 1986.",
+      "bigSixTag": "evidence"
+    }
+  ],
+  "dilemmaCards": [
+    {
+      "id": "c12-vij-dil-01",
+      "roleTitle": "15th-Century Imperial Architect",
+      "scenario": "Your monarch wants a cool summer pavilion inside the Zenana Enclosure that honours regional tradition while adopting strong vaulted arches.",
+      "leftChoice": "Fuse Deccan Sultanate cusped arches with stepped Dravida roof towers",
+      "rightChoice": "Reject every arched technique and leave the hall unroofed",
+      "leftEffects": { "legitimacy": 18, "treasury": -8, "stability": 15 },
+      "rightEffects": { "legitimacy": -14, "treasury": 5, "stability": -12 },
+      "historicalPath": "left",
+      "takeaway": "The Lotus Mahal stands as physical proof of creative Indo-Islamic synthesis at Hampi.",
+      "examFact": "Similarly, the Elephant Stables display eleven vaulted bays combining domed and stepped forms.",
+      "bigSixTag": "continuity_change"
+    },
+    {
+      "id": "c12-vij-dil-02",
+      "roleTitle": "Krishnadevaraya's Trade Advisor (1515)",
+      "scenario": "Portuguese factors at Goa offer regular shipments of Arabian warhorses, yet demand safe port privileges and prompt silver payment.",
+      "leftChoice": "Welcome foreign horse merchants with secure harbours to outgun rivals",
+      "rightChoice": "Ban coastal horse traders and rely solely on infantry",
+      "leftEffects": { "legitimacy": 16, "treasury": -10, "stability": 16 },
+      "rightEffects": { "legitimacy": -15, "treasury": 8, "stability": -16 },
+      "historicalPath": "left",
+      "takeaway": "Krishnadevaraya's Amuktamalyada advised courting overseas traders so horses never reached rivals first.",
+      "examFact": "Kudirai Chettis (horse merchants) earlier pioneered coastal horse import networks.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c12-vij-dil-03",
+      "roleTitle": "1980s Hampi Archaeologist",
+      "scenario": "Victorian guidebooks labelled a domed Zenana pavilion 'Lotus Mahal' and another 'Queen's Bath' without contemporary inscriptions confirming those names.",
+      "leftChoice": "Treat 19th-century nicknames as proven 15th-century building blueprints",
+      "rightChoice": "Retain familiar labels cautiously while testing spatial evidence for council uses",
+      "leftEffects": { "legitimacy": -16, "treasury": 0, "stability": -12 },
+      "rightEffects": { "legitimacy": 18, "treasury": 0, "stability": 14 },
+      "historicalPath": "right",
+      "takeaway": "Archaeologists separate later romantic labels from material proof of spatial function.",
+      "examFact": "John Fritz and George Michell's mapping teams documented thousands of undocumented urban structures.",
+      "bigSixTag": "evidence"
+    }
+  ]
+}

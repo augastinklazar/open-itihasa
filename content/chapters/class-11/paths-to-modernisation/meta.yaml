@@ -1,0 +1,46 @@
+id: "c11-t07-paths-modernisation"
+slug: "paths-to-modernisation"
+grade: 11
+book: "Themes in World History"
+chapterNumber: "Theme 7"
+title: "Paths to Modernisation"
+subtitle: "Meiji Japan, Republican & Socialist China, and East Asian Trajectories (1868–1990s)"
+theme: "Towards Modernisation"
+era: "1850s CE to 1990s CE"
+yearRange: [1853, 1995]
+region: "Japan, China, Taiwan & Korea"
+syllabus_track: "ncf_se_2026"
+edition_status: "active"
+competencies:
+  - "CBSE-11-T7"
+  - "SEIXAS-CAUSE"
+  - "SEIXAS-CONTINUITY"
+archetypes:
+  - "timeline"
+  - "source-detective"
+  - "retrieval"
+bigSixFocus:
+  - "cause_consequence"
+  - "continuity_change"
+  - "evidence"
+  - "perspective"
+plateIds:
+  - "modern-east-asia-rail"
+estimatedMinutes: 35
+examTags:
+  - "CBSE-11"
+citations:
+  - title: "The Constitution of the Empire of Japan (Meiji Constitution, 11 February 1889) & 1872 Railway Archives"
+    authorOrBody: "Imperial Japanese Government / Old Shimbashi Station Railway Museum"
+    archiveOrPublisher: "National Diet Library of Japan (NDL Digital Collections)"
+    yearOrEdition: "1872 / 1889"
+    url: "https://www.ndl.go.jp/constitution/e/"
+  - title: "San Min Chu I (Three Principles of the People) & May Fourth Manifestos (1919)"
+    authorOrBody: "Sun Yat-sen / Peking University Student Declarations"
+    archiveOrPublisher: "Columbia University Weatherhead East Asian Institute (Asia for Educators)"
+    yearOrEdition: "1911–1924"
+    url: "https://afe.easia.columbia.edu/"
+  - title: "The Search for Modern China & Embracing Defeat: Japan in the Wake of World War II"
+    authorOrBody: "Jonathan D. Spence / John W. Dower"
+    archiveOrPublisher: "W. W. Norton & Company"
+    yearOrEdition: "1990 / 1999"

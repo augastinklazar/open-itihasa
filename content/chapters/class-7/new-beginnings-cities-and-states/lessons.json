@@ -1,0 +1,449 @@
+{
+  "chapterId": "c7-p1-ch04-new-beginnings",
+  "version": "2026-27.4",
+  "crossChapterLinks": [
+    {
+      "chapterId": "c6-ch06-beginnings-civilisation",
+      "grade": 6,
+      "slug": "beginnings-of-indian-civilisation",
+      "title": "The Beginnings of Indian Civilisation",
+      "relation": "Contrasts Bronze Age First Urbanisation with Ganga-basin Second Urbanisation."
+    },
+    {
+      "chapterId": "c7-p1-ch05-rise-of-empires",
+      "grade": 7,
+      "slug": "rise-of-empires",
+      "title": "The Rise of Empires",
+      "relation": "Follows how Magadha outgrew its fifteen Mahajanapada rivals."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c7-nb-lesson-0",
+      "chapterId": "c7-p1-ch04-new-beginnings",
+      "grade": 7,
+      "slug": "new-beginnings-cities-and-states",
+      "lessonIndex": 0,
+      "kind": "concept",
+      "title": "Janapadas & the Second Urbanisation",
+      "subtitle": "How iron tools, rice surpluses, and NBPW sparked new cities c. 600 BCE",
+      "durationMin": 5,
+      "anchor": {
+        "eraLabel": "c. 1000–500 BCE",
+        "region": "Upper & Middle Ganga Plains",
+        "yearsAgoLabel": "3,000 to 2,500 years ago",
+        "hookQuestion": "What turned quiet Painted Grey Ware farming villages into walled cities with coins and ring wells?"
+      },
+      "blocks": [
+        {
+          "id": "c7-nb-l0-b1",
+          "kind": "story-beat",
+          "heading": "Cities Return to the Subcontinent",
+          "body": "Over a thousand years after Harappan cities faded, settled territories called Janapada communities grew along the Ganga plains. Around 600 BCE, iron axes cleared thick forests while iron ploughs boosted paddy harvests. Soon, walled towns filled with glossy black NBPW pottery—India's Second Urbanisation.",
+          "glossaryTerms": ["Janapada", "NBPW"],
+          "audioNarration": "Over a thousand years after Harappan cities faded, settled territories called Janapada communities grew along the Ganga plains. Around 600 BCE, iron axes cleared thick forests while iron ploughs boosted paddy harvests. Soon, walled towns filled with glossy black NBPW pottery—India's Second Urbanisation."
+        },
+        {
+          "id": "c7-nb-l0-lens1",
+          "kind": "artifact-lens",
+          "title": "Trace the Ceramic Shift From PGW to Urban NBPW",
+          "plateId": "vedic-pgw-kashi-jar",
+          "intro": "Inspect the Hastinapur-Kashi stratigraphic column to see rural Iron Age wares evolve into urban luxury pottery.",
+          "pins": [
+            {
+              "id": "pin-nb-pgw",
+              "x": 250,
+              "y": 240,
+              "label": "Painted Grey Ware (Period II)",
+              "insight": "Wheel-thrown grey bowls mark early Janapada settlements across Haryana and western UP (c. 1200–600 BCE).",
+              "examNote": "Excavated by B. B. Lal at Hastinapura."
+            },
+            {
+              "id": "pin-nb-nbpw",
+              "x": 580,
+              "y": 290,
+              "label": "NBPW Urban Layer (Period III)",
+              "insight": "Lustrous black pottery, terracotta ring wells, and brick ramparts define Second Urbanisation cities.",
+              "examNote": "NBPW spans c. 600–200 BCE across Mahajanapada trade centres."
+            }
+          ]
+        },
+        {
+          "id": "c7-nb-l0-flow1",
+          "kind": "cause-flow",
+          "title": "Chain Reaction of the Second Urbanisation",
+          "steps": [
+            {
+              "stage": "Cause",
+              "label": "Iron metallurgy & alluvial soil",
+              "detail": "Hard iron axes and ploughshares broke dense, root-filled Ganga river clay."
+            },
+            {
+              "stage": "Turning Point",
+              "label": "Reliable agricultural surplus",
+              "detail": "Extra rice and barley fed full-time potters, smiths, builders, and scribes."
+            },
+            {
+              "stage": "Outcome",
+              "label": "Fortified NBPW cities",
+              "detail": "Walled capitals like Kaushambi, Kashi, and Rajagriha grew into bustling craft and tax hubs."
+            }
+          ]
+        },
+        {
+          "id": "c7-nb-l0-qc1",
+          "kind": "quick-check",
+          "question": "Which combination of archaeological clues marks the Second Urbanisation around 600 BCE?",
+          "options": [
+            "Iron ploughshares, lustrous NBPW pottery, terracotta ring wells, and fortified ramparts",
+            "Steatite unicorn seals and 1:2:4 Harappan dockyards",
+            "Steam railways and lithographic broadsheets"
+          ],
+          "answer": "Iron ploughshares, lustrous NBPW pottery, terracotta ring wells, and fortified ramparts",
+          "encouragingFeedback": "Spot on! Those four markers clearly separate 6th-century BCE Ganga towns from Bronze Age Harappan cities.",
+          "examPrecisionNote": "First Urbanisation = Harappan (c. 2600–1900 BCE); Second Urbanisation = Mahajanapada Ganga & regional towns (c. 600 BCE onward)."
+        }
+      ],
+      "retentionPrompt": "Catch a farming anachronism and trace the iron-to-cities chain.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c7-nb-tg-02"
+        },
+        {
+          "type": "domino-chain",
+          "cardId": "c7-nb-dc-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c7-nb-l0-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Settled Janapada territories evolved into urban cities around 600 BCE (the Second Urbanisation).",
+          "Iron tools cleared heavy Ganga plains and raised paddy surpluses to support urban specialists.",
+          "Stratigraphy shows Painted Grey Ware giving way to Northern Black Polished Ware and ring wells."
+        ],
+        "examPrecisionNote": "NCERT Key: NBPW (Northern Black Polished Ware) is the signature ceramic horizon of early historic Mahajanapada towns."
+      }
+    },
+    {
+      "id": "c7-nb-lesson-1",
+      "chapterId": "c7-p1-ch04-new-beginnings",
+      "grade": 7,
+      "slug": "new-beginnings-cities-and-states",
+      "lessonIndex": 1,
+      "kind": "concept",
+      "title": "Sixteen Mahajanapadas: Kings & Republics",
+      "subtitle": "Monarchies like Magadha and Kosala beside Gana-Sangha assemblies at Vaishali",
+      "durationMin": 5,
+      "anchor": {
+        "eraLabel": "c. 600–400 BCE",
+        "region": "Gandhara to Bihar & Malwa",
+        "yearsAgoLabel": "About 2,550 years ago",
+        "hookQuestion": "Did every ancient Indian state obey a single hereditary king—or did some govern through assemblies?"
+      },
+      "blocks": [
+        {
+          "id": "c7-nb-l1-b1",
+          "kind": "story-beat",
+          "heading": "Two Ways to Rule a State",
+          "body": "Buddhist and Jain texts list sixteen major Mahajanapada realms. Many—such as Magadha, Kosala, Vatsa, and Avanti—were monarchies collecting regular taxes. Others, called Gana-Sangha republics like Vajji at Vaishali and Malla, governed through clan assemblies that debated and voted together.",
+          "glossaryTerms": ["Mahajanapada", "Gana-Sangha"],
+          "audioNarration": "Buddhist and Jain texts list sixteen major Mahajanapada realms. Many—such as Magadha, Kosala, Vatsa, and Avanti—were monarchies collecting regular taxes. Others, called Gana-Sangha republics like Vajji at Vaishali and Malla, governed through clan assemblies that debated and voted together."
+        },
+        {
+          "id": "c7-nb-l1-map1",
+          "kind": "map-story",
+          "title": "Map of the Mahajanapadas & Early Cities",
+          "basemap": "india-physical-relief",
+          "intro": "Explore key urban capitals from Kaushambi and Vaishali to Ujjayini and Sisupalgarh.",
+          "layers": [
+            {
+              "id": "nb-capitals",
+              "label": "Major Urban Capitals",
+              "caption": "Fortified capitals guarded river junctions and inland passes from Bihar to Malwa and Odisha.",
+              "showRivers": true,
+              "showRelief": true,
+              "showPoints": true,
+              "showRoutes": false
+            },
+            {
+              "id": "nb-roads",
+              "label": "Trunk Trade Highways",
+              "caption": "Uttarapatha and Dakshinapatha linked distant Mahajanapadas into one commercial web.",
+              "showRivers": true,
+              "showRelief": true,
+              "showPoints": true,
+              "showRoutes": true
+            }
+          ],
+          "points": [
+            {
+              "id": "mp-nb-kaushambi",
+              "name": "Kaushambi (Vatsa)",
+              "lat": 25.34,
+              "lon": 81.39,
+              "category": "capital",
+              "era": "Mahajanapada",
+              "year": -600,
+              "description": "Fortified capital of Vatsa on the Yamuna.",
+              "plateId": "vedic-pgw-kashi-jar",
+              "significance": "Major river-trade crossroads."
+            },
+            {
+              "id": "mp-nb-vaishali",
+              "name": "Vaishali (Vajji)",
+              "lat": 25.9915,
+              "lon": 85.1286,
+              "category": "capital",
+              "era": "Mahajanapada",
+              "year": -550,
+              "description": "Seat of the Vajji Gana-Sangha assembly republic.",
+              "significance": "Iconic early Indian oligarchic republic."
+            },
+            {
+              "id": "mp-nb-ujjayini",
+              "name": "Ujjayini (Avanti)",
+              "lat": 23.1765,
+              "lon": 75.7885,
+              "category": "capital",
+              "era": "Mahajanapada",
+              "year": -550,
+              "description": "Malwa capital of Avanti along the Dakshinapatha.",
+              "significance": "Connected northern plains to western sea ports."
+            },
+            {
+              "id": "mp-nb-sisupalgarh",
+              "name": "Sisupalgarh (Kalinga)",
+              "lat": 20.23,
+              "lon": 85.85,
+              "category": "settlement",
+              "era": "Early Historic",
+              "year": -400,
+              "description": "Square-walled coastal city in Odisha.",
+              "significance": "Shows planned urbanism beyond the Ganga plain."
+            }
+          ],
+          "routes": [
+            {
+              "id": "rt-nb-uttarapatha-dakshinapatha",
+              "name": "Uttarapatha & Dakshinapatha Junction",
+              "kind": "overland",
+              "coordinates": [
+                [75.7885, 23.1765],
+                [81.39, 25.34],
+                [85.1286, 25.9915],
+                [85.42, 25.028],
+                [85.85, 20.23]
+              ],
+              "era": "c. 600–300 BCE",
+              "commodities": ["Silver karshapanas", "Iron", "Textiles"],
+              "description": "Overland arteries tying early Indian states together."
+            }
+          ]
+        },
+        {
+          "id": "c7-nb-l1-qc1",
+          "kind": "quick-check",
+          "question": "What set a Gana-Sangha like Vajji apart from kingdoms like Magadha?",
+          "options": [
+            "Power rested with a collective assembly of clan representatives who debated and voted",
+            "Gana-Sanghas had no towns or fortified capitals",
+            "Every Gana-Sangha citizen was banned from speaking in assemblies"
+          ],
+          "answer": "Power rested with a collective assembly of clan representatives who debated and voted",
+          "encouragingFeedback": "Exactly! Both the Buddha (Shakya) and Mahavira (Jnatrika/Vajji) came from Gana-Sangha backgrounds.",
+          "examPrecisionNote": "Vajji and Malla were leading Gana-Sanghas; Magadha, Kosala, Vatsa, and Avanti were powerful monarchies."
+        }
+      ],
+      "retentionPrompt": "Compare Vaishali with Greece and assemble the assembly dispatch.",
+      "retentionCards": [
+        {
+          "type": "meanwhile-world",
+          "cardId": "c7-nb-mw-01"
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c7-nb-bf-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c7-nb-l1-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Sixteen Mahajanapadas spanned Gandhara to Bihar and Malwa around 600–400 BCE.",
+          "Monarchies (Magadha, Kosala, Vatsa, Avanti) coexisted with Gana-Sangha republics (Vajji, Malla).",
+          "Both the Buddha and Mahavira emerged from this vibrant world of Gana-Sanghas and cities."
+        ],
+        "examPrecisionNote": "UPSC Key: Anguttara Nikaya (Buddhist) and Bhagavati Sutra (Jain) preserve lists of the sixteen Mahajanapadas."
+      }
+    },
+    {
+      "id": "c7-nb-lesson-2",
+      "chapterId": "c7-p1-ch04-new-beginnings",
+      "grade": 7,
+      "slug": "new-beginnings-cities-and-states",
+      "lessonIndex": 2,
+      "kind": "concept",
+      "title": "Punch-Marked Coins, Roads & Early South",
+      "subtitle": "Silver karshapanas, Uttarapatha-Dakshinapatha trade, and Chera-Chola-Pandya states",
+      "durationMin": 5,
+      "anchor": {
+        "eraLabel": "c. 500–300 BCE",
+        "region": "Pan-Indian Trunk Roads & Peninsula",
+        "yearsAgoLabel": "About 2,450 years ago",
+        "hookQuestion": "How did stamped silver coins and long roads connect northern cities to southern coasts?"
+      },
+      "blocks": [
+        {
+          "id": "c7-nb-l2-b1",
+          "kind": "story-beat",
+          "heading": "Silver Money Speeds Up Trade",
+          "body": "Busy bazaars outgrew grain barter. Across northern and central states, authorities cut thin sheets of silver and stamped them with five tiny metal punches—creating India's earliest coins, called Karshapana issues. Merchants carried compact silver pouches along the Uttarapatha and southern Dakshinapatha roads.",
+          "glossaryTerms": ["Karshapana"],
+          "audioNarration": "Busy bazaars outgrew grain barter. Across northern and central states, authorities cut thin sheets of silver and stamped them with five tiny metal punches—creating India's earliest coins, called Karshapana issues. Merchants carried compact silver pouches along the Uttarapatha and southern Dakshinapatha roads."
+        },
+        {
+          "id": "c7-nb-l2-lens1",
+          "kind": "artifact-lens",
+          "title": "Examine Early Historic Coins & Iron Tools",
+          "plateId": "magadha-iron-ganga",
+          "intro": "Inspect how silver karshapanas, forged iron blades, and river boats worked together in Mahajanapada economies.",
+          "pins": [
+            {
+              "id": "pin-nb-karshapana",
+              "x": 200,
+              "y": 195,
+              "label": "Punch-Marked Silver Karshapana",
+              "insight": "Standardized 32-ratti silver blanks stamped with sun and wheel symbols worked across multiple kingdoms.",
+              "examNote": "India's earliest coin series (c. 5th–3rd c. BCE)."
+            },
+            {
+              "id": "pin-nb-plough",
+              "x": 430,
+              "y": 335,
+              "label": "Iron Ploughshare",
+              "insight": "Generated the agricultural surpluses taxed by kings in cash or grain.",
+              "examNote": "Iron also equipped fortified garrisons and craft workshops."
+            }
+          ]
+        },
+        {
+          "id": "c7-nb-l2-b2",
+          "kind": "story-beat",
+          "heading": "Southern Realms Join the Network",
+          "body": "Trade did not stop at the Vindhya hills. Along the Dakshinapatha, pearls, spices, precious stones, and iron linked northern cities with emerging Chera, Chola, and Pandya polities in Tamilakam and fortified centres like Sisupalgarh in Odisha.",
+          "glossaryTerms": ["Sangam"],
+          "audioNarration": "Trade did not stop at the Vindhya hills. Along the Dakshinapatha, pearls, spices, precious stones, and iron linked northern cities with emerging Chera, Chola, and Pandya polities in Tamilakam and fortified centres like Sisupalgarh in Odisha."
+        },
+        {
+          "id": "c7-nb-l2-qc1",
+          "kind": "quick-check",
+          "question": "Which two major trunk roads carried caravans, coins, and ideas across early historic India?",
+          "options": [
+            "Uttarapatha (northern plains to Taxila) and Dakshinapatha (Ganga plain southward into the Deccan)",
+            "Only coastal steamship canals across Gujarat",
+            "The Great Wall road across northern China"
+          ],
+          "answer": "Uttarapatha (northern plains to Taxila) and Dakshinapatha (Ganga plain southward into the Deccan)",
+          "encouragingFeedback": "Spot on! Those two highways bound northern Mahajanapadas to southern trade hubs.",
+          "examPrecisionNote": "Uttarapatha ran from Bengal/Pataliputra to Taxila; Dakshinapatha linked Kaushambi and Vidisha south toward Paithan."
+        }
+      ],
+      "retentionPrompt": "Trace how coins transformed trade and compare early Persian coinage.",
+      "retentionCards": [
+        {
+          "type": "domino-chain",
+          "cardId": "c7-nb-dc-02"
+        },
+        {
+          "type": "meanwhile-world",
+          "cardId": "c7-nb-mw-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c7-nb-l2-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Punch-marked silver Karshapana coins replaced clumsy barter in growing urban markets.",
+          "Uttarapatha and Dakshinapatha highways integrated craft guilds, merchants, and monks across India.",
+          "Urban centres at Sisupalgarh and early Chera-Chola-Pandya polities flourished beyond the Ganga heartland."
+        ],
+        "examPrecisionNote": "CUET Key: Early punch-marked coins had symbols stamped individually without royal portrait busts or inscribed king names."
+      }
+    },
+    {
+      "id": "c7-nb-lesson-3",
+      "chapterId": "c7-p1-ch04-new-beginnings",
+      "grade": 7,
+      "slug": "new-beginnings-cities-and-states",
+      "lessonIndex": 3,
+      "kind": "synthesis",
+      "title": "Chapter Synthesis Lab: From Towns to Empires",
+      "subtitle": "How Mahajanapada competition set the stage for Magadha's empire",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "c. 1000–300 BCE",
+        "region": "Subcontinent",
+        "yearsAgoLabel": "3,000 to 2,300 years ago",
+        "hookQuestion": "How did rival cities and states in 600 BCE prepare the ground for the Mauryan Empire?"
+      },
+      "blocks": [
+        {
+          "id": "c7-nb-l3-b1",
+          "kind": "story-beat",
+          "heading": "Competition Breeds Larger States",
+          "body": "By 450 BCE, sixteen Mahajanapadas had consolidated into four fierce rivals: Magadha, Kosala, Vatsa, and Avanti. Regular land taxes, fortified towns, iron metallurgy, and silver Karshapana coinage gave Magadha the tools to absorb its neighbours—launching India's imperial age.",
+          "glossaryTerms": ["Magadha", "Karshapana"],
+          "audioNarration": "By 450 BCE, sixteen Mahajanapadas had consolidated into four fierce rivals: Magadha, Kosala, Vatsa, and Avanti. Regular land taxes, fortified towns, iron metallurgy, and silver Karshapana coinage gave Magadha the tools to absorb its neighbours—launching India's imperial age."
+        },
+        {
+          "id": "c7-nb-l3-qc1",
+          "kind": "quick-check",
+          "question": "Why could later empires like the Mauryas govern vast territories so effectively after 321 BCE?",
+          "options": [
+            "They inherited tax systems, punch-marked coins, iron farming surpluses, and trunk roads built during the Mahajanapada era",
+            "Because there were no cities or roads anywhere before 321 BCE",
+            "Because iron tools were banned under the Mahajanapadas"
+          ],
+          "answer": "They inherited tax systems, punch-marked coins, iron farming surpluses, and trunk roads built during the Mahajanapada era",
+          "encouragingFeedback": "Well reasoned! Empires build atop existing economic and urban networks.",
+          "examPrecisionNote": "Next in Part 1 Ch. 5: Follow Magadha's rise under the Nandas, Chandragupta Maurya, and Ashoka."
+        }
+      ],
+      "retentionPrompt": "Take the Vaishali assembly choice, test political comparisons, and pinpoint Vaishali.",
+      "retentionCards": [
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c7-nb-dil-01"
+        },
+        {
+          "type": "bias-decoder",
+          "cardId": "corr-c7-nb-01"
+        },
+        {
+          "type": "route-weaver",
+          "customCard": {
+            "prompt": "Pinpoint Vaishali, capital of the famous Vajji Gana-Sangha republic.",
+            "basemap": "india-physical-relief",
+            "mode": "pinpoint",
+            "targetPointId": "mp-nb-vaishali",
+            "toleranceKm": 160,
+            "takeaway": "Vaishali in northern Bihar hosted one of the earliest recorded assembly-governed states.",
+            "examFact": "Vaishali was capital of the Vajji confederacy and an important centre for both Buddhism and Jainism."
+          }
+        }
+      ],
+      "takeaway": {
+        "id": "c7-nb-l3-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Iron tools and paddy surpluses drove India's Second Urbanisation (NBPW horizon, c. 600 BCE).",
+          "Monarchies and Gana-Sangha assembly republics coexisted across sixteen Mahajanapadas.",
+          "Silver karshapanas and Uttarapatha/Dakshinapatha highways prepared the subcontinent for imperial unity."
+        ],
+        "examPrecisionNote": "Cross-Chapter Link: Continue straight into Part 1 Ch. 5 ('The Rise of Empires') to see Magadha's imperial leap."
+      }
+    }
+  ]
+}

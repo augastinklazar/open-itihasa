@@ -1,0 +1,441 @@
+{
+  "chapterId": "c7-p2-ch03-empires-6th-10th",
+  "version": "2026-27.4",
+  "crossChapterLinks": [
+    {
+      "chapterId": "c7-p1-ch07-gupta-era",
+      "grade": 7,
+      "slug": "the-gupta-era",
+      "title": "The Gupta Era: An Age of Tireless Creativity",
+      "relation": "Shows how Harsha and the Palas sustained Gupta-founded Nalanda Mahavihara."
+    },
+    {
+      "chapterId": "c7-p2-ch04-turning-tides",
+      "grade": 7,
+      "slug": "turning-tides-11th-12th-centuries",
+      "title": "Turning Tides: 11th and 12th Centuries",
+      "relation": "Follows the Cholas from Parantaka I's assemblies to Rajaraja I and Rajendra I."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c7-ek-lesson-0",
+      "chapterId": "c7-p2-ch03-empires-6th-10th",
+      "grade": 7,
+      "slug": "empires-and-kingdoms-6th-10th",
+      "lessonIndex": 0,
+      "kind": "concept",
+      "title": "Harsha, Chalukyas & Pallava Temples",
+      "subtitle": "Kannauj's assemblies, Pulakeshin II's Aihole check, and Mamallapuram's stone",
+      "durationMin": 5,
+      "anchor": {
+        "eraLabel": "c. 600–750 CE",
+        "region": "Kannauj, Badami & Mamallapuram",
+        "yearsAgoLabel": "About 1,400 years ago",
+        "hookQuestion": "How do northern court biographies and southern stone inscriptions together tell the story of 7th-century India?"
+      },
+      "blocks": [
+        {
+          "id": "c7-ek-l0-b1",
+          "kind": "story-beat",
+          "heading": "Three Powers Across Three Landscapes",
+          "body": "In 606 CE, Harshavardhana made Kannauj his northern capital, hosting Sanskrit poet Banabhatta and Tang monk Xuanzang. Yet Harsha did not rule everywhere: Chalukya King Pulakeshin II halted him along the Narmada, while Pallava kings carved Mamallapuram's granite temples beside the Bay of Bengal.",
+          "glossaryTerms": ["Prashasti"],
+          "audioNarration": "In 606 CE, Harshavardhana made Kannauj his northern capital, hosting Sanskrit poet Banabhatta and Tang monk Xuanzang. Yet Harsha did not rule everywhere: Chalukya King Pulakeshin II halted him along the Narmada, while Pallava kings carved Mamallapuram's granite temples beside the Bay of Bengal."
+        },
+        {
+          "id": "c7-ek-l0-voice1",
+          "kind": "primary-voice",
+          "speaker": "Ravikirti's Aihole Prashasti (Meguti Temple, Karnataka)",
+          "dateLabel": "634 CE",
+          "originalQuote": "Harsha, whose lotus feet were arrayed with the rays of the jewels of chief feudatories, saw his mirth melt away in fear when confronted by Pulakeshin II along the Narmada.",
+          "plainEnglish": "Chalukya court poet Ravikirti proudly carved news of Pulakeshin II stopping Emperor Harsha's southern campaign.",
+          "whyItMatters": "Comparing northern Harshacharita with southern Aihole proves no single monarch ruled the entire subcontinent in the 630s."
+        },
+        {
+          "id": "c7-ek-l0-qc1",
+          "kind": "quick-check",
+          "question": "Which two rivers or landmarks mark the frontier where Chalukya Pulakeshin II halted Harshavardhana?",
+          "options": [
+            "The Narmada River between northern plains and the Deccan",
+            "The Indus Delta near Lothal",
+            "The Kaveri Delta at Thanjavur"
+          ],
+          "answer": "The Narmada River between northern plains and the Deccan",
+          "encouragingFeedback": "Spot on! Ravikirti's 634 CE Aihole inscription records this Narmada frontier check.",
+          "examPrecisionNote": "Pallava Narasimhavarman I later defeated Pulakeshin II and adopted the title Vatapikonda ('Conqueror of Badami')."
+        }
+      ],
+      "retentionPrompt": "Compare Tang China with Harsha's Kannauj and assemble Ravikirti's Aihole report.",
+      "retentionCards": [
+        {
+          "type": "meanwhile-world",
+          "cardId": "c7-ek-mw-01"
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c7-ek-bf-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c7-ek-l0-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Harshavardhana (606–647 CE) ruled northern India from Kannauj, documented by Banabhatta and Xuanzang.",
+          "Chalukya Pulakeshin II checked Harsha at the Narmada, recorded in Ravikirti's 634 CE Aihole Prashasti.",
+          "Pallavas pioneered rock-cut rathas and structural granite temples at Mamallapuram (UNESCO WHC #249)."
+        ],
+        "examPrecisionNote": "NCERT Key: Always cross-check Banabhatta's Harshacharita against southern Chalukya and Pallava inscriptions."
+      }
+    },
+    {
+      "id": "c7-ek-lesson-1",
+      "chapterId": "c7-p2-ch03-empires-6th-10th",
+      "grade": 7,
+      "slug": "empires-and-kingdoms-6th-10th",
+      "lessonIndex": 1,
+      "kind": "concept",
+      "title": "The Tripartite Struggle, Ellora & Vikramashila",
+      "subtitle": "Palas, Pratiharas, and Rashtrakutas competing for Kannauj—and building wonders",
+      "durationMin": 5,
+      "anchor": {
+        "eraLabel": "c. 750–950 CE",
+        "region": "Kannauj, Bengal & Deccan",
+        "yearsAgoLabel": "1,270 to 1,070 years ago",
+        "hookQuestion": "Why did three rival empires spend generations fighting over Kannauj while building Ellora and Vikramashila?"
+      },
+      "blocks": [
+        {
+          "id": "c7-ek-l1-b1",
+          "kind": "story-beat",
+          "heading": "Samantas Rise and Contest Kannauj",
+          "body": "After 750 CE, former regional Samanta lords rose into major powers. Three dynasties—Gurjara-Pratiharas from western India, Palas from Bengal, and Rashtrakutas from the Deccan—waged the long Tripartite Struggle for Kannauj's Ganga trade crossroads, while patronizing Vikramashila and Ellora's rock-cut Kailasanatha.",
+          "glossaryTerms": ["Samanta"],
+          "audioNarration": "After 750 CE, former regional Samanta lords rose into major powers. Three dynasties—Gurjara-Pratiharas from western India, Palas from Bengal, and Rashtrakutas from the Deccan—waged the long Tripartite Struggle for Kannauj's Ganga trade crossroads, while patronizing Vikramashila and Ellora's rock-cut Kailasanatha."
+        },
+        {
+          "id": "c7-ek-l1-lens1",
+          "kind": "artifact-lens",
+          "title": "Trace Monastic & Samanta Networks Around Nalanda",
+          "plateId": "nalanda-gupta-coin",
+          "intro": "Tap Nalanda's courtyard plan and patronage zone to see how Pala rulers expanded eastern learning alongside Vikramashila.",
+          "pins": [
+            {
+              "id": "pin-ek-nalanda",
+              "x": 575,
+              "y": 285,
+              "label": "Nalanda & Pala Vikramashila",
+              "insight": "Pala King Dharmapala endowed Nalanda and founded Vikramashila University near Bhagalpur around 800 CE.",
+              "examNote": "Pala rulers maintained warm ties with Southeast Asian Srivijaya kings, who endowed a Nalanda monastery."
+            },
+            {
+              "id": "pin-ek-samanta",
+              "x": 215,
+              "y": 245,
+              "label": "Samanta Revenue Grants",
+              "insight": "Granting village taxes to officials and monasteries gradually shifted power toward regional samantas.",
+              "examNote": "Rashtrakuta Dantidurga rose from Chalukya subordination to imperial rule."
+            }
+          ]
+        },
+        {
+          "id": "c7-ek-l1-map1",
+          "kind": "map-story",
+          "title": "6th–10th Century Capitals, Universities & Monuments",
+          "basemap": "india-physical-relief",
+          "intro": "Toggle layers to inspect Kannauj, Vikramashila, Ellora, Aihole, Mamallapuram, and Uttaramerur.",
+          "layers": [
+            {
+              "id": "ek-sites",
+              "label": "Kingdoms & Monuments",
+              "caption": "Regional centres spanned Kannauj, Bengal, Maharashtra, Karnataka, and Tamil Nadu.",
+              "showRivers": true,
+              "showRelief": true,
+              "showPoints": true,
+              "showRoutes": false
+            },
+            {
+              "id": "ek-corridor",
+              "label": "Power & Trade Axis",
+              "caption": "Armies, scholars, and temple sculptors moved along overland and coastal corridors.",
+              "showRivers": true,
+              "showRelief": true,
+              "showPoints": true,
+              "showRoutes": true
+            }
+          ],
+          "points": [
+            {
+              "id": "mp-ek-kannauj",
+              "name": "Kannauj",
+              "lat": 27.0514,
+              "lon": 79.9137,
+              "category": "capital",
+              "era": "Harsha & Tripartite Era",
+              "year": 606,
+              "description": "Ganga-basin capital contested by Pratiharas, Palas, and Rashtrakutas.",
+              "significance": "Pivot of northern imperial prestige."
+            },
+            {
+              "id": "mp-ek-vikramashila",
+              "name": "Vikramashila & Nalanda",
+              "lat": 25.32,
+              "lon": 87.28,
+              "category": "monument",
+              "era": "Pala Empire",
+              "year": 800,
+              "description": "Eastern monastic university founded by Dharmapala.",
+              "plateId": "nalanda-gupta-coin",
+              "significance": "Buddhist learning and Tibetan scholarship hub."
+            },
+            {
+              "id": "mp-ek-ellora",
+              "name": "Ellora Kailasanatha",
+              "lat": 20.0268,
+              "lon": 75.1771,
+              "category": "monument",
+              "era": "Rashtrakuta",
+              "year": 760,
+              "description": "Monolithic basalt temple carved top-down under Krishna I (WHC #243).",
+              "significance": "Iconic multi-faith rock-cut sanctuary."
+            },
+            {
+              "id": "mp-ek-aihole",
+              "name": "Aihole / Badami",
+              "lat": 16.019,
+              "lon": 75.882,
+              "category": "inscription",
+              "era": "Badami Chalukya",
+              "year": 634,
+              "description": "Site of Ravikirti's 634 CE Aihole Prashasti.",
+              "significance": "Deccan temple architecture cradle."
+            },
+            {
+              "id": "mp-ek-uttaramerur",
+              "name": "Uttaramerur",
+              "lat": 12.6167,
+              "lon": 79.75,
+              "category": "inscription",
+              "era": "Early Chola",
+              "year": 919,
+              "description": "Stone charters of Parantaka I's Kudavolai ballot.",
+              "plateId": "chola-nataraja-bronze",
+              "significance": "Model of village self-governance."
+            }
+          ],
+          "routes": [
+            {
+              "id": "rt-ek-tripartite-axis",
+              "name": "Kannauj–Deccan–Tamilakam Axis",
+              "kind": "overland",
+              "coordinates": [
+                [79.9137, 27.0514],
+                [87.28, 25.32],
+                [75.1771, 20.0268],
+                [75.882, 16.019],
+                [80.1945, 12.6208],
+                [79.75, 12.6167]
+              ],
+              "era": "c. 600–950 CE",
+              "commodities": ["Manuscripts", "Temple masons", "Horses"],
+              "description": "Connected northern, Deccan, and southern realms."
+            }
+          ]
+        },
+        {
+          "id": "c7-ek-l1-qc1",
+          "kind": "quick-check",
+          "question": "Why did Pala king Dharmapala found Vikramashila University while contesting Kannauj?",
+          "options": [
+            "Rival empires also competed in scholarly prestige, monastic patronage, and monumental art",
+            "Because Nalanda had zero manuscripts",
+            "To replace sea navigation with overland horses"
+          ],
+          "answer": "Rival empires also competed in scholarly prestige, monastic patronage, and monumental art",
+          "encouragingFeedback": "Spot on! Cultural and architectural patronage were core pillars of medieval kingship.",
+          "examPrecisionNote": "Compare Pala Vikramashila with Rashtrakuta Ellora Cave 16 and Pratihara Kannauj art."
+        }
+      ],
+      "retentionPrompt": "Trace the rise of samantas and catch a carving myth at Ellora.",
+      "retentionCards": [
+        {
+          "type": "domino-chain",
+          "cardId": "c7-ek-dc-01"
+        },
+        {
+          "type": "time-glitch",
+          "cardId": "c7-ek-tg-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c7-ek-l1-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Ambitious Samantas like the Rashtrakutas rose from subordinate lords to sovereign dynasties.",
+          "Pratiharas, Palas, and Rashtrakutas fought the century-long Tripartite Struggle over Kannauj.",
+          "Monumental creativity flourished simultaneously at Pala Vikramashila and Rashtrakuta Ellora (Kailasanatha)."
+        ],
+        "examPrecisionNote": "UPSC Key: Arab traveller Sulaiman (9th c.) praised both the Rashtrakutas (Balhara) and Pratihara Mihira Bhoja."
+      }
+    },
+    {
+      "id": "c7-ek-lesson-2",
+      "chapterId": "c7-p2-ch03-empires-6th-10th",
+      "grade": 7,
+      "slug": "empires-and-kingdoms-6th-10th",
+      "lessonIndex": 2,
+      "kind": "concept",
+      "title": "Chola Village Sabhas & Kudavolai Ballots",
+      "subtitle": "How Uttaramerur's 30 wards elected Tank and Garden committees in 919–921 CE",
+      "durationMin": 5,
+      "anchor": {
+        "eraLabel": "907–955 CE",
+        "region": "Uttaramerur / Kanchipuram (Tamil Nadu)",
+        "yearsAgoLabel": "About 1,100 years ago",
+        "hookQuestion": "How did a 10th-century Tamil village prevent corruption and pick irrigation leaders fairly?"
+      },
+      "blocks": [
+        {
+          "id": "c7-ek-l2-b1",
+          "kind": "story-beat",
+          "heading": "Elections Carved Into Temple Stone",
+          "body": "Under early Chola king Parantaka I, stone walls at Uttaramerur recorded detailed rules for the village Sabha. Divided into thirty wards, eligible residents wrote nominee names on palm-leaf slips dropped into a pot. A child drew slips by Kudavolai lot to staff Tank Committee and Garden boards.",
+          "glossaryTerms": ["Tank Committee"],
+          "audioNarration": "Under early Chola king Parantaka I, stone walls at Uttaramerur recorded detailed rules for the village Sabha. Divided into thirty wards, eligible residents wrote nominee names on palm-leaf slips dropped into a pot. A child drew slips by Kudavolai lot to staff Tank Committee and Garden boards."
+        },
+        {
+          "id": "c7-ek-l2-lens1",
+          "kind": "artifact-lens",
+          "title": "Connect Chola Village Stability to Art & Hydraulics",
+          "plateId": "chola-nataraja-bronze",
+          "intro": "Inspect the Kaveri delta architecture and metalwork supported by organized local irrigation and trade.",
+          "pins": [
+            {
+              "id": "pin-ek-tank",
+              "x": 570,
+              "y": 310,
+              "label": "Irrigation & Temple Epigraphy",
+              "insight": "Temple walls functioned as public civic archives—posting election rules, tank grants, and tax audits in Tamil.",
+              "examNote": "Uttaramerur inscriptions date to Parantaka I's 12th (919 CE) and 14th (921 CE) regnal years."
+            },
+            {
+              "id": "pin-ek-bronze",
+              "x": 240,
+              "y": 290,
+              "label": "Lost-Wax Craft Foundations",
+              "insight": "Organized village sabhas, merchant nagarams, and Kaveri rice surpluses underpinned Chola bronze art.",
+              "examNote": "Early Chola power under Vijayalaya and Parantaka I prepared Rajaraja I's imperial surge."
+            }
+          ]
+        },
+        {
+          "id": "c7-ek-l2-qc1",
+          "kind": "quick-check",
+          "question": "Who could be disqualified from entering the Uttaramerur Kudavolai election pot?",
+          "options": [
+            "Anyone who had served on a committee without submitting clear financial accounts, or lacked required property/age",
+            "Anyone who knew how to repair irrigation tanks",
+            "Anyone living in one of the 30 village wards"
+          ],
+          "answer": "Anyone who had served on a committee without submitting clear financial accounts, or lacked required property/age",
+          "encouragingFeedback": "Spot on! Strict audit disqualifications kept public committee funds honest.",
+          "examPrecisionNote": "Also remember: Uttaramerur was a brahmadeya sabha with land-owning criteria, distinct from universal modern suffrage."
+        }
+      ],
+      "retentionPrompt": "Catch a Kudavolai ballot myth and assemble the 919 CE Uttaramerur charter.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c7-ek-tg-01"
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c7-ek-bf-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c7-ek-l2-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Uttaramerur inscriptions (919–921 CE) record a 30-ward local election system under Chola king Parantaka I.",
+          "Kudavolai drew palm-leaf tickets from a pot to staff Tank, Garden, and Annual committees.",
+          "Strict audit and rotation rules kept irrigation and village finances transparent."
+        ],
+        "examPrecisionNote": "UPSC Key: Distinguish Chola assemblies—Ur (general villages), Sabha (brahmadeya villages), and Nagaram (merchant towns)."
+      }
+    },
+    {
+      "id": "c7-ek-lesson-3",
+      "chapterId": "c7-p2-ch03-empires-6th-10th",
+      "grade": 7,
+      "slug": "empires-and-kingdoms-6th-10th",
+      "lessonIndex": 3,
+      "kind": "synthesis",
+      "title": "Chapter Synthesis Lab: Regional Powers & Grassroots Rule",
+      "subtitle": "Balancing multipolar competition with enduring civic institutions",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "c. 550–1000 CE",
+        "region": "Pan-Indian Subcontinent",
+        "yearsAgoLabel": "1,470 to 1,025 years ago",
+        "hookQuestion": "How did early medieval kingdoms combine rival royal ambitions with strong local village governance?"
+      },
+      "blocks": [
+        {
+          "id": "c7-ek-l3-b1",
+          "kind": "story-beat",
+          "heading": "Empires Above, Sabhas Below",
+          "body": "Between 550 and 1000 CE, royal borders shifted constantly—from Harsha and Pulakeshin II to the Tripartite rivals over Kannauj. Yet beneath changing dynasties, universities like Nalanda and Vikramashila, monolithic rock art at Ellora, and village Tank Committee assemblies kept everyday society remarkably resilient.",
+          "glossaryTerms": ["Samanta", "Tank Committee"],
+          "audioNarration": "Between 550 and 1000 CE, royal borders shifted constantly—from Harsha and Pulakeshin II to the Tripartite rivals over Kannauj. Yet beneath changing dynasties, universities like Nalanda and Vikramashila, monolithic rock art at Ellora, and village Tank Committee assemblies kept everyday society remarkably resilient."
+        },
+        {
+          "id": "c7-ek-l3-qc1",
+          "kind": "quick-check",
+          "question": "Why did local assemblies like the Chola Sabha matter so much during centuries of dynastic warfare?",
+          "options": [
+            "They kept local irrigation tanks, tax records, and community disputes running steadily regardless of palace changes",
+            "They prohibited farmers from growing rice",
+            "They abolished all regional languages"
+          ],
+          "answer": "They kept local irrigation tanks, tax records, and community disputes running steadily regardless of palace changes",
+          "encouragingFeedback": "Well reasoned! Strong local institutions provided stability beneath shifting imperial capitals.",
+          "examPrecisionNote": "Next in Part 2 Ch. 4: Watch the Cholas expand across the ocean while northern India faces new 11th–12th century turning tides."
+        }
+      ],
+      "retentionPrompt": "Enforce the Uttaramerur audit rule, check Aihole vs. Harshacharita, and pinpoint Ellora.",
+      "retentionCards": [
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c7-ek-dil-01"
+        },
+        {
+          "type": "bias-decoder",
+          "cardId": "corr-c7-ek-01"
+        },
+        {
+          "type": "route-weaver",
+          "customCard": {
+            "prompt": "Pinpoint Ellora in Maharashtra, where Rashtrakuta Krishna I carved the monolithic Kailasanatha Temple.",
+            "basemap": "india-physical-relief",
+            "mode": "pinpoint",
+            "targetPointId": "mp-ek-ellora",
+            "toleranceKm": 160,
+            "takeaway": "Ellora (UNESCO WHC #243) preserves Buddhist, Hindu, and Jain rock-cut caves carved side by side.",
+            "examFact": "Cave 16 (Kailasanatha) was carved downward from solid basalt rock under Krishna I."
+          }
+        }
+      ],
+      "takeaway": {
+        "id": "c7-ek-l3-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Harsha, Pulakeshin II, and the Pallavas shaped a balanced 7th-century multipolar landscape.",
+          "Pratiharas, Palas, and Rashtrakutas contested Kannauj while building Vikramashila and Ellora.",
+          "Chola village Sabhas at Uttaramerur pioneered transparent Kudavolai ballot and audit institutions."
+        ],
+        "examPrecisionNote": "Cross-Chapter Link: Continue to Part 2 Ch. 4 ('Turning Tides: 11th and 12th Centuries') for Rajaraja Chola, Tarain, and Bhakti thinkers."
+      }
+    }
+  ]
+}

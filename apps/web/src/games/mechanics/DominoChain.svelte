@@ -153,14 +153,23 @@
   .dom-slot-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.25rem; }
   .dom-slot-label { font-size: 0.78rem; font-weight: 800; color: var(--accent-brass-ink); text-transform: uppercase; letter-spacing: 0.04em; }
   .dom-moves { display: flex; gap: 0.25rem; }
-  .dom-mini { min-width: 30px; min-height: 28px; border-radius: var(--radius-sm); border: 1px solid var(--border-brass); background: var(--bg-card); color: var(--ink-primary); font-weight: 800; cursor: pointer; }
+  .dom-mini { min-width: 30px; min-height: 28px; border-radius: var(--radius-sm); border: 1px solid var(--border-brass); background: var(--bg-card); color: var(--ink-primary); font-weight: 800; cursor: pointer; transition: transform 150ms var(--ease-spring-spatial, cubic-bezier(0.34, 1.45, 0.64, 1)); }
+  .dom-mini:active:not(:disabled) { transform: scale(0.94); }
   .dom-mini:disabled { opacity: 0.4; cursor: not-allowed; }
-  .dom-slot { width: 100%; min-height: var(--touch-target); padding: 0.45rem 0.7rem; border-radius: var(--radius-sm); border: 1px dashed var(--border-brass); background: var(--bg-card); color: var(--ink-muted); text-align: start; cursor: pointer; font-size: 0.9rem; }
+  .dom-slot { width: 100%; min-width: 0; min-height: var(--touch-target); padding: 0.45rem 0.7rem; border-radius: var(--radius-sm); border: 1px dashed var(--border-brass); background: var(--bg-card); color: var(--ink-muted); text-align: start; cursor: pointer; font-size: 0.9rem; transition: border-color 180ms var(--ease-effects, cubic-bezier(0.2, 0, 0, 1)), transform 180ms var(--ease-spring-spatial, cubic-bezier(0.34, 1.45, 0.64, 1)); }
+  .dom-slot:active:not(:disabled) { transform: scale(0.985); }
   .dom-slot.is-target { border-color: var(--accent-terracotta); box-shadow: 0 0 0 2px rgba(184, 74, 39, 0.2); }
   .dom-slot.is-filled { border-style: solid; border-color: var(--brand-indigo); color: var(--ink-primary); font-weight: 600; }
   .dom-arrow { text-align: center; font-weight: 900; color: var(--accent-brass-ink); line-height: 1; }
   .dom-tray { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-top: 0.75rem; }
-  .dom-tile { min-height: var(--touch-target); padding: 0.45rem 0.75rem; border-radius: var(--radius-md); border: 1px solid var(--border-brass); background: var(--bg-card); color: var(--ink-primary); font-size: 0.88rem; font-weight: 600; text-align: start; cursor: pointer; box-shadow: var(--shadow-tactile); }
-  .dom-tile:hover:not(:disabled) { border-color: var(--brand-indigo); }
+  .dom-tile { min-height: var(--touch-target); max-width: 100%; padding: 0.45rem 0.75rem; border-radius: var(--radius-md); border: 1px solid var(--border-brass); background: var(--bg-card); color: var(--ink-primary); font-size: 0.88rem; font-weight: 600; text-align: start; cursor: pointer; box-shadow: var(--shadow-tactile); transition: transform 180ms var(--ease-spring-spatial, cubic-bezier(0.34, 1.45, 0.64, 1)), border-color 160ms var(--ease-effects, cubic-bezier(0.2, 0, 0, 1)); }
+  .dom-tile:hover:not(:disabled) { border-color: var(--brand-indigo); transform: translateY(-1px); }
+  .dom-tile:active:not(:disabled) { transform: scale(0.97) translateY(1px); box-shadow: none; }
   .dom-actions { margin-top: 0.85rem; }
+  @media (prefers-reduced-motion: reduce) {
+    .dom-mini, .dom-slot, .dom-tile { transition-duration: 0.01ms !important; }
+  }
+  :global([data-reduced-motion='true']) .dom-mini,
+  :global([data-reduced-motion='true']) .dom-slot,
+  :global([data-reduced-motion='true']) .dom-tile { transition-duration: 0.01ms !important; }
 </style>

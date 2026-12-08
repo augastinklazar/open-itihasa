@@ -1,0 +1,102 @@
+{
+  "chapterId": "c7-p2-ch03-empires-6th-10th",
+  "cards": [
+    {
+      "id": "rc-c7-ek-01",
+      "prompt": "Which three dynasties fought the century-long 'Tripartite Struggle' for control of Kannauj?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "Gurjara-Pratiharas, Palas, and Rashtrakutas",
+        "Mauryas, Shungas, and Kushans",
+        "Marathas, Ahoms, and British East India Company",
+        "Cheras, Satavahanas, and Guptas"
+      ],
+      "answer": "Gurjara-Pratiharas, Palas, and Rashtrakutas",
+      "explanation": "From the late 8th to 10th century, these three powers contested Kannauj for Ganga-basin revenue and imperial prestige.",
+      "bigSix": "cause_consequence",
+      "competencyCode": "NCF-C1.4",
+      "examTags": ["NCF-Class-7", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c7-ek-02",
+      "prompt": "What did the Chola 'Kudavolai' system recorded at Uttaramerur (919–921 CE) use to select village committee members?",
+      "questionType": "source_inference",
+      "difficulty": "standard",
+      "options": [
+        "Palm-leaf slips carrying eligible ward candidates' names drawn from an earthen pot",
+        "Printed European paper ballots shipped from Lisbon",
+        "Hereditary royal appointment without candidate rules",
+        "Coin tosses using Roman gold aurei"
+      ],
+      "answer": "Palm-leaf slips carrying eligible ward candidates' names drawn from an earthen pot",
+      "explanation": "Candidates from 30 wards had to meet age, property, and clean-audit rules before their palm-leaf tickets went into the pot.",
+      "bigSix": "evidence",
+      "competencyCode": "NCF-C1.4",
+      "examTags": ["NCF-Class-7", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c7-ek-03",
+      "prompt": "Which Sanskrit inscription composed by Ravikirti in 634 CE records Chalukya King Pulakeshin II halting Harshavardhana at the Narmada?",
+      "questionType": "source_inference",
+      "difficulty": "standard",
+      "options": [
+        "The Aihole Prashasti",
+        "The Prayaga Prashasti",
+        "The Hathigumpha Inscription",
+        "The Azamgarh Proclamation"
+      ],
+      "answer": "The Aihole Prashasti",
+      "explanation": "Carved at the Meguti Jain temple in Aihole (Karnataka), Ravikirti's prashasti documents Pulakeshin II's campaigns.",
+      "bigSix": "evidence",
+      "competencyCode": "NCF-C1.4",
+      "examTags": ["NCF-Class-7", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c7-ek-04",
+      "prompt": "Which UNESCO-listed rock-cut temple at Ellora (Cave 16) was carved top-down from a single basalt cliff under Rashtrakuta King Krishna I?",
+      "questionType": "map_identification",
+      "difficulty": "standard",
+      "options": [
+        "Kailasanatha Temple",
+        "Shore Temple of Mamallapuram",
+        "Sanchi Great Stupa",
+        "Lotus Mahal of Hampi"
+      ],
+      "answer": "Kailasanatha Temple",
+      "explanation": "Excavated top-down under Krishna I (c. 756–773 CE), Kailasanatha is the largest monolithic rock-cut structure in Ellora (WHC #243).",
+      "bigSix": "significance",
+      "competencyCode": "NCF-C1.4",
+      "examTags": ["NCF-Class-7", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c7-ek-05",
+      "prompt": "Arrange these early medieval events in chronological order (earliest to latest): 1. Uttaramerur inscriptions of Parantaka I (919 CE), 2. Pulakeshin II's Aihole Prashasti (634 CE), 3. Rashtrakuta Krishna I's Ellora Kailasanatha (c. 760 CE).",
+      "questionType": "chronology",
+      "difficulty": "cuet_upsc",
+      "options": ["2 → 3 → 1", "3 → 2 → 1", "1 → 2 → 3", "2 → 1 → 3"],
+      "answer": "2 → 3 → 1",
+      "explanation": "Aihole (634 CE) preceded Ellora Kailasanatha (c. 760 CE) and Uttaramerur's Chola charters (919–921 CE).",
+      "bigSix": "continuity_change",
+      "competencyCode": "SEIXAS-CAUSE",
+      "examTags": ["UPSC-Foundation"]
+    },
+    {
+      "id": "rc-c7-ek-06",
+      "prompt": "Assertion (A): Between the 6th and 10th centuries, powerful regional subordinates (samantas) frequently reshaped political boundaries.\nReason (R): Samantas collected local revenue and maintained troops for overlords, enabling ambitious lineages like the Rashtrakutas to break away and claim sovereignty.",
+      "questionType": "assertion_reason",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "answer": "Both A and R are true, and R is the correct explanation of A.",
+      "explanation": "Decentralized land grants and military duties gave samantas independent bases from which new dynasties arose.",
+      "bigSix": "cause_consequence",
+      "competencyCode": "SEIXAS-CAUSE",
+      "examTags": ["UPSC-Foundation"]
+    }
+  ]
+}

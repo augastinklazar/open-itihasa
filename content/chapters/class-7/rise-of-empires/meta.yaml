@@ -30,6 +30,22 @@ plateIds:
   - "magadha-iron-ganga"
   - "ashoka-rock-edict"
   - "sanchi-torana"
+citations:
+  - title: "Inscriptions of Asoka (Corpus Inscriptionum Indicarum Vol. I)"
+    authorOrBody: "E. Hultzsch"
+    archiveOrPublisher: "Archaeological Survey of India"
+    yearOrEdition: "1925"
+    url: "https://asi.nic.in/"
+  - title: "The Arthashastra (Translated and Edited)"
+    authorOrBody: "R. P. Kangle"
+    archiveOrPublisher: "University of Bombay / Motilal Banarsidass"
+    yearOrEdition: "1960–1965"
+    url: "https://indianculture.gov.in/"
+  - title: "Buddhist Monuments at Sanchi (World Heritage Site No. 524)"
+    authorOrBody: "Sir John Marshall / UNESCO World Heritage Centre"
+    archiveOrPublisher: "UNESCO / ASI"
+    yearOrEdition: "1989"
+    url: "https://whc.unesco.org/en/list/524/"
 estimatedMinutes: 30
 examTags:
   - "NCF-SE-2026"

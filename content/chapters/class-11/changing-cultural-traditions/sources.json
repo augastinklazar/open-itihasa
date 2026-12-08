@@ -1,0 +1,153 @@
+{
+  "chapterId": "c11-t05-changing-cultural-traditions",
+  "sources": [
+    {
+      "id": "src-c11-ren-gutenberg-aldus",
+      "title": "Mainz 42-Line Folio (c. 1455) & Aldus Manutius Pocket Octavos",
+      "type": "manuscript",
+      "dateLabel": "c. 1455–1501 CE",
+      "origin": "Mainz (Germany) & Venice (Italy)",
+      "plateId": "gutenberg-renaissance-folio",
+      "excerpt": "Gutenberg's Mainz workshop struck roughly 180 copies of the 42-line royal folio (43 by 30 cm) using durable lead-tin-antimony alloy type and oil ink; four decades later in Venice, Aldus Manutius introduced italic type and pocket octavos so students could carry classics anywhere.",
+      "translationNote": "Clean-room archival summary comparing Mainz 42-line folio typography with Aldine Venice pocket editions.",
+      "provenance": "Library of Congress Rare Book Division (Mainz vellum exemplar) & British Library Incunabula Collection.",
+      "sourceCitation": "Library of Congress Gutenberg Bible Collection (c. 1455); British Library Incunabula Short Title Catalogue.",
+      "reliabilityPrompt": "Why did shrinking books from 43 x 30 cm folios down to Aldus Manutius's pocket octavos accelerate humanist and Reformation reading?",
+      "biasIndicators": [
+        "Early folio colophons still mimicked elite monastic calligraphy to reassure aristocratic buyers",
+        "Latin editions reached university scholars far earlier than vernacular artisans"
+      ],
+      "hotspots": [
+        {
+          "id": "hs-ren-folio",
+          "x": 224,
+          "y": 240,
+          "radius": 58,
+          "label": "42-Line Royal Folio & Illuminated Initial",
+          "detail": "Printers left blank boxes for hand-rubricated initials—blending medieval manuscript beauty with mechanical speed.",
+          "bigSix": "continuity_change",
+          "clue": "Inspect the two-column printed folio with blue 'I' initial on the left."
+        },
+        {
+          "id": "hs-ren-humanism",
+          "x": 589,
+          "y": 335,
+          "radius": 56,
+          "label": "Humanist & Print Network",
+          "detail": "Arab-Greek translations, Aldine octavos, Luther's 1517 pamphlets, and Copernicus's 1543 treatise spread across Europe.",
+          "bigSix": "significance",
+          "clue": "Examine the Renaissance & Print Revolution box at lower right."
+        }
+      ],
+      "bigSix": ["evidence", "continuity_change", "significance"]
+    },
+    {
+      "id": "src-c11-ren-fedele-burckhardt",
+      "title": "Cassandra Fedele's Humanist Orations (1487–1490s) & Historiographical Debate",
+      "type": "manuscript",
+      "dateLabel": "Late 15th Century CE",
+      "origin": "Venice & Padua",
+      "plateId": "gutenberg-renaissance-folio",
+      "excerpt": "Venetian scholar Cassandra Fedele mastered Greek and Latin philosophy, lecturing before Paduan academics while warning women: 'Though the study of letters promises and offers no reward for women and no dignity, every woman ought to seek and embrace these studies.'",
+      "translationNote": "Clean-room summary reflecting Cassandra Fedele's correspondence and 20th-century feminist historiography (Joan Kelly).",
+      "provenance": "15th-century Venetian humanist letterbooks; reassessed in Peter Burke & Joan Kelly Renaissance scholarship.",
+      "sourceCitation": "Cassandra Fedele, Letters and Orations (ed. Diana Robin, University of Chicago Press, 2000); Peter Burke, The Italian Renaissance (1999).",
+      "reliabilityPrompt": "Why do modern historians question Jacob Burckhardt's claim that the Renaissance offered universal individualism to women and men alike?",
+      "biasIndicators": [
+        "Male humanists praised individual noblewomen as rare exceptions while barring women from public civic offices",
+        "Merchant dowry inflation restricted many upper-class Florentine daughters to convents"
+      ],
+      "hotspots": [
+        {
+          "id": "hs-ren-padua",
+          "x": 589,
+          "y": 310,
+          "radius": 46,
+          "label": "Studia Humanitatis & Universities",
+          "detail": "Padua, Bologna, and Florence cultivated law, rhetoric, and classical philology—yet excluded women from formal degrees.",
+          "bigSix": "perspective",
+          "clue": "Check the Italian city-states bullet inside the lower right box."
+        }
+      ],
+      "bigSix": ["perspective", "evidence"]
+    },
+    {
+      "id": "src-c11-ren-1543-science",
+      "title": "1543 Scientific Milestones: Copernicus's De revolutionibus & Vesalius's Fabrica",
+      "type": "manuscript",
+      "dateLabel": "1543 CE",
+      "origin": "Nuremberg & Basel / Padua",
+      "plateId": "gutenberg-renaissance-folio",
+      "excerpt": "In 1543, Nicolaus Copernicus published mathematical models placing the Sun at the planetary centre, while Andreas Vesalius published anatomical engravings drawn from 150+ human dissections at Padua—proving Galen had mistaken animal anatomy for human.",
+      "translationNote": "Clean-room archival synthesis of the twin 1543 Scientific Revolution treatises.",
+      "provenance": "1543 Nuremberg & Basel printed first editions (Smithsonian / British Library Rare Books).",
+      "sourceCitation": "Nicolaus Copernicus, De revolutionibus orbium coelestium (1543); Andreas Vesalius, De humani corporis fabrica (1543) — British Library.",
+      "reliabilityPrompt": "How did printed anatomical diagrams and star tables help scientists verify claims across borders after 1543?",
+      "biasIndicators": [
+        "Copernicus's 1543 preface included an unsigned note framing heliocentrism as a mere 'mathematical hypothesis' to soften clerical opposition",
+        "Earlier Arabic astronomical critics (such as al-Tusi and Ibn al-Shatir) developed mathematical models later echoed in Copernicus"
+      ],
+      "hotspots": [
+        {
+          "id": "hs-ren-science",
+          "x": 589,
+          "y": 382,
+          "radius": 48,
+          "label": "1543 Empirical Turning Point",
+          "detail": "Direct dissection (Vesalius) and mathematical heliocentrism (Copernicus) replaced blind deference to ancient dogma.",
+          "bigSix": "significance",
+          "clue": "Look at the Copernicus 1543 bullet at lower right."
+        }
+      ],
+      "bigSix": ["significance", "evidence", "continuity_change"]
+    }
+  ],
+  "corroborations": [
+    {
+      "id": "corr-c11-ren-arab",
+      "prompt": "Evaluate Jacob Burckhardt's 1860 thesis against modern scholarship on Arab translations and medieval continuity.",
+      "sourceIds": ["src-c11-ren-gutenberg-aldus", "src-c11-ren-1543-science"],
+      "claim": "The European Renaissance erupted spontaneously in 14th-century Italy out of pure darkness, owing nothing to medieval towns or Arab scholars.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Refuted: Historians like Peter Burke highlight continuous medieval urban growth alongside crucial Arabic-to-Latin translations of Aristotle, Ibn Sina, Ibn Rushd, and astronomy.",
+          "isCorrect": true,
+          "feedback": "Exact! Without translators in Baghdad, Cordoba, and Toledo, Italian humanists would have lacked key Greek, medical, and mathematical works.",
+          "bigSixTag": "continuity_change"
+        },
+        {
+          "id": "opt-b",
+          "text": "Confirmed: No Arabic medical or philosophical books were ever read at Padua or Bologna.",
+          "isCorrect": false,
+          "feedback": "Contradicted by university curricula, where Ibn Sina's Canon of Medicine was a standard textbook for centuries.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "CBSE-11"
+    },
+    {
+      "id": "corr-c11-ren-women",
+      "prompt": "Compare Cassandra Fedele's letters with Florentine dowry and university records regarding women in the Renaissance.",
+      "sourceIds": ["src-c11-ren-fedele-burckhardt", "src-c11-ren-gutenberg-aldus"],
+      "claim": "Renaissance humanism opened European universities and public city-state offices equally to women and men.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Refuted: Exceptional women like Cassandra Fedele and Isabella d'Este mastered classical learning, yet civic offices, guilds, and universities largely barred women.",
+          "isCorrect": true,
+          "feedback": "Spot on! That is why feminist historians ask whether women experienced a political 'Renaissance' alongside elite men.",
+          "bigSixTag": "perspective"
+        },
+        {
+          "id": "opt-b",
+          "text": "Confirmed: Half of Frankfurt's 1848 deputies and 1490 Padua professors were women.",
+          "isCorrect": false,
+          "feedback": "Incorrect. Women had to fight outside formal universities and civic councils for recognition.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "SEIXAS-EVIDENCE"
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "chapterId": "c12-t03-kinship-caste-class",
+  "sparkHook": "Why did V.S. Sukthankar spend forty-seven years comparing 1,259 Mahabharata manuscripts—and why do Satavahana queens break Sanskrit marriage rules?",
+  "eraTag": "c. 600 BCE–600 CE & BORI 1919–1966",
+  "crossLinks": [
+    {
+      "chapterId": "c12-t02-kings-farmers-towns",
+      "grade": 12,
+      "slug": "kings-farmers-and-towns",
+      "title": "Kings, Farmers and Towns",
+      "relation": "Connects Prabhavati Gupta's Vakataka land grant with Satavahana gotra practices and shreni guilds."
+    },
+    {
+      "chapterId": "c12-t01-bricks-beads-bones",
+      "grade": 12,
+      "slug": "bricks-beads-and-bones",
+      "title": "Bricks, Beads and Bones",
+      "relation": "Applies stratigraphic reasoning (B.B. Lal at Hastinapur) to test literary claims against soil layers."
+    }
+  ],
+  "timeGlitches": [
+    {
+      "id": "c12-kcc-tg-01",
+      "statement": "In 1933, V.S. Sukthankar collated 1,259 Mahabharata manuscripts at Pune using optical character recognition scanners.",
+      "glitchToken": "optical character recognition scanners",
+      "correction": "Sukthankar and BORI scholars hand-collated palm-leaf and paper manuscripts across regional scripts over decades.",
+      "eraLabel": "1919–1966 CE",
+      "takeaway": "BORI's Critical Edition manually compared 1,259 regional manuscripts to map shared cores and variants.",
+      "examFact": "Completed in 1966, the BORI Critical Edition spans 19 volumes and over 13,000 pages.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c12-kcc-tg-02",
+      "statement": "In 473 CE, silk weavers migrating from Lata to Mandasor recorded their guild's temple endowment on vinyl microfilms.",
+      "glitchToken": "vinyl microfilms",
+      "correction": "The silk-weavers shreni recorded their migration and Sun temple endowment on a Sanskrit stone inscription.",
+      "eraLabel": "437–473 CE",
+      "takeaway": "The Mandasor stone inscription proves jati guilds relocated and diversified occupations in Gupta times.",
+      "examFact": "Some Mandasor guild members practised archery, astronomy, and music alongside weaving.",
+      "bigSixTag": "continuity_change"
+    }
+  ],
+  "dominoChains": [
+    {
+      "id": "c12-kcc-dc-01",
+      "title": "Textual Criticism at BORI",
+      "cause": "Mahabharata manuscripts differ sharply across Kashmir, Bengal, and South India",
+      "catalyst": "Sukthankar's team collates 1,259 manuscripts word by word from 1919",
+      "consequence": "Critical Edition isolates shared core verses and prints regional variants in footnotes",
+      "distractors": [
+        "Scholars burn all non-Devanagari palm leaves in Pune",
+        "The epic shrinks from 100,000 verses to three sentences"
+      ],
+      "takeaway": "Critical footnotes reveal regional cultural diversity rather than imposing one flat text.",
+      "examFact": "More than half of every BORI Critical Edition page consists of variant readings.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c12-kcc-dc-02",
+      "title": "Testing Norms Against Practice",
+      "cause": "Dharmashastras prescribe strict gotra change at marriage and fixed varna tasks",
+      "catalyst": "Historians inspect Nasik Satavahana caves and the Mandasor weavers record",
+      "consequence": "Scholarship recognises lively regional exceptions in kinship and occupational mobility",
+      "distractors": [
+        "All Satavahana queens erase their natal gotras permanently",
+        "Shrenis vanish across northern and central India"
+      ],
+      "takeaway": "Prescriptive Sanskrit treatises show elite ideals that inscriptions frequently complicate.",
+      "examFact": "Satavahana ruler Gotamiputa Satakani carried a metronymic while upholding patrilineal rule.",
+      "bigSixTag": "perspective"
+    }
+  ],
+  "meanwhileWorld": [
+    {
+      "id": "c12-kcc-mw-01",
+      "anchorTitle": "Satavahana Nasik Cave Grants & Gotra Records",
+      "anchorYearLabel": "c. 2nd Century CE",
+      "anchorRegion": "Deccan, India",
+      "prompt": "In the 2nd century CE, as Satavahana inscriptions recorded metronymics at Nasik, what linked India across the seas?",
+      "contemporaryMatch": "Roman merchants sailed via Red Sea Berenike to Muziris and Arikamedu for pepper and cloth",
+      "distractors": [
+        "Santhal villagers farmed Damin-i-Koh in the Rajmahal Hills",
+        "Abdur Razzaq visited seven-walled Vijayanagara",
+        "Gandhi marched from Sabarmati to Dandi"
+      ],
+      "takeaway": "Satavahana patronage flourished alongside thriving 2nd-century Indian Ocean commerce.",
+      "examFact": "Gautami Balasiri's Nasik prashasti celebrates Gotamiputa Satakani in Prakrit.",
+      "bigSixTag": "continuity_change"
+    },
+    {
+      "id": "c12-kcc-mw-02",
+      "anchorTitle": "Faxian Observes Urban Exclusion in Gupta India",
+      "anchorYearLabel": "c. 399–414 CE",
+      "anchorRegion": "North India & China",
+      "prompt": "Around 400 CE, while Faxian travelled from Chang'an to study Vinaya texts in India, what ended in Rome?",
+      "contemporaryMatch": "Western Roman provinces faced frontier migrations as Visigoths sacked Rome in 410 CE",
+      "distractors": [
+        "Johannes Gutenberg printed the 42-line Bible in Mainz",
+        "Al-Biruni completed Kitab-ul-Hind in Ghazni",
+        "Shah Mal disrupted British telegraph lines near Barout"
+      ],
+      "takeaway": "Faxian's 5th-century travelogue provides an external eyewitness check on Gupta-era social hierarchies.",
+      "examFact": "Faxian noted that chandalas were forced to strike a piece of wood on entering towns.",
+      "bigSixTag": "perspective"
+    }
+  ],
+  "broadsheetForges": [
+    {
+      "id": "c12-kcc-bf-01",
+      "prompt": "Assemble the 1966 BORI Critical Edition completion bulletin.",
+      "correctHeadline": "1,259 Manuscripts Collated Across 19 Volumes of Mahabharata Critical Edition",
+      "correctLocation": "Bhandarkar Oriental Research Institute, Pune",
+      "correctQuote": "Regional footnotes preserve how diverse Indian communities reshaped the epic over centuries.",
+      "headlineDistractors": [
+        "James Prinsep Deciphers Kandahar Greek Edicts",
+        "Burdwan Estates Auctioned Under Sunset Law"
+      ],
+      "locationDistractors": [
+        "Hampi Lotus Mahal, Karnataka",
+        "Lothal Dockyard, Gujarat"
+      ],
+      "quoteDistractors": [
+        "Polaj fields yielded crops every season without rest.",
+        "Unmarked chert weights scaled binary up to 12,800."
+      ],
+      "takeaway": "BORI's 47-year project transformed comparative Indology through transparent variant recording.",
+      "examFact": "President S. Radhakrishnan presided over the 1966 completion ceremony at BORI.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c12-kcc-bf-02",
+      "prompt": "Assemble the 1952 Hastinapur archaeological summary.",
+      "correctHeadline": "Hastinapur Period II Reveals Painted Grey Ware and Mud-Brick Houses",
+      "correctLocation": "Hastinapur, Meerut District (UP)",
+      "correctQuote": "Modest early Iron Age walls show later poets layered grand cities onto earlier tales.",
+      "headlineDistractors": [
+        "Vijayanagara Envoys Meet Timurid Court",
+        "Fifth Report Debated in Westminster"
+      ],
+      "locationDistractors": [
+        "Satara, Bombay Presidency",
+        "Khadir Bet, Kachchh"
+      ],
+      "quoteDistractors": [
+        "Salt evaporation pans stretched along Navsari.",
+        "Movable metal type spread Renaissance pamphlets."
+      ],
+      "takeaway": "B.B. Lal's Hastinapur digs demonstrated why archaeology checks literary exaggeration.",
+      "examFact": "Hastinapur yielded Period I (OCP), Period II (PGW), and Period III (NBPW) layers.",
+      "bigSixTag": "evidence"
+    }
+  ],
+  "dilemmaCards": [
+    {
+      "id": "c12-kcc-dil-01",
+      "roleTitle": "1925 BORI Critical Editor",
+      "scenario": "Northern Sharada and Southern Malayalam manuscripts place key episodes in different order. Should you publish only one 'pure' version or keep every variant?",
+      "leftChoice": "Print shared core verses and preserve all regional variations in footnotes",
+      "rightChoice": "Erase southern variants so the text reads smoothly",
+      "leftEffects": { "legitimacy": 18, "treasury": -5, "stability": 14 },
+      "rightEffects": { "legitimacy": -16, "treasury": 5, "stability": -12 },
+      "historicalPath": "left",
+      "takeaway": "Critical footnotes proved the Mahabharata lived through plural regional retellings.",
+      "examFact": "V.S. Sukthankar warned against treating any single regional recension as the sole original.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c12-kcc-dil-02",
+      "roleTitle": "Ancient Society Researcher",
+      "scenario": "Manusmriti bars women from holding landed property, yet Prabhavati Gupta and Satavahana queens left land grants and natal gotra names.",
+      "leftChoice": "Assume law books reflect 100% of historical reality everywhere",
+      "rightChoice": "Treat Dharmashastras as elite norms tested against inscriptions and tales",
+      "leftEffects": { "legitimacy": -15, "treasury": 0, "stability": -10 },
+      "rightEffects": { "legitimacy": 16, "treasury": 5, "stability": 14 },
+      "historicalPath": "right",
+      "takeaway": "Historians distinguish prescriptive norms from lived social practices across regions.",
+      "examFact": "Brahmanical texts themselves acknowledged regional variation (e.g., southern cross-cousin marriage).",
+      "bigSixTag": "perspective"
+    },
+    {
+      "id": "c12-kcc-dil-03",
+      "roleTitle": "1951 Hastinapur Field Director",
+      "scenario": "Visitors expect golden multi-storey palaces in Period II trenches, yet workers uncover mud-brick walls and PGW bowls.",
+      "leftChoice": "Report mud-brick PGW layers honestly and explain later epic urban additions",
+      "rightChoice": "Mislabel later NBPW bricks as early Vedic palaces",
+      "leftEffects": { "legitimacy": 18, "treasury": 0, "stability": 14 },
+      "rightEffects": { "legitimacy": -18, "treasury": 5, "stability": -14 },
+      "historicalPath": "left",
+      "takeaway": "Stratigraphic honesty clarifies how oral epics accumulated newer urban details over centuries.",
+      "examFact": "B.B. Lal's 1954–55 Ancient India report became the classic PGW reference.",
+      "bigSixTag": "evidence"
+    }
+  ]
+}

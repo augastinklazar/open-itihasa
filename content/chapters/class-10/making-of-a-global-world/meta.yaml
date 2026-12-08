@@ -1,0 +1,46 @@
+id: "c10-ch03-making-global-world"
+slug: "making-of-a-global-world"
+grade: 10
+book: "India and the Contemporary World-II"
+chapterNumber: "Ch. 3"
+title: "The Making of a Global World"
+subtitle: "From Silk Road Cowries & Columbian Exchange to Indentured Labour & Bretton Woods"
+theme: "Livelihoods, Economies and Societies"
+era: "Pre-Modern Trade to 1990s CE"
+yearRange: [-200, 1991]
+region: "Afro-Eurasia, the Americas & Indian Ocean"
+syllabus_track: "ncf_se_2026"
+edition_status: "active"
+statusNote: "Board exam tests Subtopics 1 to 1.3 (Pre-modern world to Conquest, Disease and Trade); full chapter included for interdisciplinary synthesis."
+competencies:
+  - "CBSE-10-H3"
+  - "SEIXAS-CONTINUITY"
+archetypes:
+  - "map-cartography"
+  - "timeline"
+  - "retrieval"
+bigSixFocus:
+  - "continuity_change"
+  - "cause_consequence"
+  - "evidence"
+  - "perspective"
+plateIds:
+  - "europe-1848-charter"
+  - "calico-weaver-loom"
+estimatedMinutes: 35
+examTags:
+  - "CBSE-Board-10"
+citations:
+  - title: "The Columbian Exchange: Biological and Cultural Consequences of 1492"
+    authorOrBody: "Alfred W. Crosby"
+    archiveOrPublisher: "Greenwood / Praeger (Smithsonian Institution Press reprint)"
+    yearOrEdition: "1972 (30th Anniversary ed. 2003)"
+  - title: "United Nations Monetary and Financial Conference (Bretton Woods Final Act, 1–22 July 1944)"
+    authorOrBody: "Delegations of 44 Allied Nations"
+    archiveOrPublisher: "Federal Reserve Archival System (FRASER) & IMF Archives"
+    yearOrEdition: "1944"
+    url: "https://fraser.stlouisfed.org/"
+  - title: "A New System of Slavery: The Export of Indian Labour Overseas, 1830–1920"
+    authorOrBody: "Hugh Tinker"
+    archiveOrPublisher: "Oxford University Press / Hansib"
+    yearOrEdition: "1974 (2nd ed. 1993)"

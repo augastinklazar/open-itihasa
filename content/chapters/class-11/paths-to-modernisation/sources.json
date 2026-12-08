@@ -1,0 +1,153 @@
+{
+  "chapterId": "c11-t07-paths-modernisation",
+  "sources": [
+    {
+      "id": "src-c11-mod-shimbashi-1872",
+      "title": "1872 Shimbashi–Yokohama Railway Charter & 1889 Meiji Constitution",
+      "type": "official_dispatch",
+      "dateLabel": "1872–1889 CE",
+      "origin": "Tokyo & Yokohama, Japan",
+      "plateId": "modern-east-asia-rail",
+      "excerpt": "Opened on 14 October 1872 across 29 km of 1067 mm gauge track, the Shimbashi–Yokohama railway cut travel to 53 minutes under strict clock timetables—paired with universal elementary schooling (1872) and the Prussian-modelled Meiji Constitution (1889) vesting sovereignty in the Emperor alongside an elected Diet.",
+      "translationNote": "Clean-room synthesis of Meiji railway inauguration records and the 1889 Imperial Constitution.",
+      "provenance": "National Diet Library of Japan (Constitution Archive) & Old Shimbashi Station Railway Records.",
+      "sourceCitation": "National Diet Library of Japan, Constitution of the Empire of Japan (11 February 1889); E. H. Norman, Japan's Emergence as a Modern State (1940).",
+      "reliabilityPrompt": "Why did Meiji reformers pair railway timetables and compulsory primary schools with an emperor-centred constitution in 1889?",
+      "biasIndicators": [
+        "Meiji state banners celebrated industrial speed while suppressing early labour unions and Tanaka Shozo's Ashio pollution warnings",
+        "Prussian-style constitutional clauses shielded military ministers from parliamentary cabinet control"
+      ],
+      "hotspots": [
+        {
+          "id": "hs-mod-loco",
+          "x": 248,
+          "y": 230,
+          "radius": 58,
+          "label": "1872 Steam Locomotive & Gauge",
+          "detail": "Built with British engineering advice and funded by domestic bonds, Japan's first 29 km railway introduced standard clock discipline.",
+          "bigSix": "evidence",
+          "clue": "Inspect the 1872 locomotive elevation on the left."
+        },
+        {
+          "id": "hs-mod-meiji-box",
+          "x": 597,
+          "y": 204,
+          "radius": 52,
+          "label": "Meiji Restoration to 1964 Shinkansen",
+          "detail": "Traces Japan's arc from Fukoku Kyohei and WWII defeat to post-1945 pacifist Article 9 and high-speed rail reconstruction.",
+          "bigSix": "continuity_change",
+          "clue": "Check the top card in the Paths & Displacement panel."
+        }
+      ],
+      "bigSix": ["evidence", "cause_consequence", "continuity_change"]
+    },
+    {
+      "id": "src-c11-mod-sun-may4",
+      "title": "Sun Yat-sen's Three Principles (1911) & Beijing May Fourth Manifesto (1919)",
+      "type": "manuscript",
+      "dateLabel": "1911–1924 CE",
+      "origin": "Nanjing & Beijing, China",
+      "plateId": "modern-east-asia-rail",
+      "excerpt": "May Fourth Student Manifesto (4 May 1919): China's territory may be conquered, but it cannot be given away at Paris without resistance. Alongside Sun Yat-sen's Three Principles (Nationalism, Democracy, People's Livelihood), students demanded modern vernacular language, science, and civic sovereignty.",
+      "translationNote": "Clean-room historical rendering of 1919 Beijing student resolutions and Sun Yat-sen's republican programme.",
+      "provenance": "Columbia University Weatherhead East Asian Institute (Asia for Educators) & Republican Chinese Press Archives.",
+      "sourceCitation": "Sun Yat-sen, San Min Chu I (1924) & Manifesto of All Students of Peking (4 May 1919), Asia for Educators (Columbia University).",
+      "reliabilityPrompt": "Why did the 1919 Treaty of Versailles trigger both anti-imperialist protest and a literary revolution inside China?",
+      "biasIndicators": [
+        "Urban student manifestos spoke forcefully for coastal intellectuals while rural peasant mobilisation deepened later in the 1920s–40s",
+        "Rival Guomindang and Communist chroniclers later claimed exclusive authorship of the May Fourth legacy"
+      ],
+      "hotspots": [
+        {
+          "id": "hs-mod-china-box",
+          "x": 597,
+          "y": 300,
+          "radius": 54,
+          "label": "China: 1911 Republic to 1978 Reform",
+          "detail": "Summarises China's path from the 1911 Xinhai Revolution and 1919 May Fourth movement through 1949 PRC and 1978 opening.",
+          "bigSix": "continuity_change",
+          "clue": "Inspect the middle China box on the right panel."
+        }
+      ],
+      "bigSix": ["perspective", "cause_consequence", "evidence"]
+    },
+    {
+      "id": "src-c11-mod-postwar-1945-78",
+      "title": "Post-1945 Japanese Constitution (Article 9) & Post-1978 Chinese Reform Files",
+      "type": "official_dispatch",
+      "dateLabel": "1947–1990s CE",
+      "origin": "Tokyo & Beijing / Shenzhen",
+      "plateId": "modern-east-asia-rail",
+      "excerpt": "Japan's 1947 Constitution renounced war as a sovereign right (Article 9), freeing capital for education, electronics, and the 1964 Tokaido Shinkansen; thirty years later in 1978, China launched the Four Modernisations, pairing household farming contracts and coastal Special Economic Zones with party governance.",
+      "translationNote": "Clean-room comparative policy synthesis of post-WWII Japanese and post-1978 Chinese transformations.",
+      "provenance": "National Diet Library (1947 Constitution) & Jonathan Spence's Search for Modern China documentation.",
+      "sourceCitation": "John W. Dower, Embracing Defeat (W. W. Norton, 1999); Jonathan D. Spence, The Search for Modern China (W. W. Norton, 1990).",
+      "reliabilityPrompt": "How did Japan's post-1945 peaceful economic reconstruction compare with China's post-1978 socialist market reforms?",
+      "biasIndicators": [
+        "Post-war growth statistics often omit intense industrial pollution disasters like Minamata disease in Japan",
+        "Official coastal GDP figures gloss over sharp rural-urban inequality in late-century China"
+      ],
+      "hotspots": [
+        {
+          "id": "hs-mod-metrics",
+          "x": 248,
+          "y": 386,
+          "radius": 52,
+          "label": "Schools, Time & State Capacity",
+          "detail": "Literacy, transport infrastructure, and land reform reshaped living standards across Japan, China, South Korea, and Taiwan.",
+          "bigSix": "significance",
+          "clue": "Read the Meiji Infrastructure box beneath the locomotive."
+        }
+      ],
+      "bigSix": ["significance", "continuity_change", "perspective"]
+    }
+  ],
+  "corroborations": [
+    {
+      "id": "corr-c11-mod-paths",
+      "prompt": "Compare Meiji Japan (1868–1889) with Republican China (1911–1949) to test why their modernisations diverged.",
+      "sourceIds": ["src-c11-mod-shimbashi-1872", "src-c11-mod-sun-may4"],
+      "claim": "Japan and China industrialised in the exact same way under identical colonial conditions.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Refuted: Japan executed rapid top-down reform after 1868 while avoiding colonisation, whereas China faced foreign spheres of influence, warlords, and decades of civil war before 1949.",
+          "isCorrect": true,
+          "feedback": "Exact! Contrasting Meiji state consolidation with China's turbulent 1911–1949 era explains why modernisation takes multiple paths.",
+          "bigSixTag": "cause_consequence"
+        },
+        {
+          "id": "opt-b",
+          "text": "Confirmed: China opened the Shimbashi–Yokohama railway in 1872 under Sun Yat-sen.",
+          "isCorrect": false,
+          "feedback": "Incorrect. The 1872 Shimbashi–Yokohama line opened in Meiji Japan, while Sun Yat-sen led China's 1911 Republican transition.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "CBSE-11"
+    },
+    {
+      "id": "corr-c11-mod-ecology",
+      "prompt": "Corroborate Meiji growth records with Tanaka Shozo's campaigns and post-1945 environmental history.",
+      "sourceIds": ["src-c11-mod-shimbashi-1872", "src-c11-mod-postwar-1945-78"],
+      "claim": "Rapid East Asian industrialisation produced only economic gains with zero environmental or civic conflict.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Refuted: Industrialisation triggered severe pollution (from Meiji Ashio copper runoff to post-war Minamata), prompting citizen anti-pollution movements and legal reforms.",
+          "isCorrect": true,
+          "feedback": "Spot on! Citizen protests forced Japan to enact strict environmental regulations by the 1970s.",
+          "bigSixTag": "perspective"
+        },
+        {
+          "id": "opt-b",
+          "text": "Confirmed: Japan banned all factories after 1872 to protect rivers.",
+          "isCorrect": false,
+          "feedback": "Incorrect. Rapid industrial expansion proceeded alongside intense local pollution struggles.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "SEIXAS-CAUSE"
+    }
+  ]
+}

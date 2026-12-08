@@ -232,13 +232,13 @@
   }
 
   .route-stage {
-    animation: appRouteEnter 220ms var(--ease-out-quint) both;
+    animation: appRouteEnter 280ms var(--ease-spring-spatial) both;
   }
 
   @keyframes appRouteEnter {
     from {
       opacity: 0;
-      transform: translateY(6px);
+      transform: translateY(8px);
     }
     to {
       opacity: 1;

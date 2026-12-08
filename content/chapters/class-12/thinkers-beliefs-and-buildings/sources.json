@@ -1,0 +1,163 @@
+{
+  "chapterId": "c12-t04-thinkers-beliefs-buildings",
+  "sources": [
+    {
+      "id": "src-c12-sanchi-begums",
+      "title": "Sanchi Stupa No. 1 Gateways, Votive Records & Bhopal Conservation Grants",
+      "type": "monument",
+      "dateLabel": "c. 250 BCE–100 CE & 1868–1919 CE",
+      "origin": "Sanchi, Bhopal State (Madhya Pradesh)",
+      "plateId": "sanchi-torana",
+      "excerpt": "Over 630 short Brahmi votive inscriptions on Sanchi's railings record gifts from ivory-carvers of Vidisha, merchants, monks, and nuns; in the 19th–20th centuries, Shahjehan Begum and Sultan Jehan Begum blocked gateway removal, supplying plaster casts instead.",
+      "translationNote": "Synthesises Satavahana-era votive epigraphy with modern conservation history by the Begums of Bhopal.",
+      "provenance": "UNESCO World Heritage Site #524 (1989); John Marshall & Alfred Foucher, The Monuments of Sanchi (1940).",
+      "sourceCitation": "John Marshall, Alfred Foucher & N.G. Majumdar, The Monuments of Sanchi, 3 vols. (ASI, 1940); UNESCO WHC #524 (1989).",
+      "reliabilityPrompt": "Why did Sanchi survive intact in situ whereas the equally magnificent Amaravati Stupa was dismantled across multiple museums?",
+      "biasIndicators": [
+        "Early 19th-century European antiquarians routinely removed sculptures before H.H. Cole and the Begums championed in-situ preservation.",
+        "Sculptural interpretations rely on comparing carved panels with later written Jatakas and Pali biographies."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-c12-t4-torana",
+          "x": 175,
+          "y": 215,
+          "radius": 58,
+          "label": "Northern Torana & Shalabhanjika",
+          "detail": "Carved by Vidisha ivory-workers, the gateways pair Buddhist Jataka tales (Vessantara Jataka) with auspicious Shalabhanjika tree-nymph brackets.",
+          "bigSix": "significance",
+          "clue": "Inspect the three curved architraves and side brackets on the left."
+        },
+        {
+          "id": "hs-c12-t4-anda",
+          "x": 344,
+          "y": 205,
+          "radius": 58,
+          "label": "Anda, Harmika & Triple Chhatravali",
+          "detail": "The hemispherical earthen-and-stone anda dome supports the sacred square harmika balcony and triple-umbrella mast (yashti/chhatravali).",
+          "bigSix": "continuity_change",
+          "clue": "Examine the dome profile rising behind the carved gateway."
+        },
+        {
+          "id": "hs-c12-t4-aniconic",
+          "x": 615,
+          "y": 245,
+          "radius": 56,
+          "label": "Aniconic Symbol Vocabulary",
+          "detail": "Early Sanchi artists represented the Buddha symbolically—Bodhi tree (enlightenment), Dharmachakra (First Sermon), and Stupa (Mahaparinibbana).",
+          "bigSix": "evidence",
+          "clue": "Check the Symbolic Vocabulary panel on the right."
+        }
+      ],
+      "bigSix": ["evidence", "significance"]
+    },
+    {
+      "id": "src-c12-tipitaka-therigatha",
+      "title": "Pali Tipitaka, Therigatha & Uttaradhyayana Sutra",
+      "type": "manuscript",
+      "dateLabel": "c. 5th–1st Century BCE (compiled in Sri Lanka c. 1st c. BCE)",
+      "origin": "Ganga Basin & Sri Lankan Palm-Leaf Recensions",
+      "plateId": "sanchi-torana",
+      "excerpt": "Composed orally and written down later in Sri Lanka, the Tipitaka divides monastic rules (Vinaya), discourses (Sutta), and philosophy (Abhidhamma), while the Therigatha preserves poems by bhikkhunis and Jaina Uttaradhyayana Sutra teaches five vows and ahimsa.",
+      "translationNote": "Cross-references Theravada Pali texts with Ardhamagadhi Prakrit Jaina scriptures.",
+      "provenance": "Pali Text Society & Sacred Books of the East canonical editions.",
+      "sourceCitation": "T.W. Rhys Davids & Hermann Oldenberg, Vinaya Texts & Buddhist Suttas (Oxford, 1881–85); K.R. Norman, Elders' Verses II: Therigatha (PTS, 1971).",
+      "reliabilityPrompt": "Why does comparing sculptural relief stories at Sanchi with written Pali Jatakas require careful chronological care?",
+      "biasIndicators": [
+        "Canonical texts were compiled generations after Mahavira and the Buddha by monastic editors.",
+        "Nineteenth-century Western scholars sometimes misread Indian reliefs through classical Greek assumptions until matching Pali texts."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-c12-t4-votive-list",
+          "x": 644,
+          "y": 405,
+          "radius": 48,
+          "label": "Bhikkhus, Bhikkhunis & Lay Donors",
+          "detail": "Votive inscriptions confirm monks, nuns, and artisan guilds personally financed Sanchi balustrades despite monastic ideals of non-possession.",
+          "bigSix": "perspective",
+          "clue": "Read the Votive Inscriptions note at the bottom right."
+        }
+      ],
+      "bigSix": ["perspective", "evidence"]
+    },
+    {
+      "id": "src-c12-puranic-rock-traditions",
+      "title": "Long-Term Sacred Landscapes: Barabar, Deogarh & Ellora",
+      "type": "monument",
+      "dateLabel": "c. 3rd Century BCE–8th Century CE",
+      "origin": "Barabar (Bihar), Deogarh (UP), Ellora (Maharashtra) & Bhimbetka",
+      "plateId": "bhimbetka-rock-shelter",
+      "excerpt": "From Mauryan rock-cut Ajivika caves at Barabar to Gupta-era Vishnu Dashavatara shrine at Deogarh and the 8th-century monolithic Kailasanatha temple carved downward from living rock at Ellora, Indian architecture evolved through patronage and ritual shift.",
+      "translationNote": "Links early rock-shelter traditions with later monolithic cave and structural garbhagriha temples.",
+      "provenance": "ASI Architectural Surveys & UNESCO World Heritage Archives (#243 Ellora, #925 Bhimbetka).",
+      "sourceCitation": "Archaeological Survey of India, Cave Temples of Western India & Ellora (UNESCO WHC #243); James Fergusson & James Burgess (1880).",
+      "reliabilityPrompt": "Why did 19th-century European critics struggle to appreciate multi-armed Hindu deities and dynamic cave carvings at Ellora and Elephanta?",
+      "biasIndicators": [
+        "19th-century European scholars measured Indian sculpture against static classical Greek ideals of anatomy.",
+        "Only surviving stone monuments remain visible, whereas early timber shrines vanished."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-c12-t4-shelter-continuity",
+          "x": 245,
+          "y": 270,
+          "radius": 62,
+          "label": "Rock-Cut & Painted Shelter Heritage",
+          "detail": "Long before structural brick temples, Vindhyan shelters and Mauryan Barabar caves showed enduring sacred engagement with living rock.",
+          "bigSix": "continuity_change",
+          "clue": "Inspect the stratified rock face on the left."
+        }
+      ],
+      "bigSix": ["continuity_change", "perspective"]
+    }
+  ],
+  "corroborations": [
+    {
+      "id": "corr-c12-t4-01",
+      "prompt": "Compare the 19th-century fate of Amaravati Stupa with Sanchi Stupa No. 1.",
+      "sourceIds": ["src-c12-sanchi-begums", "src-c12-tipitaka-therigatha"],
+      "claim": "Claim: Amaravati's sculptures were ruined solely by medieval natural earthquakes, while Sanchi survived by luck alone.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Refuted: Colonial officials hauled away Amaravati's carved slabs to Calcutta, Madras, and London before in-situ conservation, whereas Bhopal's Begums blocked export of Sanchi's originals.",
+          "isCorrect": true,
+          "feedback": "Exact conservation history! H.H. Cole later praised the Begums' policy of keeping original monuments in situ and sending plaster casts.",
+          "bigSixTag": "cause_consequence"
+        },
+        {
+          "id": "opt-b",
+          "text": "Confirmed: Shahjehan Begum sold all four Sanchi gateways to Paris in 1870.",
+          "isCorrect": false,
+          "feedback": "Incorrect. The Begums supplied plaster casts so the original carved sandstone gateways remained at Sanchi.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "CUET-314-U4"
+    },
+    {
+      "id": "corr-c12-t4-02",
+      "prompt": "Evaluate how historians interpret the Shalabhanjika sculpture on Sanchi's gateways.",
+      "sourceIds": ["src-c12-sanchi-begums", "src-c12-puranic-rock-traditions"],
+      "claim": "Claim: Because the woman grasping a tree branch has no direct link to Siddhartha's renunciation, it must have been added by mistake.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Refuted: Early Buddhism absorbed auspicious folk beliefs like yakshi/shalabhanjika fertility motifs alongside serpents and wheels to enrich sacred gateways.",
+          "isCorrect": true,
+          "feedback": "Spot on! Sanchi displays lively cultural synthesis between pre-existing popular traditions and Buddhist iconography.",
+          "bigSixTag": "perspective"
+        },
+        {
+          "id": "opt-b",
+          "text": "Confirmed: Shalabhanjika was actually a portrait of Queen Victoria.",
+          "isCorrect": false,
+          "feedback": "Incorrect. Shalabhanjika is an ancient auspicious Sanskrit sculptural motif carved around the 1st century BCE–CE.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "UPSC-Prelims"
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "chapterId": "c7-p1-ch07-gupta-era",
+  "sparkHook": "Why does Delhi's 6-tonne iron pillar still shine rust-free after 1,600 monsoons, and how did Aryabhata prove Earth spins in 499 CE?",
+  "eraTag": "c. 320–550 CE",
+  "crossLinks": [
+    {
+      "chapterId": "c7-p1-ch06-age-of-reorganisation",
+      "grade": 7,
+      "slug": "age-of-reorganisation",
+      "title": "The Age of Reorganisation",
+      "relation": "Shows how post-Mauryan guilds, Sanskrit prose, and coinage set the stage for Gupta classicism."
+    },
+    {
+      "chapterId": "c7-p2-ch03-empires-6th-10th",
+      "grade": 7,
+      "slug": "empires-and-kingdoms-6th-10th",
+      "title": "Empires and Kingdoms: 6th to 10th Centuries",
+      "relation": "Follows how Nalanda thrived under Harsha and the Palas after the Gupta empire waned."
+    }
+  ],
+  "timeGlitches": [
+    {
+      "id": "c7-gp-tg-01",
+      "statement": "In 499 CE, astronomer Aryabhata published the Aryabhatiya in Kusumapura after inspecting Jupiter through brass telescopes.",
+      "glitchToken": "inspecting Jupiter through brass telescopes",
+      "correction": "Optical telescopes were invented over a millennium later; Aryabhata worked with naked-eye gnomon shadows, water clocks, and geometry.",
+      "eraLabel": "499 CE",
+      "takeaway": "Aryabhata calculated Earth's rotation and eclipse geometry mathematically without optical telescopes.",
+      "examFact": "Aryabhatiya (499 CE) covered arithmetic, algebra, trigonometry (jyā), and planetary astronomy.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c7-gp-tg-02",
+      "statement": "Around 400 CE, artisans coated the Mehrauli Iron Pillar in stainless chrome paint to stop Delhi monsoon rust.",
+      "glitchToken": "stainless chrome paint",
+      "correction": "Gupta smiths forge-welded high-phosphorus wrought iron that naturally grew a protective misawite passive film in air.",
+      "eraLabel": "c. 400 CE",
+      "takeaway": "The Mehrauli Iron Pillar resisted rust through ancient phosphorus-rich forge welding, not modern paint.",
+      "examFact": "The pillar's Gupta Brahmi inscription honours King Chandra, widely identified with Chandragupta II.",
+      "bigSixTag": "significance"
+    }
+  ],
+  "dominoChains": [
+    {
+      "id": "c7-gp-dc-01",
+      "title": "Village Grants Sustain Nalanda University",
+      "cause": "Kumaragupta I and later rulers grant tax-free village revenues (agraharas) to Nalanda",
+      "catalyst": "Resident scholars receive free housing, meals, and palm-leaf libraries",
+      "consequence": "Students from China, Tibet, and Southeast Asia study astronomy, logic, and medicine together",
+      "distractors": [
+        "Nalanda closes its gates to all foreign monks",
+        "Paper money replaces agricultural taxes in Bihar"
+      ],
+      "takeaway": "Endowed village revenues funded Nalanda's centuries-long international residential scholarship.",
+      "examFact": "Xuanzang later noted revenues from over 100 endowed villages supported thousands of Nalanda students.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c7-gp-dc-02",
+      "title": "Cross-Checking Court Eulogies",
+      "cause": "Harishena's Prayaga Prashasti celebrates imperial splendour and victories",
+      "catalyst": "Historians pair court poetry with Faxian's eyewitness notes and excavated copper/cowrie finds",
+      "consequence": "A balanced picture emerges showing both elite gold culture and ordinary daily markets",
+      "distractors": [
+        "Every eulogy poem is treated as literal battlefield arithmetic",
+        "Archaeologists stop digging at Gupta settlement mounds"
+      ],
+      "takeaway": "Pairing court inscriptions with foreign travelogues and archaeology exposes both royal ideals and daily realities.",
+      "examFact": "Faxian recorded that ordinary daily purchases in towns used cowrie shells alongside gold dinars for large trade.",
+      "bigSixTag": "evidence"
+    }
+  ],
+  "meanwhileWorld": [
+    {
+      "id": "c7-gp-mw-01",
+      "anchorTitle": "Faxian's Journey & Chandragupta II's Classical Era",
+      "anchorYearLabel": "399–414 CE",
+      "anchorRegion": "Northern India",
+      "prompt": "While Faxian travelled through peaceful Gupta towns (399–414 CE), what unfolded in the Mediterranean world?",
+      "contemporaryMatch": "The Roman Empire permanently splits into Western and Eastern (Byzantine) halves",
+      "distractors": [
+        "Columbus reaches the Caribbean islands",
+        "Ashoka carves Major Rock Edict XIII",
+        "Meiji Japan abolishes feudal domains"
+      ],
+      "takeaway": "Gupta stability in the late 4th–5th century coincided with Rome's division and the rise of Byzantium.",
+      "examFact": "The Western Roman Empire faced severe fragmentation in 410–476 CE while Gupta India flourished.",
+      "bigSixTag": "continuity_change"
+    },
+    {
+      "id": "c7-gp-mw-02",
+      "anchorTitle": "Nalanda Endowments & Aryabhata's Treatise",
+      "anchorYearLabel": "427–499 CE",
+      "anchorRegion": "Bihar / Middle Ganga",
+      "prompt": "During the 5th century CE, as Nalanda grew and Aryabhata wrote in Kusumapura, what threatened both India and Rome?",
+      "contemporaryMatch": "Nomadic Hunnic / Huna confederations press into both Europe and northwestern India",
+      "distractors": [
+        "Harappan merchants export carnelian from Lothal",
+        "British East India Company charters Madras",
+        "Gutenberg prints books in Mainz"
+      ],
+      "takeaway": "Skandagupta repelled early Huna invasions in India just as Hunnic migrations reshaped Europe.",
+      "examFact": "Later Huna waves under Toramana and Mihirakula weakened Gupta authority in the early 6th century CE.",
+      "bigSixTag": "cause_consequence"
+    }
+  ],
+  "broadsheetForges": [
+    {
+      "id": "c7-gp-bf-01",
+      "prompt": "Assemble the 499 CE astronomical bulletin from Kusumapura.",
+      "correctHeadline": "Twenty-Three-Year-Old Scholar Aryabhata Explains Rotating Earth",
+      "correctLocation": "Kusumapura (Pataliputra), Bihar",
+      "correctQuote": "Just as a boat moving forward sees trees slide back, Earth spins past fixed stars.",
+      "headlineDistractors": [
+        "Lothal Sailors Load Carnelian for Oman",
+        "Chola Ward Lottery Draws Thirty Palm Slips"
+      ],
+      "locationDistractors": [
+        "Arikamedu Harbour, Coromandel",
+        "Sanjan Port, Gujarat"
+      ],
+      "quoteDistractors": [
+        "Steatite unicorn stamps sealed corded spice bales.",
+        "Ten-year price averages set Mughal zabt rates."
+      ],
+      "takeaway": "Aryabhata used the clear analogy of a moving boat to explain Earth's axial rotation.",
+      "examFact": "Aryabhatiya (Golapada) introduced relative motion to show why fixed stars appear to move westward.",
+      "bigSixTag": "significance"
+    },
+    {
+      "id": "c7-gp-bf-02",
+      "prompt": "Assemble the 5th-century traveller report from Pataliputra.",
+      "correctHeadline": "Chinese Pilgrim Faxian Praises Free Hospitals and Safe Roads",
+      "correctLocation": "Pataliputra, Magadha",
+      "correctQuote": "Townspeople endow charitable rest-houses offering medicines and food to travellers.",
+      "headlineDistractors": [
+        "Harishena Composes Eulogy at Raigad",
+        "Vernacular Press Act Censures Bengal Papers"
+      ],
+      "locationDistractors": [
+        "Frankfurt Paulskirche, Germany",
+        "Dandi Salt Coast, Gujarat"
+      ],
+      "quoteDistractors": [
+        "Eight ministers oversaw Sahyadri hill garrisons.",
+        "Movable lead type printed Latin sheets."
+      ],
+      "takeaway": "Faxian's travelogue provides an invaluable non-court perspective on Gupta civic welfare.",
+      "examFact": "Faxian spent several years studying Sanskrit and copying monastic rules at Pataliputra and Tamralipti.",
+      "bigSixTag": "perspective"
+    }
+  ],
+  "dilemmaCards": [
+    {
+      "id": "c7-gp-dil-01",
+      "roleTitle": "Samudragupta's Frontier Strategist",
+      "scenario": "Your army defeats twelve southern kings along the eastern coast. Directly governing distant Tamil and Andhra hills from Bihar will drain troops.",
+      "leftChoice": "Reinstate southern rulers in exchange for tribute and peaceful alliances",
+      "rightChoice": "Station permanent northern garrisons in every southern village",
+      "leftEffects": { "legitimacy": 16, "treasury": 14, "stability": 15 },
+      "rightEffects": { "legitimacy": -12, "treasury": -16, "stability": -14 },
+      "historicalPath": "left",
+      "takeaway": "Samudragupta's grahana-moksha diplomacy secured southern tribute without overstretching imperial armies.",
+      "examFact": "Recorded explicitly in Harishena's Prayaga Prashasti on the Allahabad Pillar.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c7-gp-dil-02",
+      "roleTitle": "Nalanda Endowment Trustee",
+      "scenario": "Monks from China and Korea arrive seeking manuscripts while local villagers worry taxes on endowed fields will spike.",
+      "leftChoice": "Use fixed royal agrahara grants to keep tuition free without raising peasant rents",
+      "rightChoice": "Double village grain taxes and close libraries to foreign visitors",
+      "leftEffects": { "legitimacy": 16, "treasury": 4, "stability": 15 },
+      "rightEffects": { "legitimacy": -16, "treasury": -4, "stability": -14 },
+      "historicalPath": "left",
+      "takeaway": "Stable agrahara endowments turned Nalanda into Asia's premier open residential university.",
+      "examFact": "Nalanda operated continuously from the 5th to late 12th century CE.",
+      "bigSixTag": "significance"
+    },
+    {
+      "id": "c7-gp-dil-03",
+      "roleTitle": "Kusumapura Science Patron",
+      "scenario": "Young astronomer Aryabhata argues eclipses come from Earth's and Moon's shadows—challenging traditional folk myths. Should the court support his treatise?",
+      "leftChoice": "Sponsor open mathematical inquiry and preserve Aryabhatiya for future students",
+      "rightChoice": "Suppress geometrical astronomy in court debates",
+      "leftEffects": { "legitimacy": 18, "treasury": 6, "stability": 14 },
+      "rightEffects": { "legitimacy": -16, "treasury": -4, "stability": -10 },
+      "historicalPath": "left",
+      "takeaway": "Patronage of empirical observation made Gupta India a landmark of global mathematics and astronomy.",
+      "examFact": "Aryabhata's works were later translated into Arabic as Zij al-Arjabhad, spreading Indian numerals worldwide.",
+      "bigSixTag": "significance"
+    }
+  ]
+}

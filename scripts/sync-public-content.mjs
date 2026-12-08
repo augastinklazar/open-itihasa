@@ -38,6 +38,15 @@ function copyDirRecursive(src, dest) {
   return count;
 }
 
+function readJsonSafe(filePath) {
+  if (!fs.existsSync(filePath)) return null;
+  try {
+    return JSON.parse(fs.readFileSync(filePath, 'utf8'));
+  } catch {
+    return null;
+  }
+}
+
 resetDir(CONTENT_DEST);
 resetDir(MAPS_DEST);
 resetDir(MEDIA_DEST);
@@ -74,6 +83,15 @@ if (fs.existsSync(platesSrc)) {
   }
 }
 
+// Load syllabus metadata for fallback statusNote / edition_status enrichment
+const syllabusById = new Map();
+const ncertSyllabus = readJsonSafe(path.join(CONTENT_SRC, 'syllabi', 'ncert-2026-27.json'));
+if (ncertSyllabus && Array.isArray(ncertSyllabus.chapters)) {
+  for (const ch of ncertSyllabus.chapters) {
+    if (ch && ch.id) syllabusById.set(ch.id, ch);
+  }
+}
+
 // Emit meta.json alongside meta.yaml in public/ and build chapters-index.json
 const chaptersIndex = [];
 const chaptersDestRoot = path.join(CONTENT_DEST, 'chapters');
@@ -85,30 +103,54 @@ if (fs.existsSync(chaptersDestRoot)) {
       if (!slugDir.isDirectory()) continue;
       const chapPath = path.join(gradePath, slugDir.name);
       const metaYamlPath = path.join(chapPath, 'meta.yaml');
-      if (fs.existsSync(metaYamlPath)) {
-        const parsed = yaml.load(fs.readFileSync(metaYamlPath, 'utf8'));
-        if (parsed && typeof parsed === 'object') {
-          fs.writeFileSync(
-            path.join(chapPath, 'meta.json'),
-            JSON.stringify(parsed, null, 2) + '\n',
-            'utf8',
-          );
-          chaptersIndex.push({
-            id: parsed.id,
-            slug: parsed.slug || slugDir.name,
-            grade: parsed.grade,
-            title: parsed.title,
-            chapterNumber: parsed.chapterNumber,
-            theme: parsed.theme,
-            era: parsed.era,
-            edition_status: parsed.edition_status,
-            syllabus_track: parsed.syllabus_track,
-            archetypes: parsed.archetypes || [],
-            plateIds: parsed.plateIds || [],
-            examTags: parsed.examTags || [],
-          });
-        }
-      }
+      if (!fs.existsSync(metaYamlPath)) continue;
+
+      const parsed = yaml.load(fs.readFileSync(metaYamlPath, 'utf8'));
+      if (!parsed || typeof parsed !== 'object') continue;
+
+      fs.writeFileSync(
+        path.join(chapPath, 'meta.json'),
+        JSON.stringify(parsed, null, 2) + '\n',
+        'utf8',
+      );
+
+      const syllabusEntry = parsed.id ? syllabusById.get(parsed.id) : undefined;
+      const hasLessons = fs.existsSync(path.join(chapPath, 'lessons.json'));
+      const unitOverrides = readJsonSafe(path.join(chapPath, 'unit_overrides.json'));
+      const crossLinks = Array.isArray(unitOverrides?.crossLinks)
+        ? unitOverrides.crossLinks.map((link) => ({
+            chapterId: link.chapterId,
+            grade: link.grade,
+            slug: link.slug,
+            title: link.title,
+            relation: link.relation,
+          }))
+        : [];
+      const statusNote = parsed.statusNote ?? syllabusEntry?.statusNote;
+      const editionStatus = parsed.edition_status ?? syllabusEntry?.edition_status ?? 'active';
+      const contentAdvisoryRequired = Boolean(parsed.content_advisory?.required);
+
+      chaptersIndex.push({
+        id: parsed.id,
+        slug: parsed.slug || slugDir.name,
+        grade: parsed.grade,
+        title: parsed.title,
+        subtitle: parsed.subtitle || '',
+        chapterNumber: parsed.chapterNumber,
+        theme: parsed.theme,
+        era: parsed.era,
+        region: parsed.region || '',
+        edition_status: editionStatus,
+        ...(statusNote ? { statusNote } : {}),
+        syllabus_track: parsed.syllabus_track,
+        archetypes: parsed.archetypes || [],
+        plateIds: parsed.plateIds || [],
+        examTags: parsed.examTags || [],
+        hasLessons,
+        contentAdvisoryRequired,
+        sparkHook: typeof unitOverrides?.sparkHook === 'string' ? unitOverrides.sparkHook : '',
+        crossLinks,
+      });
     }
   }
 }
@@ -116,7 +158,7 @@ if (fs.existsSync(chaptersDestRoot)) {
 chaptersIndex.sort((a, b) => (a.grade - b.grade) || String(a.slug).localeCompare(String(b.slug)));
 fs.writeFileSync(
   path.join(CONTENT_DEST, 'chapters-index.json'),
-  JSON.stringify({ version: '2026-27.1', chapters: chaptersIndex }, null, 2) + '\n',
+  JSON.stringify({ version: '2026-27.2', chapters: chaptersIndex }, null, 2) + '\n',
   'utf8',
 );
 

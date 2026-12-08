@@ -1,9 +1,10 @@
 <script lang="ts">
   interface Props {
     beatIndex?: number;
+    slug?: string;
   }
 
-  let { beatIndex = 0 }: Props = $props();
+  let { beatIndex = 0, slug: _slug = '' }: Props = $props();
 
   const step = $derived(Math.max(0, Math.floor(beatIndex)));
   const row1Opacity = $derived(step >= 0 ? 1 : 0.35);
@@ -153,7 +154,7 @@
   }
 
   .euphrates-canals {
-    transition: opacity 450ms ease-out;
+    transition: opacity 420ms var(--ease-effects, cubic-bezier(0.2, 0, 0, 1));
   }
 
   .canal-shimmer {

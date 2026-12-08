@@ -1,0 +1,94 @@
+{
+  "chapterId": "c7-p1-ch06-age-of-reorganisation",
+  "events": [
+    {
+      "id": "ev-reorg-shunga",
+      "year": -185,
+      "yearLabel": "c. 185–73 BCE",
+      "title": "Shunga Realm & Bharhut–Sanchi Stone Art",
+      "summary": "Following Mauryan decline, Shunga patrons and craft guilds expand Bharhut and Sanchi stupas in carved sandstone.",
+      "region": "Central & Northern India",
+      "bigSix": ["continuity_change"],
+      "plateId": "sanchi-torana"
+    },
+    {
+      "id": "ev-reorg-heliodorus",
+      "year": -113,
+      "yearLabel": "c. 113 BCE",
+      "title": "Heliodorus Erects the Besnagar Garudadhwaja Pillar",
+      "summary": "Indo-Greek envoy Heliodorus of Taxila dedicates a Prakrit inscription at Vidisha praising Vasudeva.",
+      "region": "Vidisha, Madhya Pradesh",
+      "bigSix": ["perspective", "evidence"]
+    },
+    {
+      "id": "ev-reorg-kharavela-satavahana",
+      "year": -50,
+      "yearLabel": "1st Century BCE – 2nd Century CE",
+      "title": "Kharavela of Kalinga & Satavahanas of the Deccan",
+      "summary": "Kharavela records public works at Hathigumpha while Satavahana rulers like Gautamiputra Satakarni anchor Deccan trade.",
+      "region": "Odisha & Maharashtra/Andhra",
+      "bigSix": ["evidence", "significance"]
+    },
+    {
+      "id": "ev-reorg-kushan-sangam",
+      "year": 127,
+      "yearLabel": "c. 1st–3rd Century CE",
+      "title": "Kanishka's Kushan Empire & Sangam Tamil Kingdoms",
+      "summary": "Kushans foster Gandhara and Mathura art on the Silk Road while Cheras, Cholas (Kallanai), and Pandyas trade pepper with Rome.",
+      "region": "Northwest, Gangetic Plain & Tamilakam",
+      "bigSix": ["continuity_change", "significance"],
+      "plateId": "chola-nataraja-bronze"
+    },
+    {
+      "id": "ev-reorg-rudradaman",
+      "year": 150,
+      "yearLabel": "c. 150 CE",
+      "title": "Rudradaman's Sanskrit Junagadh Inscription",
+      "summary": "Shaka ruler Rudradaman I repairs the storm-breached Sudarshana Lake dam using state funds without extra forced labour.",
+      "region": "Saurashtra (Gujarat)",
+      "bigSix": ["evidence", "cause_consequence"]
+    }
+  ],
+  "motifMatches": [
+    {
+      "id": "mm-reorg-01",
+      "prompt": "Match the post-Mauryan epigraph to its historical breakthrough",
+      "leftItem": "Junagadh Rock Inscription (150 CE)",
+      "rightItem": "Rudradaman I's classical Sanskrit record of repairing Sudarshana dam",
+      "eraLabel": "2nd Century CE",
+      "explanation": "Carved on the same Junagadh boulder as Ashoka's edicts, Rudradaman's text is a milestone in Sanskrit prose.",
+      "plateId": "sanchi-torana"
+    },
+    {
+      "id": "mm-reorg-02",
+      "prompt": "Match the Sangam engineering landmark to its Chola ruler",
+      "leftItem": "Kallanai (Grand Anicut) on Kaveri",
+      "rightItem": "Karikala Chola's stone flood-diversion dam in Tamilakam",
+      "eraLabel": "c. 2nd Century CE",
+      "explanation": "Built across the Kaveri river using heavy stone masonry, Kallanai irrigated the delta for nearly two millennia.",
+      "plateId": "chola-nataraja-bronze"
+    }
+  ],
+  "continuityCards": [
+    {
+      "id": "cc-reorg-01",
+      "theme": "Civic Maintenance of Sudarshana Lake",
+      "statement": "Built under the Mauryas and repaired in 150 CE by Shaka ruler Rudradaman (and later under the Guptas), Sudarshana Lake shows continuous hydraulic care across dynasties.",
+      "classification": "continuity",
+      "periodStart": "300 BCE",
+      "periodEnd": "455 CE",
+      "evidence": "Recorded side by side on the Girnar/Junagadh rock face.",
+      "bigSix": "continuity_change"
+    },
+    {
+      "id": "cc-reorg-02",
+      "theme": "Sculptural Shift to Iconic Buddha Figures",
+      "statement": "While early Sanchi art used symbols (wheel, footprints), Kushan-era Gandhara and Mathura workshops pioneered sculpted human images of the Buddha.",
+      "classification": "change",
+      "periodStart": "100 BCE",
+      "periodEnd": "200 CE",
+      "evidence": "Greco-Roman drapery in Gandhara schist vs warm indigenous Mathura red sandstone.",
+      "bigSix": "evidence"
+    }
+  ]
+}

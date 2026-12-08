@@ -1,0 +1,95 @@
+{
+  "chapterId": "c7-p2-ch03-empires-6th-10th",
+  "events": [
+    {
+      "id": "ev-ek-harsha",
+      "year": 606,
+      "yearLabel": "606–647 CE",
+      "title": "Harshavardhana Rules From Kannauj",
+      "summary": "Pushyabhuti ruler Harsha unites northern Ganga plains, patronizes Banabhatta, and hosts Tang pilgrim Xuanzang.",
+      "region": "Kannauj & Northern India",
+      "bigSix": ["significance", "evidence"],
+      "plateId": "nalanda-gupta-coin"
+    },
+    {
+      "id": "ev-ek-aihole-pallava",
+      "year": 634,
+      "yearLabel": "634 CE",
+      "title": "Pulakeshin II's Aihole Prashasti & Pallava Mamallapuram",
+      "summary": "Chalukya king Pulakeshin II halts Harsha at the Narmada while Pallava rulers carve Mamallapuram's stone temples.",
+      "region": "Deccan & Coromandel Coast",
+      "bigSix": ["cause_consequence", "evidence"]
+    },
+    {
+      "id": "ev-ek-ellora",
+      "year": 760,
+      "yearLabel": "c. 756–773 CE",
+      "title": "Rashtrakuta Krishna I Carves Ellora Kailasanatha",
+      "summary": "Former Chalukya samantas, the Rashtrakutas create the monolithic Cave 16 temple at Ellora out of solid basalt.",
+      "region": "Manyakheta & Ellora (Maharashtra)",
+      "bigSix": ["continuity_change", "significance"]
+    },
+    {
+      "id": "ev-ek-tripartite",
+      "year": 800,
+      "yearLabel": "c. 780–900 CE",
+      "title": "Tripartite Struggle & Founding of Vikramashila",
+      "summary": "Gurjara-Pratiharas, Palas (Dharmapala, founder of Vikramashila), and Rashtrakutas contest Kannauj.",
+      "region": "Kannauj, Bengal & Deccan",
+      "bigSix": ["cause_consequence"],
+      "plateId": "nalanda-gupta-coin"
+    },
+    {
+      "id": "ev-ek-uttaramerur",
+      "year": 919,
+      "yearLabel": "919–921 CE",
+      "title": "Parantaka I's Uttaramerur Kudavolai Charters",
+      "summary": "Chola village inscriptions formalize 30-ward pot-ticket elections and Tank/Garden committees with strict audit rules.",
+      "region": "Kanchipuram / Chola Heartland",
+      "bigSix": ["evidence", "continuity_change"],
+      "plateId": "chola-nataraja-bronze"
+    }
+  ],
+  "motifMatches": [
+    {
+      "id": "mm-ek-01",
+      "prompt": "Match the early medieval monument to its patron dynasty",
+      "leftItem": "Kailasanatha Temple (Ellora Cave 16)",
+      "rightItem": "Rashtrakuta King Krishna I (monolithic top-down basalt carving)",
+      "eraLabel": "8th Century CE",
+      "explanation": "Carved downward from a single cliff face, Cave 16 stands in UNESCO WHC #243 alongside Buddhist and Jain caves.",
+      "plateId": "chola-nataraja-bronze"
+    },
+    {
+      "id": "mm-ek-02",
+      "prompt": "Match the local governance system to its primary epigraph",
+      "leftItem": "Kudavolai Palm-Leaf Pot Ballot",
+      "rightItem": "Uttaramerur Inscriptions of Chola King Parantaka I (919–921 CE)",
+      "eraLabel": "10th Century CE",
+      "explanation": "Eligible ward nominees' palm-leaf tickets were drawn by a child from a pot to populate administrative variyams.",
+      "plateId": "chola-nataraja-bronze"
+    }
+  ],
+  "continuityCards": [
+    {
+      "id": "cc-ek-01",
+      "theme": "Samanta Lords Founding New Dynasties",
+      "statement": "Subordinate regional chiefs (samantas) like the Rashtrakutas under Chalukyas gathered wealth and soldiers until they declared independent empires.",
+      "classification": "change",
+      "periodStart": "6th Century CE",
+      "periodEnd": "10th Century CE",
+      "evidence": "Dantidurga performed the hiranyagarbha ritual to assert sovereign Rashtrakuta kingship.",
+      "bigSix": "cause_consequence"
+    },
+    {
+      "id": "cc-ek-02",
+      "theme": "Enduring Monastic Learning in Eastern India",
+      "statement": "Despite political wars for Kannauj, rulers continuously endowed Nalanda and expanded scholarly networks through Pala Vikramashila.",
+      "classification": "continuity",
+      "periodStart": "5th Century CE",
+      "periodEnd": "12th Century CE",
+      "evidence": "Harsha's endowments, Xuanzang's 7th-century stay, and Dharmapala's Vikramashila foundation.",
+      "bigSix": "continuity_change"
+    }
+  ]
+}

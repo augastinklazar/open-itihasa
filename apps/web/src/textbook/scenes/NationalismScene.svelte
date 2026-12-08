@@ -1,9 +1,10 @@
 <script lang="ts">
   interface Props {
     beatIndex?: number;
+    slug?: string;
   }
 
-  let { beatIndex = 0 }: Props = $props();
+  let { beatIndex = 0, slug: _slug = '' }: Props = $props();
 
   const step = $derived(Math.max(0, Math.floor(beatIndex)));
   // Route path total length ~260; reveal progressively across beats
@@ -152,7 +153,7 @@
   }
 
   .march-arc {
-    transition: stroke-dashoffset 600ms cubic-bezier(0.23, 1, 0.32, 1);
+    transition: stroke-dashoffset 560ms var(--ease-spring-spatial, cubic-bezier(0.34, 1.45, 0.64, 1));
   }
 
   .salt-pans {

@@ -1,9 +1,10 @@
 <script lang="ts">
   interface Props {
     beatIndex?: number;
+    slug?: string;
   }
 
-  let { beatIndex = 0 }: Props = $props();
+  let { beatIndex = 0, slug: _slug = '' }: Props = $props();
 
   const step = $derived(Math.max(0, Math.floor(beatIndex)));
   const reservoirShiftY = $derived(Math.max(0, 22 - Math.min(step, 3) * 7));
@@ -215,7 +216,8 @@
   }
 
   .reservoir-water {
-    transition: transform 600ms cubic-bezier(0.23, 1, 0.32, 1), opacity 450ms ease-out;
+    transition: transform 560ms var(--ease-spring-spatial, cubic-bezier(0.34, 1.45, 0.64, 1)),
+      opacity 420ms var(--ease-effects, cubic-bezier(0.2, 0, 0, 1));
   }
 
   .reservoir-ripple {
@@ -223,7 +225,7 @@
   }
 
   .lower-town {
-    transition: opacity 450ms ease-out;
+    transition: opacity 420ms var(--ease-effects, cubic-bezier(0.2, 0, 0, 1));
   }
 
   .dock-tide {
@@ -231,7 +233,7 @@
   }
 
   .lothal-boat {
-    transition: transform 600ms cubic-bezier(0.23, 1, 0.32, 1);
+    transition: transform 560ms var(--ease-spring-spatial, cubic-bezier(0.34, 1.45, 0.64, 1));
   }
 
   .lothal-boat-bob {

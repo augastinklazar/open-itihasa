@@ -1,0 +1,194 @@
+{
+  "chapterId": "c10-ch01-nationalism-europe",
+  "sparkHook": "When 831 elected deputies drafted a German constitution in 1848, why did a king refuse the crown—and how did Bismarck's armies unify Germany twenty-two years later?",
+  "eraTag": "1789–1914 CE",
+  "crossLinks": [
+    {
+      "chapterId": "c10-ch02-nationalism-india",
+      "grade": 10,
+      "slug": "nationalism-in-india",
+      "title": "Nationalism in India",
+      "relation": "Contrasts European state-led unification with anti-colonial mass Satyagraha in India."
+    },
+    {
+      "chapterId": "c10-ch05-print-culture",
+      "grade": 10,
+      "slug": "print-culture-modern-world",
+      "title": "Print Culture and the Modern World",
+      "relation": "Traces how newspapers and cheap pamphlets spread 1789 and 1848 revolutionary ideas."
+    }
+  ],
+  "timeGlitches": [
+    {
+      "id": "c10-eu-tg-01",
+      "statement": "In May 1848, 831 elected German deputies debated the Paulskirche Constitution over live transatlantic telegraph video.",
+      "glitchToken": "live transatlantic telegraph video",
+      "correction": "Deputies debated face to face inside Frankfurt's St. Paul's Church while printed pamphlets spread news across Europe.",
+      "eraLabel": "1848 CE",
+      "takeaway": "Print broadsheets and rail lines carried 1848 revolutionary debates rapidly across continental cities.",
+      "examFact": "The Frankfurt Parliament adopted the Frankfurter Reichsverfassung on 28 March 1849.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c10-eu-tg-02",
+      "statement": "At the 1815 Congress of Vienna, conservative monarchies crowned Giuseppe Mazzini lifelong president of a united Italian republic.",
+      "glitchToken": "crowned Giuseppe Mazzini lifelong president",
+      "correction": "The 1815 Treaty of Vienna restored conservative dynasties; Mazzini later founded Young Italy in 1831 while in exile.",
+      "eraLabel": "1815 CE",
+      "takeaway": "Metternich's 1815 Vienna settlement suppressed republicanism, pushing nationalists like Mazzini underground.",
+      "examFact": "Mazzini founded Young Italy in 1831 to work toward a unified Italian republic.",
+      "bigSixTag": "continuity_change"
+    }
+  ],
+  "dominoChains": [
+    {
+      "id": "c10-eu-dc-01",
+      "title": "From Customs Union to State Unification",
+      "cause": "Over thirty tariff barriers slow trade across German principalities",
+      "catalyst": "Prussia leads the 1834 Zollverein customs union and builds rail links",
+      "consequence": "Shared commercial networks strengthen calls for political unification",
+      "distractors": [
+        "Vienna monarchs abolish all internal border posts voluntarily",
+        "France bans German merchants from buying silk"
+      ],
+      "takeaway": "The 1834 Zollverein fused economic interests decades before Bismarck unified Germany politically.",
+      "examFact": "The Zollverein eliminated internal tariffs and cut currencies from over thirty down to two.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c10-eu-dc-02",
+      "title": "Why Balkan Nationalism Sparked War",
+      "cause": "Ottoman power weakens across southeastern Europe's diverse provinces",
+      "catalyst": "Slavic states seek territory while Great Powers vie for influence",
+      "consequence": "Interlocking alliances turn Balkan clashes into World War I in 1914",
+      "distractors": [
+        "Balkan kingdoms adopt the 1849 Frankfurt Constitution peacefully",
+        "Britain sells Sardinia to the Habsburg Empire"
+      ],
+      "takeaway": "When nationalism turned expansionist after 1871, rival empires made the Balkans explosive.",
+      "examFact": "Great Power rivalry among Russia, Germany, England, and Austria-Hungary intensified Balkan crises.",
+      "bigSixTag": "cause_consequence"
+    }
+  ],
+  "meanwhileWorld": [
+    {
+      "id": "c10-eu-mw-01",
+      "anchorTitle": "Frankfurt Paulskirche Liberal Assembly",
+      "anchorYearLabel": "1848 CE",
+      "anchorRegion": "Frankfurt & Central Europe",
+      "prompt": "In 1848, as liberal deputies drafted constitutions in Frankfurt, what was unfolding across India?",
+      "contemporaryMatch": "Dalhousie's East India Company expands annexations via the Doctrine of Lapse",
+      "distractors": [
+        "Gandhi leads the 240-mile Dandi Salt March",
+        "Ashoka carves Rock Edict XIII at Girnar",
+        "Harappan merchants build Lothal's brick dock"
+      ],
+      "takeaway": "While 1848 revolutions challenged European monarchies, British company rule expanded in India before 1857.",
+      "examFact": "1848 saw revolutions across France, Germany, Italy, and the Habsburg Empire.",
+      "bigSixTag": "continuity_change"
+    },
+    {
+      "id": "c10-eu-mw-02",
+      "anchorTitle": "Proclamation of the German Empire at Versailles",
+      "anchorYearLabel": "1871 CE",
+      "anchorRegion": "Versailles / Berlin",
+      "prompt": "In 1871, as Bismarck proclaimed the German Empire, what transformation was underway in Japan?",
+      "contemporaryMatch": "The Meiji government abolishes feudal domains and builds modern railways",
+      "distractors": [
+        "Gutenberg tests lead alloy type in Mainz",
+        "Uruk scribes press barley tallies onto wet clay",
+        "Marc Bloch publishes Feudal Society in Paris"
+      ],
+      "takeaway": "Both Bismarck's Germany and Meiji Japan pursued rapid state-led industrial and military consolidation.",
+      "examFact": "Meiji leaders later studied Prussia's constitution closely when drafting Japan's 1889 Constitution.",
+      "bigSixTag": "significance"
+    }
+  ],
+  "broadsheetForges": [
+    {
+      "id": "c10-eu-bf-01",
+      "prompt": "Assemble the March 1849 Frankfurt Parliament headline.",
+      "correctHeadline": "Paulskirche Deputies Pass Constitution With Fundamental Rights",
+      "correctLocation": "Frankfurt am Main, German Confederation",
+      "correctQuote": "Citizens claim equality before law, press freedom, and an elected Volkshaus.",
+      "headlineDistractors": [
+        "Salt March Volunteers Reach Dandi Coast",
+        "Uruk Stewards Audit Temple Barley Rations"
+      ],
+      "locationDistractors": [
+        "Nagpur, Central Provinces",
+        "Arikamedu, Coromandel Coast"
+      ],
+      "quoteDistractors": [
+        "Seventy-eight marchers boiled sea water for salt.",
+        "Clay cylinder seals guarded temple barley stores."
+      ],
+      "takeaway": "The 1849 Paulskirche Charter anchored Germany's democratic constitutional tradition despite royal rejection.",
+      "examFact": "The Frankfurter Reichsverfassung of 28 March 1849 later inspired both the 1919 and 1949 German constitutions.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c10-eu-bf-02",
+      "prompt": "Assemble the March 1861 Italian unification bulletin.",
+      "correctHeadline": "Victor Emmanuel II Proclaimed King of United Italy",
+      "correctLocation": "Turin, Kingdom of Piedmont-Sardinia",
+      "correctQuote": "Cavour's alliances and Garibaldi's volunteers bridge north and south.",
+      "headlineDistractors": [
+        "Vernacular Press Act Targets Indian Weeklies",
+        "Tang Monks Stamp the Diamond Sutra Scroll"
+      ],
+      "locationDistractors": [
+        "Dunhuang Cave 17, Gansu",
+        "Kheda District, Gujarat"
+      ],
+      "quoteDistractors": [
+        "Woodblocks inked seven mulberry sheets at dawn.",
+        "Four-anna dues opened Congress to every province."
+      ],
+      "takeaway": "Italian unification combined parliamentary diplomacy in Turin with popular volunteer campaigns in the south.",
+      "examFact": "Venetia joined Italy in 1866 and Rome became the capital in 1870–1871.",
+      "bigSixTag": "significance"
+    }
+  ],
+  "dilemmaCards": [
+    {
+      "id": "c10-eu-dil-01",
+      "roleTitle": "1848 Frankfurt Deputy",
+      "scenario": "Artisans demand social protections while conservative states threaten troops. Should your assembly enforce parliamentary rights or compromise with princes?",
+      "leftChoice": "Enact the fundamental rights charter and seek civic backing",
+      "rightChoice": "Drop civil rights clauses to appease hereditary princes",
+      "leftEffects": { "legitimacy": 16, "treasury": -4, "stability": 6 },
+      "rightEffects": { "legitimacy": -16, "treasury": 8, "stability": -10 },
+      "historicalPath": "left",
+      "takeaway": "The Paulskirche deputies enacted the Grundrechte in March 1849, creating a lasting constitutional benchmark.",
+      "examFact": "Prussia's king rejected the crown, yet the 1849 fundamental rights catalogue endured.",
+      "bigSixTag": "perspective"
+    },
+    {
+      "id": "c10-eu-dil-02",
+      "roleTitle": "1848 Women's Club Editor",
+      "scenario": "Your women's association ran relief drives and political clubs in 1848, yet Paulskirche denies you the vote. How do you respond?",
+      "leftChoice": "Publish feminist petitions demanding equal political citizenship",
+      "rightChoice": "Accept permanent exclusion from public debate silently",
+      "leftEffects": { "legitimacy": 15, "treasury": -2, "stability": 8 },
+      "rightEffects": { "legitimacy": -14, "treasury": 4, "stability": -6 },
+      "historicalPath": "left",
+      "takeaway": "Writers like Louise Otto-Peters launched women's newspapers in 1848–49 to contest suffrage exclusion.",
+      "examFact": "Even liberal assemblies remained divided over extending political rights to women.",
+      "bigSixTag": "perspective"
+    },
+    {
+      "id": "c10-eu-dil-03",
+      "roleTitle": "1834 Rhineland Merchant",
+      "scenario": "Crossing thirty German customs borders triples freight prices for your cloth. Will you join Prussia's Zollverein or defend local tolls?",
+      "leftChoice": "Back the Zollverein to abolish internal tariffs and align railways",
+      "rightChoice": "Maintain separate town tolls at every river bridge",
+      "leftEffects": { "legitimacy": 12, "treasury": 16, "stability": 12 },
+      "rightEffects": { "legitimacy": -10, "treasury": -14, "stability": -8 },
+      "historicalPath": "left",
+      "takeaway": "Lowering customs walls turned fragmented German towns into an integrated industrial market.",
+      "examFact": "Economist Friedrich List argued the Zollverein would bind German states into a shared nation.",
+      "bigSixTag": "cause_consequence"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "chapterId": "c12-t08-peasants-zamindars-state",
+  "events": [
+    {
+      "id": "ev-c12-t8-dahsala",
+      "year": 1580,
+      "yearLabel": "1580 CE",
+      "title": "Todar Mal Introduces the Dahsala Revenue System",
+      "summary": "Diwan Raja Todar Mal establishes a ten-year crop yield and price average schedule (zabt) measured with bamboo jaribs to fix cash jama.",
+      "region": "North India (Core Subahs)",
+      "bigSix": ["cause_consequence", "significance"],
+      "plateId": "mughal-ain-miniature"
+    },
+    {
+      "id": "ev-c12-t8-ain",
+      "year": 1598,
+      "yearLabel": "1598 CE",
+      "title": "Abu'l Fazl Completes the Ain-i-Akbari",
+      "summary": "After five painstaking revisions, Abu'l Fazl finishes Book III of the Akbarnama—mapping Polaj, Parauti, Chachar, and Banjar lands and zamindar troops.",
+      "region": "Lahore / Agra",
+      "bigSix": ["evidence", "significance"],
+      "plateId": "mughal-ain-miniature"
+    },
+    {
+      "id": "ev-c12-t8-new-crops",
+      "year": 1605,
+      "yearLabel": "Early 17th Century CE",
+      "title": "Columbian Exchange Crops Spread Across Villages",
+      "summary": "Maize (makka), tomatoes, potatoes, chillies, pineapple, and tobacco—the latter noted at Akbar's court in 1604—enter Indian village fields.",
+      "region": "Pan-Indian Countryside",
+      "bigSix": ["continuity_change"]
+    },
+    {
+      "id": "ev-c12-t8-careri",
+      "year": 1690,
+      "yearLabel": "c. 1690 CE",
+      "title": "Giovanni Careri Tracks Global Silver Into India",
+      "summary": "Italian traveller documents vast shipments of European and American silver pouring into Mughal India to purchase cotton textiles and cash crops.",
+      "region": "Surat & Mughal Ports",
+      "bigSix": ["cause_consequence", "evidence"]
+    }
+  ],
+  "motifMatches": [
+    {
+      "id": "mm-c12-t8-01",
+      "prompt": "Match the Ain-i-Akbari land category to its fallow cycle",
+      "leftItem": "Polaj vs. Chachar vs. Banjar",
+      "rightItem": "Cultivated annually vs. Fallow 3–4 years vs. Uncultivated 5+ years",
+      "eraLabel": "c. 1598 CE",
+      "explanation": "Graded land categories prevented crushing newly reclaimed or fallow fields under full annual Polaj tax rates.",
+      "plateId": "mughal-ain-miniature"
+    },
+    {
+      "id": "mm-c12-t8-02",
+      "prompt": "Match the Mughal peasant status to its rural mobility",
+      "leftItem": "Khud-kashta vs. Pahi-kashta",
+      "rightItem": "Resident village cultivators vs. non-resident cultivators farming land in another village on contract",
+      "eraLabel": "16th–17th Century CE",
+      "explanation": "Abundant uncultivated land meant pahi-kashta farmers could negotiate lower revenue terms elsewhere if pressed too hard."
+    }
+  ],
+  "continuityCards": [
+    {
+      "id": "cc-c12-t8-01",
+      "theme": "Cash Monetisation & Jins-i-Kamil Crops",
+      "statement": "Silver bullion inflows from global trade encouraged Mughal states to assess taxes in silver rupiyas and peasants to grow high-value cash crops alongside food grains.",
+      "classification": "change",
+      "periodStart": "1556 CE",
+      "periodEnd": "1707 CE",
+      "evidence": "Ain-i-Akbari dastur tables list cash rates per bigha for cotton, sugarcane, indigo, and oilseeds.",
+      "bigSix": "cause_consequence"
+    },
+    {
+      "id": "cc-c12-t8-02",
+      "theme": "Village Panchayat & Patwari Community Autonomy",
+      "statement": "Despite imperial mansabdars and zamindars above them, village panchayats and headmen (muqaddams) continued managing shared bunds, caste rules, and community funds.",
+      "classification": "continuity",
+      "periodStart": "1550 CE",
+      "periodEnd": "1750 CE",
+      "evidence": "Rajasthani and Marathi pargana documents show elders pooling common village funds for flood repair and hospitality.",
+      "bigSix": "continuity_change"
+    }
+  ]
+}

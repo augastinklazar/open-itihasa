@@ -1,0 +1,217 @@
+{
+  "chapterId": "c8-p2-ch03-indian-architecture",
+  "sources": [
+    {
+      "id": "src-c8p2c3-sanchi-guilds",
+      "title": "Sanchi Stupa No. 1 Northern Torana & Guild Patronage Inscriptions (c. 100 BCE–50 CE)",
+      "type": "monument",
+      "dateLabel": "c. 100 BCE – 50 CE",
+      "origin": "Sanchi / Vidisha, Madhya Pradesh",
+      "plateId": "sanchi-torana",
+      "excerpt": "Carved in sandstone around the brick-and-stone hemispherical anda dome, the four torana gateways at Sanchi carry hundreds of short Brahmi donative inscriptions. One celebrated inscription on the southern gateway records that ivory carvers from nearby Vidisha executed the stone relief carving.",
+      "translationNote": "Clean-room synthesis of ASI Sanchi epigraphic survey and architectural elevation.",
+      "provenance": "UNESCO World Heritage Site #524; Archaeological Survey of India Vidisha-Sanchi epigraphic corpus.",
+      "sourceCitation": "John Marshall & Alfred Foucher, The Monuments of Sanchi (ASI, 1940); UNESCO WHC Dossier #524.",
+      "reliabilityPrompt": "What do hundreds of small donor inscriptions on Sanchi's railings and gateways prove about who paid for early Buddhist monuments?",
+      "biasIndicators": [
+        "Short donor labels preserve names and guilds (ivory workers, merchants, nuns) without explaining doctrinal debates.",
+        "Early colonial surveys initially overlooked collective artisan donations."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-c8p2c3-torana",
+          "x": 172,
+          "y": 170,
+          "radius": 42,
+          "label": "Three Curved Torana Architraves",
+          "detail": "Volute spiral crossbeams imitate earlier timber carpentry translated permanently into Vidisha sandstone.",
+          "bigSix": "continuity_change",
+          "clue": "Inspect carved timber-to-stone forms"
+        },
+        {
+          "id": "hs-c8p2c3-anda",
+          "x": 344,
+          "y": 240,
+          "radius": 44,
+          "label": "Hemispherical Anda & Harmika",
+          "detail": "The brick core was encased in stone and crowned with a square harmika fence and triple chhatravali umbrella.",
+          "bigSix": "evidence",
+          "clue": "Examine stupa dome structure"
+        },
+        {
+          "id": "hs-c8p2c3-symbols",
+          "x": 635,
+          "y": 190,
+          "radius": 40,
+          "label": "Aniconic Narrative Symbols",
+          "detail": "Early Sanchi reliefs represent the Buddha symbolically via the Dharmachakra wheel, Bodhi tree, and empty throne.",
+          "bigSix": "significance",
+          "clue": "Check symbolic vocabulary"
+        }
+      ],
+      "bigSix": ["evidence", "continuity_change", "significance"]
+    },
+    {
+      "id": "src-c8p2c3-thanjavur-vimana",
+      "title": "Brihadisvara Temple Thanjavur Granite Elevation & Epigraphic Survey (1010 CE)",
+      "type": "monument",
+      "dateLabel": "c. 1010 CE",
+      "origin": "Thanjavur, Tamil Nadu",
+      "plateId": "chola-nataraja-bronze",
+      "excerpt": "Completed under Chola Emperor Rajaraja I around 1010 CE, the Brihadisvara temple rises in a 66-metre (216-foot) hollow pyramidal vimana constructed of interlocking granite without mortar. Its stone plinth records detailed royal and civic donations, orchestra stipends, and bronze processional images.",
+      "translationNote": "Clean-room synthesis of ASI Great Living Chola Temples architectural survey and Tamil plinth inscriptions.",
+      "provenance": "UNESCO World Heritage Site #250; Archaeological Survey of India, South Indian Inscriptions Vol. II.",
+      "sourceCitation": "ASI / UNESCO WHC Dossier #250 (Great Living Chola Temples); E. Hultzsch, South Indian Inscriptions Vol. II (ASI, 1891).",
+      "reliabilityPrompt": "Why did Chola builders choose interlocking dry granite masonry and record administrative donations directly on temple walls?",
+      "biasIndicators": [
+        "Royal inscriptions foreground Rajaraja I's gifts while giving less space to anonymous quarry stonecutters.",
+        "Bronze ritual endowments reflect elite temple patronage alongside civic maintenance."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-c8p2c3-vimana",
+          "x": 630,
+          "y": 240,
+          "radius": 44,
+          "label": "66-Metre Hollow Granite Vimana",
+          "detail": "Dravida temple geometry tapers upwards in 13 diminishing tiers capped by an octagonal shikhara.",
+          "bigSix": "evidence",
+          "clue": "Inspect Dravida tower geometry"
+        },
+        {
+          "id": "hs-c8p2c3-bronze",
+          "x": 280,
+          "y": 230,
+          "radius": 42,
+          "label": "Lost-Wax Panchaloha Processional Craft",
+          "detail": "Temple architecture and bronze sculpture evolved together—processional mandapas housed lost-wax images.",
+          "bigSix": "significance",
+          "clue": "Examine lost-wax craft link"
+        },
+        {
+          "id": "hs-c8p2c3-plinth",
+          "x": 610,
+          "y": 385,
+          "radius": 38,
+          "label": "Tamil Plinth Archives",
+          "detail": "Granite base walls functioned as permanent public ledgers recording village land grants and temple staff wages.",
+          "bigSix": "evidence",
+          "clue": "Check inscribed granite base"
+        }
+      ],
+      "bigSix": ["evidence", "significance"]
+    },
+    {
+      "id": "src-c8p2c3-hampi-synthesis",
+      "title": "Hampi Lotus Mahal & Architectural Cross-Pollination (15th–16th Century CE)",
+      "type": "monument",
+      "dateLabel": "14th–16th Century CE",
+      "origin": "Vijayanagara (Hampi), Karnataka",
+      "plateId": "vijayanagara-lotus-mahal",
+      "excerpt": "Inside Hampi's Zenana Enclosure, the two-storey Lotus Mahal combines multi-foliated Sultanate-style plaster arches and lime-mortar vaults with nine stepped Dravida-style pyramidal roof towers, while nearby temple complexes feature monolithic granite chariots and sculpted pillared mandapas.",
+      "translationNote": "Clean-room synthesis of ASI Hampi architectural documentation.",
+      "provenance": "UNESCO World Heritage Site #241; Archaeological Survey of India Hampi Monuments Survey.",
+      "sourceCitation": "George Michell, Architecture and Art of Southern India (Cambridge University Press, 1995); UNESCO WHC Dossier #241.",
+      "reliabilityPrompt": "How does placing the Lotus Mahal beside the Vittala Temple show two distinct roles—secular courtly synthesis and sacred temple tradition—in one capital?",
+      "biasIndicators": [
+        "19th-century visitors coined romantic names like 'Lotus Mahal' without knowing the pavilion's exact original court title.",
+        "Brick-and-lime secular roofs weathered faster than monolithic granite temples."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-c8p2c3-larch",
+          "x": 395,
+          "y": 295,
+          "radius": 38,
+          "label": "Cusped Arcuate Openings",
+          "detail": "True arches and stucco medallions allowed breezy ground-floor pavilions suited to Deccan summers.",
+          "bigSix": "continuity_change",
+          "clue": "Examine arcuate arches"
+        },
+        {
+          "id": "hs-c8p2c3-lroof",
+          "x": 400,
+          "y": 145,
+          "radius": 36,
+          "label": "Nine Stepped Temple-Style Towers",
+          "detail": "Tiered pyramidal roofs anchored the building visually inside South Indian royal aesthetics.",
+          "bigSix": "continuity_change",
+          "clue": "Inspect pyramidal roof tiers"
+        },
+        {
+          "id": "hs-c8p2c3-chariot",
+          "x": 635,
+          "y": 385,
+          "radius": 36,
+          "label": "Vittala Temple Granite Stone Chariot",
+          "detail": "Carved granite shrine mimicking a wooden processional ratha with rotatable stone wheels.",
+          "bigSix": "evidence",
+          "clue": "Inspect carved granite chariot"
+        }
+      ],
+      "bigSix": ["continuity_change", "evidence"]
+    }
+  ],
+  "corroborations": [
+    {
+      "id": "corrob-c8p2c3-01",
+      "prompt": "Compare Sanchi's carved sandstone toranas with Hampi's granite Vittala stone chariot: What shared craft tradition appears centuries apart?",
+      "sourceIds": ["src-c8p2c3-sanchi-guilds", "src-c8p2c3-hampi-synthesis"],
+      "claim": "Indian stone sculptors repeatedly translated perishable wooden forms (gateways, beams, processional chariots) into enduring stone.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Both Sanchi's volute torana beams and Hampi's carved chariot wheels faithfully preserve earlier wood-and-ivory joinery shapes in stone.",
+          "isCorrect": true,
+          "feedback": "Correct. From Vidisha ivory carvers at Sanchi to Vijayanagara granite guilds, timber archetypes guided stone architecture.",
+          "bigSixTag": "continuity_change"
+        },
+        {
+          "id": "opt-b",
+          "text": "Both monuments were cast entirely in molten iron inside a single factory.",
+          "isCorrect": false,
+          "feedback": "Sanchi used carved sandstone and Hampi used local granite and lime plaster.",
+          "bigSixTag": "evidence"
+        },
+        {
+          "id": "opt-c",
+          "text": "Both banned all relief carving and inscriptions.",
+          "isCorrect": false,
+          "feedback": "Sanchi preserves hundreds of donor inscriptions and rich Jataka reliefs.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "UPSC-Art-Culture"
+    },
+    {
+      "id": "corrob-c8p2c3-02",
+      "prompt": "Cross-check Thanjavur's Brihadisvara vimana against Hampi's Lotus Mahal: How did structural engineering differ between sacred granite temples and courtly pavilions?",
+      "sourceIds": ["src-c8p2c3-thanjavur-vimana", "src-c8p2c3-hampi-synthesis"],
+      "claim": "Builders selected trabeate granite or arcuate brick-and-lime according to monumental function and climate.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Thanjavur stacked dry-fitted granite blocks in trabeate corbelled tiers, while the Lotus Mahal combined lime-plastered true arches with stepped roof towers.",
+          "isCorrect": true,
+          "feedback": "Correct. Indian architecture combined trabeate (post-and-lintel) and arcuate (arch-and-vault) engineering creatively.",
+          "bigSixTag": "evidence"
+        },
+        {
+          "id": "opt-b",
+          "text": "Brihadisvara was carved downwards out of a subterranean Gujarat stepwell.",
+          "isCorrect": false,
+          "feedback": "Rani ki Vav at Patan is a subterranean stepwell; Brihadisvara is a 66-metre freestanding granite temple.",
+          "bigSixTag": "evidence"
+        },
+        {
+          "id": "opt-c",
+          "text": "Hampi's Lotus Mahal used no arches of any kind.",
+          "isCorrect": false,
+          "feedback": "Its defining ground-floor feature is its arcade of multi-lobed cusped arches.",
+          "bigSixTag": "continuity_change"
+        }
+      ],
+      "examTag": "NCF-SE-2026"
+    }
+  ]
+}

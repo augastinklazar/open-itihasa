@@ -1,0 +1,107 @@
+{
+  "chapterId": "c9-p1-ch04-early-humans",
+  "cards": [
+    {
+      "id": "rc-c9p1c4-01",
+      "prompt": "Why does Shelter III F-23 at Bhimbetka hold exceptional value for archaeologists studying Indian prehistory?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "Its nearly 4-metre stratigraphic deposit preserves continuous human occupation from Lower Palaeolithic choppers up through Mesolithic microliths and rubbed hematite pigments.",
+        "It contains Mesopotamian cuneiform treaties carved by Ashoka.",
+        "It was built out of kiln-fired 1:2:4 Harappan bricks.",
+        "It dates exclusively to the 17th century CE."
+      ],
+      "answer": "Its nearly 4-metre stratigraphic deposit preserves continuous human occupation from Lower Palaeolithic choppers up through Mesolithic microliths and rubbed hematite pigments.",
+      "explanation": "Excavated in 1973 by V.N. Misra and Susan Haas, Shelter III F-23 links dated soil strata to rock art.",
+      "bigSix": "evidence",
+      "competencyCode": "NCF-S1.1",
+      "examTags": ["NCF-SE-2026", "Secondary-Stage"]
+    },
+    {
+      "id": "rc-c9p1c4-02",
+      "prompt": "What major Neolithic evidence was excavated at Mehrgarh (c. 7000 BCE) on the Kachi Plain?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "Early domesticated barley and wheat, zebu cattle herding, and compartmented mud-brick granaries",
+        "Iron ploughshares and silver karshapanas",
+        "66-metre granite temple towers",
+        "Printed vernacular broadsheets"
+      ],
+      "answer": "Early domesticated barley and wheat, zebu cattle herding, and compartmented mud-brick granaries",
+      "explanation": "Mehrgarh documents the Neolithic transition from foraging to settled farming on the northwestern borderlands of South Asia.",
+      "bigSix": "cause_consequence",
+      "competencyCode": "NCF-S1.1",
+      "examTags": ["NCF-SE-2026", "Secondary-Stage"]
+    },
+    {
+      "id": "rc-c9p1c4-03",
+      "prompt": "Order these milestones chronologically from earliest to latest: (I) Proto-cuneiform accounting at Uruk, (II) Early Neolithic wheat-barley villages at Mehrgarh, (III) Harappan-Mesopotamian Gulf trade via Dilmun, (IV) Mesolithic microliths at Bhimbetka.",
+      "questionType": "chronology",
+      "difficulty": "standard",
+      "options": [
+        "IV -> II -> I -> III",
+        "II -> IV -> I -> III",
+        "IV -> I -> II -> III",
+        "I -> II -> IV -> III"
+      ],
+      "answer": "IV -> II -> I -> III",
+      "explanation": "Mesolithic Bhimbetka begins c. 10,000 BCE, Neolithic Mehrgarh c. 7000 BCE, Uruk writing c. 3200 BCE, and Mature Harappan Gulf trade c. 2600–1900 BCE.",
+      "bigSix": "continuity_change",
+      "competencyCode": "NCF-S1.1",
+      "examTags": ["NCF-SE-2026"]
+    },
+    {
+      "id": "rc-c9p1c4-04",
+      "prompt": "Assertion (A): The earliest surviving cuneiform clay tablets from Uruk (c. 3200 BCE) record barley rations, livestock counts, and work teams rather than epic literature. Reason (R): Dense Bronze Age temple cities required permanent accounting records to manage canal labour and stored grain surpluses.",
+      "questionType": "assertion_reason",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "answer": "Both A and R are true, and R is the correct explanation of A.",
+      "explanation": "Economic bookkeeping drove the invention of proto-cuneiform script and sexagesimal numerals.",
+      "bigSix": "cause_consequence",
+      "competencyCode": "SEIXAS-EVIDENCE",
+      "examTags": ["Secondary-Stage"]
+    },
+    {
+      "id": "rc-c9p1c4-05",
+      "prompt": "Why do archaeologists warn against pulling Mesolithic chert microliths out of an excavation pit without logging soil depth?",
+      "questionType": "source_inference",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Once removed from its stratum, an undated stone tool loses its relative chronological link to older or younger layers.",
+        "Chert blades dissolve immediately in daylight.",
+        "Microliths are only useful if weighed on steel scales.",
+        "Soil depth never correlates with time in undisturbed deposits."
+      ],
+      "answer": "Once removed from its stratum, an undated stone tool loses its relative chronological link to older or younger layers.",
+      "explanation": "Stratigraphic context is the foundation of archaeological dating before written calendars exist.",
+      "bigSix": "evidence",
+      "competencyCode": "SEIXAS-EVIDENCE",
+      "examTags": ["Secondary-Stage"]
+    },
+    {
+      "id": "rc-c9p1c4-06",
+      "prompt": "Which Mesopotamian Bronze Age city along the Euphrates produced the earliest proto-cuneiform barley ration tablets and Anu Ziggurat?",
+      "questionType": "map_identification",
+      "difficulty": "standard",
+      "options": [
+        "Uruk",
+        "Mehrgarh",
+        "Bhimbetka",
+        "Patan"
+      ],
+      "answer": "Uruk",
+      "explanation": "Uruk in southern Mesopotamia (Iraq) was the premier late 4th-millennium BCE urban hub of early writing.",
+      "bigSix": "evidence",
+      "competencyCode": "NCF-S1.1",
+      "examTags": ["NCF-SE-2026"]
+    }
+  ]
+}

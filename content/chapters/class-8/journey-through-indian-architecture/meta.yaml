@@ -1,0 +1,50 @@
+id: "c8-p2-ch03-indian-architecture"
+slug: "journey-through-indian-architecture"
+grade: 8
+book: "Exploring Society: India and Beyond (Part 2)"
+chapterNumber: "Part 2 Ch. 3"
+title: "A Journey Through Indian Architecture"
+subtitle: "Stupas, Rock-Cut Caves, Nagara-Dravida Temples, Stepwells & Indo-Islamic Synthesis"
+theme: "Our Cultural Heritage and Knowledge Traditions"
+era: "c. 250 BCE - 1700 CE"
+yearRange: [-250, 1700]
+region: "Sanchi, Ellora, Thanjavur, Patan, Hampi, and Agra"
+syllabus_track: "ncf_se_2026"
+edition_status: "under_revision"
+statusNote: "Advisory: Part 2 volume under revision following NCERT's Supreme Court Judiciary-chapter recall; architectural plates remain valid primary references."
+competencies:
+  - "NCF-C2.1"
+  - "SEIXAS-CONTINUITY"
+archetypes:
+  - "source-detective"
+  - "map-cartography"
+  - "retrieval"
+  - "timeline"
+  - "chronicle"
+bigSixFocus:
+  - "continuity_change"
+  - "evidence"
+  - "significance"
+plateIds:
+  - "vijayanagara-lotus-mahal"
+  - "chola-nataraja-bronze"
+  - "sanchi-torana"
+estimatedMinutes: 30
+citations:
+  - title: "World Heritage Dossiers: Sanchi (#524), Ellora (#243), Great Living Chola Temples (#250), Hampi (#241) & Rani ki Vav (#922)"
+    authorOrBody: "UNESCO World Heritage Centre / Archaeological Survey of India"
+    archiveOrPublisher: "UNESCO WHC & ASI, New Delhi"
+    yearOrEdition: "1983–2014"
+    url: "https://whc.unesco.org/en/statesparties/in"
+  - title: "Indian Architecture: Buddhist and Hindu Periods & Islamic Period"
+    authorOrBody: "Percy Brown"
+    archiveOrPublisher: "D.B. Taraporevala Sons & Co., Bombay"
+    yearOrEdition: "1942 / 1956"
+  - title: "Architecture and Art of Southern India: Vijayanagara and the Successor States, 1350–1750"
+    authorOrBody: "George Michell"
+    archiveOrPublisher: "Cambridge University Press (New Cambridge History of India)"
+    yearOrEdition: "1995"
+examTags:
+  - "NCF-SE-2026"
+  - "Under-Revision"
+  - "UPSC-Art-Culture"

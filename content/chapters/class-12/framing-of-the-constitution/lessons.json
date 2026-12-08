@@ -1,0 +1,441 @@
+{
+  "chapterId": "c12-t12-framing-constitution",
+  "version": "2026-27.4",
+  "crossChapterLinks": [
+    {
+      "chapterId": "c12-t11-mahatma-gandhi",
+      "grade": 12,
+      "slug": "mahatma-gandhi-nationalist-movement",
+      "title": "Mahatma Gandhi and the Nationalist Movement",
+      "relation": "Shows how the 1930 Purna Swaraj pledge inspired choosing 26 January 1950 as Republic Day."
+    },
+    {
+      "chapterId": "c10-ch02-nationalism-india",
+      "grade": 10,
+      "slug": "nationalism-in-india",
+      "title": "Nationalism in India",
+      "relation": "Links 1930–32 mass struggles and the Poona Pact to Constituent Assembly debates on citizenship."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c12-fc-lesson-0",
+      "chapterId": "c12-t12-framing-constitution",
+      "grade": 12,
+      "slug": "framing-of-the-constitution",
+      "lessonIndex": 0,
+      "kind": "concept",
+      "title": "Constitution Hall & the Objectives Resolution",
+      "subtitle": "How 299 members across 11 sessions framed India's Sovereign Democratic Republic (1946–1949)",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "9 Dec 1946 – 22 Jan 1947",
+        "region": "Constitution Hall, New Delhi",
+        "yearsAgoLabel": "About 78 years ago",
+        "hookQuestion": "How did an assembly elected amid Partition crisis turn competing visions into one enduring republic?"
+      },
+      "blocks": [
+        {
+          "id": "c12-fc-l0-b1",
+          "kind": "story-beat",
+          "heading": "Opening Days & The Objectives Pledge",
+          "body": "Meeting first on 9 December 1946 under Rajendra Prasad's presidency, the Constituent Assembly heard Jawaharlal Nehru move the Objectives Resolution on 13 December—adopted unanimously on 22 January 1947. It proclaimed India an Independent Sovereign Republic guaranteeing justice, equality, freedom, and safeguards for minorities and backward classes.",
+          "glossaryTerms": ["Constituent Assembly", "Objectives Resolution"],
+          "audioNarration": "Meeting first on 9 December 1946 under Rajendra Prasad's presidency, the Constituent Assembly heard Jawaharlal Nehru move the Objectives Resolution on 13 December—adopted unanimously on 22 January 1947. It proclaimed India an Independent Sovereign Republic guaranteeing justice, equality, freedom, and safeguards for minorities and backward classes."
+        },
+        {
+          "id": "c12-fc-l0-b2",
+          "kind": "story-beat",
+          "heading": "Architects Behind the Draft",
+          "body": "Though Congress held 82% of seats, it deliberately welcomed diverse non-party experts. Drafting Committee Chair Dr. B.R. Ambedkar worked alongside Constitutional Advisor B.N. Rau and Chief Draftsman S.N. Mukherjee—answering critics like Communist Somnath Lahiri through 11 sessions and 165 days of open floor debate.",
+          "glossaryTerms": ["Constituent Assembly"],
+          "audioNarration": "Though Congress held 82% of seats, it deliberately welcomed diverse non-party experts. Drafting Committee Chair Dr. B.R. Ambedkar worked alongside Constitutional Advisor B.N. Rau and Chief Draftsman S.N. Mukherjee—answering critics like Communist Somnath Lahiri through 11 sessions and 165 days of open floor debate."
+        },
+        {
+          "id": "c12-fc-l0-lens1",
+          "kind": "artifact-lens",
+          "title": "Inspect the Illuminated Preamble Folio & Assembly Milestones",
+          "plateId": "constitution-calligraphy-1949",
+          "intro": "Examine Prem Behari Narain Raizada's italic calligraphy, Nandalal Bose's Santiniketan borders, and key 1946–1950 dates.",
+          "pins": [
+            {
+              "id": "pin-c12-fc-preamble",
+              "x": 232,
+              "y": 270,
+              "label": "Illuminated Preamble Folio",
+              "insight": "Raizada hand-wrote the 1,17,369-word English Constitution in italic script; Nandalal Bose's Santiniketan artists illuminated borders with scenes from Mohenjo-daro to Gandhi.",
+              "examNote": "Objectives Resolution (13 Dec 1946 / 22 Jan 1947) formed the philosophical backbone of the Preamble."
+            },
+            {
+              "id": "pin-c12-fc-milestones",
+              "x": 597,
+              "y": 280,
+              "label": "11 Sessions & 165 Sitting Days",
+              "insight": "Over 2 years, 11 months, and 18 days, members debated over 7,600 tabled amendments (2,473 moved) before adopting the text on 26 November 1949.",
+              "examNote": "Enforced on 26 January 1950 to honour the 1930 Lahore Purna Swaraj Independence Day pledge."
+            }
+          ]
+        },
+        {
+          "id": "c12-fc-l0-qc1",
+          "kind": "quick-check",
+          "question": "Why did the Constituent Assembly delay voting on Jawaharlal Nehru's Objectives Resolution from 13 December 1946 until 22 January 1947?",
+          "options": [
+            "Leaders waited hoping Muslim League and princely-state delegates might still join the Assembly for broader consensus",
+            "Because no pens or paper existed in New Delhi in December 1946",
+            "Because the British Viceroy banned all meetings until February 1947"
+          ],
+          "answer": "Leaders waited hoping Muslim League and princely-state delegates might still join the Assembly for broader consensus",
+          "encouragingFeedback": "Exact parliamentary detail! Patient consensus-building marked the Assembly from its opening month.",
+          "examPrecisionNote": "CUET 314 Anchor: Remember the key six dates—9 Dec 1946 (first sitting), 13 Dec 1946 (Objectives moved), 22 Jan 1947 (adopted), 29 Aug 1947 (Drafting Committee), 26 Nov 1949 (adopted), 26 Jan 1950 (enforced)."
+        }
+      ],
+      "retentionPrompt": "Spot the 1949 calligraphy glitch and trace the Objectives Resolution chain.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c12-fc-tg-01"
+        },
+        {
+          "type": "domino-chain",
+          "cardId": "c12-fc-dc-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c12-fc-l0-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Opening on 9 December 1946, the Constituent Assembly sat for 165 days across 11 sessions under Dr. Rajendra Prasad.",
+          "Nehru's Objectives Resolution (13 Dec 1946; adopted 22 Jan 1947) anchored the Preamble's republican ideals.",
+          "Dr. B.R. Ambedkar, B.N. Rau, and S.N. Mukherjee steered drafting through rigorous public deliberation."
+        ],
+        "examPrecisionNote": "UPSC Prelims Fact: After Partition reduced total membership from 389 to 299, 284 members signed the final calligraphed copies on 24 January 1950."
+      }
+    },
+    {
+      "id": "c12-fc-lesson-1",
+      "chapterId": "c12-t12-framing-constitution",
+      "grade": 12,
+      "slug": "framing-of-the-constitution",
+      "lessonIndex": 1,
+      "kind": "concept",
+      "title": "Minorities, Adivasis & Dalit Safeguards",
+      "subtitle": "How Assembly debates replaced colonial separate electorates with shared citizenship and social justice",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1946–1949 CE",
+        "region": "New Delhi, Chotanagpur, Madras & Bombay",
+        "yearsAgoLabel": "About 77 years ago",
+        "hookQuestion": "Why did Muslim, Dalit, and women members reject separate electorates while demanding stronger rights?"
+      },
+      "blocks": [
+        {
+          "id": "c12-fc-l1-b1",
+          "kind": "story-beat",
+          "heading": "Ending Separate Electorates",
+          "body": "In August 1947, B. Pocker Bahadur urged retaining separate electorates—yet Sardar Patel, Govind Ballabh Pant, and Muslim delegate Begum Aizaz Rasul countered that separate electorates isolated minorities and fostered distrust. Together, the Assembly replaced colonial communal silos with universal adult franchise inside a shared civic electorate.",
+          "glossaryTerms": ["Constituent Assembly", "Poona Pact"],
+          "audioNarration": "In August 1947, B. Pocker Bahadur urged retaining separate electorates—yet Sardar Patel, Govind Ballabh Pant, and Muslim delegate Begum Aizaz Rasul countered that separate electorates isolated minorities and fostered distrust. Together, the Assembly replaced colonial communal silos with universal adult franchise inside a shared civic electorate."
+        },
+        {
+          "id": "c12-fc-l1-b2",
+          "kind": "story-beat",
+          "heading": "Peasants, Adivasis, Women & Dalits",
+          "body": "Speakers widened what 'minority' meant: N.G. Ranga pointed to poor oppressed peasants; Jaipal Singh Munda demanded tribal protection ('I am proud to be a Jungli'); Hansa Mehta sought equal civic justice for women; and Dakshayani Velayudhan alongside Dr. Ambedkar pushed for Article 17's abolition of untouchability.",
+          "glossaryTerms": ["Constituent Assembly"],
+          "audioNarration": "Speakers widened what 'minority' meant: N.G. Ranga pointed to poor oppressed peasants; Jaipal Singh Munda demanded tribal protection ('I am proud to be a Jungli'); Hansa Mehta sought equal civic justice for women; and Dakshayani Velayudhan alongside Dr. Ambedkar pushed for Article 17's abolition of untouchability."
+        },
+        {
+          "id": "c12-fc-l1-voice1",
+          "kind": "primary-voice",
+          "speaker": "Jaipal Singh Munda (Constituent Assembly Floor)",
+          "dateLabel": "19 December 1946",
+          "originalQuote": "Our people have been pushed back for six thousand years—we ask not for favours, only equality of opportunity and protection of our lands and democratic tribal traditions.",
+          "plainEnglish": "Speaking for Adivasi communities, Jaipal Singh insisted indigenous citizens belonged equally in shaping the new republic.",
+          "whyItMatters": "Led directly to Fifth and Sixth Schedule tribal protections and reserved parliamentary representation alongside Scheduled Castes."
+        },
+        {
+          "id": "c12-fc-l1-qc1",
+          "kind": "quick-check",
+          "question": "Why did Hansa Mehta urge the Constituent Assembly to guarantee women 'social, economic, and political justice' rather than separate reserved seats?",
+          "options": [
+            "She believed equality in education, citizenship, and mutual respect—not isolating quotas—was the true path to women's freedom",
+            "She opposed women voting in general elections",
+            "She argued women should be barred from Fundamental Rights committees"
+          ],
+          "answer": "She believed equality in education, citizenship, and mutual respect—not isolating quotas—was the true path to women's freedom",
+          "encouragingFeedback": "Exact primary speech insight! Hansa Mehta also served on the UN Commission shaping the 1948 Universal Declaration of Human Rights.",
+          "examPrecisionNote": "CUET 314 Speaker Check: Dakshayani Velayudhan (Madras) was the sole Dalit woman member; Begum Aizaz Rasul was the sole Muslim woman member."
+        }
+      ],
+      "retentionPrompt": "Test the August 1947 separate-electorates debate and sync 1948 UN Human Rights work.",
+      "retentionCards": [
+        {
+          "type": "bias-decoder",
+          "cardId": "corr-c12-t12-01"
+        },
+        {
+          "type": "meanwhile-world",
+          "cardId": "c12-fc-mw-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c12-fc-l1-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "The Assembly abolished colonial separate electorates in favour of universal adult franchise and joint civic citizenship.",
+          "Jaipal Singh Munda (Adivasis) and N.G. Ranga (poor peasants) reframed social justice around historic dispossession.",
+          "Dr. Ambedkar, Dakshayani Velayudhan, and Hansa Mehta anchored Article 17's untouchability ban, reservations, and gender equality."
+        ],
+        "examPrecisionNote": "UPSC Prelims Note: Also remember J. Nagappa (Madras) reminded the Assembly that Depressed Classes formed 20–25% of the population suffering systematic denial rather than a tiny numerical fringe."
+      }
+    },
+    {
+      "id": "c12-fc-lesson-2",
+      "chapterId": "c12-t12-framing-constitution",
+      "grade": 12,
+      "slug": "framing-of-the-constitution",
+      "lessonIndex": 2,
+      "kind": "concept",
+      "title": "Federal Balance & the Language Compromise",
+      "subtitle": "How three legislative lists and the Munshi–Ayyangar formula held regions and languages together",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1948–1949 CE",
+        "region": "New Delhi, Madras, Bombay & Santiniketan",
+        "yearsAgoLabel": "About 77 years ago",
+        "hookQuestion": "Why did the framers build a strong Centre—yet refuse to make any single tongue India's 'national language'?"
+      },
+      "blocks": [
+        {
+          "id": "c12-fc-l2-b1",
+          "kind": "story-beat",
+          "heading": "Strong Union vs. State Funds",
+          "body": "Amid Partition and economic planning needs, Nehru, Ambedkar, and Gopalaswami Ayyangar advocated a strong Union with Union, State, and Concurrent Lists plus Article 356 emergency powers. Yet K. Santhanam from Madras warned forcefully that stripping states of major tax revenues would starve provincial schools and health.",
+          "glossaryTerms": ["Constituent Assembly"],
+          "audioNarration": "Amid Partition and economic planning needs, Nehru, Ambedkar, and Gopalaswami Ayyangar advocated a strong Union with Union, State, and Concurrent Lists plus Article 356 emergency powers. Yet K. Santhanam from Madras warned forcefully that stripping states of major tax revenues would starve provincial schools and health."
+        },
+        {
+          "id": "c12-fc-l2-b2",
+          "kind": "story-beat",
+          "heading": "No Single National Language",
+          "body": "When R.V. Dhulekar aggressively pushed Hindi-only rules, T.A. Ramalingam Chettiar and Durgabai Deshmukh warned against alienating non-Hindi citizens. On 14 September 1949, the Munshi–Ayyangar compromise settled on Hindi in Devanagari script as 'official language'—retaining English for 15 years and protecting regional tongues.",
+          "glossaryTerms": ["Constituent Assembly"],
+          "audioNarration": "When R.V. Dhulekar aggressively pushed Hindi-only rules, T.A. Ramalingam Chettiar and Durgabai Deshmukh warned against alienating non-Hindi citizens. On 14 September 1949, the Munshi–Ayyangar compromise settled on Hindi in Devanagari script as 'official language'—retaining English for 15 years and protecting regional tongues."
+        },
+        {
+          "id": "c12-fc-l2-map1",
+          "kind": "map-story",
+          "title": "Pan-Indian Deliberation: Delhi, Santiniketan, Ranchi & Madras",
+          "basemap": "india-soi-verified",
+          "intro": "Trace the regional voices—from Chotanagpur and Madras to Bombay and Santiniketan—that shaped the 1949 Constitution.",
+          "layers": [
+            {
+              "id": "constitution-voices",
+              "label": "Constitutional Nodes",
+              "caption": "New Delhi debated; Bombay, Ranchi, and Madras pressed federal and social equity; Santiniketan illuminated the manuscripts.",
+              "showRivers": true,
+              "showPoints": true,
+              "showRoutes": true,
+              "showSoiOverlay": true
+            }
+          ],
+          "points": [
+            {
+              "id": "mp-c12-delhi-cad",
+              "name": "New Delhi (Constitution Hall)",
+              "lat": 28.6172,
+              "lon": 77.2082,
+              "category": "capital",
+              "era": "1946–1950 CE",
+              "year": 1949,
+              "description": "Venue of all 11 Constituent Assembly sessions."
+            },
+            {
+              "id": "mp-c12-santiniketan",
+              "name": "Santiniketan",
+              "lat": 23.6776,
+              "lon": 87.6853,
+              "category": "monument",
+              "era": "1949–1950 CE",
+              "year": 1949,
+              "description": "Nandalal Bose's art studio illuminating the original manuscripts."
+            },
+            {
+              "id": "mp-c12-ranchi-adivasi",
+              "name": "Ranchi / Chotanagpur",
+              "lat": 23.3441,
+              "lon": 85.3096,
+              "category": "settlement",
+              "era": "1946–1949 CE",
+              "year": 1946,
+              "description": "Represented by Adivasi leader Jaipal Singh Munda."
+            },
+            {
+              "id": "mp-c12-madras-language",
+              "name": "Madras",
+              "lat": 13.0827,
+              "lon": 80.2707,
+              "category": "settlement",
+              "era": "1947–1949 CE",
+              "year": 1949,
+              "description": "Home of K. Santhanam, Dakshayani Velayudhan, Durgabai Deshmukh, and T.A. Ramalingam Chettiar."
+            },
+            {
+              "id": "mp-c12-bombay-mehta",
+              "name": "Bombay",
+              "lat": 19.076,
+              "lon": 72.8777,
+              "category": "settlement",
+              "era": "1946–1949 CE",
+              "year": 1947,
+              "description": "Represented by Dr. B.R. Ambedkar and Hansa Mehta."
+            }
+          ],
+          "routes": [
+            {
+              "id": "rt-c12-constituent-representatives",
+              "name": "All-India Constitutional Network",
+              "kind": "overland",
+              "coordinates": [
+                [72.8777, 19.076],
+                [77.2082, 28.6172],
+                [85.3096, 23.3441],
+                [87.6853, 23.6776],
+                [80.2707, 13.0827]
+              ],
+              "era": "1946–1950 CE",
+              "commodities": ["Committee Reports", "Drafts"],
+              "description": "Regional collaboration forging the 1950 Republic."
+            }
+          ]
+        },
+        {
+          "id": "c12-fc-l2-qc1",
+          "kind": "quick-check",
+          "question": "Why did Mahatma Gandhi and later the Language Committee favour Hindustani / accommodative bilingual transition over aggressive Sanskritised-Hindi-only coercion?",
+          "options": [
+            "To ensure India's common official link language stayed accessible and respectful across diverse regions and communities without alienating southern or minority citizens",
+            "Because Gandhi opposed speaking any Indian language",
+            "Because English was spoken by 99% of Indian villagers in 1948"
+          ],
+          "answer": "To ensure India's common official link language stayed accessible and respectful across diverse regions and communities without alienating southern or minority citizens",
+          "encouragingFeedback": "Spot on! Accommodation kept linguistic diversity united inside a single democratic republic.",
+          "examPrecisionNote": "CUET 314 Key: Compare Gandhi's earlier Hindustani ideal (blending Hindi and Urdu) with the post-1947 Munshi–Ayyangar official language formula."
+        }
+      ],
+      "retentionPrompt": "Connect the 1949 Language Compromise chain and weigh K. Santhanam's federalism warning.",
+      "retentionCards": [
+        {
+          "type": "domino-chain",
+          "cardId": "c12-fc-dc-02"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c12-fc-dil-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c12-fc-l2-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "The Assembly balanced a strong Union (Union, State, Concurrent Lists) against K. Santhanam's warnings on provincial fiscal health.",
+          "Southern delegates such as T.A. Ramalingam Chettiar and Durgabai Deshmukh prevented divisive Hindi-only imposition.",
+          "The 1949 Munshi–Ayyangar compromise designated Hindi (Devanagari) as official language while retaining English for 15 years."
+        ],
+        "examPrecisionNote": "UPSC Prelims Note: Notice that Union taxes (customs, corporate tax) were balanced by shared income/excise revenues and Finance Commission rules."
+      }
+    },
+    {
+      "id": "c12-fc-lesson-3",
+      "chapterId": "c12-t12-framing-constitution",
+      "grade": 12,
+      "slug": "framing-of-the-constitution",
+      "lessonIndex": 3,
+      "kind": "synthesis",
+      "title": "Synthesis Lab: Reading the Debates Alive",
+      "subtitle": "How consensus, universal adult franchise, and 12 volumes of debate anchor India's Republic",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1946–1950 CE",
+        "region": "Parliament Library & National Archive",
+        "yearsAgoLabel": "26 Nov 1949 / 26 Jan 1950",
+        "hookQuestion": "Why did Dr. B.R. Ambedkar warn on 25 November 1949 that constitutional democracy needs social equality too?"
+      },
+      "blocks": [
+        {
+          "id": "c12-fc-l3-b1",
+          "kind": "story-beat",
+          "heading": "A Living Record of Argument",
+          "body": "Over nearly three years, 299 members did not simply rubber-stamp one blueprint—they argued fiercely over separate electorates, state finances, language, and rights. Enforced on 26 January 1950 to honour 1930's Purna Swaraj pledge, the Constitution launched universal adult franchise where every citizen's vote counted equally.",
+          "glossaryTerms": ["Constituent Assembly", "Purna Swaraj"],
+          "audioNarration": "Over nearly three years, 299 members did not simply rubber-stamp one blueprint—they argued fiercely over separate electorates, state finances, language, and rights. Enforced on 26 January 1950 to honour 1930's Purna Swaraj pledge, the Constitution launched universal adult franchise where every citizen's vote counted equally."
+        },
+        {
+          "id": "c12-fc-l3-flow1",
+          "kind": "cause-flow",
+          "title": "How Debate Forged Constitutional Legitimacy",
+          "steps": [
+            {
+              "stage": "Cause",
+              "label": "Post-1946 Diversity & Crisis",
+              "detail": "Partition, princely integration, caste inequality, and linguistic diversity threatened post-independence stability."
+            },
+            {
+              "stage": "Turning Point",
+              "label": "165 Days of Transparent Debate",
+              "detail": "Members resolved deadlocks through consensus rather than brute majority—dropping separate electorates and easing language rules."
+            },
+            {
+              "stage": "Outcome",
+              "label": "Universal Franchise Republic (1950)",
+              "detail": "Adopted 26 Nov 1949 and enforced 26 Jan 1950, grounding sovereignty in 'We, the People of India'."
+            }
+          ]
+        },
+        {
+          "id": "c12-fc-l3-qc1",
+          "kind": "quick-check",
+          "question": "Why did Dr. B.R. Ambedkar caution in November 1949 that political democracy ('one person, one vote') faced a dangerous contradiction unless social and economic equality followed?",
+          "options": [
+            "Continuing caste and wealth inequalities could undermine political democracy unless citizens worked actively to build social democracy too",
+            "He wanted to restrict voting rights strictly to property owners",
+            "He argued courts should never enforce Fundamental Rights"
+          ],
+          "answer": "Continuing caste and wealth inequalities could undermine political democracy unless citizens worked actively to build social democracy too",
+          "encouragingFeedback": "Profound constitutional synthesis! Ambedkar's closing speech remains one of the clearest civic lessons in modern Indian history.",
+          "examPrecisionNote": "Exam Synthesis: Pair the 12-volume Constituent Assembly Debates (ConstitutionofIndia.net) with Granville Austin's study of consensus and accommodation."
+        }
+      ],
+      "retentionPrompt": "Test the 1949 Language Compromise, sequence 1946–1950, and weigh Assembly consensus.",
+      "retentionCards": [
+        {
+          "type": "bias-decoder",
+          "cardId": "corr-c12-t12-02"
+        },
+        {
+          "type": "stratigraphy-dig",
+          "cardId": "strata-01"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c12-fc-dil-02"
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c12-fc-bf-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c12-fc-l3-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Twelve volumes of Constituent Assembly Debates prove India's Constitution was forged by public argument and compromise.",
+          "Adopted on 26 November 1949 and enforced on 26 January 1950, it abolished untouchability and launched universal adult franchise.",
+          "Balancing strong Union stability with federalism, minority safeguards, and multilingual respect anchored democratic continuity."
+        ],
+        "examPrecisionNote": "Cross-Chapter Link: Trace the 26 January date back to Lahore's 1930 Purna Swaraj pledge in Theme 11 and Class 10."
+      }
+    }
+  ]
+}

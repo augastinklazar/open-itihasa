@@ -1,10 +1,10 @@
 <script lang="ts">
+  import { tick } from 'svelte';
   import { routeHref } from '../../app/router';
   import {
-    loadChapterLessons,
-    loadChapterMeta,
+    loadChaptersIndex,
     loadSyllabus,
-    loadUnitOverrides,
+    type PlayableUnitSummary,
   } from '../../core/curriculum/loader';
   import {
     buildPathArcs,
@@ -13,15 +13,13 @@
     type PathArc,
   } from '../../core/curriculum/pathBuilder';
   import type {
-    ChapterLessonsFile,
+    ArcId,
     ChapterProgress,
-    ContentAdvisory,
     GradeLevel,
     NodeProgress,
     ProfileStats,
     SyllabusChapter,
     SyllabusManifest,
-    UnitOverrides,
   } from '../../core/curriculum/schemas';
   import { playChime } from '../../core/media/audio';
   import { i18n, t } from '../../core/media/i18n';
@@ -100,9 +98,19 @@
   ] as const;
 
   const GRADES: readonly GradeLevel[] = [6, 7, 8, 9, 10, 11, 12];
+  const ARC_FILTERS: ReadonlyArray<{ id: ArcId | 'all'; shortLabel: string }> = [
+    { id: 'all', shortLabel: 'All Era Arcs (46)' },
+    { id: 'ancient-roots', shortLabel: 'Arc I · Ancient Roots (19)' },
+    { id: 'medieval-resilience', shortLabel: 'Arc II · Kingdoms & Bhakti (14)' },
+    { id: 'modern-swaraj', shortLabel: 'Arc III · Print & Swaraj (13)' },
+  ];
 
   let activeGoal = $state<HeroGoal>(settings.learningMode === 'exam' ? 'board' : 'beginner');
   let activeTrack = $state<TrackTab>('ncf_se_2026');
+  let pathGrade = $state<GradeLevel | 'all'>('all');
+  let pathArc = $state<ArcId | 'all'>('all');
+  let pathQuery = $state('');
+
   let selectedGrade = $state<GradeLevel | 'all'>('all');
   let playableOnly = $state(false);
   let searchQuery = $state('');
@@ -110,46 +118,25 @@
 
   let manifest = $state<SyllabusManifest | null>(null);
   let ncfManifest = $state<SyllabusManifest | null>(null);
-  let overridesByChapterId = $state<Record<string, UnitOverrides>>({});
-  let advisoriesByChapterId = $state<Record<string, ContentAdvisory>>({});
-  let lessonsByChapterId = $state<Record<string, ChapterLessonsFile>>({});
+  let chaptersIndex = $state<PlayableUnitSummary[]>([]);
 
   let nodeProgressRows = $state<NodeProgress[]>([]);
   let progressByChapter = $state<Record<string, ChapterProgress>>({});
   let profileStats = $state<ProfileStats | null>(null);
-  let loadingTrack = $state(true);
+  let loadingTrack = $state(false);
   let loadError = $state<string | null>(null);
 
-  // Load canonical 2026 syllabus, unit overrides, advisories, and authored lessons once
+  // Hydrate all 46 chapters in exactly 2 cached JSON requests (zero 138-fetch storm)
   $effect(() => {
     let cancelled = false;
-    const baseUnits = buildPathArcs().flatMap((arc) => arc.units);
-
-    void Promise.all([
-      loadSyllabus('ncert-2026-27'),
-      Promise.all(
-        baseUnits.map(async (u) => ({
-          id: u.id,
-          overrides: await loadUnitOverrides(u.grade, u.slug),
-          meta: await loadChapterMeta(u.grade, u.slug).catch(() => null),
-          lessons: await loadChapterLessons(u.grade, u.slug),
-        })),
-      ),
-    ])
-      .then(([loadedNcf, unitExtras]) => {
+    void Promise.all([loadSyllabus('ncert-2026-27'), loadChaptersIndex()])
+      .then(([loadedNcf, loadedIndex]) => {
         if (cancelled) return;
         ncfManifest = loadedNcf;
-        const ovMap: Record<string, UnitOverrides> = {};
-        const advMap: Record<string, ContentAdvisory> = {};
-        const lesMap: Record<string, ChapterLessonsFile> = {};
-        for (const item of unitExtras) {
-          if (item.overrides) ovMap[item.id] = item.overrides;
-          if (item.meta?.content_advisory) advMap[item.id] = item.meta.content_advisory;
-          if (item.lessons) lesMap[item.id] = item.lessons;
+        chaptersIndex = loadedIndex;
+        if (activeTrack === 'ncf_se_2026') {
+          manifest = loadedNcf;
         }
-        overridesByChapterId = ovMap;
-        advisoriesByChapterId = advMap;
-        lessonsByChapterId = lesMap;
       })
       .catch(() => {
         // Fallback path units remain usable from canonical pathBuilder specs.
@@ -160,9 +147,17 @@
     };
   });
 
-  // Load selected syllabus track for the collapsible 46-chapter explorer
+  // Load selected syllabus track for the collapsible Track Explorer (reuses ncfManifest when active)
   $effect(() => {
     const trackKey = TRACK_FILE_MAP[activeTrack];
+    if (trackKey === 'ncert-2026-27') {
+      if (ncfManifest) {
+        manifest = ncfManifest;
+        loadingTrack = false;
+        loadError = null;
+      }
+      return;
+    }
     let cancelled = false;
     loadingTrack = true;
     loadError = null;
@@ -211,9 +206,7 @@
   const arcs: PathArc[] = $derived(
     buildPathArcs({
       syllabusChapters: ncfManifest?.chapters,
-      overridesByChapterId,
-      advisoriesByChapterId,
-      lessonsByChapterId,
+      chaptersIndex,
     }),
   );
 
@@ -234,6 +227,38 @@
     return map;
   });
 
+  const filteredArcs = $derived.by(() => {
+    const q = pathQuery.trim().toLowerCase();
+    return arcs
+      .filter((arc) => pathArc === 'all' || arc.id === pathArc)
+      .map((arc) => ({
+        ...arc,
+        units: arc.units.filter((unit) => {
+          if (pathGrade !== 'all' && unit.grade !== pathGrade) return false;
+          if (!q) return true;
+          const comps = competenciesByChapterId[unit.id] ?? [];
+          const haystack = [
+            unit.title,
+            unit.subtitle ?? '',
+            unit.era,
+            unit.region ?? '',
+            String(unit.chapterNumber),
+            `class ${unit.grade}`,
+            ...comps,
+          ]
+            .join(' ')
+            .toLowerCase();
+          return haystack.includes(q);
+        }),
+      }))
+      .filter((arc) => arc.units.length > 0);
+  });
+
+  const totalPathChapters = $derived(arcs.reduce((sum, a) => sum + a.units.length, 0));
+  const visiblePathChapters = $derived(
+    filteredArcs.reduce((sum, a) => sum + a.units.length, 0),
+  );
+
   const recommendedNext = $derived(getRecommendedNextLesson(arcs, nodeProgressRows));
 
   const totalLessonsDone = $derived(nodeProgressRows.filter((n) => n.completed).length);
@@ -242,7 +267,7 @@
   );
 
   const underRevisionChapters = $derived(
-    (manifest?.chapters ?? ncfManifest?.chapters ?? []).filter(
+    (ncfManifest?.chapters ?? manifest?.chapters ?? []).filter(
       (ch) => ch.edition_status === 'under_revision',
     ),
   );
@@ -292,22 +317,47 @@
     return progressByChapter[ch.id] ?? (ch.slug ? progressByChapter[ch.slug] : undefined);
   }
 
-  function scrollToUnit(chapterId: string) {
+  function resetPathFilters() {
+    pathGrade = 'all';
+    pathArc = 'all';
+    pathQuery = '';
+  }
+
+  async function scrollToUnit(chapterId: string) {
+    const existing = document.getElementById(`unit-${chapterId}`);
+    if (existing) {
+      existing.scrollIntoView({
+        behavior: settings.reducedMotion ? 'auto' : 'smooth',
+        block: 'start',
+      });
+      return;
+    }
+    resetPathFilters();
+    await tick();
     const el = document.getElementById(`unit-${chapterId}`);
     if (el) {
-      el.scrollIntoView({ behavior: settings.reducedMotion ? 'auto' : 'smooth', block: 'start' });
+      el.scrollIntoView({
+        behavior: settings.reducedMotion ? 'auto' : 'smooth',
+        block: 'start',
+      });
     }
   }
 </script>
 
 <div class="container-lab home-page">
   <!-- Asymmetric Split Editorial Hero + Living Diorama Stage -->
-  <section class="hero-band folio-card" aria-labelledby="textbook-hero-title">
+  <section class="hero-band folio-card museum-frame-ticks" aria-labelledby="textbook-hero-title">
     <div class="hero-split">
       <div class="hero-editorial-col">
         <div class="hero-eyebrow-row">
-          <span class="eyebrow-tag">NCF-SE 2026–27 · Scratch to Pro</span>
-          <span class="hero-open-note">Zero Hard Locks · {totalPathLessons} Lessons</span>
+          <span class="eyebrow-tag">{t('home.heroEyebrow', undefined, $i18n.dict)}</span>
+          <span class="hero-open-note tabular-nums">
+            {t(
+              'home.zeroHardLocks',
+              { lessons: totalPathLessons, chapters: totalPathChapters },
+              $i18n.dict,
+            )}
+          </span>
         </div>
 
         <h1 id="textbook-hero-title" class="hero-title">
@@ -320,7 +370,7 @@
 
         <p class="hero-pitch">
           Start from zero prior knowledge with illustrated scenes, museum artifacts, and 2-minute
-          recall games that scale cleanly into Board &amp; CUET mastery.
+          recall games that scale cleanly into Board &amp; CUET mastery across Classes 6–12.
         </p>
 
         <!-- Goal Selector Pills synced with HeroDiorama & LearningMode -->
@@ -351,7 +401,7 @@
             })}
             onclick={() => playChime('tap')}
           >
-            Start from Scratch (Zero Prior Knowledge) →
+            {t('home.startFromScratch', undefined, $i18n.dict)} →
           </a>
 
           {#if recommendedNext}
@@ -377,7 +427,7 @@
           <a class="quick-pill" href={routeHref({ name: 'daily' })}>
             5-Clue Daily Mystery
           </a>
-          <span class="hero-telemetry" aria-label="Progress summary">
+          <span class="hero-telemetry tabular-nums" role="group" aria-label="Progress summary">
             {totalLessonsDone}/{totalPathLessons} completed · {profileStats?.xp ?? 0} XP · {profileStats?.streakDays ?? 0}d streak
           </span>
         </div>
@@ -390,7 +440,7 @@
             <span class="rec-title">
               {recommendedNext.unit.title} — {recommendedNext.lesson.title}
             </span>
-            <span class="rec-meta">
+            <span class="rec-meta tabular-nums">
               ~{recommendedNext.lesson.durationMin} min ·
               {recommendedNext.lesson.lessonKind === 'synthesis'
                 ? 'Synthesis Lab'
@@ -402,7 +452,7 @@
 
       <!-- Right Column: Museum Glass-Framed HeroDiorama -->
       <div class="hero-stage-col">
-        <div class="diorama-glass-frame">
+        <div class="diorama-glass-frame museum-frame-ticks">
           <div class="diorama-frame-bar">
             <span class="diorama-mono-label">ARCHIVAL DIORAMA · {activeGoalOption.label.toUpperCase()}</span>
             <span class="diorama-mode-chip">
@@ -439,7 +489,7 @@
           class="folio-card step-card reveal-up"
           style={`--stagger-index: ${idx}`}
         >
-          <span class="step-num">{step.num}</span>
+          <span class="step-num tabular-nums">{step.num}</span>
           <h2 class="step-title">{step.title}</h2>
           <p class="step-summary">{step.summary}</p>
         </li>
@@ -450,7 +500,7 @@
   <!-- Class 8 Part 2 NCERT Edition Recall Advisory -->
   {#if underRevisionChapters.length > 0}
     <aside class="advisory-banner recall-banner" aria-label="NCERT Edition Recall Advisory">
-      <h2>NCERT Edition Status Advisory — Class 8 Part 2 Under Revision</h2>
+      <h2>{t('advisories.underRevisionTitle', undefined, $i18n.dict)}</h2>
       <p>{t('advisories.underRevisionBanner', undefined, $i18n.dict)}</p>
       <ul class="recall-list">
         {#each underRevisionChapters as rev (rev.id)}
@@ -465,37 +515,132 @@
     </aside>
   {/if}
 
-  <!-- 3 Chronological Era Arcs · 9 Units (Zero Hard Locks) -->
-  {#each arcs as arc, arcIdx (arc.id)}
-    <section class="arc-section" aria-labelledby={`arc-heading-${arc.id}`}>
-      <header class="arc-header">
-        <div>
-          <span class="brass-badge">{arc.eraSpan} · Era Arc {arcIdx + 1} of 3</span>
-          <h2 id={`arc-heading-${arc.id}`}>{arc.title}</h2>
-          <p class="arc-sub">{arc.subtitle}</p>
-        </div>
-      </header>
+  <!-- 46-Chapter Guided Learning Path Filter Bar (Grade, Era Arc, Search) -->
+  <section class="folio-card path-filter-bar" aria-label="Filter 46-chapter learning path">
+    <div class="path-filter-head">
+      <div>
+        <span class="brass-badge">{t('home.playableUnitsBadge', undefined, $i18n.dict)}</span>
+        <h2 class="path-filter-title">{t('home.guidedPathHeading', undefined, $i18n.dict)}</h2>
+      </div>
+      <span class="manifest-meta tabular-nums">
+        {t(
+          'home.chaptersShown',
+          { shown: visiblePathChapters, total: totalPathChapters },
+          $i18n.dict,
+        )}
+      </span>
+    </div>
 
-      <div class="arc-units">
-        {#each arc.units as unit, unitIdx (unit.id)}
-          {@const unitNodes = nodesByChapterId[unit.id] ?? []}
-          {@const nodeStates = computeUnitNodeStates(unit, unitNodes, settings.learningMode)}
-          {@const chapProg = progressByChapter[unit.id] ?? progressByChapter[unit.slug]}
-
-          <UnitCard
-            {unit}
-            {nodeStates}
-            competencies={competenciesByChapterId[unit.id] ?? []}
-            score={chapProg?.score ?? 0}
-            staggerIndex={unitIdx}
-            onJumpUnit={scrollToUnit}
-          />
+    <div class="path-filter-controls">
+      <div class="grade-pills" role="group" aria-label={t('home.filterByEra', undefined, $i18n.dict)}>
+        {#each ARC_FILTERS as af (af.id)}
+          <button
+            type="button"
+            class="grade-pill arc-pill"
+            class:selected={pathArc === af.id}
+            aria-pressed={pathArc === af.id}
+            onclick={() => {
+              pathArc = af.id;
+              playChime('tap');
+            }}
+          >
+            {af.shortLabel}
+          </button>
         {/each}
       </div>
-    </section>
-  {/each}
 
-  <!-- Collapsible Full 46-Chapter NCERT Syllabus & Track Explorer -->
+      <div class="grade-pills" role="group" aria-label={t('home.filterByClass', undefined, $i18n.dict)}>
+        <button
+          type="button"
+          class="grade-pill"
+          class:selected={pathGrade === 'all'}
+          aria-pressed={pathGrade === 'all'}
+          onclick={() => {
+            pathGrade = 'all';
+            playChime('tap');
+          }}
+        >
+          {t('home.allClasses', undefined, $i18n.dict)}
+        </button>
+        {#each GRADES as grade (grade)}
+          <button
+            type="button"
+            class="grade-pill"
+            class:selected={pathGrade === grade}
+            aria-pressed={pathGrade === grade}
+            onclick={() => {
+              pathGrade = grade;
+              playChime('tap');
+            }}
+          >
+            Class {grade}
+          </button>
+        {/each}
+      </div>
+
+      <div class="filter-inputs">
+        <label class="search-label">
+          <span class="sr-only">Filter 46 chapters</span>
+          <input
+            type="search"
+            class="search-input"
+            placeholder={t('home.searchPlaceholder', undefined, $i18n.dict)}
+            bind:value={pathQuery}
+          />
+        </label>
+
+        {#if pathGrade !== 'all' || pathArc !== 'all' || pathQuery.trim().length > 0}
+          <button type="button" class="btn-secondary" onclick={resetPathFilters}>
+            Reset Filters
+          </button>
+        {/if}
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 Chronological Era Arcs · 46 Playable Units (Zero Hard Locks) -->
+  {#if filteredArcs.length === 0}
+    <div class="folio-card empty-filter-card" role="status">
+      <p>No chapters match your current Class, Era Arc, or search filter.</p>
+      <button type="button" class="btn-secondary" onclick={resetPathFilters}>
+        Show All 46 Chapters
+      </button>
+    </div>
+  {:else}
+    {#each filteredArcs as arc, arcIdx (arc.id)}
+      <section class="arc-section" aria-labelledby={`arc-heading-${arc.id}`}>
+        <header class="arc-header">
+          <div class="arc-header-top">
+            <div>
+              <span class="brass-badge">{arc.eraSpan} · {arc.units.length} Chapters</span>
+              <h2 id={`arc-heading-${arc.id}`}>{arc.title}</h2>
+              <p class="arc-sub">{arc.subtitle}</p>
+            </div>
+            <span class="arc-index-num tabular-nums" aria-hidden="true">0{arcIdx + 1}</span>
+          </div>
+        </header>
+
+        <div class="arc-units">
+          {#each arc.units as unit, unitIdx (unit.id)}
+            {@const unitNodes = nodesByChapterId[unit.id] ?? []}
+            {@const nodeStates = computeUnitNodeStates(unit, unitNodes, settings.learningMode)}
+            {@const chapProg = progressByChapter[unit.id] ?? progressByChapter[unit.slug]}
+
+            <UnitCard
+              {unit}
+              {nodeStates}
+              competencies={competenciesByChapterId[unit.id] ?? []}
+              score={chapProg?.score ?? 0}
+              staggerIndex={unitIdx}
+              onJumpUnit={scrollToUnit}
+            />
+          {/each}
+        </div>
+      </section>
+    {/each}
+  {/if}
+
+  <!-- Collapsible Full Syllabus & Exam Track Explorer (NCF-SE 2026 / Legacy 2025 / CUET 314) -->
   <section class="folio-card syllabus-explorer" aria-labelledby="syllabus-explorer-heading">
     <div class="explorer-toggle-bar">
       <div>
@@ -504,7 +649,7 @@
           Full 46-Chapter NCERT Syllabus &amp; Track Explorer
         </h2>
         <p class="manifest-meta">
-          Browse all {ncfManifest?.chapters.length ?? 46} chapters across NCF-SE 2026, Legacy CBSE 2025, and CUET 314.
+          Compare {ncfManifest?.chapters.length ?? 46} NCF-SE 2026 chapters alongside Legacy CBSE 2025 and CUET UG 314 units.
         </p>
       </div>
 
@@ -518,7 +663,7 @@
           playChime('tap');
         }}
       >
-        {syllabusExpanded ? 'Hide Syllabus Table ▲' : 'Explore All 46 Chapters ▼'}
+        {syllabusExpanded ? 'Hide Syllabus Table ▲' : 'Compare Exam Tracks ▼'}
       </button>
     </div>
 
@@ -526,7 +671,7 @@
       <div id="syllabus-explorer-body" class="explorer-body">
         <div class="section-head">
           {#if manifest}
-            <p class="manifest-meta">
+            <p class="manifest-meta tabular-nums">
               {manifest.label} · Showing {filteredChapters.length} of {manifest.chapters.length} chapters
             </p>
           {/if}
@@ -572,7 +717,7 @@
         </div>
 
         <div class="filter-bar">
-          <div class="grade-pills" role="group" aria-label="Filter by Class">
+          <div class="grade-pills" role="group" aria-label="Filter track by Class">
             <button
               type="button"
               class="grade-pill"
@@ -651,7 +796,7 @@
                   <p class="status-note">{chapter.statusNote}</p>
                 {/if}
 
-                <div class="tag-row" aria-label="Competencies">
+                <div class="tag-row" role="group" aria-label="Competencies">
                   {#each chapter.competencies as comp (comp)}
                     <span class="code-chip">{comp}</span>
                   {/each}
@@ -660,7 +805,7 @@
                 {#if progress}
                   <div class="mastery-strip">
                     <span>Rank: <strong>{t(`ranks.${progress.rank}`, undefined, $i18n.dict)}</strong></span>
-                    <span>{progress.score}% Mastery</span>
+                    <span class="tabular-nums">{progress.score}% Mastery</span>
                   </div>
                 {/if}
 
@@ -684,7 +829,7 @@
                       40-Min Teacher Kit
                     </a>
                   {:else}
-                    <span class="planned-note">Syllabus Reference · Cartridge Pending</span>
+                    <span class="planned-note">Syllabus Reference · Archived Edition</span>
                   {/if}
                 </div>
               </article>
@@ -797,7 +942,7 @@
     gap: 0.12rem;
     text-align: start;
     transition: border-color var(--transition-fast), background-color var(--transition-fast),
-      transform 140ms var(--ease-out-quint), box-shadow var(--transition-fast);
+      transform 240ms var(--ease-spring-spatial), box-shadow var(--transition-fast);
   }
 
   .goal-pill:hover {
@@ -871,12 +1016,13 @@
     font-size: 0.8rem;
     font-weight: 700;
     text-decoration: none;
-    transition: border-color var(--transition-fast), transform 140ms var(--ease-out-quint);
+    transition: border-color var(--transition-fast), transform 220ms var(--ease-spring-spatial);
   }
 
   .quick-pill:hover {
     border-color: var(--accent-terracotta);
     color: var(--accent-terracotta-ink);
+    transform: translateY(-1px);
   }
 
   .quick-pill:active {
@@ -1046,7 +1192,7 @@
     gap: 0.3rem;
     padding: 0.9rem 1rem;
     border-inline-start-width: 3px;
-    transition: transform 200ms var(--ease-out-quint), border-color var(--transition-fast),
+    transition: transform 280ms var(--ease-spring-spatial), border-color var(--transition-fast),
       box-shadow var(--transition-fast);
   }
 
@@ -1087,17 +1233,73 @@
     font-size: 0.9rem;
   }
 
+  .path-filter-bar {
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+    min-width: 0;
+  }
+
+  .path-filter-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 0.65rem;
+  }
+
+  .path-filter-title {
+    margin: 0.35rem 0 0;
+    font-size: 1.32rem;
+  }
+
+  .path-filter-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+
+  .empty-filter-card {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+  }
+
+  .empty-filter-card p {
+    margin: 0;
+  }
+
   .arc-section {
     display: flex;
     flex-direction: column;
     gap: 1.1rem;
+    min-width: 0;
   }
 
   .arc-header {
-    padding: 0.75rem 1rem;
+    padding: 0.85rem 1.05rem;
     border-radius: var(--radius-md);
     background-color: var(--bg-folio);
     border: 1px solid var(--border-brass);
+  }
+
+  .arc-header-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+
+  .arc-index-num {
+    font-family: var(--font-serif);
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1;
+    color: var(--accent-brass-ink);
+    opacity: 1;
+    flex-shrink: 0;
   }
 
   .arc-header h2 {
@@ -1115,6 +1317,7 @@
     display: flex;
     flex-direction: column;
     gap: 1.35rem;
+    min-width: 0;
   }
 
   .syllabus-explorer {
@@ -1173,6 +1376,12 @@
     color: var(--ink-primary);
     font-weight: 600;
     cursor: pointer;
+    transition: background-color var(--transition-fast), border-color var(--transition-fast),
+      transform 200ms var(--ease-spring-spatial);
+  }
+
+  .track-tab:active {
+    transform: scale(0.97);
   }
 
   .track-tab.selected {
@@ -1211,12 +1420,27 @@
     font-size: 0.84rem;
     font-weight: 600;
     cursor: pointer;
+    transition: background-color var(--transition-fast), border-color var(--transition-fast),
+      transform 200ms var(--ease-spring-spatial);
+  }
+
+  .grade-pill:hover {
+    border-color: var(--border-brass);
+  }
+
+  .grade-pill:active {
+    transform: scale(0.97);
   }
 
   .grade-pill.selected {
     background-color: var(--accent-terracotta);
     color: #ffffff;
     border-color: var(--accent-terracotta-ink);
+  }
+
+  .arc-pill.selected {
+    background-color: var(--brand-indigo);
+    border-color: var(--brand-indigo-deep);
   }
 
   :global([data-theme='high-contrast']) .grade-pill.selected {
@@ -1232,6 +1456,7 @@
 
   .search-label {
     flex: 1 1 240px;
+    min-width: 0;
   }
 
   .search-input {

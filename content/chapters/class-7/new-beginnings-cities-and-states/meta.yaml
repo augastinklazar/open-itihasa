@@ -1,0 +1,48 @@
+id: c7-p1-ch04-new-beginnings
+slug: new-beginnings-cities-and-states
+grade: 7
+book: "Exploring Society: India and Beyond (Part 1)"
+chapterNumber: "Part 1 Ch. 4"
+title: "New Beginnings: Cities and States"
+subtitle: "Second Urbanisation, Sixteen Mahajanapadas & Gana-Sangha Assemblies"
+theme: "Tapestry of the Past"
+era: "Early Historic Second Urbanisation (c. 1000–300 BCE)"
+yearRange: [-1000, -300]
+region: "Indo-Gangetic Plain, Malwa & Peninsular Corridors"
+syllabus_track: ncf_se_2026
+edition_status: active
+competencies:
+  - NCF-C1.3
+  - SEIXAS-CAUSE
+  - SEIXAS-CONTINUITY
+archetypes:
+  - map-cartography
+  - timeline
+  - retrieval
+bigSixFocus:
+  - cause_consequence
+  - continuity_change
+  - evidence
+plateIds:
+  - magadha-iron-ganga
+  - vedic-pgw-kashi-jar
+citations:
+  - title: "Excavation at Hastinapura and Other Explorations in the Upper Ganga and Sutlej Basins"
+    authorOrBody: "B. B. Lal"
+    archiveOrPublisher: "Archaeological Survey of India (Ancient India Nos. 10 & 11)"
+    yearOrEdition: "1954–1955"
+    url: "https://asi.nic.in/"
+  - title: "The City in Early Historical India"
+    authorOrBody: "Amalananda Ghosh"
+    archiveOrPublisher: "Indian Institute of Advanced Study, Shimla"
+    yearOrEdition: "1973"
+    url: "https://iias.ac.in/"
+  - title: "Indian Silver Punchmarked Coins: Magadha-Maurya Karshapana Series"
+    authorOrBody: "P. L. Gupta & T. R. Hardaker"
+    archiveOrPublisher: "Indian Institute of Research in Numismatic Studies"
+    yearOrEdition: "1985"
+    url: "https://indianculture.gov.in/"
+estimatedMinutes: 30
+examTags:
+  - NCF-SE-2026
+  - UPSC-Foundation

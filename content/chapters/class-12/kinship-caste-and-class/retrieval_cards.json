@@ -1,0 +1,141 @@
+{
+  "chapterId": "c12-t03-kinship-caste-class",
+  "cards": [
+    {
+      "id": "rc-c12-t3-01",
+      "prompt": "What core methodological principle guided V.S. Sukthankar and the Bhandarkar Oriental Research Institute (BORI) team when preparing the Critical Edition of the Mahabharata (1919–1966)?",
+      "questionType": "source_inference",
+      "difficulty": "standard",
+      "options": [
+        "Comparing verses common across regional manuscripts from Kashmir to Kerala while documenting all regional variations in critical footnotes",
+        "Selecting only a single modern printed Hindi translation and discarding Sanskrit manuscripts",
+        "Treating every stanza in northern recensions as older than southern manuscripts automatically",
+        "Excluding the Adi Parvan entirely from the 19-volume project"
+      ],
+      "answer": "Comparing verses common across regional manuscripts from Kashmir to Kerala while documenting all regional variations in critical footnotes",
+      "explanation": "BORI collated 1,259 manuscripts across scripts; more than half the pages consist of critical apparatus documenting regional variants.",
+      "bigSix": "evidence",
+      "competencyCode": "CUET-314-U3",
+      "examTags": ["CBSE-Board-12", "CUET-314"]
+    },
+    {
+      "id": "rc-c12-t3-02",
+      "prompt": "Why do historians cite Satavahana inscriptions such as 'Gotamiputa Satakani' when testing Brahmanical gotra rules?",
+      "questionType": "source_inference",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "They show rulers adopting mothers' names and queens retaining natal gotras rather than adopting their husbands' gotra, even while throne succession stayed patrilineal",
+        "They prove the Satavahanas abolished kingship entirely",
+        "They were written in Harappan pictographic seals",
+        "They confirm every Indian dynasty obeyed the Manusmriti word for word"
+      ],
+      "answer": "They show rulers adopting mothers' names and queens retaining natal gotras rather than adopting their husbands' gotra, even while throne succession stayed patrilineal",
+      "explanation": "Satavahana queens (e.g., Gotami, Vasithi) kept their father's gotra, and several married within their own gotra—contradicting strict exogamy norms.",
+      "bigSix": "perspective",
+      "competencyCode": "CUET-314-U3",
+      "examTags": ["CBSE-Board-12", "CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c12-t3-03",
+      "prompt": "What historical insight does the 5th-century CE Mandasor (Dashapura) stone inscription provide about jati and shrenis?",
+      "questionType": "recall",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "A silk-weavers guild migrated from Lata (Gujarat), diversified into other crafts like archery and astronomy, and collectively funded a Sun temple",
+        "Silk weavers were legally forbidden from leaving Gujarat",
+        "Guilds could never own property or build religious monuments",
+        "Only kings could participate in craft production"
+      ],
+      "answer": "A silk-weavers guild migrated from Lata (Gujarat), diversified into other crafts like archery and astronomy, and collectively funded a Sun temple",
+      "explanation": "The Mandasor inscription proves that members of a jati/shreni shared an occupational identity yet adapted professions when relocating.",
+      "bigSix": "continuity_change",
+      "competencyCode": "CUET-314-U3",
+      "examTags": ["CBSE-Board-12", "CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c12-t3-04",
+      "prompt": "Assertion (A): The Mahabharata cannot be read as the work of a single author composed in one year. Reason (R): Linguistic analysis separates older narrative sections (akhyana) from later didactic passages added between c. 500 BCE and 400 CE, expanding the text to over 100,000 verses.",
+      "questionType": "assertion_reason",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "answer": "Both A and R are true, and R is the correct explanation of A.",
+      "explanation": "Historians distinguish earlier bardic (suta) oral compositions from later Brahmana didactic layers compiled over roughly a thousand years.",
+      "bigSix": "continuity_change",
+      "competencyCode": "CBSE-12-T3",
+      "examTags": ["CBSE-Board-12", "CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c12-t3-05",
+      "prompt": "In Sanskrit Dharmashastra terminology, how do 'Stridhana' and paternal estate inheritance differ?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "Paternal estate passed to sons after the father's death, whereas Stridhana consisted of gifts received by a woman at marriage that she could pass to her children",
+        "Stridhana meant land confiscated by royal governors",
+        "Daughters inherited the royal throne automatically while sons received only jewellery",
+        "Manusmriti forbade women from holding Stridhana"
+      ],
+      "answer": "Paternal estate passed to sons after the father's death, whereas Stridhana consisted of gifts received by a woman at marriage that she could pass to her children",
+      "explanation": "Manusmriti reserved paternal property for sons (with a special share for the eldest) while recognising Stridhana—though forbidding women from hoarding family property without husband consent.",
+      "bigSix": "perspective",
+      "competencyCode": "CUET-314-U3",
+      "examTags": ["CBSE-Board-12", "CUET-314"]
+    },
+    {
+      "id": "rc-c12-t3-06",
+      "prompt": "Why did archaeologist B.B. Lal's 1951–52 excavations at Hastinapur urge caution when reading Mahabharata palace descriptions?",
+      "questionType": "source_inference",
+      "difficulty": "standard",
+      "options": [
+        "Period II (Painted Grey Ware) showed modest mud and wattle-and-daub dwellings, suggesting elaborate city descriptions were added in later urban centuries",
+        "Hastinapur yielded no pottery older than 1800 CE",
+        "Excavations proved Hastinapur was an underwater port",
+        "Iron tools were absent across the entire Ganga Doab"
+      ],
+      "answer": "Period II (Painted Grey Ware) showed modest mud and wattle-and-daub dwellings, suggesting elaborate city descriptions were added in later urban centuries",
+      "explanation": "B.B. Lal identified five occupational levels at Hastinapur; Period II (c. 12th–7th c. BCE) reflected modest villages rather than the grand brick capitals of Period III (NBPW).",
+      "bigSix": "evidence",
+      "competencyCode": "CUET-314-U3",
+      "examTags": ["CBSE-Board-12", "CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c12-t3-07",
+      "prompt": "Arrange these textual and archaeological developments in chronological sequence: (1) B.B. Lal's Hastinapur Period II PGW occupation, (2) Completion of BORI's 19-volume Mahabharata Critical Edition, (3) Mandasor Silk-Weavers Guild Inscription, (4) Satavahana Nasik Cave Inscriptions.",
+      "questionType": "chronology",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "1 → 4 → 3 → 2",
+        "4 → 1 → 3 → 2",
+        "1 → 3 → 4 → 2",
+        "2 → 1 → 4 → 3"
+      ],
+      "answer": "1 → 4 → 3 → 2",
+      "explanation": "PGW Period II dates to c. 1000–600 BCE, Nasik Satavahana records to 2nd c. CE, Mandasor inscription to 5th c. CE (437/473 CE), and BORI Critical Edition completion to 1966 CE.",
+      "bigSix": "continuity_change",
+      "competencyCode": "CUET-314-U3",
+      "examTags": ["CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c12-t3-08",
+      "prompt": "Which archaeological site in Meerut district (UP) was excavated by B.B. Lal in 1950–52 to test Painted Grey Ware horizons against epic geography?",
+      "questionType": "map_identification",
+      "difficulty": "standard",
+      "options": [
+        "Hastinapur",
+        "Mandasor",
+        "Nasik",
+        "Pune"
+      ],
+      "answer": "Hastinapur",
+      "explanation": "Hastinapur (29.16°N, 78.02°E) revealed the classic OCP, PGW, and NBPW stratigraphic sequence.",
+      "bigSix": "evidence",
+      "competencyCode": "CBSE-12-T3",
+      "examTags": ["CBSE-Board-12", "CUET-314"]
+    }
+  ]
+}

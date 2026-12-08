@@ -1,0 +1,82 @@
+{
+  "chapterId": "c11-t02-empire-three-continents",
+  "basemap": "world-trade-routes",
+  "center": [28.0, 32.0],
+  "scale": 340,
+  "points": [
+    {
+      "id": "mp-rom-rome",
+      "name": "Rome & Ostia (Monte Testaccio)",
+      "lat": 41.9028,
+      "lon": 12.4964,
+      "category": "capital",
+      "era": "Principate & High Empire",
+      "year": -27,
+      "description": "Imperial capital fed by Sicilian/Egyptian grain and Baetican olive oil whose discarded jars formed Monte Testaccio.",
+      "plateId": "roman-amphora-mediterranean",
+      "significance": "Heart of the Augustan Principate and Mediterranean urban consumption."
+    },
+    {
+      "id": "mp-rom-alexandria",
+      "name": "Alexandria & Berenike (Egypt)",
+      "lat": 31.2001,
+      "lon": 29.9187,
+      "category": "port",
+      "era": "Mediterranean–Red Sea Hub",
+      "year": 50,
+      "description": "Primary grain granary, papyrus centre, and Mediterranean gateway linking Nile cargo boats to Red Sea monsoon ships.",
+      "significance": "Connected Roman taxation in Egypt to Indian Ocean commerce."
+    },
+    {
+      "id": "mp-rom-vindolanda",
+      "name": "Vindolanda (Northern Britain)",
+      "lat": 54.9912,
+      "lon": -2.3604,
+      "category": "settlement",
+      "era": "Frontier Garrison",
+      "year": 100,
+      "description": "Auxiliary fort near Hadrian's Wall where waterlogged soil preserved hundreds of handwritten ink wooden tablets.",
+      "significance": "Proves widespread military accounting and personal literacy on Rome's northern edge."
+    },
+    {
+      "id": "mp-rom-constantinople",
+      "name": "Constantinople (Founded 324–330 CE)",
+      "lat": 41.0082,
+      "lon": 28.9784,
+      "category": "capital",
+      "era": "Late Antiquity",
+      "year": 330,
+      "description": "Eastern capital established by Constantine on the Bosporus, anchoring the gold solidus and Justinian's 6th-century legal code.",
+      "significance": "Carried Roman governance and urban traditions across Late Antiquity."
+    },
+    {
+      "id": "mp-rom-arikamedu",
+      "name": "Arikamedu / Poduke (Puducherry)",
+      "lat": 11.902,
+      "lon": 79.821,
+      "category": "port",
+      "era": "Indo-Roman Trade",
+      "year": 50,
+      "description": "Coromandel port excavated by Wheeler and Casal yielding Dressel 2-4 wine amphorae and Arretine pottery.",
+      "plateId": "roman-amphora-mediterranean",
+      "significance": "Material anchor of direct 1st-century CE Indo-Roman maritime trade."
+    }
+  ],
+  "routes": [
+    {
+      "id": "rt-rom-monsoon-amphora",
+      "name": "Mediterranean–Red Sea–Arikamedu Amphora Corridor",
+      "kind": "maritime",
+      "coordinates": [
+        [12.4964, 41.9028],
+        [29.9187, 31.2001],
+        [35.473, 23.91],
+        [76.21, 10.16],
+        [79.821, 11.902]
+      ],
+      "era": "1st c. BCE – 2nd c. CE",
+      "commodities": ["Dressel 2-4 Wine", "Olive Oil", "Black Pepper", "Indian Muslin"],
+      "description": "Combined Mediterranean sea lanes, Nile-Red Sea desert tracks, and monsoon voyages connecting Ostia to South India."
+    }
+  ]
+}

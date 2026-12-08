@@ -1,0 +1,102 @@
+{
+  "chapterId": "c7-p1-ch08-land-becomes-sacred",
+  "cards": [
+    {
+      "id": "rc-c7-sc-01",
+      "prompt": "What does the Sanskrit word 'tirtha' literally refer to in Indian sacred geography?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "A shallow river crossing or ford—symbolizing a place where pilgrims cross from everyday life toward deeper reflection",
+        "A gold punch-marked tax coin",
+        "A fortified coastal shipyard",
+        "A wooden printing press"
+      ],
+      "answer": "A shallow river crossing or ford—symbolizing a place where pilgrims cross from everyday life toward deeper reflection",
+      "explanation": "Originally meaning a safe river ford, 'tirtha' grew to name sacred pilgrimage destinations across rivers, hills, and shrines.",
+      "bigSix": "perspective",
+      "competencyCode": "NCF-C2.2",
+      "examTags": ["NCF-Class-7"]
+    },
+    {
+      "id": "rc-c7-sc-02",
+      "prompt": "Which four sites anchor the pan-Indian Char Dham pilgrimage circuit across all four cardinal directions?",
+      "questionType": "map_identification",
+      "difficulty": "standard",
+      "options": [
+        "Badrinath (North), Puri (East), Rameswaram (South), and Dwarka (West)",
+        "Harappa, Lothal, Kalibangan, and Uruk",
+        "Taxila, Kabul, Alexandria, and Rome",
+        "Mumbai, Surat, Madras, and Calcutta"
+      ],
+      "answer": "Badrinath (North), Puri (East), Rameswaram (South), and Dwarka (West)",
+      "explanation": "The Char Dham links the Himalayas, Bay of Bengal, southern tip, and Arabian Sea coast into one national circuit.",
+      "bigSix": "continuity_change",
+      "competencyCode": "NCF-C2.2",
+      "examTags": ["NCF-Class-7", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c7-sc-03",
+      "prompt": "How do Maharashtra's Devrais, Kerala's Kavus, Rajasthan's Orans, and Jharkhand's Sarnas protect local ecology?",
+      "questionType": "source_inference",
+      "difficulty": "standard",
+      "options": [
+        "Community reverence restricts tree cutting and hunting, preserving native biodiversity and water springs",
+        "Communities replace all native trees with concrete plazas",
+        "They are open exclusively for commercial timber auctions",
+        "They drain local wetlands to build factories"
+      ],
+      "answer": "Community reverence restricts tree cutting and hunting, preserving native biodiversity and water springs",
+      "explanation": "Sacred groves operate as social-fencing conservation zones protecting rare plants, wildlife, and aquifers.",
+      "bigSix": "evidence",
+      "competencyCode": "NCF-C2.2",
+      "examTags": ["NCF-Class-7", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c7-sc-04",
+      "prompt": "Which four sites form the classic Buddhist pilgrimage circuit marking birth, awakening, first discourse, and final passing?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "Lumbini, Bodh Gaya, Sarnath, and Kushinagar",
+        "Pataliputra, Raigad, Hampi, and Thanjavur",
+        "Mohenjo-daro, Dholavira, Rakhigarhi, and Lothal",
+        "Ujjayini, Paithan, Junagadh, and Arikamedu"
+      ],
+      "answer": "Lumbini, Bodh Gaya, Sarnath, and Kushinagar",
+      "explanation": "These four sacred places trace the key milestones of Siddhartha Gautama's life across the Terai and Ganga plains.",
+      "bigSix": "significance",
+      "competencyCode": "NCF-C2.2",
+      "examTags": ["NCF-Class-7", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c7-sc-05",
+      "prompt": "Assertion (A): Pilgrimage networks helped integrate India's diverse linguistic and geographic regions long before modern transport.\nReason (R): Travellers crossing between distant mountain, river, and coastal tirthas shared rest-houses, songs, scripts, and stories across regional borders.",
+      "questionType": "assertion_reason",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "answer": "Both A and R are true, and R is the correct explanation of A.",
+      "explanation": "As Diana Eck highlights, overlapping pilgrimage circuits turned a vast subcontinent into a lived, interconnected sacred geography.",
+      "bigSix": "perspective",
+      "competencyCode": "SEIXAS-PERSPECTIVES",
+      "examTags": ["UPSC-Foundation"]
+    },
+    {
+      "id": "rc-c7-sc-06",
+      "prompt": "Arrange these expressions of sacred geography broadly from earliest textual attestation to later institutional circuits: 1. Sikh Takhts & Sufi hospices, 2. Vedic Nadistuti river hymn, 3. Early Buddhist & Jain tirtha networks.",
+      "questionType": "chronology",
+      "difficulty": "cuet_upsc",
+      "options": ["2 → 3 → 1", "3 → 2 → 1", "1 → 2 → 3", "2 → 1 → 3"],
+      "answer": "2 → 3 → 1",
+      "explanation": "Rigvedic Nadistuti (c. 1500–1000 BCE) preceded 6th-c. BCE Shramana tirthas and medieval Sufi/Sikh pilgrimage networks.",
+      "bigSix": "continuity_change",
+      "competencyCode": "SEIXAS-CONTINUITY",
+      "examTags": ["UPSC-Foundation"]
+    }
+  ]
+}

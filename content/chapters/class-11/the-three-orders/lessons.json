@@ -1,0 +1,405 @@
+{
+  "chapterId": "c11-t04-three-orders",
+  "version": "2026-27.4",
+  "crossChapterLinks": [
+    {
+      "chapterId": "c11-t03-nomadic-empires",
+      "grade": 11,
+      "slug": "nomadic-empires",
+      "title": "Nomadic Empires",
+      "relation": "Traces Eurasian trade corridors that carried goods—and plague in 1347—into Europe."
+    },
+    {
+      "chapterId": "c11-t05-changing-cultural-traditions",
+      "grade": 11,
+      "slug": "changing-cultural-traditions",
+      "title": "Changing Cultural Traditions",
+      "relation": "Follows medieval European town guilds directly into Italian Renaissance cities and humanism."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c11-ord-lesson-0",
+      "chapterId": "c11-t04-three-orders",
+      "grade": 11,
+      "slug": "the-three-orders",
+      "lessonIndex": 0,
+      "kind": "concept",
+      "title": "Clergy, Nobles & Serfs: Marc Bloch's Feudal World",
+      "subtitle": "How homage, Church tithes, and manorial labour structured medieval Western Europe",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "c. 800–1200 CE",
+        "region": "France, Burgundy & England",
+        "yearsAgoLabel": "About 1,000 years ago",
+        "hookQuestion": "How did Europe's idealised 'Three Orders' hide sharp inequalities between abbey lords, knights, and serfs?"
+      },
+      "blocks": [
+        {
+          "id": "c11-ord-l0-b1",
+          "kind": "story-beat",
+          "heading": "Marc Bloch and the Three Orders",
+          "body": "French historian Marc Bloch showed in Feudal Society that medieval life grew from soil, climate, and custom, not just kings. Bishops divided society into Three Orders: Clergy who prayed, Nobles who fought, and Peasants who worked. Nobles held fiefs via homage while peasants paid Church tithes and royal taille.",
+          "glossaryTerms": ["Feudalism", "Tithe"],
+          "audioNarration": "French historian Marc Bloch showed in Feudal Society that medieval life grew from soil, climate, and custom, not just kings. Bishops divided society into Three Orders: Clergy who prayed, Nobles who fought, and Peasants who worked. Nobles held fiefs via homage while peasants paid Church tithes and royal taille."
+        },
+        {
+          "id": "c11-ord-l0-b2",
+          "kind": "story-beat",
+          "heading": "Cluny Abbey and Manorial Estates",
+          "body": "Founded in 910 CE, the Benedictine Abbey of Cluny led monastic renewal while owning huge estates worked by peasants. Unlike free tenants who owed fixed rent and military levies, unfree serfs could not leave the lord's manor, grind grain elsewhere, or marry without the lord's fee and consent.",
+          "glossaryTerms": ["Serf", "Taille"],
+          "audioNarration": "Founded in 910 CE, the Benedictine Abbey of Cluny led monastic renewal while owning huge estates worked by peasants. Unlike free tenants who owed fixed rent and military levies, unfree serfs could not leave the lord's manor, grind grain elsewhere, or marry without the lord's fee and consent."
+        },
+        {
+          "id": "c11-ord-l0-qc1",
+          "kind": "quick-check",
+          "question": "How did an unfree serf differ from a free peasant on a medieval European manor?",
+          "options": [
+            "Serfs were legally bound to the lord's land, owed unpaid demesne labour, and needed permission to marry or leave",
+            "Serfs collected the Church tithe from local bishops",
+            "Serfs were exempt from paying the royal taille tax"
+          ],
+          "answer": "Serfs were legally bound to the lord's land, owed unpaid demesne labour, and needed permission to marry or leave",
+          "encouragingFeedback": "Spot on! Both free peasants and serfs belonged to the Third Order, yet serfs faced strict legal restrictions.",
+          "examPrecisionNote": "Also remember the three major levies: Tithe (1/10th to Church), Taille (direct royal tax on peasants), and manorial fees."
+        }
+      ],
+      "retentionPrompt": "Compare medieval Burgundy with Chola India and check Cluny's historical context.",
+      "retentionCards": [
+        {
+          "type": "meanwhile-world",
+          "cardId": "c11-ord-mw-01"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c11-ord-dil-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c11-ord-l0-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Marc Bloch's Feudal Society combined geography, agricultural customs, and social bonds to explain medieval Europe.",
+          "Medieval writers divided society into Clergy (oratores), Nobility (bellatores), and Peasantry (laboratores).",
+          "Clergy and nobles held tax exemptions while free peasants and bound serfs funded the Church tithe and royal taille."
+        ],
+        "examPrecisionNote": "Key Term: 'Feudalism' derives from the German word 'feud' (a piece of land granted for service)."
+      }
+    },
+    {
+      "id": "c11-ord-lesson-1",
+      "chapterId": "c11-t04-three-orders",
+      "grade": 11,
+      "slug": "the-three-orders",
+      "lessonIndex": 1,
+      "kind": "concept",
+      "title": "Iron Ploughs, Watermills & the Fourth Order",
+      "subtitle": "How 11th-century farming breakthroughs nourished cathedral towns and craft guilds",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1000–1300 CE",
+        "region": "Northern France, Flanders & Northern Italy",
+        "yearsAgoLabel": "About 850 years ago",
+        "hookQuestion": "How did a padded horse-collar and three-field rotation create Europe's 'fourth order' of town citizens?"
+      },
+      "blocks": [
+        {
+          "id": "c11-ord-l1-b1",
+          "kind": "story-beat",
+          "heading": "Quiet Revolution in the Fields",
+          "body": "Around 1000 CE, warmer summers thawed northern European soils. Farmers replaced light wooden ploughs with heavy iron-tipped mouldboard ploughs, switched from neck-straps to padded horse-collars, built watermills, and adopted three-field rotation—growing winter wheat, spring beans and oats, while resting one-third fallow to restore fertility.",
+          "glossaryTerms": ["Three-Field Rotation"],
+          "audioNarration": "Around 1000 CE, warmer summers thawed northern European soils. Farmers replaced light wooden ploughs with heavy iron-tipped mouldboard ploughs, switched from neck-straps to padded horse-collars, built watermills, and adopted three-field rotation—growing winter wheat, spring beans and oats, while resting one-third fallow to restore fertility."
+        },
+        {
+          "id": "c11-ord-l1-lens1",
+          "kind": "artifact-lens",
+          "title": "Inspect Medieval Knowledge & the Three Orders",
+          "plateId": "gutenberg-renaissance-folio",
+          "intro": "Compare the structured Three Orders hierarchy box against monastic scriptoria and later urban humanism.",
+          "pins": [
+            {
+              "id": "pin-ord-box",
+              "x": 589,
+              "y": 210,
+              "label": "Three Orders & 14th c. Shift",
+              "insight": "The rigid three-order model strained as food surpluses created money-using towns and craft guilds.",
+              "examNote": "Historians call urban merchants and guild masters a 'fourth order' outside feudal categories."
+            },
+            {
+              "id": "pin-ord-folio",
+              "x": 224,
+              "y": 240,
+              "label": "From Abbey Scriptoria to Print",
+              "insight": "Cathedral schools and urban universities grew out of 12th-century towns before Gutenberg mechanised bookmaking.",
+              "examNote": "Chartres, Paris, and Bologna emerged alongside growing 12th–13th century towns."
+            }
+          ]
+        },
+        {
+          "id": "c11-ord-l1-b2",
+          "kind": "story-beat",
+          "heading": "'Town Air Makes Free' and Craft Guilds",
+          "body": "Surplus grain fed thriving towns across Flanders, France, and northern Italy. Craft masters organised guilds controlling quality and prices, while lords increasingly preferred cash rents over unpaid labour. Runaway serfs hiding in chartered towns for a year and a day won civic freedom—creating a merchant 'fourth order'.",
+          "glossaryTerms": ["Guild"],
+          "audioNarration": "Surplus grain fed thriving towns across Flanders, France, and northern Italy. Craft masters organised guilds controlling quality and prices, while lords increasingly preferred cash rents over unpaid labour. Runaway serfs hiding in chartered towns for a year and a day won civic freedom—creating a merchant 'fourth order'."
+        },
+        {
+          "id": "c11-ord-l1-qc1",
+          "kind": "quick-check",
+          "question": "Why did medieval cathedral cities and merchant guilds expand rapidly between 1050 and 1300 CE?",
+          "options": [
+            "Agrarian breakthroughs raised food surpluses and silver coin trade, supporting urban artisans and town charters",
+            "The Black Death doubled Europe's urban population in 1100 CE",
+            "Feudal nobles demolished every monastery to build steel factories"
+          ],
+          "answer": "Agrarian breakthroughs raised food surpluses and silver coin trade, supporting urban artisans and town charters",
+          "encouragingFeedback": "Exact! Without rural grain surpluses from iron ploughs and three-field farming, Europe's town revival could not have occurred.",
+          "examPrecisionNote": "Cathedral building (like Chartres and Reims) relied on pilgrim donations and skilled urban mason guilds."
+        }
+      ],
+      "retentionPrompt": "Spot an 1100 farming glitch and trace how ploughs nourished urban guilds.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c11-ord-tg-01"
+        },
+        {
+          "type": "domino-chain",
+          "cardId": "c11-ord-dc-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c11-ord-l1-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Heavy iron ploughs, padded horse-collars, watermills, and three-field rotation boosted 11th–13th century harvests.",
+          "Surplus food fuelled urban markets, craft guilds, and monumental cathedral construction across Western Europe.",
+          "Chartered towns offered cash wages and civic freedom ('town air makes free'), forming a distinct fourth order."
+        ],
+        "examPrecisionNote": "Key Change: Money rents steadily replaced unpaid peasant labour on many estates before 1300."
+      }
+    },
+    {
+      "id": "c11-ord-lesson-2",
+      "chapterId": "c11-t04-three-orders",
+      "grade": 11,
+      "slug": "the-three-orders",
+      "lessonIndex": 2,
+      "kind": "concept",
+      "title": "1347 Black Death, Revolts & New Monarchies",
+      "subtitle": "How famine, plague, and royal taxation reshaped medieval Europe toward 1500",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1302–1500 CE",
+        "region": "France, England & Flanders",
+        "yearsAgoLabel": "About 675 years ago",
+        "hookQuestion": "How did a devastating 14th-century plague end unpaid serfdom in Western Europe while making kings stronger?"
+      },
+      "blocks": [
+        {
+          "id": "c11-ord-l2-b1",
+          "kind": "story-beat",
+          "heading": "Famine, Plague, and Peasant Leverage",
+          "body": "By 1300, colder Little Ice Age rains brought severe famines (1315–1317) and silver shortages. Then in 1347–1350, the Black Death arrived via merchant ships, killing one-fifth to one-third of Europe. When lords tried capping wages and reviving serfdom, peasants revolted in France (1358) and England (1381).",
+          "glossaryTerms": ["Black Death"],
+          "audioNarration": "By 1300, colder Little Ice Age rains brought severe famines (1315–1317) and silver shortages. Then in 1347–1350, the Black Death arrived via merchant ships, killing one-fifth to one-third of Europe. When lords tried capping wages and reviving serfdom, peasants revolted in France (1358) and England (1381)."
+        },
+        {
+          "id": "c11-ord-l2-map1",
+          "kind": "map-story",
+          "title": "Abbeys, Guild Towns & Royal Capitals",
+          "basemap": "world-trade-routes",
+          "intro": "Explore Cluny, Bruges, Paris (1302 Estates General), London (1381), and Florence along Europe's medieval corridor.",
+          "layers": [
+            {
+              "id": "ord-corridor",
+              "label": "Medieval Nodes & Trade Corridor",
+              "caption": "From Burgundy abbeys and Flemish cloth guilds to Paris, London, and Florence.",
+              "showPoints": true,
+              "showRoutes": true
+            }
+          ],
+          "points": [
+            {
+              "id": "mp-ord-cluny",
+              "name": "Abbey of Cluny (910 CE)",
+              "lat": 46.4345,
+              "lon": 4.659,
+              "category": "monument",
+              "era": "First Order",
+              "year": 910,
+              "description": "Benedictine monastic centre anchoring medieval Church landholding."
+            },
+            {
+              "id": "mp-ord-paris",
+              "name": "Paris (Estates General, 1302)",
+              "lat": 48.8566,
+              "lon": 2.3522,
+              "category": "capital",
+              "era": "New Monarchies",
+              "year": 1302,
+              "description": "Site of King Philip IV's 1302 Estates General summoning three orders."
+            },
+            {
+              "id": "mp-ord-london",
+              "name": "London (Peasants' Revolt, 1381)",
+              "lat": 51.5074,
+              "lon": -0.1278,
+              "category": "capital",
+              "era": "14th-Century Crisis",
+              "year": 1381,
+              "description": "Royal seat confronted by peasant protesters against poll taxes and wage caps."
+            }
+          ],
+          "routes": [
+            {
+              "id": "rt-ord-champagne-fairs",
+              "name": "Flanders–Paris–Italy Trade Corridor",
+              "kind": "overland",
+              "coordinates": [
+                [3.2247, 51.2093],
+                [2.3522, 48.8566],
+                [4.659, 46.4345],
+                [11.2558, 43.7696]
+              ],
+              "era": "12th–14th c. CE",
+              "commodities": ["Woollens", "Silver Coins"],
+              "description": "Merchant corridor tying northern cloth towns to Italian banking republics."
+            }
+          ]
+        },
+        {
+          "id": "c11-ord-l2-b2",
+          "kind": "story-beat",
+          "heading": "Rise of the New Monarchs",
+          "body": "In the 15th century, kings like Louis XI in France, Henry VII in England, and Ferdinand and Isabella in Spain built permanent salaried armies, gunpowder artillery, and royal courts. Summoning bodies like France's 1302 Estates General while hiring non-noble bureaucrats let monarchs outflank rebellious feudal barons.",
+          "glossaryTerms": ["Estates General"],
+          "audioNarration": "In the 15th century, kings like Louis XI in France, Henry VII in England, and Ferdinand and Isabella in Spain built permanent salaried armies, gunpowder artillery, and royal courts. Summoning bodies like France's 1302 Estates General while hiring non-noble bureaucrats let monarchs outflank rebellious feudal barons."
+        },
+        {
+          "id": "c11-ord-l2-qc1",
+          "kind": "quick-check",
+          "question": "Why couldn't Western European landlords force peasants back into unpaid serfdom after the 1347 Black Death?",
+          "options": [
+            "Severe population loss created intense competition for scarce workers, letting surviving villagers win cash wages and leases",
+            "The Pope ordered all farms burned across Europe in 1350",
+            "Knights gave away all castles to town guilds voluntarily"
+          ],
+          "answer": "Severe population loss created intense competition for scarce workers, letting surviving villagers win cash wages and leases",
+          "encouragingFeedback": "Exact! Even after the 1358 and 1381 revolts were suppressed, market reality forced lords to negotiate cash leases.",
+          "examPrecisionNote": "Also remember the 1302 Estates General under Philip IV, uniting clergy, nobles, and urban delegates."
+        }
+      ],
+      "retentionPrompt": "Catch a 1302 Estates General glitch and trace the 1347 Black Death domino chain.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c11-ord-tg-02"
+        },
+        {
+          "type": "domino-chain",
+          "cardId": "c11-ord-dc-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c11-ord-l2-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Little Ice Age famines (1315–17) and the Black Death (1347–50) shattered Europe's 13th-century expansion.",
+          "Labour shortages sparked peasant revolts (1358, 1381) and accelerated the decline of Western European serfdom.",
+          "New Monarchs relied on royal taxation, gunpowder armies, and assemblies like the Estates General to centralise power."
+        ],
+        "examPrecisionNote": "Bridge to Theme 5: Italian banking towns like Florence emerged from this exact 14th-century restructuring into the Renaissance."
+      }
+    },
+    {
+      "id": "c11-ord-lesson-3",
+      "chapterId": "c11-t04-three-orders",
+      "grade": 11,
+      "slug": "the-three-orders",
+      "lessonIndex": 3,
+      "kind": "synthesis",
+      "title": "Chapter Synthesis Lab: Manors, Guilds & Central States",
+      "subtitle": "Corroborate Bloch's rural history with town charters and post-plague statutes",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "9th–16th Century CE",
+        "region": "Western Europe",
+        "yearsAgoLabel": "Seven-Century Synthesis",
+        "hookQuestion": "How did climate, iron ploughs, town guilds, and demographic shock transform medieval feudalism?"
+      },
+      "blocks": [
+        {
+          "id": "c11-ord-l3-b1",
+          "kind": "story-beat",
+          "heading": "Why Feudal Society Evolved Continuously",
+          "body": "Medieval Europe was never static. Agrarian technology expanded harvests and created guild towns, while 14th-century famine and the Black Death strengthened surviving workers' bargaining power and centralising monarchs. Studying Marc Bloch's social lens reveals how ecology, law, and labour interacted across seven centuries.",
+          "glossaryTerms": ["Feudalism", "Tithe", "Black Death"],
+          "audioNarration": "Medieval Europe was never static. Agrarian technology expanded harvests and created guild towns, while 14th-century famine and the Black Death strengthened surviving workers' bargaining power and centralising monarchs. Studying Marc Bloch's social lens reveals how ecology, law, and labour interacted across seven centuries."
+        },
+        {
+          "id": "c11-ord-l3-flow1",
+          "kind": "cause-flow",
+          "title": "Long-Term Transformation of the Three Orders",
+          "steps": [
+            {
+              "stage": "Cause",
+              "label": "9th–11th c. Manors & Plough Advances",
+              "detail": "Clergy and knights held manorial estates, while iron ploughs and three-field farming boosted grain surpluses."
+            },
+            {
+              "stage": "Turning Point",
+              "label": "Guild Towns & 1347 Black Death",
+              "detail": "Chartered cities created cash economies, and plague-era labour scarcity broke rigid manorial bondage."
+            },
+            {
+              "stage": "Outcome",
+              "label": "Centralised New Monarchies",
+              "detail": "Tax-backed royal armies, Estates assemblies, and urban banking hubs set the stage for Renaissance Europe."
+            }
+          ]
+        },
+        {
+          "id": "c11-ord-l3-qc1",
+          "kind": "quick-check",
+          "question": "Which historical summary best reflects Marc Bloch's approach to medieval European society?",
+          "options": [
+            "Climate, iron ploughs, demographic shifts, and rural peasant customs shaped political change just as deeply as kings and bishops",
+            "Medieval Europe experienced zero technological or urban change between 800 and 1500 CE",
+            "Only monastic Latin poems matter for understanding peasant life"
+          ],
+          "answer": "Climate, iron ploughs, demographic shifts, and rural peasant customs shaped political change just as deeply as kings and bishops",
+          "encouragingFeedback": "Locked in! That Annales perspective connects environment, economy, and politics seamlessly.",
+          "examPrecisionNote": "Cross-Chapter Link: Continue directly to Class 11 Theme 5 to see how Florence, Gutenberg, and Copernicus remade European thought."
+        }
+      ],
+      "retentionPrompt": "Corroborate post-plague evidence, assemble the 1302 Estates dispatch, and weigh a 1352 landlord's choice.",
+      "retentionCards": [
+        {
+          "type": "bias-decoder",
+          "cardId": "corr-c11-ord-plague"
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c11-ord-bf-01"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c11-ord-dil-03"
+        }
+      ],
+      "takeaway": {
+        "id": "c11-ord-l3-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "The Three Orders (clergy, nobles, peasants) hid deep tensions over serfdom, tithes, and noble tax exemptions.",
+          "Heavy ploughs, horse-collars, and three-field farming nourished towns and craft guilds as a fourth order.",
+          "The 1347 Black Death and New Monarchies dismantled Western European serfdom and paved the way for the Renaissance."
+        ],
+        "examPrecisionNote": "CBSE Essay Tip: Always link agrarian technology (11th c.) → urban guilds (12th–13th c.) → Black Death (1347) → royal centralisation."
+      }
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+id: "c11-t03-nomadic-empires"
+slug: "nomadic-empires"
+grade: 11
+book: "Themes in World History"
+chapterNumber: "Theme 3"
+title: "Nomadic Empires"
+subtitle: "Steppe Confederations, Genghis Khan, Yam Relays & Eurasian Exchange (1206–1400 CE)"
+theme: "Empires"
+era: "1206 CE to 1400 CE"
+yearRange: [1206, 1400]
+region: "Mongolian Steppe, China, Central Asia, Persia & Russia"
+syllabus_track: "ncf_se_2026"
+edition_status: "active"
+competencies:
+  - "CBSE-11-T3"
+  - "SEIXAS-PERSPECTIVES"
+archetypes:
+  - "map-cartography"
+  - "timeline"
+  - "retrieval"
+bigSixFocus:
+  - "perspective"
+  - "cause_consequence"
+  - "evidence"
+  - "continuity_change"
+plateIds:
+  - "roman-amphora-mediterranean"
+  - "kabir-bhakti-manuscript"
+estimatedMinutes: 35
+examTags:
+  - "CBSE-11"
+citations:
+  - title: "The Secret History of the Mongols: A Mongolian Epic Chronicle of the Thirteenth Century (trans. Igor de Rachewiltz)"
+    authorOrBody: "Anonymous Mongol Royal Chronicler (c. 1240 CE)"
+    archiveOrPublisher: "Brill Academic Publishers"
+    yearOrEdition: "2004 (rev. 2006)"
+  - title: "Tarikh-i Jahangushay (History of the World-Conqueror, trans. J. A. Boyle)"
+    authorOrBody: "Ata-Malik Juvaini"
+    archiveOrPublisher: "Manchester University Press / UNESCO"
+    yearOrEdition: "1958 (reprint 1997)"
+  - title: "Jami' al-Tawarikh (Compendium of Chronicles) & Ilkhanid Archives"
+    authorOrBody: "Rashid al-Din Fadlallah Hamadani"
+    archiveOrPublisher: "Iranian & European Manuscript Collections (Bibliothèque nationale de France / Topkapi)"
+    yearOrEdition: "c. 1307–1316 CE"

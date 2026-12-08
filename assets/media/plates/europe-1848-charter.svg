@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" role="img" aria-labelledby="title-20 desc-20">
+  <title id="title-20">1848 Frankfurt Paulskirche Constitutional Charter &amp; European Allegory</title>
+  <desc id="desc-20">Archival plate reconstructing the 1848–1849 Frankfurt Parliament (Paulskirche) constitutional charter alongside European civic symbols of popular sovereignty, Zollverein customs unification, and 1848 revolutionary chronology.</desc>
+  <rect width="800" height="560" fill="#FBF7EE"/>
+  <rect x="18" y="18" width="764" height="524" fill="none" stroke="#9E7B2F" stroke-width="2"/>
+  <rect x="24" y="24" width="752" height="512" fill="none" stroke="#1B365D" stroke-width="1"/>
+
+  <text x="44" y="54" font-family="Georgia, serif" font-size="11" letter-spacing="2.4" fill="#9E7B2F" font-weight="bold">PLATE XX · EUROPEAN CONSTITUTIONALISM · 1789–1871 CE</text>
+  <text x="44" y="82" font-family="Georgia, serif" font-size="22" fill="#1B365D" font-weight="bold">1848 Frankfurt Charter &amp; Nation-State Allegory</text>
+  <line x1="44" y1="94" x2="756" y2="94" stroke="#9E7B2F" stroke-width="1.2"/>
+
+  <!-- Left: Paulskirche Charter Folio & Civic Seal -->
+  <g transform="translate(46, 114)">
+    <rect x="0" y="0" width="388" height="344" rx="4" fill="#F4EDE0" stroke="#1B365D" stroke-width="1.6"/>
+    <rect x="14" y="14" width="360" height="316" fill="#FBF7EE" stroke="#9E7B2F" stroke-width="1.2"/>
+
+    <text x="194" y="42" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#1B365D" font-weight="bold">VERFASSUNG DES DEUTSCHEN REICHES</text>
+    <text x="194" y="58" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#7A6542">PAULSKIRCHE, FRANKFURT AM MAIN · 28 MARCH 1849</text>
+    <line x1="32" y1="68" x2="356" y2="68" stroke="#9E7B2F"/>
+
+    <!-- Bicameral & Fundamental Rights Diagram -->
+    <g transform="translate(32, 84)" font-family="sans-serif">
+      <rect x="0" y="0" width="154" height="62" rx="3" fill="#EEF2F8" stroke="#1B365D"/>
+      <text x="77" y="20" text-anchor="middle" font-size="10" fill="#1B365D" font-weight="bold">Volkshaus</text>
+      <text x="77" y="36" text-anchor="middle" font-size="8.8" fill="#3D3122">Elected via universal</text>
+      <text x="77" y="49" text-anchor="middle" font-size="8.8" fill="#3D3122">male suffrage (direct)</text>
+
+      <rect x="170" y="0" width="154" height="62" rx="3" fill="#EEF2F8" stroke="#1B365D"/>
+      <text x="247" y="20" text-anchor="middle" font-size="10" fill="#1B365D" font-weight="bold">Staatenhaus</text>
+      <text x="247" y="36" text-anchor="middle" font-size="8.8" fill="#3D3122">State legislatures &amp;</text>
+      <text x="247" y="49" text-anchor="middle" font-size="8.8" fill="#3D3122">federated chambers</text>
+
+      <rect x="0" y="76" width="324" height="66" rx="3" fill="#FAF0D7" stroke="#9E7B2F"/>
+      <text x="162" y="96" text-anchor="middle" font-size="10" fill="#8E2D1A" font-weight="bold">Catalogue of Fundamental Rights (Grundrechte)</text>
+      <text x="162" y="113" text-anchor="middle" font-size="8.8" fill="#3D3122">Equality before law · Press freedom · Jury trial</text>
+      <text x="162" y="127" text-anchor="middle" font-size="8.8" fill="#3D3122">Abolition of feudal dues · Freedom of assembly</text>
+    </g>
+
+    <!-- Civic Ribbon & Broken Chain / Olive Branch Symbol -->
+    <g transform="translate(194, 272)">
+      <circle cx="0" cy="0" r="34" fill="#F4EDE0" stroke="#9E7B2F" stroke-width="2"/>
+      <circle cx="0" cy="0" r="28" fill="none" stroke="#1B365D" stroke-width="1" stroke-dasharray="3 2"/>
+      <!-- Balance Scale & Oak Wreath Symbol -->
+      <line x1="0" y1="-16" x2="0" y2="16" stroke="#1B365D" stroke-width="2"/>
+      <line x1="-18" y1="-8" x2="18" y2="-8" stroke="#1B365D" stroke-width="2"/>
+      <path d="M -22 4 L -18 -8 L -14 4 Z M 14 4 L 18 -8 L 22 4 Z" fill="none" stroke="#9E7B2F" stroke-width="1.5"/>
+      <text x="0" y="48" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5A4223">1848–1849 Liberal Constitutional Emblem</text>
+    </g>
+  </g>
+
+  <!-- Right: 1848 Wave Across Europe & Customs/Unification Context -->
+  <g transform="translate(454, 114)">
+    <rect x="0" y="0" width="302" height="344" rx="4" fill="#F4EDE0" stroke="#9E7B2F" stroke-width="1.4"/>
+    <text x="151" y="24" text-anchor="middle" font-family="Georgia, serif" font-size="12" fill="#1B365D" font-weight="bold">EUROPE 1789–1871 CHRONOLOGY</text>
+    <line x1="16" y1="34" x2="286" y2="34" stroke="#D1C2A5"/>
+
+    <g transform="translate(18, 52)" font-family="sans-serif">
+      <line x1="12" y1="8" x2="12" y2="220" stroke="#1B365D" stroke-width="2"/>
+
+      <circle cx="12" cy="12" r="5" fill="#9E7B2F"/>
+      <text x="26" y="16" font-size="10" fill="#1B365D" font-weight="bold">1789 · French Declaration of Rights</text>
+      <text x="26" y="30" font-size="8.8" fill="#3D3122">Popular sovereignty &amp; uniform weights</text>
+
+      <circle cx="12" cy="58" r="5" fill="#9E7B2F"/>
+      <text x="26" y="62" font-size="10" fill="#1B365D" font-weight="bold">1834 · Zollverein Customs Union</text>
+      <text x="26" y="76" font-size="8.8" fill="#3D3122">Abolished tariff barriers across 30+ states</text>
+
+      <circle cx="12" cy="104" r="5" fill="#8E2D1A"/>
+      <text x="26" y="108" font-size="10" fill="#8E2D1A" font-weight="bold">1848 · Revolutions of Liberals</text>
+      <text x="26" y="122" font-size="8.8" fill="#3D3122">831 elected deputies meet in Paulskirche;</text>
+      <text x="26" y="135" font-size="8.8" fill="#3D3122">Prussian king rejects elected crown (1849)</text>
+
+      <circle cx="12" cy="164" r="5" fill="#1B365D"/>
+      <text x="26" y="168" font-size="10" fill="#1B365D" font-weight="bold">1861–1871 · Italy &amp; Germany Unified</text>
+      <text x="26" y="182" font-size="8.8" fill="#3D3122">Cavour/Garibaldi &amp; Bismarck state-led wars</text>
+
+      <circle cx="12" cy="212" r="5" fill="#1B365D"/>
+      <text x="26" y="216" font-size="10" fill="#1B365D" font-weight="bold">1871+ · Balkan Imperial Rivalry</text>
+      <text x="26" y="230" font-size="8.8" fill="#3D3122">Slavic nationalism &amp; Great Power alliances</text>
+    </g>
+
+    <text x="18" y="316" font-family="sans-serif" font-size="9" fill="#3D3122">• Note: 1848 women formed political associations yet</text>
+    <text x="18" y="330" font-family="sans-serif" font-size="9" fill="#3D3122">  were admitted only as gallery observers at Paulskirche</text>
+  </g>
+
+  <line x1="44" y1="478" x2="756" y2="478" stroke="#D1C2A5"/>
+  <text x="44" y="502" font-family="monospace" font-size="10.5" fill="#5A4A35">ACCESSION: OI-ARCH-020 | SITE: FRANKFURT PAULSKIRCHE (50.11°N, 8.68°E) | LICENSE: CC0-1.0</text>
+  <text x="44" y="520" font-family="sans-serif" font-size="10" fill="#7A6542">Open Itihasa Clean-Room Archival Reconstruction · NCERT Class 10 Rise of Nationalism in Europe</text>
+</svg>

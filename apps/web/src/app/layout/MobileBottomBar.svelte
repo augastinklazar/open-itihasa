@@ -91,13 +91,14 @@
     align-items: center;
     justify-content: center;
     gap: 0.18rem;
+    min-width: 0;
     text-decoration: none;
     color: var(--ink-secondary);
     font-size: 0.72rem;
     font-weight: 700;
     min-height: var(--touch-target);
     transition: color var(--transition-fast), background-color var(--transition-fast),
-      transform 140ms var(--ease-out-quint);
+      transform 200ms var(--ease-spring-spatial);
   }
 
   .tab-link::before {
@@ -109,7 +110,7 @@
     border-radius: 0 0 999px 999px;
     background-color: var(--accent-terracotta);
     transform: scaleX(0);
-    transition: transform 200ms var(--ease-out-quint);
+    transition: transform 280ms var(--ease-spring-spatial);
   }
 
   .tab-link:active {

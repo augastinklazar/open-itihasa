@@ -1,0 +1,81 @@
+{
+  "chapterId": "c12-t08-peasants-zamindars-state",
+  "basemap": "india-physical-relief",
+  "center": [78.0, 24.0],
+  "scale": 920,
+  "points": [
+    {
+      "id": "mp-c12-fatehpur-agra",
+      "name": "Fatehpur Sikri & Agra",
+      "lat": 27.1767,
+      "lon": 78.0081,
+      "category": "capital",
+      "era": "Mughal Core Subah",
+      "year": 1595,
+      "description": "Heart of imperial kitabkhana production and Zabt revenue surveys recorded in extreme detail in the Ain-i-Akbari.",
+      "plateId": "mughal-ain-miniature",
+      "significance": "Benchmark region for Todar Mal's Dahsala cash revenue schedules."
+    },
+    {
+      "id": "mp-c12-lahore",
+      "name": "Lahore (Punjab Subah)",
+      "lat": 31.5204,
+      "lon": 74.3587,
+      "category": "capital",
+      "era": "1585–1598 CE",
+      "year": 1598,
+      "description": "Akbar's northwestern capital where Abu'l Fazl completed the fifth and final revision of the Ain-i-Akbari in 1598; linked to Shah Nahr canal irrigation.",
+      "plateId": "mughal-ain-miniature",
+      "significance": "Demonstrates state-backed canal expansion and Persian-wheel agriculture."
+    },
+    {
+      "id": "mp-c12-surat-bullion",
+      "name": "Surat (Gujarat Port)",
+      "lat": 21.1702,
+      "lon": 72.8311,
+      "category": "port",
+      "era": "16th–17th Century CE",
+      "year": 1650,
+      "description": "Premier Mughal port receiving silver bullion from Red Sea and Atlantic trade to finance Indian textile exports and rural cash taxes.",
+      "significance": "Linked peasant jins-i-kamil cotton cultivation to global silver networks."
+    },
+    {
+      "id": "mp-c12-bikaner-records",
+      "name": "Eastern Rajasthan Parganas",
+      "lat": 26.9124,
+      "lon": 75.7873,
+      "category": "settlement",
+      "era": "17th–18th Century CE",
+      "year": 1660,
+      "description": "Region preserving rich vernacular village panchayat, patwari, and women's labour petitions complementing Persian imperial tables.",
+      "significance": "Essential regional archive showing rural dispute mediation and caste-gender norms."
+    },
+    {
+      "id": "mp-c12-dhaka-bengal",
+      "name": "Bengal Delta (Forest Clearance Zone)",
+      "lat": 23.8103,
+      "lon": 90.4125,
+      "category": "settlement",
+      "era": "16th–17th Century CE",
+      "year": 1600,
+      "description": "Eastern frontier where wet-rice farming expanded into mangrove forests, often surveyed without full Dahsala measurement tables.",
+      "significance": "Highlights geographic unevenness in Ain-i-Akbari coverage and agrarian frontier growth."
+    }
+  ],
+  "routes": [
+    {
+      "id": "rt-c12-surat-agra-lahore",
+      "name": "Bullion, Cotton & Imperial Highway Corridor",
+      "kind": "overland",
+      "coordinates": [
+        [72.8311, 21.1702],
+        [75.7873, 26.9124],
+        [78.0081, 27.1767],
+        [74.3587, 31.5204]
+      ],
+      "era": "16th–17th Century CE",
+      "commodities": ["Silver Rupiyas", "Raw Cotton", "Indigo", "Sugarcane"],
+      "description": "Imperial trade artery linking Surat's bullion mints through Rajasthan and Agra to Lahore."
+    }
+  ]
+}

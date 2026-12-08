@@ -1,0 +1,49 @@
+id: c6-ch04-timeline-sources
+slug: timeline-and-sources-of-history
+grade: 6
+book: "Exploring Society: India and Beyond"
+chapterNumber: "Theme B Ch. 4"
+title: "Timeline and Sources of History"
+subtitle: "Measuring Deep Time, Reading Stratigraphy & Cross-Checking Clues"
+theme: "Tapestry of the Past"
+era: "Prehistory to Early Historic (c. 10,000 BCE – Present)"
+yearRange: [-10000, 2025]
+region: "Indian Subcontinent & Vindhyan Shelters"
+syllabus_track: ncf_se_2026
+edition_status: active
+competencies:
+  - NCF-C1.1
+  - SEIXAS-EVIDENCE
+  - SEIXAS-CAUSE
+archetypes:
+  - source-detective
+  - timeline
+  - retrieval
+bigSixFocus:
+  - evidence
+  - continuity_change
+  - cause_consequence
+plateIds:
+  - bhimbetka-rock-shelter
+  - ashoka-rock-edict
+citations:
+  - title: "Rock Shelters of Bhimbetka (World Heritage Site No. 925)"
+    authorOrBody: "UNESCO World Heritage Centre / Archaeological Survey of India"
+    archiveOrPublisher: "UNESCO"
+    yearOrEdition: "2003"
+    url: "https://whc.unesco.org/en/list/925/"
+  - title: "Inscriptions of Asoka (Corpus Inscriptionum Indicarum Vol. I)"
+    authorOrBody: "E. Hultzsch"
+    archiveOrPublisher: "Archaeological Survey of India"
+    yearOrEdition: "1925"
+    url: "https://asi.nic.in/"
+  - title: "Prehistory and Protohistory of India: An Appraisal"
+    authorOrBody: "V. N. Misra"
+    archiveOrPublisher: "Journal of Biosciences / Indian Academy of Sciences"
+    yearOrEdition: "2001"
+    url: "https://www.ias.ac.in/"
+estimatedMinutes: 25
+examTags:
+  - NCF-SE-2026
+  - Middle-Stage
+  - UPSC-Foundation

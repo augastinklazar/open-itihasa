@@ -1,9 +1,10 @@
 <script lang="ts">
   interface Props {
     beatIndex?: number;
+    slug?: string;
   }
 
-  let { beatIndex = 0 }: Props = $props();
+  let { beatIndex = 0, slug: _slug = '' }: Props = $props();
 
   const step = $derived(Math.max(0, Math.floor(beatIndex)));
   const lantern2On = $derived(step >= 1);
@@ -194,7 +195,8 @@
 
   .manuscript-scroll {
     transform-origin: 512px 47px;
-    transition: transform 600ms cubic-bezier(0.23, 1, 0.32, 1), opacity 450ms ease-out;
+    transition: transform 560ms var(--ease-spring-spatial, cubic-bezier(0.34, 1.45, 0.64, 1)),
+      opacity 420ms var(--ease-effects, cubic-bezier(0.2, 0, 0, 1));
   }
 
   @keyframes gan-wire {

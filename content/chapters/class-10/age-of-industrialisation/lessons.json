@@ -1,0 +1,404 @@
+{
+  "chapterId": "c10-ch04-age-of-industrialisation",
+  "version": "2026-27.4",
+  "crossChapterLinks": [
+    {
+      "chapterId": "c10-ch03-making-global-world",
+      "grade": 10,
+      "slug": "making-of-a-global-world",
+      "title": "The Making of a Global World",
+      "relation": "Explains how pre-modern Indian textile dominance shifted under colonial trade."
+    },
+    {
+      "chapterId": "c10-ch05-print-culture",
+      "grade": 10,
+      "slug": "print-culture-modern-world",
+      "title": "Print Culture and the Modern World",
+      "relation": "Links chromolithograph calendars and cloth labels to India's expanding print marketplace."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c10-ind-lesson-0",
+      "chapterId": "c10-ch04-age-of-industrialisation",
+      "grade": 10,
+      "slug": "age-of-industrialisation",
+      "lessonIndex": 0,
+      "kind": "concept",
+      "title": "Proto-Industrial Cottages & Steam Mythbusters",
+      "subtitle": "Why industrialisation began in rural cottages—and why hand-labour survived Victorian machines",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1730–1850 CE",
+        "region": "Britain & Western Europe",
+        "yearsAgoLabel": "About 260 years ago",
+        "hookQuestion": "If steam factories were invented in the 1700s, why did most Victorian workers still labour by hand?"
+      },
+      "blocks": [
+        {
+          "id": "c10-ind-l0-b1",
+          "kind": "story-beat",
+          "heading": "Before Factories: Proto-Industrialisation",
+          "body": "Long before smoking factory chimneys, European urban merchants paid countryside families to spin and weave inside cottages—a system called Proto-Industrialisation. Town craft guilds blocked new competitors inside cities, so rural peasants welcomed extra income alongside small plots. Only finishing stages moved into town workshops.",
+          "glossaryTerms": ["Proto-Industrialisation"],
+          "audioNarration": "Long before smoking factory chimneys, European urban merchants paid countryside families to spin and weave inside cottages—a system called Proto-Industrialisation. Town craft guilds blocked new competitors inside cities, so rural peasants welcomed extra income alongside small plots. Only finishing stages moved into town workshops."
+        },
+        {
+          "id": "c10-ind-l0-b2",
+          "kind": "story-beat",
+          "heading": "Slow Steam and Hand-Labour Survival",
+          "body": "Richard Arkwright's cotton mill, Hargreaves's 1764 Spinning Jenny, and James Watt's improved 1781 steam engine transformed cotton production. Yet change was uneven: machines were costly and broke down, while cheap seasonal workers kept docks, tailors, and luxury crafts hand-worked well into the 1840s.",
+          "glossaryTerms": ["Spinning Jenny"],
+          "audioNarration": "Richard Arkwright's cotton mill, Hargreaves's 1764 Spinning Jenny, and James Watt's improved 1781 steam engine transformed cotton production. Yet change was uneven: machines were costly and broke down, while cheap seasonal workers kept docks, tailors, and luxury crafts hand-worked well into the 1840s."
+        },
+        {
+          "id": "c10-ind-l0-qc1",
+          "kind": "quick-check",
+          "question": "Why did many women hand-spinners in Britain attack the Spinning Jenny after 1764?",
+          "options": [
+            "One machine turned multiple spindles at once, threatening hand-spinners' wages and household employment",
+            "It forced spinners to move to Calcutta immediately",
+            "It only spun silk instead of wool and cotton"
+          ],
+          "answer": "One machine turned multiple spindles at once, threatening hand-spinners' wages and household employment",
+          "encouragingFeedback": "Spot on! Mechanisation was fiercely contested whenever machines threatened existing livelihoods.",
+          "examPrecisionNote": "Remember: technological change did not arrive smoothly—even in 1840 Britain, steam powered only selected industries."
+        }
+      ],
+      "retentionPrompt": "Spot an anachronism in Hargreaves's workshop and trace the textile invention chain.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c10-ind-tg-01"
+        },
+        {
+          "type": "domino-chain",
+          "cardId": "c10-ind-dc-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c10-ind-l0-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Proto-industrialisation linked urban merchant capital to rural household spinners before factories appeared.",
+          "Arkwright's cotton mill, Hargreaves's Spinning Jenny (1764), and Watt's steam engine accelerated cotton output.",
+          "Expensive machines and abundant seasonal labour kept hand-craft vital in Victorian Britain through the mid-19th century."
+        ],
+        "examPrecisionNote": "Periodic Assessment Key: Explain why upper-class Victorian buyers still preferred handmade goods over machine-made uniforms."
+      }
+    },
+    {
+      "id": "c10-ind-lesson-1",
+      "chapterId": "c10-ch04-age-of-industrialisation",
+      "grade": 10,
+      "slug": "age-of-industrialisation",
+      "lessonIndex": 1,
+      "kind": "concept",
+      "title": "Indian Weavers, Gomasthas & Manchester Cloth",
+      "subtitle": "How Company monopolies hit Bengal looms—and how pit-loom weavers adapted",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1700–1940 CE",
+        "region": "Bengal, Coromandel & Gujarat",
+        "yearsAgoLabel": "250 to 90 years ago",
+        "hookQuestion": "How did Indian weavers go from clothing the world to facing Company gomasthas and Lancashire imports?"
+      },
+      "blocks": [
+        {
+          "id": "c10-ind-l1-b1",
+          "kind": "story-beat",
+          "heading": "Gomasthas and Forced Advances",
+          "body": "Before 1750, Indian merchants financed weavers at Surat, Masulipatnam, and Hooghly while competing European companies bid up prices. Once the East India Company gained political power after 1765, salaried gomasthas forced weavers into exclusive advances, policed quality harshly, and barred rival buyers.",
+          "glossaryTerms": ["Gomastha"],
+          "audioNarration": "Before 1750, Indian merchants financed weavers at Surat, Masulipatnam, and Hooghly while competing European companies bid up prices. Once the East India Company gained political power after 1765, salaried gomasthas forced weavers into exclusive advances, policed quality harshly, and barred rival buyers."
+        },
+        {
+          "id": "c10-ind-l1-lens1",
+          "kind": "artifact-lens",
+          "title": "Inspect Pit-Loom Physics & the Calico Acts",
+          "plateId": "calico-weaver-loom",
+          "intro": "Explore how Indian ground pit looms worked and how British Calico Acts and factory imports shifted global cloth flows.",
+          "pins": [
+            {
+              "id": "pin-ind-pit",
+              "x": 240,
+              "y": 230,
+              "label": "Earth Treadle Pit",
+              "insight": "Subterranean humidity kept ultra-fine muslin warp threads supple while weavers operated foot treadles.",
+              "examNote": "Dhaka muslin, Masulipatnam chintz, and Surat calicos led pre-1750 world exports."
+            },
+            {
+              "id": "pin-ind-acts",
+              "x": 610,
+              "y": 360,
+              "label": "1700 & 1721 Calico Acts",
+              "insight": "British laws banned dyed Indian cottons before mechanised spinning helped Lancashire capture export markets.",
+              "examNote": "By the 1850s, cheap British machine cloth flooded Indian ports while 1861 US Civil War spiked raw cotton prices."
+            }
+          ]
+        },
+        {
+          "id": "c10-ind-l1-b2",
+          "kind": "story-beat",
+          "heading": "Why Handlooms Survived Into the 1940s",
+          "body": "When Lancashire piece-goods flooded India and the 1861 American Civil War drove up raw cotton costs, weavers faced crisis. Yet Indian handlooms did not die: by fitting fly shuttles and weaving durable coarse cloth and bordered saris, handloom output actually expanded between 1900 and 1940.",
+          "glossaryTerms": ["Fly Shuttle"],
+          "audioNarration": "When Lancashire piece-goods flooded India and the 1861 American Civil War drove up raw cotton costs, weavers faced crisis. Yet Indian handlooms did not die: by fitting fly shuttles and weaving durable coarse cloth and bordered saris, handloom output actually expanded between 1900 and 1940."
+        },
+        {
+          "id": "c10-ind-l1-qc1",
+          "kind": "quick-check",
+          "question": "Why did the 1861–1865 American Civil War create hardship for Indian handloom weavers?",
+          "options": [
+            "Britain bought up raw Indian cotton to replace US supplies, causing raw cotton prices to soar inside India",
+            "American ships blockaded all rivers inside Punjab",
+            "Gomasthas distributed free spun yarn to every village"
+          ],
+          "answer": "Britain bought up raw Indian cotton to replace US supplies, causing raw cotton prices to soar inside India",
+          "encouragingFeedback": "Exact! Starved of raw US cotton, Lancashire mills bid up Indian raw cotton prices, squeezing weavers between costly yarn and cheap imports.",
+          "examPrecisionNote": "Also remember how fly shuttles lifted handloom output per worker by the early 20th century."
+        }
+      ],
+      "retentionPrompt": "Compare 1765 Bengal with Britain and weigh a 1890s South Indian weaver's strategy.",
+      "retentionCards": [
+        {
+          "type": "meanwhile-world",
+          "cardId": "c10-ind-mw-01"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c10-ind-dil-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c10-ind-l1-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Salaried Company gomasthas after 1765 stripped Indian weavers of competing buyers and fair bargaining.",
+          "Import duties, Lancashire mill cloth, and 1860s raw cotton price spikes battered traditional export weaving.",
+          "Adopting fly shuttles and focusing on bordered saris and coarse fabrics enabled handloom growth through 1900–1940."
+        ],
+        "examPrecisionNote": "Exam Tip: Contrast pre-1750 Indian merchant networks at Surat/Hooghly with post-1765 European Company monopoly."
+      }
+    },
+    {
+      "id": "c10-ind-lesson-2",
+      "chapterId": "c10-ch04-age-of-industrialisation",
+      "grade": 10,
+      "slug": "age-of-industrialisation",
+      "lessonIndex": 2,
+      "kind": "concept",
+      "title": "Indian Factories, Jobbers & Swadeshi Ads",
+      "subtitle": "From Dwarkanath Tagore and 1854 Bombay mills to wartime boom and calendar branding",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1830–1940 CE",
+        "region": "Bombay, Calcutta, Ahmedabad & Jamshedpur",
+        "yearsAgoLabel": "190 to 85 years ago",
+        "hookQuestion": "How did Indian entrepreneurs raise factory capital under colonial rule—and how did cloth labels sell swadeshi?"
+      },
+      "blocks": [
+        {
+          "id": "c10-ind-l2-b1",
+          "kind": "story-beat",
+          "heading": "Early Indian Entrepreneurs and Mills",
+          "body": "Many Indian industrialists accumulated early capital in China trade—including Dwarkanath Tagore in Bengal, Dinshaw Petit, and Jamsetjee Nusserwanjee Tata. In July 1854, Cowasjee Nanabhoy Davar opened Bombay's first steam cotton mill, followed by Bengal's 1855 jute mill, Ahmedabad's 1861 mill, and 1912 Tata steel.",
+          "glossaryTerms": ["Jobber"],
+          "audioNarration": "Many Indian industrialists accumulated early capital in China trade—including Dwarkanath Tagore in Bengal, Dinshaw Petit, and Jamsetjee Nusserwanjee Tata. In July 1854, Cowasjee Nanabhoy Davar opened Bombay's first steam cotton mill, followed by Bengal's 1855 jute mill, Ahmedabad's 1861 mill, and 1912 Tata steel."
+        },
+        {
+          "id": "c10-ind-l2-map1",
+          "kind": "map-story",
+          "title": "From Surat & Dhaka to Bombay & Jamshedpur",
+          "basemap": "world-trade-routes",
+          "intro": "Trace how industrial hubs shifted from pre-colonial ports like Surat and Dhaka toward Bombay mills, Manchester, and Jamshedpur.",
+          "layers": [
+            {
+              "id": "ind-hubs",
+              "label": "Textile & Steel Hubs",
+              "caption": "Manchester, Surat, Dhaka, Bombay (1854), and Jamshedpur (1912).",
+              "showPoints": true,
+              "showRoutes": true
+            }
+          ],
+          "points": [
+            {
+              "id": "mp-ind-lancashire",
+              "name": "Manchester / Lancashire",
+              "lat": 53.4808,
+              "lon": -2.2426,
+              "category": "trade_hub",
+              "era": "Industrial Britain",
+              "year": 1785,
+              "description": "British cotton-mill hub exporting machine cloth globally."
+            },
+            {
+              "id": "mp-ind-bombay",
+              "name": "Bombay (1854 Mill)",
+              "lat": 19.076,
+              "lon": 72.8777,
+              "category": "port",
+              "era": "Indian Mill Industry",
+              "year": 1854,
+              "description": "Cowasjee Davar opened India's first cotton mill here in 1854."
+            },
+            {
+              "id": "mp-ind-jamshedpur",
+              "name": "Jamshedpur (TISCO, 1912)",
+              "lat": 22.8046,
+              "lon": 86.2029,
+              "category": "settlement",
+              "era": "Heavy Industry",
+              "year": 1912,
+              "description": "Tata Iron and Steel Company plant serving wartime rail and heavy steel demand."
+            }
+          ],
+          "routes": [
+            {
+              "id": "rt-ind-cotton-reversal",
+              "name": "Colonial Cotton Reversal (Bombay–Suez–Manchester)",
+              "kind": "maritime",
+              "coordinates": [
+                [72.8777, 19.076],
+                [32.5498, 29.9668],
+                [-2.2426, 53.4808]
+              ],
+              "era": "19th Century CE",
+              "commodities": ["Raw Cotton", "Piece-Goods"],
+              "description": "Colonial corridor linking Indian raw cotton to Lancashire mills and bazaars."
+            }
+          ]
+        },
+        {
+          "id": "c10-ind-l2-b2",
+          "kind": "story-beat",
+          "heading": "Jobbers, Wartime Growth, and Visual Ads",
+          "body": "Mills hired workers through trusted veterans called Jobbers, who brought migrants from Ratnagiri and the United Provinces. When World War I diverted British mills in 1914–1918, Indian factories boomed making uniforms and jute bags, while printed calendars and swadeshi labels won bazaar buyers.",
+          "glossaryTerms": ["Jobber", "Swadeshi"],
+          "audioNarration": "Mills hired workers through trusted veterans called Jobbers, who brought migrants from Ratnagiri and the United Provinces. When World War I diverted British mills in 1914–1918, Indian factories boomed making uniforms and jute bags, while printed calendars and swadeshi labels won bazaar buyers."
+        },
+        {
+          "id": "c10-ind-l2-qc1",
+          "kind": "quick-check",
+          "question": "Who were 'jobbers' inside 19th- and early 20th-century Indian factories?",
+          "options": [
+            "Experienced workers hired by industrialists to recruit village migrants, arrange housing, and mediate factory discipline",
+            "British customs inspectors collecting tariffs at Bombay docks",
+            "Steam locomotive engineers from Manchester"
+          ],
+          "answer": "Experienced workers hired by industrialists to recruit village migrants, arrange housing, and mediate factory discipline",
+          "encouragingFeedback": "Spot on! Jobbers wielded considerable authority over hiring and often expected gifts or loyalty in return.",
+          "examPrecisionNote": "Where did Bombay mill workers come from? Over half came from neighbouring Ratnagiri district, and Kanpur workers came from nearby villages."
+        }
+      ],
+      "retentionPrompt": "Catch an 1854 mill glitch and trace how World War I transformed Indian factories.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c10-ind-tg-02"
+        },
+        {
+          "type": "domino-chain",
+          "cardId": "c10-ind-dc-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c10-ind-l2-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Indian pioneers like Dwarkanath Tagore, Cowasjee Davar (1854), and J.N. Tata built domestic mills using trade capital.",
+          "Jobbers recruited rural migrants from regions like Ratnagiri while exercising strict workplace influence.",
+          "World War I (1914–18) and swadeshi printed calendars helped Indian factories capture domestic markets."
+        ],
+        "examPrecisionNote": "Even after WWI, small workshops and handlooms still employed the majority of industrial workers across India."
+      }
+    },
+    {
+      "id": "c10-ind-lesson-3",
+      "chapterId": "c10-ch04-age-of-industrialisation",
+      "grade": 10,
+      "slug": "age-of-industrialisation",
+      "lessonIndex": 3,
+      "kind": "synthesis",
+      "title": "Chapter Synthesis Lab: Craft, Steam & Swadeshi Markets",
+      "subtitle": "Corroborate British and Indian sources on mechanisation, weavers, and advertising",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1730–1940 CE",
+        "region": "Britain & India",
+        "yearsAgoLabel": "Two-Century Synthesis",
+        "hookQuestion": "Why does studying Indian pit-loom weavers alongside steam factories change how we define the Industrial Revolution?"
+      },
+      "blocks": [
+        {
+          "id": "c10-ind-l3-b1",
+          "kind": "story-beat",
+          "heading": "Industrialisation Beyond a Single Factory Story",
+          "body": "Comparing Lancashire and Bengal proves industrialisation was uneven and global. Hand-labour persisted in Victorian London alongside steam mills, while Indian weavers survived Company gomasthas and Manchester cloth through fly shuttles and speciality weaves—as Davar, Tata, and swadeshi labels launched modern Indian industry.",
+          "glossaryTerms": ["Proto-Industrialisation", "Gomastha", "Fly Shuttle"],
+          "audioNarration": "Comparing Lancashire and Bengal proves industrialisation was uneven and global. Hand-labour persisted in Victorian London alongside steam mills, while Indian weavers survived Company gomasthas and Manchester cloth through fly shuttles and speciality weaves—as Davar, Tata, and swadeshi labels launched modern Indian industry."
+        },
+        {
+          "id": "c10-ind-l3-flow1",
+          "kind": "cause-flow",
+          "title": "Three-Stage Shift in Indian Textiles",
+          "steps": [
+            {
+              "stage": "Cause",
+              "label": "Pre-1750 World Leader & Calico Acts",
+              "detail": "Indian pit-loom textiles dominated global exports, prompting British protectionist bans in 1700 and 1721."
+            },
+            {
+              "stage": "Turning Point",
+              "label": "Gomasthas & Lancashire Steam (1765–1850)",
+              "detail": "Company monopoly advances and British machine yarn reversed trade flows into Indian bazaars."
+            },
+            {
+              "stage": "Outcome",
+              "label": "Bombay Mills & Fly-Shuttle Survival (1854–1940)",
+              "detail": "Indian-owned mills expanded during WWI while handloom weavers thrived in bordered saris and coarse cloth."
+            }
+          ]
+        },
+        {
+          "id": "c10-ind-l3-qc1",
+          "kind": "quick-check",
+          "question": "Which historical finding best corrects the myth that machines wiped out all handloom weaving in India?",
+          "options": [
+            "Handloom cloth production expanded between 1900 and 1940 via fly shuttles and specialised sari weaves",
+            "British factories banned steam engines in 1905",
+            "Indian weavers stopped buying yarn altogether"
+          ],
+          "answer": "Handloom cloth production expanded between 1900 and 1940 via fly shuttles and specialised sari weaves",
+          "encouragingFeedback": "Locked in! You can distinguish colonial trade reversals from real 20th-century artisan resilience.",
+          "examPrecisionNote": "Reminder: This chapter is assessed in internal school Periodic Assessments."
+        }
+      ],
+      "retentionPrompt": "Corroborate handloom resilience, assemble Davar's 1854 mill launch, and weigh swadeshi branding.",
+      "retentionCards": [
+        {
+          "type": "bias-decoder",
+          "cardId": "corr-c10-ind-handloom"
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c10-ind-bf-01"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c10-ind-dil-03"
+        }
+      ],
+      "takeaway": {
+        "id": "c10-ind-l3-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Proto-industrial rural households and seasonal hand-labour persisted long after steam engines appeared.",
+          "Colonial gomasthas and Lancashire tariffs hurt export weavers, yet fly shuttles sustained 20th-century handlooms.",
+          "Indian mills (1854 Bombay, 1912 TISCO) and printed swadeshi advertisements built domestic industry."
+        ],
+        "examPrecisionNote": "Cross-Chapter Link: Explore how chromolithographs and cheap print shaped advertising in Class 10 Print Culture."
+      }
+    }
+  ]
+}

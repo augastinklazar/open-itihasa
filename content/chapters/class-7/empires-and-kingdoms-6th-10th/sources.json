@@ -1,0 +1,133 @@
+{
+  "chapterId": "c7-p2-ch03-empires-6th-10th",
+  "sources": [
+    {
+      "id": "src-c7-ek-uttaramerur-sabha",
+      "title": "Uttaramerur Inscriptions of Parantaka I (Kudavolai Ballot & Variyam Committees)",
+      "type": "inscription",
+      "dateLabel": "919 & 921 CE",
+      "origin": "Uttaramerur, Kanchipuram District (Tamil Nadu)",
+      "plateId": "chola-nataraja-bronze",
+      "excerpt": "Carved on the stone walls of the Vaikunta Perumal temple during Parantaka I's 12th and 14th regnal years, these Tamil inscriptions divide the village into 30 wards (kudumbu) and detail how eligible candidates' names on palm-leaf slips (olai) were drawn by lot from a pot (kuda) to staff Tank, Garden, and Annual committees.",
+      "translationNote": "Clean-room epigraphic synthesis of ASI / Epigraphia Indica Vol. XXII translations of Parantaka I's charters.",
+      "provenance": "Vaikunta Perumal Temple walls, Uttaramerur (ASI Epigraphy).",
+      "sourceCitation": "K. V. Subrahmanya Aiyar, 'Uttaramerur Inscriptions of Parantaka I', Epigraphia Indica / ASI Annual Report (1904–05).",
+      "reliabilityPrompt": "Why did the Uttaramerur Sabha write strict eligibility disqualifications—such as barring officials who failed to submit prior accounts—onto stone temple walls?",
+      "biasIndicators": [
+        "Uttaramerur was a specialized brahmadeya assembly where property and Vedic learning rules restricted candidacy to landholders.",
+        "Other Chola villages ran distinct Ur (general village) and Nagaram (merchant town) councils."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-ek-kudavolai",
+          "x": 570,
+          "y": 310,
+          "radius": 52,
+          "label": "Temple Epigraphic Wall & Tank Committee",
+          "detail": "The Eri-variyam (Tank Committee) elected by Kudavolai lottery maintained sluices, embankments, and irrigation canals.",
+          "bigSix": "evidence",
+          "clue": "Public stone records kept local committee rules transparent."
+        },
+        {
+          "id": "hs-ek-craft",
+          "x": 240,
+          "y": 290,
+          "radius": 50,
+          "label": "Early Chola Bronze Craft Roots",
+          "detail": "Village agrarian stability and Kaveri irrigation surpluses under Parantaka I supported fine temple architecture and lost-wax bronzes.",
+          "bigSix": "continuity_change",
+          "clue": "Connect local water committees to lasting Chola prosperity."
+        }
+      ],
+      "bigSix": ["evidence", "continuity_change"]
+    },
+    {
+      "id": "src-c7-ek-nalanda-tripartite",
+      "title": "Xuanzang's Nalanda Account, Harshavardhana & Pala Monastic Patronage",
+      "type": "manuscript",
+      "dateLabel": "c. 629–900 CE",
+      "origin": "Kannauj, Nalanda & Vikramashila (Ganga Plain)",
+      "plateId": "nalanda-gupta-coin",
+      "excerpt": "Xuanzang describes Harshavardhana's assemblies at Kannauj and Prayaga alongside thousands of scholars at Nalanda; in the 8th–9th centuries, Pala emperor Dharmapala expanded monastic learning by founding Vikramashila while contesting Kannauj against the Pratiharas and Rashtrakutas.",
+      "translationNote": "Cross-referenced from Xuanzang's Great Tang Records, Banabhatta's Harshacharita, and Pala copper-plate grants.",
+      "provenance": "Nalanda UNESCO WHC #1502 archives & Pala epigraphic records.",
+      "sourceCitation": "UNESCO WHC No. 1502 (Nalanda); Satish Chandra, History of Medieval India (Orient BlackSwan, 2007).",
+      "reliabilityPrompt": "What does combining Xuanzang's travelogue, Banabhatta's Harshacharita, and Ravikirti's Aihole Prashasti tell us about political checks in 7th-century India?",
+      "biasIndicators": [
+        "Banabhatta's Harshacharita celebrates Harsha's heroism while omitting his Narmada check by Pulakeshin II.",
+        "Tripartite Struggle copper plates glorify each dynasty's temporary captures of Kannauj."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-ek-nalanda",
+          "x": 575,
+          "y": 285,
+          "radius": 56,
+          "label": "Nalanda & Vikramashila Continuity",
+          "detail": "Both Harsha (7th c.) and Pala emperors (8th–10th c.) protected and endowed international monastic universities.",
+          "bigSix": "continuity_change",
+          "clue": "Educational patronage continued across dynastic changes."
+        },
+        {
+          "id": "hs-ek-grant",
+          "x": 215,
+          "y": 245,
+          "radius": 45,
+          "label": "Royal & Samanta Grants",
+          "detail": "Subordinate regional lords (samantas) collected local taxes and furnished troops—until ambitious ones like Rashtrakutas founded empires.",
+          "bigSix": "cause_consequence",
+          "clue": "Trace how samantas shifted power between 600 and 1000 CE."
+        }
+      ],
+      "bigSix": ["evidence", "cause_consequence", "continuity_change"]
+    }
+  ],
+  "corroborations": [
+    {
+      "id": "corr-c7-ek-01",
+      "prompt": "Why do historians cross-check Banabhatta's Harshacharita with Ravikirti's 634 CE Aihole Prashasti when studying Harshavardhana?",
+      "sourceIds": ["src-c7-ek-nalanda-tripartite"],
+      "claim": "Comparing northern and Deccan sources prevents accepting one court's omissions as complete truth.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Harshacharita praises Harsha's northern rise, while Ravikirti's Chalukya inscription at Aihole reveals Pulakeshin II halted Harsha at the Narmada.",
+          "isCorrect": true,
+          "feedback": "Correct! Corroborating rival inscriptions exposes limits to northern expansion that Harsha's own court biography downplayed.",
+          "bigSixTag": "evidence"
+        },
+        {
+          "id": "opt-b",
+          "text": "Both texts were carved inside the Shore Temple at Mamallapuram.",
+          "isCorrect": false,
+          "feedback": "Incorrect. Harshacharita is a northern Sanskrit court prose work, while Ravikirti's inscription sits on the Meguti Jain temple at Aihole in Karnataka.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "UPSC-Foundation"
+    },
+    {
+      "id": "corr-c7-ek-02",
+      "prompt": "What do the 919–921 CE Uttaramerur inscriptions prove about local governance inside the Chola kingdom?",
+      "sourceIds": ["src-c7-ek-uttaramerur-sabha"],
+      "claim": "Chola village assemblies combined strict accountability rules with rotating ward lotteries.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Thirty wards elected executive committees (variyams) via Kudavolai palm-leaf ballots under strict age, property, and audit disqualifications.",
+          "isCorrect": true,
+          "feedback": "Exact! Publicly carved rules barred candidates who failed to submit previous committee accounts.",
+          "bigSixTag": "continuity_change"
+        },
+        {
+          "id": "opt-b",
+          "text": "All local irrigation tanks were run directly by Roman governors.",
+          "isCorrect": false,
+          "feedback": "Incorrect. Elected village Tank Committees (Eri-variyam) managed local sluices and repairs.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "NCF-C1.4"
+    }
+  ]
+}

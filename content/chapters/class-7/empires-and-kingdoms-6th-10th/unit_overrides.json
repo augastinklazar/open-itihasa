@@ -1,0 +1,194 @@
+{
+  "chapterId": "c7-p2-ch03-empires-6th-10th",
+  "sparkHook": "Why did three rival empires battle over Kannauj while a Tamil village ran 30-ward pot-ticket elections carved onto stone?",
+  "eraTag": "c. 550–1000 CE",
+  "crossLinks": [
+    {
+      "chapterId": "c7-p1-ch07-gupta-era",
+      "grade": 7,
+      "slug": "the-gupta-era",
+      "title": "The Gupta Era: An Age of Tireless Creativity",
+      "relation": "Shows how Harsha and the Palas continued Gupta-founded Nalanda patronage."
+    },
+    {
+      "chapterId": "c7-p2-ch04-turning-tides",
+      "grade": 7,
+      "slug": "turning-tides-11th-12th-centuries",
+      "title": "Turning Tides: 11th and 12th Centuries",
+      "relation": "Follows the Imperial Cholas from Parantaka I to Rajaraja I and Rajendra I."
+    }
+  ],
+  "timeGlitches": [
+    {
+      "id": "c7-ek-tg-01",
+      "statement": "In 919 CE, Uttaramerur voters emailed digital ballots to choose the Chola Tank Committee.",
+      "glitchToken": "emailed digital ballots",
+      "correction": "Voters used the Kudavolai system—rolling palm-leaf candidate slips (olai) inside an earthen pot (kuda) for a child to draw.",
+      "eraLabel": "919 CE",
+      "takeaway": "Uttaramerur's Kudavolai elections used palm-leaf slips and an earthen pot, detailed in stone temple charters.",
+      "examFact": "Parantaka I's 919 and 921 CE inscriptions divide Uttaramerur into 30 wards (kudumbu).",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c7-ek-tg-02",
+      "statement": "Around 760 CE, Rashtrakuta masons built Ellora's Kailasanatha Temple by stacking precast steel girders upward from the ground.",
+      "glitchToken": "stacking precast steel girders upward",
+      "correction": "Artisans carved Kailasanatha downward from the top of a solid basalt cliff, removing over 200,000 tonnes of rock monolithically.",
+      "eraLabel": "c. 760 CE",
+      "takeaway": "Ellora's Cave 16 Kailasanatha was excavated top-down out of a single living basalt cliff.",
+      "examFact": "Built under Rashtrakuta King Krishna I (UNESCO WHC #243).",
+      "bigSixTag": "significance"
+    }
+  ],
+  "dominoChains": [
+    {
+      "id": "c7-ek-dc-01",
+      "title": "Samantas Rise to Sovereignty",
+      "cause": "Kings grant land revenues and military duties to subordinate regional lords (samantas)",
+      "catalyst": "Ambitious samantas accumulate local forts, wealth, and royal rituals",
+      "consequence": "New regional powers like the Rashtrakutas overthrow overlords and contest Kannauj",
+      "distractors": [
+        "All regional armies disband permanently in 600 CE",
+        "Kannauj ceases to have any trade routes"
+      ],
+      "takeaway": "Decentralized samanta authority enabled subordinate lords like the Rashtrakutas to build independent empires.",
+      "examFact": "Rashtrakuta founder Dantidurga rose from Chalukya subordination in the mid-8th century CE.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c7-ek-dc-02",
+      "title": "Accountability in Chola Sabhas",
+      "cause": "Village assemblies manage shared irrigation tanks, gardens, and temple land taxes",
+      "catalyst": "Uttaramerur charters bar defaulters and rotate committee members yearly by Kudavolai lot",
+      "consequence": "Transparent water management sustains double-crop rice harvests across the Tamil plains",
+      "distractors": [
+        "Every irrigation tank is filled with sand",
+        "Committee members keep office without submitting accounts"
+      ],
+      "takeaway": "Clear eligibility and audit rules kept Chola village water committees accountable.",
+      "examFact": "Eri-variyam (Tank Committee) and Totta-variyam (Garden Committee) were key Uttaramerur boards.",
+      "bigSixTag": "evidence"
+    }
+  ],
+  "meanwhileWorld": [
+    {
+      "id": "c7-ek-mw-01",
+      "anchorTitle": "Harshavardhana & Xuanzang's Kannauj",
+      "anchorYearLabel": "629–645 CE",
+      "anchorRegion": "Kannauj & Nalanda",
+      "prompt": "In 629–645 CE, as Harsha ruled Kannauj and Xuanzang studied at Nalanda, what empire surged across East Asia?",
+      "contemporaryMatch": "The Tang Dynasty unites China and sponsors Silk Road cultural exchange",
+      "distractors": [
+        "Harappans build Dholavira's 16 stone reservoirs",
+        "Shivaji crowns himself Chhatrapati at Raigad",
+        "British East India Company enforces the Sunset Law"
+      ],
+      "takeaway": "Tang China and Harshavardhana's India exchanged ambassadors, Buddhist scholars, and manuscripts.",
+      "examFact": "Tang Emperor Taizong sent envoys to Harsha's court in Kannauj after Harsha sent missions to Chang'an.",
+      "bigSixTag": "significance"
+    },
+    {
+      "id": "c7-ek-mw-02",
+      "anchorTitle": "Pala Vikramashila & Rashtrakuta Ellora",
+      "anchorYearLabel": "c. 760–850 CE",
+      "anchorRegion": "Eastern India & Deccan",
+      "prompt": "Around 800 CE, while Dharmapala founded Vikramashila and Rashtrakutas ruled Manyakheta, what scholarly hub thrived in Baghdad?",
+      "contemporaryMatch": "The Abbasid House of Wisdom (Bayt al-Hikma) translates Indian mathematics and astronomy into Arabic",
+      "distractors": [
+        "Ashoka carves Minor Rock Edicts in Karnataka",
+        "Meiji engineers open the Shimbashi railway",
+        "Frankfurt Parliament drafts its 1849 charter"
+      ],
+      "takeaway": "Early medieval Abbasid Baghdad actively absorbed Indian decimal numerals and astronomical treatises.",
+      "examFact": "Indian scholars visited Baghdad in the late 8th century, bringing Brahmagupta's astronomy texts.",
+      "bigSixTag": "continuity_change"
+    }
+  ],
+  "broadsheetForges": [
+    {
+      "id": "c7-ek-bf-01",
+      "prompt": "Assemble the 919 CE village election charter from Tamil Nadu.",
+      "correctHeadline": "Uttaramerur Sabha Enacts 30-Ward Kudavolai Ballot and Audit Rules",
+      "correctLocation": "Uttaramerur, Chola Realm",
+      "correctQuote": "Candidates who failed to submit past accounts are barred from the pot-ticket draw.",
+      "headlineDistractors": [
+        "Rudradaman Repairs Sudarshana Dam in Gujarat",
+        "Lothal Dockyard Receives Akkadian Copper"
+      ],
+      "locationDistractors": [
+        "Bhimbetka Quartzite Cliffs, Raisen",
+        "Uruk Ziggurat, Mesopotamia"
+      ],
+      "quoteDistractors": [
+        "Ten gypsum signs hung above the North Gate.",
+        "Hematite pigments painted hunters on rock."
+      ],
+      "takeaway": "Uttaramerur's stone walls preserve extraordinary detail on local accountability and committee rotation.",
+      "examFact": "Recorded under Chola monarch Parantaka I (r. 907–955 CE).",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c7-ek-bf-02",
+      "prompt": "Assemble the 634 CE Deccan epigraphic dispatch.",
+      "correctHeadline": "Ravikirti Inscribes Pulakeshin II's Narmada Defence on Aihole Temple",
+      "correctLocation": "Aihole / Badami, Karnataka",
+      "correctQuote": "Chalukya elephants and frontier forces checked Harsha's southward advance.",
+      "headlineDistractors": [
+        "Aryabhata Explains Rotating Earth at Kusumapura",
+        "Satyagraha Marchers Reach Dandi Coast"
+      ],
+      "locationDistractors": [
+        "Lumbini Grove, Terai Plains",
+        "Mainz Press Shop, Rhineland"
+      ],
+      "quoteDistractors": [
+        "A moving boat makes riverbank trees seem to glide back.",
+        "Movable metal letters printed Latin columns."
+      ],
+      "takeaway": "Aihole's Sanskrit prashasti balances northern court biographies of Harsha.",
+      "examFact": "Pulakeshin II also clashed with Pallava rulers Mahendravarman I and Narasimhavarman I.",
+      "bigSixTag": "perspective"
+    }
+  ],
+  "dilemmaCards": [
+    {
+      "id": "c7-ek-dil-01",
+      "roleTitle": "Uttaramerur Sabha Clerk (921 CE)",
+      "scenario": "A wealthy elder whose committee failed to submit last year's tank repair accounts demands his palm-leaf slip still go into the Kudavolai election pot.",
+      "leftChoice": "Enforce the stone charter and bar candidates with un-audited accounts",
+      "rightChoice": "Wave through wealthy elders without checking past accounts",
+      "leftEffects": { "legitimacy": 18, "treasury": 10, "stability": 16 },
+      "rightEffects": { "legitimacy": -18, "treasury": -12, "stability": -14 },
+      "historicalPath": "left",
+      "takeaway": "Public audit disqualifications protected village irrigation funds from embezzlement.",
+      "examFact": "Uttaramerur's 921 CE amendment specifically tightened financial accountability rules.",
+      "bigSixTag": "ethical_dimension"
+    },
+    {
+      "id": "c7-ek-dil-02",
+      "roleTitle": "Pala Scholar-Patron (c. 800 CE)",
+      "scenario": "Monastic classrooms at Nalanda are overflowing with foreign and Indian students. Should the Pala court build a sister university further east?",
+      "leftChoice": "Found Vikramashila Mahavihara with endowed villages along the Ganga",
+      "rightChoice": "Turn away new scholars and cut monastic library grants",
+      "leftEffects": { "legitimacy": 16, "treasury": -6, "stability": 14 },
+      "rightEffects": { "legitimacy": -16, "treasury": 6, "stability": -10 },
+      "historicalPath": "left",
+      "takeaway": "Dharmapala's Vikramashila kept eastern India a vibrant global centre of learning alongside Nalanda.",
+      "examFact": "Vikramashila (Bhagalpur district, Bihar) became renowned for logic, grammar, and Tibetan exchanges.",
+      "bigSixTag": "significance"
+    },
+    {
+      "id": "c7-ek-dil-03",
+      "roleTitle": "Pallava Master Architect",
+      "scenario": "At Mamallapuram port, granite boulders face the salty Bay of Bengal. How should artisans design monuments built to endure coastal winds?",
+      "leftChoice": "Carve monolithic granite rathas and interlock structural Shore Temple stones",
+      "rightChoice": "Build tall unbaked mud-brick towers beside breaking sea waves",
+      "leftEffects": { "legitimacy": 16, "treasury": -4, "stability": 16 },
+      "rightEffects": { "legitimacy": -14, "treasury": 6, "stability": -16 },
+      "historicalPath": "left",
+      "takeaway": "Pallava granite carving at Mamallapuram survived sea spray for thirteen centuries (UNESCO WHC #249).",
+      "examFact": "Narasimhavarman I ('Mamalla') gave his title to the port city of Mamallapuram.",
+      "bigSixTag": "evidence"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "chapterId": "c7-p2-ch05-home-to-many",
+  "basemap": "india-physical-relief",
+  "center": [75.5, 16.5],
+  "scale": 1300,
+  "points": [
+    {
+      "id": "mp-hm-kochi",
+      "name": "Kochi / Kodungallur (Cochin Plates)",
+      "lat": 9.96,
+      "lon": 76.26,
+      "category": "port",
+      "era": "c. 1000 CE & Earlier",
+      "year": 1000,
+      "description": "Malabar harbour where Bhaskara Ravi Varman granted the Cochin Jewish Copper Plates to Joseph Rabban (c. 1000 CE); nearby Kodungallur hosts ancient St. Thomas Christian and Cheraman Juma heritage.",
+      "plateId": "chola-nataraja-bronze",
+      "significance": "Showcase of Malabar royal charters and multi-faith maritime coexistence."
+    },
+    {
+      "id": "mp-hm-kollam",
+      "name": "Kollam / Quilon (Tharisapalli Plates)",
+      "lat": 8.8932,
+      "lon": 76.6141,
+      "category": "port",
+      "era": "849 CE",
+      "year": 849,
+      "description": "Southern Malabar spice port where the 849 CE Tharisapalli Copper Plates were witnessed in Arabic, Pahlavi, Hebrew, and Vatteluttu.",
+      "significance": "Oldest surviving epigraphic testimony to multi-script Indian Ocean pluralism."
+    },
+    {
+      "id": "mp-hm-sanjan",
+      "name": "Sanjan (Gujarat Coast)",
+      "lat": 20.197,
+      "lon": 72.796,
+      "category": "port",
+      "era": "c. 8th–10th Century CE",
+      "year": 936,
+      "description": "Historic coastal landing site of Zoroastrian (Parsi) migrants commemorated in the Qissa-i Sanjan.",
+      "plateId": "kabir-bhakti-manuscript",
+      "significance": "Birthplace of India's Parsi community and sacred Atash Behram tradition."
+    },
+    {
+      "id": "mp-hm-konkan",
+      "name": "Alibaug / Konkan Coast (Bene Israel & Janjira)",
+      "lat": 18.64,
+      "lon": 72.87,
+      "category": "settlement",
+      "era": "Ancient to Early Modern",
+      "year": 1500,
+      "description": "Konkan coast home to Marathi-speaking Bene Israel oil-pressers (Shanwar Teli) and African-origin Siddi maritime communities.",
+      "significance": "Illustrates deep linguistic and cultural integration along western India."
+    },
+    {
+      "id": "mp-hm-kozhikode",
+      "name": "Kozhikode / Calicut",
+      "lat": 11.2588,
+      "lon": 75.7804,
+      "category": "port",
+      "era": "14th–15th Century CE",
+      "year": 1400,
+      "description": "Zamorin spice entrepot praised by Ibn Battuta and Ming admiral Zheng He for safe customs for Arab, Chinese, and Gujarati merchants.",
+      "significance": "Model of Indian Ocean port neutrality and legal trust."
+    }
+  ],
+  "routes": [
+    {
+      "id": "rt-hm-arabian-sea-hospitality",
+      "name": "Western Coast Maritime Sanctuary Corridor",
+      "kind": "maritime",
+      "coordinates": [
+        [72.796, 20.197],
+        [72.87, 18.64],
+        [75.7804, 11.2588],
+        [76.26, 9.96],
+        [76.6141, 8.8932]
+      ],
+      "era": "c. 1st–17th Century CE",
+      "commodities": ["Black pepper", "Textiles", "Horses", "Copper charters"],
+      "description": "Monsoon-fed Arabian Sea ports welcoming merchants, artisans, and refugees across centuries."
+    }
+  ]
+}

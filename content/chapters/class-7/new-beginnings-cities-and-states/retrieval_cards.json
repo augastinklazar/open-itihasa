@@ -1,0 +1,92 @@
+{
+  "chapterId": "c7-p1-ch04-new-beginnings",
+  "cards": [
+    {
+      "id": "rc-c7-nb-01",
+      "prompt": "Why do historians call the rise of cities around 600 BCE across the Ganga plains the 'Second Urbanisation'?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "It marked India's second great wave of cities after the Harappan Civilisation (First Urbanisation) had declined centuries earlier",
+        "Because Harappan builders moved every brick physically from Sindh to Bihar",
+        "Because no cities existed anywhere in India before 1900 CE",
+        "Because only two cities were built in the entire country"
+      ],
+      "answer": "It marked India's second great wave of cities after the Harappan Civilisation (First Urbanisation) had declined centuries earlier",
+      "explanation": "First Urbanisation = Harappan Bronze Age (c. 2600–1900 BCE); Second Urbanisation = Iron Age Ganga & regional towns (c. 600 BCE onward).",
+      "bigSix": "continuity_change",
+      "competencyCode": "NCF-C1.3",
+      "examTags": ["NCF-Class-7", "UPSC-Foundation"]
+    },
+    {
+      "id": "rc-c7-nb-02",
+      "prompt": "Which Mahajanapada operated as a Gana-Sangha (oligarchic assembly republic) rather than a hereditary monarchy?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": ["Vajji (centred at Vaishali)", "Magadha", "Kosala", "Avanti"],
+      "answer": "Vajji (centred at Vaishali)",
+      "explanation": "The Vajji confederacy (including the Lichchhavis) governed through collective clan assemblies in Vaishali.",
+      "bigSix": "evidence",
+      "competencyCode": "NCF-C1.3",
+      "examTags": ["NCF-Class-7", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c7-nb-03",
+      "prompt": "Which mirror-gloss luxury pottery type serves as the key archaeological marker of India's Second Urbanisation?",
+      "questionType": "source_inference",
+      "difficulty": "standard",
+      "options": [
+        "Northern Black Polished Ware (NBPW)",
+        "Mesolithic hematite chips",
+        "19th-century European porcelain",
+        "Ochre Coloured Pottery (OCP) only"
+      ],
+      "answer": "Northern Black Polished Ware (NBPW)",
+      "explanation": "NBPW (c. 600–200 BCE) spreads across Mahajanapada urban centres alongside punch-marked coins and iron tools.",
+      "bigSix": "evidence",
+      "competencyCode": "NCF-C1.3",
+      "examTags": ["NCF-Class-7", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c7-nb-04",
+      "prompt": "Which major early historic fortified city in coastal Odisha (Kalinga) displays regular square ramparts and monumental gateways?",
+      "questionType": "map_identification",
+      "difficulty": "standard",
+      "options": ["Sisupalgarh", "Hastinapura", "Dholavira", "Taxila"],
+      "answer": "Sisupalgarh",
+      "explanation": "Excavations at Sisupalgarh near Bhubaneswar uncovered planned ramparts, water channels, and NBPW urban strata.",
+      "bigSix": "evidence",
+      "competencyCode": "NCF-C1.3",
+      "examTags": ["NCF-Class-7"]
+    },
+    {
+      "id": "rc-c7-nb-05",
+      "prompt": "Assertion (A): Silver punch-marked karshapanas transformed Mahajanapada trade and state administration.\nReason (R): Standardized weighed silver blanks let merchants settle deals across kingdoms without bartering bulky grain sacks, and let states pay salaried officials.",
+      "questionType": "assertion_reason",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "answer": "Both A and R are true, and R is the correct explanation of A.",
+      "explanation": "Monetization lowered transaction friction along Uttarapatha and Dakshinapatha trade corridors.",
+      "bigSix": "cause_consequence",
+      "competencyCode": "SEIXAS-CAUSE",
+      "examTags": ["UPSC-Foundation"]
+    },
+    {
+      "id": "rc-c7-nb-06",
+      "prompt": "Arrange these urban and state milestones chronologically (earliest to latest): 1. Sixteen Mahajanapadas & NBPW cities, 2. Mature Harappan First Urbanisation, 3. Early PGW Janapada villages.",
+      "questionType": "chronology",
+      "difficulty": "cuet_upsc",
+      "options": ["2 → 3 → 1", "3 → 2 → 1", "1 → 3 → 2", "2 → 1 → 3"],
+      "answer": "2 → 3 → 1",
+      "explanation": "Mature Harappan (c. 2600–1900 BCE) preceded PGW Janapadas (c. 1000–600 BCE) and NBPW Mahajanapadas (c. 600 BCE onward).",
+      "bigSix": "continuity_change",
+      "competencyCode": "SEIXAS-CONTINUITY",
+      "examTags": ["UPSC-Foundation"]
+    }
+  ]
+}

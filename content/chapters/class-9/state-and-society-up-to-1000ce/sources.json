@@ -1,0 +1,167 @@
+{
+  "chapterId": "c9-p1-ch05-state-society-1000ce",
+  "sources": [
+    {
+      "id": "src-c9p1c5-ashoka-edict",
+      "title": "Ashokan Brahmi Rock Edicts & Sarnath Pillar Capital (c. 268–232 BCE)",
+      "type": "inscription",
+      "dateLabel": "c. 268–232 BCE",
+      "origin": "Girnar (Gujarat), Dhauli (Odisha) & Sarnath (UP)",
+      "plateId": "ashoka-rock-edict",
+      "excerpt": "Inscribed in Prakrit using Brahmi script in heartland provinces and Kharoshthi or Greek-Aramaic in the northwest, Ashoka's edicts address subjects as 'Devanampiya Piyadasi'. Major Rock Edict XIII records remorse over the Kalinga war (c. 261 BCE) and announces Dhamma-vijaya (moral persuasion) over military conquest.",
+      "translationNote": "Clean-room historical synthesis of Mauryan Brahmi rock and pillar inscriptions (CII Vol. I).",
+      "provenance": "Archaeological Survey of India Mauryan epigraphic corpus; deciphered by James Prinsep in 1837–38.",
+      "sourceCitation": "E. Hultzsch (ed.), Inscriptions of Asoka, Corpus Inscriptionum Indicarum Vol. I (ASI, 1925).",
+      "reliabilityPrompt": "Why did Ashoka carve the Kalinga remorse edict at Girnar and Shahbazgarhi while placing gentler provincial edicts at Dhauli and Jaugada inside Kalinga?",
+      "biasIndicators": [
+        "Imperial edicts project the monarch's ideal moral voice rather than recording local reactions to Mauryan officers.",
+        "Stone inscriptions survive where granite or Chunar sandstone stood; perishable wooden or palm-leaf orders vanished."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-c9p1c5-brahmi",
+          "x": 248,
+          "y": 265,
+          "radius": 44,
+          "label": "Brahmi Script & Prakrit Voice",
+          "detail": "Writing in everyday Prakrit rather than restricted elite registers let public officials read royal orders aloud in market towns.",
+          "bigSix": "evidence",
+          "clue": "Inspect geometric Brahmi script"
+        },
+        {
+          "id": "hs-c9p1c5-capital",
+          "x": 615,
+          "y": 235,
+          "radius": 42,
+          "label": "Chunar Sandstone Lion Capital",
+          "detail": "Highly polished Chunar sandstone lions over a 24-spoke Dharmachakra later became India's National Emblem.",
+          "bigSix": "significance",
+          "clue": "Examine Sarnath Lion Capital"
+        },
+        {
+          "id": "hs-c9p1c5-wheel",
+          "x": 615,
+          "y": 140,
+          "radius": 32,
+          "label": "24-Spoke Dharmachakra Crown",
+          "detail": "Symbolised moral law and balanced civic governance across diverse Mauryan provinces.",
+          "bigSix": "ethical_dimension",
+          "clue": "Check crowning wheel emblem"
+        }
+      ],
+      "bigSix": ["evidence", "significance", "ethical_dimension"]
+    },
+    {
+      "id": "src-c9p1c5-gupta-nalanda",
+      "title": "Gupta Gold Dinar, Prayaga Prashasti & Nalanda Mahavihara Plan (c. 335–675 CE)",
+      "type": "coin",
+      "dateLabel": "c. 335–675 CE",
+      "origin": "Prayagraj (Allahabad) & Nalanda (Bihar)",
+      "plateId": "nalanda-gupta-coin",
+      "excerpt": "Samudragupta's gold dinar depicts the emperor playing a seven-stringed veena alongside the Brahmi legend 'Samudraguptah', complementing Harishena's Sanskrit Prayaga Prashasti. In the 5th century CE, Kumaragupta I endowed Nalanda Mahavihara, whose 23-hectare core preserves eleven aligned brick vihara quadrangles documented by Xuanzang (637–642 CE) and Yijing (673 CE).",
+      "translationNote": "Clean-room synthesis of Gupta numismatics, CII Vol. III epigraphy, and ASI/UNESCO Nalanda excavations.",
+      "provenance": "UNESCO World Heritage Site #1502 (Nalanda); ASI Gupta coin & Allahabad Pillar corpus.",
+      "sourceCitation": "UNESCO WHC Dossier #1502 (Nalanda Mahavihara, 2016); J.F. Fleet, Inscriptions of the Early Gupta Kings, CII Vol. III (1888).",
+      "reliabilityPrompt": "How do Xuanzang's 7th-century Chinese travel notes and ASI brick quadrangle ruins corroborate each other at Nalanda?",
+      "biasIndicators": [
+        "Prashastis (royal praise poems like Harishena's) magnify victories and courtly virtues while omitting tax burdens.",
+        "High-value gold dinars reflect elite trade and royal patronage rather than daily village barter."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-c9p1c5-dinar",
+          "x": 224,
+          "y": 260,
+          "radius": 44,
+          "label": "Lyrist Gold Dinar (c. 7.8 g)",
+          "detail": "Portrays Samudragupta as both conqueror and musician-scholar, minted in high-purity gold (suvarna).",
+          "bigSix": "evidence",
+          "clue": "Inspect coin portrait and veena"
+        },
+        {
+          "id": "hs-c9p1c5-temple3",
+          "x": 505,
+          "y": 240,
+          "radius": 38,
+          "label": "Nalanda Great Stupa (Temple Site 3)",
+          "detail": "Seven successive brick enlargements around a central stupa mark centuries of international pilgrimage and patronage.",
+          "bigSix": "continuity_change",
+          "clue": "Check Temple 3 layers"
+        },
+        {
+          "id": "hs-c9p1c5-vihara",
+          "x": 635,
+          "y": 265,
+          "radius": 44,
+          "label": "Brick Vihara Quadrangles",
+          "detail": "Eleven north-south monastic hostels with open courtyards, wells, and lecture halls housed scholars from across Asia.",
+          "bigSix": "significance",
+          "clue": "Examine residential quadrangle plan"
+        }
+      ],
+      "bigSix": ["evidence", "significance", "continuity_change"]
+    }
+  ],
+  "corroborations": [
+    {
+      "id": "corrob-c9p1c5-01",
+      "prompt": "Compare Ashoka's Prakrit Rock Edicts (3rd c. BCE) with Harishena's Sanskrit Prayaga Prashasti (4th c. CE): What major political-cultural shift occurred between the Mauryan and Gupta eras?",
+      "sourceIds": ["src-c9p1c5-ashoka-edict", "src-c9p1c5-gupta-nalanda"],
+      "claim": "Royal epigraphy shifted from vernacular Prakrit moral sermons toward ornate classical Sanskrit court praise, alongside rising decentralised alliances.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Ashoka used everyday Prakrit to address all subjects directly, whereas Gupta-era inscriptions elevated classical Sanskrit prose-verse praising kings and subordinate tributary rulers.",
+          "isCorrect": true,
+          "feedback": "Correct. Language choice in inscriptions tracks shifts in court culture and political decentralisation.",
+          "bigSixTag": "continuity_change"
+        },
+        {
+          "id": "opt-b",
+          "text": "Both Ashoka and Samudragupta wrote exclusively in Greek cuneiform.",
+          "isCorrect": false,
+          "feedback": "Ashoka used Prakrit (mainly Brahmi) in India and Samudragupta's Prayaga Prashasti used classical Sanskrit in Gupta Brahmi.",
+          "bigSixTag": "evidence"
+        },
+        {
+          "id": "opt-c",
+          "text": "Gupta emperors abolished coinage and stone inscriptions entirely.",
+          "isCorrect": false,
+          "feedback": "Gupta emperors struck celebrated gold dinars and issued numerous pillar and copper-plate inscriptions.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "NCF-SE-2026"
+    },
+    {
+      "id": "corrob-c9p1c5-02",
+      "prompt": "Corroborate Kumaragupta I's 5th-century foundation of Nalanda with Xuanzang (637–642 CE) and ASI excavations: What does combining text and brick ruins confirm?",
+      "sourceIds": ["src-c9p1c5-gupta-nalanda"],
+      "claim": "Nalanda functioned as a planned residential international university sustained by royal village endowments across multiple dynasties.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "ASI's aligned brick viharas and lecture halls match Xuanzang's and Yijing's descriptions of thousands of scholars supported by donated village revenues.",
+          "isCorrect": true,
+          "feedback": "Correct. Material archaeology and independent Chinese travelogues confirm Nalanda's scale and endurance from Gupta to Pala times.",
+          "bigSixTag": "evidence"
+        },
+        {
+          "id": "opt-b",
+          "text": "Nalanda was a temporary wooden camp abandoned after two years.",
+          "isCorrect": false,
+          "feedback": "Excavated brick structures and epigraphic seals span over seven centuries (5th–12th c. CE).",
+          "bigSixTag": "continuity_change"
+        },
+        {
+          "id": "opt-c",
+          "text": "Only local residents of Bihar were allowed to enter Nalanda.",
+          "isCorrect": false,
+          "feedback": "Chinese, Tibetan, Korean, and Southeast Asian scholars studied at Nalanda.",
+          "bigSixTag": "significance"
+        }
+      ],
+      "examTag": "Secondary-Stage"
+    }
+  ]
+}

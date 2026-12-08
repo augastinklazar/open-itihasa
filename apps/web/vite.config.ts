@@ -73,7 +73,7 @@ export default defineConfig({
                   options: {
                     cacheName: 'open-itihasa-content',
                     expiration: {
-                      maxEntries: 250,
+                      maxEntries: 1000,
                       maxAgeSeconds: 60 * 60 * 24 * 30,
                     },
                   },
@@ -84,7 +84,7 @@ export default defineConfig({
                   options: {
                     cacheName: 'open-itihasa-maps',
                     expiration: {
-                      maxEntries: 30,
+                      maxEntries: 40,
                       maxAgeSeconds: 60 * 60 * 24 * 90,
                     },
                   },
@@ -95,7 +95,7 @@ export default defineConfig({
                   options: {
                     cacheName: 'open-itihasa-media',
                     expiration: {
-                      maxEntries: 120,
+                      maxEntries: 250,
                       maxAgeSeconds: 60 * 60 * 24 * 90,
                     },
                   },

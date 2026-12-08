@@ -1,0 +1,194 @@
+{
+  "chapterId": "c11-t06-displacing-indigenous",
+  "sparkHook": "How did legal fictions like terra nullius justify displacing Indigenous nations across North America and Australia—and how did civic endurance overturn them in court?",
+  "eraTag": "1770s–1990s CE",
+  "crossLinks": [
+    {
+      "chapterId": "c11-t07-paths-modernisation",
+      "grade": 11,
+      "slug": "paths-to-modernisation",
+      "title": "Paths to Modernisation",
+      "relation": "Contrasts Western settler expansion with East Asian industrial and constitutional modernisation."
+    },
+    {
+      "chapterId": "c10-ch02-nationalism-india",
+      "grade": 10,
+      "slug": "nationalism-in-india",
+      "title": "Nationalism in India",
+      "relation": "Compares documentary ethical inquiry into state coercion with civic rights movements."
+    }
+  ],
+  "timeGlitches": [
+    {
+      "id": "c11-dis-tg-01",
+      "statement": "In 1838, the Cherokee Nation had no written alphabet or printed laws, relying strictly on settler radio stations.",
+      "glitchToken": "strictly on settler radio stations",
+      "correction": "Using Sequoyah's syllabary, the Cherokee adopted a written constitution and printed the bilingual Cherokee Phoenix newspaper starting in 1828.",
+      "eraLabel": "1828–1838 CE",
+      "takeaway": "The Cherokee were a literate constitutional republic before the 1838 Trail of Tears.",
+      "examFact": "The Cherokee Phoenix began printing in New Echota, Georgia in February 1828.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c11-dis-tg-02",
+      "statement": "In 1992, the High Court of Australia created the doctrine of terra nullius for the first time in Mabo v. Queensland.",
+      "glitchToken": "created the doctrine of terra nullius",
+      "correction": "In Mabo v. Queensland (No 2) in 1992, the High Court overturned the colonial fiction of terra nullius and recognised Native Title.",
+      "eraLabel": "1992 CE",
+      "takeaway": "Mabo (1992) struck down terra nullius, affirming that Indigenous land rights survived 1788 colonisation.",
+      "examFact": "Followed the 1967 Referendum (>90% Yes) and led to Australia's Native Title Act 1993.",
+      "bigSixTag": "ethical_dimension"
+    }
+  ],
+  "dominoChains": [
+    {
+      "id": "c11-dis-dc-01",
+      "title": "From Frontier Treaties to Forced Removal",
+      "cause": "Gold discovery and cotton land hunger rise inside Georgia in the late 1820s",
+      "catalyst": "US Congress passes the 1830 Indian Removal Act despite Cherokee court wins",
+      "consequence": "Roughly 15,000 Cherokee citizens are marched west on the 1838 Trail of Tears",
+      "distractors": [
+        "Georgia returns all gold fields to the Cherokee National Council",
+        "Federal courts ban railroads across North America"
+      ],
+      "takeaway": "Resource pressure and executive refusal to enforce court protections drove the 1838 removal.",
+      "examFact": "Chief Justice John Marshall ruled in Worcester v. Georgia (1832) that Georgia law held no force inside Cherokee territory.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c11-dis-dc-02",
+      "title": "Grassroots Advocacy Reverses Legal Erasure",
+      "cause": "Colonial laws omit Indigenous Australians from censuses and claim terra nullius",
+      "catalyst": "Indigenous activists win the 1967 Referendum and press Eddie Mabo's ten-year lawsuit",
+      "consequence": "Australia's High Court recognises Native Title in Mabo v. Queensland (1992)",
+      "distractors": [
+        "Australian courts abolish all constitutional rights in 1992",
+        "Indigenous communities cease speaking ancestral languages"
+      ],
+      "takeaway": "Sustained Indigenous civic and legal organising transformed constitutional law in the late 20th century.",
+      "examFact": "Eddie Mabo led Miriam Merian plaintiffs from Murray Island beginning in 1982.",
+      "bigSixTag": "ethical_dimension"
+    }
+  ],
+  "meanwhileWorld": [
+    {
+      "id": "c11-dis-mw-01",
+      "anchorTitle": "US Indian Removal Act Passed",
+      "anchorYearLabel": "1830 CE",
+      "anchorRegion": "United States",
+      "prompt": "In 1830, as the US enacted Indigenous land removal, what print debate unfolded in Calcutta?",
+      "contemporaryMatch": "Rammohun Roy and Bengali presses debate social reform and freedom of expression",
+      "distractors": [
+        "Gutenberg prints the 42-line Bible in Mainz",
+        "Genghis Khan convenes the Onon quriltai",
+        "Augustus establishes the Roman Principate"
+      ],
+      "takeaway": "The 1820s–1830s saw vernacular print debates flourishing simultaneously in New Echota (Cherokee Phoenix) and Calcutta.",
+      "examFact": "Sequoyah's Cherokee syllabary and Bengali movable type both expanded public literacy in the 1820s.",
+      "bigSixTag": "perspective"
+    },
+    {
+      "id": "c11-dis-mw-02",
+      "anchorTitle": "Canadian Indian Act & Frontier Railroads",
+      "anchorYearLabel": "1876 CE",
+      "anchorRegion": "Canada & North America",
+      "prompt": "In 1876, as Canada enacted the Indian Act, what milestone reshaped women's print in India?",
+      "contemporaryMatch": "Rashsundari Debi publishes Amar Jiban, the first full Bengali autobiography by a woman",
+      "distractors": [
+        "Ashoka carves Brahmi Rock Edicts at Girnar",
+        "Marc Bloch publishes Feudal Society in Paris",
+        "Copernicus publishes De revolutionibus"
+      ],
+      "takeaway": "1876 saw state assimilation laws in Canada alongside marginalised voices claiming literary space in Bengal.",
+      "examFact": "In 1878, colonial India also enacted the Vernacular Press Act.",
+      "bigSixTag": "continuity_change"
+    }
+  ],
+  "broadsheetForges": [
+    {
+      "id": "c11-dis-bf-01",
+      "prompt": "Assemble the June 1992 High Court of Australia landmark headline.",
+      "correctHeadline": "High Court Overturns Terra Nullius and Recognises Native Title in Mabo",
+      "correctLocation": "Canberra & Murray Island (Mer), Australia",
+      "correctQuote": "Pre-existing Indigenous customary tenure survived British sovereignty.",
+      "headlineDistractors": [
+        "Zollverein Unifies German Customs Tariffs",
+        "King Philip IV Summons 1302 Estates General"
+      ],
+      "locationDistractors": [
+        "Frankfurt am Main, Germany",
+        "Arikamedu, Coromandel Coast"
+      ],
+      "quoteDistractors": [
+        "Eighty-one deputies backed a federal German crown.",
+        "Twin-handled amphorae carried Italian wine."
+      ],
+      "takeaway": "Mabo (1992) dismantled the legal fiction that Australia belonged to no one before 1788.",
+      "examFact": "Passed on 3 June 1992, the ruling led directly to the Native Title Act 1993.",
+      "bigSixTag": "ethical_dimension"
+    },
+    {
+      "id": "c11-dis-bf-02",
+      "prompt": "Assemble the 1967 Australian Referendum archival record.",
+      "correctHeadline": "Over Ninety Percent Vote Yes to Include Indigenous Citizens in Census",
+      "correctLocation": "Commonwealth of Australia",
+      "correctQuote": "Constitutional amendment removes discriminatory exclusions from national counts.",
+      "headlineDistractors": [
+        "Cowasjee Davar Opens Bombay Cotton Mill",
+        "Tang Monks Stamp Diamond Sutra Scroll"
+      ],
+      "locationDistractors": [
+        "Dunhuang Cave 17, China",
+        "Tabriz, Ilkhanid Persia"
+      ],
+      "quoteDistractors": [
+        "Mulberry bark paper held seven joined sutra columns.",
+        "Silver paiza tablets secured relay station horses."
+      ],
+      "takeaway": "The 1967 Referendum marked an overwhelming democratic shift toward Indigenous constitutional inclusion.",
+      "examFact": "90.77% of voters approved amending Sections 51(xxvi) and 127 of Australia's Constitution.",
+      "bigSixTag": "significance"
+    }
+  ],
+  "dilemmaCards": [
+    {
+      "id": "c11-dis-dil-01",
+      "roleTitle": "1832 Legal Archivist",
+      "scenario": "The US Supreme Court rules Georgia laws cannot override Cherokee borders, yet executive authorities push removal anyway. How do you document the crisis?",
+      "leftChoice": "Archive Chief John Ross's legal briefs alongside Worcester v. Georgia verbatim",
+      "rightChoice": "Record only federal land-sale maps omitting the court ruling",
+      "leftEffects": { "legitimacy": 16, "treasury": 0, "stability": 10 },
+      "rightEffects": { "legitimacy": -16, "treasury": 5, "stability": -10 },
+      "historicalPath": "left",
+      "takeaway": "Preserving both Supreme Court rulings and Cherokee protests exposes the gap between law and force.",
+      "examFact": "Worcester v. Georgia (1832) affirmed Cherokee sovereignty before federal troops enforced the 1838 Trail of Tears.",
+      "bigSixTag": "ethical_dimension"
+    },
+    {
+      "id": "c11-dis-dil-02",
+      "roleTitle": "1970s Australian Historian",
+      "scenario": "Standard textbooks begin Australian history in 1788 with Captain Cook, calling earlier millennia 'empty silence'. How do you rewrite the curriculum?",
+      "leftChoice": "Integrate 50,000+ years of Aboriginal stewardship and oral archives",
+      "rightChoice": "Leave pre-1788 Australia blank as 'prehistoric emptiness'",
+      "leftEffects": { "legitimacy": 16, "treasury": 0, "stability": 12 },
+      "rightEffects": { "legitimacy": -16, "treasury": 2, "stability": -10 },
+      "historicalPath": "left",
+      "takeaway": "Historian W.E.H. Stanner called the omission of Aboriginal history 'The Great Australian Silence'.",
+      "examFact": "Since the 1970s, historians and Indigenous elders transformed Australian historiography.",
+      "bigSixTag": "perspective"
+    },
+    {
+      "id": "c11-dis-dil-03",
+      "roleTitle": "Truth & Reconciliation Archivist",
+      "scenario": "Government files portray 1876 Indian Act residential schools purely as charitable education, while survivors describe forced separation. How do you curate?",
+      "leftChoice": "Pair statutory records respectfully with survivor testimonies for restorative truth",
+      "rightChoice": "Seal survivor testimonies and display only official school brochures",
+      "leftEffects": { "legitimacy": 16, "treasury": 0, "stability": 12 },
+      "rightEffects": { "legitimacy": -16, "treasury": 4, "stability": -12 },
+      "historicalPath": "left",
+      "takeaway": "Ethical history pairs state statutes with survivor memory to ensure accountability without sensationalism.",
+      "examFact": "Canada's Truth and Reconciliation Commission (2008–2015) preserved thousands of survivor statements.",
+      "bigSixTag": "ethical_dimension"
+    }
+  ]
+}

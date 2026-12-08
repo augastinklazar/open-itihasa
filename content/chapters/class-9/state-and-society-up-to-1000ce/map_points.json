@@ -1,0 +1,100 @@
+{
+  "chapterId": "c9-p1-ch05-state-society-1000ce",
+  "basemap": "india-physical-relief",
+  "center": [78.5, 22.0],
+  "scale": 1200,
+  "points": [
+    {
+      "id": "pt-pataliputra-c9",
+      "name": "Pataliputra (Patna)",
+      "lat": 25.5941,
+      "lon": 85.1376,
+      "category": "capital",
+      "era": "c. 450 BCE–550 CE",
+      "year": -260,
+      "description": "Ganga-Son river capital of Magadha, the Mauryan Empire, and early Gupta rulers.",
+      "isBoardMapPoint": false,
+      "plateId": "ashoka-rock-edict",
+      "significance": "Commanded Uttarapatha trade and riverine logistics."
+    },
+    {
+      "id": "pt-girnar-edict",
+      "name": "Girnar (Junagadh Rock Edicts & Sudarshana Lake)",
+      "lat": 21.5222,
+      "lon": 70.4579,
+      "category": "inscription",
+      "era": "c. 250 BCE–455 CE",
+      "year": -250,
+      "description": "Granite boulder bearing Ashoka's Fourteen Major Rock Edicts, Rudradaman's Sanskrit Junagadh inscription (150 CE), and Skandagupta's dam-repair record.",
+      "isBoardMapPoint": false,
+      "plateId": "ashoka-rock-edict",
+      "significance": "Rare single rock recording 700 years of Mauryan, Saka, and Gupta water governance."
+    },
+    {
+      "id": "pt-arikamedu",
+      "name": "Arikamedu (Poduke, Puducherry)",
+      "lat": 11.9019,
+      "lon": 79.8206,
+      "category": "port",
+      "era": "1st c. BCE–2nd c. CE",
+      "year": 50,
+      "description": "Coromandel Indo-Roman maritime port yielding Mediterranean Dressel 2-4 wine amphorae, glass beads, and Sangam-era dyeing vats.",
+      "isBoardMapPoint": false,
+      "significance": "Demonstrates monsoon-wind oceanic trade linking Tamilakam to Rome."
+    },
+    {
+      "id": "pt-nalanda",
+      "name": "Nalanda Mahavihara (Bihar)",
+      "lat": 25.1357,
+      "lon": 85.4439,
+      "category": "monument",
+      "era": "5th–12th Century CE",
+      "year": 430,
+      "description": "Monastic university endowed under Gupta king Kumaragupta I; UNESCO WHC #1502 with 11 brick viharas across 23 hectares.",
+      "isBoardMapPoint": false,
+      "plateId": "nalanda-gupta-coin",
+      "significance": "Premier Asian centre of philosophy, logic, medicine, and manuscript copying."
+    },
+    {
+      "id": "pt-kannauj",
+      "name": "Kannauj (Kanyakubja)",
+      "lat": 27.0514,
+      "lon": 79.9137,
+      "category": "capital",
+      "era": "7th–10th Century CE",
+      "year": 630,
+      "description": "Imperial capital of Harshavardhana (606–647 CE) and later prize of the Tripartite Struggle among Palas, Pratiharas, and Rashtrakutas.",
+      "isBoardMapPoint": false,
+      "significance": "Replaced Pataliputra as northern India's premier political focal point."
+    },
+    {
+      "id": "pt-uttaramerur",
+      "name": "Uttaramerur (Tamil Nadu)",
+      "lat": 12.6177,
+      "lon": 79.7564,
+      "category": "inscription",
+      "era": "919–921 CE",
+      "year": 921,
+      "description": "Early Chola village whose Vaikuntha Perumal temple inscriptions codify kudavolai pot-ticket elections for tank and garden committees.",
+      "isBoardMapPoint": false,
+      "significance": "Detailed written constitution of rural self-governance before 1000 CE."
+    }
+  ],
+  "routes": [
+    {
+      "id": "route-uttarapatha-dakshinapatha",
+      "name": "Uttarapatha & Dakshinapatha Arterial Roads",
+      "kind": "overland",
+      "coordinates": [
+        [72.86, 33.74],
+        [79.9137, 27.0514],
+        [85.1376, 25.5941],
+        [75.1771, 20.0268],
+        [79.8206, 11.9019]
+      ],
+      "era": "c. 600 BCE–1000 CE",
+      "commodities": ["Silver karshapanas", "Textiles", "Beads", "Manuscripts"],
+      "description": "Ancient trunk routes linking Gandhara, the Ganga basin, the Deccan, and Coromandel ports."
+    }
+  ]
+}

@@ -11,6 +11,7 @@
       "excerpt": "With seventy-eight volunteers from diverse provinces, the 24-day march bypassed armed confrontation and targeted the state monopoly on natural sea salt—turning a basic kitchen mineral into a shared civic symbol.",
       "translationNote": "Synthesised from contemporary Young India circulars and provincial coastal reports.",
       "provenance": "Nationalist movement print & correspondence archives (1930).",
+      "sourceCitation": "Collected Works of Mahatma Gandhi, Vol. 43 (Navajivan / Government of India Publications Division), Young India, March–April 1930.",
       "reliabilityPrompt": "Why did choosing salt—rather than an abstract constitutional clause—allow women, rural artisans, and coastal villagers to participate directly in Civil Disobedience?",
       "biasIndicators": [
         "Nationalist dispatches emphasize unity while provincial police files underestimate rural crowd sizes."
@@ -59,6 +60,7 @@
       "excerpt": "Independent citizen inquiry depositions collected in late 1919 documented narrow walled exits, unannounced martial-law boundaries, and civilian testimonies alongside the colonial Hunter Committee minutes.",
       "translationNote": "Cross-examination summaries contrasting official military justifications with resident accounts.",
       "provenance": "1919–1920 Punjab Inquiry & Parliamentary Command Papers.",
+      "sourceCitation": "National Archives of India (Home Dept. Political) & Report of the Commissioners Appointed by the Punjab Sub-Committee of the Indian National Congress (1920); Disorders Inquiry Committee (Cmd. 681).",
       "reliabilityPrompt": "How does comparing the official Hunter Committee report with the Congress Punjab Inquiry testimonies sharpen a historian's test of bias?",
       "biasIndicators": [
         "Military officers framed the assembly as rebellion to justify lethal force.",
@@ -98,6 +100,7 @@
       "excerpt": "Between September and December 1920, Congress shifted from cautious debate in Calcutta to full endorsement of Non-Cooperation at Nagpur, creating four-anna memberships and linguistic provincial committees.",
       "translationNote": "Editorial summary of organisational resolutions published in nationalist weeklies.",
       "provenance": "All India Congress Committee historical proceedings.",
+      "sourceCitation": "All India Congress Committee (AICC) Session Resolutions, Calcutta (September 1920), Nagpur (December 1920), and Madras (December 1927), Nehru Memorial Museum & Library Archives.",
       "reliabilityPrompt": "Why was reorganising committees by regional language at Nagpur essential for turning Non-Cooperation into a mass movement?",
       "biasIndicators": [
         "Formal resolutions reflect consensus wording while omitting sharp behind-the-scenes disagreements."

@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { routeHref } from '../../app/router';
   import {
     loadAllPlayableUnitsSummary,
     loadChapterMeta,
@@ -6,6 +7,7 @@
     loadDailyManifest,
     loadMediaManifest,
     plateImageUrl,
+    type PlayableUnitSummary,
   } from '../../core/curriculum/loader';
   import type {
     DailyManifest,
@@ -14,6 +16,7 @@
     SRSItem,
   } from '../../core/curriculum/schemas';
   import { playChime } from '../../core/media/audio';
+  import { i18n, t } from '../../core/media/i18n';
   import { updateDailyStreak } from '../../core/progression/mastery';
   import {
     buildRestorationSprint,
@@ -30,22 +33,46 @@
   } from '../../core/storage/db';
   import { GAME_REGISTRY } from '../../games/registry';
   import type { AnyChallengeCard, ChallengeOutcome, GameComponentProps } from '../../games/types';
-  import type { Component } from 'svelte';
+  import { onDestroy, type Component } from 'svelte';
   import TopoMapCanvas from '../../ui/TopoMapCanvas.svelte';
 
   const CLUE_STEPS = [
-    { step: 1, label: 'Plate' },
-    { step: 2, label: 'Map' },
-    { step: 3, label: 'Source' },
-    { step: 4, label: 'Era' },
-    { step: 5, label: 'Site' },
+    { step: 1, key: 'dailyMystery.stepPlate', fallback: 'Plate' },
+    { step: 2, key: 'dailyMystery.stepMap', fallback: 'Map' },
+    { step: 3, key: 'dailyMystery.stepSource', fallback: 'Source' },
+    { step: 4, key: 'dailyMystery.stepEra', fallback: 'Era' },
+    { step: 5, key: 'dailyMystery.stepSite', fallback: 'Site' },
   ] as const;
 
   const ERA_BANDS = [
-    { id: 'bronze', label: 'Bronze Age Urbanism (c. 3500–1900 BCE)', min: -4000, max: -1500 },
-    { id: 'early-historic', label: 'Empires, Epigraphy & Stupas (c. 600 BCE–300 CE)', min: -1499, max: 600 },
-    { id: 'medieval', label: 'Regional Kingdoms & Swarajya (c. 600–1750 CE)', min: 601, max: 1750 },
-    { id: 'modern', label: 'Print, Reform & Mass Nationalism (1750–1947 CE)', min: 1751, max: 2000 },
+    {
+      id: 'bronze',
+      key: 'dailyMystery.eraBronze',
+      label: 'Bronze Age Urbanism (c. 3500–1900 BCE)',
+      min: -4000,
+      max: -1500,
+    },
+    {
+      id: 'early-historic',
+      key: 'dailyMystery.eraEarlyHistoric',
+      label: 'Empires, Epigraphy & Stupas (c. 600 BCE–600 CE)',
+      min: -1499,
+      max: 600,
+    },
+    {
+      id: 'medieval',
+      key: 'dailyMystery.eraMedieval',
+      label: 'Regional Kingdoms & Swarajya (c. 600–1750 CE)',
+      min: 601,
+      max: 1750,
+    },
+    {
+      id: 'modern',
+      key: 'dailyMystery.eraModern',
+      label: 'Print, Reform & Mass Nationalism (1750–1949 CE)',
+      min: 1751,
+      max: 2000,
+    },
   ] as const;
 
   type EraBandId = (typeof ERA_BANDS)[number]['id'];
@@ -54,6 +81,7 @@
   let loadError = $state<string | null>(null);
   let manifest = $state<DailyManifest | null>(null);
   let platesById = $state<Record<string, MediaPlate>>({});
+  let unitsById = $state<Record<string, PlayableUnitSummary>>({});
   let selectedIdx = $state(0);
 
   // 5-Clue puzzle state
@@ -67,6 +95,11 @@
   let unlockedRelicNow = $state(false);
   let copiedShare = $state(false);
   let shareFallback = $state(false);
+  let copyTimer: ReturnType<typeof setTimeout> | null = null;
+
+  onDestroy(() => {
+    if (copyTimer) clearTimeout(copyTimer);
+  });
 
   // 3-card Daily SM-2 Bonus Sprint
   let dueItems = $state<SRSItem[]>([]);
@@ -78,19 +111,38 @@
   let sprintFeedback = $state<ChallengeOutcome | null>(null);
   let ActiveSprintGame = $state<Component<GameComponentProps<any>> | null>(null);
 
+  function tr(key: string, fallback: string, params?: Record<string, string | number>): string {
+    const res = t(key, params, $i18n.dict);
+    if (res !== key) return res;
+    if (!params) return fallback;
+    let out = fallback;
+    for (const [k, v] of Object.entries(params)) {
+      out = out.replaceAll(`{${k}}`, String(v));
+    }
+    return out;
+  }
+
   $effect(() => {
     const profileId = settings.activeProfileId;
     let cancelled = false;
     loading = true;
     loadError = null;
 
-    Promise.all([loadDailyManifest(), loadMediaManifest(), getDueSRSItems(profileId)])
-      .then(([dailyData, mediaData, due]) => {
+    Promise.all([
+      loadDailyManifest(),
+      loadMediaManifest(),
+      getDueSRSItems(profileId),
+      loadAllPlayableUnitsSummary().catch(() => [] as PlayableUnitSummary[]),
+    ])
+      .then(([dailyData, mediaData, due, units]) => {
         if (cancelled) return;
         manifest = dailyData;
         const map: Record<string, MediaPlate> = {};
         for (const p of mediaData.plates) map[p.id] = p;
         platesById = map;
+        const uMap: Record<string, PlayableUnitSummary> = {};
+        for (const u of units) uMap[u.id] = u;
+        unitsById = uMap;
         dueItems = due;
 
         if (dailyData.puzzles.length > 0) {
@@ -100,7 +152,10 @@
       })
       .catch((err) => {
         if (cancelled) return;
-        loadError = err instanceof Error ? err.message : 'Could not load Daily Mystery.';
+        loadError =
+          err instanceof Error
+            ? err.message
+            : tr('dailyMystery.loadError', 'Could not load Daily Mystery.');
         loading = false;
       });
 
@@ -108,6 +163,8 @@
       cancelled = true;
     };
   });
+
+  const totalPuzzles = $derived(manifest?.puzzles.length ?? 0);
 
   const puzzle = $derived<DailyPuzzle | null>(
     manifest && manifest.puzzles.length > 0
@@ -117,6 +174,10 @@
 
   const plateMeta = $derived<MediaPlate | null>(
     puzzle ? (platesById[puzzle.plateId] ?? null) : null,
+  );
+
+  const linkedUnit = $derived<PlayableUnitSummary | null>(
+    puzzle?.chapterId ? (unitsById[puzzle.chapterId] ?? null) : null,
   );
 
   const puzzleOptions = $derived<string[]>(
@@ -142,7 +203,11 @@
   const potentialPoints = $derived(Math.max(100, 500 - (revealedClues - 1) * 80));
 
   function resetPuzzleState(nextIdx: number) {
-    selectedIdx = nextIdx;
+    if (totalPuzzles > 0) {
+      selectedIdx = ((nextIdx % totalPuzzles) + totalPuzzles) % totalPuzzles;
+    } else {
+      selectedIdx = 0;
+    }
     revealedClues = 1;
     selectedOption = '';
     selectedEraId = '';
@@ -202,7 +267,7 @@
       .map((icon, idx) => (idx < revealedClues ? icon : '▫️'))
       .join('');
     const resultIcons = `${siteCorrect ? '✅' : '🔶'}${eraCorrect ? '⏳' : '▫️'}`;
-    return `Open Itihasa Daily #${selectedIdx + 1}\n${clueIcons} ${resultIcons}\nScore: ${earnedPoints}/500`;
+    return `Open Itihasa Daily #${selectedIdx + 1}/${totalPuzzles}\n${clueIcons} ${resultIcons}\nScore: ${earnedPoints}/500`;
   });
 
   async function copyShareGrid() {
@@ -211,6 +276,10 @@
       await navigator.clipboard.writeText(shareText);
       copiedShare = true;
       shareFallback = false;
+      if (copyTimer) clearTimeout(copyTimer);
+      copyTimer = setTimeout(() => {
+        copiedShare = false;
+      }, 3200);
       playChime('tap');
     } catch {
       shareFallback = true;
@@ -226,24 +295,25 @@
     ActiveSprintGame = null;
 
     const units = await loadAllPlayableUnitsSummary();
-    const candidates: RestorationCandidate[] = [];
-    for (const u of units.slice(0, 4)) {
-      try {
-        const [meta, rc] = await Promise.all([
-          loadChapterMeta(u.grade, u.slug),
-          loadChapterRetrievalCards(u.grade, u.slug),
-        ]);
-        for (const card of rc.cards) {
-          candidates.push({
+    const batches = await Promise.all(
+      units.map(async (u) => {
+        try {
+          const [meta, rc] = await Promise.all([
+            loadChapterMeta(u.grade, u.slug),
+            loadChapterRetrievalCards(u.grade, u.slug),
+          ]);
+          return rc.cards.map((card): RestorationCandidate => ({
             card,
             meta,
             srs: dueItems.find((d) => d.cardId === card.id),
-          });
+          }));
+        } catch {
+          // Skip unreadable chapter pack cleanly.
+          return [] as RestorationCandidate[];
         }
-      } catch {
-        // Skip unreadable chapter pack cleanly.
-      }
-    }
+      }),
+    );
+    const candidates: RestorationCandidate[] = batches.flat();
 
     sprintCards = buildRestorationSprint(dueItems, candidates, settings.learningMode);
     if (sprintCards.length > 0) {
@@ -295,31 +365,55 @@
 <section class="container-lab daily-shell" aria-labelledby="daily-mystery-heading">
   <header class="folio-card daily-header">
     <div>
-      <span class="brass-badge">5-Clue Historical Deduction</span>
-      <h1 id="daily-mystery-heading">Itihasa Daily Mystery</h1>
+      <span class="brass-badge">
+        {tr('dailyMystery.badge', '5-Clue Historical Deduction')} ·
+        <span class="tabular-num">{totalPuzzles}</span>
+        {tr('dailyMystery.archiveCount', 'Archive Mysteries')}
+      </span>
+      <h1 id="daily-mystery-heading">{t('daily.title', undefined, $i18n.dict)}</h1>
       <p class="subtitle">
-        Deduce the archival relic and its century with as few clues as possible (max 500 pts).
+        {tr('dailyMystery.subtitlePrompt', 'Deduce the archival relic and its century with as few clues as possible (max 500 pts).')}
       </p>
     </div>
 
     {#if manifest && manifest.puzzles.length > 1}
       <div class="puzzle-switcher">
-        <label for="daily-puzzle-select">Archive Day:</label>
-        <select
-          id="daily-puzzle-select"
-          value={selectedIdx}
-          onchange={(e) => resetPuzzleState(Number((e.currentTarget as HTMLSelectElement).value))}
+        <button
+          type="button"
+          class="btn-secondary day-step-btn"
+          aria-label={tr('dailyMystery.prevDay', 'Previous mystery')}
+          onclick={() => resetPuzzleState(selectedIdx - 1)}
         >
-          {#each manifest.puzzles as p, idx (p.id)}
-            <option value={idx}>Day {idx + 1}: {p.title}</option>
-          {/each}
-        </select>
+          ←
+        </button>
+        <div class="select-wrap">
+          <label for="daily-puzzle-select" class="sr-only">
+            {tr('dailyMystery.archiveDayLabel', 'Archive Day')}
+          </label>
+          <select
+            id="daily-puzzle-select"
+            value={selectedIdx}
+            onchange={(e) => resetPuzzleState(Number((e.currentTarget as HTMLSelectElement).value))}
+          >
+            {#each manifest.puzzles as p, idx (p.id)}
+              <option value={idx}>Day {idx + 1}/{totalPuzzles}: {p.title}</option>
+            {/each}
+          </select>
+        </div>
+        <button
+          type="button"
+          class="btn-secondary day-step-btn"
+          aria-label={tr('dailyMystery.nextDay', 'Next mystery')}
+          onclick={() => resetPuzzleState(selectedIdx + 1)}
+        >
+          →
+        </button>
       </div>
     {/if}
   </header>
 
   {#if loading}
-    <div class="folio-card" role="status">Loading today's archival mystery…</div>
+    <div class="folio-card" role="status">{tr('dailyMystery.loading', "Loading today's archival mystery…")}</div>
   {:else if loadError}
     <div class="advisory-banner" role="alert">{loadError}</div>
   {:else if puzzle}
@@ -328,18 +422,24 @@
         <div class="clue-bar folio-card">
           <div class="clue-bar-top">
             <div class="clue-status">
-              <strong>Clues Revealed: {revealedClues} / 5</strong>
-              <span class="score-pill">{solved ? `Scored ${earnedPoints}/500` : `Potential: ${potentialPoints} pts`}</span>
+              <strong class="tabular-num">
+                {tr('dailyMystery.cluesRevealed', 'Clues Revealed: {count} / 5', { count: revealedClues })}
+              </strong>
+              <span class="score-pill tabular-num">
+                {solved
+                  ? tr('dailyMystery.scoredPts', 'Scored {pts}/500', { pts: earnedPoints })
+                  : tr('dailyMystery.potentialPts', 'Potential: {pts} pts', { pts: potentialPoints })}
+              </span>
             </div>
 
             {#if !solved && revealedClues < 5}
-              <button type="button" class="btn-secondary" onclick={revealNextClue}>
-                Reveal Clue {revealedClues + 1} (−80 pts)
+              <button type="button" class="btn-secondary reveal-clue-btn" onclick={revealNextClue}>
+                {tr('dailyMystery.revealClueBtn', 'Reveal Clue {next} (−80 pts)', { next: revealedClues + 1 })}
               </button>
             {/if}
           </div>
 
-          <ol class="clue-pips" aria-label="Clue progression">
+          <ol class="clue-pips" aria-label={tr('dailyMystery.clueProgressAria', 'Clue progression')}>
             {#each CLUE_STEPS as item (item.step)}
               {@const revealed = item.step <= revealedClues}
               {@const current = item.step === revealedClues}
@@ -349,19 +449,21 @@
                 class:is-current={current}
                 aria-current={current ? 'step' : undefined}
               >
-                <span class="pip-num">{item.step}</span>
-                <span class="pip-label">{item.label}</span>
+                <span class="pip-num tabular-num">{item.step}</span>
+                <span class="pip-label">{tr(item.key, item.fallback)}</span>
               </li>
             {/each}
           </ol>
         </div>
 
         <!-- Clue 1: Blurred SVG Plate -->
-        <article class="folio-card clue-card reveal-up">
+        <article class="folio-card clue-card clue-drawer-enter">
           <div class="clue-title-row">
-            <span class="brass-badge">Clue 1 · Visual Plate</span>
+            <span class="brass-badge">{t('dailyMystery.clue1', undefined, $i18n.dict)}</span>
             {#if !solved}
-              <span class="muted-note">Silhouetted until solved</span>
+              <span class="muted-note">{tr('dailyMystery.silhouetteHint', 'Silhouetted until solved')}</span>
+            {:else if plateMeta}
+              <span class="brass-badge tabular-num">{plateMeta.accession_id}</span>
             {/if}
           </div>
           <div class="plate-frame">
@@ -376,10 +478,10 @@
 
         <!-- Clue 2: Regional Heat-Ring on TopoMapCanvas -->
         {#if revealedClues >= 2}
-          <article class="folio-card clue-card reveal-up">
+          <article class="folio-card clue-card clue-drawer-enter">
             <div class="clue-title-row">
-              <span class="brass-badge">Clue 2 · Regional Heat-Ring</span>
-              <span class="muted-note">Probable provenance radius</span>
+              <span class="brass-badge">{tr('dailyMystery.clue2Map', 'Clue 2 · Regional Heat-Ring')}</span>
+              <span class="muted-note">{tr('dailyMystery.provenanceRadius', 'Probable provenance radius')}</span>
             </div>
             <TopoMapCanvas
               basemap={basemapForPuzzle}
@@ -387,7 +489,7 @@
                 lon: puzzle.coordinates[0],
                 lat: puzzle.coordinates[1],
                 radiusKm: basemapForPuzzle === 'world-trade-routes' ? 420 : 280,
-                label: 'Provenance search zone',
+                label: tr('dailyMystery.searchZone', 'Provenance search zone'),
               }}
               guessPin={solved ? { lon: puzzle.coordinates[0], lat: puzzle.coordinates[1], verdict: 'exact' } : null}
             />
@@ -396,24 +498,24 @@
 
         <!-- Clue 3: Primary Source Hint -->
         {#if revealedClues >= 3}
-          <article class="folio-card clue-card reveal-up">
-            <span class="brass-badge">Clue 3 · Primary Source Clue</span>
+          <article class="folio-card clue-card clue-drawer-enter">
+            <span class="brass-badge">{tr('dailyMystery.clue3Source', 'Clue 3 · Primary Source Clue')}</span>
             <p class="clue-copy">{puzzle.hints[0] ?? puzzle.title}</p>
           </article>
         {/if}
 
         <!-- Clue 4: Century Band & Region -->
         {#if revealedClues >= 4}
-          <article class="folio-card clue-card reveal-up">
-            <span class="brass-badge">Clue 4 · Century Band & Region</span>
+          <article class="folio-card clue-card clue-drawer-enter">
+            <span class="brass-badge">{tr('dailyMystery.clue4Era', 'Clue 4 · Century Band & Region')}</span>
             <p class="clue-copy"><strong>{puzzle.eraLabel}</strong> — {puzzle.region}</p>
           </article>
         {/if}
 
         <!-- Clue 5: Key Site / Figure Hint -->
         {#if revealedClues >= 5}
-          <article class="folio-card clue-card reveal-up">
-            <span class="brass-badge">Clue 5 · Key Site & Context</span>
+          <article class="folio-card clue-card clue-drawer-enter">
+            <span class="brass-badge">{tr('dailyMystery.clue5Site', 'Clue 5 · Key Site & Context')}</span>
             <p class="clue-copy">{puzzle.hints[1] ?? puzzle.hints[2] ?? puzzle.title}</p>
           </article>
         {/if}
@@ -421,18 +523,25 @@
 
       <aside class="guess-column">
         <div class="folio-card guess-box">
-          <h2>Identify the Relic</h2>
+          <h2>{t('dailyMystery.solve', undefined, $i18n.dict)}</h2>
 
           <fieldset class="guess-fieldset" disabled={solved}>
-            <legend>1. Select Site / Relic</legend>
+            <legend>{tr('dailyMystery.selectSiteLegend', '1. Select Site / Relic')}</legend>
             <div class="option-grid">
               {#each puzzleOptions as opt (opt)}
+                {@const isAnswer = solved && opt === puzzle.answer}
+                {@const isWrongPick = solved && selectedOption === opt && opt !== puzzle.answer}
                 <button
                   type="button"
                   class="guess-chip"
                   class:is-chosen={selectedOption === opt}
+                  class:is-answer={isAnswer}
+                  class:is-wrong-pick={isWrongPick}
                   aria-pressed={selectedOption === opt}
-                  onclick={() => { selectedOption = opt; playChime('tap'); }}
+                  onclick={() => {
+                    selectedOption = opt;
+                    playChime('tap');
+                  }}
                 >
                   {opt}
                 </button>
@@ -441,17 +550,24 @@
           </fieldset>
 
           <fieldset class="guess-fieldset" disabled={solved}>
-            <legend>2. Confirm Century / Era Band</legend>
+            <legend>{tr('dailyMystery.selectEraLegend', '2. Confirm Century / Era Band')}</legend>
             <div class="era-stack">
               {#each ERA_BANDS as band (band.id)}
+                {@const isAnswerEra = solved && band.id === correctEraId}
+                {@const isWrongEra = solved && selectedEraId === band.id && band.id !== correctEraId}
                 <button
                   type="button"
                   class="guess-chip"
                   class:is-chosen={selectedEraId === band.id}
+                  class:is-answer={isAnswerEra}
+                  class:is-wrong-pick={isWrongEra}
                   aria-pressed={selectedEraId === band.id}
-                  onclick={() => { selectedEraId = band.id; playChime('tap'); }}
+                  onclick={() => {
+                    selectedEraId = band.id;
+                    playChime('tap');
+                  }}
                 >
-                  {band.label}
+                  {tr(band.key, band.label)}
                 </button>
               {/each}
             </div>
@@ -464,23 +580,58 @@
               disabled={!selectedOption || !selectedEraId}
               onclick={submitDailyGuess}
             >
-              Lock Daily Deduction
+              {tr('dailyMystery.lockDeductionBtn', 'Lock Daily Deduction')}
             </button>
           {:else}
-            <div class="result-card" role="status">
-              <h3>{siteCorrect && eraCorrect ? 'Exact Archival Match!' : `Answer: ${puzzle.answer}`}</h3>
-              <p class="result-meta">
+            <div class="result-card clue-drawer-enter" role="status">
+              <h3>
+                {siteCorrect && eraCorrect
+                  ? tr('dailyMystery.exactMatch', 'Exact Archival Match!')
+                  : tr('dailyMystery.answerLabel', 'Answer: {answer}', { answer: puzzle.answer })}
+              </h3>
+              <p class="result-meta tabular-num">
                 {puzzle.eraLabel} · {puzzle.region} · <strong>{earnedPoints}/500 pts</strong>
               </p>
               <p>{puzzle.explanation}</p>
+
               {#if unlockedRelicNow}
-                <p class="unlock-pill">🏺 Unlocked in Sangrahalaya ({plateMeta?.accession_id ?? puzzle.plateId})</p>
+                <p class="unlock-pill">
+                  <a href={routeHref({ name: 'museum' })}>
+                    {tr('dailyMystery.unlockedRelic', 'Unlocked in Sangrahalaya ({id})', {
+                      id: plateMeta?.accession_id ?? puzzle.plateId,
+                    })}
+                  </a>
+                </p>
+              {/if}
+
+              {#if linkedUnit}
+                <a
+                  class="chapter-jump-link"
+                  href={routeHref({
+                    name: 'lesson',
+                    grade: linkedUnit.grade,
+                    slug: linkedUnit.slug,
+                    lessonIndex: 0,
+                  })}
+                >
+                  {tr('dailyMystery.exploreChapter', 'Explore Class {grade}: {title} →', {
+                    grade: linkedUnit.grade,
+                    title: linkedUnit.title,
+                  })}
+                </a>
               {/if}
 
               <div class="share-box">
-                <pre class="emoji-grid">{shareText}</pre>
-                <button type="button" class="btn-secondary" onclick={copyShareGrid}>
-                  {copiedShare ? 'Copied Scorecard ✓' : 'Copy Shareable Grid'}
+                <pre class="emoji-grid tabular-num">{shareText}</pre>
+                <button
+                  type="button"
+                  class="btn-secondary copy-share-btn"
+                  class:is-copied={copiedShare}
+                  onclick={copyShareGrid}
+                >
+                  {copiedShare
+                    ? tr('dailyMystery.copiedGrid', 'Copied Scorecard ✓')
+                    : tr('dailyMystery.copyGrid', 'Copy Shareable Grid')}
                 </button>
                 {#if shareFallback}
                   <textarea readonly class="share-fallback" rows="3" value={shareText}></textarea>
@@ -494,28 +645,44 @@
         <div class="folio-card sprint-box">
           <div class="sprint-head">
             <div>
-              <span class="brass-badge">SM-2 Retrieval Bonus</span>
-              <h3>3-Card Daily Sprint</h3>
+              <span class="brass-badge">{tr('dailyMystery.bonusBadge', 'SM-2 Retrieval Bonus')}</span>
+              <h3>{tr('dailyMystery.bonusTitle', '3-Card Daily Sprint')}</h3>
             </div>
-            <span class="muted-note">{dueItems.length} due</span>
+            <span class="muted-note tabular-num">
+              {tr('dailyMystery.dueCount', '{count} due', { count: dueItems.length })}
+            </span>
           </div>
 
           {#if !sprintActive}
             <p class="muted-note">
-              Sharpen long-term recall across chapters and refresh due SM-2 intervals.
+              {tr('dailyMystery.bonusDesc', 'Sharpen long-term recall across chapters and refresh due SM-2 intervals.')}
             </p>
             <button type="button" class="btn-primary" onclick={startBonusSprint}>
-              Start 3-Card SM-2 Bonus Sprint
+              {tr('dailyMystery.startBonusBtn', 'Start 3-Card SM-2 Bonus Sprint')}
             </button>
           {:else if sprintDone}
-            <p class="result-meta" role="status">
-              Sprint complete! {sprintScore}/{sprintCards.length} accurate · SM-2 intervals updated.
+            <p class="result-meta tabular-num" role="status">
+              {tr('dailyMystery.bonusComplete', 'Sprint complete! {score}/{total} accurate · SM-2 intervals updated.', {
+                score: sprintScore,
+                total: sprintCards.length,
+              })}
             </p>
-            <button type="button" class="btn-secondary" onclick={() => { sprintActive = false; }}>
-              Close Sprint
+            <button
+              type="button"
+              class="btn-secondary"
+              onclick={() => {
+                sprintActive = false;
+              }}
+            >
+              {tr('dailyMystery.closeSprintBtn', 'Close Sprint')}
             </button>
           {:else if sprintCards[sprintIdx]}
-            <p class="muted-note">Card {sprintIdx + 1} of {sprintCards.length}</p>
+            <p class="muted-note tabular-num">
+              {tr('dailyMystery.sprintCardCounter', 'Card {current} of {total}', {
+                current: sprintIdx + 1,
+                total: sprintCards.length,
+              })}
+            </p>
             {#if ActiveSprintGame}
               <ActiveSprintGame
                 card={sprintCards[sprintIdx]}
@@ -523,15 +690,21 @@
                 onComplete={handleSprintOutcome}
               />
             {:else}
-              <p role="status">Loading challenge…</p>
+              <p role="status">{tr('dailyMystery.loadingChallenge', 'Loading challenge…')}</p>
             {/if}
 
             {#if sprintFeedback}
-              <div class="sprint-feedback" role="status">
-                <strong>{sprintFeedback.correct ? 'Insight Confirmed' : 'Revision Note'}</strong>
+              <div class="sprint-feedback clue-drawer-enter" role="status">
+                <strong>
+                  {sprintFeedback.correct
+                    ? tr('dailyMystery.insightConfirmed', 'Insight Confirmed')
+                    : tr('dailyMystery.revisionNote', 'Revision Note')}
+                </strong>
                 <p>{sprintFeedback.takeaway}</p>
                 <button type="button" class="btn-primary" onclick={nextSprintCard}>
-                  {sprintIdx + 1 >= sprintCards.length ? 'Finish Sprint' : 'Next Card →'}
+                  {sprintIdx + 1 >= sprintCards.length
+                    ? tr('dailyMystery.finishSprintBtn', 'Finish Sprint')
+                    : tr('dailyMystery.nextCardBtn', 'Next Card →')}
                 </button>
               </div>
             {/if}
@@ -543,6 +716,10 @@
 </section>
 
 <style>
+  .tabular-num {
+    font-variant-numeric: tabular-nums;
+  }
+
   .daily-shell {
     display: grid;
     gap: 1.15rem;
@@ -571,25 +748,37 @@
 
   .puzzle-switcher {
     display: flex;
-    flex-wrap: wrap;
     align-items: center;
-    gap: 0.5rem;
-    font-size: 0.88rem;
-    font-weight: 700;
+    gap: 0.4rem;
     min-width: 0;
     max-width: 100%;
+    flex: 1 1 280px;
+    justify-content: flex-end;
+  }
+
+  .day-step-btn {
+    min-height: var(--touch-target);
+    min-width: var(--touch-target);
+    padding: 0.35rem 0.65rem;
+    flex-shrink: 0;
+  }
+
+  .select-wrap {
+    min-width: 0;
+    flex: 1 1 180px;
+    max-width: 340px;
   }
 
   .puzzle-switcher select {
-    min-height: 40px;
+    width: 100%;
+    min-height: var(--touch-target);
     min-width: 0;
-    max-width: 100%;
-    flex: 1 1 200px;
     padding: 0.35rem 0.65rem;
     border-radius: var(--radius-sm);
     border: 1px solid var(--border-brass);
     background: var(--bg-folio);
     color: var(--ink-primary);
+    font-weight: 600;
     text-overflow: ellipsis;
   }
 
@@ -609,6 +798,10 @@
   @media (max-width: 900px) {
     .mystery-grid {
       grid-template-columns: 1fr;
+    }
+
+    .puzzle-switcher {
+      justify-content: flex-start;
     }
   }
 
@@ -651,6 +844,10 @@
     color: var(--brand-indigo);
   }
 
+  .reveal-clue-btn {
+    min-height: var(--touch-target);
+  }
+
   .clue-pips {
     list-style: none;
     margin: 0;
@@ -668,7 +865,7 @@
     justify-content: center;
     gap: 0.28rem;
     min-width: 0;
-    padding: 0.34rem 0.25rem;
+    padding: 0.38rem 0.25rem;
     border-radius: var(--radius-sm);
     border: 1px solid var(--border-manuscript);
     background-color: var(--bg-folio);
@@ -676,7 +873,7 @@
     font-size: 0.72rem;
     font-weight: 700;
     transition: background-color var(--transition-fast), border-color var(--transition-fast),
-      color var(--transition-fast);
+      color var(--transition-fast), transform 180ms var(--ease-spring);
   }
 
   .clue-pip.is-revealed {
@@ -689,6 +886,7 @@
     background-color: var(--brand-indigo);
     border-color: var(--brand-indigo-deep);
     color: #ffffff;
+    transform: translateY(-1px);
   }
 
   :global([data-theme='high-contrast']) .clue-pip.is-current {
@@ -711,8 +909,23 @@
     .clue-pip {
       flex-direction: column;
       gap: 0.1rem;
-      padding: 0.3rem 0.15rem;
+      padding: 0.32rem 0.15rem;
       font-size: 0.66rem;
+    }
+  }
+
+  .clue-drawer-enter {
+    animation: clueDrawerReveal 280ms var(--ease-drawer) both;
+  }
+
+  @keyframes clueDrawerReveal {
+    from {
+      opacity: 0;
+      transform: translateY(8px) scale(0.99);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0) scale(1);
     }
   }
 
@@ -749,7 +962,7 @@
     width: 100%;
     max-height: 300px;
     object-fit: contain;
-    transition: filter 380ms ease;
+    transition: filter 480ms var(--ease-out-quint);
   }
 
   .mystery-plate.is-blurred {
@@ -759,7 +972,8 @@
   .clue-copy {
     margin: 0;
     font-family: var(--font-serif);
-    font-size: 1.02rem;
+    font-size: 1.04rem;
+    line-height: 1.55;
   }
 
   .guess-box,
@@ -839,6 +1053,24 @@
     font-weight: 800;
   }
 
+  .guess-chip.is-answer {
+    border: 2px solid var(--accent-emerald);
+    background: #eef7f2;
+    color: var(--accent-emerald);
+    font-weight: 800;
+  }
+
+  .guess-chip.is-wrong-pick {
+    border: 2px solid var(--accent-terracotta);
+    background: #fdf3ec;
+    color: var(--accent-terracotta-ink);
+  }
+
+  :global([data-theme='high-contrast']) .guess-chip.is-answer,
+  :global([data-theme='high-contrast']) .guess-chip.is-wrong-pick {
+    background: var(--bg-elevated);
+  }
+
   .lock-btn {
     width: 100%;
   }
@@ -862,7 +1094,13 @@
     margin: 0;
     font-size: 0.86rem;
     font-weight: 700;
+  }
+
+  .unlock-pill a,
+  .chapter-jump-link {
     color: var(--accent-emerald);
+    font-weight: 700;
+    font-size: 0.88rem;
   }
 
   .share-box {
@@ -879,6 +1117,12 @@
     font-family: var(--font-mono);
     font-size: 0.86rem;
     white-space: pre-wrap;
+  }
+
+  .copy-share-btn.is-copied {
+    border-color: var(--accent-emerald);
+    color: var(--accent-emerald);
+    transform: scale(0.98);
   }
 
   .share-fallback {

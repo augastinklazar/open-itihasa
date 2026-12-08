@@ -1,0 +1,141 @@
+{
+  "chapterId": "c12-t08-peasants-zamindars-state",
+  "cards": [
+    {
+      "id": "rc-c12-t8-01",
+      "prompt": "In the Ain-i-Akbari, how did 'Polaj' land differ from 'Parauti', 'Chachar', and 'Banjar' categories?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "Polaj was cultivated every year for each crop without ever lying fallow, whereas Parauti, Chachar, and Banjar rested for increasing spans",
+        "Polaj referred strictly to royal forts while Banjar meant coastal docks",
+        "Banjar paid triple the annual revenue of Polaj",
+        "Polaj was reserved exclusively for sugarcane plantations in Europe"
+      ],
+      "answer": "Polaj was cultivated every year for each crop without ever lying fallow, whereas Parauti, Chachar, and Banjar rested for increasing spans",
+      "explanation": "Grading soil by cultivation frequency ensured fields recovering fertility (Parauti 1–2 yrs, Chachar 3–4 yrs, Banjar 5+ yrs) received reduced tax slabs.",
+      "bigSix": "evidence",
+      "competencyCode": "CUET-314-U5",
+      "examTags": ["CBSE-Board-12", "CUET-314"]
+    },
+    {
+      "id": "rc-c12-t8-02",
+      "prompt": "In Mughal agrarian terminology, what distinguished 'khud-kashta' peasants from 'pahi-kashta' peasants?",
+      "questionType": "recall",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Khud-kashta were resident cultivators farming land in their own village, whereas pahi-kashta were non-resident peasants cultivating land elsewhere on contractual terms",
+        "Khud-kashta were European merchants while pahi-kashta were Mughal generals",
+        "Pahi-kashta held higher imperial mansab ranks than zamindars",
+        "Khud-kashta never paid land revenue in cash or kind"
+      ],
+      "answer": "Khud-kashta were resident cultivators farming land in their own village, whereas pahi-kashta were non-resident peasants cultivating land elsewhere on contractual terms",
+      "explanation": "Peasants often became pahi-kashta voluntarily for better tax rates or out of distress after famine or war.",
+      "bigSix": "perspective",
+      "competencyCode": "CUET-314-U5",
+      "examTags": ["CBSE-Board-12", "CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c12-t8-03",
+      "prompt": "Why did Mughal revenue terminology carefully distinguish 'jama' from 'hasil'?",
+      "questionType": "source_inference",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Jama was the amount assessed by state revenue officers, whereas hasil was the amount actually collected—which often differed due to crop failure or negotiation",
+        "Jama meant silver coins while hasil meant copper nails",
+        "Hasil referred strictly to maritime customs at Goa",
+        "Both terms meant identical fixed permanent rent"
+      ],
+      "answer": "Jama was the amount assessed by state revenue officers, whereas hasil was the amount actually collected—which often differed due to crop failure or negotiation",
+      "explanation": "Separating assessed jama from actual hasil lets historians avoid confusing ideal tax expectations with real rural collection.",
+      "bigSix": "evidence",
+      "competencyCode": "CUET-314-U5",
+      "examTags": ["CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c12-t8-04",
+      "prompt": "Assertion (A): New World crops from the Americas transformed 17th-century Indian village diets and cash farming. Reason (R): Crops such as maize, potatoes, tomatoes, chillies, and tobacco spread through Portuguese and Asian trade networks and were recorded in Mughal sources.",
+      "questionType": "assertion_reason",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "answer": "Both A and R are true, and R is the correct explanation of A.",
+      "explanation": "By the 17th century, maize (makka), chillies, potatoes, and tobacco became widespread across Indian rural cultivation.",
+      "bigSix": "cause_consequence",
+      "competencyCode": "CBSE-12-T8",
+      "examTags": ["CBSE-Board-12", "CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c12-t8-05",
+      "prompt": "What does the Mughal state's reliance on forest dwellers ('jangli') reveal about the boundary between settled farms and woodlands?",
+      "questionType": "source_inference",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Forests were vital economic and military zones supplying elephants for the imperial army, lac, honey, and timber—and offering refuge to defiant peasants or rebels",
+        "Mughal armies ignored elephants completely",
+        "Forests held zero trade links with agrarian plains",
+        "Jangli meant urban silk-weaver guilds in Gujarat"
+      ],
+      "answer": "Forests were vital economic and military zones supplying elephants for the imperial army, lac, honey, and timber—and offering refuge to defiant peasants or rebels",
+      "explanation": "In contemporary Persian usage, 'jangli' simply meant people whose livelihoods depended on forest produce rather than absence of civilisation.",
+      "bigSix": "perspective",
+      "competencyCode": "CUET-314-U5",
+      "examTags": ["CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c12-t8-06",
+      "prompt": "What structural limitations do historians note when using Abu'l Fazl's Ain-i-Akbari as a primary source?",
+      "questionType": "source_inference",
+      "difficulty": "standard",
+      "options": [
+        "It reflects an imperial view from above, contains occasional addition errors, and lacks equally dense survey data for Bengal and Orissa",
+        "It was written in Tamil during the Chola Empire",
+        "It refuses to mention any agricultural crops or land taxes",
+        "It was translated first by V.S. Sukthankar in 1966"
+      ],
+      "answer": "It reflects an imperial view from above, contains occasional addition errors, and lacks equally dense survey data for Bengal and Orissa",
+      "explanation": "Reading the Ain alongside 17th–18th century Gujarati, Marathi, and Rajasthani village records balances court-level blind spots.",
+      "bigSix": "evidence",
+      "competencyCode": "CUET-314-U5",
+      "examTags": ["CBSE-Board-12", "CUET-314"]
+    },
+    {
+      "id": "rc-c12-t8-07",
+      "prompt": "Arrange these Mughal agrarian and historiographical events in chronological sequence: (1) Ain-i-Akbari completed after five revisions, (2) Raja Todar Mal introduces Dahsala system, (3) H. Blochmann publishes English Vol. I translation of the Ain, (4) Giovanni Careri documents silver flows into India.",
+      "questionType": "chronology",
+      "difficulty": "standard",
+      "options": [
+        "2 → 1 → 4 → 3",
+        "1 → 2 → 4 → 3",
+        "2 → 4 → 1 → 3",
+        "3 → 1 → 2 → 4"
+      ],
+      "answer": "2 → 1 → 4 → 3",
+      "explanation": "Todar Mal introduced Dahsala in 1580, Abu'l Fazl completed Ain-i-Akbari in 1598, Careri visited India c. 1690, and Blochmann translated Vol. I in 1873.",
+      "bigSix": "continuity_change",
+      "competencyCode": "CUET-314-U5",
+      "examTags": ["CBSE-Board-12", "CUET-314"]
+    },
+    {
+      "id": "rc-c12-t8-08",
+      "prompt": "Which Mughal port city in Gujarat served as a premier gateway receiving silver bullion in exchange for cotton textiles and indigo?",
+      "questionType": "map_identification",
+      "difficulty": "standard",
+      "options": [
+        "Surat",
+        "Hastinapur",
+        "Penukonda",
+        "Bikaner"
+      ],
+      "answer": "Surat",
+      "explanation": "Surat connected western Indian cotton and indigo producers directly to Red Sea, Persian Gulf, and European silver shipping.",
+      "bigSix": "significance",
+      "competencyCode": "CBSE-12-T8",
+      "examTags": ["CBSE-Board-12", "CUET-314"]
+    }
+  ]
+}

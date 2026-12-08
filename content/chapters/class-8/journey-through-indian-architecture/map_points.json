@@ -1,0 +1,99 @@
+{
+  "chapterId": "c8-p2-ch03-indian-architecture",
+  "basemap": "india-physical-relief",
+  "center": [77.5, 21.0],
+  "scale": 1200,
+  "points": [
+    {
+      "id": "pt-sanchi",
+      "name": "Sanchi (Great Stupa No. 1)",
+      "lat": 23.4793,
+      "lon": 77.7399,
+      "category": "monument",
+      "era": "c. 250 BCE – 50 CE",
+      "year": -100,
+      "description": "Hemispherical Buddhist stupa with four carved sandstone torana gateways funded by urban guilds, merchants, and monks.",
+      "isBoardMapPoint": false,
+      "plateId": "sanchi-torana",
+      "significance": "UNESCO WHC #524; key monument of early stone relief and collective patronage."
+    },
+    {
+      "id": "pt-ellora-kailasa",
+      "name": "Ellora (Cave 16 — Kailasa Temple)",
+      "lat": 20.0268,
+      "lon": 75.1771,
+      "category": "monument",
+      "era": "c. 756–773 CE",
+      "year": 760,
+      "description": "World's largest monolithic rock-cut temple complex carved top-downwards from a single basalt cliff under Rashtrakuta King Krishna I.",
+      "isBoardMapPoint": false,
+      "significance": "UNESCO WHC #243; showcases negative rock-cut subtraction engineering."
+    },
+    {
+      "id": "pt-thanjavur-brihadisvara",
+      "name": "Thanjavur (Brihadisvara Temple)",
+      "lat": 10.7828,
+      "lon": 79.1318,
+      "category": "monument",
+      "era": "c. 1010 CE",
+      "year": 1010,
+      "description": "Built by Rajaraja Chola I with a 66-metre (216-foot) interlocking granite vimana tower and Tamil plinth inscriptions.",
+      "isBoardMapPoint": false,
+      "plateId": "chola-nataraja-bronze",
+      "significance": "UNESCO WHC #250; pinnacle of Dravida temple architecture."
+    },
+    {
+      "id": "pt-patan-rani-ki-vav",
+      "name": "Patan (Rani ki Vav Stepwell)",
+      "lat": 23.8589,
+      "lon": 72.1017,
+      "category": "monument",
+      "era": "11th Century CE",
+      "year": 1063,
+      "description": "Seven-storey inverted subterranean temple stepwell commissioned by Chaulukya Queen Udayamati along the Saraswati River.",
+      "isBoardMapPoint": false,
+      "significance": "UNESCO WHC #922; pairs monsoon water storage with sculptural craftsmanship."
+    },
+    {
+      "id": "pt-hampi-arch",
+      "name": "Hampi (Lotus Mahal & Vittala Temple)",
+      "lat": 15.335,
+      "lon": 76.46,
+      "category": "monument",
+      "era": "14th–16th Century CE",
+      "year": 1520,
+      "description": "Vijayanagara capital showcasing both Indo-Islamic cusped arches (Lotus Mahal) and granite carved pavilions (Vittala Temple).",
+      "isBoardMapPoint": false,
+      "plateId": "vijayanagara-lotus-mahal",
+      "significance": "UNESCO WHC #241; key monument of medieval stylistic synthesis."
+    },
+    {
+      "id": "pt-agra-taj-fatehpur",
+      "name": "Agra (Taj Mahal & Mughal Charbagh)",
+      "lat": 27.1751,
+      "lon": 78.0421,
+      "category": "monument",
+      "era": "1565–1653 CE",
+      "year": 1648,
+      "description": "Mughal red sandstone and white marble masterpieces featuring double domes, chhatris, pietra dura floral inlays, and charbagh water gardens.",
+      "isBoardMapPoint": false,
+      "significance": "UNESCO WHC #252; culmination of Indo-Islamic structural symmetry."
+    }
+  ],
+  "routes": [
+    {
+      "id": "route-craft-guilds",
+      "name": "Vidisha–Deccan–Kaveri Stonecraft Exchange",
+      "kind": "overland",
+      "coordinates": [
+        [77.7399, 23.4793],
+        [75.1771, 20.0268],
+        [76.46, 15.335],
+        [79.1318, 10.7828]
+      ],
+      "era": "c. 200 BCE – 1600 CE",
+      "commodities": ["Sculptors", "Architecture manuals (Shilpa Shastras)", "Granite & sandstone"],
+      "description": "Peninsular network along which Indian craft guilds shared trabeate and sculptural traditions."
+    }
+  ]
+}

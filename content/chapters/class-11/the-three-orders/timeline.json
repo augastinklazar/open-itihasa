@@ -1,0 +1,100 @@
+{
+  "chapterId": "c11-t04-three-orders",
+  "events": [
+    {
+      "id": "ev-ord-910",
+      "year": 910,
+      "yearLabel": "910 CE",
+      "title": "Foundation of the Abbey of Cluny",
+      "summary": "Benedictine monastic reform spreads across Western Europe from Burgundy, consolidating Church land and tithe administration.",
+      "region": "Burgundy, France",
+      "bigSix": ["significance", "evidence"]
+    },
+    {
+      "id": "ev-ord-1066",
+      "year": 1066,
+      "yearLabel": "11th–12th c. CE",
+      "title": "Heavy Iron Ploughs & Three-Field Rotation",
+      "summary": "Warm climate, padded horse-collars, watermills, and three-field rotation raise crop yields and nourish cathedral towns.",
+      "region": "Northern Europe",
+      "bigSix": ["cause_consequence", "continuity_change"]
+    },
+    {
+      "id": "ev-ord-1302",
+      "year": 1302,
+      "yearLabel": "1302 CE",
+      "title": "Estates General Convened in France",
+      "summary": "King Philip IV summons clergy, nobility, and town representatives to marshal support for royal taxes and sovereignty.",
+      "region": "Paris, France",
+      "bigSix": ["continuity_change", "significance"]
+    },
+    {
+      "id": "ev-ord-1315",
+      "year": 1315,
+      "yearLabel": "1315–1317 CE",
+      "title": "Little Ice Age & Great Famine",
+      "summary": "Colder wet summers ruin grain harvests across northern Europe while silver mine exhaustion shrinks coin supply.",
+      "region": "Western Europe",
+      "bigSix": ["cause_consequence", "evidence"]
+    },
+    {
+      "id": "ev-ord-1347",
+      "year": 1347,
+      "yearLabel": "1347–1350 CE",
+      "title": "The Black Death Strikes Europe",
+      "summary": "Bubonic plague arrives via Mediterranean trade ports, killing 20–33% of Europe's population and transforming labour markets.",
+      "region": "Pan-European",
+      "bigSix": ["cause_consequence", "continuity_change"],
+      "plateId": "gutenberg-renaissance-folio"
+    },
+    {
+      "id": "ev-ord-1381",
+      "year": 1381,
+      "yearLabel": "1358 & 1381 CE",
+      "title": "Peasant Revolts Against Wage Caps & Serf Dues",
+      "summary": "Following France's Jacquerie (1358), English peasants march on London (1381) contesting poll taxes and revived feudal controls.",
+      "region": "France & England",
+      "bigSix": ["perspective", "cause_consequence"]
+    }
+  ],
+  "motifMatches": [
+    {
+      "id": "mm-ord-01",
+      "prompt": "Match the medieval tax or obligation to who collected it",
+      "leftItem": "Tithe",
+      "rightItem": "One-tenth of peasant annual agricultural produce collected by the Church",
+      "eraLabel": "9th–15th c. CE",
+      "explanation": "Unlike the royal taille tax, the tithe funded local parishes, monasteries, and cathedral construction."
+    },
+    {
+      "id": "mm-ord-02",
+      "prompt": "Match the medieval technological shift to its agricultural effect",
+      "leftItem": "Padded Horse-Collar & Three-Field Rotation",
+      "rightItem": "Allowed horses to pull iron ploughs cleanly while leaving one-third of fields fallow to restore soil",
+      "eraLabel": "11th–13th c. CE",
+      "explanation": "Adding spring oats and legumes improved both human protein nutrition and fodder for draught horses."
+    }
+  ],
+  "continuityCards": [
+    {
+      "id": "cc-ord-01",
+      "theme": "Decline of Unfree Serfdom in Western Europe",
+      "statement": "Between 1300 and 1500 CE, post-plague labour scarcity replaced unpaid manorial labour dues with cash rents across most of Western Europe.",
+      "classification": "change",
+      "periodStart": "1300 CE",
+      "periodEnd": "1500 CE",
+      "evidence": "Even where kings passed wage-cap laws, estate owners paid cash wages to keep scarce workers.",
+      "bigSix": "continuity_change"
+    },
+    {
+      "id": "cc-ord-02",
+      "theme": "Persistence of Aristocratic Prestige",
+      "statement": "Although knights lost their monopoly on warfare to royal gunpowder armies, European nobles retained court privileges and tax exemptions long after 1500.",
+      "classification": "continuity",
+      "periodStart": "1100 CE",
+      "periodEnd": "1789 CE",
+      "evidence": "Nobles continued to avoid the French taille until the 1789 French Revolution.",
+      "bigSix": "continuity_change"
+    }
+  ]
+}

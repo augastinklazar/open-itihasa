@@ -1,0 +1,102 @@
+{
+  "chapterId": "c10-ch03-making-global-world",
+  "cards": [
+    {
+      "id": "rc-c10-gw-01",
+      "prompt": "Which group of staple foods entered Asia and Europe only after Christopher Columbus's 1492 voyages connected the Americas to Afro-Eurasia?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "Potatoes, maize, tomatoes, groundnuts, and chillies",
+        "Wheat, barley, rice, and black pepper",
+        "Tea, silk, cardamom, and cloves",
+        "Millets, sesame, and mustard"
+      ],
+      "answer": "Potatoes, maize, tomatoes, groundnuts, and chillies",
+      "explanation": "These crops were domesticated by Indigenous peoples in the Americas and transformed Old World diets during the Columbian Exchange.",
+      "bigSix": "continuity_change",
+      "competencyCode": "CBSE-10-H3",
+      "examTags": ["CBSE-Board-10"]
+    },
+    {
+      "id": "rc-c10-gw-02",
+      "prompt": "Why did European colonisers benefit politically and economically from the 1890s rinderpest epidemic in Africa?",
+      "questionType": "source_inference",
+      "difficulty": "standard",
+      "options": [
+        "Killing 90% of African cattle broke pastoral self-sufficiency and forced Africans into colonial mines and plantations",
+        "It wiped out all European steamships along the Red Sea",
+        "It persuaded Britain to restore the 1815 Corn Laws immediately",
+        "It doubled wages for independent African cattle herders"
+      ],
+      "answer": "Killing 90% of African cattle broke pastoral self-sufficiency and forced Africans into colonial mines and plantations",
+      "explanation": "Before rinderpest, abundant land and livestock meant Africans had little reason to work for low colonial wages.",
+      "bigSix": "cause_consequence",
+      "competencyCode": "CBSE-10-H3",
+      "examTags": ["CBSE-Board-10"]
+    },
+    {
+      "id": "rc-c10-gw-03",
+      "prompt": "Assertion (A): Between 1928 and 1934, India's exports of precious gold helped Britain recover from the Great Depression.\nReason (R): Colonial authorities refused to lower rigid land-revenue demands even as Indian crop prices fell by half, forcing peasants to sell family gold.",
+      "questionType": "assertion_reason",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "answer": "Both A and R are true, and R is the correct explanation of A.",
+      "explanation": "Rural distress forced Indian peasants to liquidate gold reserves to pay taxes and debts, exporting bullion to London.",
+      "bigSix": "cause_consequence",
+      "competencyCode": "SEIXAS-CONTINUITY",
+      "examTags": ["CBSE-Board-10", "UPSC-Foundation"]
+    },
+    {
+      "id": "rc-c10-gw-04",
+      "prompt": "Which three plantation destinations received major flows of Indian indentured labourers during the 19th century?",
+      "questionType": "map_identification",
+      "difficulty": "standard",
+      "options": [
+        "Mauritius, Trinidad & Tobago, and Fiji",
+        "Switzerland, Sweden, and Norway",
+        "Japan, Korea, and Mongolia",
+        "Iceland, Portugal, and Greece"
+      ],
+      "answer": "Mauritius, Trinidad & Tobago, and Fiji",
+      "explanation": "Over a million Indian indentured workers travelled mainly from eastern UP, Bihar, and Tamil districts to Mauritius, the Caribbean, and Fiji.",
+      "bigSix": "perspective",
+      "competencyCode": "CBSE-10-H3",
+      "examTags": ["CBSE-Board-10"]
+    },
+    {
+      "id": "rc-c10-gw-05",
+      "prompt": "Arrange these global milestones from earliest to latest: 1. Bretton Woods Conference, 2. Repeal of Britain's Corn Laws, 3. Potosi silver mining begins, 4. Rinderpest hits East Africa.",
+      "questionType": "chronology",
+      "difficulty": "standard",
+      "options": ["3 → 2 → 4 → 1", "2 → 3 → 4 → 1", "3 → 4 → 2 → 1", "1 → 2 → 3 → 4"],
+      "answer": "3 → 2 → 4 → 1",
+      "explanation": "Potosi (1540s) → Corn Laws repeal (1846) → Rinderpest in Africa (1890s) → Bretton Woods (1944).",
+      "bigSix": "continuity_change",
+      "competencyCode": "CBSE-10-H3",
+      "examTags": ["CBSE-Board-10"]
+    },
+    {
+      "id": "rc-c10-gw-06",
+      "prompt": "Why did newly independent Asian and African countries form the Group of 77 (G-77) in the post-1945 era?",
+      "questionType": "source_inference",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "To demand a New International Economic Order with fairer raw-material prices and control over their own resources",
+        "To abolish the Silk Road and return to gold-only barter",
+        "To re-establish indentured labour contracts in Europe",
+        "To join the 1834 Prussian Zollverein"
+      ],
+      "answer": "To demand a New International Economic Order with fairer raw-material prices and control over their own resources",
+      "explanation": "Because the 1944 Bretton Woods IMF and World Bank favoured former colonial industrial powers, developing nations pushed collectively via the G-77.",
+      "bigSix": "perspective",
+      "competencyCode": "SEIXAS-CONTINUITY",
+      "examTags": ["CBSE-Board-10", "UPSC-Foundation"]
+    }
+  ]
+}

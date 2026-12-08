@@ -11,6 +11,7 @@
       "excerpt": "Obverse Column I: 36 measures of barley flour; 12 vessels of dark beer for stone-mason crews over five days. Column II: 4 measures of sesame oil issued by the temple steward. Reverse Total: Sum verified across six reed-impressed numeral registers.",
       "translationNote": "Clean-room functional reconstruction illustrating Late Uruk administrative accounting syntax.",
       "provenance": "Stratified temple rubbish deposits in Uruk's Eanna district where discarded dried clay accounts were reused as construction fill.",
+      "sourceCitation": "The British Museum, Middle East Collection (e.g., BM 140855 / Kushim-period Uruk III–IV barley & beer ration tablets) and Cuneiform Digital Library Initiative (CDLI).",
       "reliabilityPrompt": "Why do discarded administrative clay tablets provide unusually objective evidence compared with royal victory monuments?",
       "biasIndicators": [
         "Records institutional temple disbursements while leaving household barter off-ledger",
@@ -60,6 +61,7 @@
       "excerpt": "To my lord: The upper canal gate below Terqa has silted past two cubits, and mobile pastoralist camps have driven sheep toward the harvested riverbanks. We have summoned district ploughmen to clear the channel and posted guards at the ford while exchanging barley for wool and cheese.",
       "translationNote": "Clean-room historical synthesis reflecting themes preserved in the Old Babylonian clay-letter archives of Mari.",
       "provenance": "Fired-clay diplomatic and administrative correspondence recovered from the Zimri-Lim palace rooms at Mari.",
+      "sourceCitation": "Musée du Louvre / Archives Royales de Mari (ARM), Tell Hariri excavations, c. 1775–1761 BCE.",
       "reliabilityPrompt": "How does Mari correspondence revise the assumption that Bronze Age cities were completely hostile to mobile pastoralists?",
       "biasIndicators": [
         "Written by a royal governor framing state canal oversight as essential to order",
@@ -99,6 +101,7 @@
       "excerpt": "Artifact A (Mesopotamia): Hollow-drilled stone cylinder rolled continuously across wet clay jar stoppers and tablet envelopes to seal cargo. Artifact B (Indus Basin): Square fired-steatite stamp seal pressed once onto wet clay tags, displaying a unicorn-bovine motif and brief Indus sign sequence.",
       "translationNote": "Original comparative museum catalogue card contrasting two Bronze Age sealing technologies.",
       "provenance": "Comparative archaeological assemblages linking southern Mesopotamian temple storerooms with Gulf trade entrepots (Dilmun/Bahrain) and Mature Harappan cities.",
+      "sourceCitation": "The British Museum (Ur Royal Cemetery Collection, U.10000+) & Shereen Ratnagar, Trading Encounters: From the Euphrates to the Indus in the Bronze Age (Oxford University Press, 2004).",
       "reliabilityPrompt": "What do contrasting seal geometries and city street plans tell archaeologists about how authority operated in Ur versus Mohenjo-daro?",
       "biasIndicators": [
         "Durability of fired steatite and baked clay biases preservation toward elite trade goods over woven textiles",

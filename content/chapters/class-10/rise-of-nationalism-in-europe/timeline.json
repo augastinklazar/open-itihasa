@@ -1,0 +1,100 @@
+{
+  "chapterId": "c10-ch01-nationalism-europe",
+  "events": [
+    {
+      "id": "ev-eu-1789",
+      "year": 1789,
+      "yearLabel": "1789 CE",
+      "title": "French Revolution & Declaration of Rights",
+      "summary": "Proclaims popular sovereignty vested in citizens, introduces uniform laws and weights, and inspires liberal politics across Europe.",
+      "region": "France",
+      "bigSix": ["cause_consequence", "significance"]
+    },
+    {
+      "id": "ev-eu-1815",
+      "year": 1815,
+      "yearLabel": "1815 CE",
+      "title": "Treaty of Vienna Restores Conservative Monarchies",
+      "summary": "European powers under Metternich redraw boundaries to undo Napoleonic changes and suppress republican clubs.",
+      "region": "Central Europe",
+      "bigSix": ["continuity_change", "cause_consequence"]
+    },
+    {
+      "id": "ev-eu-1834",
+      "year": 1834,
+      "yearLabel": "1834 CE",
+      "title": "Zollverein Customs Union Formed",
+      "summary": "Prussia-led customs union abolishes tariff barriers across more than thirty German states and aligns rail trade.",
+      "region": "German States",
+      "bigSix": ["cause_consequence", "evidence"]
+    },
+    {
+      "id": "ev-eu-1848",
+      "year": 1848,
+      "yearLabel": "1848–1849 CE",
+      "title": "Revolutions of Liberals & Frankfurt Paulskirche Charter",
+      "summary": "831 elected deputies draft the 28 March 1849 German constitution, rejected by Prussian King Friedrich Wilhelm IV.",
+      "region": "Frankfurt & Europe",
+      "bigSix": ["evidence", "perspective"],
+      "plateId": "europe-1848-charter"
+    },
+    {
+      "id": "ev-eu-1861",
+      "year": 1861,
+      "yearLabel": "1861 CE",
+      "title": "Proclamation of the Kingdom of Italy",
+      "summary": "Combining Cavour's diplomacy with Garibaldi's southern expedition, Victor Emmanuel II becomes king of united Italy.",
+      "region": "Italian Peninsula",
+      "bigSix": ["cause_consequence", "significance"]
+    },
+    {
+      "id": "ev-eu-1871",
+      "year": 1871,
+      "yearLabel": "18 January 1871",
+      "title": "German Empire Proclaimed at Versailles",
+      "summary": "Following three Prussian wars orchestrated by Otto von Bismarck, Wilhelm I is crowned German Emperor at Versailles.",
+      "region": "Versailles / Germany",
+      "bigSix": ["significance", "continuity_change"]
+    }
+  ],
+  "motifMatches": [
+    {
+      "id": "mm-eu-01",
+      "prompt": "Match the 19th-century European figure to their role in national unification",
+      "leftItem": "Giuseppe Mazzini (Young Italy, 1831)",
+      "rightItem": "Built underground republican networks advocating a free, united Italian republic",
+      "eraLabel": "1831 CE",
+      "explanation": "While Mazzini's early uprisings failed, Young Italy inspired generations of nationalists across Europe."
+    },
+    {
+      "id": "mm-eu-02",
+      "prompt": "Match the allegory or institution to its historical meaning",
+      "leftItem": "Zollverein (1834)",
+      "rightItem": "Customs union that removed internal tariffs and reduced currencies across German states",
+      "eraLabel": "1834 CE",
+      "explanation": "Economic integration under Prussian leadership linked regional markets long before political union in 1871."
+    }
+  ],
+  "continuityCards": [
+    {
+      "id": "cc-eu-01",
+      "theme": "From Civic Charters to State Militarism",
+      "statement": "Early 19th-century nationalism paired unity with liberal constitutionalism, whereas post-1850 unification relied on state armies and diplomacy.",
+      "classification": "change",
+      "periodStart": "1789 CE",
+      "periodEnd": "1871 CE",
+      "evidence": "Contrast the 1848 Paulskirche parliament with Bismarck's wars of 1864–1871.",
+      "bigSix": "continuity_change"
+    },
+    {
+      "id": "cc-eu-02",
+      "theme": "Allegorical Nation-Building",
+      "statement": "Artists and writers consistently used female allegories like Marianne and Germania plus folk tales to visualise abstract nations.",
+      "classification": "continuity",
+      "periodStart": "1790s CE",
+      "periodEnd": "1900s CE",
+      "evidence": "Coins, stamps, and public statues used Marianne's Phrygian cap and Germania's oak-leaf crown.",
+      "bigSix": "significance"
+    }
+  ]
+}

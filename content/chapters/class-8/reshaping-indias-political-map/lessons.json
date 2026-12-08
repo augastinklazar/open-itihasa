@@ -1,0 +1,521 @@
+{
+  "chapterId": "c8-p1-ch02-reshaping-political-map",
+  "version": "2026-27.4",
+  "crossChapterLinks": [
+    {
+      "chapterId": "c8-p1-ch03-rise-of-marathas",
+      "grade": 8,
+      "slug": "rise-of-the-marathas",
+      "title": "The Rise of the Marathas",
+      "relation": "Continues 17th-century imperial-regional dynamics into Sahyadri forts and Maratha Swarajya."
+    },
+    {
+      "chapterId": "c9-p2-ch03-resistance-resilience",
+      "grade": 9,
+      "slug": "resistance-and-resilience",
+      "title": "Resistance and Resilience (1000-1700 CE)",
+      "relation": "Compares Vijayanagara canals and Ahom Paik defences across regional kingdoms."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c8p1c2-lesson-0",
+      "chapterId": "c8-p1-ch02-reshaping-political-map",
+      "grade": 8,
+      "slug": "reshaping-indias-political-map",
+      "lessonIndex": 0,
+      "kind": "concept",
+      "title": "Sultanate Highways & Deccan Fortresses",
+      "subtitle": "How postal relays, iqta towns, and Vijayanagara canals redrew 13th–16th century India",
+      "durationMin": 5,
+      "anchor": {
+        "eraLabel": "1206–1565 CE",
+        "region": "Delhi, Daulatabad & Hampi",
+        "yearsAgoLabel": "About 800 to 460 years ago",
+        "hookQuestion": "How did rulers keep distant provinces connected before railways or telegraphs existed?"
+      },
+      "blocks": [
+        {
+          "id": "c8p1c2-l0-b1",
+          "kind": "story-beat",
+          "heading": "Couriers Across Two Thousand Kilometres",
+          "body": "When Ibn Battuta reached Delhi in 1333 CE, he marvelled at Sultanate postal relays. Fresh horses waited every four miles on the uluq track, while foot-runners sprinted in third-of-a-mile stages carrying bells so letters crossed provinces in days.",
+          "glossaryTerms": ["Rihla"],
+          "audioNarration": "When Ibn Battuta reached Delhi in 1333 CE, he marvelled at Sultanate postal relays. Fresh horses waited every four miles on the uluq track, while foot-runners sprinted in third-of-a-mile stages carrying bells so letters crossed provinces in days."
+        },
+        {
+          "id": "c8p1c2-l0-b2",
+          "kind": "story-beat",
+          "heading": "Twin Deccan Powers on the Plateau",
+          "body": "Governing from Delhi to the deep south proved brittle. In the 1330s and 1340s, Vijayanagara arose on the Tungabhadra River while the Bahmani Sultanate formed nearby. Both built stone forts, minted gold coinages, and traded warhorses along western coasts.",
+          "glossaryTerms": ["Vijayanagara"],
+          "audioNarration": "Governing from Delhi to the deep south proved brittle. In the 1330s and 1340s, Vijayanagara arose on the Tungabhadra River while the Bahmani Sultanate formed nearby. Both built stone forts, minted gold coinages, and traded warhorses along western coasts."
+        },
+        {
+          "id": "c8p1c2-l0-map1",
+          "kind": "map-story",
+          "title": "From Delhi Highways to Hampi & Gargaon",
+          "basemap": "india-physical-relief",
+          "intro": "Toggle layers to compare the northern Sadak-i-Azam highway against peninsular capitals and regional kingdoms.",
+          "layers": [
+            {
+              "id": "c8p1c2-capitals",
+              "label": "Major Polities",
+              "caption": "Delhi, Daulatabad, Vijayanagara, Fatehpur Sikri, Garha-Katanga, and Ahom Gargaon shaped regional power.",
+              "showRivers": true,
+              "showPoints": true,
+              "showRoutes": false
+            },
+            {
+              "id": "c8p1c2-roads",
+              "label": "Imperial Highways",
+              "caption": "Sarais and postal relays linked Bengal and Kabul as well as Delhi and the Deccan.",
+              "showRivers": true,
+              "showPoints": true,
+              "showRoutes": true
+            }
+          ],
+          "points": [
+            {
+              "id": "pt-delhi-sultanate",
+              "name": "Delhi",
+              "lat": 28.6139,
+              "lon": 77.209,
+              "category": "capital",
+              "era": "1206–1707 CE",
+              "year": 1206,
+              "description": "Capital hub of the Delhi Sultanate and later Mughal Empire.",
+              "plateId": "mughal-ain-miniature",
+              "significance": "Commanded Indo-Gangetic trade routes."
+            },
+            {
+              "id": "pt-daulatabad",
+              "name": "Daulatabad (Devagiri)",
+              "lat": 19.9428,
+              "lon": 75.2133,
+              "category": "capital",
+              "era": "14th Century CE",
+              "year": 1327,
+              "description": "Deccan rock citadel chosen as second Sultanate capital in 1327 CE.",
+              "significance": "Showed the stretch limits of subcontinental rule."
+            },
+            {
+              "id": "pt-hampi-vijayanagara",
+              "name": "Vijayanagara (Hampi)",
+              "lat": 15.335,
+              "lon": 76.46,
+              "category": "capital",
+              "era": "1336–1565 CE",
+              "year": 1336,
+              "description": "Tungabhadra capital defended by seven rings of granite walls.",
+              "plateId": "vijayanagara-lotus-mahal",
+              "significance": "Sustained irrigated fields inside fortified urban boundaries."
+            },
+            {
+              "id": "pt-gargaon-ahom",
+              "name": "Gargaon (Ahom Capital)",
+              "lat": 26.9292,
+              "lon": 94.7568,
+              "category": "capital",
+              "era": "1228–1826 CE",
+              "year": 1671,
+              "description": "Capital of the Ahom state in Assam.",
+              "significance": "Defended the Brahmaputra corridor against imperial expansion."
+            }
+          ],
+          "routes": [
+            {
+              "id": "route-deccan-corridor",
+              "name": "Delhi–Daulatabad–Hampi Axis",
+              "kind": "overland",
+              "coordinates": [
+                [77.209, 28.6139],
+                [75.2133, 19.9428],
+                [76.46, 15.335]
+              ],
+              "era": "1327–1565 CE",
+              "commodities": ["Warhorses", "Spices", "Silver", "Dispatches"],
+              "description": "North-south corridor connecting northern Sultanates to the Deccan."
+            }
+          ]
+        },
+        {
+          "id": "c8p1c2-l0-lens1",
+          "kind": "artifact-lens",
+          "title": "Inspect Hampi's Lotus Mahal & Cultural Synthesis",
+          "plateId": "vijayanagara-lotus-mahal",
+          "intro": "Tap three pins on the Vijayanagara plate to see how rival courts shared engineering and design.",
+          "pins": [
+            {
+              "id": "pin-c8p1c2-arch",
+              "x": 395,
+              "y": 295,
+              "label": "Multi-Foliated Cusped Arches",
+              "insight": "Vijayanagara builders adopted Indo-Islamic plaster arches for secular court pavilions.",
+              "examNote": "Material evidence proves artistic exchange persisted despite Sultanate-Vijayanagara frontier wars."
+            },
+            {
+              "id": "pin-c8p1c2-roof",
+              "x": 400,
+              "y": 145,
+              "label": "Stepped Dravida Roof Tiers",
+              "insight": "Stepped pyramidal towers crowned the pavilion above cusped arches.",
+              "examNote": "Blended South Indian temple vocabulary with Deccan court vaulting."
+            },
+            {
+              "id": "pin-c8p1c2-chariot",
+              "x": 635,
+              "y": 385,
+              "label": "Vittala Stone Masonry",
+              "insight": "Granite craftsmanship thrived alongside Hiriya Canal agriculture inside Hampi's fortified belt.",
+              "examNote": "Amara-Nayakas funded temple endowments and tank upkeep from revenue grants."
+            }
+          ]
+        },
+        {
+          "id": "c8p1c2-l0-qc1",
+          "kind": "quick-check",
+          "question": "Why did Vijayanagara's rulers enclose irrigated gardens and farmland inside the outer rings of Hampi's city walls?",
+          "options": [
+            "So urban craftspeople and garrisons kept steady food and water supplies during prolonged sieges",
+            "Because granite boulders blocked all rivers outside the city",
+            "To hide rice fields from Portuguese travellers"
+          ],
+          "answer": "So urban craftspeople and garrisons kept steady food and water supplies during prolonged sieges",
+          "encouragingFeedback": "Spot on! Fortified agriculture made Hampi resilient against blockades.",
+          "examPrecisionNote": "Timurid envoy Abdur Razzaq (1443) documented seven concentric wall lines enclosing fields and bazaars."
+        }
+      ],
+      "retentionPrompt": "Spot an anachronism in 1330s Delhi relays and trace Deccan architectural exchange.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c8p1c2-tg-02"
+        },
+        {
+          "type": "domino-chain",
+          "cardId": "c8p1c2-dc-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c8p1c2-l0-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "The Delhi Sultanate linked far-flung provinces through uluq horse relays, dawa runners, and iqta revenue grants.",
+          "Vijayanagara (1336–1565) and the Bahmani Sultanate reshaped southern India with fortified river canals and horse-trade ports.",
+          "Monuments like Hampi's Lotus Mahal prove artistic exchange across rival courts."
+        ],
+        "examPrecisionNote": "NCF-SE Key: Ibn Battuta's Rihla (1333–42) and Abdur Razzaq's Matla-us-Sadain (1443) provide independent checks on Sultanate and Vijayanagara infrastructure."
+      }
+    },
+    {
+      "id": "c8p1c2-lesson-1",
+      "chapterId": "c8-p1-ch02-reshaping-political-map",
+      "grade": 8,
+      "slug": "reshaping-indias-political-map",
+      "lessonIndex": 1,
+      "kind": "concept",
+      "title": "Gunpowder, Mansabdars & the Ain-i-Akbari",
+      "subtitle": "How Akbar's rank hierarchy and Todar Mal's ten-year crop survey anchored the Mughal state",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1526–1605 CE",
+        "region": "Panipat, Agra & Fatehpur Sikri",
+        "yearsAgoLabel": "About 450 years ago",
+        "hookQuestion": "Why did rigid bamboo measuring rods matter as much as cannons for building a lasting empire?"
+      },
+      "blocks": [
+        {
+          "id": "c8p1c2-l1-b1",
+          "kind": "story-beat",
+          "heading": "Measuring Fields Without Shrinking Ropes",
+          "body": "After Panipat (1526), Mughal rule expanded rapidly under Akbar. Earlier tax surveyors used hemp ropes that shrank in monsoon damp and stretched in dry heat. In 1580, finance minister Raja Todar Mal switched to rigid bamboo jarib rods joined by iron rings.",
+          "glossaryTerms": ["Zabt", "Ain-i-Akbari"],
+          "audioNarration": "After Panipat (1526), Mughal rule expanded rapidly under Akbar. Earlier tax surveyors used hemp ropes that shrank in monsoon damp and stretched in dry heat. In 1580, finance minister Raja Todar Mal switched to rigid bamboo jarib rods joined by iron rings."
+        },
+        {
+          "id": "c8p1c2-l1-lens1",
+          "kind": "artifact-lens",
+          "title": "Inspect the Ain-i-Akbari Folio & Dahsala Table",
+          "plateId": "mughal-ain-miniature",
+          "intro": "Tap three archival features on the 1590s folio reconstruction to link irrigation wheels, measuring rods, and tax grades.",
+          "pins": [
+            {
+              "id": "pin-c8p1c2-saqiya",
+              "x": 290,
+              "y": 314,
+              "label": "Persian Wheel (Saqiya)",
+              "insight": "Geared water wheels boosted double-cropping and high-value cash crops across northern plains.",
+              "examNote": "Cash crops like cotton, sugarcane, and indigo funded monetised Dahsala taxes."
+            },
+            {
+              "id": "pin-c8p1c2-jarib",
+              "x": 214,
+              "y": 416,
+              "label": "Bamboo Jarib & Bigha-i-Ilahi",
+              "insight": "Iron-ringed bamboo rods eliminated wet-rope shrinkage during field measurement.",
+              "examNote": "Standardised 1580 CE measurements across core northern provinces (subas)."
+            },
+            {
+              "id": "pin-c8p1c2-table",
+              "x": 579,
+              "y": 236,
+              "label": "Polaj, Parauti, Chachar, Banjar",
+              "insight": "Four fertility grades gave fallow fields temporary tax relief until soil recovered.",
+              "examNote": "Recorded in Book III of Abu'l Fazl's Ain-i-Akbari (c. 1595 CE)."
+            }
+          ]
+        },
+        {
+          "id": "c8p1c2-l1-b2",
+          "kind": "story-beat",
+          "heading": "Dual Ranks for Nobles and Cavalry",
+          "body": "To unite Turani, Irani, Rajput, and Indian nobles inside one hierarchy, Akbar created the Mansabdari system. Every officer received a personal status score called zat and a cavalry troop quota called sawar, paid largely through temporary revenue assignments called jagirs.",
+          "glossaryTerms": ["Mansabdar", "Zabt"],
+          "audioNarration": "To unite Turani, Irani, Rajput, and Indian nobles inside one hierarchy, Akbar created the Mansabdari system. Every officer received a personal status score called zat and a cavalry troop quota called sawar, paid largely through temporary revenue assignments called jagirs."
+        },
+        {
+          "id": "c8p1c2-l1-voice1",
+          "kind": "primary-voice",
+          "speaker": "Abu'l Fazl Allami, Ain-i-Akbari (c. 1595 CE)",
+          "dateLabel": "c. 1595 CE",
+          "originalQuote": "Ten years of produce and local prices were aggregated and one-tenth fixed as the annual cash rate, dividing fields into Polaj, Parauti, Chachar, and Banjar according to cultivation.",
+          "plainEnglish": "Todar Mal used a ten-year average of crop yields and prices so a single bad harvest would not break cultivators.",
+          "whyItMatters": "The Ain-i-Akbari shows how statistical record-keeping underpinned early modern Asian statecraft."
+        },
+        {
+          "id": "c8p1c2-l1-qc1",
+          "kind": "quick-check",
+          "question": "Why did Raja Todar Mal's 1580 Dahsala system average ten years of crop yields and prices?",
+          "options": [
+            "To smooth out wild yearly price swings and set fair, predictable cash tax schedules",
+            "To force every farmer to grow only wheat instead of rice",
+            "To replace silver coins with clay accounting tablets"
+          ],
+          "answer": "To smooth out wild yearly price swings and set fair, predictable cash tax schedules",
+          "encouragingFeedback": "Exactly right! Ten-year averages made taxes predictable for cultivators and treasuries.",
+          "examPrecisionNote": "Dahsala ('ten-year') rates were called dastur-ul-amal and varied by crop and district."
+        }
+      ],
+      "retentionPrompt": "Catch a 1580 survey anachronism, trace Dahsala stability, and weigh the jarib dilemma.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c8p1c2-tg-01"
+        },
+        {
+          "type": "domino-chain",
+          "cardId": "c8p1c2-dc-01"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c8p1c2-dil-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c8p1c2-l1-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Babur's 1526 Panipat victory introduced coordinated gunpowder artillery and mobile cavalry flanking.",
+          "Akbar's Mansabdari system balanced personal rank (zat) and cavalry quotas (sawar) across diverse court elites.",
+          "Todar Mal's 1580 Dahsala system used bamboo jaribs and four soil classes (Polaj to Banjar) to stabilise cash taxes."
+        ],
+        "examPrecisionNote": "UPSC Foundation Key: Zabt worked best in measured plains subas; hill, forest, and frontier regions often used tribute agreements."
+      }
+    },
+    {
+      "id": "c8p1c2-lesson-2",
+      "chapterId": "c8-p1-ch02-reshaping-political-map",
+      "grade": 8,
+      "slug": "reshaping-indias-political-map",
+      "lessonIndex": 2,
+      "kind": "concept",
+      "title": "Regional Polities, Trade & Frontier Resilience",
+      "subtitle": "Gondwana, Mewar, the Ahom river state, and 17th-century credit networks",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1564–1707 CE",
+        "region": "Garha-Katanga, Mewar, Assam & Punjab",
+        "yearsAgoLabel": "About 350 to 450 years ago",
+        "hookQuestion": "How did smaller regional kingdoms hold their ground against giant imperial armies?"
+      },
+      "blocks": [
+        {
+          "id": "c8p1c2-l2-b1",
+          "kind": "story-beat",
+          "heading": "Defending Hills, Forests, and River Narrows",
+          "body": "Imperial maps never told the whole story. In central India, Rani Durgavati defended Garha-Katanga in 1564. In Mewar's Aravalli hills, Maharana Pratap partnered with Bhil allies after Haldighati (1576). Far eastward, Ahom Paik squads stopped Mughal fleets at Saraighat in 1671.",
+          "glossaryTerms": ["Paik", "Buranji"],
+          "audioNarration": "Imperial maps never told the whole story. In central India, Rani Durgavati defended Garha-Katanga in 1564. In Mewar's Aravalli hills, Maharana Pratap partnered with Bhil allies after Haldighati (1576). Far eastward, Ahom Paik squads stopped Mughal fleets at Saraighat in 1671."
+        },
+        {
+          "id": "c8p1c2-l2-flow1",
+          "kind": "cause-flow",
+          "title": "How Imperial Overstretch Reshaped India by 1707",
+          "steps": [
+            {
+              "stage": "Cause",
+              "label": "Long Deccan & frontier campaigns",
+              "detail": "Late 17th-century wars stretched supply lines and created a jagir shortage for Mughal nobles."
+            },
+            {
+              "stage": "Turning Point",
+              "label": "Regional terrain & community networks",
+              "detail": "Ahoms, Mewar, Sikhs, and Marathas leveraged rivers, hills, and local institutions."
+            },
+            {
+              "stage": "Outcome",
+              "label": "Multipolar 18th-century map",
+              "detail": "After 1707, regional states inherited revenue administration while asserting independent sovereignty."
+            }
+          ]
+        },
+        {
+          "id": "c8p1c2-l2-b2",
+          "kind": "story-beat",
+          "heading": "Bankers and Hundis Beyond Shifting Borders",
+          "body": "Even when armies clashed, Indian merchants kept cotton textiles, spices, and grain moving along roads and coasts. Sarraf banking houses issued paper credit notes called hundis, letting traders transfer money safely from Surat to Bengal without hauling heavy chests of silver coins.",
+          "glossaryTerms": ["Hundi"],
+          "audioNarration": "Even when armies clashed, Indian merchants kept cotton textiles, spices, and grain moving along roads and coasts. Sarraf banking houses issued paper credit notes called hundis, letting traders transfer money safely from Surat to Bengal without hauling heavy chests of silver coins."
+        },
+        {
+          "id": "c8p1c2-l2-qc1",
+          "kind": "quick-check",
+          "question": "How did paper 'hundis' help merchants across 16th–17th century India?",
+          "options": [
+            "They allowed traders to remit funds securely across distant cities without transporting heavy coin chests over risky roads",
+            "They served as gunnery manuals for hill forts",
+            "They banned all river transport along the Ganga"
+          ],
+          "answer": "They allowed traders to remit funds securely across distant cities without transporting heavy coin chests over risky roads",
+          "encouragingFeedback": "Correct! Sarraf credit networks kept commercial routes liquid across political borders.",
+          "examPrecisionNote": "Hundis also functioned as short-term credit bills and maritime transit insurance."
+        }
+      ],
+      "retentionPrompt": "Compare Saraighat tactics, connect 1590s world history, and assemble the Hampi dispatch.",
+      "retentionCards": [
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c8p1c2-dil-03"
+        },
+        {
+          "type": "meanwhile-world",
+          "cardId": "c8p1c2-mw-01"
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c8p1c2-bf-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c8p1c2-l2-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Regional leaders like Rani Durgavati, Maharana Pratap, and Ahom commander Lachit Borphukan used local terrain and allies effectively.",
+          "Overextension in late 17th-century campaigns strained Mughal jagir finances and encouraged regional autonomy after 1707.",
+          "Sarraf bankers and paper hundis sustained long-distance trade across shifting political borders."
+        ],
+        "examPrecisionNote": "CUET / NCF Key: Compare Assam's Buranji chronicles and Paik rotation with Mughal Persian histories."
+      }
+    },
+    {
+      "id": "c8p1c2-lesson-3",
+      "chapterId": "c8-p1-ch02-reshaping-political-map",
+      "grade": 8,
+      "slug": "reshaping-indias-political-map",
+      "lessonIndex": 3,
+      "kind": "synthesis",
+      "title": "Chapter Synthesis Lab: Five Centuries of Statecraft",
+      "subtitle": "Connecting Sultanate relays, Vijayanagara canals, Mughal surveys, and Maratha forts",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1206–1707 CE",
+        "region": "Pan-Indian Subcontinent",
+        "yearsAgoLabel": "13th–18th Century CE",
+        "hookQuestion": "What separates empires that merely win battles from states that govern diverse regions for centuries?"
+      },
+      "blocks": [
+        {
+          "id": "c8p1c2-l3-b1",
+          "kind": "story-beat",
+          "heading": "Infrastructure Beneath the Crown",
+          "body": "Across five hundred years, borders shifted whenever central treasuries lost touch with rural ecology and regional allies. Delhi's sarais, Hampi's stone canals, Todar Mal's bamboo jaribs, and Ahom embankments show that durable states invested in water, roads, and fair measurement.",
+          "glossaryTerms": ["Zabt", "Hundi"],
+          "audioNarration": "Across five hundred years, borders shifted whenever central treasuries lost touch with rural ecology and regional allies. Delhi's sarais, Hampi's stone canals, Todar Mal's bamboo jaribs, and Ahom embankments show that durable states invested in water, roads, and fair measurement."
+        },
+        {
+          "id": "c8p1c2-l3-flow1",
+          "kind": "cause-flow",
+          "title": "Arc of Political Transformation (1206–1707 CE)",
+          "steps": [
+            {
+              "stage": "Cause",
+              "label": "Sultanate & Deccan fragmentation (1206–1526)",
+              "detail": "Iqta networks and postal relays compete with emerging Vijayanagara and Bahmani states."
+            },
+            {
+              "stage": "Turning Point",
+              "label": "Mughal Zabt & Mansabdari (1556–1605)",
+              "detail": "Akbar integrates diverse elites and standardises ten-year agrarian cash schedules."
+            },
+            {
+              "stage": "Outcome",
+              "label": "Regional resurgence (1670s–1707)",
+              "detail": "Ahoms, Marathas, Sikhs, and regional houses inherit fiscal institutions to build multipolar rule."
+            }
+          ]
+        },
+        {
+          "id": "c8p1c2-l3-qc1",
+          "kind": "quick-check",
+          "question": "Which historical source combination best reconstructs both imperial Mughal tax policy and regional Deccan urban life?",
+          "options": [
+            "Cross-checking Abu'l Fazl's Ain-i-Akbari against Abdur Razzaq's Vijayanagara dispatch and standing monuments",
+            "Reading only royal victory poems without checking coins or ruins",
+            "Using 20th-century newspaper editorials to reconstruct 15th-century forts"
+          ],
+          "answer": "Cross-checking Abu'l Fazl's Ain-i-Akbari against Abdur Razzaq's Vijayanagara dispatch and standing monuments",
+          "encouragingFeedback": "Masterful corroboration! Pairing court gazetteers with travelogues and archaeology removes blind spots.",
+          "examPrecisionNote": "Next step: Explore Class 8 Ch. 3 (Rise of the Marathas) to see how Sahyadri forts challenged late Mughal centralism."
+        }
+      ],
+      "retentionPrompt": "Complete your Synthesis Lab with Hampi's siege dilemma, source corroboration, and map pinpoint.",
+      "retentionCards": [
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c8p1c2-dil-02"
+        },
+        {
+          "type": "bias-decoder",
+          "cardId": "corrob-c8p1c2-02"
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c8p1c2-bf-01"
+        },
+        {
+          "type": "route-weaver",
+          "customCard": {
+            "prompt": "Pinpoint Vijayanagara (Hampi) on the Tungabhadra River.",
+            "basemap": "india-physical-relief",
+            "mode": "pinpoint",
+            "targetPointId": "pt-hampi-vijayanagara",
+            "toleranceKm": 160,
+            "takeaway": "Hampi anchored Vijayanagara's canal-fed fortified capital on the Tungabhadra.",
+            "examFact": "Founded in 1336 CE by Harihara I and Bukka I; flourished until 1565 CE."
+          }
+        }
+      ],
+      "takeaway": {
+        "id": "c8p1c2-l3-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "13th–17th century Indian states depended on postal relays, monetised land surveys, and regional alliances.",
+          "Vijayanagara, the Delhi Sultanate, the Mughal Empire, and Ahom/Maratha polities actively borrowed administrative and architectural techniques.",
+          "Corroborating court chronicles (Ain-i-Akbari), foreign envoys (Ibn Battuta, Abdur Razzaq), and monuments yields balanced history."
+        ],
+        "examPrecisionNote": "Cross-Chapter Link: Continue directly to 'The Rise of the Marathas' (Class 8 Ch. 3) and 'Resistance and Resilience' (Class 9)."
+      }
+    }
+  ]
+}

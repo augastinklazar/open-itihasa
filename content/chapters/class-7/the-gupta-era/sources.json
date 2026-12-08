@@ -1,0 +1,133 @@
+{
+  "chapterId": "c7-p1-ch07-gupta-era",
+  "sources": [
+    {
+      "id": "src-c7-gupta-dinar-nalanda",
+      "title": "Samudragupta Lyrist Gold Dinar & Nalanda Mahavihara Quadrangle Plan",
+      "type": "coin",
+      "dateLabel": "c. 335–650 CE",
+      "origin": "Pataliputra & Nalanda (Bihar)",
+      "plateId": "nalanda-gupta-coin",
+      "excerpt": "High-purity gold dinars depict Samudragupta seated playing a seven-stringed veena alongside crisp Sanskrit legends, while ASI plans of Nalanda Mahavihara reveal regular brick monastic quadrangles endowed from Kumaragupta I's fifth-century patronage onward.",
+      "translationNote": "Numismatic and architectural synthesis of Gupta coinage and Nalanda UNESCO WHC #1502 excavations.",
+      "provenance": "National Museum Gupta Gold Coin Corpus & ASI Nalanda Excavations (1915–1937, 1974–1982).",
+      "sourceCitation": "UNESCO World Heritage Centre, Archaeological Site of Nalanda Mahavihara (WHC No. 1502, 2016); J. F. Fleet, CII Vol. III.",
+      "reliabilityPrompt": "What does depicting an emperor playing a musical instrument (veena) on gold currency reveal about Gupta ideals of kingship?",
+      "biasIndicators": [
+        "Gold dinars circulated among elite state officials and high-value traders, whereas daily village exchanges relied on copper coins and cowrie shells noted by Faxian.",
+        "Royal prashastis praise military and cultural triumphs while downplaying succession disputes or later Huna frontier pressures."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-gupta-veena",
+          "x": 215,
+          "y": 245,
+          "radius": 48,
+          "label": "Samudragupta Veena (Lyrist) Obverse",
+          "detail": "Coins celebrated the king not merely as a conqueror but as a poet and musician ('Kaviraja') fluent in classical arts.",
+          "bigSix": "perspective",
+          "clue": "Contrast battlefield archer coins with this peaceful musical portrait."
+        },
+        {
+          "id": "hs-gupta-nalanda",
+          "x": 575,
+          "y": 285,
+          "radius": 58,
+          "label": "Nalanda Brick Monastic Quadrangles",
+          "detail": "Eleven excavated monasteries and shrines housed thousands of resident scholars studying logic, grammar, astronomy, and medicine.",
+          "bigSix": "significance",
+          "clue": "Note how endowed agrahara villages financed free lodging and libraries."
+        }
+      ],
+      "bigSix": ["evidence", "significance", "perspective"]
+    },
+    {
+      "id": "src-c7-gupta-prayaga-pillar",
+      "title": "Harishena's Prayaga Prashasti on the Allahabad Ashokan Pillar",
+      "type": "inscription",
+      "dateLabel": "c. 360 CE (carved on c. 250 BCE pillar)",
+      "origin": "Prayagraj (formerly Kaushambi / Prayaga, Uttar Pradesh)",
+      "plateId": "ashoka-rock-edict",
+      "excerpt": "Composed in ornate Sanskrit verse and prose by minister-poet Harishena directly beneath Emperor Ashoka's Prakrit edicts, the Prayaga Prashasti records Samudragupta's northern annexations, southern 'capture-and-release' diplomacy (grahana-moksha), and frontier tributes.",
+      "translationNote": "Clean-room summary of Fleet's Corpus Inscriptionum Indicarum Vol. III edition of the Allahabad Pillar inscription.",
+      "provenance": "Allahabad Fort Chunar sandstone pillar (ASI Epigraphy).",
+      "sourceCitation": "J. F. Fleet, Corpus Inscriptionum Indicarum Vol. III: Inscriptions of the Early Gupta Kings (ASI, 1888 / rev. 1981).",
+      "reliabilityPrompt": "Why must historians read a royal prashasti (eulogy) critically alongside coins and foreign travellers like Faxian?",
+      "biasIndicators": [
+        "Prashastis are celebratory court poetry designed to exalt the patron king, not neutral balance sheets.",
+        "Victories over distant rulers may exaggerate tributary submission."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-gupta-brahmi-evo",
+          "x": 240,
+          "y": 175,
+          "radius": 45,
+          "label": "Evolution of Gupta Brahmi Script",
+          "detail": "Over six centuries, Mauryan Brahmi strokes evolved into ornate Gupta Brahmi letters, ancestor of modern Devanagari and regional scripts.",
+          "bigSix": "continuity_change",
+          "clue": "Notice two distinct eras sharing one stone shaft."
+        },
+        {
+          "id": "hs-gupta-pillar",
+          "x": 585,
+          "y": 165,
+          "radius": 45,
+          "label": "Chunar Sandstone Continuity",
+          "detail": "Reuse of an Ashokan pillar let the Gupta court speak across imperial eras in the same monumental space.",
+          "bigSix": "evidence",
+          "clue": "Compare Ashoka's Prakrit Dhamma with Harishena's Sanskrit prose."
+        }
+      ],
+      "bigSix": ["evidence", "continuity_change", "perspective"]
+    }
+  ],
+  "corroborations": [
+    {
+      "id": "corr-c7-gp-01",
+      "prompt": "How do Harishena's Prayaga Prashasti and Faxian's travelogue (399–414 CE) balance each other for historians reconstructing Gupta India?",
+      "sourceIds": ["src-c7-gupta-dinar-nalanda", "src-c7-gupta-prayaga-pillar"],
+      "claim": "Combining court inscriptions with an outside eyewitness account reveals both royal ideology and everyday civic life.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "The Prashasti illuminates royal military-diplomatic policy, while Faxian documents peaceful roads, charitable hospitals, and cowrie-shell daily markets.",
+          "isCorrect": true,
+          "feedback": "Correct! External travelogues capture ordinary markets and welfare institutions that court eulogies skip.",
+          "bigSixTag": "evidence"
+        },
+        {
+          "id": "opt-b",
+          "text": "Both sources were written by Roman merchants sailing into Arikamedu.",
+          "isCorrect": false,
+          "feedback": "Incorrect. Harishena was Samudragupta's Sanskrit court poet, and Faxian was a Chinese Buddhist pilgrim.",
+          "bigSixTag": "perspective"
+        }
+      ],
+      "examTag": "SEIXAS-EVIDENCE"
+    },
+    {
+      "id": "corr-c7-gp-02",
+      "prompt": "Which archaeological and textual pair confirms high Gupta-era technical achievement in both science and metallurgy?",
+      "sourceIds": ["src-c7-gupta-dinar-nalanda"],
+      "claim": "Aryabhata's 499 CE astronomical mathematics and the Mehrauli Iron Pillar demonstrate empirical mastery.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Aryabhata's Aryabhatiya (explaining Earth's rotation and eclipses) paired with the corrosion-resistant Mehrauli Iron Pillar of King Chandra.",
+          "isCorrect": true,
+          "feedback": "Exact! Mathematical astronomy and high-phosphorus passive iron metallurgy stand as verified classical benchmarks.",
+          "bigSixTag": "significance"
+        },
+        {
+          "id": "opt-b",
+          "text": "Clay ration tokens excavated exclusively from Harappan Lothal.",
+          "isCorrect": false,
+          "feedback": "Incorrect. Lothal belongs to the Bronze Age Harappan period (c. 2400 BCE), millennia before the Guptas.",
+          "bigSixTag": "continuity_change"
+        }
+      ],
+      "examTag": "UPSC-Foundation"
+    }
+  ]
+}

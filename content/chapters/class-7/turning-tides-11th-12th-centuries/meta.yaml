@@ -1,0 +1,49 @@
+id: c7-p2-ch04-turning-tides
+slug: turning-tides-11th-12th-centuries
+grade: 7
+book: "Exploring Society: India and Beyond (Part 2)"
+chapterNumber: "Part 2 Ch. 4"
+title: "Turning Tides: 11th and 12th Centuries"
+subtitle: "Imperial Chola Fleets, Hoysala & Kakatiya States, Tarain & Bhakti Voices"
+theme: "Tapestry of the Past"
+era: "High Medieval Transition (c. 985–1206 CE)"
+yearRange: [985, 1206]
+region: "Thanjavur, Deccan, Rajasthan, Haryana & Bengal"
+syllabus_track: ncf_se_2026
+edition_status: active
+competencies:
+  - NCF-C1.5
+  - SEIXAS-CONTINUITY
+  - SEIXAS-PERSPECTIVES
+archetypes:
+  - timeline
+  - source-detective
+  - retrieval
+bigSixFocus:
+  - continuity_change
+  - cause_consequence
+  - perspective
+plateIds:
+  - chola-nataraja-bronze
+  - kabir-bhakti-manuscript
+citations:
+  - title: "Great Living Chola Temples (World Heritage Site No. 250)"
+    authorOrBody: "UNESCO World Heritage Centre / Archaeological Survey of India"
+    archiveOrPublisher: "UNESCO"
+    yearOrEdition: "1987 / ext. 2004"
+    url: "https://whc.unesco.org/en/list/250/"
+  - title: "The Cholas"
+    authorOrBody: "K. A. Nilakanta Sastri"
+    archiveOrPublisher: "University of Madras"
+    yearOrEdition: "1955 (2nd ed.)"
+    url: "https://archive.org/"
+  - title: "Speaking of Siva (12th-Century Kannada Vachanas of Basavanna & Akka Mahadevi)"
+    authorOrBody: "A. K. Ramanujan (trans.)"
+    archiveOrPublisher: "Penguin Classics / Sahitya Akademi"
+    yearOrEdition: "1973"
+    url: "https://sahitya-akademi.gov.in/"
+estimatedMinutes: 30
+examTags:
+  - NCF-SE-2026
+  - Middle-Stage
+  - UPSC-Foundation

@@ -1,0 +1,167 @@
+{
+  "chapterId": "c8-p2-ch02-long-road-independence",
+  "sources": [
+    {
+      "id": "src-c8p2c2-dandi-navajivan",
+      "title": "Dandi Salt March Dispatches & Coastal Satyagraha (March–April 1930 CE)",
+      "type": "newspaper",
+      "dateLabel": "12 March – 6 April 1930 CE",
+      "origin": "Sabarmati Ashram to Dandi Coast, Gujarat",
+      "plateId": "dandi-salt-march-1930",
+      "excerpt": "Departing Sabarmati Ashram on 12 March 1930 with 78 initial ashram marchers, Mahatma Gandhi covered roughly 385 kilometres in 24 days through Nadiad, Anand, Bharuch, Surat, and Navsari to pick up natural coastal salt at Dandi on 6 April 1930, breaking the 1882 colonial Salt Act monopoly.",
+      "translationNote": "Clean-room historical summary of Navajivan press dispatches and contemporary Gujarat route logs.",
+      "provenance": "Navajivan Weekly (Ahmedabad), Sabarmati Ashram archives, and Bombay Presidency Home Department intelligence files.",
+      "sourceCitation": "Mahatma Gandhi, Collected Works Vol. 43 (1930), Navajivan / Sabarmati Ashram Archives; National Archives of India Home Political Files (1930).",
+      "reliabilityPrompt": "Why was salt—a cheap kitchen staple—strategically chosen over complex constitutional clauses to launch Civil Disobedience?",
+      "biasIndicators": [
+        "Colonial Home Department logs downplayed rural crowd estimates along the route.",
+        "Nationalist bulletins emphasized unanimous unity while omitting early debates over peasant no-revenue timing."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-c8p2c2-route",
+          "x": 225,
+          "y": 275,
+          "radius": 44,
+          "label": "385 km Sabarmati-to-Dandi Route",
+          "detail": "Twenty-four daily village halts turned a single march into a moving civic classroom across central and southern Gujarat.",
+          "bigSix": "cause_consequence",
+          "clue": "Trace the 24-day route"
+        },
+        {
+          "id": "hs-c8p2c2-pans",
+          "x": 555,
+          "y": 195,
+          "radius": 40,
+          "label": "Coastal Tidal Salt Pans",
+          "detail": "Evaporating seawater in shallow bunded pans openly defied the 1882 Salt Act without needing weapons or factories.",
+          "bigSix": "significance",
+          "clue": "Inspect the tidal salt pans"
+        },
+        {
+          "id": "hs-c8p2c2-dispatch",
+          "x": 555,
+          "y": 355,
+          "radius": 40,
+          "label": "6 April 1930 Dispatch & Spread",
+          "detail": "Parallel salt marches erupted at Vedaranyam (Tamil Nadu), Wadala, and Dharasana, drawing unprecedented participation by women.",
+          "bigSix": "evidence",
+          "clue": "Read the 6 April dispatch"
+        }
+      ],
+      "bigSix": ["evidence", "significance", "cause_consequence"]
+    },
+    {
+      "id": "src-c8p2c2-constitution-cad",
+      "title": "Constituent Assembly Debates & Illuminated Preamble Folio (1946–1949 CE)",
+      "type": "official_dispatch",
+      "dateLabel": "9 December 1946 – 26 November 1949 CE",
+      "origin": "Constitution Hall (Parliament House), New Delhi",
+      "plateId": "constitution-calligraphy-1949",
+      "excerpt": "Convening on 9 December 1946 under permanent President Dr. Rajendra Prasad and Drafting Committee Chair Dr. B.R. Ambedkar, the Constituent Assembly debated for 165 days across 11 sessions before adopting the Constitution on 26 November 1949. Hand-calligraphed by Prem Behari Narain Raizada and illuminated by Nandalal Bose, it entered force on 26 January 1950.",
+      "translationNote": "Clean-room synthesis of Constituent Assembly Debates (CAD) records and Parliament Library calligraphic folio metadata.",
+      "provenance": "Official Constituent Assembly Debates transcripts and original illuminated manuscript preserved in Parliament Library, New Delhi.",
+      "sourceCitation": "Constituent Assembly Debates (Official Report, Vols. I–XI, 1946–1950), Lok Sabha Secretariat, New Delhi; Parliament Library MS.",
+      "reliabilityPrompt": "Why did the Preamble open with 'We, the People of India' rather than citing a British parliamentary statute?",
+      "biasIndicators": [
+        "Formal debates reflect elected assembly members; historians pair them with refugee petitions and provincial letters to gauge public hopes.",
+        "Every clause balanced competing visions of federalism, language, and Fundamental Rights."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-c8p2c2-preamble",
+          "x": 232,
+          "y": 265,
+          "radius": 46,
+          "label": "Sovereign Democratic Republic Preamble",
+          "detail": "Anchored India's constitutional legitimacy directly in its citizens—guaranteeing Justice, Liberty, Equality, and Fraternity.",
+          "bigSix": "significance",
+          "clue": "Read the Preamble pledge"
+        },
+        {
+          "id": "hs-c8p2c2-art",
+          "x": 232,
+          "y": 405,
+          "radius": 38,
+          "label": "Raizada Calligraphy & Bose Illumination",
+          "detail": "Prem Behari Narain Raizada hand-wrote the English text in italic script while Santiniketan artists led by Nandalal Bose painted historical borders.",
+          "bigSix": "evidence",
+          "clue": "Check folio craftsmanship"
+        },
+        {
+          "id": "hs-c8p2c2-cad",
+          "x": 595,
+          "y": 290,
+          "radius": 44,
+          "label": "11 Sessions & 165 Days of Debate",
+          "detail": "Public clause-by-clause scrutiny transformed decades of anti-colonial protest into enforceable Fundamental Rights and universal adult franchise.",
+          "bigSix": "ethical_dimension",
+          "clue": "Review Assembly milestones"
+        }
+      ],
+      "bigSix": ["significance", "ethical_dimension", "evidence"]
+    }
+  ],
+  "corroborations": [
+    {
+      "id": "corrob-c8p2c2-01",
+      "prompt": "Compare the 1930 Dandi Navajivan dispatches with colonial Home Political intelligence logs: What do both archives confirm about the Salt Satyagraha?",
+      "sourceIds": ["src-c8p2c2-dandi-navajivan"],
+      "claim": "Breaking the 1882 Salt Act mobilised rural households and women across regions where earlier constitutional petitions had limited reach.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Both archives show that making salt a symbol of daily injustice drew thousands of villagers and women into peaceful non-cooperation.",
+          "isCorrect": true,
+          "feedback": "Correct. Even sceptical colonial intelligence files reported rapid mass participation along coastal salt-pans.",
+          "bigSixTag": "evidence"
+        },
+        {
+          "id": "opt-b",
+          "text": "Both report that the march lasted only two hours inside Bombay city.",
+          "isCorrect": false,
+          "feedback": "The Dandi march covered ~385 km over 24 days from Sabarmati Ashram to Dandi.",
+          "bigSixTag": "evidence"
+        },
+        {
+          "id": "opt-c",
+          "text": "Both state that Indian women were barred from participating in Civil Disobedience.",
+          "isCorrect": false,
+          "feedback": "Women picketed shops and led salt-pan protests across Gujarat, Bombay, Madras, and Bengal.",
+          "bigSixTag": "perspective"
+        }
+      ],
+      "examTag": "NCF-SE-2026"
+    },
+    {
+      "id": "corrob-c8p2c2-02",
+      "prompt": "Connect the 13 December 1946 Objectives Resolution to the 26 November 1949 Preamble: What continuity links the freedom struggle to the Constitution?",
+      "sourceIds": ["src-c8p2c2-constitution-cad", "src-c8p2c2-dandi-navajivan"],
+      "claim": "Anti-colonial demands for accountable self-rule were codified into universal adult suffrage and enforceable Fundamental Rights.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "The Objectives Resolution's pledge of social, economic, and political justice was enacted in the 1949 Preamble without property or literacy tests for voting.",
+          "isCorrect": true,
+          "feedback": "Correct. Universal adult suffrage immediately empowered all adult citizens regardless of wealth, gender, or caste.",
+          "bigSixTag": "significance"
+        },
+        {
+          "id": "opt-b",
+          "text": "The Constituent Assembly kept the 1919 Rowlatt Act detention rules unchanged inside the Preamble.",
+          "isCorrect": false,
+          "feedback": "Fundamental Rights explicitly sought to protect liberty and equality against arbitrary state power.",
+          "bigSixTag": "ethical_dimension"
+        },
+        {
+          "id": "opt-c",
+          "text": "The Constitution was drafted secretly in a single afternoon without debate.",
+          "isCorrect": false,
+          "feedback": "The Constituent Assembly debated clauses openly across 11 sessions and 165 sitting days.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "UPSC-Foundation"
+    }
+  ]
+}

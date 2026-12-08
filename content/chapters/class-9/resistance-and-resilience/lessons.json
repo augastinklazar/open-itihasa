@@ -1,6 +1,6 @@
 {
   "chapterId": "c9-p2-ch03-resistance-resilience",
-  "version": "2026-27.3",
+  "version": "2026-27.4",
   "crossChapterLinks": [
     {
       "chapterId": "c8-p1-ch03-rise-of-marathas",
@@ -332,7 +332,7 @@
           "id": "c9-l2-map1",
           "kind": "map-story",
           "title": "Six Centuries of Regional Resilience Across India",
-          "basemap": "india-soi-verified",
+          "basemap": "india-physical-relief",
           "intro": "Toggle layers to explore Chola Kaveri, Warangal, Hampi, Mewar, Ahom Saraighat, and Anandpur Sahib on one map.",
           "layers": [
             {
@@ -341,8 +341,7 @@
               "caption": "From Tamil Nadu and Telangana to Assam, Rajasthan, and Punjab, local landscapes shaped local endurance.",
               "showRivers": true,
               "showPoints": true,
-              "showRoutes": false,
-              "showSoiOverlay": true
+              "showRoutes": false
             },
             {
               "id": "c9-river-sea-spines",
@@ -350,8 +349,7 @@
               "caption": "Chola Bay of Bengal shipping and the Ahom Brahmaputra river spine.",
               "showRivers": true,
               "showPoints": true,
-              "showRoutes": true,
-              "showSoiOverlay": true
+              "showRoutes": true
             }
           ],
           "points": [
@@ -610,7 +608,7 @@
           "type": "route-weaver",
           "customCard": {
             "prompt": "Pinpoint Saraighat on the Brahmaputra River, where Ahom war-boats halted the 1671 advance.",
-            "basemap": "india-soi-verified",
+            "basemap": "india-physical-relief",
             "mode": "pinpoint",
             "targetPointId": "pt-saraighat",
             "toleranceKm": 160,

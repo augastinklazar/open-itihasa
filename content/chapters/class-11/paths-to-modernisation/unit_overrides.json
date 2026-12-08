@@ -1,0 +1,194 @@
+{
+  "chapterId": "c11-t07-paths-modernisation",
+  "sparkHook": "Why did Japan build railways and factories in 1872 under an Emperor while China overturned two millennia of dynasties in 1911 and 1949—proving modernisation has many paths?",
+  "eraTag": "1850s–1990s CE",
+  "crossLinks": [
+    {
+      "chapterId": "c11-t06-displacing-indigenous",
+      "grade": 11,
+      "slug": "displacing-indigenous-peoples",
+      "title": "Displacing Indigenous Peoples",
+      "relation": "Contrasts Western settler expansion with East Asian responses to imperial pressure."
+    },
+    {
+      "chapterId": "c10-ch01-nationalism-europe",
+      "grade": 10,
+      "slug": "rise-of-nationalism-in-europe",
+      "title": "The Rise of Nationalism in Europe",
+      "relation": "Shows how Prussia's Bismarckian state directly influenced Japan's 1889 Meiji Constitution."
+    }
+  ],
+  "timeGlitches": [
+    {
+      "id": "c11-mod-tg-01",
+      "statement": "On 14 October 1872, Japan inaugurated the Shimbashi–Yokohama line using electric magnetic-levitation Shinkansen trains.",
+      "glitchToken": "electric magnetic-levitation Shinkansen trains",
+      "correction": "The 1872 Shimbashi–Yokohama line used steam locomotives on 1067 mm track; Japan's high-speed Shinkansen opened in 1964.",
+      "eraLabel": "1872 CE",
+      "takeaway": "Meiji Japan began with 29 km steam railways in 1872 nearly a century before the 1964 Shinkansen.",
+      "examFact": "The 1872 line cut the Tokyo–Yokohama journey to 53 minutes.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c11-mod-tg-02",
+      "statement": "In May 1919, Beijing students marched in the May Fourth Movement to thank the Treaty of Versailles for returning Shandong.",
+      "glitchToken": "thank the Treaty of Versailles",
+      "correction": "Beijing students protested furiously on 4 May 1919 because the Treaty of Versailles handed former German Shandong rights to Japan.",
+      "eraLabel": "1919 CE",
+      "takeaway": "Anger over Versailles betrayal turned May Fourth into a turning point for Chinese nationalism and reform.",
+      "examFact": "May Fourth reformers championed 'Mr Science' and 'Mr Democracy' in vernacular prose.",
+      "bigSixTag": "cause_consequence"
+    }
+  ],
+  "dominoChains": [
+    {
+      "id": "c11-mod-dc-01",
+      "title": "Meiji Reform Without Colonisation",
+      "cause": "Commodore Perry's 1853 fleet forces unequal treaties upon Tokugawa Japan",
+      "catalyst": "1868 Meiji leaders centralise domains, launch schools, and build 1872 railways",
+      "consequence": "Japan industrialises rapidly and renegotiates unequal treaties by the 1890s",
+      "distractors": [
+        "Japan hands Tokyo over to European companies permanently",
+        "Samurai clans ban all iron tools and clocks in 1870"
+      ],
+      "takeaway": "Decisive post-1868 state reforms transformed Japan into an industrial power within three decades.",
+      "examFact": "Under Fukoku Kyohei, Japan combined compulsory education, zaibatsu firms, and military conscription.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c11-mod-dc-02",
+      "title": "From 1911 Collapse to 1949 Revolution",
+      "cause": "Xinhai Revolution (1911) ends Qing rule yet warlords fragment China",
+      "catalyst": "1919 May Fourth outrage, Japanese invasion, and civil war deepen rural mobilisation",
+      "consequence": "Mao Zedong proclaims the People's Republic of China on 1 October 1949",
+      "distractors": [
+        "Qing emperors restore the feudal shogunate in 1925",
+        "Britain adopts Sun Yat-sen's Three Principles in London"
+      ],
+      "takeaway": "Unlike Meiji Japan's swift elite transition, China's modernisation involved protracted social revolution.",
+      "examFact": "After 1978, Deng Xiaoping shifted China toward market-oriented reforms and Special Economic Zones.",
+      "bigSixTag": "continuity_change"
+    }
+  ],
+  "meanwhileWorld": [
+    {
+      "id": "c11-mod-mw-01",
+      "anchorTitle": "Meiji Restoration & 1872 Railway Opening",
+      "anchorYearLabel": "1868–1872 CE",
+      "anchorRegion": "Tokyo, Japan",
+      "prompt": "Between 1868 and 1872, as Meiji Japan opened its first railway, what empire was proclaimed in Europe?",
+      "contemporaryMatch": "Bismarck proclaims the German Empire at Versailles (1871) following Prussian wars",
+      "distractors": [
+        "Constantine introduces the Roman gold solidus",
+        "Genghis Khan convenes the 1206 quriltai",
+        "Tang monks print the 868 CE Diamond Sutra"
+      ],
+      "takeaway": "Meiji jurists studied Bismarck's 1871 Germany directly when drafting Japan's 1889 Constitution.",
+      "examFact": "The Iwakura Mission (1871–73) toured the US and Europe to compare constitutions, schools, and factories.",
+      "bigSixTag": "significance"
+    },
+    {
+      "id": "c11-mod-mw-02",
+      "anchorTitle": "Beijing May Fourth Movement",
+      "anchorYearLabel": "May 1919 CE",
+      "anchorRegion": "Beijing, China",
+      "prompt": "In spring 1919, as Beijing students protested Versailles in China, what shook Punjab in India?",
+      "contemporaryMatch": "Rowlatt Satyagraha protests meet martial-law censorship and the Amritsar tragedy",
+      "distractors": [
+        "James Hargreaves invents the Spinning Jenny",
+        "Uruk scribes invent proto-cuneiform clay tallies",
+        "Mabo v. Queensland overturns terra nullius"
+      ],
+      "takeaway": "Spring 1919 saw synchronized anti-imperialist mobilisations from Beijing and Cairo to Amritsar and Dublin.",
+      "examFact": "Both Chinese and Indian activists responded fiercely to broken post-WWI Allied promises.",
+      "bigSixTag": "perspective"
+    }
+  ],
+  "broadsheetForges": [
+    {
+      "id": "c11-mod-bf-01",
+      "prompt": "Assemble the October 1872 Tokyo railway inauguration bulletin.",
+      "correctHeadline": "Shimbashi–Yokohama Steam Line Opens Japan's First Railway",
+      "correctLocation": "Old Shimbashi Station, Tokyo",
+      "correctQuote": "Fixed clock timetables link capital merchants to Yokohama's port in 53 minutes.",
+      "headlineDistractors": [
+        "High Court Overturns Terra Nullius in Mabo",
+        "King Philip IV Summons 1302 Estates General"
+      ],
+      "locationDistractors": [
+        "New Echota, Georgia",
+        "Tabriz, Ilkhanid Persia"
+      ],
+      "quoteDistractors": [
+        "Cherokee Phoenix printed bilingual legal memorials.",
+        "Silver paiza tablets secured Yam relay horses."
+      ],
+      "takeaway": "The 1872 railway symbolised Meiji Japan's rapid adoption of industrial transport and clock time.",
+      "examFact": "Opened 14 October 1872 on 1067 mm gauge track.",
+      "bigSixTag": "significance"
+    },
+    {
+      "id": "c11-mod-bf-02",
+      "prompt": "Assemble the May 1919 Beijing student protest manifesto.",
+      "correctHeadline": "Peking Students Protest Versailles Decision on Shandong Sovereignty",
+      "correctLocation": "Tiananmen / Peking University, Beijing",
+      "correctQuote": "Reject foreign concessions and rebuild China with science and democracy.",
+      "headlineDistractors": [
+        "Cowasjee Davar Opens Bombay Cotton Mill",
+        "Martin Luther Posts Theses at Wittenberg"
+      ],
+      "locationDistractors": [
+        "Mainz, Rhine Valley",
+        "Arikamedu, Coromandel Coast"
+      ],
+      "quoteDistractors": [
+        "Hand-carved woodblocks pressed seven mulberry sheets.",
+        "Twin-handled amphorae carried Italian wine."
+      ],
+      "takeaway": "The 1919 May Fourth Movement linked anti-imperialist protest with modern vernacular literature and science.",
+      "examFact": "4 May 1919 catalysed both cultural reform and China's modern revolutionary politics.",
+      "bigSixTag": "cause_consequence"
+    }
+  ],
+  "dilemmaCards": [
+    {
+      "id": "c11-mod-dil-01",
+      "roleTitle": "1872 Meiji Education Planner",
+      "scenario": "Traditional scholars want Confucian classics kept solely for samurai elites, while industrialists need literate factory clerks and mechanics. What school system do you enact?",
+      "leftChoice": "Establish universal elementary schooling mixing civic ethics and modern science",
+      "rightChoice": "Restrict literacy exclusively to former samurai households",
+      "leftEffects": { "legitimacy": 16, "treasury": 14, "stability": 12 },
+      "rightEffects": { "legitimacy": -14, "treasury": -12, "stability": -10 },
+      "historicalPath": "left",
+      "takeaway": "Universal schooling enacted in 1872 pushed Japanese literacy dramatically upward within one generation.",
+      "examFact": "By 1900, primary school attendance in Japan approached near-universal levels for boys and girls.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c11-mod-dil-02",
+      "roleTitle": "1890s Meiji Diet Member (Tanaka Shozo)",
+      "scenario": "Toxic runoff from the Ashio copper mine poisons village rice paddies along the Watarase River, yet officials prize copper export cash. How do you respond?",
+      "leftChoice": "Champion affected farmers and demand pollution controls on industrial mines",
+      "rightChoice": "Suppress peasant petitions to protect mining profits",
+      "leftEffects": { "legitimacy": 16, "treasury": -4, "stability": 10 },
+      "rightEffects": { "legitimacy": -16, "treasury": 8, "stability": -14 },
+      "historicalPath": "left",
+      "takeaway": "MP Tanaka Shozo pioneered Japan's first modern anti-pollution campaign during rapid Meiji industrialisation.",
+      "examFact": "Industrial environmental struggles recurred after WWII until 1970s citizen action won strict laws.",
+      "bigSixTag": "perspective"
+    },
+    {
+      "id": "c11-mod-dil-03",
+      "roleTitle": "1978 Chinese Economic Planner",
+      "scenario": "Rigid collective communes stagnate while coastal cities lack foreign technology. What path do you test in 1978?",
+      "leftChoice": "Introduce household farm contracts and coastal Special Economic Zones",
+      "rightChoice": "Freeze all rural incentives and close ports to foreign trade",
+      "leftEffects": { "legitimacy": 12, "treasury": 18, "stability": 12 },
+      "rightEffects": { "legitimacy": -10, "treasury": -16, "stability": -10 },
+      "historicalPath": "left",
+      "takeaway": "Deng Xiaoping's 1978 reforms lifted hundreds of millions out of poverty while maintaining party governance.",
+      "examFact": "Four Modernisations targeted agriculture, industry, science/technology, and defence.",
+      "bigSixTag": "continuity_change"
+    }
+  ]
+}

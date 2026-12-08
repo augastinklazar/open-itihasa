@@ -1,0 +1,153 @@
+{
+  "chapterId": "c10-ch03-making-global-world",
+  "sources": [
+    {
+      "id": "src-c10-gw-coromandel-silver",
+      "title": "Coromandel Chintz Trade & 16th–18th Century Global Silver Corridors",
+      "type": "artifact",
+      "dateLabel": "c. 1545–1760 CE",
+      "origin": "Masulipatnam, Surat & Potosi–Manila Exchange",
+      "plateId": "calico-weaver-loom",
+      "excerpt": "Andean silver extracted at Potosi crossed the Atlantic and Pacific via Manila galleons to settle European deficits for Indian painted chintz, Bengal muslin, and Chinese porcelain—making Indian weavers central suppliers of early modern global commerce.",
+      "translationNote": "Clean-room museum synthesis linking Coromandel textile craftsmanship with transoceanic bullion flows.",
+      "provenance": "Coromandel textile trade ledgers & Metropolitan Museum / V&A mordant-dyed chintz collections.",
+      "sourceCitation": "K. N. Chaudhuri, The Trading World of Asia and the English East India Company (Cambridge University Press, 1978); Met Museum Acc. 1982.66.",
+      "reliabilityPrompt": "Why did American silver mined in Potosi end up circulating inside Mughal and South Indian textile markets?",
+      "biasIndicators": [
+        "European East India company ledgers focus on port prices while omitting rural weavers' household labour",
+        "Colonial bullion accounts obscure coercive mita mining labour at Potosi"
+      ],
+      "hotspots": [
+        {
+          "id": "hs-gw-loom",
+          "x": 235,
+          "y": 240,
+          "radius": 58,
+          "label": "Pit-Loom Textile Production",
+          "detail": "Indian artisans wove fine cottons whose fast madder-red and indigo dyes captured Southeast Asian, African, and European markets.",
+          "bigSix": "significance",
+          "clue": "Inspect the ground pit-loom cross-section on the left."
+        },
+        {
+          "id": "hs-gw-chintz",
+          "x": 610,
+          "y": 230,
+          "radius": 52,
+          "label": "Coromandel Chintz & Calico Acts",
+          "detail": "Demand for Indian chintz grew so strong in Europe that Britain passed the 1700 and 1721 Calico Acts to protect wool and silk guilds.",
+          "bigSix": "cause_consequence",
+          "clue": "Examine the floral chintz swatch and trade notes on the right."
+        }
+      ],
+      "bigSix": ["significance", "cause_consequence", "evidence"]
+    },
+    {
+      "id": "src-c10-gw-corn-laws-1846",
+      "title": "Repeal of the British Corn Laws & Global Grain Frontiers (1846–1890s)",
+      "type": "official_dispatch",
+      "dateLabel": "1846–1895 CE",
+      "origin": "London, North American Prairies & East Africa",
+      "plateId": "europe-1848-charter",
+      "excerpt": "After Parliament repealed the Corn Laws in 1846, cheap grain from newly cleared American, Russian, and Australian plains poured into British industrial cities—while British capital built global railways and steamship refrigerated cargo lines.",
+      "translationNote": "Clean-room synthesis of mid-19th-century trade policy and frontier ecology.",
+      "provenance": "British Parliamentary trade debates (1846) and late 19th-century shipping records.",
+      "sourceCitation": "Parliamentary Papers on the Corn Laws Repeal (1846); Eric Hobsbawm, The Age of Capital 1848–1875 (1975).",
+      "reliabilityPrompt": "How did cheaper bread for factory towns in Britain trigger land clearing and migration across three other continents?",
+      "biasIndicators": [
+        "Free-trade speeches celebrated consumer savings while ignoring British farm displacement and overseas indigenous land loss",
+        "Imperial statistics recorded railway mileage while overlooking coerced labour on frontier mines"
+      ],
+      "hotspots": [
+        {
+          "id": "hs-gw-1848-trade",
+          "x": 580,
+          "y": 270,
+          "radius": 50,
+          "label": "Mid-Century Economic Restructuring",
+          "detail": "Between 1834 tariff removals and 1848 upheaval, industrial markets linked European factory cities with overseas food frontiers.",
+          "bigSix": "cause_consequence",
+          "clue": "Check the mid-19th-century chronology column on the right."
+        }
+      ],
+      "bigSix": ["cause_consequence", "continuity_change"]
+    },
+    {
+      "id": "src-c10-gw-depression-bretton",
+      "title": "1929 Depression Price Crash & 1944 Bretton Woods Final Act",
+      "type": "official_dispatch",
+      "dateLabel": "1929–1944 CE",
+      "origin": "Calcutta, Rural India & Bretton Woods (New Hampshire)",
+      "plateId": "europe-1848-charter",
+      "excerpt": "Between 1928 and 1934, Indian wheat and raw jute prices fell by roughly 50 percent, yet fixed colonial revenue forced peasants to liquidate family gold. In July 1944, 44 Allied nations met at Bretton Woods to create the IMF and World Bank for exchange stability and reconstruction.",
+      "translationNote": "Clean-room economic comparison contrasting colonial Depression distress with 1944 post-war monetary architecture.",
+      "provenance": "Reserve Bank / Colonial Agricultural Price Returns (1929–34) & Bretton Woods Conference Final Act (1944).",
+      "sourceCitation": "United Nations Monetary and Financial Conference Final Act, Bretton Woods, July 1944 (FRASER / IMF Archives); Dietmar Rothermund, India in the Great Depression (1992).",
+      "reliabilityPrompt": "Why did industrialised creditor nations dominate IMF and World Bank voting in 1944 while newly independent countries formed the G-77?",
+      "biasIndicators": [
+        "Macroeconomic tables at Bretton Woods reflected Allied industrial priorities rather than colonised agrarian producers",
+        "Colonial trade reports praised gold exports from India as 'recovery' while masking rural indebtedness"
+      ],
+      "hotspots": [
+        {
+          "id": "hs-gw-charter-order",
+          "x": 240,
+          "y": 220,
+          "radius": 52,
+          "label": "Institutional Architecture",
+          "detail": "Just as 19th-century charters designed constitutional rules, 1944 Bretton Woods rules set pegged exchange rates and voting quotas.",
+          "bigSix": "evidence",
+          "clue": "Inspect the structured institutional diagram on the left."
+        }
+      ],
+      "bigSix": ["evidence", "perspective", "cause_consequence"]
+    }
+  ],
+  "corroborations": [
+    {
+      "id": "corr-c10-gw-columbian",
+      "prompt": "Compare pre-modern trade flows with post-1492 global markets to test a common claim about early globalisation.",
+      "sourceIds": ["src-c10-gw-coromandel-silver", "src-c10-gw-corn-laws-1846"],
+      "claim": "Before 19th-century steamships, Asia and the Americas were completely isolated from each other and from world trade.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Refuted: Pre-modern Silk Roads carried textiles and cowries across Afro-Eurasia, and after 1492 American silver and crops reshaped Asian and European diets and markets.",
+          "isCorrect": true,
+          "feedback": "Accurate synthesis! Crops like potatoes and chillies plus Potosi silver knit the Americas and Asia together centuries before steamships.",
+          "bigSixTag": "continuity_change"
+        },
+        {
+          "id": "opt-b",
+          "text": "Confirmed: Chillies, potatoes, and maize grew in South Asia throughout the Harappan era.",
+          "isCorrect": false,
+          "feedback": "Anachronistic. Those crops originated in the Americas and entered Afro-Eurasian agriculture after 1492.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "CBSE-Board-10"
+    },
+    {
+      "id": "corr-c10-gw-depression",
+      "prompt": "Evaluate how the 1929 Great Depression affected rural India compared with official colonial export summaries.",
+      "sourceIds": ["src-c10-gw-depression-bretton", "src-c10-gw-coromandel-silver"],
+      "claim": "India's export of gold during 1931–34 proved that Indian villagers prospered during the Great Depression.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Refuted: Crop prices halved while taxes and debts stayed fixed, forcing distressed peasants to sell family gold savings.",
+          "isCorrect": true,
+          "feedback": "Spot on! Historians and economists like J.M. Keynes noted that distress gold exports from India helped stabilise Britain's recovery at rural expense.",
+          "bigSixTag": "perspective"
+        },
+        {
+          "id": "opt-b",
+          "text": "Confirmed: Colonial authorities cancelled all agricultural land revenue in 1930.",
+          "isCorrect": false,
+          "feedback": "Incorrect. Refusal to lower rigid revenue demands fueled rural support for Gandhi's Civil Disobedience Movement.",
+          "bigSixTag": "cause_consequence"
+        }
+      ],
+      "examTag": "SEIXAS-PERSPECTIVES"
+    }
+  ]
+}

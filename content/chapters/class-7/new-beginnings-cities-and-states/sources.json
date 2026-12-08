@@ -1,0 +1,132 @@
+{
+  "chapterId": "c7-p1-ch04-new-beginnings",
+  "sources": [
+    {
+      "id": "src-c7-nb-pgw-strata",
+      "title": "Hastinapur & Kashi Ceramic Sequence: PGW to Urban NBPW Transition",
+      "type": "artifact",
+      "dateLabel": "c. 1000–300 BCE",
+      "origin": "Hastinapura, Kashi & Kaushambi (Ganga Plain)",
+      "plateId": "vedic-pgw-kashi-jar",
+      "excerpt": "Excavated stratigraphic columns across the Ganga basin show rural Painted Grey Ware (PGW) strata giving way around 600 BCE to shiny Northern Black Polished Ware (NBPW), baked-brick fortifications, and ring wells.",
+      "translationNote": "Archaeological synthesis of ASI Upper and Middle Ganga excavations.",
+      "provenance": "ASI excavations at Hastinapura (1950–52) and Kaushambi / Kashi.",
+      "sourceCitation": "B. B. Lal, Ancient India Nos. 10–11 (ASI, 1954–55); A. Ghosh, The City in Early Historical India (IIAS, 1973).",
+      "reliabilityPrompt": "Why do archaeologists treat the shift from PGW to NBPW strata, ring wells, and ramparts as proof of a 'Second Urbanisation'?",
+      "biasIndicators": [
+        "Baked-brick ramparts survive clearly, whereas timber houses and thatched roofs decay.",
+        "Literary lists of 16 Mahajanapadas come from northern Buddhist and Jain texts, giving less detail on southern chiefdoms."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-nb-pgw",
+          "x": 250,
+          "y": 240,
+          "radius": 50,
+          "label": "Early Iron Age PGW Horizon",
+          "detail": "Fine grey tableware linked to early Janapadas before full urban fortifications expanded.",
+          "bigSix": "continuity_change",
+          "clue": "Track the shift from rural settlements to walled towns."
+        },
+        {
+          "id": "hs-nb-nbpw",
+          "x": 580,
+          "y": 290,
+          "radius": 52,
+          "label": "NBPW Urban Stratum",
+          "detail": "Mirror-gloss Northern Black Polished Ware, soakage ring wells, and brick walls mark dense cities c. 600–200 BCE.",
+          "bigSix": "evidence",
+          "clue": "Note sanitation ring wells appearing inside growing towns."
+        }
+      ],
+      "bigSix": ["evidence", "continuity_change"]
+    },
+    {
+      "id": "src-c7-nb-iron-coin",
+      "title": "Iron Ploughshare, Silver Punch-Marked Karshapana & River Barge",
+      "type": "coin",
+      "dateLabel": "c. 600–321 BCE",
+      "origin": "Middle Ganga Plain & Singhbhum Ore Belt",
+      "plateId": "magadha-iron-ganga",
+      "excerpt": "Forged iron ploughshares tilled dense Ganga alluvium while standardized silver punch-marked karshapana coins and river boats integrated the sixteen Mahajanapadas into busy trade arteries.",
+      "translationNote": "Numismatic and archaeometallurgical reconstruction of early historic state economies.",
+      "provenance": "Middle Ganga silver karshapana hoards and Singhbhum slag surveys.",
+      "sourceCitation": "P. L. Gupta & T. R. Hardaker, Indian Silver Punchmarked Coins (IIRNS, 1985).",
+      "reliabilityPrompt": "How did introducing silver punch-marked coins change tax collection and urban markets compared to pure grain barter?",
+      "biasIndicators": [
+        "Silver coins survive in merchant hoards; daily village small-change often still used barter or copper tokens."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-nb-coin",
+          "x": 200,
+          "y": 195,
+          "radius": 40,
+          "label": "Silver Karshapana Coin",
+          "detail": "Cut silver pieces stamped with regional state and guild marks eased trade across borders.",
+          "bigSix": "cause_consequence",
+          "clue": "Coins allowed portable wealth and salaried soldiers."
+        },
+        {
+          "id": "hs-nb-plough",
+          "x": 430,
+          "y": 335,
+          "radius": 42,
+          "label": "Socketed Iron Ploughshare",
+          "detail": "Iron blades broke heavy wet clay soils, enabling double-cropping and rice surpluses.",
+          "bigSix": "cause_consequence",
+          "clue": "Surplus food freed craftspeople to live in walled cities."
+        }
+      ],
+      "bigSix": ["cause_consequence", "evidence"]
+    }
+  ],
+  "corroborations": [
+    {
+      "id": "corr-c7-nb-01",
+      "prompt": "How did Gana-Sanghas like the Vajji confederacy at Vaishali differ politically from monarchies like Magadha and Kosala?",
+      "sourceIds": ["src-c7-nb-pgw-strata", "src-c7-nb-iron-coin"],
+      "claim": "The 16 Mahajanapadas experimented with both hereditary monarchies and collective clan republics.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Gana-Sanghas governed through assemblies of clan heads debating and voting together, whereas monarchies concentrated power in a hereditary king.",
+          "isCorrect": true,
+          "feedback": "Correct! Vaishali (Vajji) and Malla ran collective assembly governance alongside neighbouring monarchies.",
+          "bigSixTag": "continuity_change"
+        },
+        {
+          "id": "opt-b",
+          "text": "Gana-Sanghas banned all trade and agriculture inside fortified cities.",
+          "isCorrect": false,
+          "feedback": "Incorrect. Vaishali was a prosperous commercial and urban hub along northern trade routes.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "NCF-C1.3"
+    },
+    {
+      "id": "corr-c7-nb-02",
+      "prompt": "Why do historians link iron metallurgy directly to India's 'Second Urbanisation' around 600 BCE?",
+      "sourceIds": ["src-c7-nb-iron-coin"],
+      "claim": "Iron axes and ploughshares unlocked forested alluvial plains, generating agrarian surpluses for towns.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Stronger iron axes cleared dense Ganga forests and iron ploughshares boosted crop surpluses that fed non-farming artisans, merchants, and administrators.",
+          "isCorrect": true,
+          "feedback": "Exact! Surplus grain plus river transport and punch-marked coinage sustained a new wave of cities.",
+          "bigSixTag": "cause_consequence"
+        },
+        {
+          "id": "opt-b",
+          "text": "People built entire multistory skyscrapers out of solid cast iron.",
+          "isCorrect": false,
+          "feedback": "Incorrect. Urban houses used mud-brick, baked brick, and timber; iron transformed farming tools and weapons.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "UPSC-Foundation"
+    }
+  ]
+}

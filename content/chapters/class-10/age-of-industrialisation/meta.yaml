@@ -1,0 +1,46 @@
+id: "c10-ch04-age-of-industrialisation"
+slug: "age-of-industrialisation"
+grade: 10
+book: "India and the Contemporary World-II"
+chapterNumber: "Ch. 4"
+title: "The Age of Industrialisation"
+subtitle: "Proto-Industrial Guilds, Steam Factories, Indian Weavers & Bombay Mills (1730–1940)"
+theme: "Livelihoods, Economies and Societies"
+era: "1730 CE to 1940 CE"
+yearRange: [1730, 1940]
+region: "Britain & Colonial India"
+syllabus_track: "ncf_se_2026"
+edition_status: "active"
+statusNote: "Periodic Assessment Only: assessed in internal school periodic assessments and not in the Year-End Board Examination."
+competencies:
+  - "CBSE-10-H4"
+  - "SEIXAS-CAUSE"
+archetypes:
+  - "source-detective"
+  - "timeline"
+  - "retrieval"
+bigSixFocus:
+  - "cause_consequence"
+  - "continuity_change"
+  - "evidence"
+  - "perspective"
+plateIds:
+  - "calico-weaver-loom"
+  - "print-vernacular-broadsheet"
+estimatedMinutes: 35
+examTags:
+  - "CBSE-Periodic-Assessment-Only"
+citations:
+  - title: "Calico Acts (1700 & 1721) and East India Company Bengal Textile Despatches"
+    authorOrBody: "Parliament of Great Britain & Fort William Commercial Department"
+    archiveOrPublisher: "National Archives of India & The National Archives (UK)"
+    yearOrEdition: "1700–1793"
+    url: "https://www.nationalarchives.gov.in/"
+  - title: "The Origins of the Industrial Revolution and Indian Cotton Trade"
+    authorOrBody: "Tirthankar Roy / Giorgio Riello"
+    archiveOrPublisher: "Cambridge University Press & Oxford University Press"
+    yearOrEdition: "2010 / 2013"
+  - title: "Report of the Indian Industrial Commission (1916–1918)"
+    authorOrBody: "Sir Thomas Holland (Chair) & Madan Mohan Malaviya"
+    archiveOrPublisher: "Superintendent Government Printing, Calcutta / National Archives of India"
+    yearOrEdition: "1918"

@@ -1,0 +1,423 @@
+{
+  "chapterId": "c10-ch01-nationalism-europe",
+  "version": "2026-27.4",
+  "crossChapterLinks": [
+    {
+      "chapterId": "c10-ch02-nationalism-india",
+      "grade": 10,
+      "slug": "nationalism-in-india",
+      "title": "Nationalism in India",
+      "relation": "Contrasts European dynastic wars of unification with India's anti-colonial mass Satyagraha."
+    },
+    {
+      "chapterId": "c10-ch05-print-culture",
+      "grade": 10,
+      "slug": "print-culture-modern-world",
+      "title": "Print Culture and the Modern World",
+      "relation": "Shows how broadsheets and pamphlets carried 1789 and 1848 revolutionary debates across borders."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c10-eu-lesson-0",
+      "chapterId": "c10-ch01-nationalism-europe",
+      "grade": 10,
+      "slug": "rise-of-nationalism-in-europe",
+      "lessonIndex": 0,
+      "kind": "concept",
+      "title": "1789 Citizens, Napoleon & the Vienna Reset",
+      "subtitle": "How popular sovereignty collided with restored European monarchies",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1789–1831 CE",
+        "region": "Paris, Vienna & Northern Italy",
+        "yearsAgoLabel": "About 235 years ago",
+        "hookQuestion": "How did one declaration in Paris turn subjects of kings into citizens of a nation?"
+      },
+      "blocks": [
+        {
+          "id": "c10-eu-l0-b1",
+          "kind": "story-beat",
+          "heading": "When Citizens Replaced Royal Subjects",
+          "body": "Before 1789, European empires bound diverse peoples by loyalty to a crown, not shared nationality. In August 1789, France's Declaration of Rights proclaimed that sovereignty belongs to the nation. Tricolour flags, a single constitution, and metric weights soon turned scattered provinces into one civic community.",
+          "glossaryTerms": ["Popular Sovereignty", "Nation-State"],
+          "audioNarration": "Before 1789, European empires bound diverse peoples by loyalty to a crown, not shared nationality. In August 1789, France's Declaration of Rights proclaimed that sovereignty belongs to the nation. Tricolour flags, a single constitution, and metric weights soon turned scattered provinces into one civic community."
+        },
+        {
+          "id": "c10-eu-l0-b2",
+          "kind": "story-beat",
+          "heading": "Napoleon's Code and Metternich's 1815 Treaty",
+          "body": "Napoleon's 1804 Civil Code abolished feudal dues across conquered lands, yet French taxes and army drafts provoked resistance. After Napoleon fell in 1815, conservative powers met at the Treaty of Vienna under Metternich, restoring kings and censoring critics. Exiled idealists like Giuseppe Mazzini formed secret clubs instead.",
+          "glossaryTerms": ["Treaty of Vienna", "Conservatism"],
+          "audioNarration": "Napoleon's 1804 Civil Code abolished feudal dues across conquered lands, yet French taxes and army drafts provoked resistance. After Napoleon fell in 1815, conservative powers met at the Treaty of Vienna under Metternich, restoring kings and censoring critics. Exiled idealists like Giuseppe Mazzini formed secret clubs instead."
+        },
+        {
+          "id": "c10-eu-l0-voice1",
+          "kind": "primary-voice",
+          "speaker": "French Declaration of the Rights of Man and of the Citizen",
+          "dateLabel": "26 August 1789",
+          "originalQuote": "The principle of all sovereignty resides essentially in the nation; no body and no individual may exercise authority that does not flow expressly from it.",
+          "plainEnglish": "Government power comes from the people as a civic nation, not from a king's inherited bloodline.",
+          "whyItMatters": "This single principle inspired constitutional revolts across Europe for the next century—even though women and poor citizens still had to fight for equal voting rights."
+        },
+        {
+          "id": "c10-eu-l0-qc1",
+          "kind": "quick-check",
+          "question": "What was the main goal of the European powers at the 1815 Treaty of Vienna?",
+          "options": [
+            "To restore conservative monarchies and undo Napoleonic territorial changes",
+            "To elect a single European parliament at Frankfurt",
+            "To grant universal voting rights to every colony"
+          ],
+          "answer": "To restore conservative monarchies and undo Napoleonic territorial changes",
+          "encouragingFeedback": "Spot on! Led by Austrian Chancellor Metternich, the 1815 Vienna settlement rebuilt conservative monarchies across Europe.",
+          "examPrecisionNote": "Board Key: 1815 Treaty of Vienna restored the Bourbon monarchy in France and kept Italy and Germany politically fragmented."
+        }
+      ],
+      "retentionPrompt": "Spot a 1815 anachronism and connect French civic ideals to European conservatism.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c10-eu-tg-02"
+        },
+        {
+          "type": "meanwhile-world",
+          "cardId": "c10-eu-mw-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c10-eu-l0-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "The 1789 French Revolution shifted legitimacy from hereditary monarchs to citizen-based nation-states.",
+          "Napoleon's 1804 Civil Code standardized laws and ended feudal dues while sparking resentment over taxes and conscription.",
+          "The 1815 Treaty of Vienna restored conservative monarchies, driving nationalists like Giuseppe Mazzini underground."
+        ],
+        "examPrecisionNote": "Exam Distinction: Mazzini founded Young Italy (Marseilles, 1831) and Young Europe (Berne, 1833) to champion democratic republics."
+      }
+    },
+    {
+      "id": "c10-eu-lesson-1",
+      "chapterId": "c10-ch01-nationalism-europe",
+      "grade": 10,
+      "slug": "rise-of-nationalism-in-europe",
+      "lessonIndex": 1,
+      "kind": "concept",
+      "title": "Zollverein & the 1848 Frankfurt Charter",
+      "subtitle": "Why economic unity advanced while liberal parliaments hit royal resistance",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1834–1849 CE",
+        "region": "German Confederation & Frankfurt",
+        "yearsAgoLabel": "About 178 years ago",
+        "hookQuestion": "Why did merchants celebrate a customs union in 1834 while Frankfurt's elected deputies failed in 1849?"
+      },
+      "blocks": [
+        {
+          "id": "c10-eu-l1-b1",
+          "kind": "story-beat",
+          "heading": "Markets Unite Before Parliaments",
+          "body": "In the 1830s, a merchant travelling from Hamburg to Nuremberg crossed thirty-nine states with eleven different tariffs and currencies. In 1834, Prussia led the Zollverein customs union, erasing internal border duties and boosting railways. Economic unity made political unity look practical and urgent.",
+          "glossaryTerms": ["Zollverein"],
+          "audioNarration": "In the 1830s, a merchant travelling from Hamburg to Nuremberg crossed thirty-nine states with eleven different tariffs and currencies. In 1834, Prussia led the Zollverein customs union, erasing internal border duties and boosting railways. Economic unity made political unity look practical and urgent."
+        },
+        {
+          "id": "c10-eu-l1-b2",
+          "kind": "story-beat",
+          "heading": "The 1848 Paulskirche Assembly and Its Limits",
+          "body": "When food shortages and Paris uprisings shook Europe in 1848, 831 elected deputies gathered in Frankfurt's Paulskirche to draft a German constitution. Yet King Friedrich Wilhelm IV refused an elected crown in 1849, troops dispersed the assembly, and women activists remained excluded from voting.",
+          "glossaryTerms": ["Paulskirche", "Suffrage"],
+          "audioNarration": "When food shortages and Paris uprisings shook Europe in 1848, 831 elected deputies gathered in Frankfurt's Paulskirche to draft a German constitution. Yet King Friedrich Wilhelm IV refused an elected crown in 1849, troops dispersed the assembly, and women activists remained excluded from voting."
+        },
+        {
+          "id": "c10-eu-l1-lens1",
+          "kind": "artifact-lens",
+          "title": "Inspect the 1848 Frankfurt Paulskirche Charter",
+          "plateId": "europe-1848-charter",
+          "intro": "Examine the bicameral parliament boxes, fundamental rights catalogue, and 1848 gender footnote.",
+          "pins": [
+            {
+              "id": "pin-eu-bicameral",
+              "x": 240,
+              "y": 212,
+              "label": "Volkshaus & Staatenhaus",
+              "insight": "The 28 March 1849 charter combined a popularly elected lower chamber with a federal upper chamber.",
+              "examNote": "831 deputies convened on 18 May 1848 in St. Paul's Church, Frankfurt."
+            },
+            {
+              "id": "pin-eu-rights",
+              "x": 240,
+              "y": 296,
+              "label": "Grundrechte (Fundamental Rights)",
+              "insight": "Guaranteed equality before the law, press freedom, jury trials, and abolition of feudal privileges.",
+              "examNote": "Directly influenced Germany's 1919 Weimar and 1949 Basic Law constitutions."
+            },
+            {
+              "id": "pin-eu-women",
+              "x": 585,
+              "y": 432,
+              "label": "Gallery Without Suffrage",
+              "insight": "Women formed political associations and newspapers in 1848 yet were admitted only as silent observers.",
+              "examNote": "Key CBSE question on liberal nationalism's blind spot toward women's suffrage."
+            }
+          ]
+        },
+        {
+          "id": "c10-eu-l1-qc1",
+          "kind": "quick-check",
+          "question": "Why did the 1848 Frankfurt Parliament lose support among workers and fail in 1849?",
+          "options": [
+            "Middle-class deputies resisted artisan demands while Prussian troops backed the king's refusal of the crown",
+            "Austria and Russia ratified the Frankfurt Constitution immediately",
+            "The Zollverein banned railway lines across Prussia"
+          ],
+          "answer": "Middle-class deputies resisted artisan demands while Prussian troops backed the king's refusal of the crown",
+          "encouragingFeedback": "Exact! Losing working-class backing left the assembly defenseless when Prussian and Austrian armies intervened.",
+          "examPrecisionNote": "Contrast 1848 liberal weakness with Prussian state strength under Bismarck after 1862."
+        }
+      ],
+      "retentionPrompt": "Catch an 1848 media glitch and weigh a Frankfurt deputy's dilemma.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c10-eu-tg-01"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c10-eu-dil-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c10-eu-l1-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Prussia's 1834 Zollverein customs union erased internal tariffs across German states before political unity.",
+          "In 1848–49, 831 deputies in Frankfurt's Paulskirche passed a constitution with fundamental rights.",
+          "King Friedrich Wilhelm IV rejected the crown, military force ended the parliament, and women remained denied suffrage."
+        ],
+        "examPrecisionNote": "Board Focus: Know both economic liberalism (free markets, Zollverein) and political limits (exclusion of women and poor workers)."
+      }
+    },
+    {
+      "id": "c10-eu-lesson-2",
+      "chapterId": "c10-ch01-nationalism-europe",
+      "grade": 10,
+      "slug": "rise-of-nationalism-in-europe",
+      "lessonIndex": 2,
+      "kind": "concept",
+      "title": "Unification of Italy, Germany & Balkan Rivalries",
+      "subtitle": "How statecraft and war built empires—and turned nationalism explosive by 1914",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1859–1914 CE",
+        "region": "Turin, Versailles & the Balkans",
+        "yearsAgoLabel": "About 155 years ago",
+        "hookQuestion": "How did conservatives hijack nationalism after 1848 to build unified monarchies in Italy and Germany?"
+      },
+      "blocks": [
+        {
+          "id": "c10-eu-l2-b1",
+          "kind": "story-beat",
+          "heading": "Cavour, Garibaldi, and Bismarck's Wars",
+          "body": "After 1848, conservative statesmen led unification. In Italy, Count Cavour allied Piedmont with France against Austria while Giuseppe Garibaldi marched volunteers north, crowning Victor Emmanuel II in 1861. In Germany, Otto von Bismarck fought Denmark, Austria, and France, proclaiming the German Empire at Versailles in 1871.",
+          "glossaryTerms": ["Realpolitik", "Unification"],
+          "audioNarration": "After 1848, conservative statesmen led unification. In Italy, Count Cavour allied Piedmont with France against Austria while Giuseppe Garibaldi marched volunteers north, crowning Victor Emmanuel II in 1861. In Germany, Otto von Bismarck fought Denmark, Austria, and France, proclaiming the German Empire at Versailles in 1871."
+        },
+        {
+          "id": "c10-eu-l2-map1",
+          "kind": "map-story",
+          "title": "Revolutions & Unification Corridors (1789–1914)",
+          "basemap": "world-trade-routes",
+          "intro": "Trace how revolutionary ideas moved from Paris and Frankfurt before state power shifted to Turin, Berlin, and the Balkans.",
+          "layers": [
+            {
+              "id": "eu-centres",
+              "label": "European Nation-Building Nodes",
+              "caption": "Paris (1789), Vienna (1815), Frankfurt (1848), Turin (1861), and Sarajevo (1914).",
+              "showPoints": true,
+              "showRoutes": true
+            }
+          ],
+          "points": [
+            {
+              "id": "mp-eu-frankfurt",
+              "name": "Frankfurt am Main (1848–1849)",
+              "lat": 50.1109,
+              "lon": 8.6821,
+              "category": "monument",
+              "era": "1848 Liberal Revolution",
+              "year": 1848,
+              "description": "Paulskirche site where 831 deputies drafted the 1849 German constitution.",
+              "plateId": "europe-1848-charter"
+            },
+            {
+              "id": "mp-eu-turin",
+              "name": "Turin / Piedmont-Sardinia (1861)",
+              "lat": 45.0703,
+              "lon": 7.6869,
+              "category": "capital",
+              "era": "Italian Unification",
+              "year": 1861,
+              "description": "Kingdom of Piedmont-Sardinia anchor for Cavour's 1861 Italian unification."
+            },
+            {
+              "id": "mp-eu-sarajevo",
+              "name": "Sarajevo / Balkans (1914)",
+              "lat": 43.8563,
+              "lon": 18.4131,
+              "category": "settlement",
+              "era": "Balkan Nationalism",
+              "year": 1914,
+              "description": "Balkan flashpoint where rival Slavic claims and imperial alliances ignited WWI."
+            }
+          ],
+          "routes": [
+            {
+              "id": "rt-eu-1848-wave",
+              "name": "1848 Revolutionary Diffusion Corridor",
+              "kind": "overland",
+              "coordinates": [
+                [2.3522, 48.8566],
+                [8.6821, 50.1109],
+                [16.3738, 48.2082],
+                [9.19, 45.4642]
+              ],
+              "era": "1848 CE",
+              "commodities": ["Constitutional Pamphlets"],
+              "description": "Corridor linking 1848 uprisings from Paris through Frankfurt and Vienna to northern Italy."
+            }
+          ]
+        },
+        {
+          "id": "c10-eu-l2-b2",
+          "kind": "story-beat",
+          "heading": "Allegories and the Balkan Powder Keg",
+          "body": "New states forged loyalty using symbols: Marianne's red cap in France, Germania's oak-leaf crown along the Rhine, and folk songs collected by the Grimm brothers. Yet after 1871, nationalism narrowed into aggressive rivalry. In the Ottoman Balkans, competing ethnic claims pulled Great Powers into World War I.",
+          "glossaryTerms": ["Allegory", "Balkans"],
+          "audioNarration": "New states forged loyalty using symbols: Marianne's red cap in France, Germania's oak-leaf crown along the Rhine, and folk songs collected by the Grimm brothers. Yet after 1871, nationalism narrowed into aggressive rivalry. In the Ottoman Balkans, competing ethnic claims pulled Great Powers into World War I."
+        },
+        {
+          "id": "c10-eu-l2-qc1",
+          "kind": "quick-check",
+          "question": "How did Germany's unification in January 1871 differ from the 1848 Frankfurt plan?",
+          "options": [
+            "Prussian Prime Minister Otto von Bismarck unified Germany via three wars and crowned Wilhelm I at Versailles",
+            "German peasants elected Giuseppe Garibaldi in Rome",
+            "Austria annexed Prussia after abolishing the Zollverein"
+          ],
+          "answer": "Prussian Prime Minister Otto von Bismarck unified Germany via three wars and crowned Wilhelm I at Versailles",
+          "encouragingFeedback": "Correct! Bismarck defeated Denmark, Austria, and France over seven years to proclaim the German Empire at Versailles.",
+          "examPrecisionNote": "Key Dates: Italy united under Victor Emmanuel II (March 1861); German Empire proclaimed at Versailles (18 January 1871)."
+        }
+      ],
+      "retentionPrompt": "Compare 1871 Europe with Meiji Japan and build an 1861 Italian broadsheet.",
+      "retentionCards": [
+        {
+          "type": "meanwhile-world",
+          "cardId": "c10-eu-mw-02"
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c10-eu-bf-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c10-eu-l2-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Count Cavour's diplomacy and Garibaldi's volunteers united Italy under Victor Emmanuel II in 1861 (Rome added 1870–71).",
+          "Otto von Bismarck unified Germany through three Prussian wars, crowning Wilhelm I at Versailles on 18 January 1871.",
+          "National allegories (Marianne, Germania) built belonging, while Balkan nationalism interlocked with Great Power alliances toward 1914."
+        ],
+        "examPrecisionNote": "Also remember Britain's 'strange case': parliamentary Act of Union (1707) forged Great Britain gradually rather than via sudden revolution."
+      }
+    },
+    {
+      "id": "c10-eu-lesson-3",
+      "chapterId": "c10-ch01-nationalism-europe",
+      "grade": 10,
+      "slug": "rise-of-nationalism-in-europe",
+      "lessonIndex": 3,
+      "kind": "synthesis",
+      "title": "Chapter Synthesis Lab: Charters vs. Blood and Iron",
+      "subtitle": "Corroborate 1789–1871 sources and trace how nationalism transformed from civic liberty to rivalry",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1789–1914 CE",
+        "region": "Europe & Global Empires",
+        "yearsAgoLabel": "1789 to 1914 CE",
+        "hookQuestion": "Did nationalism in Europe become more democratic or more state-controlled between 1789 and 1914?"
+      },
+      "blocks": [
+        {
+          "id": "c10-eu-l3-b1",
+          "kind": "story-beat",
+          "heading": "Two Faces of European Nationalism",
+          "body": "Over a single century, nationalism shifted shape twice. First it challenged dynastic kings through citizen declarations, folk culture, and the 1848 Frankfurt Parliament. Later, Bismarck and Cavour harnessed nationalism to build powerful states—a turn that sharpened imperial competition in the Balkans and overseas colonies.",
+          "glossaryTerms": ["Nation-State", "Realpolitik"],
+          "audioNarration": "Over a single century, nationalism shifted shape twice. First it challenged dynastic kings through citizen declarations, folk culture, and the 1848 Frankfurt Parliament. Later, Bismarck and Cavour harnessed nationalism to build powerful states—a turn that sharpened imperial competition in the Balkans and overseas colonies."
+        },
+        {
+          "id": "c10-eu-l3-flow1",
+          "kind": "cause-flow",
+          "title": "From Citizen Revolts to 1914 Imperial Clash",
+          "steps": [
+            {
+              "stage": "Cause",
+              "label": "1789 Sovereignty & 1815 Reaction",
+              "detail": "French civic rights clashed with Metternich's Vienna settlement, inspiring liberal and Romantic movements."
+            },
+            {
+              "stage": "Turning Point",
+              "label": "1848 Defeat & 1861–1871 Statecraft",
+              "detail": "When Frankfurt's parliament fell, Cavour and Bismarck achieved unification through diplomacy and military victory."
+            },
+            {
+              "stage": "Outcome",
+              "label": "1914 Balkan Flashpoint",
+              "detail": "Competitive nationalism and Great Power alliances turned local Balkan struggles into global war."
+            }
+          ]
+        },
+        {
+          "id": "c10-eu-l3-qc1",
+          "kind": "quick-check",
+          "question": "Which causal sequence best explains how Europe moved from the 1815 Vienna order to unified nation-states?",
+          "options": [
+            "Zollverein market integration (1834) → 1848 parliamentary failure → Cavour & Bismarck state-led unification (1861–1871)",
+            "1871 Versailles proclamation → 1815 Treaty of Vienna → 1789 Declaration",
+            "Balkan War (1914) → 1834 Zollverein → 1848 Paulskirche"
+          ],
+          "answer": "Zollverein market integration (1834) → 1848 parliamentary failure → Cavour & Bismarck state-led unification (1861–1871)",
+          "encouragingFeedback": "Locked in! Tracing that exact pivot from market integration and 1848 liberal defeat to 1861–71 statecraft unlocks the whole chapter.",
+          "examPrecisionNote": "Cross-Link: Compare European nation-building with India's inclusive anti-colonial struggle in Class 10 Ch. 2."
+        }
+      ],
+      "retentionPrompt": "Test your source corroboration, assemble the 1849 charter dispatch, and trace the Zollverein domino chain.",
+      "retentionCards": [
+        {
+          "type": "bias-decoder",
+          "cardId": "corr-c10-eu-1848-1871"
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c10-eu-bf-01"
+        },
+        {
+          "type": "domino-chain",
+          "cardId": "c10-eu-dc-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c10-eu-l3-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Popular sovereignty (1789) and customs unions (1834 Zollverein) laid social and economic foundations for nation-states.",
+          "The 1848 liberal revolutions failed militarily, shifting unification to Cavour (1861) and Bismarck (1871).",
+          "Post-1871 imperial rivalry in the Balkans transformed nationalism from a unifying ideal into a trigger for World War I."
+        ],
+        "examPrecisionNote": "CBSE Essay Tip: Always cite exact years—1789, 1804, 1815, 1834, 1848–49, 1861, 1871, and 1914—when tracing Europe's arc."
+      }
+    }
+  ]
+}

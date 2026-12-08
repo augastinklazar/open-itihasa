@@ -1,0 +1,493 @@
+{
+  "chapterId": "c8-p1-ch04-colonial-era",
+  "version": "2026-27.4",
+  "crossChapterLinks": [
+    {
+      "chapterId": "c8-p1-ch03-rise-of-marathas",
+      "grade": 8,
+      "slug": "rise-of-the-marathas",
+      "title": "The Rise of the Marathas",
+      "relation": "Contrasts indigenous 18th-century Swarajya with East India Company paramountcy."
+    },
+    {
+      "chapterId": "c10-ch02-nationalism-india",
+      "grade": 10,
+      "slug": "nationalism-in-india",
+      "title": "Nationalism in India",
+      "relation": "Connects 19th-century economic displacement to 20th-century mass civil resistance."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c8p1c4-lesson-0",
+      "chapterId": "c8-p1-ch04-colonial-era",
+      "grade": 8,
+      "slug": "colonial-era-in-india",
+      "lessonIndex": 0,
+      "kind": "concept",
+      "title": "From Trading Factories to Bengal Diwani",
+      "subtitle": "How the East India Company shifted from coastal merchant to territorial ruler (1757–1770)",
+      "durationMin": 5,
+      "contentAdvisory": {
+        "required": true,
+        "summary": "Examines colonial revenue extraction and the 1769–70 Bengal famine strictly through archival provenance and economic cause-and-effect, never as scoreable gameplay.",
+        "reflectionPrompt": "How did turning provincial tax collection into commercial capital reshape accountability toward ordinary farmers during a monsoon failure?"
+      },
+      "anchor": {
+        "eraLabel": "1600–1772 CE",
+        "region": "Calcutta, Murshidabad & Madras",
+        "yearsAgoLabel": "About 260 years ago",
+        "hookQuestion": "Why did a London trading company stop bringing silver to India after 1765?"
+      },
+      "blocks": [
+        {
+          "id": "c8p1c4-l0-b1",
+          "kind": "story-beat",
+          "heading": "Before Plassey: Paying in Silver",
+          "body": "For over a century after 1600, European companies had to ship silver bullion to buy fine Indian cotton, spices, and saltpetre. After victories at Plassey (1757) and Buxar (1764), the 1765 Treaty of Allahabad granted the East India Company Diwani rights in Bengal.",
+          "glossaryTerms": [],
+          "audioNarration": "For over a century after 1600, European companies had to ship silver bullion to buy fine Indian cotton, spices, and saltpetre. After victories at Plassey (1757) and Buxar (1764), the 1765 Treaty of Allahabad granted the East India Company Diwani rights in Bengal."
+        },
+        {
+          "id": "c8p1c4-l0-b2",
+          "kind": "story-beat",
+          "heading": "When Taxes Funded Exports",
+          "body": "Holding Bengal's Diwani meant Company officials collected land taxes directly and used that surplus to buy Indian textiles for London without paying in silver. During the 1769–70 monsoon failure, rigid tax demands worsened a devastating famine across Bengal and Bihar.",
+          "glossaryTerms": [],
+          "audioNarration": "Holding Bengal's Diwani meant Company officials collected land taxes directly and used that surplus to buy Indian textiles for London without paying in silver. During the 1769–70 monsoon failure, rigid tax demands worsened a devastating famine across Bengal and Bihar."
+        },
+        {
+          "id": "c8p1c4-l0-map1",
+          "kind": "map-story",
+          "title": "Bengal Diwani to the 1857 Heartland",
+          "basemap": "india-physical-relief",
+          "intro": "Toggle layers to see how Company expansion moved from Bengal's rivers into Awadh and North India.",
+          "layers": [
+            {
+              "id": "c8p1c4-bengal",
+              "label": "Bengal & Adivasi Frontier",
+              "caption": "Murshidabad, Dhaka, and Damin-i-Koh show early colonial extraction and Adivasi resistance.",
+              "showRivers": true,
+              "showPoints": true,
+              "showRoutes": false
+            },
+            {
+              "id": "c8p1c4-1857",
+              "label": "1857 Centres",
+              "caption": "Meerut, Delhi, Azamgarh, and Jhansi formed major hubs of the 1857 Uprising.",
+              "showRivers": true,
+              "showPoints": true,
+              "showRoutes": true
+            }
+          ],
+          "points": [
+            {
+              "id": "pt-murshidabad-plassey",
+              "name": "Murshidabad & Plassey",
+              "lat": 23.8,
+              "lon": 88.25,
+              "category": "battle",
+              "era": "1757–1770 CE",
+              "year": 1757,
+              "description": "Heart of Bengal Diwani revenue administration.",
+              "plateId": "calico-weaver-loom",
+              "significance": "Shifted Company power from trade to territorial taxation."
+            },
+            {
+              "id": "pt-damin-santhal",
+              "name": "Damin-i-Koh (Bhognadih)",
+              "lat": 24.91,
+              "lon": 87.65,
+              "category": "battle",
+              "era": "1855–1856 CE",
+              "year": 1855,
+              "description": "Site of the 1855 Santhal Hul led by Sidhu and Kanhu Murmu.",
+              "significance": "Major Adivasi uprising before 1857."
+            },
+            {
+              "id": "pt-azamgarh",
+              "name": "Azamgarh",
+              "lat": 26.0685,
+              "lon": 83.1836,
+              "category": "monument",
+              "era": "1857 CE",
+              "year": 1857,
+              "description": "Associated with the 25 August 1857 Azamgarh Proclamation.",
+              "plateId": "revolt-1857-proclamation",
+              "significance": "Outlined five civic grievances against Company rule."
+            }
+          ],
+          "routes": [
+            {
+              "id": "route-1857-corridor",
+              "name": "1857 Gangetic Corridor",
+              "kind": "overland",
+              "coordinates": [
+                [77.209, 28.6139],
+                [77.7064, 28.9845],
+                [80.9462, 26.8467],
+                [83.1836, 26.0685]
+              ],
+              "era": "1857–1858 CE",
+              "commodities": ["Proclamations", "Civic letters"],
+              "description": "North Indian communication axis linking 1857 centres."
+            }
+          ]
+        },
+        {
+          "id": "c8p1c4-l0-qc1",
+          "kind": "quick-check",
+          "question": "How did winning Bengal's Diwani in 1765 change East India Company trade?",
+          "options": [
+            "The Company used Bengal's own land tax revenue to buy Indian goods instead of bringing silver from Europe",
+            "The Company stopped exporting textiles to London",
+            "Bengal farmers stopped paying land taxes permanently"
+          ],
+          "answer": "The Company used Bengal's own land tax revenue to buy Indian goods instead of bringing silver from Europe",
+          "encouragingFeedback": "Spot on! Collecting taxes directly let the Company finance exports out of Indian revenues.",
+          "examPrecisionNote": "Dadabhai Naoroji later analysed this unilateral remittance as the 'Drain of Wealth'."
+        }
+      ],
+      "retentionPrompt": "Check a 1765 chronology trap and weigh the Bengal chronicler dilemma.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c8p1c4-tg-01"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c8p1c4-dil-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c8p1c4-l0-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Plassey (1757), Buxar (1764), and Bengal Diwani (1765) turned a merchant company into a territorial ruler.",
+          "Using local taxes to purchase export goods ended silver inflows and drained provincial liquidity.",
+          "Rigid revenue demands during the 1769–70 monsoon failure deepened the catastrophic Bengal famine."
+        ],
+        "examPrecisionNote": "Archival Key: British Library India Office Records (IOR/E/4/621) document both revenue persistence and 1770 scarcity."
+      }
+    },
+    {
+      "id": "c8p1c4-lesson-1",
+      "chapterId": "c8-p1-ch04-colonial-era",
+      "grade": 8,
+      "slug": "colonial-era-in-india",
+      "lessonIndex": 1,
+      "kind": "concept",
+      "title": "Deindustrialisation & Agrarian Debt",
+      "subtitle": "Calico Acts, pit-loom weavers, Permanent Settlement, and Ryotwari distress",
+      "durationMin": 6,
+      "contentAdvisory": {
+        "required": true,
+        "summary": "Examines artisan displacement, Permanent Settlement auctions, and rural debt through primary commercial and parliamentary records, keeping tone reflective.",
+        "reflectionPrompt": "Why did laws like the 1700/1721 Calico Acts and 1793 Permanent Settlement affect weavers and peasants generations later?"
+      },
+      "anchor": {
+        "eraLabel": "1700–1840 CE",
+        "region": "Dhaka, Coromandel Coast, Bengal & Madras",
+        "yearsAgoLabel": "About 200 to 300 years ago",
+        "hookQuestion": "How did the world's leading exporter of fine cotton textiles become an importer of British cloth?"
+      },
+      "blocks": [
+        {
+          "id": "c8p1c4-l1-b1",
+          "kind": "story-beat",
+          "heading": "Protectionism Before 'Free Trade'",
+          "body": "In 1700 and 1721, Britain passed the Calico Acts banning dyed Indian cottons so English mills could grow. Once Lancashire factories mechanised spinning and weaving, Company tariffs kept Indian cloth duties high while letting British machine goods enter Indian ports cheaply.",
+          "glossaryTerms": ["Calico Acts"],
+          "audioNarration": "In 1700 and 1721, Britain passed the Calico Acts banning dyed Indian cottons so English mills could grow. Once Lancashire factories mechanised spinning and weaving, Company tariffs kept Indian cloth duties high while letting British machine goods enter Indian ports cheaply."
+        },
+        {
+          "id": "c8p1c4-l1-lens1",
+          "kind": "artifact-lens",
+          "title": "Inspect the Pit Loom & Calico Trade Reversal",
+          "plateId": "calico-weaver-loom",
+          "intro": "Tap three pins on the textile specimen plate to examine Indian pit-loom engineering and the 18th–19th century trade shift.",
+          "pins": [
+            {
+              "id": "pin-c8p1c4-loom",
+              "x": 290,
+              "y": 290,
+              "label": "Ground Pit-Loom Engineering",
+              "insight": "Earth humidity inside the treadle pit kept ultra-fine cotton warp from snapping.",
+              "examNote": "Supported world-famous exports from Dhaka, Masulipatnam, and Surat."
+            },
+            {
+              "id": "pin-c8p1c4-chintz",
+              "x": 610,
+              "y": 236,
+              "label": "Mordant-Dyed Chintz",
+              "insight": "Natural madder and indigo mordant chemistry made Indian prints colourfast across oceans.",
+              "examNote": "Targeted directly by England's 1700 and 1721 Calico Acts."
+            },
+            {
+              "id": "pin-c8p1c4-tariffs",
+              "x": 610,
+              "y": 395,
+              "label": "Trade Reversal Under Company Rule",
+              "insight": "Mechanised Lancashire cloth reversed exports, pushing surviving handloom weavers into niche domestic patterns.",
+              "examNote": "Indian handlooms endured in coarse cloth and intricate borders despite severe income drops."
+            }
+          ]
+        },
+        {
+          "id": "c8p1c4-l1-b2",
+          "kind": "story-beat",
+          "heading": "Locked Taxes on Village Land",
+          "body": "In 1793, the Permanent Settlement in Bengal fixed zamindar payments forever; any missed sunset deadline triggered estate auctions. Elsewhere, Ryotwari in Madras and Bombay and Mahalwari in northern plains taxed peasants directly at steep rates, forcing families into moneylender debt.",
+          "glossaryTerms": ["Permanent Settlement", "Ryotwari", "Zamindar"],
+          "audioNarration": "In 1793, the Permanent Settlement in Bengal fixed zamindar payments forever; any missed sunset deadline triggered estate auctions. Elsewhere, Ryotwari in Madras and Bombay and Mahalwari in northern plains taxed peasants directly at steep rates, forcing families into moneylender debt."
+        },
+        {
+          "id": "c8p1c4-l1-qc1",
+          "kind": "quick-check",
+          "question": "How did the 1793 Permanent Settlement differ from the Ryotwari system?",
+          "options": [
+            "Permanent Settlement collected fixed revenue through zamindars, while Ryotwari assessed revenue directly on individual peasants (ryots)",
+            "Permanent Settlement taxed only ports, while Ryotwari taxed only railways",
+            "Both abolished money payments in favour of grain barter"
+          ],
+          "answer": "Permanent Settlement collected fixed revenue through zamindars, while Ryotwari assessed revenue directly on individual peasants (ryots)",
+          "encouragingFeedback": "Clear distinction! Both systems, however, left cultivators exposed to debt when harvests dipped.",
+          "examPrecisionNote": "Mahalwari (1822) assessed revenue across a village estate (mahal) with periodic revisions."
+        }
+      ],
+      "retentionPrompt": "Trace the textile trade reversal, weigh weaver survival, and build the Calico archival note.",
+      "retentionCards": [
+        {
+          "type": "domino-chain",
+          "cardId": "c8p1c4-dc-01"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c8p1c4-dil-02"
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c8p1c4-bf-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c8p1c4-l1-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "The 1700 and 1721 Calico Acts sheltered British mills before tariff-backed factory cloth undercut Indian handlooms.",
+          "Indian pit-loom weavers adapted to specialised domestic borders and coarse khadi rather than vanishing passively.",
+          "Permanent Settlement, Ryotwari, and Mahalwari systems monetised land defaults and deepened rural debt."
+        ],
+        "examPrecisionNote": "CBSE / UPSC Key: Distinguish Permanent Settlement (Bengal 1793), Ryotwari (Madras/Bombay), and Mahalwari (North-West Provinces)."
+      }
+    },
+    {
+      "id": "c8p1c4-lesson-2",
+      "chapterId": "c8-p1-ch04-colonial-era",
+      "grade": 8,
+      "slug": "colonial-era-in-india",
+      "lessonIndex": 2,
+      "kind": "concept",
+      "title": "Santhal Hul (1855) & the 1857 Uprising",
+      "subtitle": "Reading tribal petitions, the Azamgarh Proclamation, and the 1858 transfer to Crown rule",
+      "durationMin": 6,
+      "contentAdvisory": {
+        "required": true,
+        "summary": "Covers the 1855 Santhal Hul and the 1857 Uprising and reprisals strictly through archival proclamations and civic analysis, without combat gamification.",
+        "reflectionPrompt": "What does the five-part structure of the 25 August 1857 Azamgarh Proclamation reveal about why diverse groups joined the uprising?"
+      },
+      "anchor": {
+        "eraLabel": "1832–1858 CE",
+        "region": "Damin-i-Koh, Meerut, Delhi, Lucknow & Azamgarh",
+        "yearsAgoLabel": "About 170 years ago",
+        "hookQuestion": "Why did forest cultivators, weavers, merchants, and sepoys all rise within two years of each other?"
+      },
+      "blocks": [
+        {
+          "id": "c8p1c4-l2-b1",
+          "kind": "story-beat",
+          "heading": "The Santhal Hul of 1855–56",
+          "body": "In 1832, officials marked out Damin-i-Koh in the Rajmahal Hills for Santhal farms. Soon rising zamindari rents, forest restrictions, and deceptive mahajan bonds crushed families. On 30 June 1855, brothers Sidhu and Kanhu Murmu led tens of thousands in the Santhal Hul.",
+          "glossaryTerms": ["Damin-i-Koh"],
+          "audioNarration": "In 1832, officials marked out Damin-i-Koh in the Rajmahal Hills for Santhal farms. Soon rising zamindari rents, forest restrictions, and deceptive mahajan bonds crushed families. On 30 June 1855, brothers Sidhu and Kanhu Murmu led tens of thousands in the Santhal Hul."
+        },
+        {
+          "id": "c8p1c4-l2-lens1",
+          "kind": "artifact-lens",
+          "title": "Inspect the 1857 Azamgarh Proclamation Broadside",
+          "plateId": "revolt-1857-proclamation",
+          "intro": "Tap three archival markers on the 25 August 1857 broadside to read its civic appeals and provenance.",
+          "pins": [
+            {
+              "id": "pin-c8p1c4-sections",
+              "x": 250,
+              "y": 325,
+              "label": "Five Civic Sections",
+              "insight": "Addressed zamindars, merchants, clerks, weavers, and religious scholars with concrete economic promises.",
+              "examNote": "Dated 25 August 1857; preserved via the 29 September 1857 Delhi Gazette English translation."
+            },
+            {
+              "id": "pin-c8p1c4-nodes",
+              "x": 615,
+              "y": 230,
+              "label": "1857 Communication Nodes",
+              "insight": "Meerut, Delhi, Lucknow, Kanpur, Jhansi, and Azamgarh connected military and civilian uprisings.",
+              "examNote": "Doctrine of Lapse (1848–56) annexations in Satara, Jhansi, and Nagpur alienated regional courts."
+            },
+            {
+              "id": "pin-c8p1c4-trauma",
+              "x": 615,
+              "y": 395,
+              "label": "Provenance Over Sensationalism",
+              "insight": "Studying translated proclamations recovers civilian perspectives without glorifying war.",
+              "examNote": "Followed by the Government of India Act 1858 ending East India Company rule."
+            }
+          ]
+        },
+        {
+          "id": "c8p1c4-l2-voice1",
+          "kind": "primary-voice",
+          "speaker": "Azamgarh Proclamation (25 August 1857)",
+          "dateLabel": "25 August 1857 CE",
+          "originalQuote": "Under British rule zamindars lose estates to sudden auctions, Company monopolies choke merchants, public servants receive low pay, and imported cloth ruins artisans.",
+          "plainEnglish": "The manifesto argued that British policies harmed every major Indian livelihood—from landlords and traders to weavers and clerks.",
+          "whyItMatters": "It proves 1857 was a broad social and economic coalition, not merely a dispute over rifle cartridges."
+        },
+        {
+          "id": "c8p1c4-l2-qc1",
+          "kind": "quick-check",
+          "question": "Why did the 1857 Azamgarh Proclamation dedicate separate sections to merchants and artisans alongside zamindars?",
+          "options": [
+            "To unite diverse civilian livelihoods harmed by Company trade monopolies and imported factory cloth",
+            "Because no soldiers took part in the 1857 uprising",
+            "To promote East India Company indigo contracts"
+          ],
+          "answer": "To unite diverse civilian livelihoods harmed by Company trade monopolies and imported factory cloth",
+          "encouragingFeedback": "Accurate! Broad economic grievances tied urban artisans and traders to rural uprisings.",
+          "examPrecisionNote": "After suppressing 1857, Parliament passed the Government of India Act 1858 establishing Crown rule."
+        }
+      ],
+      "retentionPrompt": "Check a Santhal Hul chronology trap and assemble the Azamgarh manifesto summary.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c8p1c4-tg-02"
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c8p1c4-bf-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c8p1c4-l2-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "The 1855–56 Santhal Hul under Sidhu and Kanhu Murmu challenged rent exploitation, forest loss, and debt.",
+          "The 1857 Uprising united sepoys, peasants, regional rulers, and artisans around shared civic grievances.",
+          "The Government of India Act 1858 abolished East India Company rule and placed India under the British Crown."
+        ],
+        "examPrecisionNote": "Archival Key: Azamgarh Proclamation (25 Aug 1857, Delhi Gazette 29 Sep 1857) is a primary witness to 1857 unity."
+      }
+    },
+    {
+      "id": "c8p1c4-lesson-3",
+      "chapterId": "c8-p1-ch04-colonial-era",
+      "grade": 8,
+      "slug": "colonial-era-in-india",
+      "lessonIndex": 3,
+      "kind": "synthesis",
+      "title": "Field Journal Synthesis: Economy, Archive & Resistance",
+      "subtitle": "Connecting 1700–1858 economic restructuring to India's long freedom struggle",
+      "durationMin": 6,
+      "contentAdvisory": {
+        "required": true,
+        "summary": "Concludes the colonial-era study with a calm documentary synthesis linking trade rules, land distress, and 1857 archival records.",
+        "reflectionPrompt": "How does reading both Company ledgers and Indian proclamations deepen our ethical responsibility when studying colonial hardship?"
+      },
+      "anchor": {
+        "eraLabel": "1700–1858 CE",
+        "region": "Pan-Indian Subcontinent",
+        "yearsAgoLabel": "18th–19th Century CE",
+        "hookQuestion": "How did economic grievances under Company rule lay the groundwork for modern Indian nationalism?"
+      },
+      "blocks": [
+        {
+          "id": "c8p1c4-l3-b1",
+          "kind": "story-beat",
+          "heading": "Seeing the System Behind Separate Crises",
+          "body": "At first glance, a 1770 Bengal famine ledger, a Dhaka pit loom, and an 1857 proclamation look separate. Together they reveal one connected story: when unanswerable rulers turned land and trade into fixed revenue targets, survival itself forced communities to organise.",
+          "glossaryTerms": ["Permanent Settlement", "Azamgarh Proclamation"],
+          "audioNarration": "At first glance, a 1770 Bengal famine ledger, a Dhaka pit loom, and an 1857 proclamation look separate. Together they reveal one connected story: when unanswerable rulers turned land and trade into fixed revenue targets, survival itself forced communities to organise."
+        },
+        {
+          "id": "c8p1c4-l3-flow1",
+          "kind": "cause-flow",
+          "title": "From Company Monopoly to Crown Rule (1700–1858 CE)",
+          "steps": [
+            {
+              "stage": "Cause",
+              "label": "Trade bans & Bengal Diwani (1700–1765)",
+              "detail": "Calico Acts shield English mills while Company tax control replaces silver inflows."
+            },
+            {
+              "stage": "Turning Point",
+              "label": "Land auctions & artisan displacement (1793–1856)",
+              "detail": "Permanent Settlement, Ryotwari debt, and factory imports spark the 1855 Santhal Hul."
+            },
+            {
+              "stage": "Outcome",
+              "label": "1857 Uprising & 1858 Crown Act",
+              "detail": "Cross-community resistance ends Company governance, opening a new phase of colonial politics."
+            }
+          ]
+        },
+        {
+          "id": "c8p1c4-l3-qc1",
+          "kind": "quick-check",
+          "question": "Why is comparing colonial intelligence translations with Indian petitions vital when studying 1857?",
+          "options": [
+            "It lets historians check colonial bias while recovering the concrete grievances of artisans, peasants, and local leaders",
+            "It proves that Company newspapers never edited rebel texts",
+            "It shows that economic policies had no link to 1857"
+          ],
+          "answer": "It lets historians check colonial bias while recovering the concrete grievances of artisans, peasants, and local leaders",
+          "encouragingFeedback": "Thoughtful synthesis! Source criticism honours both documentary evidence and human experience.",
+          "examPrecisionNote": "Bridge forward: Class 8 Part 2 Ch. 2 traces how post-1858 constitutionalism and mass Satyagraha built towards 1947."
+        }
+      ],
+      "retentionPrompt": "Complete your Field Journal synthesis with source corroboration and a historical map pinpoint.",
+      "retentionCards": [
+        {
+          "type": "bias-decoder",
+          "cardId": "corrob-c8p1c4-01"
+        },
+        {
+          "type": "meanwhile-world",
+          "cardId": "c8p1c4-mw-02"
+        },
+        {
+          "type": "route-weaver",
+          "customCard": {
+            "prompt": "Pinpoint Damin-i-Koh (Bhognadih), centre of the 1855–56 Santhal Hul.",
+            "basemap": "india-physical-relief",
+            "mode": "pinpoint",
+            "targetPointId": "pt-damin-santhal",
+            "toleranceKm": 180,
+            "takeaway": "Damin-i-Koh in the Rajmahal Hills witnessed the 1855 Santhal Hul led by Sidhu and Kanhu Murmu.",
+            "examFact": "The uprising led to the formation of the Santhal Parganas district."
+          }
+        }
+      ],
+      "takeaway": {
+        "id": "c8p1c4-l3-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Colonial trade bans, Bengal Diwani, and rigid revenue systems reshaped Indian agriculture and craft livelihoods.",
+          "Resistance spanned from the 1855 Santhal Hul to the multi-community 1857 Uprising.",
+          "Careful archival corroboration preserves human dignity and exposes single-source bias."
+        ],
+        "examPrecisionNote": "Cross-Chapter Link: Continue to 'India's Long Road to Independence' (Class 8 Part 2) and 'Nationalism in India' (Class 10)."
+      }
+    }
+  ]
+}

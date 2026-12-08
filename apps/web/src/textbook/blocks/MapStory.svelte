@@ -158,11 +158,11 @@
   .map-canvas-wrap { min-width: 0; max-width: 100%; overflow: hidden; border-radius: var(--radius-sm); }
   .layer-tabs { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-bottom: 0.5rem; }
   .layer-btn {
-    min-height: var(--touch-target); padding: 0.35rem 0.85rem; border-radius: 999px;
+    min-height: var(--touch-target); max-width: 100%; padding: 0.35rem 0.85rem; border-radius: 999px;
     border: 1px solid var(--border-brass); background-color: var(--bg-folio); color: var(--ink-primary);
     font-family: inherit; font-size: 0.85rem; font-weight: 700; cursor: pointer;
-    transition: background-color 160ms var(--ease-out-quint), color 160ms var(--ease-out-quint),
-      border-color 160ms var(--ease-out-quint), transform 140ms var(--ease-out-quint);
+    transition: background-color 180ms var(--ease-effects, cubic-bezier(0.2, 0, 0, 1)), color 180ms var(--ease-effects, cubic-bezier(0.2, 0, 0, 1)),
+      border-color 180ms var(--ease-effects, cubic-bezier(0.2, 0, 0, 1)), transform 180ms var(--ease-spring-spatial, cubic-bezier(0.34, 1.45, 0.64, 1));
   }
   .layer-btn:hover { border-color: var(--brand-indigo); }
   .layer-btn:active { transform: scale(0.97); }
@@ -175,10 +175,10 @@
   }
   .site-chips { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.75rem; }
   .site-chip {
-    min-height: 36px; padding: 0.25rem 0.7rem; border-radius: 999px; border: 1px solid var(--border-manuscript);
+    min-height: 36px; max-width: 100%; padding: 0.25rem 0.7rem; border-radius: 999px; border: 1px solid var(--border-manuscript);
     background-color: var(--bg-folio); color: var(--ink-primary); font-size: 0.82rem; font-weight: 600; cursor: pointer;
-    transition: transform 140ms var(--ease-out-quint), border-color 160ms var(--ease-out-quint),
-      background-color 160ms var(--ease-out-quint);
+    transition: transform 180ms var(--ease-spring-spatial, cubic-bezier(0.34, 1.45, 0.64, 1)), border-color 160ms var(--ease-effects, cubic-bezier(0.2, 0, 0, 1)),
+      background-color 160ms var(--ease-effects, cubic-bezier(0.2, 0, 0, 1));
   }
   .site-chip:hover { border-color: var(--brand-indigo); }
   .site-chip:active { transform: scale(0.97); }
@@ -191,4 +191,9 @@
   .site-detail-head { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin-bottom: 0.25rem; color: var(--brand-indigo); }
   .site-desc, .site-sig, .site-board { margin: 0; font-size: 0.92rem; color: var(--ink-primary); }
   .site-sig, .site-board { margin-top: 0.35rem; color: var(--ink-secondary); }
+  @media (prefers-reduced-motion: reduce) {
+    .layer-btn, .site-chip { transition-duration: 0.01ms !important; }
+  }
+  :global([data-reduced-motion='true']) .layer-btn,
+  :global([data-reduced-motion='true']) .site-chip { transition-duration: 0.01ms !important; }
 </style>

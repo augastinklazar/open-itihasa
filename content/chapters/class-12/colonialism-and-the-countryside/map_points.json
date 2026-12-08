@@ -1,0 +1,79 @@
+{
+  "chapterId": "c12-t09-colonialism-countryside",
+  "basemap": "india-physical-relief",
+  "center": [80.0, 22.0],
+  "scale": 920,
+  "points": [
+    {
+      "id": "mp-c12-burdwan",
+      "name": "Burdwan (Bardhaman, Bengal)",
+      "lat": 23.2324,
+      "lon": 87.8615,
+      "category": "settlement",
+      "era": "Permanent Settlement (1797)",
+      "year": 1797,
+      "description": "Site of major 1797 Permanent Settlement estate auctions where the Raja used benami purchases to retain control.",
+      "significance": "Reveals gap between Fifth Report rhetoric and zamindar survival tactics."
+    },
+    {
+      "id": "mp-c12-dinajpur",
+      "name": "Dinajpur (North Bengal Jotedars)",
+      "lat": 25.6279,
+      "lon": 88.6332,
+      "category": "settlement",
+      "era": "Late 18th Century CE",
+      "year": 1795,
+      "description": "District documented by Francis Buchanan where rich peasants (jotedars) controlled local trade, credit, and sharecroppers (adhiyars), challenging zamindars.",
+      "significance": "Demonstrates rise of powerful rural jotedars beneath zamindars."
+    },
+    {
+      "id": "mp-c12-damin-i-koh",
+      "name": "Damin-i-Koh (Rajmahal Hills, Jharkhand)",
+      "lat": 24.85,
+      "lon": 87.6,
+      "category": "settlement",
+      "era": "1832–1856 CE",
+      "year": 1855,
+      "description": "Foothill zone demarcated in 1832 for Santhal agriculture; rising rents and diku debts sparked the 1855–56 Santhal Hul led by Sidhu and Kanhu Murmu.",
+      "significance": "Conflict between Paharia hoe cultivators, Santhal plough settlers, and Company revenue extraction."
+    },
+    {
+      "id": "mp-c12-supa",
+      "name": "Supa (Poona District, Maharashtra)",
+      "lat": 18.366,
+      "lon": 74.38,
+      "category": "settlement",
+      "era": "12 May 1875",
+      "year": 1875,
+      "description": "Market village where indebted Bombay Deccan ryots rose on 12 May 1875 to burn moneylenders' bahi khata debt bonds.",
+      "significance": "Trigger point investigated by the 1878 Deccan Riots Commission."
+    },
+    {
+      "id": "mp-c12-bombay-cotton",
+      "name": "Bombay (Cotton Export Port)",
+      "lat": 18.9388,
+      "lon": 72.8355,
+      "category": "port",
+      "era": "1861–1869 CE",
+      "year": 1862,
+      "description": "Cotton export hub connecting Deccan farms to Lancashire mills during the 1861–65 American Civil War boom and subsequent crash.",
+      "plateId": "calico-weaver-loom",
+      "significance": "Shows how global cotton supply shocks destabilised Ryotwari peasants."
+    }
+  ],
+  "routes": [
+    {
+      "id": "rt-c12-deccan-cotton-export",
+      "name": "Deccan Cotton & Credit Corridor (Supa → Bombay)",
+      "kind": "overland",
+      "coordinates": [
+        [74.38, 18.366],
+        [73.8567, 18.5204],
+        [72.8355, 18.9388]
+      ],
+      "era": "1861–1875 CE",
+      "commodities": ["Raw Cotton", "Credit Bonds (Bahi Khatas)"],
+      "description": "Supply and credit link carrying Deccan cotton to Bombay for Lancashire mills during the US Civil War."
+    }
+  ]
+}

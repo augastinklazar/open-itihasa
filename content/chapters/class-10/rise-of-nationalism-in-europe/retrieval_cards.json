@@ -1,0 +1,102 @@
+{
+  "chapterId": "c10-ch01-nationalism-europe",
+  "cards": [
+    {
+      "id": "rc-c10-eu-01",
+      "prompt": "What was the primary economic purpose of the Zollverein formed under Prussian initiative in 1834?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "To abolish internal tariff barriers and reduce currencies across German states",
+        "To restore feudal serfdom across the Rhineland",
+        "To divide Italy into Austrian provinces",
+        "To crown Giuseppe Mazzini emperor in Vienna"
+      ],
+      "answer": "To abolish internal tariff barriers and reduce currencies across German states",
+      "explanation": "Created in 1834, the Zollverein unified markets and rail transport across more than thirty German states.",
+      "bigSix": "cause_consequence",
+      "competencyCode": "CBSE-10-H1",
+      "examTags": ["CBSE-Board-10"]
+    },
+    {
+      "id": "rc-c10-eu-02",
+      "prompt": "Why did the 1848 Frankfurt Parliament (Paulskirche) fail to enact its 28 March 1849 constitution?",
+      "questionType": "source_inference",
+      "difficulty": "standard",
+      "options": [
+        "Prussian King Friedrich Wilhelm IV rejected an elected crown and conservative monarchs dispersed the deputies",
+        "The deputies refused to draft any fundamental rights",
+        "France annexed Frankfurt permanently in May 1848",
+        "All German states had already become republics in 1815"
+      ],
+      "answer": "Prussian King Friedrich Wilhelm IV rejected an elected crown and conservative monarchs dispersed the deputies",
+      "explanation": "Without control over royal armies, the 831 elected deputies could not enforce their parliamentary constitution against aristocratic opposition.",
+      "bigSix": "evidence",
+      "competencyCode": "CBSE-10-H1",
+      "examTags": ["CBSE-Board-10"]
+    },
+    {
+      "id": "rc-c10-eu-03",
+      "prompt": "Assertion (A): In 1848, European women formed political associations, launched newspapers, and attended nationalist demonstrations.\nReason (R): The Frankfurt Assembly in St. Paul's Church granted women equal voting rights in the Volkshaus.",
+      "questionType": "assertion_reason",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "A is true, but R is false.",
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is false, but R is true."
+      ],
+      "answer": "A is true, but R is false.",
+      "explanation": "Women actively participated in 1848 politics, yet the Paulskirche assembly admitted them only as silent observers in the gallery.",
+      "bigSix": "perspective",
+      "competencyCode": "SEIXAS-PERSPECTIVES",
+      "examTags": ["CBSE-Board-10"]
+    },
+    {
+      "id": "rc-c10-eu-04",
+      "prompt": "Arrange these European milestones from earliest to latest: 1. German Empire proclaimed at Versailles, 2. Treaty of Vienna, 3. Frankfurt Paulskirche Constitution, 4. Kingdom of Italy proclaimed.",
+      "questionType": "chronology",
+      "difficulty": "standard",
+      "options": ["2 → 3 → 4 → 1", "3 → 2 → 4 → 1", "2 → 4 → 3 → 1", "1 → 2 → 3 → 4"],
+      "answer": "2 → 3 → 4 → 1",
+      "explanation": "Treaty of Vienna (1815) → Frankfurt Constitution (1849) → Kingdom of Italy (1861) → German Empire at Versailles (1871).",
+      "bigSix": "continuity_change",
+      "competencyCode": "CBSE-10-H1",
+      "examTags": ["CBSE-Board-10"]
+    },
+    {
+      "id": "rc-c10-eu-05",
+      "prompt": "Identify the diplomatic architect of Piedmont-Sardinia who combined alliances with France and Garibaldi's volunteers to unite Italy by 1861.",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "Count Camillo di Cavour",
+        "Klemens von Metternich",
+        "Otto von Bismarck",
+        "Johann Gottfried Herder"
+      ],
+      "answer": "Count Camillo di Cavour",
+      "explanation": "Chief Minister Cavour forged Piedmont's French alliance against Austria in 1859, paving the way for Victor Emmanuel II's 1861 crowning.",
+      "bigSix": "cause_consequence",
+      "competencyCode": "CBSE-10-H1",
+      "examTags": ["CBSE-Board-10"]
+    },
+    {
+      "id": "rc-c10-eu-06",
+      "prompt": "Why did the Balkan region become Europe's sharpest flashpoint before 1914?",
+      "questionType": "source_inference",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Ottoman decline collided with rival Slavic nationalisms and Great Power imperial alliances",
+        "The Zollverein banned trade across the Rhine",
+        "Napoleon's 1804 Civil Code abolished all Balkan borders",
+        "Italy and Prussia fought over the North Sea coast"
+      ],
+      "answer": "Ottoman decline collided with rival Slavic nationalisms and Great Power imperial alliances",
+      "explanation": "As Ottoman control receded, Balkan states competed for territory while Russia, Austria-Hungary, Germany, and Britain intervened for strategic influence.",
+      "bigSix": "cause_consequence",
+      "competencyCode": "SEIXAS-CAUSE",
+      "examTags": ["CBSE-Board-10", "UPSC-Foundation"]
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "chapterId": "c12-t12-framing-constitution",
+  "basemap": "india-soi-verified",
+  "center": [78.9, 22.5],
+  "scale": 950,
+  "points": [
+    {
+      "id": "mp-c12-delhi-cad",
+      "name": "New Delhi (Constitution Hall / Parliament)",
+      "lat": 28.6172,
+      "lon": 77.2082,
+      "category": "capital",
+      "era": "9 Dec 1946 – 26 Jan 1950",
+      "year": 1949,
+      "description": "Venue of all 11 Constituent Assembly sessions (165 sitting days) chaired by Dr. Rajendra Prasad, adopting the Constitution on 26 November 1949.",
+      "plateId": "constitution-calligraphy-1949",
+      "significance": "Birthplace of India's Sovereign Democratic Republic."
+    },
+    {
+      "id": "mp-c12-santiniketan",
+      "name": "Santiniketan (Birbhum, West Bengal)",
+      "lat": 23.6776,
+      "lon": 87.6853,
+      "category": "monument",
+      "era": "1949–1950 CE",
+      "year": 1949,
+      "description": "Kala Bhavana studio where Nandalal Bose and students (including Beohar Rammanohar Sinha) illuminated the original Constitution manuscripts.",
+      "plateId": "constitution-calligraphy-1949",
+      "significance": "Embedded Indian art history across Mohenjo-daro to the freedom movement into constitutional margins."
+    },
+    {
+      "id": "mp-c12-ranchi-adivasi",
+      "name": "Ranchi / Chotanagpur (Jharkhand)",
+      "lat": 23.3441,
+      "lon": 85.3096,
+      "category": "settlement",
+      "era": "1946–1949 CE",
+      "year": 1946,
+      "description": "Home region represented by Jaipal Singh Munda, whose December 1946 Assembly speech championed Adivasi rights, forest lands, and legislative protection.",
+      "significance": "Shaped Fifth and Sixth Schedule tribal safeguards."
+    },
+    {
+      "id": "mp-c12-madras-language",
+      "name": "Madras (Chennai)",
+      "lat": 13.0827,
+      "lon": 80.2707,
+      "category": "settlement",
+      "era": "1947–1949 CE",
+      "year": 1949,
+      "description": "Province represented by K. Santhanam (fiscal federalism), Dakshayani Velayudhan (only Dalit woman member), Durgabai Deshmukh, and T.A. Ramalingam Chettiar.",
+      "significance": "Vital voice for provincial autonomy and linguistic accommodation."
+    },
+    {
+      "id": "mp-c12-bombay-mehta",
+      "name": "Bombay (Mumbai)",
+      "lat": 19.076,
+      "lon": 72.8777,
+      "category": "settlement",
+      "era": "1946–1949 CE",
+      "year": 1947,
+      "description": "Home constituency of Dr. B.R. Ambedkar (elected later from Bombay after Bengal) and Hansa Mehta, who championed women's equality in Fundamental Rights.",
+      "significance": "Anchored legal drafting and gender equality advocacy."
+    }
+  ],
+  "routes": [
+    {
+      "id": "rt-c12-constituent-representatives",
+      "name": "All-India Constitutional Deliberation Network",
+      "kind": "overland",
+      "coordinates": [
+        [72.8777, 19.076],
+        [77.2082, 28.6172],
+        [85.3096, 23.3441],
+        [87.6853, 23.6776],
+        [80.2707, 13.0827]
+      ],
+      "era": "1946–1950 CE",
+      "commodities": ["Constitutional Drafts", "Committee Reports"],
+      "description": "Pan-Indian dialogue linking Bombay, New Delhi, Chotanagpur, Santiniketan, and Madras into a single federal compact."
+    }
+  ]
+}

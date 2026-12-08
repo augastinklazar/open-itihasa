@@ -1,0 +1,194 @@
+{
+  "chapterId": "c8-p1-ch04-colonial-era",
+  "sparkHook": "Between 1700 and 1858, trade bans, Bengal Diwani, and rigid tax laws remade Indian livelihoods—and sparked broad resistance.",
+  "eraTag": "1600–1858 CE",
+  "crossLinks": [
+    {
+      "chapterId": "c8-p1-ch03-rise-of-marathas",
+      "grade": 8,
+      "slug": "rise-of-the-marathas",
+      "title": "The Rise of the Marathas",
+      "relation": "Shows how Maratha and regional powers preceded full British paramountcy across India."
+    },
+    {
+      "chapterId": "c10-ch02-nationalism-india",
+      "grade": 10,
+      "slug": "nationalism-in-india",
+      "title": "Nationalism in India",
+      "relation": "Traces how 19th-century economic critiques evolved into 20th-century mass Satyagraha."
+    }
+  ],
+  "timeGlitches": [
+    {
+      "id": "c8p1c4-tg-01",
+      "statement": "In 1765 CE, the East India Company used telegraph lines from Delhi to collect Bengal Diwani taxes.",
+      "glitchToken": "telegraph lines",
+      "correction": "Electric telegraphs arrived in India only in the 1850s; 1765 revenue relied on district collectors and paper ledgers.",
+      "eraLabel": "1765 CE",
+      "takeaway": "18th-century Company administration relied on written Persian-English ledgers and boat couriers, not telegraphs.",
+      "examFact": "The Treaty of Allahabad (1765) granted Bengal, Bihar, and Odisha Diwani rights to the Company.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c8p1c4-tg-02",
+      "statement": "In 1855 CE, Sidhu and Kanhu Murmu led the Santhal Hul by mailing printed flyers via airmail.",
+      "glitchToken": "via airmail",
+      "correction": "Santhal leaders mobilised villages across Damin-i-Koh using local messengers, sal branches, and community assemblies.",
+      "eraLabel": "1855 CE",
+      "takeaway": "Indigenous mobilisation in 1855 used traditional forest communication networks across the Rajmahal Hills.",
+      "examFact": "The Santhal Hul began on 30 June 1855 at Bhognadih against mahajan debt and colonial rents.",
+      "bigSixTag": "evidence"
+    }
+  ],
+  "dominoChains": [
+    {
+      "id": "c8p1c4-dc-01",
+      "title": "Reversal of the Indian Textile Trade",
+      "cause": "British Calico Acts of 1700 and 1721 ban Indian dyed cottons",
+      "catalyst": "Mechanised Lancashire mills scale up under unequal colonial tariffs",
+      "consequence": "India shifts from global textile exporter to raw-cotton supplier",
+      "distractors": [
+        "Dhaka muslin weavers buy Manchester cotton mills",
+        "European merchants stop wearing cotton permanently"
+      ],
+      "takeaway": "Protectionist laws plus colonial tariff control reversed centuries of Indian textile export leadership.",
+      "examFact": "Ground pit-loom weavers adapted to niche domestic cloth even as export earnings collapsed.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c8p1c4-dc-02",
+      "title": "From Diwani Extraction to Crown Rule",
+      "cause": "Rigid cash taxes, estate auctions, and annexations strain rural India",
+      "catalyst": "Santhal Hul (1855) and the multi-class 1857 Uprising erupt",
+      "consequence": "Parliament abolishes Company rule via the 1858 Government of India Act",
+      "distractors": [
+        "Britain returns Diwani authority to Murshidabad in 1858",
+        "The Permanent Settlement ends all land taxation"
+      ],
+      "takeaway": "Widespread 1857 resistance forced Britain to replace East India Company governance with direct Crown rule.",
+      "examFact": "The 1858 Act transferred authority from the Company Court of Directors to a British Secretary of State.",
+      "bigSixTag": "significance"
+    }
+  ],
+  "meanwhileWorld": [
+    {
+      "id": "c8p1c4-mw-01",
+      "anchorTitle": "East India Company Secures Bengal Diwani",
+      "anchorYearLabel": "1765 CE",
+      "anchorRegion": "Bengal, Bihar & Odisha",
+      "prompt": "In 1765 CE, as the Company took over Bengal's taxes, what transformed Britain's workshops?",
+      "contemporaryMatch": "Early mechanical spinning innovations launch Britain's Industrial Revolution",
+      "distractors": [
+        "Ashoka sends dhamma missions across Mauryan provinces",
+        "Chola artisans cast bronze Natarajas at Thanjavur",
+        "Harappans construct Dholavira's sixteen stone reservoirs"
+      ],
+      "takeaway": "Bengal Diwani capital and British textile mechanisation unfolded simultaneously in the 1760s.",
+      "examFact": "James Hargreaves's spinning jenny (c. 1764) appeared in the same decade as the 1765 Treaty of Allahabad.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c8p1c4-mw-02",
+      "anchorTitle": "The 1857 Indian Uprising & Azamgarh Proclamation",
+      "anchorYearLabel": "1857 CE",
+      "anchorRegion": "North & Central India",
+      "prompt": "While India experienced the 1857 Uprising, what shook European and Atlantic politics around 1848–1860?",
+      "contemporaryMatch": "Debates over national unification, constitutional rights, and anti-slavery intensify",
+      "distractors": [
+        "Sumerian scribes invent proto-cuneiform clay tallies",
+        "Akbar's court compiles the Ain-i-Akbari",
+        "Rajaram holds Gingee Fort against imperial siege"
+      ],
+      "takeaway": "Mid-19th-century global politics featured intense struggles over sovereignty, industrial labour, and rights.",
+      "examFact": "The 25 August 1857 Azamgarh Proclamation articulated specific economic and civil grievances across five social groups.",
+      "bigSixTag": "perspective"
+    }
+  ],
+  "broadsheetForges": [
+    {
+      "id": "c8p1c4-bf-01",
+      "prompt": "Assemble the archival summary of the 25 August 1857 Azamgarh Proclamation.",
+      "correctHeadline": "Azamgarh Manifesto Appeals Across Five Civic Groups for Shared Rule",
+      "correctLocation": "Azamgarh / Delhi Gazette Archive",
+      "correctQuote": "Zamindars, merchants, clerks, weavers, and scholars unite against monopolies.",
+      "headlineDistractors": [
+        "Ashta Pradhan Formalises Sanskrit Rajamudra Seal",
+        "Todar Mal Introduces Ten-Year Dahsala Schedules"
+      ],
+      "locationDistractors": [
+        "Raigad Hill Fort, Maharashtra",
+        "Lothal Brick Dockyard, Gujarat"
+      ],
+      "quoteDistractors": [
+        "Teak and mango groves must remain protected for shipyards.",
+        "Every elected sabha member must pass annual audits."
+      ],
+      "takeaway": "The Azamgarh Proclamation framed 1857 as a broad civic coalition against Company economic monopolies.",
+      "examFact": "Preserved via an English translation in the 29 September 1857 Delhi Gazette.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c8p1c4-bf-02",
+      "prompt": "Assemble the archival note on 18th-century Indian textile protectionism.",
+      "correctHeadline": "Calico Acts Ban Dyed Indian Cottons to Shield English Workshops",
+      "correctLocation": "London & Coromandel Ports",
+      "correctQuote": "Statutory bans preceded factory mills before tariffs flooded Indian bazaars.",
+      "headlineDistractors": [
+        "Constituent Assembly Adopts Illuminated Constitution",
+        "Gandhi Launches 1930 Dandi Salt March"
+      ],
+      "locationDistractors": [
+        "Parliament Library, New Delhi",
+        "Uruk Ziggurat, Euphrates"
+      ],
+      "quoteDistractors": [
+        "Seven fortified rings protect Tungabhadra canals.",
+        "Brahmi glyphs proclaim Dhamma across granite boulders."
+      ],
+      "takeaway": "State policy—not simple market superiority—reshaped 18th- and 19th-century textile flows.",
+      "examFact": "The 1700 and 1721 Calico Acts barred most printed and dyed Indian cotton imports into Britain.",
+      "bigSixTag": "cause_consequence"
+    }
+  ],
+  "dilemmaCards": [
+    {
+      "id": "c8p1c4-dil-01",
+      "roleTitle": "Bengal District Chronicler (1770 CE)",
+      "scenario": "Monsoon rains fail across Bengal, yet Company collectors demand full cash revenue. How do you document the crisis?",
+      "leftChoice": "Record harvest failure and petition for immediate tax remission",
+      "rightChoice": "Submit only raw tax totals and omit rural grain scarcity",
+      "leftEffects": { "legitimacy": 15, "treasury": -10, "stability": 14 },
+      "rightEffects": { "legitimacy": -18, "treasury": 10, "stability": -15 },
+      "historicalPath": "left",
+      "takeaway": "Documenting scarcity alongside tax policy reveals why rigid extraction worsened the 1769–70 famine.",
+      "examFact": "India Office Record IOR/E/4/621 preserves Company correspondence on the 1770 Bengal famine.",
+      "bigSixTag": "ethical_dimension"
+    },
+    {
+      "id": "c8p1c4-dil-02",
+      "roleTitle": "Dhaka Handloom Guild Elder (1820s)",
+      "scenario": "Machine-spun Manchester yarn undercuts everyday cotton exports. How can local pit-loom households survive?",
+      "leftChoice": "Adapt pit looms to specialised regional saris, borders, and coarse cloth",
+      "rightChoice": "Destroy all pit looms and abandon textile craft knowledge",
+      "leftEffects": { "legitimacy": 14, "treasury": 6, "stability": 12 },
+      "rightEffects": { "legitimacy": -12, "treasury": -12, "stability": -14 },
+      "historicalPath": "left",
+      "takeaway": "Despite severe hardship, Indian handloom weavers preserved specialised skills in regional niches.",
+      "examFact": "Specialised handloom traditions like Banarasi brocade and Jamdani persisted alongside factory imports.",
+      "bigSixTag": "continuity_change"
+    },
+    {
+      "id": "c8p1c4-dil-03",
+      "roleTitle": "Archivist Studying 1857 Sources",
+      "scenario": "You hold both an imperial military dispatch and the 25 August 1857 Azamgarh Proclamation. How do you build your report?",
+      "leftChoice": "Corroborate both documents to trace economic motives and translation bias",
+      "rightChoice": "Discard the rebel manifesto because it survived via translation",
+      "leftEffects": { "legitimacy": 16, "treasury": 0, "stability": 14 },
+      "rightEffects": { "legitimacy": -16, "treasury": 0, "stability": -12 },
+      "historicalPath": "left",
+      "takeaway": "Corroborating colonial intelligence with rebel manifestos recovers civilian voices in 1857.",
+      "examFact": "Many 1857 rebel broadsides survive solely through translations printed in colonial gazettes.",
+      "bigSixTag": "evidence"
+    }
+  ]
+}

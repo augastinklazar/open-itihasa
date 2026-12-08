@@ -1,0 +1,49 @@
+id: c6-ch07-cultural-roots
+slug: indias-cultural-roots
+grade: 6
+book: "Exploring Society: India and Beyond"
+chapterNumber: "Theme C Ch. 7"
+title: "India's Cultural Roots"
+subtitle: "Vedic Hymns, Upanishadic Dialogues, Buddhism, Jainism & Folk Traditions"
+theme: "Our Cultural Heritage and Knowledge Traditions"
+era: "Vedic, Upanishadic & Shramana Age (c. 1500–200 BCE)"
+yearRange: [-1500, -200]
+region: "Sapta Sindhu, Ganga Plains & Eastern India"
+syllabus_track: ncf_se_2026
+edition_status: active
+competencies:
+  - NCF-C2.1
+  - SEIXAS-PERSPECTIVES
+  - SEIXAS-CONTINUITY
+archetypes:
+  - source-detective
+  - timeline
+  - retrieval
+bigSixFocus:
+  - perspective
+  - continuity_change
+  - evidence
+plateIds:
+  - sanchi-torana
+  - vedic-pgw-kashi-jar
+citations:
+  - title: "Buddhist Monuments at Sanchi (World Heritage Site No. 524)"
+    authorOrBody: "UNESCO World Heritage Centre / Archaeological Survey of India"
+    archiveOrPublisher: "UNESCO"
+    yearOrEdition: "1989"
+    url: "https://whc.unesco.org/en/list/524/"
+  - title: "The Thirteen Principal Upanishads (Translated from the Sanskrit)"
+    authorOrBody: "Robert Ernest Hume"
+    archiveOrPublisher: "Oxford University Press"
+    yearOrEdition: "1921"
+    url: "https://archive.org/"
+  - title: "A History of Ancient and Early Medieval India: From the Stone Age to the 12th Century"
+    authorOrBody: "Upinder Singh"
+    archiveOrPublisher: "Pearson Education"
+    yearOrEdition: "2008"
+    url: "https://www.pearson.com/"
+estimatedMinutes: 30
+examTags:
+  - NCF-SE-2026
+  - Middle-Stage
+  - UPSC-Foundation

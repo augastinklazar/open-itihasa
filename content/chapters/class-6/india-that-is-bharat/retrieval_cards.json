@@ -1,0 +1,87 @@
+{
+  "chapterId": "c6-ch05-india-that-is-bharat",
+  "cards": [
+    {
+      "id": "rc-c6-bh-01",
+      "prompt": "Which ancient river's name evolved into Persian 'Hindush', Greek 'India', and Chinese 'Yindu'?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": ["The Sindhu (Indus)", "The Kaveri", "The Narmada", "The Brahmaputra"],
+      "answer": "The Sindhu (Indus)",
+      "explanation": "Foreign visitors first encountered the northwestern Sindhu river, whose name underwent s -> h -> silent phonetic shifts.",
+      "bigSix": "perspective",
+      "competencyCode": "NCF-C1.2",
+      "examTags": ["NCF-Class-6"]
+    },
+    {
+      "id": "rc-c6-bh-02",
+      "prompt": "What ancient name did Emperor Ashoka carve in Minor Rock Edict I to refer to the Indian subcontinent?",
+      "questionType": "source_inference",
+      "difficulty": "standard",
+      "options": ["Jambudvipa", "Meluhha", "Tianzhu", "Al-Hind"],
+      "answer": "Jambudvipa",
+      "explanation": "Ashokan Prakrit inscriptions at Brahmagiri, Maski, and Rupnath use Jambudvipa for the subcontinental realm.",
+      "bigSix": "evidence",
+      "competencyCode": "NCF-C1.2",
+      "examTags": ["NCF-Class-6", "UPSC-Foundation"]
+    },
+    {
+      "id": "rc-c6-bh-03",
+      "prompt": "How does the Vishnu Purana geographically define the land of Bharata?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "The country north of the ocean and south of the snowy mountains (Himalayas)",
+        "Only the coastal delta of the Kaveri river",
+        "All territories west of the Persian Gulf",
+        "The single walled city of Hastinapura"
+      ],
+      "answer": "The country north of the ocean and south of the snowy mountains (Himalayas)",
+      "explanation": "Vishnu Purana Book II Ch. 3 anchors Bharata between the Himalayas in the north and the southern seas.",
+      "bigSix": "continuity_change",
+      "competencyCode": "NCF-C1.2",
+      "examTags": ["NCF-Class-6"]
+    },
+    {
+      "id": "rc-c6-bh-04",
+      "prompt": "Which Painted Grey Ware (PGW) site in Uttar Pradesh was excavated by B. B. Lal (1950–52) and is associated with early Kuru/Bharata geography?",
+      "questionType": "map_identification",
+      "difficulty": "standard",
+      "options": ["Hastinapura", "Dholavira", "Thanjavur", "Hampi"],
+      "answer": "Hastinapura",
+      "explanation": "Hastinapura on the Upper Ganga yielded stratified PGW pottery documented in ASI's Ancient India (1954–55).",
+      "bigSix": "evidence",
+      "competencyCode": "NCF-C1.2",
+      "examTags": ["NCF-Class-6", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c6-bh-05",
+      "prompt": "Arrange these recorded names for India in earliest-to-latest order of documented appearance: 1. Chinese 'Yindu' (Xuanzang), 2. Vedic 'Sapta Sindhu', 3. Achaemenid 'Hindush' (Darius I).",
+      "questionType": "chronology",
+      "difficulty": "cuet_upsc",
+      "options": ["2 → 3 → 1", "3 → 2 → 1", "1 → 2 → 3", "2 → 1 → 3"],
+      "answer": "2 → 3 → 1",
+      "explanation": "Rigvedic Sapta Sindhu (c. 1500–1000 BCE) preceded Darius I's Hindush (c. 518 BCE) and Xuanzang's Yindu (7th c. CE).",
+      "bigSix": "continuity_change",
+      "competencyCode": "SEIXAS-PERSPECTIVES",
+      "examTags": ["UPSC-Foundation"]
+    },
+    {
+      "id": "rc-c6-bh-06",
+      "prompt": "Assertion (A): Greek authors wrote 'Indoi' and 'India' even though the local river name began with an 'S' (Sindhu).\nReason (R): Greek writers borrowed the name through Old Persian ('Hindush'), where 's' became 'h', and Ionian Greek omitted the initial 'h' sound.",
+      "questionType": "assertion_reason",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "answer": "Both A and R are true, and R is the correct explanation of A.",
+      "explanation": "Because Ionian Greek lacked an initial 'h' sound, Persian 'Hindu' was adapted into Greek as 'Indos' and 'India'.",
+      "bigSix": "cause_consequence",
+      "competencyCode": "SEIXAS-PERSPECTIVES",
+      "examTags": ["UPSC-Foundation"]
+    }
+  ]
+}

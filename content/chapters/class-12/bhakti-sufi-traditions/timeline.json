@@ -1,0 +1,94 @@
+{
+  "chapterId": "c12-t06-bhakti-sufi-traditions",
+  "events": [
+    {
+      "id": "ev-c12-t6-alvars",
+      "year": 750,
+      "yearLabel": "c. 6th–9th Century CE",
+      "title": "Alvars & Nayanars Compose Tamil Devotional Hymns",
+      "summary": "Twelve Alvars (Nalayira Divyaprabandham) and sixty-three Nayanars (Tevaram)—including Andal and Karaikkal Ammaiyar—democratise Tamil devotion.",
+      "region": "Tamilakam",
+      "bigSix": ["continuity_change", "perspective"],
+      "plateId": "chola-nataraja-bronze"
+    },
+    {
+      "id": "ev-c12-t6-basavanna",
+      "year": 1150,
+      "yearLabel": "12th Century CE",
+      "title": "Basavanna Leads the Virashaiva Movement",
+      "summary": "Lingayat movement in Karnataka composes Kannada vachanas challenging caste hierarchy, child marriage, and post-death ritual purity.",
+      "region": "Karnataka",
+      "bigSix": ["perspective", "cause_consequence"]
+    },
+    {
+      "id": "ev-c12-t6-chishti",
+      "year": 1307,
+      "yearLabel": "13th–14th Century CE",
+      "title": "Chishti Khanqahs & Fawa'id al-Fu'ad",
+      "summary": "Following Muinuddin Chishti at Ajmer, Shaikh Nizamuddin Auliya's Delhi khanqah becomes a pluralist hub of langar, sama music, and malfuzat.",
+      "region": "Ajmer & Delhi",
+      "bigSix": ["evidence", "significance"]
+    },
+    {
+      "id": "ev-c12-t6-kabir-mirabai",
+      "year": 1480,
+      "yearLabel": "15th–16th Century CE",
+      "title": "Kabir, Baba Guru Nanak & Mirabai",
+      "summary": "Nirguna sants Kabir and Guru Nanak (1469–1539) critique ritual barriers while Rajput princess Mirabai composes Saguna Krishna bhajans.",
+      "region": "Varanasi, Punjab & Rajasthan",
+      "bigSix": ["continuity_change", "perspective"],
+      "plateId": "kabir-bhakti-manuscript"
+    },
+    {
+      "id": "ev-c12-t6-adigranth",
+      "year": 1604,
+      "yearLabel": "1604 CE",
+      "title": "Guru Arjan Compiles the Adi Granth",
+      "summary": "Compiled in Gurmukhi at Amritsar (expanded in 1706 by Guru Gobind Singh), preserving Sikh Gurus' shabads alongside Kabir, Farid, Ravidas, and Namdev.",
+      "region": "Amritsar, Punjab",
+      "bigSix": ["evidence", "significance"],
+      "plateId": "kabir-bhakti-manuscript"
+    }
+  ],
+  "motifMatches": [
+    {
+      "id": "mm-c12-t6-01",
+      "prompt": "Match the devotional category to its theological approach",
+      "leftItem": "Saguna vs. Nirguna Bhakti",
+      "rightItem": "Worship of specific incarnated deities (Mirabai, Surdas) vs. devotion to a formless divine (Kabir, Guru Nanak)",
+      "eraLabel": "15th–17th Century CE",
+      "explanation": "Both streams questioned empty ritual pride while using regional vernacular songs accessible to artisans and villagers.",
+      "plateId": "kabir-bhakti-manuscript"
+    },
+    {
+      "id": "mm-c12-t6-02",
+      "prompt": "Match the Sufi archival genre to its historical reliability",
+      "leftItem": "Malfuzat (e.g. Fawa'id al-Fu'ad) vs. Tazkira",
+      "rightItem": "Contemporary recorded table conversations vs. later biographical anthologies compiled long after a saint's life",
+      "eraLabel": "14th–17th Century CE",
+      "explanation": "Historians check later tazkiras cautiously against earlier malfuzat and maktubat (letters) to spot hagiographical exaggeration."
+    }
+  ],
+  "continuityCards": [
+    {
+      "id": "cc-c12-t6-01",
+      "theme": "Vernacular Languages Replacing Monopolies",
+      "statement": "From Tamil Tevaram and Kannada vachanas to Punjabi shabads, Hindavi/Awadhi dohas, and Kashmiri Lal Ded vaaks, Bhakti-Sufi teachers elevated everyday spoken tongues.",
+      "classification": "continuity",
+      "periodStart": "700 CE",
+      "periodEnd": "1700 CE",
+      "evidence": "Guru Arjan's 1604 Adi Granth preserved verses across Punjabi, Hindavi, and Persian-inflected registers in Gurmukhi.",
+      "bigSix": "continuity_change"
+    },
+    {
+      "id": "cc-c12-t6-02",
+      "theme": "From Oral Singing to Canonised Scripture",
+      "statement": "Spontaneous oral songs by weavers, leatherworkers, and wandering mystics gradually entered written pothis, Chola stone inscriptions, and Gurmukhi scripture.",
+      "classification": "change",
+      "periodStart": "900 CE",
+      "periodEnd": "1706 CE",
+      "evidence": "Kabir's oral verses crystallised into three written streams (Bijak, Adi Granth, Kabir Granthavali) across distinct sects.",
+      "bigSix": "evidence"
+    }
+  ]
+}

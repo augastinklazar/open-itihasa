@@ -1,0 +1,85 @@
+{
+  "chapterId": "c12-t04-thinkers-beliefs-buildings",
+  "events": [
+    {
+      "id": "ev-c12-t4-thinkers",
+      "year": -550,
+      "yearLabel": "c. 6th Century BCE",
+      "title": "Age of Thinkers: Upanishads, Mahavira & Buddha",
+      "summary": "Debates in kutagarashalas explore rebirth, karma, Jaina ahimsa across 24 Tirthankaras, and the Buddha's Middle Path.",
+      "region": "Ganga Basin",
+      "bigSix": ["significance", "perspective"]
+    },
+    {
+      "id": "ev-c12-t4-sanchi-torana",
+      "year": -100,
+      "yearLabel": "c. 2nd c. BCE–1st c. CE",
+      "title": "Sanchi Stupa Enlargement & Carved Toranas",
+      "summary": "Brick core encased in stone with harmika, chhatravali, and four Satavahana-era carved gateways depicting aniconic symbols and Jatakas.",
+      "region": "Sanchi, MP",
+      "bigSix": ["evidence", "continuity_change"],
+      "plateId": "sanchi-torana"
+    },
+    {
+      "id": "ev-c12-t4-mahayana-puranic",
+      "year": 150,
+      "yearLabel": "c. 1st–5th Century CE",
+      "title": "Mahayana Bodhisattvas & Early Garbhagriha Temples",
+      "summary": "Rise of Bodhisattva compassion ideals and sculpted Buddha images alongside Puranic Vishnu/Shiva shrines such as Deogarh.",
+      "region": "Mathura, Gandhara & Central India",
+      "bigSix": ["continuity_change"]
+    },
+    {
+      "id": "ev-c12-t4-begums-sanchi",
+      "year": 1868,
+      "yearLabel": "1868–1919 CE",
+      "title": "Begums of Bhopal Save Sanchi In Situ",
+      "summary": "Shahjehan Begum and Sultan Jehan Begum decline European requests to remove Sanchi gateways, funding plaster casts, site museum, and Marshall's volumes.",
+      "region": "Bhopal & Sanchi",
+      "bigSix": ["cause_consequence", "significance"],
+      "plateId": "sanchi-torana"
+    }
+  ],
+  "motifMatches": [
+    {
+      "id": "mm-c12-t4-01",
+      "prompt": "Match the aniconic Sanchi motif to the event in the Buddha's life it represents",
+      "leftItem": "Wheel (Dharmachakra) / Empty Throne under Bodhi Tree",
+      "rightItem": "First Sermon at Sarnath / Enlightenment at Bodh Gaya",
+      "eraLabel": "c. 1st Century BCE–CE",
+      "explanation": "Early Buddhist sculptors avoided anthropomorphic Buddha figures, signalling presence through empty seats, trees, footprints, wheels, and stupas.",
+      "plateId": "sanchi-torana"
+    },
+    {
+      "id": "mm-c12-t4-02",
+      "prompt": "Match the architectural feature of Stupa No. 1 to its symbolic role",
+      "leftItem": "Harmika & Chhatravali",
+      "rightItem": "Sacred square balcony above the anda dome & triple-umbrella mast",
+      "eraLabel": "c. 2nd c. BCE–1st c. CE",
+      "explanation": "Rising from the hemispherical anda, the harmika represented the abode of the gods with the central yashti mast holding triple chhatras.",
+      "plateId": "sanchi-torana"
+    }
+  ],
+  "continuityCards": [
+    {
+      "id": "cc-c12-t4-01",
+      "theme": "Iconography Shift: Hinayana/Early Aniconic to Mahayana Images",
+      "statement": "Buddhist visual art shifted from aniconic emblems (wheels, empty seats, trees) at Sanchi toward sculpted Buddha and Bodhisattva images in Gandhara and Mathura.",
+      "classification": "change",
+      "periodStart": "200 BCE",
+      "periodEnd": "300 CE",
+      "evidence": "Compare Sanchi's carved Torana panels with Kushana-era Mathura and Gandhara Buddha statues.",
+      "bigSix": "continuity_change"
+    },
+    {
+      "id": "cc-c12-t4-02",
+      "theme": "Popular Folk Traditions Within Sacred Monuments",
+      "statement": "Pre-Buddhist auspicious figures—such as Shalabhanjika tree spirits, elephants, and naga serpents—remained integrated on Buddhist stupas and Hindu shrines.",
+      "classification": "continuity",
+      "periodStart": "200 BCE",
+      "periodEnd": "600 CE",
+      "evidence": "Shalabhanjika yakshi brackets adorn Sanchi's Toranas alongside Gajalakshmi motifs.",
+      "bigSix": "continuity_change"
+    }
+  ]
+}

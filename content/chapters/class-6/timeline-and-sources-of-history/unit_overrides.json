@@ -1,0 +1,194 @@
+{
+  "chapterId": "c6-ch04-timeline-sources",
+  "sparkHook": "You uncover stone blades beneath broken pots at Bhimbetka. How do soil layers, mineral paints, and carved stones unlock deep time?",
+  "eraTag": "c. 10,000 BCE – Present",
+  "crossLinks": [
+    {
+      "chapterId": "c6-ch06-beginnings-civilisation",
+      "grade": 6,
+      "slug": "beginnings-of-indian-civilisation",
+      "title": "The Beginnings of Indian Civilisation",
+      "relation": "Applies stratigraphy and archaeological sources directly to Harappan cities like Kalibangan and Dholavira."
+    },
+    {
+      "chapterId": "c7-p1-ch05-rise-of-empires",
+      "grade": 7,
+      "slug": "rise-of-empires",
+      "title": "The Rise of Empires",
+      "relation": "Shows how deciphered Brahmi stone edicts open up Mauryan statecraft and Ashoka's Dhamma."
+    }
+  ],
+  "timeGlitches": [
+    {
+      "id": "c6-ts-tg-01",
+      "statement": "In 5000 BCE, Mesolithic painters at Bhimbetka mixed ground hematite with synthetic acrylic binder from Bhopal.",
+      "glitchToken": "synthetic acrylic binder",
+      "correction": "Prehistoric rock artists ground natural hematite, manganese, and ochre minerals bound with water, plant gum, or animal fat.",
+      "eraLabel": "c. 5000 BCE",
+      "takeaway": "Bhimbetka artists relied on natural mineral ores like red hematite, not modern synthetic paints.",
+      "examFact": "UNESCO WHC #925 Bhimbetka shelters preserve superimposed Paleolithic to historic mineral paintings.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c6-ts-tg-02",
+      "statement": "On the historical calendar, 1 BCE is followed by Year 0 before reaching 1 CE.",
+      "glitchToken": "Year 0",
+      "correction": "The BCE/CE historical calendar moves directly from 1 BCE to 1 CE without any Year 0.",
+      "eraLabel": "Calendar Rule",
+      "takeaway": "Historians count directly from 1 BCE to 1 CE, so 500 BCE to 500 CE spans 999 years.",
+      "examFact": "BCE (Before Common Era) and CE (Common Era) replace older BC/AD labels using identical year numbers.",
+      "bigSixTag": "continuity_change"
+    }
+  ],
+  "dominoChains": [
+    {
+      "id": "c6-ts-dc-01",
+      "title": "Unlocking Forgotten Stone Edicts",
+      "cause": "Ashokan Brahmi script falls out of use over centuries, leaving pillars unreadable",
+      "catalyst": "James Prinsep compares short Sanchi gifts and bilingual coins in 1837",
+      "consequence": "Historians read Ashoka's Prakrit edicts and anchor Mauryan dates",
+      "distractors": [
+        "Granite boulders dissolve in monsoon storms",
+        "Prakrit manuscripts are banned from libraries"
+      ],
+      "takeaway": "Deciphering Brahmi in 1837 restored Mauryan epigraphy to India's historical timeline.",
+      "examFact": "The 1915 Maski edict confirmed 'Devanampiya Piyadassi' in Brahmi edicts named Emperor Ashoka.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c6-ts-dc-02",
+      "title": "Reading Soil Layers Carefully",
+      "cause": "Successive generations drop tools, ash, and pottery on shelter floors",
+      "catalyst": "Archaeologists excavate grid trenches one soil stratum at a time",
+      "consequence": "Deeper microliths and upper pottery establish an accurate cultural timeline",
+      "distractors": [
+        "Trench floors are bulldozed to reach bedrock quickly",
+        "Oral ballads replace physical measurement tools"
+      ],
+      "takeaway": "Careful stratigraphic excavation preserves the relative age of every buried artifact.",
+      "examFact": "Stratigraphy follows the principle of superposition: undisturbed lower layers are older than upper ones.",
+      "bigSixTag": "evidence"
+    }
+  ],
+  "meanwhileWorld": [
+    {
+      "id": "c6-ts-mw-01",
+      "anchorTitle": "Mesolithic Hematite Cave Paintings at Bhimbetka",
+      "anchorYearLabel": "c. 8000–5000 BCE",
+      "anchorRegion": "Vindhya Range, Central India",
+      "prompt": "As Mesolithic communities crafted microliths and cave art in central India, what emerged in West Asia?",
+      "contemporaryMatch": "Early Neolithic villages domesticate wheat, barley, sheep, and goats",
+      "distractors": [
+        "Gutenberg prints books with movable metal type",
+        "Ashoka carves Brahmi pillars across Magadha",
+        "British Parliament passes the 1882 Salt Act"
+      ],
+      "takeaway": "Indian Mesolithic microlith cultures overlapped with early Neolithic village farming in West Asia.",
+      "examFact": "The Holocene climate shift after c. 10,000 BCE spurred microlith tools in India and early farming in Mehrgarh.",
+      "bigSixTag": "continuity_change"
+    },
+    {
+      "id": "c6-ts-mw-02",
+      "anchorTitle": "James Prinsep Deciphers Brahmi in Calcutta",
+      "anchorYearLabel": "1837 CE",
+      "anchorRegion": "Calcutta, Bengal",
+      "prompt": "In 1837, while James Prinsep unlocked Brahmi script in Calcutta, what happened in European archaeology?",
+      "contemporaryMatch": "Jean-Francois Champollion had recently unlocked Egyptian hieroglyphs via the Rosetta Stone",
+      "distractors": [
+        "Mesopotamian scribes baked the first Uruk tablets",
+        "Alexander crossed the Hindu Kush",
+        "Rajaraja Chola completed Brihadisvara Temple"
+      ],
+      "takeaway": "Nineteenth-century epigraphy decoded both Egyptian hieroglyphs and Indian Brahmi through comparative scripts.",
+      "examFact": "Champollion decoded Egyptian hieroglyphs in 1822; Prinsep decoded Indian Brahmi and Kharosthi in 1837–38.",
+      "bigSixTag": "significance"
+    }
+  ],
+  "broadsheetForges": [
+    {
+      "id": "c6-ts-bf-01",
+      "prompt": "Assemble the archaeological field report from Bhimbetka.",
+      "correctHeadline": "Superimposed Hematite Art Rests Above Stratified Microlith Floors",
+      "correctLocation": "Bhimbetka Shelter III F-23, Raisen",
+      "correctQuote": "Red iron-oxide hunters lie beneath white pigments and chert blades.",
+      "headlineDistractors": [
+        "Tidal Dockyard Gates Open for Oman Cargo",
+        "Constituent Assembly Adopts Illuminated Preamble"
+      ],
+      "locationDistractors": [
+        "Thanjavur Granary, Tamil Nadu",
+        "Lothal Wharf, Gujarat"
+      ],
+      "quoteDistractors": [
+        "Thirty ward tickets rolled from palm leaves.",
+        "Steatite unicorn stamps sealed carnelian crates."
+      ],
+      "takeaway": "Bhimbetka combines wall art superposition with stratified stone-tool floors to document prehistory.",
+      "examFact": "V. S. Wakankar identified Bhimbetka's prehistoric rock shelters in 1957.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c6-ts-bf-02",
+      "prompt": "Assemble the 1837 Asiatic Society epigraphic breakthrough.",
+      "correctHeadline": "Comparative Sanchi & Pillar Letters Reveal Ashokan Brahmi Sound Values",
+      "correctLocation": "Asiatic Society, Calcutta",
+      "correctQuote": "Short donative lines unlocked Devanampiya Piyadassi across the subcontinent.",
+      "headlineDistractors": [
+        "Meiji Engineers Open Tokyo-Yokohama Rail Line",
+        "Parsi Exiles Land at Sanjan Harbour"
+      ],
+      "locationDistractors": [
+        "Dholavira North Gate, Kachchh",
+        "Raigad Bastion, Konkan"
+      ],
+      "quoteDistractors": [
+        "Water diversion channels fed sixteen rock tanks.",
+        "Eight ministers oversaw fort garrisons and trade."
+      ],
+      "takeaway": "Comparing short donor inscriptions at Sanchi cracked the phonetic code of Mauryan Brahmi.",
+      "examFact": "Prinsep noticed the repeated final two letters '-danam' ('gift of') on Sanchi votive slabs.",
+      "bigSixTag": "significance"
+    }
+  ],
+  "dilemmaCards": [
+    {
+      "id": "c6-ts-dil-01",
+      "roleTitle": "Field Trench Supervisor",
+      "scenario": "Monsoon clouds gather over Bhimbetka. Your crew wants to skip grid-mapping upper soil layers so they can reach deep Paleolithic tools before rain hits.",
+      "leftChoice": "Pause digging, waterproof the trench, and record every upper stratum",
+      "rightChoice": "Shovel rapidly through upper pottery to grab deep blades fast",
+      "leftEffects": { "legitimacy": 14, "treasury": -4, "stability": 14 },
+      "rightEffects": { "legitimacy": -16, "treasury": 6, "stability": -14 },
+      "historicalPath": "left",
+      "takeaway": "Destroying stratigraphy erases context forever; careful recording preserves chronological proof.",
+      "examFact": "Once excavated, a soil layer cannot be restored, making stratigraphic logs essential.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c6-ts-dil-02",
+      "roleTitle": "Museum Timeline Curator",
+      "scenario": "A donor demands removing oral tribal histories and cave paintings from the timeline wall because they lack written dates like royal inscriptions.",
+      "leftChoice": "Keep only royal inscriptions on the public timeline",
+      "rightChoice": "Pair dated inscriptions with radiocarbon-dated tools and oral traditions",
+      "leftEffects": { "legitimacy": -14, "treasury": 5, "stability": -10 },
+      "rightEffects": { "legitimacy": 15, "treasury": -4, "stability": 12 },
+      "historicalPath": "right",
+      "takeaway": "Material artifacts and oral memory preserve communities absent from court inscriptions.",
+      "examFact": "Prehistory covers human life before written scripts, relying on tools, fossils, and rock art.",
+      "bigSixTag": "perspective"
+    },
+    {
+      "id": "c6-ts-dil-03",
+      "roleTitle": "1837 Epigraphy Student",
+      "scenario": "Two scholars clash over whether 'Devanampiya Piyadassi' in Brahmi edicts is a Sri Lankan ruler or Mauryan Emperor Ashoka. How should you verify?",
+      "leftChoice": "Cross-check Sri Lankan Pali chronicles with mainland edicts and inscriptions",
+      "rightChoice": "Guess based solely on the size of the Girnar granite rock",
+      "leftEffects": { "legitimacy": 16, "treasury": 0, "stability": 12 },
+      "rightEffects": { "legitimacy": -14, "treasury": 0, "stability": -10 },
+      "historicalPath": "left",
+      "takeaway": "Corroborating epigraphy with Pali chronicles identified Ashoka across South Asia.",
+      "examFact": "George Turnour's reading of the Dipavamsa and Mahavamsa helped Prinsep identify Piyadassi as Ashoka.",
+      "bigSixTag": "evidence"
+    }
+  ]
+}

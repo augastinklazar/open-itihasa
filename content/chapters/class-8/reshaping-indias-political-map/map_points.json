@@ -1,0 +1,113 @@
+{
+  "chapterId": "c8-p1-ch02-reshaping-political-map",
+  "basemap": "india-physical-relief",
+  "center": [78.5, 22.0],
+  "scale": 1200,
+  "points": [
+    {
+      "id": "pt-delhi-sultanate",
+      "name": "Delhi (Mehrauli–Tughlaqabad–Shahjahanabad)",
+      "lat": 28.6139,
+      "lon": 77.209,
+      "category": "capital",
+      "era": "1206–1707 CE",
+      "year": 1206,
+      "description": "Imperial seat of the Delhi Sultanate and later Mughal Empire, anchoring Indo-Gangetic trade roads and postal relays.",
+      "isBoardMapPoint": false,
+      "plateId": "mughal-ain-miniature",
+      "significance": "Connected Punjab, the Ganga-Yamuna Doab, and Deccan corridors."
+    },
+    {
+      "id": "pt-daulatabad",
+      "name": "Daulatabad (Devagiri)",
+      "lat": 19.9428,
+      "lon": 75.2133,
+      "category": "capital",
+      "era": "14th Century CE",
+      "year": 1327,
+      "description": "Hilltop Yadava and Sultanate fortress in Maharashtra designated by Muhammad bin Tughlaq as a second Deccan capital.",
+      "isBoardMapPoint": false,
+      "significance": "Illustrates the logistical tension of governing northern and southern India from one court."
+    },
+    {
+      "id": "pt-hampi-vijayanagara",
+      "name": "Vijayanagara (Hampi)",
+      "lat": 15.335,
+      "lon": 76.46,
+      "category": "capital",
+      "era": "1336–1565 CE",
+      "year": 1336,
+      "description": "Granite-fortified capital on the Tungabhadra River, celebrated for its Lotus Mahal, Vittala temple, and Hiriya Canal.",
+      "isBoardMapPoint": false,
+      "plateId": "vijayanagara-lotus-mahal",
+      "significance": "Dominated peninsular politics and maritime horse trade for over two centuries."
+    },
+    {
+      "id": "pt-fatehpur-sikri",
+      "name": "Fatehpur Sikri & Agra",
+      "lat": 27.0945,
+      "lon": 77.6679,
+      "category": "capital",
+      "era": "1556–1605 CE",
+      "year": 1571,
+      "description": "Akbar's sandstone capital near Agra where the Mansabdari and 1580 Dahsala revenue reforms were administered.",
+      "isBoardMapPoint": false,
+      "plateId": "mughal-ain-miniature",
+      "significance": "Hub of Mughal kitabkhana chronicles and Sulh-i-Kul court debates."
+    },
+    {
+      "id": "pt-garha-katanga",
+      "name": "Garha-Katanga (Jabalpur / Mandla)",
+      "lat": 23.1686,
+      "lon": 79.9339,
+      "category": "capital",
+      "era": "16th Century CE",
+      "year": 1564,
+      "description": "Prosperous Gond kingdom governed by Rani Durgavati until the 1564 Mughal campaign.",
+      "isBoardMapPoint": false,
+      "significance": "Highlights the wealth and statecraft of central Indian Gond polities."
+    },
+    {
+      "id": "pt-gargaon-ahom",
+      "name": "Gargaon (Ahom Capital, Assam)",
+      "lat": 26.9292,
+      "lon": 94.7568,
+      "category": "capital",
+      "era": "1228–1826 CE",
+      "year": 1671,
+      "description": "Capital of the Ahom kingdom in the Brahmaputra Valley, which maintained independence through Paik mobilisation and river warfare.",
+      "isBoardMapPoint": false,
+      "significance": "Resisted repeated imperial invasions, notably at Saraighat in 1671 CE."
+    }
+  ],
+  "routes": [
+    {
+      "id": "route-grand-trunk-mughal",
+      "name": "Sadak-i-Azam (Bengal to Kabul Imperial Road)",
+      "kind": "overland",
+      "coordinates": [
+        [90.4125, 23.8103],
+        [85.1376, 25.5941],
+        [77.209, 28.6139],
+        [74.3587, 31.5204],
+        [69.2075, 34.5553]
+      ],
+      "era": "1540–1707 CE",
+      "commodities": ["Silver rupees", "Textiles", "Indigo", "Cavalry dispatches"],
+      "description": "Sur and Mughal highway lined with kos minars and sarais connecting Bengal ports to Kabul."
+    },
+    {
+      "id": "route-deccan-corridor",
+      "name": "Delhi–Daulatabad–Hampi Peninsular Axis",
+      "kind": "overland",
+      "coordinates": [
+        [77.209, 28.6139],
+        [75.2133, 19.9428],
+        [76.46, 15.335]
+      ],
+      "era": "1327–1565 CE",
+      "commodities": ["Warhorses", "Spices", "Precious metals", "Envoys"],
+      "description": "Strategic north-south corridor linking the Ganga plain to the Deccan Sultanates and Vijayanagara."
+    }
+  ]
+}

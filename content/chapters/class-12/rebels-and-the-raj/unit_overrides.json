@@ -1,0 +1,194 @@
+{
+  "chapterId": "c12-t10-rebels-and-raj",
+  "sparkHook": "Why did an August 1857 manifesto promise lower taxes to zamindars and protection to weavers—while surviving only in an English newspaper?",
+  "eraTag": "1856–1858 CE",
+  "crossLinks": [
+    {
+      "chapterId": "c12-t09-colonialism-countryside",
+      "grade": 12,
+      "slug": "colonialism-and-the-countryside",
+      "title": "Colonialism and the Countryside",
+      "relation": "Connects rural revenue dispossession in Bengal and Santhal Pargana with Awadh's 1856 Summary Settlement."
+    },
+    {
+      "chapterId": "c12-t11-mahatma-gandhi",
+      "grade": 12,
+      "slug": "mahatma-gandhi-nationalist-movement",
+      "title": "Mahatma Gandhi and the Nationalist Movement",
+      "relation": "Traces how Viceroy Linlithgow privately compared the 1942 Quit India surge to 1857."
+    }
+  ],
+  "timeGlitches": [
+    {
+      "id": "c12-rar-tg-01",
+      "statement": "On 25 August 1857, rebels distributed the Azamgarh Proclamation by broadcasting audio speeches over AM radio towers.",
+      "glitchToken": "AM radio towers",
+      "correction": "Ishtahars (proclamations) circulated via handwritten and lithographed Urdu, Persian, and Hindi broadsides read aloud in bazaars.",
+      "eraLabel": "August 1857 CE",
+      "takeaway": "Rebel proclamations spread through lithographed broadsides and public readings before surviving in English press translations.",
+      "examFact": "The Delhi Gazette published an English translation of the Azamgarh Proclamation on 29 September 1857.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c12-rar-tg-02",
+      "statement": "In June 1857, peasant leader Shah Mal coordinated Barout's 84 villages using encrypted railway teleprinter cables.",
+      "glitchToken": "encrypted railway teleprinter cables",
+      "correction": "Shah Mal's followers cut British telegraph lines and moved messages via trusted village runners across the chaurasi des.",
+      "eraLabel": "June–July 1857",
+      "takeaway": "Rural organiser Shah Mal disrupted British telegraph lines while establishing local justice courts at Barout.",
+      "examFact": "Shah Mal mobilised cultivators across 84 villages (chaurasi des) in Baghpat/Barout, UP.",
+      "bigSixTag": "significance"
+    }
+  ],
+  "dominoChains": [
+    {
+      "id": "c12-rar-dc-01",
+      "title": "Why Awadh Became 1857's Popular Heartland",
+      "cause": "Britain annexes Awadh in Feb 1856 and exiles Nawab Wajid Ali Shah",
+      "catalyst": "The 1856 Summary Settlement dispossesses taluqdars and over-assesses villages",
+      "consequence": "Bengal Army sepoys, taluqdars, and peasants unite in widespread 1857 resistance",
+      "distractors": [
+        "Awadh taluqdars receive double tax-free estates in 1856",
+        "Nawab Wajid Ali Shah wins election to British Parliament"
+      ],
+      "takeaway": "Annexation and revenue disruption fused court, taluqdar, peasant, and sepoy grievances in Awadh.",
+      "examFact": "The 1856 Summary Settlement cut taluqdar village control from ~67% down to 38%.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c12-rar-dc-02",
+      "title": "From Visual Propaganda to Archival Reflection",
+      "cause": "British presses publish dramatic canvases and Punch cartoons during 1857–58",
+      "catalyst": "Historians notice colonial images omit Indian civilian suffering and rebel grievances",
+      "consequence": "Modern scholarship pairs visual critique with rebel Ishtahars for balanced ethical inquiry",
+      "distractors": [
+        "Scholars treat Punch cartoons as neutral eyewitness photographs",
+        "All 1857 records are removed from archives permanently"
+      ],
+      "takeaway": "Deconstructing wartime art exposes how propaganda shapes public emotion without erasing human dignity.",
+      "examFact": "Thomas Jones Barker painted Relief of Lucknow (1859); Joseph Noel Paton painted In Memoriam (1858).",
+      "bigSixTag": "ethical_dimension"
+    }
+  ],
+  "meanwhileWorld": [
+    {
+      "id": "c12-rar-mw-01",
+      "anchorTitle": "Uprising of 1857 & Azamgarh Proclamation",
+      "anchorYearLabel": "1857 CE",
+      "anchorRegion": "North & Central India",
+      "prompt": "In 1857 CE, as rebels issued the Azamgarh Proclamation, what crisis strained North American politics?",
+      "contemporaryMatch": "The US Dred Scott Supreme Court ruling deepened slavery divisions toward the 1861 Civil War",
+      "distractors": [
+        "Akbar's court completed the Ain-i-Akbari",
+        "Gandhi marched to Dandi Beach",
+        "Colin Mackenzie surveyed Hampi in 1800"
+      ],
+      "takeaway": "1857 India unfolded on the eve of the 1861 US Civil War—which soon reshaped Indian cotton districts too.",
+      "examFact": "Within four years of 1857, the 1861 US Civil War triggered Bombay Deccan's cotton boom.",
+      "bigSixTag": "continuity_change"
+    },
+    {
+      "id": "c12-rar-mw-02",
+      "anchorTitle": "Queen's Proclamation & End of Company Rule",
+      "anchorYearLabel": "November 1858 CE",
+      "anchorRegion": "Allahabad & London",
+      "prompt": "In November 1858, as Britain transferred Indian rule to the Crown, what ended in Tokyo?",
+      "contemporaryMatch": "Japan signed 1858 commercial treaties opening ports ahead of the 1868 Meiji Restoration",
+      "distractors": [
+        "Vijayanagara fought at Rakshasi-Tangadi",
+        "Ashoka carved Rock Edict XIII",
+        "Guru Arjan compiled the Adi Granth"
+      ],
+      "takeaway": "Imperial restructuring in 1858 India coincided with sweeping mid-19th-century geopolitical shifts in East Asia.",
+      "examFact": "Lord Canning read Queen Victoria's 1 November 1858 Proclamation at Allahabad.",
+      "bigSixTag": "continuity_change"
+    }
+  ],
+  "broadsheetForges": [
+    {
+      "id": "c12-rar-bf-01",
+      "prompt": "Assemble the 25 August 1857 civic manifesto summary.",
+      "correctHeadline": "Azamgarh Proclamation Urges Interfaith Unity Across Five Civic Sections",
+      "correctLocation": "Azamgarh & Delhi Gazette Archive",
+      "correctQuote": "Zamindars, merchants, public servants, artisans, and scholars promised fair redress.",
+      "headlineDistractors": [
+        "Permanent Settlement Enacted Under Sunset Law",
+        "BORI Completes Mahabharata Critical Edition"
+      ],
+      "locationDistractors": [
+        "Supa, Poona District",
+        "Hampi, Karnataka"
+      ],
+      "quoteDistractors": [
+        "Chert cubes scaled binary up to 12,800.",
+        "Foot runners carried bells every third of a mile."
+      ],
+      "takeaway": "The Azamgarh Proclamation shows rebels articulated structured economic and civic promises across communities.",
+      "examFact": "Preserved via the 29 September 1857 Delhi Gazette English translation.",
+      "bigSixTag": "perspective"
+    },
+    {
+      "id": "c12-rar-bf-02",
+      "prompt": "Assemble the ethical media-critique note on 1858 British war art.",
+      "correctHeadline": "Victorian Canvases and Punch Cartoons Framed Imperial Narrative of 1857",
+      "correctLocation": "London Galleries & Illustrated Press",
+      "correctQuote": "Heroic rescue imagery masked the civilian cost of punitive reprisals.",
+      "headlineDistractors": [
+        "James Prinsep Deciphers Kandahar Greek Edicts",
+        "Santhals Clear Foothills of Damin-i-Koh"
+      ],
+      "locationDistractors": [
+        "Barout, Baghpat",
+        "Lothal, Gujarat"
+      ],
+      "quoteDistractors": [
+        "Polaj fields yielded crops every season.",
+        "Plaster casts safeguarded Sanchi stone gates."
+      ],
+      "takeaway": "Critical reading separates wartime visual persuasion from balanced historical documentation.",
+      "examFact": "Painters like Barker and Paton shaped metropolitan British emotion rather than neutral reporting.",
+      "bigSixTag": "ethical_dimension"
+    }
+  ],
+  "dilemmaCards": [
+    {
+      "id": "c12-rar-dil-01",
+      "roleTitle": "1857 Archival Historian",
+      "scenario": "You have hundreds of British military dispatches and Punch cartoons, yet only a handful of rebel Ishtahars translated by colonial papers.",
+      "leftChoice": "Cross-check colonial files carefully against surviving Ishtahars while noting archival destruction",
+      "rightChoice": "Treat colonial press cartoons as balanced portraits of both sides",
+      "leftEffects": { "legitimacy": 18, "treasury": 0, "stability": 15 },
+      "rightEffects": { "legitimacy": -18, "treasury": 0, "stability": -14 },
+      "historicalPath": "left",
+      "takeaway": "Archival asymmetry requires reading colonial records critically while preserving scarce rebel voices.",
+      "examFact": "Subaltern historians recovered Shah Mal and Maulvi Ahmadullah Shah from scattered district archives.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c12-rar-dil-02",
+      "roleTitle": "Museum & Curriculum Curator",
+      "scenario": "Teaching 1857 requires discussing painful wartime casualties and reprisals without sensationalising suffering or erasing ethical truth.",
+      "leftChoice": "Present verified primary proclamations and propaganda critique with calm reflection",
+      "rightChoice": "Turn casualty counts into dramatic battle-score entertainment",
+      "leftEffects": { "legitimacy": 20, "treasury": 0, "stability": 16 },
+      "rightEffects": { "legitimacy": -20, "treasury": 5, "stability": -16 },
+      "historicalPath": "left",
+      "takeaway": "Trauma-informed history protects human dignity while examining evidence rigorously.",
+      "examFact": "Studying wartime propaganda ethically builds media literacy without spectacle.",
+      "bigSixTag": "ethical_dimension"
+    },
+    {
+      "id": "c12-rar-dil-03",
+      "roleTitle": "1858 Policy Chronicler",
+      "scenario": "After 1858, Queen Victoria's Proclamation halts princely annexations and restores Awadh taluqdars' estates—why did colonial strategy shift?",
+      "leftChoice": "Document how Britain sought conservative princes and taluqdars as postwar allies",
+      "rightChoice": "Claim Britain restored Awadh out of sudden opposition to empire",
+      "leftEffects": { "legitimacy": 16, "treasury": 0, "stability": 14 },
+      "rightEffects": { "legitimacy": -15, "treasury": 0, "stability": -12 },
+      "historicalPath": "left",
+      "takeaway": "Post-1858 Crown rule relied on alliances with princes and taluqdars to forestall future rural uprisings.",
+      "examFact": "The Government of India Act 1858 ended East India Company rule and created the Viceroy office.",
+      "bigSixTag": "continuity_change"
+    }
+  ]
+}

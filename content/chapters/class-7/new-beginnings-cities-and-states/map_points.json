@@ -1,0 +1,82 @@
+{
+  "chapterId": "c7-p1-ch04-new-beginnings",
+  "basemap": "india-physical-relief",
+  "center": [80.0, 24.0],
+  "scale": 1400,
+  "points": [
+    {
+      "id": "mp-nb-kaushambi",
+      "name": "Kaushambi (Vatsa)",
+      "lat": 25.34,
+      "lon": 81.39,
+      "category": "capital",
+      "era": "Mahajanapada Era",
+      "year": -600,
+      "description": "Massive mud-and-brick fortified capital of the Vatsa Mahajanapada on the Yamuna river.",
+      "plateId": "vedic-pgw-kashi-jar",
+      "significance": "Major nodal city along the Uttarapatha–Dakshinapatha junction."
+    },
+    {
+      "id": "mp-nb-vaishali",
+      "name": "Vaishali (Vajji Gana-Sangha)",
+      "lat": 25.9915,
+      "lon": 85.1286,
+      "category": "capital",
+      "era": "Mahajanapada Era",
+      "year": -550,
+      "description": "Capital of the Lichchhavi-led Vajji confederacy—India's most famous ancient Gana-Sangha republic.",
+      "significance": "Demonstrates collective assembly rule alongside monarchies."
+    },
+    {
+      "id": "mp-nb-ujjayini",
+      "name": "Ujjayini (Avanti)",
+      "lat": 23.1765,
+      "lon": 75.7885,
+      "category": "capital",
+      "era": "Mahajanapada Era",
+      "year": -550,
+      "description": "Western Malwa capital of Avanti controlling iron-rich Malwa and routes toward western coastal ports.",
+      "significance": "Key link on the Dakshinapatha road."
+    },
+    {
+      "id": "mp-nb-rajagriha",
+      "name": "Rajagriha (Magadha)",
+      "lat": 25.028,
+      "lon": 85.42,
+      "category": "capital",
+      "era": "Mahajanapada Era",
+      "year": -540,
+      "description": "Early hill-ringed capital of Magadha fortified by cyclopean dry-stone walls.",
+      "plateId": "magadha-iron-ganga",
+      "significance": "Protected early Magadha near rich iron belts."
+    },
+    {
+      "id": "mp-nb-sisupalgarh",
+      "name": "Sisupalgarh (Kalinga)",
+      "lat": 20.23,
+      "lon": 85.85,
+      "category": "settlement",
+      "era": "Early Historic",
+      "year": -400,
+      "description": "Square-planned fortified city in coastal Odisha with monumental gateways and NBPW layers.",
+      "significance": "Proves early urban grid planning outside the Ganga plain."
+    }
+  ],
+  "routes": [
+    {
+      "id": "rt-nb-uttarapatha-dakshinapatha",
+      "name": "Uttarapatha & Dakshinapatha Junction",
+      "kind": "overland",
+      "coordinates": [
+        [75.7885, 23.1765],
+        [81.39, 25.34],
+        [85.1286, 25.9915],
+        [85.42, 25.028],
+        [85.85, 20.23]
+      ],
+      "era": "c. 600–300 BCE",
+      "commodities": ["Silver karshapanas", "Iron tools", "NBPW pottery", "Textiles"],
+      "description": "Trunk corridors connecting Ganga cities to Malwa, the Deccan, and coastal Odisha."
+    }
+  ]
+}

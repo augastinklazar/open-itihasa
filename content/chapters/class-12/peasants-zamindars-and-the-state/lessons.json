@@ -1,0 +1,439 @@
+{
+  "chapterId": "c12-t08-peasants-zamindars-state",
+  "version": "2026-27.4",
+  "crossChapterLinks": [
+    {
+      "chapterId": "c12-t05-eyes-of-travellers",
+      "grade": 12,
+      "slug": "through-the-eyes-of-travellers",
+      "title": "Through the Eyes of Travellers",
+      "relation": "Uses Ain-i-Akbari peasant rights and silver-rupiya records to test Francois Bernier's crown-land claim."
+    },
+    {
+      "chapterId": "c8-p1-ch03-rise-of-marathas",
+      "grade": 8,
+      "slug": "rise-of-the-marathas",
+      "title": "The Rise of the Marathas",
+      "relation": "Contrasts Mughal zamindar-mansabdar administration with Deccan swarajya revenue and village forts."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c12-pzs-lesson-0",
+      "chapterId": "c12-t08-peasants-zamindars-state",
+      "grade": 12,
+      "slug": "peasants-zamindars-and-the-state",
+      "lessonIndex": 0,
+      "kind": "concept",
+      "title": "Peasants, Saqiya Wheels & New World Crops",
+      "subtitle": "Reading village agriculture, irrigation, and khud-kashta/pahi-kashta rights beyond court chronicles",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "16th–17th Century CE",
+        "region": "Indo-Gangetic Plain, Punjab & Gujarat",
+        "yearsAgoLabel": "About 420 years ago",
+        "hookQuestion": "How did 17th-century Indian village farms grow crops from Mexico alongside Persian wheels and two annual harvests?"
+      },
+      "blocks": [
+        {
+          "id": "c12-pzs-l0-b1",
+          "kind": "story-beat",
+          "heading": "Two Rights, Two Seasons",
+          "body": "Roughly 85% of Mughal India's people lived in villages. Sources distinguish resident Khud-kashta peasants farming ancestral fields from mobile Pahi-kashta cultivators contracting elsewhere for better tax terms. Across kharif and rabi harvests, farmers raised staples alongside jins-i-kamil cash crops—cotton, sugarcane, and indigo.",
+          "glossaryTerms": ["Ain-i-Akbari"],
+          "audioNarration": "Roughly 85% of Mughal India's people lived in villages. Sources distinguish resident Khud-kashta peasants farming ancestral fields from mobile Pahi-kashta cultivators contracting elsewhere for better tax terms. Across kharif and rabi harvests, farmers raised staples alongside jins-i-kamil cash crops—cotton, sugarcane, and indigo."
+        },
+        {
+          "id": "c12-pzs-l0-b2",
+          "kind": "story-beat",
+          "heading": "Persian Wheels & Global Plants",
+          "body": "Beyond monsoons, states repaired canals like Punjab's Shah Nahr while farmers turned wooden Persian wheels (saqiya/rahat) to irrigate terraces. Simultaneously, Columbian Exchange ships brought New World crops—maize (makka), potatoes, tomatoes, chillies, pineapple, and tobacco—which Indian peasants rapidly folded into local cropping cycles.",
+          "glossaryTerms": ["Zabt"],
+          "audioNarration": "Beyond monsoons, states repaired canals like Punjab's Shah Nahr while farmers turned wooden Persian wheels (saqiya/rahat) to irrigate terraces. Simultaneously, Columbian Exchange ships brought New World crops—maize (makka), potatoes, tomatoes, chillies, pineapple, and tobacco—which Indian peasants rapidly folded into local cropping cycles."
+        },
+        {
+          "id": "c12-pzs-l0-lens1",
+          "kind": "artifact-lens",
+          "title": "Inspect the Ain-i-Akbari Miniature & Fourfold Land Table",
+          "plateId": "mughal-ain-miniature",
+          "intro": "Examine how Mughal kitabkhana paintings and Book III revenue tables documented agrarian technology and soil cycles.",
+          "pins": [
+            {
+              "id": "pin-c12-pzs-saqiya",
+              "x": 290,
+              "y": 314,
+              "label": "Persian Wheel (Saqiya)",
+              "insight": "A geared wooden wheel fitted with clay water pots lifted well-water continuously into field channels—supporting intensive rabi crops.",
+              "examNote": "Contrast canal irrigation (Shah Nahr in Punjab) with small wells and tanks."
+            },
+            {
+              "id": "pin-c12-pzs-landclass",
+              "x": 579,
+              "y": 230,
+              "label": "Polaj, Parauti, Chachar & Banjar",
+              "insight": "Fields cropped annually (Polaj) paid full assessment, whereas fallow fields (Parauti, Chachar, Banjar) received stepped relief.",
+              "examNote": "Todar Mal's 1580 Dahsala system averaged 10-year yields and prices to fix cash rates per bigha."
+            }
+          ]
+        },
+        {
+          "id": "c12-pzs-l0-qc1",
+          "kind": "quick-check",
+          "question": "Why did Mughal agrarian sources refer to cotton and sugarcane as 'jins-i-kamil'?",
+          "options": [
+            "Literally 'perfect crops', they fetched high cash market prices and generated greater monetary revenue for both peasants and the state",
+            "They were imported pre-packaged from Lisbon",
+            "They grew only inside royal palace gardens"
+          ],
+          "answer": "Literally 'perfect crops', they fetched high cash market prices and generated greater monetary revenue for both peasants and the state",
+          "encouragingFeedback": "Spot on! Cash crops like cotton, sugarcane, oilseeds, and lentils linked villages directly to commercial markets.",
+          "examPrecisionNote": "CUET 314 Key: In 17th-century Bengal, Bengal sugar and Deccan/Gujarat cotton ranked among the top jins-i-kamil exports."
+        }
+      ],
+      "retentionPrompt": "Catch the 1580 measurement glitch and sync Columbian Exchange crops.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c12-pzs-tg-01"
+        },
+        {
+          "type": "meanwhile-world",
+          "cardId": "c12-pzs-mw-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c12-pzs-l0-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Mughal villages included resident khud-kashta and mobile pahi-kashta cultivators raising kharif, rabi, and jins-i-kamil cash crops.",
+          "Irrigation paired monsoon reservoirs and state canals (Shah Nahr) with animal-driven wooden Persian wheels (saqiya).",
+          "From 1600 onward, New World crops (maize, potatoes, tomatoes, chillies, tobacco) entered Indian rural agriculture."
+        ],
+        "examPrecisionNote": "UPSC Prelims Anchor: Baburnama and Ain-i-Akbari both describe waterwheels, while Akbar encountered tobacco c. 1604."
+      }
+    },
+    {
+      "id": "c12-pzs-lesson-1",
+      "chapterId": "c12-t08-peasants-zamindars-state",
+      "grade": 12,
+      "slug": "peasants-zamindars-and-the-state",
+      "lessonIndex": 1,
+      "kind": "concept",
+      "title": "Panchayats, Women's Labour & Forest Worlds",
+      "subtitle": "Exploring village governance, artisan reciprocity, gender roles, and jangli forest links",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "16th–18th Century CE",
+        "region": "Rajasthan, Maharashtra, Gujarat & Forest Frontiers",
+        "yearsAgoLabel": "About 300–400 years ago",
+        "hookQuestion": "Who repaired broken village flood bunds—and how did forest communities connect to Mughal courts?"
+      },
+      "blocks": [
+        {
+          "id": "c12-pzs-l1-b1",
+          "kind": "story-beat",
+          "heading": "Village Elders & Patwari Ledgers",
+          "body": "Led by a headman (muqaddam or mandal) and accountant (patwari), village panchayats pooled common funds to repair flood bunds, host visiting clerks, and settle disputes. Artisans like smiths, potters, and carpenters received harvest shares or miras/watan small plots, while lower-caste jatis still faced systemic social exclusions.",
+          "glossaryTerms": ["Ain-i-Akbari"],
+          "audioNarration": "Led by a headman (muqaddam or mandal) and accountant (patwari), village panchayats pooled common funds to repair flood bunds, host visiting clerks, and settle disputes. Artisans like smiths, potters, and carpenters received harvest shares or miras/watan small plots, while lower-caste jatis still faced systemic social exclusions."
+        },
+        {
+          "id": "c12-pzs-l1-b2",
+          "kind": "story-beat",
+          "heading": "Women's Work & Forest Margins",
+          "body": "Men and women laboured together—men ploughed while women sowed, weeded, threshed, spun yarn, and kneaded potter's clay—though gender taboos persisted. Beyond cultivated fields, forest dwellers (jangli) traded elephants, honey, gum lac, and beeswax, or offered sanctuary when heavily taxed villagers fled into woods.",
+          "glossaryTerms": ["Zamindar"],
+          "audioNarration": "Men and women laboured together—men ploughed while women sowed, weeded, threshed, spun yarn, and kneaded potter's clay—though gender taboos persisted. Beyond cultivated fields, forest dwellers (jangli) traded elephants, honey, gum lac, and beeswax, or offered sanctuary when heavily taxed villagers fled into woods."
+        },
+        {
+          "id": "c12-pzs-l1-map1",
+          "kind": "map-story",
+          "title": "From Surat Bullion Ports to Agra, Lahore & Bengal",
+          "basemap": "india-physical-relief",
+          "intro": "Trace how regional village archives, imperial capital surveys, and port silver hubs formed one interconnected agrarian network.",
+          "layers": [
+            {
+              "id": "mughal-agrarian-map",
+              "label": "Subah & Port Nodes",
+              "caption": "Agra and Lahore anchored Ain-i-Akbari surveys; Surat brought silver; Bengal expanded forest rice cultivation.",
+              "showRivers": true,
+              "showPoints": true,
+              "showRoutes": true
+            }
+          ],
+          "points": [
+            {
+              "id": "mp-c12-fatehpur-agra",
+              "name": "Fatehpur Sikri & Agra",
+              "lat": 27.1767,
+              "lon": 78.0081,
+              "category": "capital",
+              "era": "Mughal Core",
+              "year": 1595,
+              "description": "Heart of Zabt land measurements and Ain-i-Akbari compilation."
+            },
+            {
+              "id": "mp-c12-lahore",
+              "name": "Lahore",
+              "lat": 31.5204,
+              "lon": 74.3587,
+              "category": "capital",
+              "era": "1598 CE",
+              "year": 1598,
+              "description": "Where Abu'l Fazl completed the fifth revision of the Ain-i-Akbari."
+            },
+            {
+              "id": "mp-c12-surat-bullion",
+              "name": "Surat",
+              "lat": 21.1702,
+              "lon": 72.8311,
+              "category": "port",
+              "era": "16th–17th c. CE",
+              "year": 1650,
+              "description": "Premier bullion port receiving world silver for Indian textiles."
+            },
+            {
+              "id": "mp-c12-bikaner-records",
+              "name": "Eastern Rajasthan",
+              "lat": 26.9124,
+              "lon": 75.7873,
+              "category": "settlement",
+              "era": "17th–18th c. CE",
+              "year": 1660,
+              "description": "Region preserving detailed vernacular village panchayat and women's records."
+            },
+            {
+              "id": "mp-c12-dhaka-bengal",
+              "name": "Bengal Delta",
+              "lat": 23.8103,
+              "lon": 90.4125,
+              "category": "settlement",
+              "era": "16th–17th c. CE",
+              "year": 1600,
+              "description": "Agrarian frontier clearing mangrove forests for paddy."
+            }
+          ],
+          "routes": [
+            {
+              "id": "rt-c12-surat-agra-lahore",
+              "name": "Bullion & Cash-Crop Corridor",
+              "kind": "overland",
+              "coordinates": [
+                [72.8311, 21.1702],
+                [75.7873, 26.9124],
+                [78.0081, 27.1767],
+                [74.3587, 31.5204]
+              ],
+              "era": "16th–17th c. CE",
+              "commodities": ["Silver Rupiyas", "Cotton", "Indigo"],
+              "description": "Trade highway carrying bullion from Surat inland to Agra and Lahore."
+            }
+          ]
+        },
+        {
+          "id": "c12-pzs-l1-qc1",
+          "kind": "quick-check",
+          "question": "What do surviving 17th–18th century records from Rajasthan, Gujarat, and Maharashtra show about women in agrarian households?",
+          "options": [
+            "Women worked closely alongside men in farming and crafts, could inherit or sell artisan rights in western India, and sometimes petitioned panchayats directly",
+            "Women were entirely barred from spinning yarn or harvesting crops",
+            "Women held the majority of seats on male village panchayats"
+          ],
+          "answer": "Women worked closely alongside men in farming and crafts, could inherit or sell artisan rights in western India, and sometimes petitioned panchayats directly",
+          "encouragingFeedback": "Nuanced social evidence! Labour need gave women vital economic roles alongside strict patriarchal boundaries.",
+          "examPrecisionNote": "CUET 314 Detail: Because women's labour was essential for survival, remarriage among widowed/divorced peasant women was widely accepted outside elite norms."
+        }
+      ],
+      "retentionPrompt": "Assemble the Rajasthani village archive and resolve a village flood bund dilemma.",
+      "retentionCards": [
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c12-pzs-bf-02"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c12-pzs-dil-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c12-pzs-l1-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Village panchayats, muqaddams, and patwaris coordinated shared irrigation tanks, bund repairs, and social arbitration.",
+          "Women performed essential sowing, weeding, spinning, and craft labour, with western Indian records showing property petitions.",
+          "Forest dwellers (jangli) supplied vital elephants, honey, and lac while shaping agrarian expansion along Assam and Bengal frontiers."
+        ],
+        "examPrecisionNote": "UPSC Prelims Nuance: Peshkash (tribute) from forest chiefs often took the form of captured elephants required by Mughal cavalry."
+      }
+    },
+    {
+      "id": "c12-pzs-lesson-2",
+      "chapterId": "c12-t08-peasants-zamindars-state",
+      "grade": 12,
+      "slug": "peasants-zamindars-and-the-state",
+      "lessonIndex": 2,
+      "kind": "concept",
+      "title": "Zamindars, Jama-Hasil & Global Silver",
+      "subtitle": "Unpacking Mughal revenue machinery, zamindar forts, and New World silver flows into Surat",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1580–1695 CE",
+        "region": "Agra, Lahore & Surat Port",
+        "yearsAgoLabel": "About 330–440 years ago",
+        "hookQuestion": "How did Zamindars bridge imperial tax collectors and armed rural villages?"
+      },
+      "blocks": [
+        {
+          "id": "c12-pzs-l2-b1",
+          "kind": "story-beat",
+          "heading": "Power of the Zamindars",
+          "body": "Zamindars did not directly till soil; they held hereditary status, personal Milkiyat estates, and fortified qilachas with private troops—collected in the Ain as hundreds of thousands of horsemen and foot soldiers. Collecting state taxes for a cut, they acted either as oppressive lords or allies in peasant uprisings.",
+          "glossaryTerms": ["Zamindar", "Mansabdar"],
+          "audioNarration": "Zamindars did not directly till soil; they held hereditary status, personal Milkiyat estates, and fortified qilachas with private troops—collected in the Ain as hundreds of thousands of horsemen and foot soldiers. Collecting state taxes for a cut, they acted either as oppressive lords or allies in peasant uprisings."
+        },
+        {
+          "id": "c12-pzs-l2-b2",
+          "kind": "story-beat",
+          "heading": "Jama, Hasil & Silver Rupiyas",
+          "body": "The state's diwan department measured fields with iron-linked bamboo jaribs and split collection into assessment (jama) and real recovery (hasil). Although Akbar instructed collectors (amil-guzars) to accept grain when necessary, huge inflows of American silver via Europe and Ottoman ports made silver rupiyas standard across rural markets.",
+          "glossaryTerms": ["Zabt", "Ain-i-Akbari"],
+          "audioNarration": "The state's diwan department measured fields with iron-linked bamboo jaribs and split collection into assessment (jama) and real recovery (hasil). Although Akbar instructed collectors (amil-guzars) to accept grain when necessary, huge inflows of American silver via Europe and Ottoman ports made silver rupiyas standard across rural markets."
+        },
+        {
+          "id": "c12-pzs-l2-voice1",
+          "kind": "primary-voice",
+          "speaker": "Giovanni Careri on Global Silver Entering India",
+          "dateLabel": "c. 1690 CE",
+          "originalQuote": "Gold and silver from America and Europe cross oceans, Turkey, and Persia to reach Mughal ports, from which bullion circulates throughout Hindustan and never leaves.",
+          "plainEnglish": "An Italian traveller observed how massive global demand for Indian textiles turned Mughal India into a magnet for world silver.",
+          "whyItMatters": "Explains why Mughal coins remained remarkably stable in silver weight and how monetised rural taxation became possible."
+        },
+        {
+          "id": "c12-pzs-l2-qc1",
+          "kind": "quick-check",
+          "question": "How did Zamindars sustain social prestige and military power within Mughal rural society?",
+          "options": [
+            "Through hereditary caste/lineage status, khidmat services to the state, personal milkiyat estates, fortified qilachas, and armed retainers",
+            "By giving up all land and living solely inside Surat warehouses",
+            "By abolishing all local markets (haats)"
+          ],
+          "answer": "Through hereditary caste/lineage status, khidmat services to the state, personal milkiyat estates, fortified qilachas, and armed retainers",
+          "encouragingFeedback": "Exact social-military balance! Many zamindars also founded rural markets (haats) and lent capital to settle new villages.",
+          "examPrecisionNote": "CUET 314 Matrix: Zamindars were not a simple monolithic enemy of peasants—bhakti saints portrayed them as exploiters, yet 17th-century uprisings saw peasants backing rebel zamindars."
+        }
+      ],
+      "retentionPrompt": "Test zamindar duality in historical sources and connect global silver to village cash taxes.",
+      "retentionCards": [
+        {
+          "type": "bias-decoder",
+          "cardId": "corr-c12-t8-01"
+        },
+        {
+          "type": "domino-chain",
+          "cardId": "c12-pzs-dc-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c12-pzs-l2-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Zamindars combined personal milkiyat estates, fortified qilachas, armed retinues, and rural market patronage.",
+          "Mughal tax systems separated assessed demand (jama) from collected revenue (hasil) and accommodated both cash and crop shares.",
+          "Silver inflows from global trade powered stable silver rupiya coinage from imperial cities down to rural parganas."
+        ],
+        "examPrecisionNote": "UPSC Prelims Note: Contrast Ain's four revenue methods—kankut (estimate), batai/bhaoli (crop sharing), khet-batai (standing crop division), and lang-batai (heaped grain)."
+      }
+    },
+    {
+      "id": "c12-pzs-lesson-3",
+      "chapterId": "c12-t08-peasants-zamindars-state",
+      "grade": 12,
+      "slug": "peasants-zamindars-and-the-state",
+      "lessonIndex": 3,
+      "kind": "synthesis",
+      "title": "Synthesis Lab: Interrogating the Ain-i-Akbari",
+      "subtitle": "Weighing Abu'l Fazl's five-times-revised masterpiece against its court-centred blind spots",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1598 CE & Modern Historiography",
+        "region": "Agra, Lahore, Rajasthan & Bengal",
+        "yearsAgoLabel": "Compiled 1590–1598 CE",
+        "hookQuestion": "Why does an emperor's statistical masterpiece still need regional peasant records to tell the whole truth?"
+      },
+      "blocks": [
+        {
+          "id": "c12-pzs-l3-b1",
+          "kind": "story-beat",
+          "heading": "Reading the Five Daftars Carefully",
+          "body": "Abu'l Fazl revised the Ain-i-Akbari five times by 1598 across Manzil-abadi (household), Sipah-abadi (army/nobles), Mulk-abadi (agrarian tables), philosophy, and imperial sayings. Yet historians spot minor addition errors, sparse zabt data for Bengal or Orissa, and a top-down imperial gaze that silences poor peasants' direct voices.",
+          "glossaryTerms": ["Ain-i-Akbari"],
+          "audioNarration": "Abu'l Fazl revised the Ain-i-Akbari five times by 1598 across Manzil-abadi (household), Sipah-abadi (army/nobles), Mulk-abadi (agrarian tables), philosophy, and imperial sayings. Yet historians spot minor addition errors, sparse zabt data for Bengal or Orissa, and a top-down imperial gaze that silences poor peasants' direct voices."
+        },
+        {
+          "id": "c12-pzs-l3-flow1",
+          "kind": "cause-flow",
+          "title": "How Historians Balance Imperial Statistics With Rural Archives",
+          "steps": [
+            {
+              "stage": "Cause",
+              "label": "Courtly Imperial Vantage",
+              "detail": "The Ain-i-Akbari records official rules, bigha rates, and noble ranks from Akbar's chancery."
+            },
+            {
+              "stage": "Turning Point",
+              "label": "Regional Archival Cross-Check",
+              "detail": "17th–18th century Rajasthani, Marathi, and Gujarati documents plus East India Company logs reveal local disputes and women's work."
+            },
+            {
+              "stage": "Outcome",
+              "label": "Layered Agrarian History",
+              "detail": "Combining quantitative Mughal tables with rural petitions recovers both imperial ambition and village agency."
+            }
+          ]
+        },
+        {
+          "id": "c12-pzs-l3-qc1",
+          "kind": "quick-check",
+          "question": "Why did Abu'l Fazl cross-check figures across five revisions before finalising the Ain-i-Akbari in 1598?",
+          "options": [
+            "To ensure high empirical precision across provincial dastur schedules—even though Bengal/Orissa data remained thinner than Agra/Lahore",
+            "To replace Persian with English across Mughal offices",
+            "To remove every mention of zamindars or crops"
+          ],
+          "answer": "To ensure high empirical precision across provincial dastur schedules—even though Bengal/Orissa data remained thinner than Agra/Lahore",
+          "encouragingFeedback": "Balanced historiographical judgement! Five revisions show extraordinary bureaucratic diligence alongside real geographic limits.",
+          "examPrecisionNote": "Exam Synthesis: Compare Blochmann (Vol. I) and Jarrett's (Vols. II–III) translations with Irfan Habib and Shireen Moosvi's modern statistical studies."
+        }
+      ],
+      "retentionPrompt": "Test the Ain's limits, order Mughal agrarian milestones, and weigh uneven provincial data.",
+      "retentionCards": [
+        {
+          "type": "bias-decoder",
+          "cardId": "corr-c12-t8-02"
+        },
+        {
+          "type": "stratigraphy-dig",
+          "cardId": "strata-01"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c12-pzs-dil-03"
+        },
+        {
+          "type": "time-glitch",
+          "cardId": "c12-pzs-tg-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c12-pzs-l3-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "The Ain-i-Akbari (1598) provides rich statistical tables on crops, dasturs, and zamindars after five imperial revisions.",
+          "Historians correct its court-centred perspective and Bengal/Orissa data gaps using Rajasthani, Marathi, and European records.",
+          "Combining imperial gazetteers with village panchayat papers illuminates peasants, women, forest dwellers, and global silver links."
+        ],
+        "examPrecisionNote": "Cross-Chapter Link: Pair Mughal agrarian assessments here with Francois Bernier's observations (Theme 5) and colonial Permanent Settlement shifts (Theme 9)."
+      }
+    }
+  ]
+}

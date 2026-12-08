@@ -1,0 +1,100 @@
+{
+  "chapterId": "c8-p2-ch08-cultural-currents",
+  "basemap": "india-physical-relief",
+  "center": [79.0, 23.0],
+  "scale": 1200,
+  "points": [
+    {
+      "id": "pt-pandharpur",
+      "name": "Pandharpur (Warkari Tradition)",
+      "lat": 17.6774,
+      "lon": 75.3249,
+      "category": "monument",
+      "era": "13th–17th Century CE",
+      "year": 1290,
+      "description": "Heart of Marathi Warkari Bhakti uniting Jnaneshwar, Namdev, Chokhamela, Janabai, and Tukaram in seasonal pilgrimage songs (abhangs).",
+      "isBoardMapPoint": false,
+      "significance": "Brought Marathi devotional literature to artisans, women, and rural pilgrims."
+    },
+    {
+      "id": "pt-delhi-nizamuddin",
+      "name": "Delhi (Khanqah of Nizamuddin Auliya)",
+      "lat": 28.5913,
+      "lon": 77.2421,
+      "category": "monument",
+      "era": "13th–14th Century CE",
+      "year": 1308,
+      "description": "Chishti Sufi hospice where Nizamuddin Auliya ran open community kitchens and Amir Khusrau fused Persian poetry with Hindavi and ragas.",
+      "isBoardMapPoint": false,
+      "significance": "Documented in Amir Hasan Sijzi's Fawa'id al-Fu'ad (1308–22)."
+    },
+    {
+      "id": "pt-varanasi-kabir",
+      "name": "Varanasi (Kashi — Kabir & Ravidas)",
+      "lat": 25.3176,
+      "lon": 82.9739,
+      "category": "settlement",
+      "era": "15th–16th Century CE",
+      "year": 1450,
+      "description": "Weaver and leatherworker quarters where Kabir and Ravidas composed Nirguna verses questioning caste pride and empty ritual.",
+      "isBoardMapPoint": false,
+      "plateId": "kabir-bhakti-manuscript",
+      "significance": "Linked to the Bijak manuscript tradition."
+    },
+    {
+      "id": "pt-amritsar-1604",
+      "name": "Amritsar (Adi Granth Compilation, 1604)",
+      "lat": 31.62,
+      "lon": 74.8765,
+      "category": "monument",
+      "era": "1604 CE",
+      "year": 1604,
+      "description": "Centre where Guru Arjan Dev compiled the Adi Granth, uniting Sikh Gurus' hymns with Bhakti and Sufi saints across India.",
+      "isBoardMapPoint": false,
+      "plateId": "kabir-bhakti-manuscript",
+      "significance": "Preserved cross-regional medieval devotional poetry in Gurmukhi."
+    },
+    {
+      "id": "pt-majuli-satra",
+      "name": "Majuli & Bordowa (Assam Satras — Sankardev)",
+      "lat": 26.9544,
+      "lon": 94.167,
+      "category": "monument",
+      "era": "15th–16th Century CE",
+      "year": 1500,
+      "description": "Monastic Satras and Namghar prayer halls established by Sankardev's Ekasarana movement, staging Ankiya Nat dramas and Borgeet hymns.",
+      "isBoardMapPoint": false,
+      "significance": "Shaped Assamese literature, classical Sattriya dance, and community egalitarianism."
+    },
+    {
+      "id": "pt-hampi-purandara",
+      "name": "Hampi (Purandara Dasa & Carnatic Synthesis)",
+      "lat": 15.335,
+      "lon": 76.46,
+      "category": "capital",
+      "era": "15th–16th Century CE",
+      "year": 1525,
+      "description": "Vijayanagara hub where Haridasa composer Purandara Dasa codified foundational Carnatic music lessons alongside multilingual patronage.",
+      "isBoardMapPoint": false,
+      "plateId": "vijayanagara-lotus-mahal",
+      "significance": "Anchored South Indian classical music pedagogy."
+    }
+  ],
+  "routes": [
+    {
+      "id": "route-bhakti-manuscripts",
+      "name": "Bhakti–Sufi Pilgrimage & Manuscript Corridor",
+      "kind": "overland",
+      "coordinates": [
+        [75.3249, 17.6774],
+        [77.2421, 28.5913],
+        [74.8765, 31.62],
+        [82.9739, 25.3176],
+        [94.167, 26.9544]
+      ],
+      "era": "13th–17th Century CE",
+      "commodities": ["Pothi manuscripts", "Raga melodies", "Pilgrim songs"],
+      "description": "Trans-regional circulation of vernacular songs, pothi anthologies, and pilgrim traditions."
+    }
+  ]
+}

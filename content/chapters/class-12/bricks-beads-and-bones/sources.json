@@ -11,6 +11,7 @@
       "excerpt": "Mesopotamian cuneiform records from the Akkadian period name three maritime regions—Dilmun (Bahrain), Magan (Oman), and Meluhha (the Harappan region)—noting carnelian, lapis lazuli, copper, gold, and 'haja-birds' arriving by ship.",
       "translationNote": "Cross-cultural corroboration linking undeciphered Harappan seals and etched carnelian beads to dated Mesopotamian strata.",
       "provenance": "Comparative Indus–Mesopotamian Bronze Age archaeological corpus.",
+      "sourceCitation": "Shereen Ratnagar, Trading Encounters: From the Euphrates to the Indus in the Bronze Age (OUP, 2004); E.J.H. Mackay, Further Excavations at Mohenjo-daro (ASI, 1938).",
       "reliabilityPrompt": "Why does finding Harappan cube weights and etched carnelian beads inside dated Mesopotamian strata help anchor Harappan chronology?",
       "biasIndicators": [
         "Mesopotamian royal texts present trade in tribute language even when commerce operated via merchant houses."
@@ -49,6 +50,7 @@
       "excerpt": "Lothal sat near Ratanpur carnelian sources and maritime Gulf corridors, while Chanhudaro (<7 hectares) dedicated almost its entire settlement to bead drilling, shell cutting, and seal carving.",
       "translationNote": "Archaeologists identify craft centres via raw nodules, defective/broken beads, grinding grooves, and copper drills rather than finished luxuries alone.",
       "provenance": "Excavated craft quarters in Sindh and Gujarat.",
+      "sourceCitation": "S.R. Rao, Lothal: A Harappan Port Town (1955–62), Memoirs of the Archaeological Survey of India No. 78 (1979); Ernest Mackay, Chanhu-daro Excavations 1935–36 (1943).",
       "reliabilityPrompt": "Why are broken roughouts and stone drill bits stronger proof of a workshop than finished carnelian necklaces found in a house?",
       "biasIndicators": [
         "Durable stone and shell waste survives far better than cotton textiles or wooden furniture."
@@ -87,6 +89,7 @@
       "excerpt": "Dholavira's seven-stage cultural sequence documents the entire arc from Early Harappan settlement through Mature urban zenith to Late Harappan contraction, anchored by monumental stone reservoirs.",
       "translationNote": "Stratigraphic excavation tracks soil colour, texture, and pottery shifts across successive occupation layers.",
       "provenance": "Stratigraphic excavation reports, Kachchh.",
+      "sourceCitation": "R.S. Bisht, Excavations at Dholavira (1989–2005), Archaeological Survey of India; UNESCO World Heritage List #1645 (2021).",
       "reliabilityPrompt": "How did R.E.M. Wheeler's 1944 introduction of stratigraphic digging resolve John Marshall's earlier horizontal excavation flaw?",
       "biasIndicators": [
         "Stratigraphy dates relative sequence accurately, though radiocarbon dates remain necessary for absolute calendar calibration."

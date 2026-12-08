@@ -31,6 +31,21 @@ plateIds:
   - "vijayanagara-lotus-mahal"
   - "maratha-raigad-bastion"
 estimatedMinutes: 35
+citations:
+  - title: "Uttaramerur Vaikuntha Perumal Temple Inscriptions (Parantaka I, 919–921 CE)"
+    authorOrBody: "Archaeological Survey of India (V. Venkayya)"
+    archiveOrPublisher: "ASI Annual Report 1904–05 / Epigraphia Indica"
+    yearOrEdition: "1908"
+    url: "https://asi.nic.in/"
+  - title: "Matla-us-Sadain (1443 CE Vijayanagara Embassy) in India in the Fifteenth Century"
+    authorOrBody: "Abdur Razzaq Samarqandi (tr. R.H. Major)"
+    archiveOrPublisher: "Hakluyt Society, London"
+    yearOrEdition: "1857"
+    url: "https://archive.org/details/indiainfifteenth00majorich"
+  - title: "Lachit Barphukan and His Times: A History of the Assam-Mogul Conflicts"
+    authorOrBody: "Surya Kumar Bhuyan"
+    archiveOrPublisher: "Department of Historical and Antiquarian Studies (DHAS), Government of Assam"
+    yearOrEdition: "1947"
 examTags:
   - "NCF-SE-2026"
   - "Secondary-Stage"

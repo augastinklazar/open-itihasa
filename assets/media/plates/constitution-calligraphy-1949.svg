@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" role="img" aria-labelledby="title-24 desc-24">
+  <title id="title-24">Illuminated Constitution of India Folio &amp; Constituent Assembly (1946–1949)</title>
+  <desc id="desc-24">Archival plate reconstructing the calligraphic Preamble folio of the Constitution of India adopted on 26 November 1949, styled with Prem Behari Narain Raizada's italic script and Nandalal Bose's Santiniketan lotus border alongside Constituent Assembly committee milestones.</desc>
+  <defs>
+    <linearGradient id="goldBorder" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D4AF37"/>
+      <stop offset="50%" stop-color="#9E7B2F"/>
+      <stop offset="100%" stop-color="#6E5218"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="560" fill="#FBF7EE"/>
+  <rect x="18" y="18" width="764" height="524" fill="none" stroke="#9E7B2F" stroke-width="2"/>
+  <rect x="24" y="24" width="752" height="512" fill="none" stroke="#1B365D" stroke-width="1"/>
+
+  <text x="44" y="54" font-family="Georgia, serif" font-size="11" letter-spacing="2.4" fill="#9E7B2F" font-weight="bold">PLATE XXIV · REPUBLICAN FOUNDATIONS · 9 DEC 1946 – 26 NOV 1949</text>
+  <text x="44" y="82" font-family="Georgia, serif" font-size="22" fill="#1B365D" font-weight="bold">Calligraphic Preamble Folio &amp; Constituent Assembly</text>
+  <line x1="44" y1="94" x2="756" y2="94" stroke="#9E7B2F" stroke-width="1.2"/>
+
+  <!-- Left: Illuminated Preamble Folio (Nandalal Bose Border + Raizada Italic Script) -->
+  <g transform="translate(46, 114)">
+    <rect x="0" y="0" width="372" height="344" rx="4" fill="#FAF2DE" stroke="url(#goldBorder)" stroke-width="6"/>
+    <!-- Decorative Lotus & Ashoka Corner Medallions -->
+    <rect x="12" y="12" width="348" height="320" fill="none" stroke="#8E2D1A" stroke-width="1.6"/>
+    <circle cx="26" cy="26" r="8" fill="#1B365D" stroke="#D4AF37" stroke-width="1.5"/>
+    <circle cx="346" cy="26" r="8" fill="#1B365D" stroke="#D4AF37" stroke-width="1.5"/>
+    <circle cx="26" cy="318" r="8" fill="#1B365D" stroke="#D4AF37" stroke-width="1.5"/>
+    <circle cx="346" cy="318" r="8" fill="#1B365D" stroke="#D4AF37" stroke-width="1.5"/>
+
+    <text x="186" y="46" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#8E2D1A" font-weight="bold">THE CONSTITUTION OF INDIA</text>
+    <text x="186" y="64" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#1B365D" font-weight="bold">PREAMBLE (ADOPTED 26 NOVEMBER 1949)</text>
+    <line x1="42" y1="74" x2="330" y2="74" stroke="#9E7B2F"/>
+
+    <g font-family="Georgia, serif" font-style="italic" font-size="11.2" fill="#241B10" text-anchor="middle">
+      <text x="186" y="98">“WE, THE PEOPLE OF INDIA, having</text>
+      <text x="186" y="116">solemnly resolved to constitute India into a</text>
+      <text x="186" y="134" fill="#1B365D" font-weight="bold">SOVEREIGN DEMOCRATIC REPUBLIC</text>
+      <text x="186" y="152">and to secure to all its citizens:</text>
+      <text x="186" y="176" fill="#8E2D1A" font-weight="bold">JUSTICE · LIBERTY · EQUALITY · FRATERNITY</text>
+      <text x="186" y="200">in our Constituent Assembly this twenty-sixth</text>
+      <text x="186" y="218">day of November, 1949, do HEREBY ADOPT,</text>
+      <text x="186" y="236">ENACT AND GIVE TO OURSELVES THIS</text>
+      <text x="186" y="254">CONSTITUTION.”</text>
+    </g>
+
+    <line x1="60" y1="274" x2="312" y2="274" stroke="#D1C2A5"/>
+    <text x="186" y="294" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#4A361C">English Calligraphy: Prem Behari Narain Raizada (1,17,369 words)</text>
+    <text x="186" y="309" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#4A361C">Hindi Calligraphy: Vasant K. Vaidya · Art: Nandalal Bose (Santiniketan)</text>
+  </g>
+
+  <!-- Right: Constituent Assembly Milestones & Key Debates -->
+  <g transform="translate(438, 114)">
+    <rect x="0" y="0" width="318" height="344" rx="4" fill="#F4EDE0" stroke="#9E7B2F" stroke-width="1.4"/>
+    <text x="159" y="24" text-anchor="middle" font-family="Georgia, serif" font-size="12" fill="#1B365D" font-weight="bold">CONSTITUENT ASSEMBLY (1946–50)</text>
+    <line x1="16" y1="34" x2="302" y2="34" stroke="#D1C2A5"/>
+
+    <g transform="translate(18, 52)" font-family="sans-serif">
+      <rect x="0" y="0" width="282" height="44" rx="3" fill="#FBF7EE" stroke="#1B365D"/>
+      <text x="10" y="17" font-size="9.5" fill="#1B365D" font-weight="bold">9 Dec 1946 · First Sitting</text>
+      <text x="10" y="32" font-size="8.8" fill="#3D3122">Dr. Rajendra Prasad elected permanent President (11 Dec)</text>
+
+      <rect x="0" y="54" width="282" height="44" rx="3" fill="#FBF7EE" stroke="#9E7B2F"/>
+      <text x="10" y="71" font-size="9.5" fill="#8E2D1A" font-weight="bold">13 Dec 1946 · Objectives Resolution</text>
+      <text x="10" y="86" font-size="8.8" fill="#3D3122">Moved by Jawaharlal Nehru; anchored Preamble ideals</text>
+
+      <rect x="0" y="108" width="282" height="44" rx="3" fill="#FBF7EE" stroke="#1B365D"/>
+      <text x="10" y="125" font-size="9.5" fill="#1B365D" font-weight="bold">29 Aug 1947 · Drafting Committee</text>
+      <text x="10" y="140" font-size="8.8" fill="#3D3122">Chaired by Dr. B.R. Ambedkar; Advisor B.N. Rau</text>
+
+      <rect x="0" y="162" width="282" height="44" rx="3" fill="#FBF7EE" stroke="#9E7B2F"/>
+      <text x="10" y="179" font-size="9.5" fill="#8E2D1A" font-weight="bold">11 Sessions · 165 Days of Debate</text>
+      <text x="10" y="194" font-size="8.8" fill="#3D3122">Federalism, language, Fundamental Rights, minority safeguards</text>
+
+      <rect x="0" y="216" width="282" height="44" rx="3" fill="#EEF2F8" stroke="#1B365D"/>
+      <text x="10" y="233" font-size="9.5" fill="#1B365D" font-weight="bold">24–26 Jan 1950 · Signed &amp; Enforced</text>
+      <text x="10" y="248" font-size="8.8" fill="#3D3122">284 members signed; preserved in Parliament Library</text>
+    </g>
+  </g>
+
+  <line x1="44" y1="478" x2="756" y2="478" stroke="#D1C2A5"/>
+  <text x="44" y="502" font-family="monospace" font-size="10.5" fill="#5A4A35">ACCESSION: OI-ARCH-024 | ARCHIVE: PARLIAMENT LIBRARY, NEW DELHI (28.62°N, 77.21°E) | LICENSE: CC0-1.0</text>
+  <text x="44" y="520" font-family="sans-serif" font-size="10" fill="#7A6542">Open Itihasa Clean-Room Archival Reconstruction · Constituent Assembly Debates (CAD)</text>
+</svg>

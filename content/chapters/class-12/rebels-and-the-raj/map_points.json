@@ -1,0 +1,95 @@
+{
+  "chapterId": "c12-t10-rebels-and-raj",
+  "basemap": "india-physical-relief",
+  "center": [79.5, 26.0],
+  "scale": 1080,
+  "points": [
+    {
+      "id": "mp-c12-meerut",
+      "name": "Meerut",
+      "lat": 28.9845,
+      "lon": 77.7064,
+      "category": "battle",
+      "era": "10 May 1857",
+      "year": 1857,
+      "description": "Cantonment where sepoys broke into open revolt on 10 May 1857 before riding overnight to Delhi.",
+      "plateId": "revolt-1857-proclamation",
+      "significance": "Sparked the coordinated North Indian uprising."
+    },
+    {
+      "id": "mp-c12-delhi-1857",
+      "name": "Delhi (Red Fort)",
+      "lat": 28.6562,
+      "lon": 77.241,
+      "category": "capital",
+      "era": "11 May – Sep 1857",
+      "year": 1857,
+      "description": "Seat of Bahadur Shah Zafar, whom arriving Meerut sepoys proclaimed symbolic sovereign to lend pan-Indian legitimacy.",
+      "plateId": "revolt-1857-proclamation",
+      "significance": "Political focal point uniting diverse regional rebel centres."
+    },
+    {
+      "id": "mp-c12-barout",
+      "name": "Barout (Baghpat, UP)",
+      "lat": 29.098,
+      "lon": 77.261,
+      "category": "settlement",
+      "era": "June–July 1857",
+      "year": 1857,
+      "description": "Pargana where local cultivator Shah Mal mobilised 84 villages (chaurasi des), cut British supply lines, and turned a bungalow into a people's hall of justice.",
+      "significance": "Demonstrates deep agrarian peasant leadership outside royal courts."
+    },
+    {
+      "id": "mp-c12-lucknow",
+      "name": "Lucknow (Awadh Capital)",
+      "lat": 26.8467,
+      "lon": 80.9462,
+      "category": "capital",
+      "era": "1856–1858 CE",
+      "year": 1857,
+      "description": "Centre of popular resistance under Begum Hazrat Mahal and Birjis Qadr after the 1856 annexation of Awadh and Summary Settlement.",
+      "plateId": "revolt-1857-proclamation",
+      "significance": "Deepest fusion of sepoy, taluqdar, and peasant solidarity."
+    },
+    {
+      "id": "mp-c12-azamgarh",
+      "name": "Azamgarh",
+      "lat": 26.0739,
+      "lon": 83.1859,
+      "category": "settlement",
+      "era": "25 August 1857",
+      "year": 1857,
+      "description": "Site linked to the 25 August 1857 Azamgarh Proclamation (Ishtahar) uniting Hindus and Muslims across five socio-economic pledges.",
+      "plateId": "revolt-1857-proclamation",
+      "significance": "Most detailed surviving rebel civic manifesto of 1857."
+    },
+    {
+      "id": "mp-c12-jhansi",
+      "name": "Jhansi",
+      "lat": 25.4484,
+      "lon": 78.5685,
+      "category": "battle",
+      "era": "1857–1858 CE",
+      "year": 1858,
+      "description": "Bundelkhand principality defended by Rani Lakshmibai following British Doctrine of Lapse annexation claims.",
+      "significance": "Iconic symbol of regional resistance alongside Nana Sahib (Kanpur) and Kunwar Singh (Arrah)."
+    }
+  ],
+  "routes": [
+    {
+      "id": "rt-c12-1857-corridor",
+      "name": "1857 Rebel Communication & Awadh-Delhi Axis",
+      "kind": "overland",
+      "coordinates": [
+        [77.7064, 28.9845],
+        [77.241, 28.6562],
+        [78.5685, 25.4484],
+        [80.9462, 26.8467],
+        [83.1859, 26.0739]
+      ],
+      "era": "1857–1858 CE",
+      "commodities": ["Proclamations", "Sepoy Dispatches"],
+      "description": "Primary corridor linking Meerut, Delhi, Jhansi, Lucknow, and Azamgarh."
+    }
+  ]
+}

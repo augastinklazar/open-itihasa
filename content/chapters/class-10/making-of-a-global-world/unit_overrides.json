@@ -1,0 +1,194 @@
+{
+  "chapterId": "c10-ch03-making-global-world",
+  "sparkHook": "How did Andean silver, Indian chillies, Maldivian cowries, and 1944 monetary accords weave distant continents into one unequal global economy?",
+  "eraTag": "Pre-Modern to 1990s CE",
+  "crossLinks": [
+    {
+      "chapterId": "c10-ch04-age-of-industrialisation",
+      "grade": 10,
+      "slug": "age-of-industrialisation",
+      "title": "The Age of Industrialisation",
+      "relation": "Explains how British factory cotton reversed India's pre-modern textile export dominance."
+    },
+    {
+      "chapterId": "c10-ch02-nationalism-india",
+      "grade": 10,
+      "slug": "nationalism-in-india",
+      "title": "Nationalism in India",
+      "relation": "Connects the 1929 Great Depression price crash directly to peasant support for Civil Disobedience."
+    }
+  ],
+  "timeGlitches": [
+    {
+      "id": "c10-gw-tg-01",
+      "statement": "Long before 1492, Harappan merchants cooked daily curries with red chillies, potatoes, and tomatoes grown in Gujarat.",
+      "glitchToken": "red chillies, potatoes, and tomatoes",
+      "correction": "Chillies, potatoes, tomatoes, and maize originated in the Americas and entered Old World kitchens after 1492.",
+      "eraLabel": "Pre-1492 CE",
+      "takeaway": "Everyday foods trace the Columbian Exchange between Indigenous American farmers and Afro-Eurasian markets.",
+      "examFact": "CBSE Subtopic 1.2 highlights how spaghetti, potatoes, and chillies reflect pre-modern and post-1492 travel.",
+      "bigSixTag": "continuity_change"
+    },
+    {
+      "id": "c10-gw-tg-02",
+      "statement": "In July 1944, delegates at Bretton Woods dismantled the IMF and World Bank to revive medieval cowrie currency.",
+      "glitchToken": "dismantled the IMF and World Bank",
+      "correction": "The July 1944 Bretton Woods conference founded the IMF and World Bank to stabilise post-WWII exchange rates.",
+      "eraLabel": "1944 CE",
+      "takeaway": "Bretton Woods created the IMF and World Bank to avoid 1930s-style economic collapses.",
+      "examFact": "44 Allied nations signed the Bretton Woods agreements in New Hampshire in July 1944.",
+      "bigSixTag": "evidence"
+    }
+  ],
+  "dominoChains": [
+    {
+      "id": "c10-gw-dc-01",
+      "title": "Rinderpest and Colonial Labour Control",
+      "cause": "African herders live independently off vast pastures and cattle wealth",
+      "catalyst": "1890s rinderpest cattle plague kills 90% of herds across Africa",
+      "consequence": "Ruined pastoralists are forced into European mines and plantations",
+      "distractors": [
+        "Britain abolishes all African colonial mines in 1895",
+        "African kingdoms export millions of steam locomotives"
+      ],
+      "takeaway": "Ecological disaster reshaped Africa's labour market under late-19th-century imperialism.",
+      "examFact": "Rinderpest arrived in East Africa in the late 1880s via infected cattle from British Asia.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c10-gw-dc-02",
+      "title": "1929 Crash Hits Colonial Indian Farms",
+      "cause": "Wall Street crash shrinks global demand and farm export prices",
+      "catalyst": "Colonial authorities refuse to cut fixed land-revenue taxes",
+      "consequence": "Indebted Indian peasants sell family gold savings to survive",
+      "distractors": [
+        "Indian wheat prices double overnight in 1930",
+        "Britain cancels all agricultural taxes in Bengal"
+      ],
+      "takeaway": "During 1928–1934, falling crop prices and rigid taxes transferred rural Indian savings overseas.",
+      "examFact": "Indian agricultural prices plunged roughly 50 percent between 1928 and 1934.",
+      "bigSixTag": "cause_consequence"
+    }
+  ],
+  "meanwhileWorld": [
+    {
+      "id": "c10-gw-mw-01",
+      "anchorTitle": "Andean Silver Mining at Potosi",
+      "anchorYearLabel": "c. 1545–1600 CE",
+      "anchorRegion": "Andes / Atlantic-Pacific",
+      "prompt": "As Potosi silver crossed oceans in the late 1500s, what powered South Asia's export trade?",
+      "contemporaryMatch": "Mughal and Deccan workshops export vast volumes of Coromandel chintz and Bengal cloth",
+      "distractors": [
+        "Lancashire steam mills dominate Dhaka markets",
+        "Gandhi leads the 1930 Dandi Salt March",
+        "Uruk scribes bake proto-cuneiform ration tablets"
+      ],
+      "takeaway": "Early modern American silver ultimately flowed to India and China to pay for textiles, silk, and spices.",
+      "examFact": "Until the 18th century, China and India were among the world's richest manufacturing economies.",
+      "bigSixTag": "significance"
+    },
+    {
+      "id": "c10-gw-mw-02",
+      "anchorTitle": "Repeal of Britain's Corn Laws",
+      "anchorYearLabel": "1846 CE",
+      "anchorRegion": "Britain & Global Plains",
+      "prompt": "In 1846, as Britain opened food imports, what migration reshaped Indian Ocean colonies?",
+      "contemporaryMatch": "Indian indentured workers sail from Calcutta and Madras to Mauritius and Trinidad",
+      "distractors": [
+        "Ashoka sends Buddhist envoys to Syria",
+        "Tang monks woodblock-print the Diamond Sutra",
+        "The Treaty of Vienna ends Napoleonic wars"
+      ],
+      "takeaway": "Mid-19th-century global capitalism moved grain, capital, and coerced contract labour across oceans.",
+      "examFact": "Aapravasi Ghat in Mauritius received the earliest waves of Indian indentured workers from 1834.",
+      "bigSixTag": "continuity_change"
+    }
+  ],
+  "broadsheetForges": [
+    {
+      "id": "c10-gw-bf-01",
+      "prompt": "Assemble the July 1944 Bretton Woods economic dispatch.",
+      "correctHeadline": "Forty-Four Nations Establish IMF and World Bank for Post-War Recovery",
+      "correctLocation": "Bretton Woods, New Hampshire",
+      "correctQuote": "Fixed exchange rates seek to prevent another 1930s trade collapse.",
+      "headlineDistractors": [
+        "Paulskirche Deputies Pass 1849 German Charter",
+        "Bombay Spinning Mill Opens Under Cowasjee Davar"
+      ],
+      "locationDistractors": [
+        "Frankfurt am Main, Germany",
+        "Dunhuang Cave 17, China"
+      ],
+      "quoteDistractors": [
+        "Eighty-one deputies backed universal male suffrage.",
+        "Clay ration tablets tallied temple barley jars."
+      ],
+      "takeaway": "The 1944 Bretton Woods twins anchored post-war Western growth while spurring G-77 calls for equity.",
+      "examFact": "The IMF and IBRD (World Bank) began financial operations in 1947.",
+      "bigSixTag": "significance"
+    },
+    {
+      "id": "c10-gw-bf-02",
+      "prompt": "Assemble the 1890s East African ecological dispatch.",
+      "correctHeadline": "Rinderpest Outbreak Devastates Cattle Herds Across East Africa",
+      "correctLocation": "East & Southern African Grazing Belt",
+      "correctQuote": "Losing ninety percent of livestock pushes pastoralists into colonial mines.",
+      "headlineDistractors": [
+        "Corn Laws Repeal Opens Prairie Grain Imports",
+        "Nagpur Congress Reorganises Linguistic Committees"
+      ],
+      "locationDistractors": [
+        "Manchester, Lancashire",
+        "Nagpur, Central Provinces"
+      ],
+      "quoteDistractors": [
+        "Spinning jennies multiplied yarn spindles overnight.",
+        "Four-anna dues opened Congress to rural towns."
+      ],
+      "takeaway": "Livestock disease gave European empires leverage over African land and labour in the 1890s.",
+      "examFact": "Rinderpest spread westward from Eritrea to the Atlantic coast within a decade.",
+      "bigSixTag": "cause_consequence"
+    }
+  ],
+  "dilemmaCards": [
+    {
+      "id": "c10-gw-dil-01",
+      "roleTitle": "1846 British Policy Analyst",
+      "scenario": "Urban factory owners demand cheaper bread while landed aristocrats defend Corn Law tariffs. How do you weigh the repeal?",
+      "leftChoice": "Repeal Corn Laws while investing in overseas rail and grain frontiers",
+      "rightChoice": "Keep tariffs high despite urban food protests and hunger",
+      "leftEffects": { "legitimacy": 12, "treasury": 14, "stability": 10 },
+      "rightEffects": { "legitimacy": -14, "treasury": -8, "stability": -14 },
+      "historicalPath": "left",
+      "takeaway": "Repealing the Corn Laws in 1846 reshaped farming across the Americas, Russia, and Australia.",
+      "examFact": "Cheaper food imports shifted British labour into cities and overseas migration.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c10-gw-dil-02",
+      "roleTitle": "1870s Indenture Archivist",
+      "scenario": "Official recruiters claim contracts offer fair wages, yet migrants testify to debt traps and locked barracks. How do you record migration?",
+      "leftChoice": "Preserve migrant testimonies alongside official shipping registers",
+      "rightChoice": "Publish only recruiter brochures praising plantation output",
+      "leftEffects": { "legitimacy": 16, "treasury": -4, "stability": 10 },
+      "rightEffects": { "legitimacy": -16, "treasury": 8, "stability": -10 },
+      "historicalPath": "left",
+      "takeaway": "Combining shipping logs with migrant songs and testimonies reveals both hardship and cultural resilience.",
+      "examFact": "Nationalist leaders campaigned against indentured labour until Britain abolished the system in 1921.",
+      "bigSixTag": "perspective"
+    },
+    {
+      "id": "c10-gw-dil-03",
+      "roleTitle": "1964 G-77 Delegate",
+      "scenario": "Newly independent nations face low raw-material prices and tight foreign control over mines. What economic agenda do you propose?",
+      "leftChoice": "Back the New International Economic Order for fair trade and sovereignty",
+      "rightChoice": "Accept permanent dependency on unadjusted raw-commodity exports",
+      "leftEffects": { "legitimacy": 15, "treasury": 8, "stability": 10 },
+      "rightEffects": { "legitimacy": -14, "treasury": -8, "stability": -10 },
+      "historicalPath": "left",
+      "takeaway": "G-77 nations pressed for fairer development finance, tariff access, and resource sovereignty.",
+      "examFact": "The Group of 77 formed in 1964 at the first UNCTAD conference.",
+      "bigSixTag": "perspective"
+    }
+  ]
+}

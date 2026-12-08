@@ -1,0 +1,463 @@
+{
+  "chapterId": "c7-p1-ch08-land-becomes-sacred",
+  "version": "2026-27.4",
+  "crossChapterLinks": [
+    {
+      "chapterId": "c6-ch05-india-that-is-bharat",
+      "grade": 6,
+      "slug": "india-that-is-bharat",
+      "title": "India, That Is Bharat",
+      "relation": "Shows how sacred rivers and tirtha routes strengthened Bharata's shared geographic map."
+    },
+    {
+      "chapterId": "c6-ch07-cultural-roots",
+      "grade": 6,
+      "slug": "indias-cultural-roots",
+      "title": "India's Cultural Roots",
+      "relation": "Traces the Vedic, Shramana, and folk roots behind sacred trees, stupas, and hills."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c7-sc-lesson-0",
+      "chapterId": "c7-p1-ch08-land-becomes-sacred",
+      "grade": 7,
+      "slug": "how-the-land-becomes-sacred",
+      "lessonIndex": 0,
+      "kind": "concept",
+      "title": "Rivers, Crossings & Living Geography",
+      "subtitle": "From the Vedic Nadistuti hymn to Triveni Sangam and tirtha journeys",
+      "durationMin": 5,
+      "anchor": {
+        "eraLabel": "c. 1500 BCE – Present",
+        "region": "Himalayan Rivers to Southern Coasts",
+        "yearsAgoLabel": "Over 3,000 years of living memory",
+        "hookQuestion": "How did an ordinary river crossing—a tirtha—become a symbol for sacred pilgrimage across India?"
+      },
+      "blocks": [
+        {
+          "id": "c7-sc-l0-b1",
+          "kind": "story-beat",
+          "heading": "Why Crossings Became Sacred",
+          "body": "Long ago, the Sanskrit word tirtha meant a shallow ford where travellers safely crossed a river. Because water sustained harvests and life, people revered streams—from Rigvedic Nadistuti hymns praising Ganga, Yamuna, and Sarasvati to southern Kaveri and Godavari—turning crossings into places of renewal.",
+          "glossaryTerms": [],
+          "audioNarration": "Long ago, the Sanskrit word tirtha meant a shallow ford where travellers safely crossed a river. Because water sustained harvests and life, people revered streams—from Rigvedic Nadistuti hymns praising Ganga, Yamuna, and Sarasvati to southern Kaveri and Godavari—turning crossings into places of renewal."
+        },
+        {
+          "id": "c7-sc-l0-flow1",
+          "kind": "cause-flow",
+          "title": "How Pilgrimage Wove Shared Geographic Memory",
+          "steps": [
+            {
+              "stage": "Cause",
+              "label": "Reverence for rivers, peaks & shrines",
+              "detail": "Communities honoured mountain sources, river confluences, and ancient shrines in every corner of India."
+            },
+            {
+              "stage": "Turning Point",
+              "label": "Long-distance walking circuits",
+              "detail": "Travellers walked multi-month routes between Char Dham, Jyotirlinga, Buddhist, and Jain shrines."
+            },
+            {
+              "stage": "Outcome",
+              "label": "Shared subcontinental awareness",
+              "detail": "Distant regions exchanged hospitality, recipes, stories, and respect across language lines."
+            }
+          ]
+        },
+        {
+          "id": "c7-sc-l0-qc1",
+          "kind": "quick-check",
+          "question": "What did the word 'tirtha' originally describe before it came to mean a sacred pilgrimage site?",
+          "options": [
+            "A safe shallow ford or crossing point across a river",
+            "A stone fort atop a desert hill",
+            "A silver coin weighed in Gujarat"
+          ],
+          "answer": "A safe shallow ford or crossing point across a river",
+          "encouragingFeedback": "Spot on! Crossing a river physically became a metaphor for crossing into spiritual reflection.",
+          "examPrecisionNote": "Prayagraj (Triveni Sangam of Ganga, Yamuna, and legendary Sarasvati) is a classic river-confluence tirtha."
+        }
+      ],
+      "retentionPrompt": "Trace how walking pilgrimages united distant landscapes and catch an anachronism.",
+      "retentionCards": [
+        {
+          "type": "domino-chain",
+          "cardId": "c7-sc-dc-02"
+        },
+        {
+          "type": "time-glitch",
+          "cardId": "c7-sc-tg-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c7-sc-l0-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Tirtha originally meant a river crossing before naming sacred destinations of renewal.",
+          "Reverence for rivers spans northern streams (Ganga, Yamuna, Sindhu) and peninsular rivers (Godavari, Narmada, Kaveri).",
+          "Long-distance pilgrimage built physical familiarity across distant Indian regions."
+        ],
+        "examPrecisionNote": "NCERT Key: Nadistuti Sukta (Rigveda 10.75) lists major northwestern and northern rivers revered since antiquity."
+      }
+    },
+    {
+      "id": "c7-sc-lesson-1",
+      "chapterId": "c7-p1-ch08-land-becomes-sacred",
+      "grade": 7,
+      "slug": "how-the-land-becomes-sacred",
+      "lessonIndex": 1,
+      "kind": "concept",
+      "title": "Overlapping Multi-Faith Tirtha Networks",
+      "subtitle": "Buddhist, Jain, Hindu, Sikh, and Sufi pilgrimage maps across India",
+      "durationMin": 5,
+      "anchor": {
+        "eraLabel": "c. 6th Century BCE – Present",
+        "region": "Pan-Indian Subcontinent",
+        "yearsAgoLabel": "2,500 years to today",
+        "hookQuestion": "How do overlapping pilgrimage circuits across different faiths map the entire subcontinent?"
+      },
+      "blocks": [
+        {
+          "id": "c7-sc-l1-b1",
+          "kind": "story-beat",
+          "heading": "Many Circuits on One Map",
+          "body": "Sacred geography belongs to every community in India. Buddhists walked from Lumbini and Bodh Gaya to Sarnath and Sanchi; Jains climbed Shatrunjaya and Sammed Shikharji; Hindus linked Badrinath, Puri, Rameswaram, and Dwarka; Sikhs revered five Takhts; and Sufi shrines welcomed travellers from all walks.",
+          "glossaryTerms": ["Stupa", "Sufi"],
+          "audioNarration": "Sacred geography belongs to every community in India. Buddhists walked from Lumbini and Bodh Gaya to Sarnath and Sanchi; Jains climbed Shatrunjaya and Sammed Shikharji; Hindus linked Badrinath, Puri, Rameswaram, and Dwarka; Sikhs revered five Takhts; and Sufi shrines welcomed travellers from all walks."
+        },
+        {
+          "id": "c7-sc-l1-map1",
+          "kind": "map-story",
+          "title": "Pilgrimage & Ecological Landmarks Across India",
+          "basemap": "india-physical-relief",
+          "intro": "Toggle layers to inspect how north-south and east-west sacred circuits meet ecological sanctuaries.",
+          "layers": [
+            {
+              "id": "sc-sites",
+              "label": "Multi-Faith & Ecological Anchors",
+              "caption": "From Badrinath and Prayagraj to Shatrunjaya, Sanchi, Rameswaram, and Kerala Kavus.",
+              "showRivers": true,
+              "showRelief": true,
+              "showPoints": true,
+              "showRoutes": false
+            },
+            {
+              "id": "sc-axis",
+              "label": "Tirtha Axis",
+              "caption": "Overlapping walking and river networks linked mountains, plains, and coasts.",
+              "showRivers": true,
+              "showRelief": true,
+              "showPoints": true,
+              "showRoutes": true
+            }
+          ],
+          "points": [
+            {
+              "id": "mp-sc-badrinath",
+              "name": "Badrinath",
+              "lat": 30.7433,
+              "lon": 79.4938,
+              "category": "monument",
+              "era": "Living Heritage",
+              "year": 800,
+              "description": "Northern Himalayan Dham in Uttarakhand.",
+              "significance": "Anchors Himalayan sacred geography."
+            },
+            {
+              "id": "mp-sc-prayagraj",
+              "name": "Prayagraj (Triveni Sangam)",
+              "lat": 25.425,
+              "lon": 81.883,
+              "category": "settlement",
+              "era": "Ancient to Living",
+              "year": -200,
+              "description": "Confluence of Ganga and Yamuna.",
+              "significance": "Major Kumbh and river pilgrimage centre."
+            },
+            {
+              "id": "mp-sc-shatrunjaya",
+              "name": "Shatrunjaya (Palitana)",
+              "lat": 21.522,
+              "lon": 71.816,
+              "category": "monument",
+              "era": "Ancient to Living",
+              "year": 500,
+              "description": "Foremost Jain hilltop tirtha in Gujarat.",
+              "significance": "Demonstrates Jain sacred mountain networks."
+            },
+            {
+              "id": "mp-sc-sanchi",
+              "name": "Sanchi Sanctuary",
+              "lat": 23.4793,
+              "lon": 77.7398,
+              "category": "monument",
+              "era": "3rd c. BCE onward",
+              "year": -100,
+              "description": "UNESCO Buddhist stupa complex in MP.",
+              "plateId": "sanchi-torana",
+              "significance": "Cross-regional monastic shrine."
+            },
+            {
+              "id": "mp-sc-rameswaram",
+              "name": "Rameswaram",
+              "lat": 9.2881,
+              "lon": 79.3174,
+              "category": "monument",
+              "era": "Living Heritage",
+              "year": 900,
+              "description": "Southern coastal Dham in Tamil Nadu.",
+              "significance": "Pairs southern coast with northern Kashi."
+            },
+            {
+              "id": "mp-sc-kavu",
+              "name": "Kerala Kavu & Devrai Groves",
+              "lat": 10.52,
+              "lon": 76.21,
+              "category": "settlement",
+              "era": "Living Ecology",
+              "year": 1200,
+              "description": "Community-protected old-growth sacred forests.",
+              "significance": "Preserves Western Ghats biodiversity."
+            }
+          ],
+          "routes": [
+            {
+              "id": "rt-sc-char-dham-spine",
+              "name": "North–South & East–West Tirtha Axis",
+              "kind": "overland",
+              "coordinates": [
+                [79.4938, 30.7433],
+                [81.883, 25.425],
+                [77.7398, 23.4793],
+                [71.816, 21.522],
+                [79.3174, 9.2881]
+              ],
+              "era": "Ancient to Present",
+              "commodities": ["Hospitality", "Manuscripts"],
+              "description": "Connects distant pilgrimage regions."
+            }
+          ]
+        },
+        {
+          "id": "c7-sc-l1-lens1",
+          "kind": "artifact-lens",
+          "title": "See How Pilgrims Shaped Sanchi's Sacred Space",
+          "plateId": "sanchi-torana",
+          "intro": "Inspect the circumambulatory path and donor carvings showing travellers from distant cities meeting at Sanchi.",
+          "pins": [
+            {
+              "id": "pin-sc-path",
+              "x": 400,
+              "y": 350,
+              "label": "Pradakshinapatha Walkway",
+              "insight": "Pilgrims walked mindfully clockwise around the stone railing before ascending the gateway path.",
+              "examNote": "Circumambulation is shared across Buddhist, Jain, and Hindu sacred architecture."
+            },
+            {
+              "id": "pin-sc-donors",
+              "x": 275,
+              "y": 310,
+              "label": "Multi-Region Donor Inscriptions",
+              "insight": "Hundreds of short Brahmi labels show townsfolk from across central and western India visiting Sanchi.",
+              "examNote": "Epigraphy lets historians map ancient pilgrim catchment areas."
+            }
+          ]
+        },
+        {
+          "id": "c7-sc-l1-qc1",
+          "kind": "quick-check",
+          "question": "Which two hilltop sites are celebrated Jain tirthas in India?",
+          "options": [
+            "Shatrunjaya (Palitana in Gujarat) and Sammed Shikharji (Parasnath in Jharkhand)",
+            "Lothal and Mohenjo-daro",
+            "Raigad and Dandi"
+          ],
+          "answer": "Shatrunjaya (Palitana in Gujarat) and Sammed Shikharji (Parasnath in Jharkhand)",
+          "encouragingFeedback": "Spot on! Both sacred hills draw Jain pilgrims from across India.",
+          "examPrecisionNote": "Shravanabelagola in Karnataka is another celebrated Jain tirtha."
+        }
+      ],
+      "retentionPrompt": "Compare Asian pilgrimage connections and assemble the multi-faith sacred report.",
+      "retentionCards": [
+        {
+          "type": "meanwhile-world",
+          "cardId": "c7-sc-mw-01"
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c7-sc-bf-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c7-sc-l1-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Hindu Char Dham, 12 Jyotirlingas, and 51 Shakti Peethas span all four corners of India.",
+          "Buddhist (Lumbini, Bodh Gaya, Sarnath, Kushinagar) and Jain (Shatrunjaya, Sammed Shikharji) circuits crisscross the land.",
+          "Sikh Takhts and Sufi dargahs add further threads to India's plural sacred map."
+        ],
+        "examPrecisionNote": "UPSC Key: Bodh Gaya (WHC #1056) and Nalanda (WHC #1502) also anchored international Asian Buddhist pilgrimage."
+      }
+    },
+    {
+      "id": "c7-sc-lesson-2",
+      "chapterId": "c7-p1-ch08-land-becomes-sacred",
+      "grade": 7,
+      "slug": "how-the-land-becomes-sacred",
+      "lessonIndex": 2,
+      "kind": "concept",
+      "title": "Sacred Groves: Devrai, Kavu, Oran & Sarna",
+      "subtitle": "How treating forest patches as sacred safeguarded biodiversity and water",
+      "durationMin": 5,
+      "anchor": {
+        "eraLabel": "Ancient to 21st Century",
+        "region": "Western Ghats, Kerala, Rajasthan & Jharkhand",
+        "yearsAgoLabel": "Living community stewardship",
+        "hookQuestion": "How did villages save rare old-growth forests and springs for centuries without barbed wire or police?"
+      },
+      "blocks": [
+        {
+          "id": "c7-sc-l2-b1",
+          "kind": "story-beat",
+          "heading": "Forests Protected by Respect",
+          "body": "Across India, communities guarded patches of original forest dedicated to local deities—Devrais in Maharashtra and Goa, Sarpa Kavus in Kerala, Orans in Rajasthan, and Sarnas in Jharkhand. Because cutting timber or hunting was forbidden by shared respect, these groves became living sanctuaries for rare plants and water springs.",
+          "glossaryTerms": [],
+          "audioNarration": "Across India, communities guarded patches of original forest dedicated to local deities—Devrais in Maharashtra and Goa, Sarpa Kavus in Kerala, Orans in Rajasthan, and Sarnas in Jharkhand. Because cutting timber or hunting was forbidden by shared respect, these groves became living sanctuaries for rare plants and water springs."
+        },
+        {
+          "id": "c7-sc-l2-lens1",
+          "kind": "artifact-lens",
+          "title": "Link Monastic & Ecological Stewardship",
+          "plateId": "nalanda-gupta-coin",
+          "intro": "Inspect Nalanda's water tanks and courtyard layout alongside traditional community grove stewardship.",
+          "pins": [
+            {
+              "id": "pin-sc-nalanda",
+              "x": 575,
+              "y": 285,
+              "label": "Endowed Shrines & Water Tanks",
+              "insight": "Both great monastic complexes like Nalanda and village groves depended on long-term community care of land and water.",
+              "examNote": "Bodh Gaya's Mahabodhi tree itself reflects ancient South Asian sacred tree reverence."
+            },
+            {
+              "id": "pin-sc-patronage",
+              "x": 215,
+              "y": 245,
+              "label": "Civic & Rural Stewardship",
+              "insight": "While kings minted coins and granted villages, rural communities preserved living ecology through social fencing.",
+              "examNote": "Gadgil & Vartak (1976) pioneered modern ecological study of Indian sacred groves."
+            }
+          ]
+        },
+        {
+          "id": "c7-sc-l2-qc1",
+          "kind": "quick-check",
+          "question": "Why are ecologists today studying traditional Devrai, Kavu, Oran, and Sarna sacred groves?",
+          "options": [
+            "They preserve rare native flora, medicinal plants, and water springs that vanished outside protected groves",
+            "They contain ancient factory smokestacks",
+            "They are paved parking lots with zero vegetation"
+          ],
+          "answer": "They preserve rare native flora, medicinal plants, and water springs that vanished outside protected groves",
+          "encouragingFeedback": "Spot on! Cultural reverence served as effective grassroots environmental conservation.",
+          "examPrecisionNote": "Sacred groves illustrate the deep link between cultural heritage and sustainable biodiversity."
+        }
+      ],
+      "retentionPrompt": "Trace the sacred-grove conservation chain and assemble the ecological bulletin.",
+      "retentionCards": [
+        {
+          "type": "domino-chain",
+          "cardId": "c7-sc-dc-01"
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c7-sc-bf-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c7-sc-l2-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Sacred groves—Devrai, Kavu, Oran, Sarna—use community respect rather than fences to guard forests.",
+          "Groves preserve medicinal biodiversity, pollinators, and perennial hill springs.",
+          "Treating nature as sacred fostered ecological balance long before modern conservation laws."
+        ],
+        "examPrecisionNote": "CUET / UPSC Key: Match terms—Devrai (Maharashtra/Goa), Kavu (Kerala), Oran (Rajasthan), Sarna (Jharkhand/Chota Nagpur)."
+      }
+    },
+    {
+      "id": "c7-sc-lesson-3",
+      "chapterId": "c7-p1-ch08-land-becomes-sacred",
+      "grade": 7,
+      "slug": "how-the-land-becomes-sacred",
+      "lessonIndex": 3,
+      "kind": "synthesis",
+      "title": "Chapter Synthesis Lab: Sacred Land, Shared Future",
+      "subtitle": "How tirthas and sacred groves connect cultural unity with ecological care",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "c. 1500 BCE – Present",
+        "region": "Indian Subcontinent",
+        "yearsAgoLabel": "Ancient roots to modern stewardship",
+        "hookQuestion": "What can sacred rivers, multi-faith pilgrimages, and village groves teach us about caring for land today?"
+      },
+      "blocks": [
+        {
+          "id": "c7-sc-l3-b1",
+          "kind": "story-beat",
+          "heading": "Respect That Binds People and Planet",
+          "body": "When communities saw rivers, hills, shrines, and forest patches as sacred, two lasting results followed: distant regions met along overlapping pilgrimage roads, and villages guarded fragile groves and springs. Protecting heritage today means keeping both that plural openness and ecological care alive.",
+          "glossaryTerms": [],
+          "audioNarration": "When communities saw rivers, hills, shrines, and forest patches as sacred, two lasting results followed: distant regions met along overlapping pilgrimage roads, and villages guarded fragile groves and springs. Protecting heritage today means keeping both that plural openness and ecological care alive."
+        },
+        {
+          "id": "c7-sc-l3-qc1",
+          "kind": "quick-check",
+          "question": "Which dual benefit emerged from India's traditions of sacred geography and sacred groves?",
+          "options": [
+            "Cross-regional cultural exchange among travellers alongside community protection of forests and water",
+            "Total isolation of villages combined with clear-cutting of every hill",
+            "Eliminating all rivers from regional maps"
+          ],
+          "answer": "Cross-regional cultural exchange among travellers alongside community protection of forests and water",
+          "encouragingFeedback": "Well reasoned! Shared reverence wove social bonds and ecological responsibility together.",
+          "examPrecisionNote": "Next in Part 2: Track how early medieval kingdoms (6th–12th c. CE) built temple towns, bronze art, and trade guilds across this landscape."
+        }
+      ],
+      "retentionPrompt": "Take the village elder's grove decision, check ecological evidence, and pinpoint Shatrunjaya.",
+      "retentionCards": [
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c7-sc-dil-01"
+        },
+        {
+          "type": "bias-decoder",
+          "cardId": "corr-c7-sc-01"
+        },
+        {
+          "type": "route-weaver",
+          "customCard": {
+            "prompt": "Pinpoint Shatrunjaya in Gujarat, one of India's most celebrated Jain hilltop tirthas.",
+            "basemap": "india-physical-relief",
+            "mode": "pinpoint",
+            "targetPointId": "mp-sc-shatrunjaya",
+            "toleranceKm": 160,
+            "takeaway": "Shatrunjaya (Palitana) anchors western India's Jain sacred mountain geography.",
+            "examFact": "Pilgrims ascend over 3,000 stone steps on Shatrunjaya hill in Bhavnagar district, Gujarat."
+          }
+        }
+      ],
+      "takeaway": {
+        "id": "c7-sc-l3-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Rivers and tirthas turned physical landmarks into shared spiritual and cultural geography.",
+          "Overlapping Buddhist, Jain, Hindu, Sikh, and Sufi pilgrimage routes knit diverse regions together.",
+          "Community sacred groves (Devrai, Kavu, Oran, Sarna) offer timeless models of ecological care."
+        ],
+        "examPrecisionNote": "Cross-Chapter Link: Transition into Part 2 Ch. 3 to see how 6th–10th century kingdoms built monumental temples and self-governing assemblies."
+      }
+    }
+  ]
+}

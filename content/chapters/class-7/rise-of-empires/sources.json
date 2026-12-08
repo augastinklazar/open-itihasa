@@ -11,6 +11,7 @@
       "excerpt": "Standardized silver karshapana issues (roughly 3.4 grams, 32 rattis) stamped with five geometric and solar punches circulated alongside socketed iron ploughshares and river barges across Magadhan market towns.",
       "translationNote": "Archaeometallurgical and numismatic synthesis of Northern Black Polished Ware (NBPW) urban strata in Bihar and Jharkhand.",
       "provenance": "Middle Ganga excavations and Chota Nagpur iron-smelting surveys.",
+      "sourceCitation": "P. L. Gupta & T. R. Hardaker, Indian Silver Punchmarked Coins: Magadha-Maurya Karshapana Series (1985); ASI NBPW Reports.",
       "reliabilityPrompt": "Why do archaeologists pair iron slag heaps in Singhbhum with silver karshapana hoards in Pataliputra when explaining imperial growth?",
       "biasIndicators": [
         "Metal artifacts survive well in soil, whereas wooden granaries and palm-leaf ledgers decay.",
@@ -60,6 +61,7 @@
       "excerpt": "Throughout the realm of King Devanampiya Piyadassi and neighbouring borderlands—Cholas, Pandyas, Satyaputras, Keralaputras, and Tamraparni—two kinds of medical care have been arranged: for human beings and for animals. Medicinal roots and fruit trees are planted along highways, and wells dug for travellers. After conquering Kalinga, the Beloved of the Gods felt deep remorse at the displacement and suffering of families, declaring conquest by Dhamma foremost.",
       "translationNote": "Clean-room historical paraphrase of Major Rock Edicts II and XIII in Ashokan Prakrit (Brahmi and Kharosthi recensions).",
       "provenance": "Imperial Mauryan epigraphic network carved on living rock faces along caravan arteries.",
+      "sourceCitation": "E. Hultzsch, Corpus Inscriptionum Indicarum Vol. I: Inscriptions of Asoka (ASI, 1925), Girnar & Dhauli Recensions.",
       "reliabilityPrompt": "How does a public imperial edict differ from a private court chronicle when historians reconstruct Ashoka's motives?",
       "biasIndicators": [
         "Royal edicts project the ruler's ideal moral self-image across public roads.",
@@ -109,6 +111,7 @@
       "excerpt": "Built originally in brick under Mauryan patronage beside a major junction linking Pataliputra to Ujjayini and western ports, the monument expanded through hundreds of short Prakrit inscriptions recording gifts by ivory-workers of Vidisha, monks, nuns, and householders.",
       "translationNote": "Architectural and epigraphic synthesis of Mauryan core brickwork and later stone torana gateways.",
       "provenance": "Sanchi hill sanctuary overlooking the Betwa river trade corridor.",
+      "sourceCitation": "J. Marshall, A. Foucher & N. G. Majumdar, The Monuments of Sanchi (ASI, 1940); UNESCO WHC No. 524.",
       "reliabilityPrompt": "What do donor inscriptions from craft guilds tell us that royal chronicles leave out?",
       "biasIndicators": [
         "Stone monuments survive far longer than timber guildhalls, skewing visual memory toward religious architecture.",

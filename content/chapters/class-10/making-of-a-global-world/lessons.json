@@ -1,0 +1,413 @@
+{
+  "chapterId": "c10-ch03-making-global-world",
+  "version": "2026-27.4",
+  "crossChapterLinks": [
+    {
+      "chapterId": "c10-ch04-age-of-industrialisation",
+      "grade": 10,
+      "slug": "age-of-industrialisation",
+      "title": "The Age of Industrialisation",
+      "relation": "Shows how mechanised Lancashire mills overturned India's pre-modern textile export lead."
+    },
+    {
+      "chapterId": "c10-ch02-nationalism-india",
+      "grade": 10,
+      "slug": "nationalism-in-india",
+      "title": "Nationalism in India",
+      "relation": "Links the 1929 Great Depression price crash to peasant mobilisation in Civil Disobedience."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c10-gw-lesson-0",
+      "chapterId": "c10-ch03-making-global-world",
+      "grade": 10,
+      "slug": "making-of-a-global-world",
+      "lessonIndex": 0,
+      "kind": "concept",
+      "title": "Silk Roads, Cowries & the Columbian Exchange",
+      "subtitle": "How pre-modern trade and 1492 biological voyages remade diets and empires",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "Pre-Modern to 1650 CE",
+        "region": "Silk Roads, Indian Ocean & the Americas",
+        "yearsAgoLabel": "2,000 to 400 years ago",
+        "hookQuestion": "How did chillies and potatoes reach Indian kitchens—and why did smallpox decide empires faster than muskets?"
+      },
+      "blocks": [
+        {
+          "id": "c10-gw-l0-b1",
+          "kind": "story-beat",
+          "heading": "Connected Worlds Before 1492",
+          "body": "Long before steamships, Silk Roads carried Chinese silk, Indian textiles, and Buddhist and Muslim scholars across Afro-Eurasia. Maldivian cowrie shells served as everyday currency from China to West Africa, while pasta and noodle recipes travelled overland between East Asia and Mediterranean ports.",
+          "glossaryTerms": ["Silk Roads"],
+          "audioNarration": "Long before steamships, Silk Roads carried Chinese silk, Indian textiles, and Buddhist and Muslim scholars across Afro-Eurasia. Maldivian cowrie shells served as everyday currency from China to West Africa, while pasta and noodle recipes travelled overland between East Asia and Mediterranean ports."
+        },
+        {
+          "id": "c10-gw-l0-b2",
+          "kind": "story-beat",
+          "heading": "1492: Crops, Silver, and Biological Shock",
+          "body": "After 1492 linked the Americas to Afro-Eurasia, potatoes, maize, tomatoes, and chillies transformed global harvests. Yet European ships also carried smallpox—against which isolated Indigenous communities had zero immunity—causing catastrophic population collapse while Potosi silver flowed eastward to buy Asian textiles and porcelain.",
+          "glossaryTerms": ["Columbian Exchange"],
+          "audioNarration": "After 1492 linked the Americas to Afro-Eurasia, potatoes, maize, tomatoes, and chillies transformed global harvests. Yet European ships also carried smallpox—against which isolated Indigenous communities had zero immunity—causing catastrophic population collapse while Potosi silver flowed eastward to buy Asian textiles and porcelain."
+        },
+        {
+          "id": "c10-gw-l0-lens1",
+          "kind": "artifact-lens",
+          "title": "Inspect India's Early Modern Textile Export Engine",
+          "plateId": "calico-weaver-loom",
+          "intro": "Examine the ground pit loom and Coromandel chintz specimen that drew Andean silver into Indian ports.",
+          "pins": [
+            {
+              "id": "pin-gw-loom",
+              "x": 235,
+              "y": 240,
+              "label": "Ground Pit Loom",
+              "insight": "Earthern treadle pits preserved natural humidity so ultra-fine cotton warp threads stayed supple without snapping.",
+              "examNote": "Before 1800, India and China stood at the centre of global manufacturing output."
+            },
+            {
+              "id": "pin-gw-chintz",
+              "x": 610,
+              "y": 230,
+              "label": "Coromandel Chintz",
+              "insight": "Colourfast madder and indigo floral cottons travelled from Masulipatnam and Surat to Europe, Africa, and Southeast Asia.",
+              "examNote": "Paid for largely with silver mined at Potosi and shipped via Europe and Manila."
+            }
+          ]
+        },
+        {
+          "id": "c10-gw-l0-qc1",
+          "kind": "quick-check",
+          "question": "Why did smallpox devastate Indigenous societies in the Americas far more severely than Spanish weapons alone?",
+          "options": [
+            "Centuries of isolation left Indigenous Americans with no prior biological immunity to Old World germs",
+            "Smallpox spread only among European soldiers in Madrid",
+            "Andean farmers had already vaccinated every town in 1490"
+          ],
+          "answer": "Centuries of isolation left Indigenous Americans with no prior biological immunity to Old World germs",
+          "encouragingFeedback": "Exact! Historians recognise germs—not firearms alone—as the deadliest force reshaping the post-1492 Americas.",
+          "examPrecisionNote": "CBSE Board Core (Subtopic 1.3): Know how disease paved the way for European conquest alongside Potosi silver and Atlantic slavery."
+        }
+      ],
+      "retentionPrompt": "Catch a pre-1492 food glitch and compare early modern Asian trade.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c10-gw-tg-01"
+        },
+        {
+          "type": "meanwhile-world",
+          "cardId": "c10-gw-mw-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c10-gw-l0-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Silk Roads and Indian Ocean cowrie routes knit Afro-Eurasia together long before 1492.",
+          "The post-1492 Columbian Exchange introduced potatoes, maize, tomatoes, and chillies to Europe and Asia.",
+          "Smallpox devastated Indigenous Americans while Potosi silver financed European purchases of Indian cotton and Chinese silk."
+        ],
+        "examPrecisionNote": "Board Alert: Subtopics 1 to 1.3 (Silk Roads, Food Travels, Conquest/Disease/Trade) are directly tested in the Class 10 Board Exam."
+      }
+    },
+    {
+      "id": "c10-gw-lesson-1",
+      "chapterId": "c10-ch03-making-global-world",
+      "grade": 10,
+      "slug": "making-of-a-global-world",
+      "lessonIndex": 1,
+      "kind": "concept",
+      "title": "Corn Laws, Rinderpest & Indentured Labour",
+      "subtitle": "How 19th-century trade, technology, and empire moved food and people across oceans",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1815–1917 CE",
+        "region": "Britain, East Africa, Mauritius & Caribbean",
+        "yearsAgoLabel": "About 150 years ago",
+        "hookQuestion": "Why did cheaper bread in London lead to prairies cleared in America and Indian workers sailing to Trinidad?"
+      },
+      "blocks": [
+        {
+          "id": "c10-gw-l1-b1",
+          "kind": "story-beat",
+          "heading": "Three Flows of the 19th Century",
+          "body": "Economists group 19th-century globalisation into three flows: trade in goods, human migration, and capital investment. After Britain repealed the Corn Laws in 1846, railways and refrigerated ships carried American wheat and Argentine beef to Europe, while British banks financed global rail networks.",
+          "glossaryTerms": ["Corn Laws"],
+          "audioNarration": "Economists group 19th-century globalisation into three flows: trade in goods, human migration, and capital investment. After Britain repealed the Corn Laws in 1846, railways and refrigerated ships carried American wheat and Argentine beef to Europe, while British banks financed global rail networks."
+        },
+        {
+          "id": "c10-gw-l1-b2",
+          "kind": "story-beat",
+          "heading": "Rinderpest in Africa and Indentured Voyages",
+          "body": "Empire reshaped labour coercively. In the 1890s, the rinderpest cattle plague killed 90% of East African livestock, forcing herders into colonial mines. Meanwhile, over one million Indian indentured workers sailed under five-year contracts to Mauritius, Trinidad, Guyana, and Fiji—building vibrant diasporas.",
+          "glossaryTerms": ["Rinderpest", "Indentured Labour"],
+          "audioNarration": "Empire reshaped labour coercively. In the 1890s, the rinderpest cattle plague killed 90% of East African livestock, forcing herders into colonial mines. Meanwhile, over one million Indian indentured workers sailed under five-year contracts to Mauritius, Trinidad, Guyana, and Fiji—building vibrant diasporas."
+        },
+        {
+          "id": "c10-gw-l1-map1",
+          "kind": "map-story",
+          "title": "16th–19th Century Oceanic Corridors",
+          "basemap": "world-trade-routes",
+          "intro": "Toggle maritime corridors linking Andean silver, Coromandel textiles, and 19th-century indentured labour ports.",
+          "layers": [
+            {
+              "id": "gw-circuits",
+              "label": "Silver, Textile & Migration Ports",
+              "caption": "Potosi, Masulipatnam, Port Louis (Mauritius), and Port of Spain (Trinidad).",
+              "showPoints": true,
+              "showRoutes": true
+            }
+          ],
+          "points": [
+            {
+              "id": "mp-gw-potosi",
+              "name": "Potosi Silver Mines (Andes)",
+              "lat": -19.5836,
+              "lon": -65.7531,
+              "category": "trade_hub",
+              "era": "16th-Century Silver Network",
+              "year": 1545,
+              "description": "Andean silver mountain supplying bullion for Atlantic and Manila galleon trade."
+            },
+            {
+              "id": "mp-gw-mauritius",
+              "name": "Port Louis, Mauritius",
+              "lat": -20.1609,
+              "lon": 57.5012,
+              "category": "port",
+              "era": "19th-Century Labour Migration",
+              "year": 1834,
+              "description": "Major Indian Ocean sugar colony receiving Indian indentured workers from 1834."
+            },
+            {
+              "id": "mp-gw-trinidad",
+              "name": "Port of Spain, Trinidad",
+              "lat": 10.6549,
+              "lon": -61.5019,
+              "category": "port",
+              "era": "19th-Century Labour Migration",
+              "year": 1845,
+              "description": "Caribbean plantation destination where Indian migrants created Hosay and Chutney traditions."
+            }
+          ],
+          "routes": [
+            {
+              "id": "rt-gw-indentured-corridor",
+              "name": "Indian Indentured Migration Corridor",
+              "kind": "maritime",
+              "coordinates": [
+                [88.3639, 22.5726],
+                [57.5012, -20.1609],
+                [-61.5019, 10.6549]
+              ],
+              "era": "1834–1917 CE",
+              "commodities": ["Indentured Contracts", "Sugar Plantation Labour"],
+              "description": "Oceanic route carrying contract workers from Calcutta to Mauritius and the Caribbean."
+            }
+          ]
+        },
+        {
+          "id": "c10-gw-l1-qc1",
+          "kind": "quick-check",
+          "question": "How did Indian indentured workers preserve community identity across Mauritius, Trinidad, and Fiji?",
+          "options": [
+            "By blending regional rituals and music into cultural forms like Hosay, Rastafarian links, and Chutney music",
+            "By banning all songs and festivals across plantations",
+            "By returning immediately to Europe within two weeks"
+          ],
+          "answer": "By blending regional rituals and music into cultural forms like Hosay, Rastafarian links, and Chutney music",
+          "encouragingFeedback": "Well spotted! Indentured communities forged durable multicultural traditions despite harsh plantation discipline.",
+          "examPrecisionNote": "Key Term: Indentured labour—bonded contract labour for a fixed period (often 5 years) to pay off passage."
+        }
+      ],
+      "retentionPrompt": "Trace the 1890s rinderpest domino chain and weigh a 19th-century archivist's dilemma.",
+      "retentionCards": [
+        {
+          "type": "domino-chain",
+          "cardId": "c10-gw-dc-01"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c10-gw-dil-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c10-gw-l1-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Repeal of Britain's Corn Laws (1846) and refrigerated shipping expanded overseas grain and meat frontiers.",
+          "The 1890s rinderpest epidemic killed 90% of East African cattle, enabling colonial labour coercion.",
+          "Indian indentured migrants built enduring diasporas in Mauritius, Trinidad, Guyana, and Fiji before abolition in 1921."
+        ],
+        "examPrecisionNote": "Note how technological progress (railways, steamships, refrigeration) and imperial coercion operated side by side."
+      }
+    },
+    {
+      "id": "c10-gw-lesson-2",
+      "chapterId": "c10-ch03-making-global-world",
+      "grade": 10,
+      "slug": "making-of-a-global-world",
+      "lessonIndex": 2,
+      "kind": "concept",
+      "title": "The 1929 Depression, Bretton Woods & G-77",
+      "subtitle": "From inter-war peasant gold sales to post-war monetary institutions and Asian factory shifts",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1929–1990s CE",
+        "region": "Global Finance, India & Developing Economies",
+        "yearsAgoLabel": "95 to 35 years ago",
+        "hookQuestion": "Why did a stock crash in New York force Indian farmers to sell family gold—and what replaced Bretton Woods?"
+      },
+      "blocks": [
+        {
+          "id": "c10-gw-l2-b1",
+          "kind": "story-beat",
+          "heading": "Great Depression Hits Colonial Farms",
+          "body": "When US loans dried up in 1929, global trade shrank drastically. Between 1928 and 1934, Indian agricultural prices plunged by half, yet colonial authorities kept land taxes fixed. Indebted farmers sold ancestral gold—exporting bullion that cushioned Britain's recovery while deepening rural hardship across India.",
+          "glossaryTerms": ["Great Depression"],
+          "audioNarration": "When US loans dried up in 1929, global trade shrank drastically. Between 1928 and 1934, Indian agricultural prices plunged by half, yet colonial authorities kept land taxes fixed. Indebted farmers sold ancestral gold—exporting bullion that cushioned Britain's recovery while deepening rural hardship across India."
+        },
+        {
+          "id": "c10-gw-l2-b2",
+          "kind": "story-beat",
+          "heading": "Bretton Woods (1944) and the G-77 Challenge",
+          "body": "In July 1944, 44 Allied nations met at Bretton Woods to create the IMF and World Bank, stabilising exchange rates for post-war recovery. Because industrial powers controlled voting shares, newly independent nations formed the Group of 77 (G-77), demanding fairer commodity prices before manufacturing shifted toward Asia.",
+          "glossaryTerms": ["Bretton Woods", "G-77"],
+          "audioNarration": "In July 1944, 44 Allied nations met at Bretton Woods to create the IMF and World Bank, stabilising exchange rates for post-war recovery. Because industrial powers controlled voting shares, newly independent nations formed the Group of 77 (G-77), demanding fairer commodity prices before manufacturing shifted toward Asia."
+        },
+        {
+          "id": "c10-gw-l2-voice1",
+          "kind": "primary-voice",
+          "speaker": "Bretton Woods Monetary Conference Final Act",
+          "dateLabel": "22 July 1944",
+          "originalQuote": "To promote international monetary cooperation, facilitate balanced growth of international trade, and assist in establishing a multilateral system of payments.",
+          "plainEnglish": "Post-war planners wanted stable currencies and jobs so countries would not repeat the trade wars of the 1930s.",
+          "whyItMatters": "While the IMF and World Bank stabilised Western currencies, former colonies had to organise the G-77 to push for equitable development terms."
+        },
+        {
+          "id": "c10-gw-l2-qc1",
+          "kind": "quick-check",
+          "question": "What happened to Indian peasants between 1928 and 1934 when the Great Depression halved crop prices?",
+          "options": [
+            "Rigid colonial land revenue forced peasants into deeper debt and distress sales of family gold",
+            "British authorities doubled wheat prices across Punjab",
+            "Rural tenants stopped paying any taxes permanently"
+          ],
+          "answer": "Rigid colonial land revenue forced peasants into deeper debt and distress sales of family gold",
+          "encouragingFeedback": "Correct! Economist J.M. Keynes observed that India's distress gold exports helped finance Britain's recovery.",
+          "examPrecisionNote": "This rural price crisis also pushed rich and poor peasants into Gandhi's 1930–34 Civil Disobedience campaigns."
+        }
+      ],
+      "retentionPrompt": "Catch a 1944 Bretton Woods glitch and trace the 1929 rural domino chain.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c10-gw-tg-02"
+        },
+        {
+          "type": "domino-chain",
+          "cardId": "c10-gw-dc-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c10-gw-l2-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "During the Great Depression (1928–34), Indian farm prices halved while fixed revenue drained rural gold savings.",
+          "The 1944 Bretton Woods Conference created the IMF and World Bank to stabilise post-war exchange rates.",
+          "Newly independent nations formed the G-77 to press for a fairer New International Economic Order."
+        ],
+        "examPrecisionNote": "Synthesis Link: Note how post-1970s multinational corporations shifted factory production toward lower-wage Asian hubs."
+      }
+    },
+    {
+      "id": "c10-gw-lesson-3",
+      "chapterId": "c10-ch03-making-global-world",
+      "grade": 10,
+      "slug": "making-of-a-global-world",
+      "lessonIndex": 3,
+      "kind": "synthesis",
+      "title": "Chapter Synthesis Lab: Five Centuries of Globalisation",
+      "subtitle": "Connect pre-modern Silk Roads, Columbian crops, colonial labour, and Bretton Woods",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "Pre-Modern to 1990s CE",
+        "region": "Global",
+        "yearsAgoLabel": "Long-Duration Synthesis",
+        "hookQuestion": "How did globalisation evolve from Silk Road caravans to modern factories—and who bore its hidden costs?"
+      },
+      "blocks": [
+        {
+          "id": "c10-gw-l3-b1",
+          "kind": "story-beat",
+          "heading": "Connecting Core Board Subtopics to Modern History",
+          "body": "Globalisation did not start in the 1990s. Pre-modern Silk Roads and cowries linked Eurasia, post-1492 biological voyages reshaped every continent, 19th-century empires moved grain and indentured labour, and 1944 Bretton Woods institutions rewrote global finance—eventually shifting manufacturing toward India and East Asia.",
+          "glossaryTerms": ["Silk Roads", "Columbian Exchange", "Bretton Woods"],
+          "audioNarration": "Globalisation did not start in the 1990s. Pre-modern Silk Roads and cowries linked Eurasia, post-1492 biological voyages reshaped every continent, 19th-century empires moved grain and indentured labour, and 1944 Bretton Woods institutions rewrote global finance—eventually shifting manufacturing toward India and East Asia."
+        },
+        {
+          "id": "c10-gw-l3-flow1",
+          "kind": "cause-flow",
+          "title": "Long Arc of Global Integration",
+          "steps": [
+            {
+              "stage": "Cause",
+              "label": "Silk Roads & 1492 Voyages",
+              "detail": "Overland caravans and oceanic crossings connected crops, silver, textiles, and microbes globally."
+            },
+            {
+              "stage": "Turning Point",
+              "label": "19th-Century Industrial & Imperial Flows",
+              "detail": "Corn Law repeal, railways, rinderpest, and indentured contracts restructured world labour and food supply."
+            },
+            {
+              "stage": "Outcome",
+              "label": "1944 Bretton Woods to G-77 & Asian Shift",
+              "detail": "Post-war institutions faced de-colonising nations demanding fair terms before production shifted to Asia."
+            }
+          ]
+        },
+        {
+          "id": "c10-gw-l3-qc1",
+          "kind": "quick-check",
+          "question": "Which chronological sequence accurately orders four turning points of global integration?",
+          "options": [
+            "Silk Road cowries → 1492 Columbian Exchange → 1846 Corn Laws repeal → 1944 Bretton Woods",
+            "1944 Bretton Woods → 1846 Corn Laws repeal → 1492 Columbian Exchange → Silk Road cowries",
+            "1890s Rinderpest → 1492 Columbian Exchange → 1944 Bretton Woods → 1846 Corn Laws repeal"
+          ],
+          "answer": "Silk Road cowries → 1492 Columbian Exchange → 1846 Corn Laws repeal → 1944 Bretton Woods",
+          "encouragingFeedback": "Locked in! You have mapped the entire multi-century arc cleanly.",
+          "examPrecisionNote": "Board Reminder: Review Subtopics 1–1.3 (Silk Roads, Food Travels, Conquest/Disease/Trade) closely for Year-End Board questions."
+        }
+      ],
+      "retentionPrompt": "Corroborate Depression sources, assemble the 1944 Bretton Woods dispatch, and test your G-77 strategy.",
+      "retentionCards": [
+        {
+          "type": "bias-decoder",
+          "cardId": "corr-c10-gw-depression"
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c10-gw-bf-01"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c10-gw-dil-03"
+        }
+      ],
+      "takeaway": {
+        "id": "c10-gw-l3-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Pre-modern Silk Roads and post-1492 Columbian crops prove global interdependence predates modern factories.",
+          "19th-century trade, capital, and indentured migration created prosperity alongside colonial coercion.",
+          "From the 1929 crash to Bretton Woods (1944) and the G-77, economic rules remained contested across regions."
+        ],
+        "examPrecisionNote": "Cross-Chapter Link: Continue to Class 10 Ch. 4 to see how Lancashire steam mills transformed Indian weavers."
+      }
+    }
+  ]
+}

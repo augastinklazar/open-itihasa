@@ -1,0 +1,519 @@
+{
+  "chapterId": "c8-p2-ch02-long-road-independence",
+  "version": "2026-27.4",
+  "crossChapterLinks": [
+    {
+      "chapterId": "c8-p1-ch04-colonial-era",
+      "grade": 8,
+      "slug": "colonial-era-in-india",
+      "title": "The Colonial Era in India",
+      "relation": "Connects pre-1858 economic hardship and uprisings to modern mass nationalism."
+    },
+    {
+      "chapterId": "c10-ch02-nationalism-india",
+      "grade": 10,
+      "slug": "nationalism-in-india",
+      "title": "Nationalism in India",
+      "relation": "Deepens CBSE Board Map mastery across Amritsar, Dandi, and key Congress sessions."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c8p2c2-lesson-0",
+      "chapterId": "c8-p2-ch02-long-road-independence",
+      "grade": 8,
+      "slug": "indias-long-road-to-independence",
+      "lessonIndex": 0,
+      "kind": "concept",
+      "title": "Early Associations, Swadeshi & 1919 Depositions",
+      "subtitle": "From 1885 petitions and 1905 Swadeshi self-reliance to the Rowlatt Act and Amritsar",
+      "durationMin": 5,
+      "contentAdvisory": {
+        "required": true,
+        "summary": "Examines colonial repression in 1919 Punjab strictly through sworn civilian depositions and documentary reflection, never as scoreable gameplay.",
+        "reflectionPrompt": "How did combining economic self-reliance (Swadeshi) with public documentation of 1919 injustices reshape Indians' demand for Swaraj?"
+      },
+      "anchor": {
+        "eraLabel": "1885–1922 CE",
+        "region": "Bombay, Bengal, Maharashtra & Punjab",
+        "yearsAgoLabel": "About 105 to 140 years ago",
+        "hookQuestion": "How did small urban meetings in 1885 grow into nationwide boycotts and mass Satyagraha by 1920?"
+      },
+      "blocks": [
+        {
+          "id": "c8p2c2-l0-b1",
+          "kind": "story-beat",
+          "heading": "Petitions Give Way to Swadeshi",
+          "body": "In December 1885, 72 delegates formed the Indian National Congress to challenge the economic drain of taxes and tariffs. When Britain partitioned Bengal in 1905, the Swadeshi movement answered with handloom cloth, national schools, and vernacular newspapers across towns and villages.",
+          "glossaryTerms": ["Vernacular Press"],
+          "audioNarration": "In December 1885, 72 delegates formed the Indian National Congress to challenge the economic drain of taxes and tariffs. When Britain partitioned Bengal in 1905, the Swadeshi movement answered with handloom cloth, national schools, and vernacular newspapers across towns and villages."
+        },
+        {
+          "id": "c8p2c2-l0-b2",
+          "kind": "story-beat",
+          "heading": "1919 Shock and Non-Cooperation",
+          "body": "After World War I, the 1919 Rowlatt Act permitted detention without trial. Following the 13 April 1919 Jallianwala Bagh firing in Amritsar, Mahatma Gandhi launched Non-Cooperation (1920–22) alongside the Khilafat alliance—urging Indians to boycott colonial courts, schools, and imported cloth.",
+          "glossaryTerms": ["Rowlatt Act", "Non-Cooperation", "Khilafat"],
+          "audioNarration": "After World War I, the 1919 Rowlatt Act permitted detention without trial. Following the 13 April 1919 Jallianwala Bagh firing in Amritsar, Mahatma Gandhi launched Non-Cooperation (1920–22) alongside the Khilafat alliance—urging Indians to boycott colonial courts, schools, and imported cloth."
+        },
+        {
+          "id": "c8p2c2-l0-map1",
+          "kind": "map-story",
+          "title": "Key Centres of India's Freedom Struggle",
+          "basemap": "india-soi-verified",
+          "intro": "Toggle layers to explore the cities that linked early Swadeshi, 1919 Amritsar, 1930 Dandi, and the 1949 Constituent Assembly.",
+          "layers": [
+            {
+              "id": "c8p2c2-early",
+              "label": "1885–1919 Centres",
+              "caption": "Mumbai (1885/1942), Kolkata (1905 Swadeshi), and Amritsar (1919) marked decisive turning points.",
+              "showRivers": true,
+              "showPoints": true,
+              "showRoutes": false,
+              "showSoiOverlay": true
+            },
+            {
+              "id": "c8p2c2-1930-50",
+              "label": "Dandi to New Delhi",
+              "caption": "The 1930 Salt March and 1946–49 Constituent Assembly anchored independence and democracy.",
+              "showRivers": true,
+              "showPoints": true,
+              "showRoutes": true,
+              "showSoiOverlay": true
+            }
+          ],
+          "points": [
+            {
+              "id": "pt-bombay-1885-1942",
+              "name": "Mumbai (1885 INC & 1942 Quit India)",
+              "lat": 19.076,
+              "lon": 72.8777,
+              "category": "congress_session",
+              "era": "1885–1946 CE",
+              "year": 1942,
+              "description": "Hosted the first INC session (1885) and the 8 August 1942 Quit India call.",
+              "isBoardMapPoint": true,
+              "significance": "Connected urban workers, students, and national leaders."
+            },
+            {
+              "id": "pt-calcutta-swadeshi",
+              "name": "Kolkata (Swadeshi 1905)",
+              "lat": 22.5726,
+              "lon": 88.3639,
+              "category": "congress_session",
+              "era": "1905–1920 CE",
+              "year": 1905,
+              "description": "Centre of 1905 Swadeshi protests and 1920 Non-Cooperation.",
+              "isBoardMapPoint": true,
+              "significance": "Linked economic boycott to national education."
+            },
+            {
+              "id": "pt-amritsar-1919",
+              "name": "Amritsar (1919)",
+              "lat": 31.634,
+              "lon": 74.8723,
+              "category": "monument",
+              "era": "April 1919 CE",
+              "year": 1919,
+              "description": "Site of the 13 April 1919 Jallianwala Bagh tragedy.",
+              "isBoardMapPoint": true,
+              "significance": "Exposed unchecked colonial emergency powers."
+            },
+            {
+              "id": "pt-dandi-1930",
+              "name": "Dandi (1930)",
+              "lat": 20.8842,
+              "lon": 72.7967,
+              "category": "satyagraha",
+              "era": "April 1930 CE",
+              "year": 1930,
+              "description": "Terminus of the 385 km 1930 Salt March.",
+              "isBoardMapPoint": true,
+              "plateId": "dandi-salt-march-1930",
+              "significance": "Launched nationwide Civil Disobedience."
+            },
+            {
+              "id": "pt-delhi-constitution",
+              "name": "New Delhi (1946–50)",
+              "lat": 28.6139,
+              "lon": 77.209,
+              "category": "capital",
+              "era": "1946–1950 CE",
+              "year": 1949,
+              "description": "Seat of the Constituent Assembly (1946–49).",
+              "isBoardMapPoint": true,
+              "plateId": "constitution-calligraphy-1949",
+              "significance": "Adopted the Constitution of India on 26 November 1949."
+            }
+          ],
+          "routes": [
+            {
+              "id": "route-sabarmati-dandi-c8",
+              "name": "1930 Dandi Salt March Route",
+              "kind": "overland",
+              "coordinates": [
+                [72.58, 23.06],
+                [72.86, 22.69],
+                [72.99, 21.7],
+                [72.8311, 21.1702],
+                [72.7967, 20.8842]
+              ],
+              "era": "12 March – 6 April 1930",
+              "commodities": ["Coastal salt", "Civic pledges"],
+              "description": "24-day route from Sabarmati Ashram to Dandi."
+            }
+          ]
+        },
+        {
+          "id": "c8p2c2-l0-qc1",
+          "kind": "quick-check",
+          "question": "How did the 1905 Swadeshi movement move beyond polite petitions?",
+          "options": [
+            "It promoted boycotting foreign goods while building Indian handlooms, enterprises, and national schools",
+            "It asked British mills to ship more textiles to Bengal",
+            "It closed all Indian-language newspapers"
+          ],
+          "answer": "It promoted boycotting foreign goods while building Indian handlooms, enterprises, and national schools",
+          "encouragingFeedback": "Spot on! Swadeshi paired economic boycott with constructive Indian self-reliance.",
+          "examPrecisionNote": "Swadeshi spread widely across Bengal, Maharashtra (Tilak), Punjab (Lajpat Rai), and Madras (Chidambaram Pillai)."
+        }
+      ],
+      "retentionPrompt": "Weigh how to archive 1906 Swadeshi institutions and check a historical chronology.",
+      "retentionCards": [
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c8p2c2-dil-01"
+        },
+        {
+          "type": "meanwhile-world",
+          "cardId": "c8p2c2-mw-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c8p2c2-l0-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Early Congress petitions (1885) evolved into constructive self-reliance and boycotts during the 1905 Swadeshi movement.",
+          "The 1919 Rowlatt Act and Jallianwala Bagh tragedy shattered moral claims of colonial rule.",
+          "Non-Cooperation (1920–22) united urban and rural Indians in peaceful withdrawal from colonial institutions."
+        ],
+        "examPrecisionNote": "Edition Note: Class 8 Exploring Society Part 2 carries NCERT's under_revision advisory; historical archives remain verified."
+      }
+    },
+    {
+      "id": "c8p2c2-lesson-1",
+      "chapterId": "c8-p2-ch02-long-road-independence",
+      "grade": 8,
+      "slug": "indias-long-road-to-independence",
+      "lessonIndex": 1,
+      "kind": "concept",
+      "title": "Dandi Salt Satyagraha & Civil Disobedience",
+      "subtitle": "From the 1929 Lahore Purna Swaraj pledge to the 385 km march to Dandi",
+      "durationMin": 6,
+      "contentAdvisory": {
+        "required": true,
+        "summary": "Explores non-violent defiance and police repression during the 1930 Civil Disobedience movement strictly through verified press dispatches and documentary study.",
+        "reflectionPrompt": "Why could an everyday pinch of natural sea salt unite people across regions and castes more powerfully than abstract legal debates?"
+      },
+      "anchor": {
+        "eraLabel": "1928–1934 CE",
+        "region": "Lahore, Sabarmati, Dandi & Vedaranyam",
+        "yearsAgoLabel": "About 95 years ago",
+        "hookQuestion": "How did boiling seawater on a beach challenge the finances and authority of an empire?"
+      },
+      "blocks": [
+        {
+          "id": "c8p2c2-l1-b1",
+          "kind": "story-beat",
+          "heading": "From Lahore to the Sea",
+          "body": "After protests against the all-white Simon Commission (1928), the Lahore Congress declared Purna Swaraj—complete independence—in December 1929. On 12 March 1930, Mahatma Gandhi set out on foot with 78 companions from Sabarmati Ashram, walking 385 kilometres to Dandi.",
+          "glossaryTerms": ["Purna Swaraj", "Salt Act"],
+          "audioNarration": "After protests against the all-white Simon Commission (1928), the Lahore Congress declared Purna Swaraj—complete independence—in December 1929. On 12 March 1930, Mahatma Gandhi set out on foot with 78 companions from Sabarmati Ashram, walking 385 kilometres to Dandi."
+        },
+        {
+          "id": "c8p2c2-l1-lens1",
+          "kind": "artifact-lens",
+          "title": "Inspect the 1930 Dandi Route & Salt-Pan Dispatch",
+          "plateId": "dandi-salt-march-1930",
+          "intro": "Tap three pins on the 1930 broadside to trace the 24-day route, salt pans, and national spread.",
+          "pins": [
+            {
+              "id": "pin-c8p2c2-route",
+              "x": 225,
+              "y": 275,
+              "label": "385 km Village-to-Village Route",
+              "insight": "Daily evening meetings across Nadiad, Anand, Bharuch, Surat, and Navsari drew thousands to join the march.",
+              "examNote": "Ran 12 March to 6 April 1930; 78 ashram walkers multiplied into coastal crowds."
+            },
+            {
+              "id": "pin-c8p2c2-pans",
+              "x": 555,
+              "y": 195,
+              "label": "Evaporation Pans & 1882 Salt Act",
+              "insight": "Picking up natural salt openly defied the colonial tax monopoly without any violence.",
+              "examNote": "Marked the shift from institutional boycott (1920) to direct Civil Disobedience (1930)."
+            },
+            {
+              "id": "pin-c8p2c2-spread",
+              "x": 555,
+              "y": 355,
+              "label": "Pan-Indian Echoes",
+              "insight": "C. Rajagopalachari led the Vedaranyam march in Tamil Nadu while Khan Abdul Ghaffar Khan organised in the Frontier.",
+              "examNote": "Women picketed foreign-cloth and liquor shops in unprecedented numbers."
+            }
+          ]
+        },
+        {
+          "id": "c8p2c2-l1-qc1",
+          "kind": "quick-check",
+          "question": "What separated Civil Disobedience (1930) from Non-Cooperation (1920–22)?",
+          "options": [
+            "Civil Disobedience explicitly broke specific colonial laws such as the Salt Act rather than solely boycotting schools and courts",
+            "Civil Disobedience avoided peaceful marches completely",
+            "Non-Cooperation took place after 1947"
+          ],
+          "answer": "Civil Disobedience explicitly broke specific colonial laws such as the Salt Act rather than solely boycotting schools and courts",
+          "encouragingFeedback": "Exact distinction! Defying the Salt Tax and forest rules directly challenged imperial law.",
+          "examPrecisionNote": "The 1931 Gandhi-Irwin Pact paused Civil Disobedience briefly and restored coastal household salt-making rights."
+        }
+      ],
+      "retentionPrompt": "Catch a 1930 travel anachronism, connect Lahore to Dandi, and assemble the 6 April dispatch.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c8p2c2-tg-01"
+        },
+        {
+          "type": "domino-chain",
+          "cardId": "c8p2c2-dc-01"
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c8p2c2-bf-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c8p2c2-l1-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "The December 1929 Lahore Congress adopted Purna Swaraj as India's national goal.",
+          "Gandhi's 24-day, 385 km march to Dandi (1930) turned the 1882 Salt Act into a unifying mass issue.",
+          "Women, peasants, and regional satyagrahis from Vedaranyam to the Frontier sustained Civil Disobedience."
+        ],
+        "examPrecisionNote": "NCERT / Board Key: 26 January 1930 was observed nationwide as the first Independence Day pledge."
+      }
+    },
+    {
+      "id": "c8p2c2-lesson-2",
+      "chapterId": "c8-p2-ch02-long-road-independence",
+      "grade": 8,
+      "slug": "indias-long-road-to-independence",
+      "lessonIndex": 2,
+      "kind": "concept",
+      "title": "Quit India, Parallel Governments & the Constitution",
+      "subtitle": "From 1942 Prati Sarkars and the INA to Partition reflection and the 1949 Preamble",
+      "durationMin": 6,
+      "contentAdvisory": {
+        "required": true,
+        "summary": "Covers the 1942 Quit India movement, wartime mobilisation, and the human trauma of the 1947 Partition strictly through documentary analysis and constitutional reflection.",
+        "reflectionPrompt": "How did the Constituent Assembly's 1949 Preamble seek to heal division and establish equal dignity after Partition?"
+      },
+      "anchor": {
+        "eraLabel": "1942–1950 CE",
+        "region": "Bombay, Satara, Tamluk & New Delhi",
+        "yearsAgoLabel": "About 75 to 85 years ago",
+        "hookQuestion": "Amid wartime crisis and Partition's upheaval, how did Indians build a lasting democratic Constitution?"
+      },
+      "blocks": [
+        {
+          "id": "c8p2c2-l2-b1",
+          "kind": "story-beat",
+          "heading": "Quit India and Citizens' Self-Rule",
+          "body": "On 8 August 1942 in Bombay, Quit India sounded the call of 'Do or Die'. In districts like Satara and Tamluk, citizens formed parallel Prati Sarkars with local courts. Abroad, Subhas Chandra Bose led the Azad Hind Fauj, while the 1946 naval strike showed imperial control was ending.",
+          "glossaryTerms": ["Quit India", "Prati Sarkar"],
+          "audioNarration": "On 8 August 1942 in Bombay, Quit India sounded the call of 'Do or Die'. In districts like Satara and Tamluk, citizens formed parallel Prati Sarkars with local courts. Abroad, Subhas Chandra Bose led the Azad Hind Fauj, while the 1946 naval strike showed imperial control was ending."
+        },
+        {
+          "id": "c8p2c2-l2-lens1",
+          "kind": "artifact-lens",
+          "title": "Inspect the 1949 Illuminated Constitution Folio",
+          "plateId": "constitution-calligraphy-1949",
+          "intro": "Tap three features on the Parliament Library folio reconstruction to study the Preamble and Assembly debates.",
+          "pins": [
+            {
+              "id": "pin-c8p2c2-preamble",
+              "x": 232,
+              "y": 265,
+              "label": "Preamble Covenant",
+              "insight": "Adopted on 26 November 1949, declaring India a Sovereign Democratic Republic built on Justice, Liberty, Equality, and Fraternity.",
+              "examNote": "Traced directly back to Jawaharlal Nehru's 13 December 1946 Objectives Resolution."
+            },
+            {
+              "id": "pin-c8p2c2-craft",
+              "x": 232,
+              "y": 405,
+              "label": "Calligraphy & Santiniketan Art",
+              "insight": "Prem Behari Narain Raizada hand-lettered the English volume while Nandalal Bose's team painted historical border motifs.",
+              "examNote": "Preserved as a heritage manuscript in the Parliament Library, New Delhi."
+            },
+            {
+              "id": "pin-c8p2c2-debates",
+              "x": 595,
+              "y": 290,
+              "label": "165 Days of Open Debate",
+              "insight": "11 sessions under Dr. Rajendra Prasad and Drafting Chair Dr. B.R. Ambedkar hammered out Fundamental Rights and universal suffrage.",
+              "examNote": "Enforced on 26 January 1950 (Republic Day)."
+            }
+          ]
+        },
+        {
+          "id": "c8p2c2-l2-voice1",
+          "kind": "primary-voice",
+          "speaker": "Preamble to the Constitution of India (26 November 1949)",
+          "dateLabel": "26 November 1949 CE",
+          "originalQuote": "We, the People of India, having solemnly resolved to constitute India into a Sovereign Democratic Republic and to secure to all its citizens Justice, Liberty, Equality and Fraternity...",
+          "plainEnglish": "Citizens themselves—not a monarch or colonial parliament—created the nation's supreme law to protect every person's equal rights.",
+          "whyItMatters": "Even after the trauma of 1947 Partition, India chose universal adult voting and constitutional equality from Day One."
+        },
+        {
+          "id": "c8p2c2-l2-qc1",
+          "kind": "quick-check",
+          "question": "Why is 26 January celebrated as Republic Day even though the Constitution was adopted on 26 November 1949?",
+          "options": [
+            "The Constitution took effect on 26 January 1950 to honour the 26 January 1930 Purna Swaraj pledge",
+            "Printing presses were closed during November 1949",
+            "The Constituent Assembly did not hold its first sitting until 1950"
+          ],
+          "answer": "The Constitution took effect on 26 January 1950 to honour the 26 January 1930 Purna Swaraj pledge",
+          "encouragingFeedback": "Precisely! Linking 1950 back to 1930 honoured two decades of democratic struggle.",
+          "examPrecisionNote": "26 November is observed annually as Constitution Day (Samvidhan Divas)."
+        }
+      ],
+      "retentionPrompt": "Check a 1949 manuscript glitch, connect 1948 human rights, and weigh universal suffrage.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c8p2c2-tg-02"
+        },
+        {
+          "type": "meanwhile-world",
+          "cardId": "c8p2c2-mw-02"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c8p2c2-dil-03"
+        }
+      ],
+      "takeaway": {
+        "id": "c8p2c2-l2-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "The 1942 Quit India uprising, Satara/Tamluk Prati Sarkars, the INA, and 1946 strikes converged to end British rule.",
+          "15 August 1947 brought hard-won Independence alongside the deep human sorrow and displacement of Partition.",
+          "The Constituent Assembly (1946–49) transformed freedom into enforceable Fundamental Rights and universal adult suffrage."
+        ],
+        "examPrecisionNote": "NCF / UPSC Key: Constituent Assembly sat for 11 sessions (165 days); adopted 26 Nov 1949; enforced 26 Jan 1950."
+      }
+    },
+    {
+      "id": "c8p2c2-lesson-3",
+      "chapterId": "c8-p2-ch02-long-road-independence",
+      "grade": 8,
+      "slug": "indias-long-road-to-independence",
+      "lessonIndex": 3,
+      "kind": "synthesis",
+      "title": "Field Journal Synthesis: From Struggle to Republic",
+      "subtitle": "Weighing multiple historical streams and constitutional continuity (1885–1950)",
+      "durationMin": 6,
+      "contentAdvisory": {
+        "required": true,
+        "summary": "Concludes the independence movement with a calm documentary synthesis linking 1885–1947 mass solidarity to India's 1949 Constitution.",
+        "reflectionPrompt": "Looking back from 1950 to 1885, what responsibilities does inheriting hard-won constitutional rights place on citizens today?"
+      },
+      "anchor": {
+        "eraLabel": "1885–1950 CE",
+        "region": "Pan-Indian Subcontinent",
+        "yearsAgoLabel": "19th–20th Century CE",
+        "hookQuestion": "How did peaceful marches, parallel village courts, and open parliamentary debate build one republic?"
+      },
+      "blocks": [
+        {
+          "id": "c8p2c2-l3-b1",
+          "kind": "story-beat",
+          "heading": "Many Streams Into One Constitutional River",
+          "body": "No single group won freedom alone. Swadeshi weavers, 1919 Amritsar witnesses, Dandi salt-makers, Satara Prati Sarkar volunteers, INA soldiers, and 1946 sailors all weakened colonial rule. Their shared endurance found lasting form inside the Constituent Assembly's 1949 Preamble.",
+          "glossaryTerms": ["Prati Sarkar", "Constituent Assembly"],
+          "audioNarration": "No single group won freedom alone. Swadeshi weavers, 1919 Amritsar witnesses, Dandi salt-makers, Satara Prati Sarkar volunteers, INA soldiers, and 1946 sailors all weakened colonial rule. Their shared endurance found lasting form inside the Constituent Assembly's 1949 Preamble."
+        },
+        {
+          "id": "c8p2c2-l3-flow1",
+          "kind": "cause-flow",
+          "title": "Sixty-Five Years From Petition to Republic (1885–1950 CE)",
+          "steps": [
+            {
+              "stage": "Cause",
+              "label": "Early petitions & 1905 Swadeshi",
+              "detail": "Economic drain critiques grow into constructive self-reliance, boycotts, and regional mass media."
+            },
+            {
+              "stage": "Turning Point",
+              "label": "1919–1946 Mass Movements",
+              "detail": "Non-Cooperation, Dandi Civil Disobedience, Quit India, and wartime shifts dismantle colonial authority."
+            },
+            {
+              "stage": "Outcome",
+              "label": "1947 Independence & 1950 Republic",
+              "detail": "Despite Partition's pain, India codifies Fundamental Rights and universal suffrage under one Constitution."
+            }
+          ]
+        },
+        {
+          "id": "c8p2c2-l3-qc1",
+          "kind": "quick-check",
+          "question": "Why does comparing Navajivan Dandi dispatches with Constituent Assembly Debates strengthen historical understanding?",
+          "options": [
+            "It connects street-level mass participation in 1930 directly to the democratic principles debated and codified in 1946–49",
+            "It proves the Constituent Assembly met in 1930 at Dandi",
+            "It shows that economic issues played no part in the freedom struggle"
+          ],
+          "answer": "It connects street-level mass participation in 1930 directly to the democratic principles debated and codified in 1946–49",
+          "encouragingFeedback": "Deep historical synthesis! Popular protests and constitutional law reinforced each other.",
+          "examPrecisionNote": "Advisory reminder: Always verify updated NCERT Class 8 Part 2 print pagination alongside this unit."
+        }
+      ],
+      "retentionPrompt": "Complete your Field Journal synthesis with corroboration, Assembly forge, and map pinpoint.",
+      "retentionCards": [
+        {
+          "type": "bias-decoder",
+          "cardId": "corrob-c8p2c2-02"
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c8p2c2-bf-02"
+        },
+        {
+          "type": "route-weaver",
+          "customCard": {
+            "prompt": "Pinpoint Amritsar, site of the April 1919 Jallianwala Bagh depositions.",
+            "basemap": "india-soi-verified",
+            "mode": "pinpoint",
+            "targetPointId": "pt-amritsar-1919",
+            "toleranceKm": 160,
+            "takeaway": "Amritsar marked a moral watershed in 1919 against unchecked colonial emergency laws.",
+            "examFact": "Sworn citizen depositions in 1919 exposed the reality behind martial law censorship."
+          }
+        }
+      ],
+      "takeaway": {
+        "id": "c8p2c2-l3-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "India's freedom movement combined constitutional petitions, Swadeshi self-reliance, Gandhian Satyagraha, and revolutionary/wartime efforts.",
+          "Studying 1919 and 1947 through primary records fosters ethical reflection without sensationalising violence.",
+          "The 1949 Constitution converted decades of sacrifice into equal citizenship and universal adult franchise."
+        ],
+        "examPrecisionNote": "Cross-Chapter Link: Deepen 8-point Board Map practice in Class 10 'Nationalism in India'."
+      }
+    }
+  ]
+}

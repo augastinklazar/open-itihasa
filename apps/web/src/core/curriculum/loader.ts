@@ -1,7 +1,9 @@
 import type {
   ChapterLessonsFile,
   ChapterMeta,
+  CrossLink,
   DailyManifest,
+  EditionStatus,
   GradeLevel,
   MapPointsData,
   MediaManifest,
@@ -14,6 +16,7 @@ import type {
 } from './schemas';
 
 const jsonCache = new Map<string, unknown>();
+const inFlightJson = new Map<string, Promise<unknown>>();
 const textCache = new Map<string, string>();
 const missingUrls = new Set<string>();
 
@@ -35,16 +38,26 @@ async function fetchJson<T>(relativePath: string): Promise<T> {
   if (missingUrls.has(url)) {
     throw new Error(`Resource previously returned 404: ${url}`);
   }
-  const res = await fetch(url);
-  if (!res.ok) {
-    if (res.status === 404) {
-      missingUrls.add(url);
-    }
-    throw new Error(`Failed to load ${url} (HTTP ${res.status})`);
+  const existing = inFlightJson.get(url);
+  if (existing) {
+    return existing as Promise<T>;
   }
-  const data = (await res.json()) as T;
-  jsonCache.set(url, data);
-  return data;
+  const promise = (async () => {
+    const res = await fetch(url);
+    if (!res.ok) {
+      if (res.status === 404) {
+        missingUrls.add(url);
+      }
+      throw new Error(`Failed to load ${url} (HTTP ${res.status})`);
+    }
+    const data = (await res.json()) as T;
+    jsonCache.set(url, data);
+    return data;
+  })().finally(() => {
+    inFlightJson.delete(url);
+  });
+  inFlightJson.set(url, promise);
+  return promise;
 }
 
 async function fetchOptionalJson<T>(relativePath: string): Promise<T | null> {
@@ -55,25 +68,35 @@ async function fetchOptionalJson<T>(relativePath: string): Promise<T | null> {
   if (missingUrls.has(url)) {
     return null;
   }
-  try {
-    const res = await fetch(url);
-    if (!res.ok) {
-      if (res.status === 404) {
-        missingUrls.add(url);
-      }
-      return null;
-    }
-    const contentType = res.headers.get('content-type') ?? '';
-    if (contentType.includes('text/html')) {
-      missingUrls.add(url);
-      return null;
-    }
-    const data = (await res.json()) as T;
-    jsonCache.set(url, data);
-    return data;
-  } catch {
-    return null;
+  const existing = inFlightJson.get(url);
+  if (existing) {
+    return existing.catch(() => null) as Promise<T | null>;
   }
+  const promise = (async () => {
+    try {
+      const res = await fetch(url);
+      if (!res.ok) {
+        if (res.status === 404) {
+          missingUrls.add(url);
+        }
+        return null;
+      }
+      const contentType = res.headers.get('content-type') ?? '';
+      if (contentType.includes('text/html')) {
+        missingUrls.add(url);
+        return null;
+      }
+      const data = (await res.json()) as T;
+      jsonCache.set(url, data);
+      return data;
+    } catch {
+      return null;
+    }
+  })().finally(() => {
+    inFlightJson.delete(url);
+  });
+  inFlightJson.set(url, promise);
+  return promise;
 }
 
 async function fetchText(relativePath: string): Promise<string> {
@@ -90,60 +113,146 @@ async function fetchText(relativePath: string): Promise<string> {
   return text;
 }
 
+function stripYamlComment(rawLine: string): string {
+  let quote: '"' | "'" | null = null;
+  for (let i = 0; i < rawLine.length; i++) {
+    const ch = rawLine[i];
+    if (quote) {
+      if (ch === quote && rawLine[i - 1] !== '\\') {
+        quote = null;
+      }
+      continue;
+    }
+    if (ch === '"' || ch === "'") {
+      quote = ch;
+    } else if (ch === '#' && (i === 0 || /\s/.test(rawLine[i - 1]))) {
+      return rawLine.slice(0, i);
+    }
+  }
+  return rawLine;
+}
+
 function unquote(val: string): string {
   const trimmed = val.trim();
-  if (
-    (trimmed.startsWith('"') && trimmed.endsWith('"')) ||
-    (trimmed.startsWith("'") && trimmed.endsWith("'"))
-  ) {
-    return trimmed.slice(1, -1);
+  if (trimmed.startsWith('"') && trimmed.endsWith('"') && trimmed.length >= 2) {
+    return trimmed
+      .slice(1, -1)
+      .replace(/\\"/g, '"')
+      .replace(/\\\\/g, '\\');
+  }
+  if (trimmed.startsWith("'") && trimmed.endsWith("'") && trimmed.length >= 2) {
+    return trimmed.slice(1, -1).replace(/''/g, "'");
   }
   return trimmed;
+}
+
+function splitInlineArray(inner: string): string[] {
+  const items: string[] = [];
+  let cur = '';
+  let quote: '"' | "'" | null = null;
+  for (let i = 0; i < inner.length; i++) {
+    const ch = inner[i];
+    if (quote) {
+      cur += ch;
+      if (ch === quote && inner[i - 1] !== '\\') {
+        quote = null;
+      }
+      continue;
+    }
+    if (ch === '"' || ch === "'") {
+      quote = ch;
+      cur += ch;
+    } else if (ch === ',') {
+      if (cur.trim()) items.push(cur.trim());
+      cur = '';
+    } else {
+      cur += ch;
+    }
+  }
+  if (cur.trim()) items.push(cur.trim());
+  return items;
 }
 
 function parseScalar(raw: string): unknown {
   const val = raw.trim();
   if (val === 'true') return true;
   if (val === 'false') return false;
+  if (val === 'null' || val === '~') return null;
   if (/^-?\d+(\.\d+)?$/.test(val)) return Number(val);
   if (val.startsWith('[') && val.endsWith(']')) {
     const inner = val.slice(1, -1).trim();
     if (!inner) return [];
-    return inner.split(',').map((item) => parseScalar(item));
+    return splitInlineArray(inner).map((item) => parseScalar(item));
   }
   return unquote(val);
 }
 
 /**
  * Lightweight subset parser for chapter meta.yaml when meta.json is absent.
+ * Supports flat scalars, inline arrays, scalar lists, nested maps, and YAML object arrays
+ * (e.g. `citations: - title: ...`).
  */
-function parseSimpleYaml(yamlText: string): Record<string, unknown> {
+export function parseSimpleYaml(yamlText: string): Record<string, unknown> {
   const result: Record<string, unknown> = {};
   const lines = yamlText.replace(/\r\n/g, '\n').split('\n');
   let activeKey: string | null = null;
   let activeObj: Record<string, unknown> | null = null;
+  let activeArrayItem: Record<string, unknown> | null = null;
+  let activeArrayItemIndent = -1;
 
   for (const rawLine of lines) {
-    const line = rawLine.replace(/#.*$/, '');
+    const line = stripYamlComment(rawLine);
     if (!line.trim()) continue;
 
-    const listMatch = /^\s+-\s+(.+)$/.exec(line);
+    const listMatch = /^(\s*)-\s*(.*)$/.exec(line);
     if (listMatch && activeKey) {
+      const listIndent = listMatch[1].length;
+      const itemRest = listMatch[2].trim();
       const existing = result[activeKey];
       const arr = Array.isArray(existing) ? existing : [];
-      arr.push(parseScalar(listMatch[1]));
-      result[activeKey] = arr;
       activeObj = null;
+
+      if (!itemRest) {
+        activeArrayItem = {};
+        activeArrayItemIndent = listIndent;
+        arr.push(activeArrayItem);
+        result[activeKey] = arr;
+        continue;
+      }
+
+      const inlineKv = /^([a-zA-Z0-9_]+):\s*(.*)$/.exec(itemRest);
+      if (inlineKv) {
+        activeArrayItem = {
+          [inlineKv[1]]: parseScalar(inlineKv[2]),
+        };
+        activeArrayItemIndent = listIndent;
+        arr.push(activeArrayItem);
+        result[activeKey] = arr;
+      } else {
+        activeArrayItem = null;
+        activeArrayItemIndent = -1;
+        arr.push(parseScalar(itemRest));
+        result[activeKey] = arr;
+      }
       continue;
     }
 
-    const nestedMatch = /^\s{2,}([a-zA-Z0-9_]+):\s*(.*)$/.exec(line);
+    const nestedMatch = /^(\s+)([a-zA-Z0-9_]+):\s*(.*)$/.exec(line);
     if (nestedMatch && activeKey) {
+      const indent = nestedMatch[1].length;
+      const key = nestedMatch[2];
+      const val = parseScalar(nestedMatch[3]);
+      if (activeArrayItem && indent > activeArrayItemIndent) {
+        activeArrayItem[key] = val;
+        continue;
+      }
+      activeArrayItem = null;
+      activeArrayItemIndent = -1;
       if (!activeObj) {
         activeObj = {};
         result[activeKey] = activeObj;
       }
-      activeObj[nestedMatch[1]] = parseScalar(nestedMatch[2]);
+      activeObj[key] = val;
       continue;
     }
 
@@ -151,6 +260,8 @@ function parseSimpleYaml(yamlText: string): Record<string, unknown> {
     if (topMatch) {
       activeKey = topMatch[1];
       activeObj = null;
+      activeArrayItem = null;
+      activeArrayItemIndent = -1;
       const rest = topMatch[2].trim();
       if (rest.length > 0) {
         result[activeKey] = parseScalar(rest);
@@ -227,15 +338,52 @@ export async function loadUnitOverrides(
 }
 
 const AUTHORED_LESSONS_KEYS = new Set<string>([
+  '6/timeline-and-sources-of-history',
+  '6/india-that-is-bharat',
   '6/beginnings-of-indian-civilisation',
+  '6/indias-cultural-roots',
+  '6/unity-in-diversity',
+  '7/new-beginnings-cities-and-states',
   '7/rise-of-empires',
+  '7/age-of-reorganisation',
+  '7/the-gupta-era',
+  '7/how-the-land-becomes-sacred',
+  '7/empires-and-kingdoms-6th-10th',
+  '7/turning-tides-11th-12th-centuries',
+  '7/india-a-home-to-many',
+  '8/reshaping-indias-political-map',
   '8/rise-of-the-marathas',
+  '8/colonial-era-in-india',
+  '8/indias-long-road-to-independence',
+  '8/journey-through-indian-architecture',
+  '8/cultural-currents-13th-17th-centuries',
+  '9/early-humans-and-civilisation',
+  '9/state-and-society-up-to-1000ce',
   '9/resistance-and-resilience',
+  '10/rise-of-nationalism-in-europe',
   '10/nationalism-in-india',
+  '10/making-of-a-global-world',
+  '10/age-of-industrialisation',
   '10/print-culture-modern-world',
   '11/writing-and-city-life',
+  '11/empire-across-three-continents',
+  '11/nomadic-empires',
+  '11/the-three-orders',
+  '11/changing-cultural-traditions',
+  '11/displacing-indigenous-peoples',
+  '11/paths-to-modernisation',
   '12/bricks-beads-and-bones',
+  '12/kings-farmers-and-towns',
+  '12/kinship-caste-and-class',
+  '12/thinkers-beliefs-and-buildings',
+  '12/through-the-eyes-of-travellers',
+  '12/bhakti-sufi-traditions',
+  '12/imperial-capital-vijayanagara',
+  '12/peasants-zamindars-and-the-state',
+  '12/colonialism-and-the-countryside',
+  '12/rebels-and-the-raj',
   '12/mahatma-gandhi-nationalist-movement',
+  '12/framing-of-the-constitution',
 ]);
 
 async function hasAuthoredLessons(grade: GradeLevel, slug: string): Promise<boolean> {
@@ -255,9 +403,9 @@ async function hasAuthoredLessons(grade: GradeLevel, slug: string): Promise<bool
 }
 
 /**
- * Loads authored v3 Living History Textbook lessons for flagship chapters.
+ * Loads authored Living History Textbook lessons for playable chapters.
  * Gates network fetch via `chapters-index.json` (`hasLessons`) / known authored chapters
- * so non-flagship fallback chapters never emit browser HTTP 404 errors.
+ * so unavailable fallback chapters never emit browser HTTP 404 errors.
  */
 export async function loadChapterLessons(
   grade: GradeLevel,
@@ -278,11 +426,26 @@ export interface PlayableUnitSummary {
   slug: string;
   grade: GradeLevel;
   title: string;
+  subtitle?: string;
   chapterNumber: number | string;
   theme: string;
   era?: string;
+  region?: string;
+  edition_status?: EditionStatus;
+  statusNote?: string;
   plateIds: string[];
   examTags: string[];
+  hasLessons?: boolean;
+  contentAdvisoryRequired?: boolean;
+  sparkHook?: string;
+  crossLinks?: CrossLink[];
+}
+
+export async function loadChaptersIndex(): Promise<PlayableUnitSummary[]> {
+  const index = await fetchOptionalJson<{ chapters?: PlayableUnitSummary[] }>(
+    'content/chapters-index.json',
+  );
+  return Array.isArray(index?.chapters) ? index.chapters : [];
 }
 
 export async function loadAllPlayableUnitsSummary(): Promise<PlayableUnitSummary[]> {
@@ -307,6 +470,8 @@ export async function loadAllPlayableUnitsSummary(): Promise<PlayableUnitSummary
       title: ch.title,
       chapterNumber: ch.chapterNumber,
       theme: ch.theme,
+      edition_status: ch.edition_status,
+      statusNote: ch.statusNote,
       plateIds: [],
       examTags: ch.examTags ?? [],
     }));
@@ -368,6 +533,7 @@ export function plateImageUrl(plateId: string): string {
 
 export function clearContentLoaderCache(): void {
   jsonCache.clear();
+  inFlightJson.clear();
   textCache.clear();
   missingUrls.clear();
 }

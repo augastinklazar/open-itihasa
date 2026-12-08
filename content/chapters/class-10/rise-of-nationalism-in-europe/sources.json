@@ -1,0 +1,173 @@
+{
+  "chapterId": "c10-ch01-nationalism-europe",
+  "sources": [
+    {
+      "id": "src-c10-eu-declaration-1789",
+      "title": "Declaration of the Rights of Man and of the Citizen (1789)",
+      "type": "official_dispatch",
+      "dateLabel": "26 August 1789",
+      "origin": "Paris, France",
+      "plateId": "europe-1848-charter",
+      "excerpt": "Article 3: The principle of all sovereignty resides essentially in the nation; no body and no individual may exercise authority that does not flow directly from it. Law is the expression of the general will, and every citizen is equal before its courts.",
+      "translationNote": "Clean-room English rendering of the 1789 National Constituent Assembly constitutional articles.",
+      "provenance": "Archives nationales de France (Paris); framed the foundational civic vocabulary of European liberalism.",
+      "sourceCitation": "Assemblée nationale constituante, Déclaration des droits de l'homme et du citoyen, 26 August 1789 (Archives nationales / Élysée Historical Archive).",
+      "reliabilityPrompt": "Why did Article 3's transfer of sovereignty from king to 'the nation' challenge every hereditary monarchy restored in 1815?",
+      "biasIndicators": [
+        "Proclaimed universal rights while initially restricting active voting to propertied male citizens",
+        "Omitted women's political citizenship, prompting Olympe de Gouges's 1791 counter-declaration"
+      ],
+      "hotspots": [
+        {
+          "id": "hs-eu-1789",
+          "x": 560,
+          "y": 176,
+          "radius": 44,
+          "label": "1789 Popular Sovereignty",
+          "detail": "Replaced royal divine right with citizen equality, metric standardization, and national civic symbols across France.",
+          "bigSix": "cause_consequence",
+          "clue": "Check the top node on the 1789–1871 European chronology."
+        },
+        {
+          "id": "hs-eu-rights",
+          "x": 240,
+          "y": 296,
+          "radius": 52,
+          "label": "Fundamental Rights Tradition",
+          "detail": "Press freedom, jury trial, and abolition of feudal dues passed from 1789 France directly into 1848 German constitutional charters.",
+          "bigSix": "continuity_change",
+          "clue": "Inspect the Grundrechte box on the left folio."
+        }
+      ],
+      "bigSix": ["cause_consequence", "continuity_change", "evidence"]
+    },
+    {
+      "id": "src-c10-eu-paulskirche-1849",
+      "title": "Frankfurt Paulskirche Imperial Constitution (28 March 1849)",
+      "type": "manuscript",
+      "dateLabel": "18 May 1848 – 28 March 1849",
+      "origin": "St. Paul's Church (Paulskirche), Frankfurt am Main",
+      "plateId": "europe-1848-charter",
+      "excerpt": "Passed by 831 elected deputies meeting in Frankfurt's Paulskirche, the charter proposed a bicameral parliament (Volkshaus elected by direct manhood suffrage and Staatenhaus for federated states) bound by a bill of Grundrechte abolishing noble legal exemptions.",
+      "translationNote": "Clean-room archival summary of the March 1849 Frankfurter Reichsverfassung.",
+      "provenance": "Deutscher Bundestag Historical Archive & Bundesarchiv Frankfurt; rejected by King Friedrich Wilhelm IV of Prussia in April 1849.",
+      "sourceCitation": "Verfassung des Deutschen Reiches, Paulskirche, Frankfurt am Main, 28 March 1849 (Deutscher Bundestag Historical Archives).",
+      "reliabilityPrompt": "What does the failure of the 1849 Frankfurt Constitution reveal about the balance between liberal parliaments and dynastic armies?",
+      "biasIndicators": [
+        "Middle-class jurists and professors dominated the 831 deputies, sidelining radical artisan demands",
+        "Women organized political clubs in 1848 yet were confined to the Paulskirche observers' gallery"
+      ],
+      "hotspots": [
+        {
+          "id": "hs-eu-bicameral",
+          "x": 240,
+          "y": 212,
+          "radius": 56,
+          "label": "Volkshaus & Staatenhaus",
+          "detail": "Balanced direct popular representation in the Volkshaus with federal state chambers in the Staatenhaus.",
+          "bigSix": "evidence",
+          "clue": "Look at the two upper blue constitutional boxes."
+        },
+        {
+          "id": "hs-eu-gallery",
+          "x": 585,
+          "y": 432,
+          "radius": 48,
+          "label": "Gender Exclusion Note",
+          "detail": "Even progressive 1848 liberals denied women voting rights, admitting female activists only as silent gallery spectators.",
+          "bigSix": "perspective",
+          "clue": "Read the footnote at the bottom of the right chronology panel."
+        }
+      ],
+      "bigSix": ["evidence", "perspective", "significance"]
+    },
+    {
+      "id": "src-c10-eu-zollverein-bismarck",
+      "title": "Zollverein Tariff Ledger (1834) & Bismarck's 1871 Unification Dispatch",
+      "type": "official_dispatch",
+      "dateLabel": "1834 – 18 January 1871",
+      "origin": "Berlin & Palace of Versailles",
+      "plateId": "europe-1848-charter",
+      "excerpt": "Whereas the 1834 Zollverein eliminated customs walls and reduced thirty-odd local currencies across German states into unified rail commerce, final political union arrived on 18 January 1871 in Versailles' Hall of Mirrors under Prussian military leadership rather than parliamentary vote.",
+      "translationNote": "Clean-room comparative synthesis contrasting commercial union (1834) with state-led imperial proclamation (1871).",
+      "provenance": "Prussian Ministry of Trade Zollverein records & 1871 Imperial Proclamation archives.",
+      "sourceCitation": "E. J. Hobsbawm, Nations and Nationalism since 1780 (Cambridge University Press, 1992); Bundesarchiv 1871 Versailles records.",
+      "reliabilityPrompt": "Why did economic unification under the 1834 Zollverein precede political unification by nearly four decades?",
+      "biasIndicators": [
+        "Prussian official accounts glorify dynastic victory while downplaying suppression of Polish and Alsatian minorities",
+        "Commercial ledgers highlight merchant gains while ignoring displaced handloom weavers"
+      ],
+      "hotspots": [
+        {
+          "id": "hs-eu-zollverein",
+          "x": 560,
+          "y": 225,
+          "radius": 44,
+          "label": "1834 Zollverein Customs Union",
+          "detail": "Abolished internal tariff gates across 30+ German states and aligned rail freight and weights.",
+          "bigSix": "cause_consequence",
+          "clue": "Check the second milestone on the right timeline."
+        },
+        {
+          "id": "hs-eu-1871",
+          "x": 560,
+          "y": 330,
+          "radius": 48,
+          "label": "1861–1871 State Unifications",
+          "detail": "Italy (1861) and Germany (1871) unified through state diplomacy and war rather than 1848 democratic assemblies.",
+          "bigSix": "continuity_change",
+          "clue": "Inspect the 1861–1871 unification milestone."
+        }
+      ],
+      "bigSix": ["cause_consequence", "continuity_change"]
+    }
+  ],
+  "corroborations": [
+    {
+      "id": "corr-c10-eu-1848-1871",
+      "prompt": "Compare the 1849 Frankfurt Paulskirche Constitution with the 1871 Versailles proclamation to test how German unification succeeded.",
+      "sourceIds": ["src-c10-eu-paulskirche-1849", "src-c10-eu-zollverein-bismarck"],
+      "claim": "German national unification achieved in 1871 fulfilled the democratic parliamentary blueprint drafted at Frankfurt in 1848–49.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Refuted: Friedrich Wilhelm IV rejected the 1849 elected crown; unification in 1871 came through Prussian wars and royal statecraft under Bismarck.",
+          "isCorrect": true,
+          "feedback": "Exact! Historians contrast the failed liberal-parliamentary path of 1848 with Bismarck's conservative state-led unification of 1871.",
+          "bigSixTag": "continuity_change"
+        },
+        {
+          "id": "opt-b",
+          "text": "Confirmed: The 831 Frankfurt deputies crowned Kaiser Wilhelm I directly inside Paulskirche in 1849.",
+          "isCorrect": false,
+          "feedback": "Incorrect. The Prussian king refused the 1849 crown, and the German Empire was proclaimed at Versailles in 1871.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "CBSE-Board-10"
+    },
+    {
+      "id": "corr-c10-eu-rights-limits",
+      "prompt": "Corroborate the 1789 French Declaration with the 1848 Frankfurt Charter regarding who counted as a full political citizen.",
+      "sourceIds": ["src-c10-eu-declaration-1789", "src-c10-eu-paulskirche-1849"],
+      "claim": "Nineteenth-century liberal nationalism granted equal voting rights to both men and women immediately.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Refuted: Both charters proclaimed equality before the law yet restricted voting to men, confining women activists to observer galleries.",
+          "isCorrect": true,
+          "feedback": "Accurate source inference. Women formed associations and newspapers in 1848, yet suffrage remained fiercely contested.",
+          "bigSixTag": "perspective"
+        },
+        {
+          "id": "opt-b",
+          "text": "Confirmed: Universal adult female suffrage was enacted across Europe in 1789.",
+          "isCorrect": false,
+          "feedback": "Inaccurate. Even at the progressive 1848 Frankfurt Assembly, women were denied the vote.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "SEIXAS-PERSPECTIVES"
+    }
+  ]
+}

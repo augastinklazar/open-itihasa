@@ -1,0 +1,143 @@
+{
+  "chapterId": "c11-t06-displacing-indigenous",
+  "sources": [
+    {
+      "id": "src-c11-dis-cherokee-1830",
+      "title": "Cherokee National Council Memorials & the 1830 US Indian Removal Act",
+      "type": "official_dispatch",
+      "dateLabel": "1830–1838 CE",
+      "origin": "New Echota (Georgia) & Washington, D.C.",
+      "plateId": "modern-east-asia-rail",
+      "excerpt": "Cherokee Memorial to US Congress (1830): We have cultivated fields, written laws, and printed a bilingual newspaper in our own alphabet; we ask only that solemn federal treaties guaranteeing our homeland borders be honoured rather than annulled by the Removal Act.",
+      "translationNote": "Clean-room archival synthesis contrasting Cherokee constitutional petitions with the 1830 Indian Removal Act.",
+      "provenance": "US National Archives (NARA) Cherokee Removal Records & Library of Congress Cherokee Phoenix collections.",
+      "sourceCitation": "United States Indian Removal Act (28 May 1830, NARA) & Cherokee National Council Memorials (1830), Library of Congress.",
+      "reliabilityPrompt": "How does the Cherokee Nation's bilingual constitution and newspaper refute the settler myth that Indigenous lands were 'uncultivated wilderness'?",
+      "biasIndicators": [
+        "1830 congressional speeches framed forced removal as 'saving' Indigenous peoples from settler friction",
+        "Frontier land-speculator newspapers downplayed Cherokee farms and schools after gold was discovered in Georgia"
+      ],
+      "hotspots": [
+        {
+          "id": "hs-dis-rail-frontier",
+          "x": 597,
+          "y": 392,
+          "radius": 54,
+          "label": "Settler Frontiers & Railroads",
+          "detail": "Following eastern removals like the 1838 Trail of Tears, transcontinental railroads and barbed-wire ranches displaced Plains nations.",
+          "bigSix": "cause_consequence",
+          "clue": "Inspect the Settler Frontiers & Railroads box at lower right."
+        }
+      ],
+      "bigSix": ["ethical_dimension", "perspective", "evidence"]
+    },
+    {
+      "id": "src-c11-dis-mabo-1992",
+      "title": "High Court of Australia: Mabo v. Queensland (No 2) Overturning Terra Nullius (1992)",
+      "type": "official_dispatch",
+      "dateLabel": "3 June 1992",
+      "origin": "Murray Island (Mer) & Canberra, Australia",
+      "plateId": "europe-1848-charter",
+      "excerpt": "High Court Judgment (1992): The common law of this country should not perpetuate an unjust legal fiction declaring inhabited islands terra nullius ('belonging to no one'). Pre-existing Meriam customary land rights survived Crown sovereignty where unextinguished.",
+      "translationNote": "Clean-room legal summary of the 1992 High Court of Australia Native Title landmark.",
+      "provenance": "High Court of Australia [1992] HCA 23 & AIATSIS Indigenous Legal Archives.",
+      "sourceCitation": "Mabo and Others v Queensland (No 2) [1992] HCA 23 (Australian Institute of Aboriginal and Torres Strait Islander Studies).",
+      "reliabilityPrompt": "Why was overturning terra nullius in 1992 legally transformative—following the 1967 Referendum that included Indigenous Australians in the census?",
+      "biasIndicators": [
+        "19th-century colonial law equated absence of European-style fences with absence of ownership",
+        "Post-1992 Native Title proof still placed heavy evidentiary burdens on displaced communities"
+      ],
+      "hotspots": [
+        {
+          "id": "hs-dis-rights-law",
+          "x": 240,
+          "y": 296,
+          "radius": 54,
+          "label": "Constitutional Rights & Legal Fiction",
+          "detail": "Just as 1848 European charters debated who held fundamental rights, settler democracies long denied equal legal personhood to Indigenous nations.",
+          "bigSix": "ethical_dimension",
+          "clue": "Check the Fundamental Rights panel on the left folio."
+        }
+      ],
+      "bigSix": ["ethical_dimension", "continuity_change", "evidence"]
+    },
+    {
+      "id": "src-c11-dis-indian-act-1876",
+      "title": "Canadian Indian Act (1876) & Truth and Reconciliation Testimonies",
+      "type": "official_dispatch",
+      "dateLabel": "1876–2015 CE",
+      "origin": "Ottawa & First Nations Territories, Canada",
+      "plateId": "modern-east-asia-rail",
+      "excerpt": "Enacted in 1876, Canada's Indian Act regulated reserve status, outlawed cultural ceremonies such as the Pacific Northwest potlatch, and authorised residential schools removing children from families—a policy formally documented as cultural assimilation harm by survivors.",
+      "translationNote": "Clean-room archival summary pairing the 1876 statute with Truth and Reconciliation documentary records.",
+      "provenance": "Library and Archives Canada (Statutes of Canada, 1876) & National Centre for Truth and Reconciliation.",
+      "sourceCitation": "Parliament of Canada, The Indian Act (1876); Truth and Reconciliation Commission of Canada Final Report (2015).",
+      "reliabilityPrompt": "Why do historians pair the 1876 statute text with survivor testimonies when assessing assimilation policies?",
+      "biasIndicators": [
+        "19th-century government reports described residential schools in paternalistic language of 'civilising instruction'",
+        "Official attendance ledgers hid widespread language loss and family trauma recorded by survivors"
+      ],
+      "hotspots": [
+        {
+          "id": "hs-dis-rail-grid",
+          "x": 248,
+          "y": 230,
+          "radius": 52,
+          "label": "Railways & Reserve Boundaries",
+          "detail": "Railroad expansion across North American prairies ran parallel to state policies confining First Nations to regulated reserves.",
+          "bigSix": "cause_consequence",
+          "clue": "Examine the 19th-century locomotive blueprint on the left."
+        }
+      ],
+      "bigSix": ["ethical_dimension", "perspective", "evidence"]
+    }
+  ],
+  "corroborations": [
+    {
+      "id": "corr-c11-dis-terranullius",
+      "prompt": "Corroborate the 1830 Cherokee Memorials with the 1992 Mabo ruling to evaluate settler justifications for taking land.",
+      "sourceIds": ["src-c11-dis-cherokee-1830", "src-c11-dis-mabo-1992"],
+      "claim": "European settlers found North America and Australia empty and unowned because Indigenous inhabitants had no concept of homeland or governance.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Refuted: Cherokee farms, laws, and newspapers—and Meriam Island stewardship recognised in Mabo (1992)—prove terra nullius was a colonial legal fiction.",
+          "isCorrect": true,
+          "feedback": "Exact! Historians distinguish colonial legal myths from documented Indigenous land stewardship and diplomacy.",
+          "bigSixTag": "ethical_dimension"
+        },
+        {
+          "id": "opt-b",
+          "text": "Confirmed: No Indigenous society in North America or Australia held customary land traditions prior to 1800.",
+          "isCorrect": false,
+          "feedback": "Contradicted by centuries of Indigenous agriculture, fire-stick land care, treaties, and the 1992 Mabo High Court decision.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "CBSE-11"
+    },
+    {
+      "id": "corr-c11-dis-assimilation",
+      "prompt": "Compare the 1876 Canadian Indian Act with Truth and Reconciliation testimonies to test official school narratives.",
+      "sourceIds": ["src-c11-dis-indian-act-1876", "src-c11-dis-mabo-1992"],
+      "claim": "State assimilation policies in Canada and Australia respected Indigenous languages and families voluntarily.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Refuted: Laws banned ceremonies like the potlatch and removed children into residential schools to sever language and kinship ties.",
+          "isCorrect": true,
+          "feedback": "Accurate documentary corroboration. Reading survivor records alongside statutory preambles exposes coercive assimilation.",
+          "bigSixTag": "perspective"
+        },
+        {
+          "id": "opt-b",
+          "text": "Confirmed: The 1876 Indian Act protected Indigenous ceremonies and banned residential schools.",
+          "isCorrect": false,
+          "feedback": "Reversed. Amendments to the Indian Act criminalised potlatch gatherings and mandated residential school attendance.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "SEIXAS-ETHICS"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "chapterId": "c6-ch04-timeline-sources",
+  "basemap": "india-physical-relief",
+  "center": [78.5, 23.0],
+  "scale": 1400,
+  "points": [
+    {
+      "id": "mp-ts-bhimbetka",
+      "name": "Bhimbetka Rock Shelters",
+      "lat": 22.9372,
+      "lon": 77.6125,
+      "category": "monument",
+      "era": "Paleolithic–Mesolithic",
+      "year": -8000,
+      "description": "Vindhyan quartzite shelters in Raisen district preserving stratified stone tools and hematite rock paintings.",
+      "plateId": "bhimbetka-rock-shelter",
+      "significance": "UNESCO World Heritage Site (#925) documenting continuous human occupation."
+    },
+    {
+      "id": "mp-ts-bagor",
+      "name": "Bagor (Mewar Plain)",
+      "lat": 25.35,
+      "lon": 74.38,
+      "category": "settlement",
+      "era": "Mesolithic",
+      "year": -5000,
+      "description": "Kothari river terrace site yielding abundant geometric microliths and early pastoral remains.",
+      "significance": "Key benchmark for Mesolithic toolmaking in western India."
+    },
+    {
+      "id": "mp-ts-girnar",
+      "name": "Girnar Rock Edict (Junagadh)",
+      "lat": 21.5222,
+      "lon": 70.4833,
+      "category": "inscription",
+      "era": "Mauryan",
+      "year": -256,
+      "description": "Granite boulder carrying Ashoka's Fourteen Major Rock Edicts in Brahmi script.",
+      "plateId": "ashoka-rock-edict",
+      "significance": "Essential epigraphic milestone studied by James Prinsep in the 1830s."
+    },
+    {
+      "id": "mp-ts-maski",
+      "name": "Maski Edict Site",
+      "lat": 15.95,
+      "lon": 76.65,
+      "category": "inscription",
+      "era": "Mauryan",
+      "year": -258,
+      "description": "Minor Rock Edict in Raichur district explicitly naming 'Devanampiya Asoka'.",
+      "plateId": "ashoka-rock-edict",
+      "significance": "Confirmed in 1915 that 'Piyadassi' in edicts was Emperor Ashoka."
+    }
+  ],
+  "routes": [
+    {
+      "id": "rt-ts-epigraphic-corridor",
+      "name": "Early Historic Epigraphic Survey Corridor",
+      "kind": "overland",
+      "coordinates": [
+        [70.4833, 21.5222],
+        [77.6125, 22.9372],
+        [76.65, 15.95]
+      ],
+      "era": "c. 260 BCE–1915 CE",
+      "commodities": ["Brahmi edicts", "Quartzite tools", "Field rubbings"],
+      "description": "Links major prehistoric and epigraphic landmarks used to calibrate South Asian timelines."
+    }
+  ]
+}

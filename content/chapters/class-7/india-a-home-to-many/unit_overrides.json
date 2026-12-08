@@ -1,0 +1,194 @@
+{
+  "chapterId": "c7-p2-ch05-home-to-many",
+  "sparkHook": "Why did an 849 CE Kerala copper plate carry Arabic, Persian, and Hebrew witness signatures—and how did Sanjan welcome Parsi refugees?",
+  "eraTag": "c. 1st–17th Century CE",
+  "crossLinks": [
+    {
+      "chapterId": "c6-ch08-unity-in-diversity",
+      "grade": 6,
+      "slug": "unity-in-diversity",
+      "title": "Unity in Diversity, or 'Many in the One'",
+      "relation": "Extends India's internal regional diversity to communities arriving via Indian Ocean voyages."
+    },
+    {
+      "chapterId": "c7-p2-ch04-turning-tides",
+      "grade": 7,
+      "slug": "turning-tides-11th-12th-centuries",
+      "title": "Turning Tides: 11th and 12th Centuries",
+      "relation": "Connects 11th-century Chera and Chola coastal guilds with thriving Bhakti-Sufi synthesis."
+    }
+  ],
+  "timeGlitches": [
+    {
+      "id": "c7-hm-tg-01",
+      "statement": "In 849 CE, Chera officials at Kollam notarized the Tharisapalli Christian grant by printing English passport stamps on rag paper.",
+      "glitchToken": "printing English passport stamps on rag paper",
+      "correction": "The 849 CE Tharisapalli charter was engraved on durable copper plates in Vatteluttu script and witnessed in Arabic, Pahlavi, and Hebrew.",
+      "eraLabel": "849 CE",
+      "takeaway": "The 849 CE Tharisapalli charter survives on inscribed copper plates with multilingual Asian merchant signatures.",
+      "examFact": "Issued under Chera king Sthanu Ravi Varman for the Christian church (Tharisapalli) led by Mar Sapir Iso.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c7-hm-tg-02",
+      "statement": "Around 1000 CE, Chera King Bhaskara Ravi Varman banned Jewish merchant Joseph Rabban from joining coastal trade guilds.",
+      "glitchToken": "banned Jewish merchant Joseph Rabban from joining",
+      "correction": "The Cochin Jewish Copper Plates actually granted Joseph Rabban leadership over the Anjuvannam guild and 72 hereditary privileges.",
+      "eraLabel": "c. 1000 CE",
+      "takeaway": "Bhaskara Ravi Varman formally elevated Joseph Rabban as guild leader on the Cochin Copper Plates.",
+      "examFact": "Preserved at Mattancherry's Paradesi Synagogue in Kochi, the plates grant Anjuvannam rights in perpetuity.",
+      "bigSixTag": "perspective"
+    }
+  ],
+  "dominoChains": [
+    {
+      "id": "c7-hm-dc-01",
+      "title": "Royal Charters Build Coastal Trust",
+      "cause": "Malabar spice ports rely on steady monsoon trade with West Asia and the Mediterranean",
+      "catalyst": "Chera rulers issue copper plates protecting Jewish, Christian, and Muslim trading guilds",
+      "consequence": "Cosmopolitan port towns thrive for centuries on predictable legal rights and customs trust",
+      "distractors": [
+        "Every foreign merchant vessel is turned away at Kollam",
+        "Copper plates outlaw pepper exports across Kerala"
+      ],
+      "takeaway": "Written copper-plate protections turned religious diversity into a pillar of Indian Ocean commercial trust.",
+      "examFact": "Ibn Battuta (14th c.) later admired Kozhikode's honest customs laws protecting foreign ships.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c7-hm-dc-02",
+      "title": "Sugar in Milk: Living Integration",
+      "cause": "Refugees and traders such as Parsis at Sanjan and Bene Israel in Konkan settle ashore",
+      "catalyst": "Local kings grant asylum while newcomers adopt Gujarati, Marathi, and Malayalam speech",
+      "consequence": "Communities retain their sacred traditions while enriching Indian craft, trade, and civic life",
+      "distractors": [
+        "Settlers ban their own families from learning local languages",
+        "Coastal towns force every newcomer to abandon their heritage"
+      ],
+      "takeaway": "Speaking regional languages while preserving ancestral faiths created harmonious, lasting integration.",
+      "examFact": "The Qissa-i Sanjan uses the metaphor of sugar dissolving sweetly into a full bowl of milk.",
+      "bigSixTag": "continuity_change"
+    }
+  ],
+  "meanwhileWorld": [
+    {
+      "id": "c7-hm-mw-01",
+      "anchorTitle": "Tharisapalli (849 CE) & Cochin (1000 CE) Copper Plates",
+      "anchorYearLabel": "c. 849–1000 CE",
+      "anchorRegion": "Malabar Coast, Kerala",
+      "prompt": "While Kerala kings protected Jewish, Christian, and Muslim merchants in 849–1000 CE, what connected Indian Ocean ports westward?",
+      "contemporaryMatch": "Abbasid Baghdad and Fatimid Cairo link Mediterranean merchants via Red Sea & Persian Gulf dhows to India",
+      "distractors": [
+        "British East India Company enforces the 1793 Permanent Settlement",
+        "Harappans construct Mohenjo-daro's Great Bath",
+        "Meiji engineers build Tokyo's first steam rail"
+      ],
+      "takeaway": "Malabar's multilingual charters plugged directly into a bustling Afro-Eurasian maritime world.",
+      "examFact": "Cairo Geniza letters later preserve real correspondence of Jewish merchants sailing between Aden and Mangalore/Malabar.",
+      "bigSixTag": "significance"
+    },
+    {
+      "id": "c7-hm-mw-02",
+      "anchorTitle": "Parsi Sanctuary at Sanjan & Kozhikode Trade",
+      "anchorYearLabel": "c. 10th–15th Century CE",
+      "anchorRegion": "Gujarat & Malabar Coasts",
+      "prompt": "Around 1405–1433 CE, as cosmopolitan Kozhikode welcomed Arab and Gujarati ships, whose giant fleet visited Kerala?",
+      "contemporaryMatch": "Chinese Ming Dynasty Admiral Zheng He leads treasure fleets to Kozhikode and Kollam",
+      "distractors": [
+        "Sumerians bake proto-cuneiform clay tablets at Uruk",
+        "Ashoka carves Minor Rock Edicts in Karnataka",
+        "Frankfurt Parliament drafts its 1849 constitution"
+      ],
+      "takeaway": "Both West Asian dhows and Ming Admiral Zheng He's treasure fleets anchored safely at hospitable Kerala ports.",
+      "examFact": "Zheng He erected a commemorative stone tablet at Kozhikode before returning to Nanjing.",
+      "bigSixTag": "continuity_change"
+    }
+  ],
+  "broadsheetForges": [
+    {
+      "id": "c7-hm-bf-01",
+      "prompt": "Assemble the 849 CE Malabar port charter record.",
+      "correctHeadline": "Kollam Copper Charter Witnessed Jointly in Arabic, Pahlavi & Hebrew",
+      "correctLocation": "Kollam (Quilon), Malabar Coast",
+      "correctQuote": "Christian church endowments and Anjuvannam guild rights stand sealed in copper.",
+      "headlineDistractors": [
+        "Aryabhata Completes Aryabhatiya at Kusumapura",
+        "British Salt Act Criminalizes Coastal Evaporation"
+      ],
+      "locationDistractors": [
+        "Bhimbetka Quartzite Cliffs, Raisen",
+        "Hastinapura Trench, Uttar Pradesh"
+      ],
+      "quoteDistractors": [
+        "Five-punch silver blanks standardized northern taxes.",
+        "Hematite pebbles coloured hunters on rock walls."
+      ],
+      "takeaway": "The 849 CE Tharisapalli Plates provide vivid, concrete epigraphic proof of coastal coexistence.",
+      "examFact": "Issued by Ayyanadikal Thiruvadikal under Chera king Sthanu Ravi Varman.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c7-hm-bf-02",
+      "prompt": "Assemble the Gujarat sanctuary chronicle from Qissa-i Sanjan.",
+      "correctHeadline": "Sanjan Ruler Welcomes Zoroastrian Exiles With Promise of Shared Home",
+      "correctLocation": "Sanjan Coast, Gujarat",
+      "correctQuote": "Like sugar dissolving into warm milk, newcomers sweeten the bowl without spilling.",
+      "headlineDistractors": [
+        "Rajaraja I Completes Brihadisvara Granite Tower",
+        "Vajji Elders Count Wooden Voting Pins"
+      ],
+      "locationDistractors": [
+        "Mainz Print Shop, Rhineland",
+        "Tarain Battlefield, Haryana"
+      ],
+      "quoteDistractors": [
+        "Sixty-six metres of interlocking granite rose skyward.",
+        "Chunar sandstone pillars lined the Uttarapatha road."
+      ],
+      "takeaway": "The Qissa-i Sanjan captures India's enduring ethic of hospitality paired with cultural contribution.",
+      "examFact": "Parsi communities later played major roles in Gujarat/Bombay shipbuilding, civic charity, and science.",
+      "bigSixTag": "perspective"
+    }
+  ],
+  "dilemmaCards": [
+    {
+      "id": "c7-hm-dil-01",
+      "roleTitle": "Chera Harbour Magistrate (849 CE)",
+      "scenario": "Local officials question granting tax-exempt church land and warehouse rights to Syrian Christian and Jewish guilds in Kollam.",
+      "leftChoice": "Engrave formal copper-plate protections witnessed by all coastal merchant guilds",
+      "rightChoice": "Deny legal land charters to minority trading communities",
+      "leftEffects": { "legitimacy": 18, "treasury": 14, "stability": 16 },
+      "rightEffects": { "legitimacy": -16, "treasury": -14, "stability": -14 },
+      "historicalPath": "left",
+      "takeaway": "Legal charters made Kerala ports magnets for reliable long-distance Indian Ocean commerce.",
+      "examFact": "Tharisapalli (849 CE) and Cochin (c. 1000 CE) copper plates are preserved historical monuments of religious tolerance.",
+      "bigSixTag": "ethical_dimension"
+    },
+    {
+      "id": "c7-hm-dil-02",
+      "roleTitle": "Sanjan Coastal Ruler (Jadi Rana)",
+      "scenario": "Zoroastrian refugees arrive by boat seeking shelter from persecution. Courtiers fear there isn't room for newcomers in the town.",
+      "leftChoice": "Grant sanctuary and religious freedom while welcoming shared Gujarati speech",
+      "rightChoice": "Turn the refugee vessels back into the open Arabian Sea",
+      "leftEffects": { "legitimacy": 18, "treasury": 8, "stability": 16 },
+      "rightEffects": { "legitimacy": -18, "treasury": -4, "stability": -12 },
+      "historicalPath": "left",
+      "takeaway": "Offering sanctuary enriched Sanjan and Gujarat with centuries of Parsi enterprise and civic philanthropy.",
+      "examFact": "The Iranshah Atash Behram sacred fire established by early Parsis still burns in Udvada, Gujarat.",
+      "bigSixTag": "perspective"
+    },
+    {
+      "id": "c7-hm-dil-03",
+      "roleTitle": "Kozhikode Customs Overseer (14th C.)",
+      "scenario": "A foreign merchant vessel is wrecked by a monsoon squall off the Malabar coast. Nearby ports seize shipwreck cargo; merchants ask your policy.",
+      "leftChoice": "Safeguard salvaged cargo for its rightful merchant owners under fair harbour law",
+      "rightChoice": "Confiscate every shipwrecked pepper and silk bale",
+      "leftEffects": { "legitimacy": 16, "treasury": 14, "stability": 14 },
+      "rightEffects": { "legitimacy": -16, "treasury": -12, "stability": -14 },
+      "historicalPath": "left",
+      "takeaway": "Fair maritime law explained why Ibn Battuta praised Kozhikode as one of the world's safest ports.",
+      "examFact": "Unlike several rival ports that confiscated wrecks, Calicut protected merchant property to attract trade.",
+      "bigSixTag": "cause_consequence"
+    }
+  ]
+}

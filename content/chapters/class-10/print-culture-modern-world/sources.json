@@ -11,6 +11,7 @@
       "excerpt": "Reverently commissioned for universal free distribution by Wang Jie on behalf of his two parents, on the fifteenth day of the fourth moon of the ninth year of the Xiantong reign, carved cleanly on wooden blocks and inked onto seven joined sheets of mulberry paper.",
       "translationNote": "Original reconstruction of the Tang-era woodblock dedication formula based on documented epigraphic structure.",
       "provenance": "Preserved inside sealed Cave 17 at Dunhuang along the Silk Road; constitutes the earliest dated complete printed book bearing a verifiable craftsman-patron colophon.",
+      "sourceCitation": "The British Library, Shelfmark Or.8210/P.2 (International Dunhuang Programme, Diamond Sutra, 11 May 868 CE).",
       "reliabilityPrompt": "Why does a devotional colophon still give economic historians reliable evidence about ninth-century print workshops?",
       "biasIndicators": [
         "Devotional merit-making motive foregrounds piety rather than workshop labour costs",
@@ -60,6 +61,7 @@
       "excerpt": "Editor's Notice (Sambad Kaumudi circle): Printed arguments in plain Bengali allow householders across river towns to examine scriptural precedent for themselves, rather than surrendering reason to unprinted custom. Counter-Notice (Samachar Chandrika circle): Reckless weekly sheets printed for coin unsettle ancestral household order and mock learned pandits.",
       "translationNote": "Clean-room editorial summary contrasting early nineteenth-century Bengali weekly broadsheet positions.",
       "provenance": "Derived from early nineteenth-century Calcutta bilingual and Bengali press catalogues documenting the rivalry between Rammohun Roy's Sambad Kaumudi and Bhabanicharan Bandyopadhyay's Samachar Chandrika.",
+      "sourceCitation": "National Library of India (Kolkata) Periodicals Collection & Anindita Ghosh, Power in Print: Popular Publishing and the Politics of Language and Culture in a Colonial Society (Oxford University Press, 2006).",
       "reliabilityPrompt": "How do opposing broadsheet editorials reveal that print did not create consensus, but rather expanded organised public disagreement?",
       "biasIndicators": [
         "Reformist sheet equates print literacy with rational inquiry while dismissing oral custom",
@@ -109,6 +111,7 @@
       "excerpt": "Colonial Administrative Minute: Whereas journals published in the languages of India circulate among classes unacquainted with English governance and excite disaffection against famine and revenue measures, District Magistrates may require bonds of forfeiture from printers of vernacular sheets, exempting publications printed wholly in English. Press Chronicle Note: Within one week of passage, the Calcutta paper Amrita Bazar Patrika ceased its Bengali column and reappeared entirely in English type.",
       "translationNote": "Clean-room synthesis pairing statutory rationale from Act IX of 1878 with contemporary journalistic counter-manoeuvres.",
       "provenance": "Legislative Department proceedings under Viceroy Lord Lytton alongside documented Bengali press history (1878).",
+      "sourceCitation": "National Archives of India, Legislative Department Act IX of 1878 (14 March 1878) & Amrita Bazar Patrika archival microfilms, Nehru Memorial Museum & Library.",
       "reliabilityPrompt": "What does the English-language exemption in Act IX of 1878 reveal about colonial fears regarding vernacular readership?",
       "biasIndicators": [
         "Official minute conflates criticism of grain and tax policies with 'exciting disaffection'",

@@ -1,0 +1,102 @@
+{
+  "chapterId": "c11-t05-changing-cultural-traditions",
+  "cards": [
+    {
+      "id": "rc-c11-ren-01",
+      "prompt": "What did the curriculum called 'studia humanitatis' (humanism) prioritise in 14th- and 15th-century Italian cities?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "Grammar, rhetoric, poetry, history, and moral philosophy learnt through direct reading of classical texts",
+        "Exclusive obedience to feudal knightly tournaments",
+        "Abolishing every urban law court and merchant guild",
+        "Writing only on Mesopotamian wet clay tablets"
+      ],
+      "answer": "Grammar, rhetoric, poetry, history, and moral philosophy learnt through direct reading of classical texts",
+      "explanation": "Humanists like Petrarch trained civic citizens in persuasion and historical ethics beyond narrow scholastic theology.",
+      "bigSix": "significance",
+      "competencyCode": "CBSE-11-T5",
+      "examTags": ["CBSE-11"]
+    },
+    {
+      "id": "rc-c11-ren-02",
+      "prompt": "Why do historians credit Arab scholars like Ibn Sina and Ibn Rushd with playing a vital role in the European Renaissance?",
+      "questionType": "source_inference",
+      "difficulty": "standard",
+      "options": [
+        "They preserved, translated, and expanded Greek medicine, astronomy, and philosophy before Latin translations reached Italian universities",
+        "They invented Johann Gutenberg's Rhine metal press in 1455",
+        "They closed the University of Padua in 1543",
+        "They banned Ptolemy and Euclid from Toledo libraries"
+      ],
+      "answer": "They preserved, translated, and expanded Greek medicine, astronomy, and philosophy before Latin translations reached Italian universities",
+      "explanation": "Arabic-to-Latin translations in Spain and Sicily transmitted Greek natural philosophy plus original Islamic medical and mathematical advances.",
+      "bigSix": "evidence",
+      "competencyCode": "CBSE-11-T5",
+      "examTags": ["CBSE-11"]
+    },
+    {
+      "id": "rc-c11-ren-03",
+      "prompt": "Assertion (A): The year 1543 marks a decisive turning point in both European astronomy and human anatomy.\nReason (R): In 1543, Copernicus published his heliocentric model (De revolutionibus) and Andreas Vesalius published anatomical studies based on human dissection (Fabrica).",
+      "questionType": "assertion_reason",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "answer": "Both A and R are true, and R is the correct explanation of A.",
+      "explanation": "Both 1543 treatises replaced inherited ancient orthodoxy with mathematical modelling and direct empirical observation.",
+      "bigSix": "significance",
+      "competencyCode": "SEIXAS-SIGNIFICANCE",
+      "examTags": ["CBSE-11"]
+    },
+    {
+      "id": "rc-c11-ren-04",
+      "prompt": "Which Venetian humanist woman mastered Greek and Latin philosophy yet noted that learning brought women no public civic office?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "Cassandra Fedele",
+        "Claudia Severa",
+        "Rashsundari Debi",
+        "Tarabai Shinde"
+      ],
+      "answer": "Cassandra Fedele",
+      "explanation": "Alongside Isabella d'Este, Cassandra Fedele demonstrated women's intellectual equality while exposing Renaissance gender limits.",
+      "bigSix": "perspective",
+      "competencyCode": "CBSE-11-T5",
+      "examTags": ["CBSE-11"]
+    },
+    {
+      "id": "rc-c11-ren-05",
+      "prompt": "Arrange these cultural milestones from earliest to latest: 1. Copernicus's De revolutionibus, 2. Gutenberg's 42-line Bible, 3. Petrarch champions humanism, 4. Martin Luther's 95 Theses.",
+      "questionType": "chronology",
+      "difficulty": "standard",
+      "options": ["3 → 2 → 4 → 1", "2 → 3 → 4 → 1", "3 → 4 → 2 → 1", "1 → 2 → 3 → 4"],
+      "answer": "3 → 2 → 4 → 1",
+      "explanation": "Petrarch (14th c.) → Gutenberg (c. 1455) → Luther (1517) → Copernicus & Vesalius (1543).",
+      "bigSix": "continuity_change",
+      "competencyCode": "CBSE-11-T5",
+      "examTags": ["CBSE-11"]
+    },
+    {
+      "id": "rc-c11-ren-06",
+      "prompt": "How did the Catholic Counter-Reformation respond to Martin Luther's 1517 Protestant Reformation and cheap vernacular print?",
+      "questionType": "source_inference",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Orders like the Jesuits reformed clerical training, opened schools, and issued an Index of Prohibited Books while printing devotional tracts",
+        "The papacy adopted Copernicus's heliocentric model as dogma in 1518",
+        "All monasteries across Italy and Spain were shut down voluntarily",
+        "Catholic printers stopped using movable type permanently"
+      ],
+      "answer": "Orders like the Jesuits reformed clerical training, opened schools, and issued an Index of Prohibited Books while printing devotional tracts",
+      "explanation": "Both Protestants and Catholics used schools, sermons, and printing presses to compete for loyalty across Europe and overseas.",
+      "bigSix": "cause_consequence",
+      "competencyCode": "CBSE-11-T5",
+      "examTags": ["CBSE-11"]
+    }
+  ]
+}

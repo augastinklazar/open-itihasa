@@ -1,0 +1,141 @@
+{
+  "chapterId": "c12-t10-rebels-and-raj",
+  "cards": [
+    {
+      "id": "rc-c12-t10-01",
+      "prompt": "Why did the British annexation of Awadh in February 1856 turn the region into the deepest popular stronghold of the 1857 uprising?",
+      "questionType": "source_inference",
+      "difficulty": "standard",
+      "options": [
+        "Exiling Nawab Wajid Ali Shah and imposing the 1856 Summary Settlement stripped taluqdars of estates, over-assessed peasants, and alienated Bengal Army sepoy households",
+        "Awadh was annexed peacefully with zero tax changes",
+        "Only European merchants lived inside Lucknow",
+        "Awadh sepoys never served in the Bengal Army"
+      ],
+      "answer": "Exiling Nawab Wajid Ali Shah and imposing the 1856 Summary Settlement stripped taluqdars of estates, over-assessed peasants, and alienated Bengal Army sepoy households",
+      "explanation": "Known as the 'nursery of the Bengal Army', Awadh linked royal court displacement, taluqdar loss, peasant tax hikes, and sepoy grievances together.",
+      "bigSix": "cause_consequence",
+      "competencyCode": "CUET-314-U11",
+      "examTags": ["CBSE-Board-12", "CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c12-t10-02",
+      "prompt": "What five social groups were specifically promised economic and administrative redress in the 25 August 1857 Azamgarh Proclamation?",
+      "questionType": "recall",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Zamindars, Merchants, Public Servants, Artisans (Weavers), and Pundits & Fakirs",
+        "Only British railway contractors and European bankers",
+        "Exclusively Mughal princesses and Portuguese factors",
+        "Santhal ploughmen and Bombay mill owners"
+      ],
+      "answer": "Zamindars, Merchants, Public Servants, Artisans (Weavers), and Pundits & Fakirs",
+      "explanation": "The Azamgarh Proclamation offered a broad cross-class Hindu-Muslim civic alliance against Company trade monopolies and harsh jama.",
+      "bigSix": "perspective",
+      "competencyCode": "CUET-314-U11",
+      "examTags": ["CBSE-Board-12", "CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c12-t10-03",
+      "prompt": "How did local cultivator Shah Mal organise rural resistance around Barout pargana (UP) during June–July 1857?",
+      "questionType": "recall",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "He mobilised headmen across 84 villages (chaurasi des), cut British communications toward Delhi, and converted a colonial bungalow into a local 'hall of justice'",
+        "He signed an alliance treaty with Lord Dalhousie",
+        "He served as editor of Punch magazine in London",
+        "He moved to Penukonda in Andhra Pradesh"
+      ],
+      "answer": "He mobilised headmen across 84 villages (chaurasi des), cut British communications toward Delhi, and converted a colonial bungalow into a local 'hall of justice'",
+      "explanation": "Shah Mal's network shows 1857 produced alternative grassroots civic administration beyond princely courts.",
+      "bigSix": "significance",
+      "competencyCode": "CUET-314-U11",
+      "examTags": ["CBSE-Board-12", "CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c12-t10-04",
+      "prompt": "Assertion (A): Historians examining 1857 rely far more heavily on British archives and translated proclamations than surviving original rebel files. Reason (R): Following the suppression of 1857–58, colonial forces confiscated or destroyed rebel records, leaving most rebel viewpoints preserved through English intelligence translations or oral memory.",
+      "questionType": "assertion_reason",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "answer": "Both A and R are true, and R is the correct explanation of A.",
+      "explanation": "Even the famous 25 August 1857 Azamgarh Proclamation survives through the 29 September 1857 Delhi Gazette English translation.",
+      "bigSix": "evidence",
+      "competencyCode": "SEIXAS-PERSPECTIVES",
+      "examTags": ["CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c12-t10-05",
+      "prompt": "Why do historians read British paintings such as Joseph Noel Paton's 'In Memoriam' (1858) and Thomas Jones Barker's 'Relief of Lucknow' (1859) as wartime propaganda?",
+      "questionType": "source_inference",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "They used dramatic composition to glorify British rescue and stir vengeance back home while concealing the human suffering inflicted during colonial reprisals",
+        "They accurately photographed every rebel proclamation in Urdu",
+        "They opposed British rule in India",
+        "They were painted in 1793 by Lord Cornwallis"
+      ],
+      "answer": "They used dramatic composition to glorify British rescue and stir vengeance back home while concealing the human suffering inflicted during colonial reprisals",
+      "explanation": "Visual culture in 1858–59 Britain mobilised emotional support for harsh punitive measures—requiring critical ethical reading today.",
+      "bigSix": "ethical_dimension",
+      "competencyCode": "CBSE-12-T10",
+      "examTags": ["CBSE-Board-12", "CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c12-t10-06",
+      "prompt": "Which charismatic Awadh leader known as 'Danka Shah' led combined Hindu-Muslim resistance forces at Chinhat (June 1857) before falling in June 1858?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "Maulvi Ahmadullah Shah",
+        "James Prinsep",
+        "Gopal Krishna Gokhale",
+        "Sir Colin Campbell"
+      ],
+      "answer": "Maulvi Ahmadullah Shah",
+      "explanation": "British officers acknowledged Maulvi Ahmadullah Shah's tactical skill and broad cross-community following across Faizabad and Awadh.",
+      "bigSix": "significance",
+      "competencyCode": "CUET-314-U11",
+      "examTags": ["CBSE-Board-12", "CUET-314"]
+    },
+    {
+      "id": "rc-c12-t10-07",
+      "prompt": "Arrange these 1856–1858 milestones in exact chronological order: (1) Azamgarh Proclamation issued, (2) Annexation of Awadh & Summary Settlement, (3) Queen Victoria's Proclamation transferring rule to the Crown, (4) Meerut sepoy outbreak and march to Delhi.",
+      "questionType": "chronology",
+      "difficulty": "standard",
+      "options": [
+        "2 → 4 → 1 → 3",
+        "4 → 2 → 1 → 3",
+        "2 → 1 → 4 → 3",
+        "1 → 2 → 4 → 3"
+      ],
+      "answer": "2 → 4 → 1 → 3",
+      "explanation": "Awadh was annexed in Feb 1856, Meerut rose on 10 May 1857, the Azamgarh Proclamation appeared on 25 Aug 1857, and Queen's Proclamation on 1 Nov 1858.",
+      "bigSix": "continuity_change",
+      "competencyCode": "CUET-314-U11",
+      "examTags": ["CBSE-Board-12", "CUET-314"]
+    },
+    {
+      "id": "rc-c12-t10-08",
+      "prompt": "Which UP cantonment saw sepoys break into revolt on 10 May 1857 before riding overnight to Delhi's Red Fort?",
+      "questionType": "map_identification",
+      "difficulty": "standard",
+      "options": [
+        "Meerut",
+        "Azamgarh",
+        "Jhansi",
+        "Supa"
+      ],
+      "answer": "Meerut",
+      "explanation": "Meerut (10 May 1857) ignited the march to Delhi (11 May) where sepoys appealed to Bahadur Shah Zafar.",
+      "bigSix": "significance",
+      "competencyCode": "CBSE-12-T10",
+      "examTags": ["CBSE-Board-12", "CUET-314"]
+    }
+  ]
+}

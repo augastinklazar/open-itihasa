@@ -1,0 +1,101 @@
+{
+  "chapterId": "c8-p1-ch04-colonial-era",
+  "basemap": "india-physical-relief",
+  "center": [81.0, 23.0],
+  "scale": 1200,
+  "points": [
+    {
+      "id": "pt-murshidabad-plassey",
+      "name": "Murshidabad & Plassey (Palashi)",
+      "lat": 23.8,
+      "lon": 88.25,
+      "category": "battle",
+      "era": "1757–1770 CE",
+      "year": 1757,
+      "description": "Bengal's 18th-century capital and textile hub; after Plassey (1757) and Diwani (1765), rigid revenue extraction deepened the 1769–70 Bengal famine.",
+      "isBoardMapPoint": false,
+      "plateId": "calico-weaver-loom",
+      "significance": "Marked the Company's transition from maritime trader to territorial tax collector."
+    },
+    {
+      "id": "pt-dhaka-muslin",
+      "name": "Dhaka (Muslin Weaving Centre)",
+      "lat": 23.8103,
+      "lon": 90.4125,
+      "category": "trade_hub",
+      "era": "17th–19th Century CE",
+      "year": 1700,
+      "description": "Renowned global centre of handspun fine cotton muslin whose exports declined sharply under Calico Acts and 19th-century factory tariffs.",
+      "isBoardMapPoint": false,
+      "plateId": "calico-weaver-loom",
+      "significance": "Exemplified the human cost of colonial deindustrialisation."
+    },
+    {
+      "id": "pt-damin-santhal",
+      "name": "Bhognadih / Damin-i-Koh (Santhal Hul)",
+      "lat": 24.91,
+      "lon": 87.65,
+      "category": "battle",
+      "era": "1832–1856 CE",
+      "year": 1855,
+      "description": "Site where Sidhu and Kanhu Murmu launched the 1855 Santhal Hul against rent exploitation, forest loss, and mahajan debt.",
+      "isBoardMapPoint": false,
+      "significance": "Demonstrated major Adivasi political organisation prior to 1857."
+    },
+    {
+      "id": "pt-meerut-delhi",
+      "name": "Meerut & Delhi",
+      "lat": 28.9845,
+      "lon": 77.7064,
+      "category": "capital",
+      "era": "May 1857 CE",
+      "year": 1857,
+      "description": "Sepoys broke out in Meerut on 10 May 1857 and marched to Delhi, proclaiming Bahadur Shah Zafar as symbolic head of the uprising.",
+      "isBoardMapPoint": false,
+      "plateId": "revolt-1857-proclamation",
+      "significance": "Triggered coordinated civilian and military uprisings across North India."
+    },
+    {
+      "id": "pt-azamgarh",
+      "name": "Azamgarh (Awadh–Purvanchal)",
+      "lat": 26.0685,
+      "lon": 83.1836,
+      "category": "monument",
+      "era": "August 1857 CE",
+      "year": 1857,
+      "description": "Origin associated with the 25 August 1857 Azamgarh Proclamation uniting zamindars, merchants, artisans, and religious scholars.",
+      "isBoardMapPoint": false,
+      "plateId": "revolt-1857-proclamation",
+      "significance": "Articulated a shared civic programme beyond military grievances."
+    },
+    {
+      "id": "pt-jhansi",
+      "name": "Jhansi",
+      "lat": 25.4484,
+      "lon": 78.5685,
+      "category": "battle",
+      "era": "1857–1858 CE",
+      "year": 1858,
+      "description": "Bundelkhand fortress annexed under the Doctrine of Lapse (1853), defended by Rani Lakshmibai during 1857–58.",
+      "isBoardMapPoint": false,
+      "plateId": "revolt-1857-proclamation",
+      "significance": "Symbolised resistance to unilateral colonial annexations."
+    }
+  ],
+  "routes": [
+    {
+      "id": "route-1857-corridor",
+      "name": "1857 Gangetic Communication Corridor",
+      "kind": "overland",
+      "coordinates": [
+        [77.209, 28.6139],
+        [77.7064, 28.9845],
+        [80.9462, 26.8467],
+        [83.1836, 26.0685]
+      ],
+      "era": "1857–1858 CE",
+      "commodities": ["Proclamations", "Postal runners", "Civic petitions"],
+      "description": "Corridor linking Delhi, Meerut, Lucknow, and Azamgarh during the 1857 Uprising."
+    }
+  ]
+}

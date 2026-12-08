@@ -68,7 +68,8 @@
     max-width: 72ch;
     width: 100%;
     min-width: 0;
-    transition: border-color 220ms var(--ease-out-quint), box-shadow 220ms var(--ease-out-quint);
+    transition: border-color 220ms var(--ease-effects, cubic-bezier(0.2, 0, 0, 1)),
+      box-shadow 220ms var(--ease-effects, cubic-bezier(0.2, 0, 0, 1));
   }
 
   .beat-shell.is-opening {
@@ -97,9 +98,15 @@
     font-size: 0.82rem;
     margin-inline-start: auto;
     flex-shrink: 0;
-    transition: transform 150ms var(--ease-out-quint), border-color 150ms var(--ease-out-quint),
-      background-color 150ms var(--ease-out-quint);
+    transition: transform 180ms var(--ease-spring-spatial, cubic-bezier(0.34, 1.45, 0.64, 1)),
+      border-color 160ms var(--ease-effects, cubic-bezier(0.2, 0, 0, 1)),
+      background-color 160ms var(--ease-effects, cubic-bezier(0.2, 0, 0, 1));
   }
+  @media (prefers-reduced-motion: reduce) {
+    .beat-shell, .beat-listen-btn { transition-duration: 0.01ms !important; }
+  }
+  :global([data-reduced-motion='true']) .beat-shell,
+  :global([data-reduced-motion='true']) .beat-listen-btn { transition-duration: 0.01ms !important; }
 
   .beat-listen-btn:active {
     transform: scale(0.97);

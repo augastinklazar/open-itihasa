@@ -1,0 +1,94 @@
+{
+  "chapterId": "c12-t12-framing-constitution",
+  "events": [
+    {
+      "id": "ev-c12-t12-first-sitting",
+      "year": 1946,
+      "yearLabel": "9 December 1946",
+      "title": "First Sitting of the Constituent Assembly",
+      "summary": "Assembly convenes in New Delhi under temporary Chairman Sachchidananda Sinha; Dr. Rajendra Prasad elected permanent President on 11 December.",
+      "region": "New Delhi",
+      "bigSix": ["significance", "evidence"],
+      "plateId": "constitution-calligraphy-1949"
+    },
+    {
+      "id": "ev-c12-t12-objectives",
+      "year": 1946,
+      "yearLabel": "13 Dec 1946 – 22 Jan 1947",
+      "title": "Objectives Resolution Moved & Adopted",
+      "summary": "Jawaharlal Nehru moves the Objectives Resolution outlining a Sovereign Republic, justice, and minority safeguards; adopted unanimously on 22 Jan 1947.",
+      "region": "Constitution Hall, New Delhi",
+      "bigSix": ["significance"]
+    },
+    {
+      "id": "ev-c12-t12-drafting-comm",
+      "year": 1947,
+      "yearLabel": "29 August 1947",
+      "title": "Drafting Committee Appointed Under Dr. B.R. Ambedkar",
+      "summary": "Following Independence, the Assembly forms the seven-member Drafting Committee chaired by Dr. Ambedkar, assisted by Advisor B.N. Rau and Chief Draftsman S.N. Mukherjee.",
+      "region": "New Delhi",
+      "bigSix": ["cause_consequence", "significance"]
+    },
+    {
+      "id": "ev-c12-t12-adopted",
+      "year": 1949,
+      "yearLabel": "26 November 1949",
+      "title": "Constitution Adopted After 11 Sessions (165 Days)",
+      "summary": "After 2 years, 11 months, and 18 days of debate across 11 sessions, the Assembly adopts the Constitution with 395 Articles and 8 Schedules.",
+      "region": "New Delhi",
+      "bigSix": ["evidence", "significance"],
+      "plateId": "constitution-calligraphy-1949"
+    },
+    {
+      "id": "ev-c12-t12-enforced",
+      "year": 1950,
+      "yearLabel": "26 January 1950",
+      "title": "Constitution Enforced as Republic Day",
+      "summary": "Following final signatures by 284 members on 24 January 1950, the Constitution takes full effect on 26 January—honouring the 1930 Purna Swaraj pledge.",
+      "region": "Pan-India",
+      "bigSix": ["continuity_change", "significance"],
+      "plateId": "constitution-calligraphy-1949"
+    }
+  ],
+  "motifMatches": [
+    {
+      "id": "mm-c12-t12-01",
+      "prompt": "Match the Constituent Assembly leader or official to their historical role",
+      "leftItem": "Dr. B.R. Ambedkar / B.N. Rau / S.N. Mukherjee",
+      "rightItem": "Drafting Committee Chair / Constitutional Advisor / Chief Draftsman",
+      "eraLabel": "1946–1949 CE",
+      "explanation": "In his closing speech (25 Nov 1949), Dr. Ambedkar generously praised B.N. Rau and S.N. Mukherjee's technical legal precision.",
+      "plateId": "constitution-calligraphy-1949"
+    },
+    {
+      "id": "mm-c12-t12-02",
+      "prompt": "Match the Assembly speaker to the social group or principle they championed",
+      "leftItem": "Jaipal Singh Munda & Hansa Mehta",
+      "rightItem": "Adivasi cultural protection & women's equal civic justice (rejecting separate women's quotas)",
+      "eraLabel": "1946–1949 CE",
+      "explanation": "Jaipal Singh demanded tribal protections, while Hansa Mehta argued women sought social, economic, and political justice rather than reserved electoral silos."
+    }
+  ],
+  "continuityCards": [
+    {
+      "id": "cc-c12-t12-01",
+      "theme": "From 1930 Purna Swaraj to 1950 Republican Enforcement",
+      "statement": "Choosing 26 January 1950 for enforcing the Constitution directly honoured the 26 January 1930 Purna Swaraj Independence Day pledge declared at Lahore.",
+      "classification": "continuity",
+      "periodStart": "1930 CE",
+      "periodEnd": "1950 CE",
+      "evidence": "Although adopted on 26 November 1949, major provisions waited until 26 January 1950 to commemorate the 1930 Lahore resolution.",
+      "bigSix": "continuity_change"
+    },
+    {
+      "id": "cc-c12-t12-02",
+      "theme": "Rejection of Colonial Separate Electorates for Universal Franchise",
+      "statement": "Moving decisively away from the colonial 1909–1935 separate-electorate system, the Assembly instituted universal adult franchise across a unified electorate.",
+      "classification": "change",
+      "periodStart": "1909 CE",
+      "periodEnd": "1950 CE",
+      "evidence": "Both Sardar Patel and Begum Aizaz Rasul urged dropping separate electorates while retaining temporary SC/ST legislative reservations.",
+      "bigSix": "continuity_change"
+    }
+  ]
+}

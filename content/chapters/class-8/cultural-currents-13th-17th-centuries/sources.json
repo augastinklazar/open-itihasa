@@ -1,0 +1,157 @@
+{
+  "chapterId": "c8-p2-ch08-cultural-currents",
+  "sources": [
+    {
+      "id": "src-c8p2c8-kabir-manuscripts",
+      "title": "Kabir Pothi Folio & Three Manuscript Traditions (Bijak, 1604 Adi Granth, Granthavali)",
+      "type": "manuscript",
+      "dateLabel": "15th–17th Century CE",
+      "origin": "Varanasi, Amritsar & Rajasthan",
+      "plateId": "kabir-bhakti-manuscript",
+      "excerpt": "Compositions attributed to the 15th-century Varanasi weaver Kabir circulated orally in Bhojpuri-Awadhi and Hindavi before being written down in three major manuscript traditions: the Kabir Panth Bijak in eastern UP, Guru Arjan Dev's 1604 Adi Granth in Gurmukhi at Amritsar, and Dadu Panth Panchvani / Granthavali pothi manuscripts in Rajasthan.",
+      "translationNote": "Clean-room textual comparison of the Bijak, Adi Granth (1604), and Rajasthan Panchvani traditions.",
+      "provenance": "Comparative philology of 17th-century rag-paper pothi folios and the 1604 CE Kartarpur / Amritsar Adi Granth compilation.",
+      "sourceCitation": "Linda Hess & Shukdev Singh (tr.), The Bijak of Kabir (OUP, 2002); Guru Arjan Dev, Adi Granth (1604 CE), SGPC / Amritsar.",
+      "reliabilityPrompt": "Why do small wording differences across Varanasi, Amritsar, and Rajasthan manuscripts help historians prove Kabir's poetry spread first through live singing?",
+      "biasIndicators": [
+        "Later devotional sects sometimes added verses in Kabir's signature ('kahe Kabir') to lend authority to new teachings.",
+        "Oral transmission adapted vocabulary naturally to local Bhojpuri, Punjabi, or Rajasthani dialects."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-c8p2c8-pothi",
+          "x": 238,
+          "y": 282,
+          "radius": 44,
+          "label": "Sialkoti Rag-Paper Pothi Folio",
+          "detail": "Loose oblong paper sheets bound by a central cotton cord through the hole allowed travelling singers to carry anthologies easily.",
+          "bigSix": "evidence",
+          "clue": "Inspect pothi binding hole"
+        },
+        {
+          "id": "hs-c8p2c8-bijak",
+          "x": 605,
+          "y": 195,
+          "radius": 38,
+          "label": "Bijak (Varanasi) & Adi Granth (1604)",
+          "detail": "The 1604 Adi Granth preserved hymns not only of Sikh Gurus, but of Kabir, Namdev (Maharashtra), Ravidas, and Sufi Baba Farid.",
+          "bigSix": "perspective",
+          "clue": "Compare Varanasi and Amritsar streams"
+        },
+        {
+          "id": "hs-c8p2c8-granthavali",
+          "x": 605,
+          "y": 360,
+          "radius": 38,
+          "label": "Rajasthan Panchvani & Vernacular Reach",
+          "detail": "Writing in spoken Hindavi bypassed exclusive Sanskrit or Persian court circles so artisans and women could engage directly.",
+          "bigSix": "continuity_change",
+          "clue": "Examine vernacular transmission"
+        }
+      ],
+      "bigSix": ["evidence", "perspective", "continuity_change"]
+    },
+    {
+      "id": "src-c8p2c8-vijayanagara-cultural",
+      "title": "Fawa'id al-Fu'ad (1308–22) & Deccan-Vijayanagara Court Synthesis",
+      "type": "manuscript",
+      "dateLabel": "1308–1565 CE",
+      "origin": "Delhi & Hampi (Vijayanagara)",
+      "plateId": "vijayanagara-lotus-mahal",
+      "excerpt": "Amir Hasan Sijzi's Fawa'id al-Fu'ad recorded Chishti master Nizamuddin Auliya's conversations on compassion and open langar kitchens in Delhi, while in the south Vijayanagara courts fostered Purandara Dasa's Carnatic music pedagogy, Telugu-Kannada literature, and architectural forms blending Deccan domes with temple eaves.",
+      "translationNote": "Clean-room synthesis connecting northern Sufi malfuzat texts with southern Vijayanagara musical and architectural patronage.",
+      "provenance": "Persian malfuzat manuscripts (Delhi Sultanate) paired with Kannada-Telugu padams and ASI Hampi architectural records.",
+      "sourceCitation": "Amir Hasan Sijzi, Fawa'id al-Fu'ad (1308–22), tr. Bruce B. Lawrence (1992); Maheswar Neog, Sankaradeva (1965); ASI Hampi.",
+      "reliabilityPrompt": "How did musical ragas, architecture, and regional languages cross court and religious boundaries during 1300–1700 CE?",
+      "biasIndicators": [
+        "Court chronicles spotlight royal poets while oral village performers (Warkari, Baul, Borgeet troupes) left fewer signed dates.",
+        "Hagiographies written centuries later blend historical biography with miracle stories."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-c8p2c8-lotus",
+          "x": 395,
+          "y": 295,
+          "radius": 38,
+          "label": "Shared Deccan Aesthetic Spaces",
+          "detail": "Royal halls hosted multilingual Telugu, Kannada, and Sanskrit poets alongside diplomatic envoys from Iran and Bijapur.",
+          "bigSix": "perspective",
+          "clue": "Inspect Hampi court pavilion"
+        },
+        {
+          "id": "hs-c8p2c8-chariot",
+          "x": 635,
+          "y": 385,
+          "radius": 38,
+          "label": "Vittala Mandapa & Carnatic Music",
+          "detail": "Vijayanagara's Vittala complex is linked with Purandara Dasa (1484–1564), the 'Pitamaha' who structured Carnatic ragas and talas.",
+          "bigSix": "significance",
+          "clue": "Connect stone halls to music"
+        }
+      ],
+      "bigSix": ["perspective", "significance"]
+    }
+  ],
+  "corroborations": [
+    {
+      "id": "corrob-c8p2c8-01",
+      "prompt": "Compare the 1604 Adi Granth's inclusion of Baba Farid, Namdev, Kabir, and Ravidas with Chishti khanqah records: What cultural pattern do both confirm?",
+      "sourceIds": ["src-c8p2c8-kabir-manuscripts", "src-c8p2c8-vijayanagara-cultural"],
+      "claim": "Devotional poetry and music crossed regional, linguistic, and caste lines through shared anthologies and gatherings.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Both prove poets from Maharashtra, Punjab, and eastern UP entered shared vernacular song traditions valuing inner sincerity over birth hierarchy.",
+          "isCorrect": true,
+          "feedback": "Correct. Collecting Marathi, Punjabi, and Hindavi bhaktas and Sufis in one scripture shows deep cross-regional dialogue.",
+          "bigSixTag": "perspective"
+        },
+        {
+          "id": "opt-b",
+          "text": "Both banned all singing and musical instruments from religious gatherings.",
+          "isCorrect": false,
+          "feedback": "Sama (Sufi music), kirtan, abhangs, and raga-based shabads were central to devotional transmission.",
+          "bigSixTag": "evidence"
+        },
+        {
+          "id": "opt-c",
+          "text": "Both were composed exclusively in classical Latin.",
+          "isCorrect": false,
+          "feedback": "They flourished in spoken Indian languages—Punjabi, Hindavi, Marathi, Kannada, Kashmiri, and Assamese.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "NCF-SE-2026"
+    },
+    {
+      "id": "corrob-c8p2c8-02",
+      "prompt": "Why is comparing the Varanasi Bijak, 1604 Adi Granth, and Rajasthan Panchvani manuscripts useful for historians studying Kabir?",
+      "sourceIds": ["src-c8p2c8-kabir-manuscripts"],
+      "claim": "Triangulating independent regional manuscripts helps distinguish early shared core verses from later sectarian additions.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Where three distant regions preserve a matching verse early on, historians gain stronger evidence of Kabir's core oral repertoire.",
+          "isCorrect": true,
+          "feedback": "Correct. Comparing independent geographic archives is standard textual source criticism.",
+          "bigSixTag": "evidence"
+        },
+        {
+          "id": "opt-b",
+          "text": "All three manuscripts are identical word-for-word printed photocopies from 1450.",
+          "isCorrect": false,
+          "feedback": "Regional dialect variations and manuscript dates differ across UP, Punjab, and Rajasthan.",
+          "bigSixTag": "evidence"
+        },
+        {
+          "id": "opt-c",
+          "text": "None of the three collections existed before 1950.",
+          "isCorrect": false,
+          "feedback": "The Adi Granth was compiled in 1604 CE and Panchvani pothis date from the 17th century.",
+          "bigSixTag": "continuity_change"
+        }
+      ],
+      "examTag": "Under-Revision"
+    }
+  ]
+}

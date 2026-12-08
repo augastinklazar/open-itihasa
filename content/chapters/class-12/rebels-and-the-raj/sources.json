@@ -1,0 +1,153 @@
+{
+  "chapterId": "c12-t10-rebels-and-raj",
+  "sources": [
+    {
+      "id": "src-c12-azamgarh-1857",
+      "title": "The Azamgarh Proclamation (Ishtahar, 25 August 1857)",
+      "type": "official_dispatch",
+      "dateLabel": "25 August 1857 (trans. 29 Sep 1857)",
+      "origin": "Azamgarh / Delhi Gazette English Translation",
+      "plateId": "revolt-1857-proclamation",
+      "excerpt": "Addressing 'both Hindoos and Mahommedans' under five structured civic headings—Zamindars, Merchants, Public Servants, Artisans, and Pundits/Fakirs—the Proclamation promised light revenue, restored indigo and shawl commerce, dignified Indian civil-military posts, and protection for weavers displaced by British factory imports.",
+      "translationNote": "Original Persian/Urdu broadsides were largely destroyed or seized; this survives via an English translation printed in the Delhi Gazette (29 Sep 1857).",
+      "provenance": "Delhi Gazette (29 September 1857); S.A.A. Rizvi, Freedom Struggle in Uttar Pradesh (1957–60).",
+      "sourceCitation": "Azamgarh Proclamation (25 August 1857), Delhi Gazette (29 September 1857), in S.A.A. Rizvi (ed.), Freedom Struggle in Uttar Pradesh (1957–60).",
+      "reliabilityPrompt": "Why does the fact that the Azamgarh Proclamation survives through a British newspaper's English translation require careful source awareness?",
+      "biasIndicators": [
+        "Most rebel Urdu/Persian documents were confiscated after 1858, leaving historians dependent on colonial translations.",
+        "Proclamations express rebel coalition ideals (unity and economic redress) that were often hard to sustain under wartime siege."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-c12-t10-five-sections",
+          "x": 251,
+          "y": 295,
+          "radius": 68,
+          "label": "Five Civic Promises of the Ishtahar",
+          "detail": "Promises targeted specific economic grievances of zamindars, traders, native clerks/soldiers, artisans hurt by Manchester imports, and religious scholars.",
+          "bigSix": "perspective",
+          "clue": "Inspect the five stacked civic sections on the left broadside."
+        },
+        {
+          "id": "hs-c12-t10-provenance-note",
+          "x": 616,
+          "y": 385,
+          "radius": 52,
+          "label": "Archival Survival & Provenance",
+          "detail": "Because colonial authorities crushed rebel presses, few native manifestos survived except when translated into British intelligence files or papers.",
+          "bigSix": "evidence",
+          "clue": "Read the Trauma-Informed Source Note at lower right."
+        }
+      ],
+      "bigSix": ["evidence", "perspective"]
+    },
+    {
+      "id": "src-c12-awadh-summary-1856",
+      "title": "Awadh Annexation (1856), Summary Settlement & Shah Mal / Ahmadullah Shah Records",
+      "type": "official_dispatch",
+      "dateLabel": "1856–1858 CE",
+      "origin": "Lucknow, Awadh & Barout (Baghpat, UP)",
+      "plateId": "revolt-1857-proclamation",
+      "excerpt": "After annexing Awadh in February 1856 and exiling Nawab Wajid Ali Shah, Britain's 1856 Summary Settlement bypassed taluqdars—cutting their estates from 67% to 38% of villages—while peasant Shah Mal organised 84 villages around Barout and Maulvi Ahmadullah Shah ('Danka Shah') led Awadh forces at Chinhat.",
+      "translationNote": "Cross-checks British revenue dispatches with subaltern archival studies of rural rebel organisation.",
+      "provenance": "National Archives of India (Foreign Secret & Military Consultations, 1856–58); Rudrangshu Mukherjee (1984); Gautam Bhadra (1985).",
+      "sourceCitation": "Rudrangshu Mukherjee, Awadh in Revolt, 1857–1858 (OUP, 1984); Gautam Bhadra, 'Four Rebels of Eighteen-Fifty-Seven', Subaltern Studies IV (1985).",
+      "reliabilityPrompt": "Why did British officers remark that 'the whole population of Awadh' joined the resistance alongside taluqdars and sepoys?",
+      "biasIndicators": [
+        "Colonial intelligence files described rebel leaders such as Shah Mal and Ahmadullah Shah as 'fanatics' or 'bandits', masking their popular justice courts and discipline.",
+        "Many Bengal Army sepoys came from Awadh peasant households—linking cantonment and village grievances directly."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-c12-t10-nodes",
+          "x": 616,
+          "y": 215,
+          "radius": 60,
+          "label": "Meerut, Delhi, Awadh & Jhansi Network",
+          "detail": "Shared sepoy correspondence, chapatis, and messengers linked cantonments from Meerut and Delhi to Lucknow, Kanpur, Jhansi, and Azamgarh.",
+          "bigSix": "cause_consequence",
+          "clue": "Trace the communication corridor schematic at upper right."
+        }
+      ],
+      "bigSix": ["cause_consequence", "ethical_dimension"]
+    },
+    {
+      "id": "src-c12-visual-propaganda",
+      "title": "British Visual Representations: Barker, Paton & Punch (1857–1859)",
+      "type": "newspaper",
+      "dateLabel": "1857–1859 CE",
+      "origin": "London Illustrated Press & Royal Academy Exhibitions",
+      "plateId": "revolt-1857-proclamation",
+      "excerpt": "Paintings like Thomas Jones Barker's Relief of Lucknow (1859) and Joseph Noel Paton's In Memoriam (1858), paired with Punch magazine cartoons such as 'Justice' and 'The British Lion's Vengeance on the Bengal Tiger', rallied British domestic opinion for fierce reprisals while erasing rebel motivations and Indian casualties.",
+      "translationNote": "Trauma-informed critical media analysis of colonial war art without reproducing sensationalised violence.",
+      "provenance": "National Portrait Gallery (London), Illustrated London News, and Punch Magazine Archives (1857–59).",
+      "sourceCitation": "Christopher Hibbert, The Great Mutiny (1978); Gautam Chakravarty, The Indian Mutiny and the British Imagination (CUP, 2005).",
+      "reliabilityPrompt": "How did 1858 British paintings and Punch cartoons shape imperial public support for harsh reprisals?",
+      "biasIndicators": [
+        "Visual images in Britain were crafted deliberately to stir fear, moral righteousness, and calls for vengeance—never objective reporting.",
+        "Victorian canvases omitted the devastating civilian toll of British punitive columns across Delhi and Awadh."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-c12-t10-ethic-frame",
+          "x": 616,
+          "y": 428,
+          "radius": 45,
+          "label": "Trauma-Informed Archival Lens",
+          "detail": "Examining how visual propaganda worked ethically teaches media literacy without glorifying or gamifying 1857 bloodshed.",
+          "bigSix": "ethical_dimension",
+          "clue": "Review the closing archival-provenance line on the bottom right."
+        }
+      ],
+      "bigSix": ["ethical_dimension", "perspective"]
+    }
+  ],
+  "corroborations": [
+    {
+      "id": "corr-c12-t10-01",
+      "prompt": "Evaluate the Azamgarh Proclamation (25 August 1857) against colonial claims that 1857 was purely an unorganised mutiny over rifle cartridges.",
+      "sourceIds": ["src-c12-azamgarh-1857", "src-c12-awadh-summary-1856"],
+      "claim": "Claim: Rebels in 1857 lacked any coherent economic or political vision beyond soldiers rejecting greased cartridges.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Refuted: The Azamgarh Proclamation articulated an interfaith Hindu-Muslim political appeal promising tax relief, commercial protection, Indian employment, and artisan safeguards.",
+          "isCorrect": true,
+          "feedback": "Exact archival evidence! Rebel proclamations combined religious appeals with sharp economic critiques of Company monopolies.",
+          "bigSixTag": "perspective"
+        },
+        {
+          "id": "opt-b",
+          "text": "Confirmed: No rebel manifestos addressed zamindars, merchants, or weavers.",
+          "isCorrect": false,
+          "feedback": "Incorrect. The Azamgarh Proclamation specifically devoted five sections to zamindars, merchants, public servants, artisans, and religious scholars.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "CUET-314-U11"
+    },
+    {
+      "id": "corr-c12-t10-02",
+      "prompt": "Critically assess British visual art (Barker, Paton, Punch) produced during 1857–1859.",
+      "sourceIds": ["src-c12-visual-propaganda", "src-c12-azamgarh-1857"],
+      "claim": "Claim: Victorian paintings like Relief of Lucknow and Punch cartoons provide balanced, impartial documentation of both sides in 1857.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Refuted: They were partisan imperial propaganda celebrating British heroism and vengeance while erasing Indian civilian suffering and legitimate grievances.",
+          "isCorrect": true,
+          "feedback": "Sound visual-source criticism! Treating wartime propaganda critically protects human dignity and historical accuracy.",
+          "bigSixTag": "ethical_dimension"
+        },
+        {
+          "id": "opt-b",
+          "text": "Confirmed: Punch cartoons were drawn by Shah Mal and Begum Hazrat Mahal.",
+          "isCorrect": false,
+          "feedback": "Incorrect. Punch was a London comic weekly publishing pro-imperialist wartime caricatures.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "UPSC-Prelims"
+    }
+  ]
+}

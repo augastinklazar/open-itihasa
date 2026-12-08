@@ -1,0 +1,167 @@
+{
+  "chapterId": "c9-p1-ch04-early-humans",
+  "sources": [
+    {
+      "id": "src-c9p1c4-bhimbetka-f23",
+      "title": "Bhimbetka Shelter III F-23 Stratigraphy & Mesolithic Rock Art (c. 10,000–1500 BCE)",
+      "type": "artifact",
+      "dateLabel": "c. 10,000–1500 BCE",
+      "origin": "Raisen / Vindhya Range, Madhya Pradesh",
+      "plateId": "bhimbetka-rock-shelter",
+      "excerpt": "Discovered by Dr. V.S. Wakankar in 1957 and excavated to nearly four metres depth in Shelter III F-23 by V.N. Misra and Susan Haas (1973), Bhimbetka preserves continuous Palaeolithic-to-Mesolithic strata. Superimposed paintings in red hematite and white kaolin depict bison, barbed-spear hunters, and linked dancers alongside geometric chert microliths.",
+      "translationNote": "Clean-room synthesis of ASI / UNESCO WHC #925 Bhimbetka archaeological excavation reports.",
+      "provenance": "UNESCO World Heritage Site #925; Shelter III F-23 stratigraphic excavation (1973–1977) and pigment nodule finds.",
+      "sourceCitation": "UNESCO WHC Dossier #925 (Rock Shelters of Bhimbetka, 2003); V.N. Misra, Man and Environment / Bhimbetka Excavations.",
+      "reliabilityPrompt": "Without written dates on rock walls, how do archaeologists tell older Mesolithic paintings apart from later Chalcolithic layers at Bhimbetka?",
+      "biasIndicators": [
+        "Open-air rock paintings lack direct organic carbon unless pigment binders survive, requiring superimposition and tool-layer correlation.",
+        "Hunting and dance scenes dominate visible walls while daily gathering and child-rearing are under-represented."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-c9p1c4-bison",
+          "x": 180,
+          "y": 240,
+          "radius": 42,
+          "label": "Superimposed Hematite & Kaolin Art",
+          "detail": "Overlapping red iron-oxide animals and white kaolin chain-dancers allow specialists to order artistic phases chronologically.",
+          "bigSix": "evidence",
+          "clue": "Inspect overlapping paint layers"
+        },
+        {
+          "id": "hs-c9p1c4-microlith",
+          "x": 580,
+          "y": 210,
+          "radius": 40,
+          "label": "Geometric Chert Microliths (Lunate & Trapeze)",
+          "detail": "Tiny 1–3 cm chalcedony and chert blades were hafted into bone or wooden shafts to craft composite spears and sickles.",
+          "bigSix": "continuity_change",
+          "clue": "Compare miniature stone blades"
+        },
+        {
+          "id": "hs-c9p1c4-pigment",
+          "x": 620,
+          "y": 385,
+          "radius": 38,
+          "label": "Rubbed Hematite Pigment Nodules",
+          "detail": "Ground ochre nodules recovered inside dated soil strata link rock wall pigments directly to Mesolithic toolmakers.",
+          "bigSix": "evidence",
+          "clue": "Link floor strata to wall art"
+        }
+      ],
+      "bigSix": ["evidence", "continuity_change"]
+    },
+    {
+      "id": "src-c9p1c4-uruk-tablet",
+      "title": "Uruk Proto-Cuneiform Barley Accounting Tablet & Ziggurat Plan (c. 3200 BCE)",
+      "type": "artifact",
+      "dateLabel": "c. 3200–2400 BCE",
+      "origin": "Uruk, Southern Mesopotamia (Iraq)",
+      "plateId": "uruk-cuneiform-tablet",
+      "excerpt": "Impressed on cushioned wet clay tablets with a triangular reed stylus, early Uruk IV–III records tabulate barley rations, bevelled-rim bowls, and work crews using sexagesimal (base-60) numerals and cylinder-seal impressions beneath monumental stepped temple platforms like the Anu Ziggurat.",
+      "translationNote": "Clean-room synthesis of Archaic Uruk administrative clay tablet corpus (MSVO / CDLI).",
+      "provenance": "Eanna & Anu precincts, Uruk (Warka), excavated early Bronze Age administrative archive.",
+      "sourceCitation": "H.J. Nissen, P. Damerow & R.K. Englund, Archaic Bookkeeping (University of Chicago Press, 1993).",
+      "reliabilityPrompt": "Why were the world's earliest surviving clay writings accounting tallies of barley and sheep rather than royal poems?",
+      "biasIndicators": [
+        "Baked or sun-dried temple clay tablets survived far better than spoken stories or perishable palm/reed lists.",
+        "Institutional temple archives spotlight centralised ration crews over independent rural households."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-c9p1c4-barley",
+          "x": 205,
+          "y": 215,
+          "radius": 44,
+          "label": "Sexagesimal Barley Ration Registers",
+          "detail": "Ruled boxes pair circular 'tens' and wedge 'ones' with barley-sheaf signs to audit temple distributions.",
+          "bigSix": "evidence",
+          "clue": "Decode clay tally registers"
+        },
+        {
+          "id": "hs-c9p1c4-ziggurat",
+          "x": 572,
+          "y": 240,
+          "radius": 44,
+          "label": "Anu Ziggurat & White Temple Plan",
+          "detail": "Stepped mud-brick platforms anchored both ritual worship and urban grain-and-labour coordination.",
+          "bigSix": "cause_consequence",
+          "clue": "Inspect ziggurat precinct"
+        },
+        {
+          "id": "hs-c9p1c4-stylus",
+          "x": 525,
+          "y": 395,
+          "radius": 38,
+          "label": "Wedge-Tip Reed Stylus",
+          "detail": "Pressing a cut Euphrates reed diagonally into clay transformed curved pictographs into fast wedge-shaped cuneiform.",
+          "bigSix": "continuity_change",
+          "clue": "Examine reed stylus geometry"
+        }
+      ],
+      "bigSix": ["evidence", "cause_consequence"]
+    }
+  ],
+  "corroborations": [
+    {
+      "id": "corrob-c9p1c4-01",
+      "prompt": "Compare Bhimbetka Shelter III F-23 strata with Uruk's clay archives: How do archaeological method and written archives differ when reconstructing early human history?",
+      "sourceIds": ["src-c9p1c4-bhimbetka-f23", "src-c9p1c4-uruk-tablet"],
+      "claim": "Prehistoric societies before writing are read through stratigraphy, tool typology, and art, whereas urban Bronze Age states add administrative texts.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Bhimbetka relies on soil layers, chert microliths, and mineral pigments, whereas Uruk adds written barley tallies alongside mud-brick architecture.",
+          "isCorrect": true,
+          "feedback": "Correct. Archaeology bridges the vast pre-literate span before proto-cuneiform and Harappan scripts appeared.",
+          "bigSixTag": "evidence"
+        },
+        {
+          "id": "opt-b",
+          "text": "Bhimbetka hunters kept clay cuneiform tax ledgers inside quartzite caves.",
+          "isCorrect": false,
+          "feedback": "Cuneiform writing emerged around 3200 BCE in Mesopotamian cities, millennia after Mesolithic Bhimbetka microliths.",
+          "bigSixTag": "evidence"
+        },
+        {
+          "id": "opt-c",
+          "text": "Uruk had no stone or clay artefacts at all.",
+          "isCorrect": false,
+          "feedback": "Uruk preserved thousands of clay tablets, bevelled-rim bowls, and mud-brick ziggurats.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "NCF-SE-2026"
+    },
+    {
+      "id": "corrob-c9p1c4-02",
+      "prompt": "Connect Mehrgarh's 7000 BCE mud-brick granaries to Uruk's 3200 BCE ration tablets: What causal chain explains the rise of early cities?",
+      "sourceIds": ["src-c9p1c4-uruk-tablet"],
+      "claim": "Neolithic cereal domestication and permanent storage enabled population density, craft specialisation, and administrative writing.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Storable wheat and barley surpluses freed part of the community from daily food-gathering to become potters, weavers, builders, and scribes.",
+          "isCorrect": true,
+          "feedback": "Correct. Agricultural surplus and storage laid the foundation for Bronze Age urban division of labour.",
+          "bigSixTag": "cause_consequence"
+        },
+        {
+          "id": "opt-b",
+          "text": "Writing was invented first so hunter-gatherers could learn how to plant wild grass.",
+          "isCorrect": false,
+          "feedback": "Neolithic farming at Mehrgarh and Jericho began ~4,000 years before cuneiform writing at Uruk.",
+          "bigSixTag": "continuity_change"
+        },
+        {
+          "id": "opt-c",
+          "text": "Early cities grew without any reliable water or grain source.",
+          "isCorrect": false,
+          "feedback": "All early Bronze Age cities clustered along fertile river floodplains (Euphrates-Tigris, Nile, Indus).",
+          "bigSixTag": "cause_consequence"
+        }
+      ],
+      "examTag": "Secondary-Stage"
+    }
+  ]
+}

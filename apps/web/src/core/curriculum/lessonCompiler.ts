@@ -798,9 +798,13 @@ function attachAdvisory(
   meta: ChapterMeta,
   lessonAdvisory?: ConceptLesson['contentAdvisory'],
 ): AnyChallengeCard[] {
-  const adv = lessonAdvisory ?? meta.content_advisory;
+  const adv = lessonAdvisory?.required
+    ? lessonAdvisory
+    : meta.content_advisory?.required
+      ? meta.content_advisory
+      : undefined;
   if (!adv?.required || cards.length === 0) return cards;
-  return cards.map((c, idx) => (idx === 0 ? { ...c, contentAdvisory: adv } : c));
+  return cards.map((c) => ({ ...c, contentAdvisory: adv }));
 }
 
 function hydrateCustomCard(
@@ -1134,9 +1138,15 @@ function pickFromPool(
 ): AnyChallengeCard | undefined {
   const list = pools.byType[type] ?? [];
   const unused = list.find((c) => !usedIds.has(c.id));
-  const picked = unused ?? list[0];
-  if (picked) usedIds.add(picked.id);
-  return picked;
+  if (unused) {
+    usedIds.add(unused.id);
+    return unused;
+  }
+  const fallback = list[0];
+  if (!fallback) return undefined;
+  const cloneId = `${fallback.id}-dup-${usedIds.size}`;
+  usedIds.add(cloneId);
+  return { ...fallback, id: cloneId };
 }
 
 function sourceToArtifactLens(src: PrimarySource, meta: ChapterMeta, index: number): ArtifactLensBlock {
@@ -1550,7 +1560,7 @@ function synthesizeAutoLessons(
         bullets: def.bullets,
         examPrecisionNote: def.examPrecisionNote,
       },
-      contentAdvisory: def.index === 0 ? meta.content_advisory : undefined,
+      contentAdvisory: meta.content_advisory?.required ? meta.content_advisory : undefined,
       chapterTitle: meta.title,
       mode,
       showExamNotes: mode === 'exam',
@@ -1601,7 +1611,14 @@ export function compileUnitLessons(
 
   if (resolvedLessonsFile && resolvedLessonsFile.lessons.length > 0) {
     const usedIds = new Set<string>();
+    const unitAdvisory = cartridge.meta.content_advisory?.required
+      ? cartridge.meta.content_advisory
+      : resolvedLessonsFile.lessons.find((l) => l.contentAdvisory?.required)?.contentAdvisory;
+
     const compiledLessons: CompiledLesson[] = resolvedLessonsFile.lessons.map((lesson, idx) => {
+      const effectiveAdvisory = lesson.contentAdvisory?.required
+        ? lesson.contentAdvisory
+        : unitAdvisory;
       const cards: AnyChallengeCard[] = [];
       lesson.retentionCards.forEach((spec, rIdx) => {
         if (spec.cardId) {
@@ -1627,7 +1644,7 @@ export function compileUnitLessons(
         if (fallback) cards.push(fallback);
       }
 
-      const finalCards = attachAdvisory(cards, cartridge.meta, lesson.contentAdvisory);
+      const finalCards = attachAdvisory(cards, cartridge.meta, effectiveAdvisory);
 
       return {
         ...lesson,
@@ -1635,11 +1652,9 @@ export function compileUnitLessons(
         blocks: adaptBlocksForMode(lesson.blocks, mode),
         takeaway: {
           ...lesson.takeaway,
-          examPrecisionNote:
-            mode === 'exam'
-              ? lesson.takeaway.examPrecisionNote
-              : lesson.takeaway.examPrecisionNote,
+          examPrecisionNote: lesson.takeaway.examPrecisionNote,
         },
+        contentAdvisory: effectiveAdvisory,
         chapterTitle: cartridge.meta.title,
         mode,
         showExamNotes: mode === 'exam',

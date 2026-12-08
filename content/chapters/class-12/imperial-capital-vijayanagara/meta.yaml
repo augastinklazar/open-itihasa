@@ -1,0 +1,46 @@
+id: c12-t07-vijayanagara
+slug: imperial-capital-vijayanagara
+grade: 12
+book: "Themes in Indian History Part II"
+chapterNumber: "Theme 7"
+title: "An Imperial Capital: Vijayanagara"
+subtitle: "Hampi Hydraulics, Seven-Wall Fortifications & Indo-Islamic Synthesis (CUET 314 / UPSC)"
+theme: "c. 14th to 16th Century"
+era: "Vijayanagara Empire & 1800 Colin Mackenzie Survey (1336–1565 CE)"
+yearRange: [1336, 1565]
+region: "Tungabhadra Basin / Hampi, Karnataka & Peninsular India"
+syllabus_track: ncf_se_2026
+edition_status: active
+competencies:
+  - CBSE-12-T7
+  - CUET-314-U7
+  - SEIXAS-EVIDENCE
+archetypes:
+  - map-cartography
+  - source-detective
+  - retrieval
+bigSixFocus:
+  - evidence
+  - significance
+  - continuity_change
+plateIds:
+  - vijayanagara-lotus-mahal
+estimatedMinutes: 45
+citations:
+  - title: "Group of Monuments at Hampi (UNESCO WHC #241) & City of Victory: Vijayanagara"
+    authorOrBody: "Archaeological Survey of India (ASI); John M. Fritz & George Michell"
+    archiveOrPublisher: "UNESCO World Heritage Centre / Aperture"
+    yearOrEdition: "1986 / 1991"
+    url: "https://whc.unesco.org/en/list/241/"
+  - title: "A Forgotten Empire (Vijayanagar): Chronicles of Domingo Paes & Fernao Nuniz"
+    authorOrBody: "Robert Sewell (trans.)"
+    archiveOrPublisher: "Swan Sonnenschein & Co., London"
+    yearOrEdition: "1900"
+  - title: "Matla-us-Sadain (1443 Embassy of Abdur Razzaq) & Amuktamalyada"
+    authorOrBody: "Abdur Razzaq Samarqandi; Krishnadevaraya"
+    archiveOrPublisher: "Cambridge / Indian Antiquary & Sahitya Akademi"
+    yearOrEdition: "1443 / c. 1515 CE"
+examTags:
+  - CBSE-Board-12
+  - CUET-314
+  - UPSC-Prelims

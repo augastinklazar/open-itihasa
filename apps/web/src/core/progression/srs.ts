@@ -124,5 +124,11 @@ export function buildRestorationSprint(
   ];
 
   const picked = dueFirst.slice(0, 3);
-  return picked.map((entry, idx) => retrievalCardToChallenge(entry.card, entry.meta, idx, mode));
+  return picked.map((entry, idx) => {
+    const card = retrievalCardToChallenge(entry.card, entry.meta, idx, mode);
+    if (entry.meta.content_advisory) {
+      card.contentAdvisory = entry.meta.content_advisory;
+    }
+    return card;
+  });
 }

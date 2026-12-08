@@ -2,6 +2,7 @@
   import { onDestroy } from 'svelte';
   import { capWords } from '../../core/curriculum/lessonCompiler';
   import {
+    loadAllPlayableUnitsSummary,
     loadChapterMeta,
     loadChapterRetrievalCards,
   } from '../../core/curriculum/loader';
@@ -45,6 +46,18 @@
   let finished = $state(false);
   let secondsLeft = $state(60);
   let timerId: ReturnType<typeof setInterval> | null = null;
+  const isTraumaInformed = $derived(cards.some((c) => Boolean(c.contentAdvisory?.required)));
+
+  function tr(key: string, fallback: string, params?: Record<string, string | number>): string {
+    const res = t(key, params, $i18n.dict);
+    if (res !== key) return res;
+    if (!params) return fallback;
+    let out = fallback;
+    for (const [k, v] of Object.entries(params)) {
+      out = out.replaceAll(`{${k}}`, String(v));
+    }
+    return out;
+  }
 
   function stopTimer() {
     if (timerId !== null) {
@@ -56,6 +69,13 @@
   onDestroy(() => {
     stopTimer();
   });
+
+  function handleWindowKeydown(e: KeyboardEvent) {
+    if (open && !activeOutcome && e.key === 'Escape') {
+      e.preventDefault();
+      onClose();
+    }
+  }
 
   $effect(() => {
     if (!open) {
@@ -76,42 +96,57 @@
     void (async () => {
       try {
         const profileId = settings.activeProfileId;
-        const dueItems = await getDueSRSItems(profileId);
-        const allUnits = buildPathUnits();
+        const [dueItems, summaryUnits] = await Promise.all([
+          getDueSRSItems(profileId),
+          loadAllPlayableUnitsSummary().catch(() => buildPathUnits()),
+        ]);
         const linkedIds = new Set(targetPlates.flatMap((p) => p.chapterIds));
+        const dueChapterIds = new Set(dueItems.map((d) => d.chapterId));
         const prioritizedUnits = [
-          ...allUnits.filter((u) => linkedIds.has(u.id)),
-          ...allUnits.filter((u) => !linkedIds.has(u.id)),
-        ].slice(0, 3);
+          ...summaryUnits.filter((u) => linkedIds.has(u.id)),
+          ...summaryUnits.filter((u) => !linkedIds.has(u.id) && dueChapterIds.has(u.id)),
+          ...summaryUnits.filter((u) => !linkedIds.has(u.id) && !dueChapterIds.has(u.id)),
+        ];
 
-        const candidates: RestorationCandidate[] = [];
-        for (const unit of prioritizedUnits) {
-          const [meta, retrieval] = await Promise.all([
-            loadChapterMeta(unit.grade, unit.slug),
-            loadChapterRetrievalCards(unit.grade, unit.slug),
-          ]);
-          for (const card of retrieval.cards) {
-            candidates.push({ card, meta });
-          }
-        }
+        const unitBatches = await Promise.all(
+          prioritizedUnits.map(async (unit) => {
+            try {
+              const [meta, retrieval] = await Promise.all([
+                loadChapterMeta(unit.grade, unit.slug),
+                loadChapterRetrievalCards(unit.grade, unit.slug),
+              ]);
+              return retrieval.cards.map((card): RestorationCandidate => ({ card, meta }));
+            } catch {
+              // Skip unreadable chapter safely.
+              return [] as RestorationCandidate[];
+            }
+          }),
+        );
+        const candidates: RestorationCandidate[] = unitBatches.flat();
 
         if (cancelled) return;
         const sprintCards = buildRestorationSprint(dueItems, candidates, settings.learningMode);
         if (sprintCards.length === 0) {
-          loadError = 'No retrieval challenges available for restoration sprint.';
+          loadError = tr('sangrahalaya.noSprintCards', 'No retrieval challenges available for restoration sprint.');
         } else {
           cards = sprintCards;
           stopTimer();
-          timerId = setInterval(() => {
-            if (secondsLeft > 0 && !finished) {
-              secondsLeft -= 1;
-            }
-          }, 1000);
+          const hasTraumaAdvisory = sprintCards.some((c) => Boolean(c.contentAdvisory?.required));
+          if (!hasTraumaAdvisory) {
+            timerId = setInterval(() => {
+              if (secondsLeft > 0 && !finished) {
+                secondsLeft -= 1;
+              }
+            }, 1000);
+          }
         }
         loading = false;
       } catch (err) {
         if (!cancelled) {
-          loadError = err instanceof Error ? err.message : 'Unable to start Restoration Sprint.';
+          loadError =
+            err instanceof Error
+              ? err.message
+              : tr('sangrahalaya.sprintError', 'Unable to start Restoration Sprint.');
           loading = false;
         }
       }
@@ -146,9 +181,10 @@
       }
 
       const correctCount = finalOutcomes.filter((o) => o.correct).length;
+      const traumaMode = cards.some((c) => Boolean(c.contentAdvisory?.required));
       await awardLessonCompletion({
         profileId,
-        xpEarned: 30 + correctCount * 15,
+        xpEarned: traumaMode ? 0 : 30 + correctCount * 15,
         shieldsUsed: finalOutcomes.filter((o) => !o.correct).length,
         now,
       });
@@ -171,7 +207,12 @@
     if (activeOutcome) return;
     activeOutcome = outcome;
     outcomes = [...outcomes, outcome];
-    playChime(outcome.correct ? 'combo' : 'error');
+    const traumaMode = cards.some((c) => Boolean(c.contentAdvisory?.required));
+    if (outcome.correct) {
+      playChime(traumaMode ? 'discover' : 'combo');
+    } else {
+      playChime(traumaMode ? 'tap' : 'error');
+    }
   }
 
   function handleContinue() {
@@ -186,6 +227,8 @@
   const currentCard = $derived(cards[currentIndex] ?? null);
 </script>
 
+<svelte:window onkeydown={handleWindowKeydown} />
+
 {#if open}
   <div
     class="sprint-backdrop"
@@ -193,47 +236,75 @@
     aria-modal="true"
     aria-labelledby="sprint-modal-title"
   >
-    <div class="sprint-panel folio-card">
+    <div class="sprint-panel folio-card reveal-up">
       <div class="sprint-head">
         <div>
-          <span class="brass-badge">SM-2 Retrieval · {targetPlates.length} Relic(s)</span>
-          <h2 id="sprint-modal-title">60s Relic Restoration Sprint</h2>
+          <span class="brass-badge">
+            {tr('sangrahalaya.sprintBadge', 'SM-2 Retrieval')} ·
+            <span class="tabular-num">{targetPlates.length}</span>
+            {tr('sangrahalaya.relicUnit', 'Relic(s)')}
+          </span>
+          <h2 id="sprint-modal-title">
+            {isTraumaInformed
+              ? tr('sangrahalaya.reflectiveTitle', 'Reflective Relic Restoration')
+              : tr('sangrahalaya.sprintTitle', '60s Relic Restoration Sprint')}
+          </h2>
         </div>
 
         <div class="sprint-hud">
-          <span class="brass-badge" aria-label={`${secondsLeft} seconds pace cue`}>
-            ⏳ {secondsLeft}s
-          </span>
-          <button type="button" class="btn-secondary" onclick={onClose}>Close</button>
+          {#if isTraumaInformed}
+            <span class="brass-badge" role="status">
+              {tr('retention.reflectiveMode', 'Reflective Study · No Timer or Combo')}
+            </span>
+          {:else}
+            <span class="brass-badge tabular-num" role="status" aria-label={`${secondsLeft} seconds pace cue`}>
+              {secondsLeft}s
+            </span>
+          {/if}
+          <button type="button" class="btn-secondary" onclick={onClose}>
+            {tr('museum.closeBtn', 'Close')}
+          </button>
         </div>
       </div>
 
       {#if loading}
-        <p role="status">Assembling 3 rapid-fire SM-2 retrieval prompts...</p>
+        <p role="status">{tr('sangrahalaya.assemblingSprint', 'Assembling 3 rapid-fire SM-2 retrieval prompts…')}</p>
       {:else if loadError}
         <div class="advisory-banner" role="alert">{loadError}</div>
       {:else if finished}
         <div class="sprint-done">
           <span class="brass-badge">{t('sangrahalaya.restored', undefined, $i18n.dict)}</span>
-          <h3>Relics Polished to 100% Gleaming Gold!</h3>
+          <h3>{tr('sangrahalaya.restoredHeading', 'Relics Polished to 100% Gleaming Gold')}</h3>
           <p>
-            You completed {outcomes.filter((o) => o.correct).length} / {cards.length} archival recalls
-            and refreshed SM-2 intervals across {targetPlates.length} museum specimen(s).
+            {tr(
+              'sangrahalaya.restoredSummary',
+              'You completed {correct} / {total} archival recalls and refreshed SM-2 intervals across {plates} museum specimen(s).',
+              {
+                correct: outcomes.filter((o) => o.correct).length,
+                total: cards.length,
+                plates: targetPlates.length,
+              },
+            )}
           </p>
           <button type="button" class="btn-primary" onclick={onClose}>
-            Return to Sangrahalaya
+            {tr('sangrahalaya.returnBtn', 'Return to Sangrahalaya')}
           </button>
         </div>
       {:else if currentCard}
         {@const meta = GAME_REGISTRY[currentCard.type]}
         <div class="sprint-progress">
-          <span>Challenge {currentIndex + 1} of {cards.length}</span>
+          <span class="tabular-num">
+            {tr('sangrahalaya.challengeCounter', 'Challenge {current} of {total}', {
+              current: currentIndex + 1,
+              total: cards.length,
+            })}
+          </span>
           <span>{meta.label}</span>
         </div>
 
         {#key currentCard.id}
           {#await meta.loader()}
-            <p role="status">Loading challenge...</p>
+            <p role="status">{tr('sangrahalaya.loadingChallenge', 'Loading challenge…')}</p>
           {:then mod}
             {@const GameComponent = mod.default}
             <GameComponent
@@ -250,19 +321,19 @@
       open={Boolean(activeOutcome)}
       tone={activeOutcome?.correct ? 'correct' : 'shield'}
       role="status"
-      ariaLabel="Restoration challenge feedback"
+      ariaLabel={tr('sangrahalaya.feedbackAria', 'Restoration challenge feedback')}
       onClose={handleContinue}
     >
       {#if activeOutcome}
         <div class="drawer-copy">
           <div class="verdict-row">
-            <span class="verdict-icon" aria-hidden="true">
+            <span class="verdict-icon" class:is-shield={!activeOutcome.correct} aria-hidden="true">
               {activeOutcome.correct ? '✓' : '🛡'}
             </span>
             <strong class="verdict-title">
               {activeOutcome.correct
-                ? 'Aha! Relic Insight Restored'
-                : 'Revision Shield — Notice This'}
+                ? tr('sangrahalaya.insightRestored', 'Aha! Relic Insight Restored')
+                : tr('sangrahalaya.revisionShield', 'Revision Shield — Notice This')}
             </strong>
           </div>
           <p class="takeaway-text">{capWords(activeOutcome.takeaway, 35)}</p>
@@ -274,7 +345,9 @@
 
       {#snippet actions()}
         <button type="button" class="btn-primary" onclick={handleContinue}>
-          {currentIndex + 1 >= cards.length ? 'Finish & Polish →' : 'Continue →'}
+          {currentIndex + 1 >= cards.length
+            ? tr('sangrahalaya.finishPolish', 'Finish & Polish →')
+            : tr('sangrahalaya.continueBtn', 'Continue →')}
         </button>
       {/snippet}
     </Drawer>
@@ -282,20 +355,24 @@
 {/if}
 
 <style>
+  .tabular-num {
+    font-variant-numeric: tabular-nums;
+  }
+
   .sprint-backdrop {
     position: fixed;
     inset: 0;
     z-index: 180;
-    background-color: rgba(11, 15, 20, 0.76);
+    background-color: rgba(11, 15, 20, 0.78);
     display: grid;
     place-items: center;
-    padding: 1rem;
+    padding: 0.75rem;
     overflow-y: auto;
   }
 
   .sprint-panel {
     width: min(760px, 100%);
-    max-height: 88dvh;
+    max-height: 90dvh;
     overflow-y: auto;
     display: flex;
     flex-direction: column;
@@ -308,7 +385,7 @@
     justify-content: space-between;
     align-items: center;
     gap: 0.75rem;
-    padding-bottom: 0.5rem;
+    padding-bottom: 0.55rem;
     border-bottom: 1px solid var(--border-manuscript);
   }
 
@@ -365,6 +442,10 @@
     font-weight: 800;
     background-color: var(--accent-emerald);
     color: #ffffff;
+  }
+
+  .verdict-icon.is-shield {
+    background-color: var(--accent-terracotta);
   }
 
   .verdict-title {

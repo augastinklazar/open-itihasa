@@ -28,6 +28,21 @@ bigSixFocus:
 plateIds:
   - "maratha-raigad-bastion"
 estimatedMinutes: 30
+citations:
+  - title: "Ajnapatra (Royal Edict on Maratha Statecraft & Fort Ecology, 1715 CE)"
+    authorOrBody: "Ramachandrapant Amatya (tr. S.V. Puntambekar)"
+    archiveOrPublisher: "Kolhapur Court Archives / Journal of Indian History (Madras)"
+    yearOrEdition: "1715 CE (1929 critical edition)"
+    url: "https://archive.org/details/in.ernet.dli.2015.201524"
+  - title: "Sabhasad Bakhar (Siva Chhatrapati, 1697 CE Chronicle)"
+    authorOrBody: "Krishnaji Anant Sabhasad (tr. Surendra Nath Sen)"
+    archiveOrPublisher: "University of Calcutta"
+    yearOrEdition: "1697 CE (1920 translation)"
+    url: "https://archive.org/details/sivachhatrapati00senrich"
+  - title: "The Marathas 1600-1818 (New Cambridge History of India, II.4)"
+    authorOrBody: "Stewart Gordon"
+    archiveOrPublisher: "Cambridge University Press"
+    yearOrEdition: "1993"
 examTags:
   - "NCF-SE-2026"
   - "UPSC-Foundation"

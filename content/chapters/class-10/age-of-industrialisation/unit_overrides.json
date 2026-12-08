@@ -1,0 +1,194 @@
+{
+  "chapterId": "c10-ch04-age-of-industrialisation",
+  "sparkHook": "Before steam chimneys rose in Manchester, Indian pit-loom weavers clothed the world. How did gomasthas, fly shuttles, and Bombay mills remake craft and factory life?",
+  "eraTag": "1730–1940 CE",
+  "crossLinks": [
+    {
+      "chapterId": "c10-ch03-making-global-world",
+      "grade": 10,
+      "slug": "making-of-a-global-world",
+      "title": "The Making of a Global World",
+      "relation": "Shows how pre-modern Indian textile exports connected to post-1800 colonial trade reversals."
+    },
+    {
+      "chapterId": "c10-ch05-print-culture",
+      "grade": 10,
+      "slug": "print-culture-modern-world",
+      "title": "Print Culture and the Modern World",
+      "relation": "Connects printed calendar chromolithographs and cloth labels to commercial mass literacy."
+    }
+  ],
+  "timeGlitches": [
+    {
+      "id": "c10-ind-tg-01",
+      "statement": "In 1764, James Hargreaves powered his Spinning Jenny using nuclear turbines beside Manchester canals.",
+      "glitchToken": "nuclear turbines",
+      "correction": "The 1764 Spinning Jenny was a hand-turned wooden frame multiplying spindles, long before steam or electricity.",
+      "eraLabel": "1764 CE",
+      "takeaway": "Early industrial machines like the 1764 Spinning Jenny were wooden, hand-cranked tools inside cottages.",
+      "examFact": "Richard Arkwright later built water-powered cotton mills, and James Watt improved rotary steam engines in 1781.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c10-ind-tg-02",
+      "statement": "In July 1854, Cowasjee Nanabhoy Davar opened India's first modern cotton mill in Bombay using imported electric robots.",
+      "glitchToken": "imported electric robots",
+      "correction": "Davar's 1854 Bombay Spinning and Weaving Company used steam-driven British textile machinery operated by migrant workers.",
+      "eraLabel": "1854 CE",
+      "takeaway": "Early Indian mills paired British steam equipment with capital from merchants like Davar and Tata.",
+      "examFact": "Bombay (1854), Bengal jute (1855), and Ahmedabad (1861) launched India's modern mill belt.",
+      "bigSixTag": "continuity_change"
+    }
+  ],
+  "dominoChains": [
+    {
+      "id": "c10-ind-dc-01",
+      "title": "From Flying Shuttle to Steam Mill",
+      "cause": "John Kay's 1733 flying shuttle doubles weaving speed",
+      "catalyst": "Spinners struggle to supply enough yarn until Hargreaves builds the Spinning Jenny",
+      "consequence": "Arkwright's mill and Watt's steam engine concentrate spinning inside factories",
+      "distractors": [
+        "Parliament bans all wool and cotton wear permanently",
+        "Lancashire merchants dismantle all waterwheels in 1735"
+      ],
+      "takeaway": "Each mechanical bottleneck in weaving spurred new inventions in spinning and steam power.",
+      "examFact": "By 1787, steam engines spread slowly because owners weighed repair costs against cheap labour.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c10-ind-dc-02",
+      "title": "WWI Boosts Indian Manufacturing",
+      "cause": "First World War diverts British mills to European military supply",
+      "catalyst": "Manchester cloth imports into India drop sharply during 1914–1918",
+      "consequence": "Indian factories expand production of jute bags, uniforms, tents, and boots",
+      "distractors": [
+        "Indian cotton mills close permanently in 1915",
+        "Handloom weavers stop weaving coarse cloth"
+      ],
+      "takeaway": "Wartime import gaps gave Indian-owned mills a major domestic and military market opening.",
+      "examFact": "After 1918, Manchester never fully regained its pre-war share of the Indian cloth market.",
+      "bigSixTag": "cause_consequence"
+    }
+  ],
+  "meanwhileWorld": [
+    {
+      "id": "c10-ind-mw-01",
+      "anchorTitle": "James Hargreaves Invents the Spinning Jenny",
+      "anchorYearLabel": "1764–1765 CE",
+      "anchorRegion": "Lancashire, Britain",
+      "prompt": "Around 1765, as the Spinning Jenny sped up British yarn, what shifted in Bengal?",
+      "contemporaryMatch": "The East India Company gains Diwani rights and sends gomasthas to control weavers",
+      "distractors": [
+        "Mahatma Gandhi leads the 1930 Dandi Salt March",
+        "Uruk priests invent proto-cuneiform clay tablets",
+        "Gutenberg prints the 42-line Bible in Mainz"
+      ],
+      "takeaway": "British factory mechanisation and East India Company monopoly over Bengal weavers unfolded simultaneously.",
+      "examFact": "Bengal Diwani (1765) let the Company finance cloth purchases directly from Indian land revenue.",
+      "bigSixTag": "continuity_change"
+    },
+    {
+      "id": "c10-ind-mw-02",
+      "anchorTitle": "Davar Opens Bombay's First Cotton Mill",
+      "anchorYearLabel": "1854 CE",
+      "anchorRegion": "Bombay, Western India",
+      "prompt": "In 1854, as Bombay's first steam cotton mill started spinning, what changed in East Asia?",
+      "contemporaryMatch": "Commodore Perry signs the Kanagawa treaty opening Japanese ports to foreign trade",
+      "distractors": [
+        "Ashoka issues Rock Edict XIII at Girnar",
+        "Marc Bloch writes Feudal Society in France",
+        "Martin Luther posts his 95 Theses in Wittenberg"
+      ],
+      "takeaway": "Mid-19th-century global trade treaties and steam industry reshaped Bombay and East Asia together.",
+      "examFact": "Bombay's early mills exported yarn heavily to China before shifting toward domestic cloth.",
+      "bigSixTag": "significance"
+    }
+  ],
+  "broadsheetForges": [
+    {
+      "id": "c10-ind-bf-01",
+      "prompt": "Assemble the July 1854 Bombay industrial launch notice.",
+      "correctHeadline": "Cowasjee Davar Opens India's First Steam Cotton Mill in Bombay",
+      "correctLocation": "Tardeo, Bombay Presidency",
+      "correctQuote": "Merchant capital from overseas trade now powers domestic spinning frames.",
+      "headlineDistractors": [
+        "Paulskirche Deputies Draft 1849 German Charter",
+        "Tang Craftsmen Carve Diamond Sutra Woodblocks"
+      ],
+      "locationDistractors": [
+        "Frankfurt am Main, Germany",
+        "Dunhuang Cave 17, China"
+      ],
+      "quoteDistractors": [
+        "Eighty-one deputies backed a federal German crown.",
+        "Reed styluses tallied temple barley rations."
+      ],
+      "takeaway": "Indian entrepreneurs like Cowasjee Davar, Dwarkanath Tagore, and J.N. Tata pioneered domestic industry.",
+      "examFact": "By 1862, four cotton mills were operating in Bombay alongside jute mills near Calcutta.",
+      "bigSixTag": "significance"
+    },
+    {
+      "id": "c10-ind-bf-02",
+      "prompt": "Assemble the 1920s handloom resilience dispatch.",
+      "correctHeadline": "Fly-Shuttle Handlooms Expand Coarse Cloth and Sari Production",
+      "correctLocation": "Madras & United Provinces Weaving Towns",
+      "correctQuote": "Specialised borders and durable weaves keep handlooms competitive beside mills.",
+      "headlineDistractors": [
+        "Corn Laws Repeal Floods London With Grain",
+        "44 Nations Sign Bretton Woods Accords"
+      ],
+      "locationDistractors": [
+        "Bretton Woods, New Hampshire",
+        "Potosi, Andes"
+      ],
+      "quoteDistractors": [
+        "Fixed currency rates stabilised post-war Atlantic banks.",
+        "Silver ore paid for Manila silk galleons."
+      ],
+      "takeaway": "Handloom weavers survived into the 20th century by adopting fly shuttles and niche weaves.",
+      "examFact": "Weavers of Madras and Banaras adapted faster than power-loom competitors imagined.",
+      "bigSixTag": "continuity_change"
+    }
+  ],
+  "dilemmaCards": [
+    {
+      "id": "c10-ind-dil-01",
+      "roleTitle": "1780s British Workshop Owner",
+      "scenario": "A new steam machine promises faster spinning, yet repair parts are scarce and seasonal workers cost less. Do you mechanise every room at once?",
+      "leftChoice": "Keep skilled hand-workers for intricate seasonal orders alongside selective machines",
+      "rightChoice": "Scrap all hand tools immediately despite frequent machine breakdowns",
+      "leftEffects": { "legitimacy": 12, "treasury": 14, "stability": 12 },
+      "rightEffects": { "legitimacy": -10, "treasury": -12, "stability": -12 },
+      "historicalPath": "left",
+      "takeaway": "Victorian industrialists often preferred cheap seasonal human labour over costly fragile machinery.",
+      "examFact": "Even by 1840, cotton led mechanisation while many trades remained hand-worked.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c10-ind-dil-02",
+      "roleTitle": "1890s South Indian Weaver",
+      "scenario": "Cheap British mill yarn threatens your plain cloth sales. How can your family pit-loom workshop stay solvent?",
+      "leftChoice": "Fit a fly shuttle and specialise in bordered saris and sturdy coarse weaves",
+      "rightChoice": "Compete solely on plain white yardage against Lancashire power looms",
+      "leftEffects": { "legitimacy": 14, "treasury": 12, "stability": 14 },
+      "rightEffects": { "legitimacy": -8, "treasury": -16, "stability": -12 },
+      "historicalPath": "left",
+      "takeaway": "Specialised weaves and fly-shuttle upgrades allowed Indian handlooms to grow between 1900 and 1940.",
+      "examFact": "Wealthier buyers kept buying intricate Banarasi and Madras saris that mills could not copy.",
+      "bigSixTag": "continuity_change"
+    },
+    {
+      "id": "c10-ind-dil-03",
+      "roleTitle": "1908 Swadeshi Mill Manager",
+      "scenario": "How will your Bombay mill build buyer trust for Indian-made cloth across rural bazaars with varied languages?",
+      "leftChoice": "Stamp bilingual calendars and swadeshi nationalist emblems onto cloth bales",
+      "rightChoice": "Ship unlabelled plain grey cloth without any visual seal",
+      "leftEffects": { "legitimacy": 14, "treasury": 14, "stability": 10 },
+      "rightEffects": { "legitimacy": -10, "treasury": -12, "stability": -6 },
+      "historicalPath": "left",
+      "takeaway": "Printed labels and calendars linked swadeshi civic identity directly to everyday consumer choices.",
+      "examFact": "Both Manchester and Indian mills used illustrated labels and calendars to create brand loyalty.",
+      "bigSixTag": "evidence"
+    }
+  ]
+}

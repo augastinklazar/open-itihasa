@@ -1,0 +1,46 @@
+id: "c11-t05-changing-cultural-traditions"
+slug: "changing-cultural-traditions"
+grade: 11
+book: "Themes in World History"
+chapterNumber: "Theme 5"
+title: "Changing Cultural Traditions"
+subtitle: "Italian Humanism, Arab-Greek Scholarship, Print, Reformation & Copernicus (1300–1650 CE)"
+theme: "Changing Traditions"
+era: "14th to 17th Century CE"
+yearRange: [1300, 1650]
+region: "Italian City-States, Rhine Valley & Western Europe"
+syllabus_track: "ncf_se_2026"
+edition_status: "active"
+competencies:
+  - "CBSE-11-T5"
+  - "SEIXAS-EVIDENCE"
+  - "SEIXAS-SIGNIFICANCE"
+archetypes:
+  - "source-detective"
+  - "timeline"
+  - "retrieval"
+bigSixFocus:
+  - "evidence"
+  - "significance"
+  - "continuity_change"
+  - "perspective"
+plateIds:
+  - "gutenberg-renaissance-folio"
+estimatedMinutes: 35
+examTags:
+  - "CBSE-11"
+citations:
+  - title: "The Civilization of the Renaissance in Italy (1860) & Humanist Critique"
+    authorOrBody: "Jacob Burckhardt (with Peter Burke reassessment)"
+    archiveOrPublisher: "Penguin Classics / Oxford University Press"
+    yearOrEdition: "1990 / 1998"
+  - title: "Mainz 42-Line Gutenberg Bible (c. 1455) & Aldine Press Octavos"
+    authorOrBody: "Johann Gutenberg & Aldus Manutius"
+    archiveOrPublisher: "Library of Congress (Rare Book Division) & British Library"
+    yearOrEdition: "c. 1455–1501"
+    url: "https://www.loc.gov/exhibits/gutenberg-bible/"
+  - title: "De revolutionibus orbium coelestium & De humani corporis fabrica (1543)"
+    authorOrBody: "Nicolaus Copernicus & Andreas Vesalius"
+    archiveOrPublisher: "Nuremberg (Petreius) / Basel (Oporinus) — Smithsonian & British Library"
+    yearOrEdition: "1543"
+    url: "https://www.bl.uk/"

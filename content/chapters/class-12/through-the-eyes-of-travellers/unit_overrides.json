@@ -1,0 +1,194 @@
+{
+  "chapterId": "c12-t05-eyes-of-travellers",
+  "sparkHook": "Why did a French doctor claim Mughal kings owned every acre—while accidentally admitting India drained the world's silver through thriving cities?",
+  "eraTag": "c. 1017–1668 CE",
+  "crossLinks": [
+    {
+      "chapterId": "c11-t01-writing-city-life",
+      "grade": 11,
+      "slug": "writing-and-city-life",
+      "title": "Writing and City Life",
+      "relation": "Extends long-distance Eurasian comparison of urban markets, scripts, and travel archives."
+    },
+    {
+      "chapterId": "c12-t06-bhakti-sufi-traditions",
+      "grade": 12,
+      "slug": "bhakti-sufi-traditions",
+      "title": "Bhakti-Sufi Traditions",
+      "relation": "Connects Ibn Battuta's Delhi Sultanate world and Sufi khanqahs with vernacular devotional movements."
+    }
+  ],
+  "timeGlitches": [
+    {
+      "id": "c12-tet-tg-01",
+      "statement": "In 1335, Ibn Battuta praised Delhi's dawa runners for sending news across North India via Morse telegraph lines.",
+      "glitchToken": "Morse telegraph lines",
+      "correction": "Dawa relied on human foot runners holding brass bells stationed every third of a mile.",
+      "eraLabel": "1333–1342 CE",
+      "takeaway": "Sultanate uluq (horse) and dawa (foot) relays linked Sind to Delhi in five days.",
+      "examFact": "Dawa foot runners outperformed mounted uluq couriers through tight three-per-mile stations.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c12-tet-tg-02",
+      "statement": "In 1030 CE, Al-Biruni dictated Kitab-ul-Hind onto magnetic audio cassettes in Ghazni after studying Patanjali.",
+      "glitchToken": "magnetic audio cassettes",
+      "correction": "Al-Biruni composed Kitab-ul-Hind on paper in Arabic across eighty analytical chapters.",
+      "eraLabel": "c. 1030 CE",
+      "takeaway": "Al-Biruni wrote Kitab-ul-Hind in lucid Arabic using a structured question-and-comparison method.",
+      "examFact": "Al-Biruni translated Patanjali's grammar/yoga and Euclid's geometry between Sanskrit and Arabic.",
+      "bigSixTag": "evidence"
+    }
+  ],
+  "dominoChains": [
+    {
+      "id": "c12-tet-dc-01",
+      "title": "How Bernier's Polemic Misled European Theory",
+      "cause": "Bernier frames Mughal India as lacking private land property to warn Louis XIV",
+      "catalyst": "Montesquieu cites Bernier to define 'Oriental Despotism' in 18th-century France",
+      "consequence": "Karl Marx adapts the premise into his 'Asiatic Mode of Production' theory",
+      "distractors": [
+        "Mughal emperors abolish all silver coins in 1670",
+        "Al-Biruni translates French philosophy into Sanskrit"
+      ],
+      "takeaway": "One biased European travelogue can shape centuries of flawed social theory when unverified.",
+      "examFact": "Abu'l Fazl's Ain-i-Akbari disproves Bernier by documenting peasant occupancy rights and crop taxation.",
+      "bigSixTag": "perspective"
+    },
+    {
+      "id": "c12-tet-dc-02",
+      "title": "Cosmopolitan Mobility in the Rihla",
+      "cause": "Ibn Battuta studies Islamic law in Morocco and travels across dar al-Islam",
+      "catalyst": "Muhammad bin Tughlaq recruits foreign scholars as Delhi judges (qazis)",
+      "consequence": "Rihla preserves rich eyewitness records of Indian bazaars, crops, and monsoon ports",
+      "distractors": [
+        "Ibn Battuta never leaves Tangier after 1325",
+        "Delhi shuts all twenty-eight city gates permanently"
+      ],
+      "takeaway": "Shared legal and religious networks across Afro-Eurasia enabled scholars to document distant cities.",
+      "examFact": "Ibn Battuta also served as Tughlaq's envoy toward China via Calicut in 1342.",
+      "bigSixTag": "cause_consequence"
+    }
+  ],
+  "meanwhileWorld": [
+    {
+      "id": "c12-tet-mw-01",
+      "anchorTitle": "Al-Biruni Composes Kitab-ul-Hind",
+      "anchorYearLabel": "c. 1030 CE",
+      "anchorRegion": "Ghazni & Punjab",
+      "prompt": "Around 1030 CE, as Al-Biruni compared Sanskrit and Arabic science, who built the Brihadisvara temple tradition in South India?",
+      "contemporaryMatch": "Imperial Cholas under Rajendra I expanded overseas maritime links from Thanjavur to Srivijaya",
+      "distractors": [
+        "Lord Cornwallis introduced Bengal's Permanent Settlement",
+        "Dr. B.R. Ambedkar chaired the Constituent Assembly Drafting Committee",
+        "Vijayanagara fought the Battle of Talikota"
+      ],
+      "takeaway": "While Al-Biruni studied Punjab Sanskrit texts, Chola fleets projected power across the Bay of Bengal.",
+      "examFact": "Rajendra Chola I ruled c. 1014–1044 CE, contemporary with Al-Biruni's Indian research.",
+      "bigSixTag": "continuity_change"
+    },
+    {
+      "id": "c12-tet-mw-02",
+      "anchorTitle": "François Bernier Resides in Mughal India",
+      "anchorYearLabel": "1656–1668 CE",
+      "anchorRegion": "Agra, Delhi & Paris",
+      "prompt": "Between 1656 and 1668, while Bernier served in Mughal courts, what royal court ruled France?",
+      "contemporaryMatch": "Louis XIV and minister Jean-Baptiste Colbert consolidated absolutist monarchy in France",
+      "distractors": [
+        "Ashoka inscribed Prakrit edicts at Girnar",
+        "John Marshall announced Harappa's Bronze Age cities",
+        "Rani Lakshmibai defended Jhansi in 1858"
+      ],
+      "takeaway": "Bernier's letters to Colbert and French patrons directly shaped how he compared India to Europe.",
+      "examFact": "Bernier published Travels in the Mogul Empire in 1670–71 in Paris.",
+      "bigSixTag": "perspective"
+    }
+  ],
+  "broadsheetForges": [
+    {
+      "id": "c12-tet-bf-01",
+      "prompt": "Assemble the 1340s Rihla dispatch on Sultanate cities and posts.",
+      "correctHeadline": "Foot-Runner Dawa Relays Outpace Horses Across Tughlaq Highway",
+      "correctLocation": "Delhi & Daulatabad, Delhi Sultanate",
+      "correctQuote": "Twenty-eight city gates and Tarababad singing bazaars anchor vibrant Indian commerce.",
+      "headlineDistractors": [
+        "BORI Completes 19-Volume Mahabharata Critical Edition",
+        "Santhals Clear Foothills of Damin-i-Koh"
+      ],
+      "locationDistractors": [
+        "Bharuch, Gujarat",
+        "Frankfurt, Germany"
+      ],
+      "quoteDistractors": [
+        "Unmarked chert weights scaled binary up to 12,800.",
+        "Plaster casts guarded Sanchi gateways in situ."
+      ],
+      "takeaway": "Ibn Battuta observed how efficient postal networks and urban bazaars integrated vast territories.",
+      "examFact": "Budaun Gate was the greatest of Delhi's 28 gates described in the Rihla.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c12-tet-bf-02",
+      "prompt": "Assemble the source-criticism review of Bernier's 1670 travelogue.",
+      "correctHeadline": "Bullion Inflows & Karkhanas Contradict Bernier's Crown-Land Thesis",
+      "correctLocation": "Agra & Paris",
+      "correctQuote": "Gold and silver pour into India for cotton textiles even as Bernier warns France.",
+      "headlineDistractors": [
+        "James Prinsep Decodes Brahmi Votive Endings",
+        "Objectives Resolution Adopted at Constitution Hall"
+      ],
+      "locationDistractors": [
+        "Barabar Hills, Bihar",
+        "Shortughai, Afghanistan"
+      ],
+      "quoteDistractors": [
+        "Pit-loom humidity kept ultra-fine muslin warps intact.",
+        "Three-per-mile runners carried fruit baskets to Delhi."
+      ],
+      "takeaway": "Reading Bernier closely catches the tension between his political warning and empirical observations.",
+      "examFact": "Bernier himself noted ~15% of Mughal population lived in towns alongside busy karkhanas.",
+      "bigSixTag": "perspective"
+    }
+  ],
+  "dilemmaCards": [
+    {
+      "id": "c12-tet-dil-01",
+      "roleTitle": "1030 CE Comparative Scholar (Al-Biruni)",
+      "scenario": "Brahmanical texts describe four fixed varnas and strict pollution rules, yet everyday towns show flexible jati crafts. How do you frame your Arabic chapter?",
+      "leftChoice": "Explain Sanskrit theory honestly while critiquing unnatural impurity claims",
+      "rightChoice": "Copy medieval folklore without learning Sanskrit grammar",
+      "leftEffects": { "legitimacy": 18, "treasury": 0, "stability": 14 },
+      "rightEffects": { "legitimacy": -16, "treasury": 0, "stability": -12 },
+      "historicalPath": "left",
+      "takeaway": "Al-Biruni's Sanskrit mastery let him engage texts deeply while noting where theory clashed with nature.",
+      "examFact": "Al-Biruni compared varna with ancient Persian fourfold classes rather than treating India as bizarre.",
+      "bigSixTag": "perspective"
+    },
+    {
+      "id": "c12-tet-dil-02",
+      "roleTitle": "14th-Century Chronicler (Ibn Battuta)",
+      "scenario": "Your North African readers have never seen a coconut tree or chewed paan betel leaves. How do you make these vivid without inventing fantasy?",
+      "leftChoice": "Compare unfamiliar fruits to familiar palms and explain exact local uses",
+      "rightChoice": "Claim coconuts grow on mythical underwater monsters",
+      "leftEffects": { "legitimacy": 16, "treasury": 0, "stability": 14 },
+      "rightEffects": { "legitimacy": -16, "treasury": 0, "stability": -12 },
+      "historicalPath": "left",
+      "takeaway": "Travel writers bridge cultural distance by translating strange objects into familiar comparisons.",
+      "examFact": "Ibn Battuta compared coconuts to a human head (eyes and fibre) and betel vines to grape vines.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c12-tet-dil-03",
+      "roleTitle": "Modern Mughal Historiographer",
+      "scenario": "Bernier says Mughal peasants fled ruined crown lands, yet Ain-i-Akbari and European traders show booming agrarian tax and textile exports.",
+      "leftChoice": "Accept Bernier's European polemic as total fact over Mughal sources",
+      "rightChoice": "Cross-check Bernier's French bias against Ain-i-Akbari and his own city notes",
+      "leftEffects": { "legitimacy": -18, "treasury": 0, "stability": -14 },
+      "rightEffects": { "legitimacy": 18, "treasury": 5, "stability": 14 },
+      "historicalPath": "right",
+      "takeaway": "Triangulating foreign travelogues against internal administrative records prevents Eurocentric distortion.",
+      "examFact": "Ain-i-Akbari describes land revenue as remuneration of sovereignty, not royal seizure of private plots.",
+      "bigSixTag": "evidence"
+    }
+  ]
+}

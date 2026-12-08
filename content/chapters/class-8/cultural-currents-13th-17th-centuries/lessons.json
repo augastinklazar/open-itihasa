@@ -1,0 +1,484 @@
+{
+  "chapterId": "c8-p2-ch08-cultural-currents",
+  "version": "2026-27.4",
+  "crossChapterLinks": [
+    {
+      "chapterId": "c8-p2-ch03-indian-architecture",
+      "grade": 8,
+      "slug": "journey-through-indian-architecture",
+      "title": "A Journey Through Indian Architecture",
+      "relation": "Connects devotional songs and court music to the temples and khanqahs where they were performed."
+    },
+    {
+      "chapterId": "c9-p2-ch03-resistance-resilience",
+      "grade": 9,
+      "slug": "resistance-and-resilience",
+      "title": "Resistance and Resilience (1000-1700 CE)",
+      "relation": "Traces how Guru Nanak and egalitarian Bhakti traditions fed the 1699 Khalsa covenant."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c8p2c8-lesson-0",
+      "chapterId": "c8-p2-ch08-cultural-currents",
+      "grade": 8,
+      "slug": "cultural-currents-13th-17th-centuries",
+      "lessonIndex": 0,
+      "kind": "concept",
+      "title": "Warkari Voices, Chishti Khanqahs & Kashmiri Vakhs",
+      "subtitle": "How Marathi abhangs, Delhi hospices, and Lal Ded opened spiritual debate to ordinary people",
+      "durationMin": 5,
+      "anchor": {
+        "eraLabel": "1200–1400 CE",
+        "region": "Pandharpur, Delhi & Kashmir",
+        "yearsAgoLabel": "About 650 to 800 years ago",
+        "hookQuestion": "What changed when poets stopped writing only for royal courts and sang in everyday spoken tongues?"
+      },
+      "blocks": [
+        {
+          "id": "c8p2c8-l0-b1",
+          "kind": "story-beat",
+          "heading": "Artisans Singing in Spoken Marathi",
+          "body": "In 1290 CE, Jnaneshwar composed the Jnaneshwari in spoken Marathi rather than formal Sanskrit. Soon the Warkari pilgrimage to Pandharpur united tailors like Namdev, potters like Gora, women saints like Janabai, and later Tukaram—turning everyday work songs into fearless philosophy.",
+          "glossaryTerms": ["Bhakti"],
+          "audioNarration": "In 1290 CE, Jnaneshwar composed the Jnaneshwari in spoken Marathi rather than formal Sanskrit. Soon the Warkari pilgrimage to Pandharpur united tailors like Namdev, potters like Gora, women saints like Janabai, and later Tukaram—turning everyday work songs into fearless philosophy."
+        },
+        {
+          "id": "c8p2c8-l0-b2",
+          "kind": "story-beat",
+          "heading": "Khanqahs and Kashmiri Vakhs",
+          "body": "In early 1300s Delhi, Sufi master Nizamuddin Auliya welcomed rich and poor alike to his khanqah hospice, while disciple Amir Khusrau wove Persian and Hindavi music. Meanwhile in Kashmir, Lal Ded's short vakhs and Nund Rishi taught inner sincerity above hollow ritual.",
+          "glossaryTerms": ["Sufi"],
+          "audioNarration": "In early 1300s Delhi, Sufi master Nizamuddin Auliya welcomed rich and poor alike to his khanqah hospice, while disciple Amir Khusrau wove Persian and Hindavi music. Meanwhile in Kashmir, Lal Ded's short vakhs and Nund Rishi taught inner sincerity above hollow ritual."
+        },
+        {
+          "id": "c8p2c8-l0-map1",
+          "kind": "map-story",
+          "title": "Bhakti & Sufi Centres Across India",
+          "basemap": "india-physical-relief",
+          "intro": "Toggle layers to see how devotional songs and pothi manuscripts linked Maharashtra, Delhi, Varanasi, Amritsar, Assam, and Hampi.",
+          "layers": [
+            {
+              "id": "c8p2c8-centres",
+              "label": "Devotional Hubs",
+              "caption": "Pandharpur, Delhi, Varanasi, Amritsar, Majuli, and Hampi anchored vibrant regional movements.",
+              "showRivers": true,
+              "showPoints": true,
+              "showRoutes": false
+            },
+            {
+              "id": "c8p2c8-corridor",
+              "label": "Manuscript & Song Corridor",
+              "caption": "Travelling singers carried Namdev, Kabir, and Baba Farid's hymns across regions.",
+              "showRivers": true,
+              "showPoints": true,
+              "showRoutes": true
+            }
+          ],
+          "points": [
+            {
+              "id": "pt-pandharpur",
+              "name": "Pandharpur",
+              "lat": 17.6774,
+              "lon": 75.3249,
+              "category": "monument",
+              "era": "13th–17th Century CE",
+              "year": 1290,
+              "description": "Heart of the Marathi Warkari movement.",
+              "significance": "Brought Bhakti poetry to artisan communities."
+            },
+            {
+              "id": "pt-delhi-nizamuddin",
+              "name": "Delhi (Nizamuddin Khanqah)",
+              "lat": 28.5913,
+              "lon": 77.2421,
+              "category": "monument",
+              "era": "13th–14th Century CE",
+              "year": 1308,
+              "description": "Chishti Sufi hospice of Nizamuddin Auliya and Amir Khusrau.",
+              "significance": "Blended Persian and Hindavi cultural idioms."
+            },
+            {
+              "id": "pt-varanasi-kabir",
+              "name": "Varanasi (Kashi)",
+              "lat": 25.3176,
+              "lon": 82.9739,
+              "category": "settlement",
+              "era": "15th–16th Century CE",
+              "year": 1450,
+              "description": "Home of weaver-poet Kabir and leatherworker-saint Ravidas.",
+              "plateId": "kabir-bhakti-manuscript",
+              "significance": "Origin of the Bijak tradition."
+            },
+            {
+              "id": "pt-amritsar-1604",
+              "name": "Amritsar (1604 Adi Granth)",
+              "lat": 31.62,
+              "lon": 74.8765,
+              "category": "monument",
+              "era": "1604 CE",
+              "year": 1604,
+              "description": "Where Guru Arjan Dev compiled the Adi Granth.",
+              "plateId": "kabir-bhakti-manuscript",
+              "significance": "Preserved plural Indian saints in Gurmukhi."
+            },
+            {
+              "id": "pt-majuli-satra",
+              "name": "Majuli (Assam Satras)",
+              "lat": 26.9544,
+              "lon": 94.167,
+              "category": "monument",
+              "era": "15th–16th Century CE",
+              "year": 1500,
+              "description": "Ekasarana Satras and Namghars inspired by Sankardev.",
+              "significance": "Nurtured Borgeet music and Ankiya Nat theatre."
+            }
+          ],
+          "routes": [
+            {
+              "id": "route-bhakti-manuscripts",
+              "name": "Bhakti–Sufi Song Corridor",
+              "kind": "overland",
+              "coordinates": [
+                [75.3249, 17.6774],
+                [77.2421, 28.5913],
+                [74.8765, 31.62],
+                [82.9739, 25.3176],
+                [94.167, 26.9544]
+              ],
+              "era": "13th–17th Century CE",
+              "commodities": ["Pothi folios", "Raga songs"],
+              "description": "Overland route of wandering singers and manuscripts."
+            }
+          ]
+        },
+        {
+          "id": "c8p2c8-l0-qc1",
+          "kind": "quick-check",
+          "question": "What made Chishti khanqahs like Nizamuddin Auliya's hospice socially influential in 14th-century Delhi?",
+          "options": [
+            "They offered open community kitchens (langar), devotional music (sama), and respectful dialogue to visitors across social ranks",
+            "They barred ordinary townspeople from entering",
+            "They operated solely as military barracks"
+          ],
+          "answer": "They offered open community kitchens (langar), devotional music (sama), and respectful dialogue to visitors across social ranks",
+          "encouragingFeedback": "Spot on! Hospitality and vernacular poetry turned khanqahs into bridges across communities.",
+          "examPrecisionNote": "Amir Hasan Sijzi preserved Nizamuddin Auliya's teachings in Fawa'id al-Fu'ad (1308–22)."
+        }
+      ],
+      "retentionPrompt": "Weigh the hospice hospitality dilemma and compare 14th-century vernacular shifts.",
+      "retentionCards": [
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c8p2c8-dil-02"
+        },
+        {
+          "type": "meanwhile-world",
+          "cardId": "c8p2c8-mw-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c8p2c8-l0-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Jnaneshwar (1290) and Marathi Warkari saints brought devotional philosophy into spoken regional language.",
+          "Chishti khanqahs fostered open langar kitchens, Persian-Hindavi synthesis (Amir Khusrau), and musical gatherings.",
+          "Kashmir's Lal Ded and Nund Rishi taught sincerity and equality beyond outward ritual."
+        ],
+        "examPrecisionNote": "Edition Note: Class 8 Exploring Society Part 2 is under_revision; Bhakti-Sufi manuscript dates remain verified."
+      }
+    },
+    {
+      "id": "c8p2c8-lesson-1",
+      "chapterId": "c8-p2-ch08-cultural-currents",
+      "grade": 8,
+      "slug": "cultural-currents-13th-17th-centuries",
+      "lessonIndex": 1,
+      "kind": "concept",
+      "title": "Kabir's Pothis, Guru Nanak & the 1604 Adi Granth",
+      "subtitle": "Tracing Nirguna poetry from Varanasi looms to Gurmukhi manuscripts in Amritsar",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1450–1650 CE",
+        "region": "Varanasi, Amritsar & Rajasthan",
+        "yearsAgoLabel": "About 420 to 570 years ago",
+        "hookQuestion": "How did verses sung by a 15th-century Varanasi weaver end up preserved in three separate regions?"
+      },
+      "blocks": [
+        {
+          "id": "c8p2c8-l1-b1",
+          "kind": "story-beat",
+          "heading": "Sharp Dohas Against Pride",
+          "body": "Working at a loom in 15th-century Varanasi, Kabir questioned both empty priestly ritual and caste arrogance in crisp two-line dohas. Around the same era, Ravidas and Guru Nanak (1469–1539) championed honest labour, shared community meals, and devotion to one formless creator.",
+          "glossaryTerms": ["Bhakti"],
+          "audioNarration": "Working at a loom in 15th-century Varanasi, Kabir questioned both empty priestly ritual and caste arrogance in crisp two-line dohas. Around the same era, Ravidas and Guru Nanak (1469–1539) championed honest labour, shared community meals, and devotion to one formless creator."
+        },
+        {
+          "id": "c8p2c8-l1-lens1",
+          "kind": "artifact-lens",
+          "title": "Inspect Kabir's Pothi Folio & Three Manuscript Streams",
+          "plateId": "kabir-bhakti-manuscript",
+          "intro": "Tap three pins on the manuscript plate to compare pothi binding, the 1604 Adi Granth, and regional dialect streams.",
+          "pins": [
+            {
+              "id": "pin-c8p2c8-pothi",
+              "x": 238,
+              "y": 282,
+              "label": "Pothi Cord Hole & Rag Paper",
+              "insight": "Hand-made Sialkoti rag-paper folios bound by string made song collections lightweight and portable.",
+              "examNote": "Rubricated headers often named the musical raga for singing."
+            },
+            {
+              "id": "pin-c8p2c8-adi",
+              "x": 605,
+              "y": 195,
+              "label": "Bijak & 1604 Adi Granth",
+              "insight": "Guru Arjan Dev compiled hymns of Sikh Gurus beside Kabir, Namdev, Ravidas, and Baba Farid in 1604.",
+              "examNote": "Organised strictly by musical raga to prevent later interpolation."
+            },
+            {
+              "id": "pin-c8p2c8-panch",
+              "x": 605,
+              "y": 360,
+              "label": "Rajasthan Panchvani Corpus",
+              "insight": "Dadu Panth scribes in Rajasthan collected five revered saint-poets together in Panchvani pothis.",
+              "examNote": "Comparing UP, Punjab, and Rajasthan texts reveals how oral transmission worked."
+            }
+          ]
+        },
+        {
+          "id": "c8p2c8-l1-voice1",
+          "kind": "primary-voice",
+          "speaker": "Kabir Tradition (15th–17th Century CE)",
+          "dateLabel": "c. 15th–17th Century CE",
+          "originalQuote": "Jati na puchho sadhu ki, puchh lijiye gyan; mol karo talwar ka, pada rahan do myan.",
+          "plainEnglish": "Never ask a seeker's caste—ask for their wisdom instead; judge a sword by its steel, not the fancy scabbard covering it.",
+          "whyItMatters": "Simple everyday metaphors from weaving and workshops turned radical social equality into unforgettable couplets."
+        },
+        {
+          "id": "c8p2c8-l1-qc1",
+          "kind": "quick-check",
+          "question": "Why did Guru Arjan Dev include verses by Kabir, Ravidas, Namdev, and Baba Farid inside the 1604 Adi Granth?",
+          "options": [
+            "Because their hymns shared Guru Nanak's core message of inner sincerity, equality, and direct devotion across regional traditions",
+            "Because no Punjabi hymns existed in 1604",
+            "To translate Persian tax tables into Gurmukhi"
+          ],
+          "answer": "Because their hymns shared Guru Nanak's core message of inner sincerity, equality, and direct devotion across regional traditions",
+          "encouragingFeedback": "Spot on! The 1604 Adi Granth stands as an extraordinary cross-regional witness to plural devotion.",
+          "examPrecisionNote": "Bhagat Bani in the Adi Granth preserves voices from Punjab, UP, Maharashtra, and Rajasthan."
+        }
+      ],
+      "retentionPrompt": "Catch a 1604 manuscript glitch, trace oral-to-pothi preservation, and assemble Kabir's folio card.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c8p2c8-tg-01"
+        },
+        {
+          "type": "domino-chain",
+          "cardId": "c8p2c8-dc-02"
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c8p2c8-bf-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c8p2c8-l1-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Kabir, Ravidas, and Guru Nanak challenged caste hierarchy and outward ritual in accessible vernacular verse.",
+          "Kabir's poetry survived independently in the Varanasi Bijak, the 1604 Adi Granth, and Rajasthan Panchvani manuscripts.",
+          "Musical ragas and rag-paper pothis kept oral repertoires remarkably cohesive across centuries."
+        ],
+        "examPrecisionNote": "NCERT / CUET Key: Distinguish Nirguna Bhakti (formless divine, e.g., Kabir, Nanak) from Saguna Bhakti (personal deity, e.g., Mirabai, Tulsidas)."
+      }
+    },
+    {
+      "id": "c8p2c8-lesson-2",
+      "chapterId": "c8-p2-ch08-cultural-currents",
+      "grade": 8,
+      "slug": "cultural-currents-13th-17th-centuries",
+      "lessonIndex": 2,
+      "kind": "concept",
+      "title": "Mirabai, Sankardev & Carnatic Synthesis",
+      "subtitle": "Regional devotional drama in Assam, Rajasthani bhajans, and Vijayanagara music",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1450–1650 CE",
+        "region": "Mewar, Assam, Awadh & Hampi",
+        "yearsAgoLabel": "About 400 to 550 years ago",
+        "hookQuestion": "How did regional drama halls in Assam and royal temples in Hampi shape Indian music and literature today?"
+      },
+      "blocks": [
+        {
+          "id": "c8p2c8-l2-b1",
+          "kind": "story-beat",
+          "heading": "Assam's Namghars and Rajasthan's Songs",
+          "body": "In Assam, Sankardev (1449–1568) created village Namghar prayer halls and monastic Satras where Ankiya Nat plays, Borgeet songs, and Sattriya dance united communities. In Rajasthan and Gujarat, Mirabai sang fearless bhajans challenging palace expectations, while Tulsidas composed the Awadhi Ramcharitmanas (1574).",
+          "glossaryTerms": ["Bhakti"],
+          "audioNarration": "In Assam, Sankardev (1449–1568) created village Namghar prayer halls and monastic Satras where Ankiya Nat plays, Borgeet songs, and Sattriya dance united communities. In Rajasthan and Gujarat, Mirabai sang fearless bhajans challenging palace expectations, while Tulsidas composed the Awadhi Ramcharitmanas (1574)."
+        },
+        {
+          "id": "c8p2c8-l2-lens1",
+          "kind": "artifact-lens",
+          "title": "Inspect Hampi's Courtly Synthesis & Music Heritage",
+          "plateId": "vijayanagara-lotus-mahal",
+          "intro": "Tap two pins on the Vijayanagara plate to explore multilingual patronage and Carnatic music foundations.",
+          "pins": [
+            {
+              "id": "pin-c8p2c8-lotus",
+              "x": 395,
+              "y": 295,
+              "label": "Multilingual Deccan Court",
+              "insight": "Vijayanagara courts sponsored Telugu, Kannada, and Sanskrit literature alongside Indo-Islamic architectural motifs.",
+              "examNote": "Krishnadevaraya himself authored the Telugu classic Amuktamalyada."
+            },
+            {
+              "id": "pin-c8p2c8-vithala",
+              "x": 635,
+              "y": 385,
+              "label": "Purandara Dasa & Carnatic Music",
+              "insight": "Haridasa composer Purandara Dasa systematised Carnatic ragas and beginner exercises still taught worldwide.",
+              "examNote": "Worked alongside contemporary Telugu composer Annamacharya."
+            }
+          ]
+        },
+        {
+          "id": "c8p2c8-l2-qc1",
+          "kind": "quick-check",
+          "question": "How did Sankardev's Namghars strengthen community life in 16th-century Assam?",
+          "options": [
+            "They served as shared village halls for choral singing (Borgeet), dance-drama (Ankiya Nat), and collective civic deliberation",
+            "They banned Assamese language performances",
+            "They functioned only as private royal forts"
+          ],
+          "answer": "They served as shared village halls for choral singing (Borgeet), dance-drama (Ankiya Nat), and collective civic deliberation",
+          "encouragingFeedback": "Spot on! Namghars remained vibrant centres of Assamese community life for centuries.",
+          "examPrecisionNote": "Sattriya, born in Sankardev's 15th–16th century Satras, is one of India's eight recognised classical dance forms."
+        }
+      ],
+      "retentionPrompt": "Assemble Sankardev's Assam note, compare 1604 world literature, and test the poet's language dilemma.",
+      "retentionCards": [
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c8p2c8-bf-02"
+        },
+        {
+          "type": "meanwhile-world",
+          "cardId": "c8p2c8-mw-01"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c8p2c8-dil-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c8p2c8-l2-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Sankardev's Satras and Namghars shaped Assamese Borgeet music, Ankiya Nat theatre, and Sattriya dance.",
+          "Mirabai's bhajans and Tulsidas's Awadhi Ramcharitmanas (1574) anchored northern regional devotional expression.",
+          "Vijayanagara's Purandara Dasa and Annamacharya laid enduring foundations for South Indian Carnatic music."
+        ],
+        "examPrecisionNote": "UPSC Art & Culture Key: Purandara Dasa (1484–1564) is celebrated as Sangita Pitamaha (grandfather of Carnatic music)."
+      }
+    },
+    {
+      "id": "c8p2c8-lesson-3",
+      "chapterId": "c8-p2-ch08-cultural-currents",
+      "grade": 8,
+      "slug": "cultural-currents-13th-17th-centuries",
+      "lessonIndex": 3,
+      "kind": "synthesis",
+      "title": "Chapter Synthesis Lab: Plural Voices & Living Heritage",
+      "subtitle": "Connecting 13th–17th century Bhakti-Sufi currents to modern regional identities",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1200–1700 CE",
+        "region": "Pan-Indian Subcontinent",
+        "yearsAgoLabel": "13th–17th Century CE",
+        "hookQuestion": "Why do songs written by medieval weavers, princesses, and mystics still echo in Indian homes five centuries later?"
+      },
+      "blocks": [
+        {
+          "id": "c8p2c8-l3-b1",
+          "kind": "story-beat",
+          "heading": "Vernacular Languages Built Shared Bridges",
+          "body": "Across five centuries, Marathi abhangs, Hindavi dohas, Kashmiri vakhs, Assamese Borgeet, and Carnatic kritis transformed India's cultural map. By pairing oral music with carefully curated pothi manuscripts like the 1604 Adi Granth, ordinary citizens shaped lasting ethics of dignity and hospitality.",
+          "glossaryTerms": ["Bhakti", "Sufi"],
+          "audioNarration": "Across five centuries, Marathi abhangs, Hindavi dohas, Kashmiri vakhs, Assamese Borgeet, and Carnatic kritis transformed India's cultural map. By pairing oral music with carefully curated pothi manuscripts like the 1604 Adi Granth, ordinary citizens shaped lasting ethics of dignity and hospitality."
+        },
+        {
+          "id": "c8p2c8-l3-flow1",
+          "kind": "cause-flow",
+          "title": "How Cultural Currents Transformed 13th–17th Century India",
+          "steps": [
+            {
+              "stage": "Cause",
+              "label": "Elite classical exclusivity",
+              "detail": "Formal Sanskrit and Persian scholarship remained distant from artisans, peasants, and women."
+            },
+            {
+              "stage": "Turning Point",
+              "label": "Vernacular song & khanqah-Namghar hubs",
+              "detail": "Poets set ethical teachings to living regional languages and popular musical ragas."
+            },
+            {
+              "stage": "Outcome",
+              "label": "Enduring regional literatures & canon",
+              "detail": "Marathi, Assamese, Hindi, Punjabi, Kannada, and Telugu traditions flourished into modern times."
+            }
+          ]
+        },
+        {
+          "id": "c8p2c8-l3-qc1",
+          "kind": "quick-check",
+          "question": "How can historians check whether a poem attributed to Kabir likely belonged to the early core tradition?",
+          "options": [
+            "By cross-checking whether it appears across independent early corpora like the Varanasi Bijak, 1604 Adi Granth, and Rajasthan Panchvani",
+            "By trusting only 21st-century social media posts",
+            "By discarding all pothi manuscripts before 1900"
+          ],
+          "answer": "By cross-checking whether it appears across independent early corpora like the Varanasi Bijak, 1604 Adi Granth, and Rajasthan Panchvani",
+          "encouragingFeedback": "Brilliant textual criticism! Independent cross-regional witnesses anchor historical authenticity.",
+          "examPrecisionNote": "Bridge forward: Class 9 ('Resistance and Resilience') explores how Guru Nanak's egalitarian spirit evolved into the 1699 Khalsa."
+        }
+      ],
+      "retentionPrompt": "Complete your Synthesis Lab with manuscript corroboration, scribe dilemma, and map pinpoint.",
+      "retentionCards": [
+        {
+          "type": "bias-decoder",
+          "cardId": "corrob-c8p2c8-01"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c8p2c8-dil-03"
+        },
+        {
+          "type": "route-weaver",
+          "customCard": {
+            "prompt": "Pinpoint Amritsar, where Guru Arjan Dev compiled the Adi Granth in 1604 CE.",
+            "basemap": "india-physical-relief",
+            "mode": "pinpoint",
+            "targetPointId": "pt-amritsar-1604",
+            "toleranceKm": 160,
+            "takeaway": "Amritsar became the archival home of the 1604 Adi Granth preserving multi-regional saint-poets.",
+            "examFact": "Included Sikh Gurus alongside Kabir, Namdev, Ravidas, and Baba Farid."
+          }
+        }
+      ],
+      "takeaway": {
+        "id": "c8p2c8-l3-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "13th–17th century Bhakti and Sufi traditions elevated spoken regional languages into enduring literary canons.",
+          "Khanqahs, Warkari walks, Namghars, and langars fostered inclusive community hospitality.",
+          "Cross-checking Bijak, Adi Granth (1604), and Panchvani manuscripts models rigorous source criticism."
+        ],
+        "examPrecisionNote": "Cross-Chapter Link: Connect these cultural currents to 'Resistance and Resilience' (Class 9) and 'A Journey Through Indian Architecture' (Class 8)."
+      }
+    }
+  ]
+}

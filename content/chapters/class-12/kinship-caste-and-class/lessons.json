@@ -1,0 +1,453 @@
+{
+  "chapterId": "c12-t03-kinship-caste-class",
+  "version": "2026-27.4",
+  "crossChapterLinks": [
+    {
+      "chapterId": "c12-t02-kings-farmers-towns",
+      "grade": 12,
+      "slug": "kings-farmers-and-towns",
+      "title": "Kings, Farmers and Towns",
+      "relation": "Connects Prabhavati Gupta's Vakataka land grant with Satavahana gotra practices and shreni guilds."
+    },
+    {
+      "chapterId": "c12-t01-bricks-beads-bones",
+      "grade": 12,
+      "slug": "bricks-beads-and-bones",
+      "title": "Bricks, Beads and Bones",
+      "relation": "Applies stratigraphic reasoning (B.B. Lal at Hastinapur) to test literary claims against soil layers."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c12-kcc-lesson-0",
+      "chapterId": "c12-t03-kinship-caste-class",
+      "grade": 12,
+      "slug": "kinship-caste-and-class",
+      "lessonIndex": 0,
+      "kind": "concept",
+      "title": "1,259 Manuscripts & One Dynamic Epic",
+      "subtitle": "How V.S. Sukthankar's BORI Critical Edition separated core verses from regional variants",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1919–1966 CE & c. 500 BCE–400 CE",
+        "region": "Pune (BORI) & Subcontinental Manuscript Libraries",
+        "yearsAgoLabel": "Edited 1919–1966",
+        "hookQuestion": "How do scholars find an epic's oldest core when palm-leaf copies from Kashmir and Kerala disagree?"
+      },
+      "blocks": [
+        {
+          "id": "c12-kcc-l0-b1",
+          "kind": "story-beat",
+          "heading": "The 47-Year Pune Collation",
+          "body": "In 1919, Sanskritist V.S. Sukthankar launched the Critical Edition of the Mahabharata at Pune's Bhandarkar Oriental Research Institute. Over forty-seven years, scholars compared 1,259 manuscripts across Sharada, Bengali, Devanagari, Telugu, and Malayalam scripts, filling nineteen volumes and over thirteen thousand pages.",
+          "glossaryTerms": ["Epigraphy"],
+          "audioNarration": "In 1919, Sanskritist V.S. Sukthankar launched the Critical Edition of the Mahabharata at Pune's Bhandarkar Oriental Research Institute. Over forty-seven years, scholars compared 1,259 manuscripts across Sharada, Bengali, Devanagari, Telugu, and Malayalam scripts, filling nineteen volumes and over thirteen thousand pages."
+        },
+        {
+          "id": "c12-kcc-l0-b2",
+          "kind": "story-beat",
+          "heading": "Footnotes Hold the History",
+          "body": "Scholars kept verses shared across regions in the main text while printing every local addition in critical footnotes—over half of every page. Historians now read the Mahabharata as a dynamic text evolving across a millennium from early suta oral tales to Brahmana didactic layers.",
+          "glossaryTerms": ["Painted Grey Ware"],
+          "audioNarration": "Scholars kept verses shared across regions in the main text while printing every local addition in critical footnotes—over half of every page. Historians now read the Mahabharata as a dynamic text evolving across a millennium from early suta oral tales to Brahmana didactic layers."
+        },
+        {
+          "id": "c12-kcc-l0-lens1",
+          "kind": "artifact-lens",
+          "title": "Test Epic Urban Claims Against Hastinapur's Dirt",
+          "plateId": "vedic-pgw-kashi-jar",
+          "intro": "Inspect B.B. Lal's 1951–52 Hastinapur excavations showing modest PGW dwellings beneath later NBPW towns.",
+          "pins": [
+            {
+              "id": "pin-c12-kcc-pgw",
+              "x": 240,
+              "y": 252,
+              "label": "Painted Grey Ware (Period II)",
+              "insight": "Wheel-thrown grey thalis painted in black manganese define the c. 1200–600 BCE Doab horizon excavated at Hastinapur.",
+              "examNote": "Period II houses were mud-brick or wattle-and-daub—proving grand palace imagery entered the epic in later centuries."
+            },
+            {
+              "id": "pin-c12-kcc-strata",
+              "x": 605,
+              "y": 270,
+              "label": "Three-Period Hastinapur Column",
+              "insight": "B.B. Lal mapped Period I (OCP), Period II (PGW, ended by Ganga flood erosion), and Period III (NBPW urban brick drains).",
+              "examNote": "Excavated in 1950–52; published in Ancient India No. 10–11 (1954–55)."
+            }
+          ]
+        },
+        {
+          "id": "c12-kcc-l0-voice1",
+          "kind": "primary-voice",
+          "speaker": "V.S. Sukthankar, Prolegomena to Adi Parvan",
+          "dateLabel": "1933 CE",
+          "originalQuote": "Common verses shared across northern and southern scripts preserve the earliest recoverable core, while the critical apparatus documents every regional expansion.",
+          "plainEnglish": "Comparing manuscripts from Kashmir to Kerala separates widespread core episodes from later local additions without erasing regional traditions.",
+          "whyItMatters": "Shows historians how to date layers inside oral-to-written epics instead of treating 100,000 verses as a single moment."
+        },
+        {
+          "id": "c12-kcc-l0-qc1",
+          "kind": "quick-check",
+          "question": "Why did B.B. Lal's 1951–52 excavations at Hastinapur make historians cautious about Mahabharata palace descriptions?",
+          "options": [
+            "Period II (PGW) layers revealed modest mud and wattle-and-daub homes, indicating grand urban imagery was added centuries later",
+            "Hastinapur contained only 19th-century railway bricks",
+            "Excavators proved the Mahabharata was composed in Latin"
+          ],
+          "answer": "Period II (PGW) layers revealed modest mud and wattle-and-daub homes, indicating grand urban imagery was added centuries later",
+          "encouragingFeedback": "Exact archaeological corroboration! Stratigraphy reveals when later urban prosperity coloured older stories.",
+          "examPrecisionNote": "CUET 314 Key: Narrative (story) sections date earlier than didactic (normative teaching) sections like the Shanti Parva."
+        }
+      ],
+      "retentionPrompt": "Spot the 1933 BORI anachronism and assemble the 1966 Critical Edition bulletin.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c12-kcc-tg-01"
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c12-kcc-bf-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c12-kcc-l0-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "BORI's 19-volume Critical Edition (1919–1966) collated 1,259 regional manuscripts while preserving variants in footnotes.",
+          "Historians distinguish earlier narrative (akhyana) cores from later didactic sections compiled up to c. 400 CE.",
+          "B.B. Lal's Hastinapur PGW excavations show modest early settlements beneath later urban literary imagery."
+        ],
+        "examPrecisionNote": "CUET 314 / UPSC Focus: Never mistake 4th-century CE didactic verses for literal material evidence of 1000 BCE."
+      }
+    },
+    {
+      "id": "c12-kcc-lesson-1",
+      "chapterId": "c12-t03-kinship-caste-class",
+      "grade": 12,
+      "slug": "kinship-caste-and-class",
+      "lessonIndex": 1,
+      "kind": "concept",
+      "title": "Patriliny, Gotra Rules & Satavahana Queens",
+      "subtitle": "Where Sanskrit Dharmashastra marriage norms met real royal inheritance and property access",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "c. 600 BCE–300 CE",
+        "region": "North India & Satavahana Deccan",
+        "yearsAgoLabel": "About 2,000 years ago",
+        "hookQuestion": "Why did Satavahana kings call themselves by their mothers' gotras if Sanskrit law books forbade it?"
+      },
+      "blocks": [
+        {
+          "id": "c12-kcc-l1-b1",
+          "kind": "story-beat",
+          "heading": "Ideal Rules in Sanskrit Treatises",
+          "body": "Brahmanical Dharmasutras and the Manusmriti promoted patriliny—tracing royal succession and land inheritance from father to son—and Kanyadana marriage outside one's Gotra. Texts listed eight marriage forms, praising four while acknowledging social practices they disapproved of, and reserving paternal property for sons while granting women Stridhana gifts.",
+          "glossaryTerms": ["Gotra"],
+          "audioNarration": "Brahmanical Dharmasutras and the Manusmriti promoted patriliny—tracing royal succession and land inheritance from father to son—and Kanyadana marriage outside one's Gotra. Texts listed eight marriage forms, praising four while acknowledging social practices they disapproved of, and reserving paternal property for sons while granting women Stridhana gifts."
+        },
+        {
+          "id": "c12-kcc-l1-b2",
+          "kind": "story-beat",
+          "heading": "Deccan Caves Complicate the Script",
+          "body": "Nasik cave inscriptions shatter simple stereotypes. Satavahana kings used metronymics like Gotamiputa Satakani, and several queens retained their natal father's Gotra rather than taking their husband's—with some marrying inside the same Gotra. Yet royal succession remained patrilineal, showing hybrid practice rather than blind conformity.",
+          "glossaryTerms": ["Gotra", "Epigraphy"],
+          "audioNarration": "Nasik cave inscriptions shatter simple stereotypes. Satavahana kings used metronymics like Gotamiputa Satakani, and several queens retained their natal father's Gotra rather than taking their husband's—with some marrying inside the same Gotra. Yet royal succession remained patrilineal, showing hybrid practice rather than blind conformity."
+        },
+        {
+          "id": "c12-kcc-l1-flow1",
+          "kind": "cause-flow",
+          "title": "Normative Law vs. Regional Kinship Practice",
+          "steps": [
+            {
+              "stage": "Cause",
+              "label": "Urban Trade & New Ruling Elites",
+              "detail": "Expanding towns and non-Vedic kingdoms challenged early Brahmanical social boundaries from c. 500 BCE."
+            },
+            {
+              "stage": "Turning Point",
+              "label": "Codification of Dharmashastras",
+              "detail": "Scholars wrote Sanskrit manuals claiming universal validity for four varnas, gotra exogamy, and patriliny."
+            },
+            {
+              "stage": "Outcome",
+              "label": "Negotiated Regional Diversity",
+              "detail": "Satavahana metronymics, Draupadi's polyandry debate, and Prabhavati Gupta's charter show norms were constantly adapted."
+            }
+          ]
+        },
+        {
+          "id": "c12-kcc-l1-qc1",
+          "kind": "quick-check",
+          "question": "According to the Manusmriti, what was 'Stridhana'?",
+          "options": [
+            "Gifts received by a woman at marriage, which she could control and pass to her children without her husband's claim",
+            "Taxes paid by silk-weaver guilds to Gupta governors",
+            "Royal copper plates confiscated from temples"
+          ],
+          "answer": "Gifts received by a woman at marriage, which she could control and pass to her children without her husband's claim",
+          "encouragingFeedback": "Accurate legal distinction! Stridhana offered limited movable property rights even when paternal land went to sons.",
+          "examPrecisionNote": "UPSC Prelims Trap: Manusmriti recognised Stridhana yet warned women against hoarding family property without husband permission—while royal women like Prabhavati Gupta bypassed land limits."
+        }
+      ],
+      "retentionPrompt": "Decode Satavahana Nasik evidence and sync 2nd-century CE Deccan trade.",
+      "retentionCards": [
+        {
+          "type": "bias-decoder",
+          "cardId": "corr-c12-t3-01"
+        },
+        {
+          "type": "meanwhile-world",
+          "cardId": "c12-kcc-mw-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c12-kcc-l1-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Dharmasutras and the Manusmriti idealised patriliny, gotra exogamy, and son-focused land inheritance.",
+          "Satavahana inscriptions at Nasik show metronymics and natal gotra retention alongside patrilineal succession.",
+          "Epigraphic deeds and debates around Draupadi's polyandry demonstrate regional plurality beneath Brahmanical ideals."
+        ],
+        "examPrecisionNote": "CUET 314 Key: Gotra rules required women to adopt their husband's gotra and prohibited same-gotra marriage—rules Satavahana queens frequently broke."
+      }
+    },
+    {
+      "id": "c12-kcc-lesson-2",
+      "chapterId": "c12-t03-kinship-caste-class",
+      "grade": 12,
+      "slug": "kinship-caste-and-class",
+      "lessonIndex": 2,
+      "kind": "concept",
+      "title": "Varna Ideals, Jati Guilds & Exclusion",
+      "subtitle": "Reading Mandasor silk weavers, Buddhist debates, and Faxian's observations on social hierarchy",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "c. 500 BCE–7th Century CE",
+        "region": "Mandasor, Kashi & North India",
+        "yearsAgoLabel": "About 1,600 years ago",
+        "hookQuestion": "How did silk weavers from Gujarat become temple builders, soldiers, and astronomers in Madhya Pradesh?"
+      },
+      "blocks": [
+        {
+          "id": "c12-kcc-l2-b1",
+          "kind": "story-beat",
+          "heading": "Four Varnas, Countless Jatis",
+          "body": "While Dharmashastras fixed four birth-based Varnas, real society multiplied into innumerable Jatis whenever new forest or craft communities entered agrarian networks. The 473 CE Mandasor inscription records silk weavers migrating from Lata to Dashapura, sharing one Shreni guild identity even as members branched into archery and astronomy.",
+          "glossaryTerms": ["Janapada"],
+          "audioNarration": "While Dharmashastras fixed four birth-based Varnas, real society multiplied into innumerable Jatis whenever new forest or craft communities entered agrarian networks. The 473 CE Mandasor inscription records silk weavers migrating from Lata to Dashapura, sharing one Shreni guild identity even as members branched into archery and astronomy."
+        },
+        {
+          "id": "c12-kcc-l2-b2",
+          "kind": "story-beat",
+          "heading": "Critiques and Harsh Exclusion",
+          "body": "Early Buddhist dialogues like the Majjhima Nikaya argued wealth and conduct—not birth—shaped social relations, while Tamil Sangam poems praised generous chiefs regardless of lineage. Yet exclusion hardened at the bottom: Chinese pilgrims Faxian (5th c.) and Xuanzang (7th c.) witnessed chandalas forced outside town walls.",
+          "glossaryTerms": ["Sangam"],
+          "audioNarration": "Early Buddhist dialogues like the Majjhima Nikaya argued wealth and conduct—not birth—shaped social relations, while Tamil Sangam poems praised generous chiefs regardless of lineage. Yet exclusion hardened at the bottom: Chinese pilgrims Faxian (5th c.) and Xuanzang (7th c.) witnessed chandalas forced outside town walls."
+        },
+        {
+          "id": "c12-kcc-l2-lens1",
+          "kind": "artifact-lens",
+          "title": "Inspect Guild & Collective Patronage Records",
+          "plateId": "sanchi-torana",
+          "intro": "Examine how merchant and artisan guilds funded monuments and documented collective social identity.",
+          "pins": [
+            {
+              "id": "pin-c12-kcc-votive",
+              "x": 644,
+              "y": 390,
+              "label": "Artisan & Guild Patronage",
+              "insight": "Over 630 votive records at Sanchi and the Mandasor weavers' inscription demonstrate organised craft groups holding collective wealth.",
+              "examNote": "Non-Kshatriya dynasties like Shakas, Kushanas, and Satavahanas also gained kingship despite strict varna theory."
+            }
+          ]
+        },
+        {
+          "id": "c12-kcc-l2-map1",
+          "kind": "map-story",
+          "title": "Stratified Texts, Caves & Guild Trails",
+          "basemap": "india-physical-relief",
+          "intro": "Locate Hastinapur, Kashi, Nasik, Pune (BORI), and the Lata–Mandasor silk-weavers migration.",
+          "layers": [
+            {
+              "id": "kinship-sites",
+              "label": "Epigraphic & Textual Centres",
+              "caption": "From Hastinapur and Kashi in the Ganga basin to Nasik, Mandasor, and BORI Pune.",
+              "showRivers": true,
+              "showPoints": true,
+              "showRoutes": true
+            }
+          ],
+          "points": [
+            {
+              "id": "mp-c12-hastinapur",
+              "name": "Hastinapur (Meerut, UP)",
+              "lat": 29.158,
+              "lon": 78.021,
+              "category": "settlement",
+              "era": "PGW to NBPW",
+              "year": -900,
+              "description": "B.B. Lal's 1950–52 excavation comparing Period II PGW houses against epic urban descriptions."
+            },
+            {
+              "id": "mp-c12-nasik",
+              "name": "Nasik (Pandavleni Caves)",
+              "lat": 19.941,
+              "lon": 73.749,
+              "category": "inscription",
+              "era": "Satavahana",
+              "year": 130,
+              "description": "Cave records documenting Satavahana metronymics and natal gotra retention."
+            },
+            {
+              "id": "mp-c12-mandasor",
+              "name": "Mandasor (Dashapura, MP)",
+              "lat": 24.073,
+              "lon": 75.07,
+              "category": "inscription",
+              "era": "Gupta Era",
+              "year": 473,
+              "description": "437/473 CE stone record of Lata silk-weavers guild building a Sun temple."
+            },
+            {
+              "id": "mp-c12-pune-bori",
+              "name": "Pune (BORI)",
+              "lat": 18.518,
+              "lon": 73.829,
+              "category": "monument",
+              "era": "1919–1966 CE",
+              "year": 1919,
+              "description": "Home of the 19-volume Mahabharata Critical Edition."
+            }
+          ],
+          "routes": [
+            {
+              "id": "rt-c12-lata-mandasor",
+              "name": "Lata to Mandasor Silk-Weavers Corridor",
+              "kind": "overland",
+              "coordinates": [
+                [72.831, 21.17],
+                [75.07, 24.073]
+              ],
+              "era": "5th Century CE",
+              "commodities": ["Silk Cloth"],
+              "description": "Migration path of Lata weavers recorded in the Dashapura Sun temple inscription."
+            }
+          ]
+        },
+        {
+          "id": "c12-kcc-l2-qc1",
+          "kind": "quick-check",
+          "question": "Why did the number of jatis stay open-ended even though Brahmanical texts insisted there were only four varnas?",
+          "options": [
+            "New occupational groups and forest communities like Nishadas were folded into jatis without altering the fourfold varna theory",
+            "Jatis were abolished by the Satavahana kings",
+            "Every citizen belonged to the same single jati"
+          ],
+          "answer": "New occupational groups and forest communities like Nishadas were folded into jatis without altering the fourfold varna theory",
+          "encouragingFeedback": "Exact social history! Jati functioned as a flexible category absorbing diverse guilds and communities.",
+          "examPrecisionNote": "CUET 314 / UPSC Key: Distinguish Varna (4 theoretical categories) from Jati (countless birth/occupational groups), and note non-Kshatriya dynasties like Shakas (mlecchas) and Mauryas."
+        }
+      ],
+      "retentionPrompt": "Catch the Mandasor guild anachronism and sync Faxian's 5th-century CE observations.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c12-kcc-tg-02"
+        },
+        {
+          "type": "meanwhile-world",
+          "cardId": "c12-kcc-mw-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c12-kcc-l2-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Unlike the fixed fourfold varna schema, jatis expanded continuously to accommodate guilds and regional communities.",
+          "The 5th-century Mandasor inscription proves silk-weaver guild members diversified professions while sustaining shared identity.",
+          "Buddhist texts critiqued birth privilege, while Faxian and Xuanzang recorded entrenched exclusion faced by chandalas."
+        ],
+        "examPrecisionNote": "UPSC Prelims Anchor: Purananuru Tamil anthologies highlight status tied to generosity and hospitality rather than strictly northern varna rules."
+      }
+    },
+    {
+      "id": "c12-kcc-lesson-3",
+      "chapterId": "c12-t03-kinship-caste-class",
+      "grade": 12,
+      "slug": "kinship-caste-and-class",
+      "lessonIndex": 3,
+      "kind": "synthesis",
+      "title": "Synthesis Lab: Reading Texts Against Archaeology",
+      "subtitle": "Evaluating who wrote Sanskrit treatises, whose voices survive, and how historians handle contradictions",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "c. 600 BCE–600 CE & Modern Indology",
+        "region": "Hastinapur, Nasik, Mandasor & Pune",
+        "yearsAgoLabel": "Across 1,200 years of transmission",
+        "hookQuestion": "How do historians read an epic without either dismissing it as fiction or treating it as literal journalism?"
+      },
+      "blocks": [
+        {
+          "id": "c12-kcc-l3-b1",
+          "kind": "story-beat",
+          "heading": "Six Questions for Every Text",
+          "body": "To read the Mahabharata or Manusmriti like a Class 12 historian, examine language, textual genre, authorial perspective, intended audience, and approximate date. Pairing Sanskrit norms with Pali dialogues, Satavahana stone caves, and B.B. Lal's Hastinapur trenches exposes both enduring values and constant social negotiation.",
+          "glossaryTerms": ["Painted Grey Ware", "Gotra"],
+          "audioNarration": "To read the Mahabharata or Manusmriti like a Class 12 historian, examine language, textual genre, authorial perspective, intended audience, and approximate date. Pairing Sanskrit norms with Pali dialogues, Satavahana stone caves, and B.B. Lal's Hastinapur trenches exposes both enduring values and constant social negotiation."
+        },
+        {
+          "id": "c12-kcc-l3-voice1",
+          "kind": "primary-voice",
+          "speaker": "Majjhima Nikaya (Madhura Sutta Dialogue)",
+          "dateLabel": "c. 3rd–1st Century BCE",
+          "originalQuote": "If a Shudra grows wealthy, Brahmana, Kshatriya, and Vaishya alike will rise before him and work in his household for wages—wealth, not birth, commands service.",
+          "plainEnglish": "An early Buddhist dialogue challenges Brahmanical birth supremacy by pointing to economic reality in towns and estates.",
+          "whyItMatters": "Demonstrates that non-Brahmanical traditions openly questioned varna hierarchy centuries before modern social critiques."
+        },
+        {
+          "id": "c12-kcc-l3-qc1",
+          "kind": "quick-check",
+          "question": "Why does Draupadi's polyandry episode in the Mahabharata interest social historians?",
+          "options": [
+            "Multiple explanations offered by later compilers show polyandry shocked later norms yet survived inside the older core narrative",
+            "It proves every Indian village practised polyandry continuously until 1950",
+            "It was invented by V.S. Sukthankar in 1933"
+          ],
+          "answer": "Multiple explanations offered by later compilers show polyandry shocked later norms yet survived inside the older core narrative",
+          "encouragingFeedback": "Sharp textual-criticism reading! Competing justifications inside an epic signal shifting social customs across centuries.",
+          "examPrecisionNote": "NCERT Source Criticism Checklist: Language (Sanskrit vs. Prakrit/Pali), Type (narrative vs. didactic), Author/Patron, Audience, Date & Place."
+        }
+      ],
+      "retentionPrompt": "Test Hastinapur archaeology against epic prose, order timelines, and weigh BORI editorial choices.",
+      "retentionCards": [
+        {
+          "type": "bias-decoder",
+          "cardId": "corr-c12-t3-02"
+        },
+        {
+          "type": "stratigraphy-dig",
+          "cardId": "strata-01"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c12-kcc-dil-01"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c12-kcc-dil-03"
+        }
+      ],
+      "takeaway": {
+        "id": "c12-kcc-l3-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Historians interrogate every ancient text across language, genre, author, audience, and compilation date.",
+          "Reading Sanskrit treatises alongside Satavahana caves, Mandasor guilds, and Pali dialogues uncovers lived social diversity.",
+          "B.B. Lal's Hastinapur stratigraphy proves oral epics layered later urban worlds onto simpler early settlements."
+        ],
+        "examPrecisionNote": "Cross-Chapter Link: Connect Hastinapur PGW stratigraphy with Class 12 Theme 1 archaeology and Mandasor shrenis with Theme 2 guilds."
+      }
+    }
+  ]
+}

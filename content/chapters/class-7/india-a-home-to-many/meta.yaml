@@ -1,0 +1,47 @@
+id: c7-p2-ch05-home-to-many
+slug: india-a-home-to-many
+grade: 7
+book: "Exploring Society: India and Beyond (Part 2)"
+chapterNumber: "Part 2 Ch. 5"
+title: "India, a Home to Many"
+subtitle: "Coastal Copper Charters, Maritime Diasporas & Cultural Pluralism"
+theme: "Our Cultural Heritage and Knowledge Traditions"
+era: "Early Historic to Early Modern Exchange (c. 1st–17th Century CE)"
+yearRange: [100, 1700]
+region: "Malabar, Konkan, Gujarat & Pan-Indian Corridors"
+syllabus_track: ncf_se_2026
+edition_status: active
+competencies:
+  - NCF-C2.3
+  - SEIXAS-PERSPECTIVES
+archetypes:
+  - source-detective
+  - retrieval
+bigSixFocus:
+  - perspective
+  - evidence
+  - continuity_change
+plateIds:
+  - kabir-bhakti-manuscript
+  - chola-nataraja-bronze
+citations:
+  - title: "Cochin Jewish Copper Plates of Bhaskara Ravi Varman (c. 1000 CE) & Tharisapalli Plates of 849 CE"
+    authorOrBody: "E. Hultzsch / T. A. Gopinatha Rao"
+    archiveOrPublisher: "Epigraphia Indica Vol. III (1894–95) & Travancore Archaeological Series Vol. II (1916)"
+    yearOrEdition: "1894–95 / 1916"
+    url: "https://asi.nic.in/"
+  - title: "A Survey of Kerala History (Malabar Guilds, Tharisapalli & Cochin Charters)"
+    authorOrBody: "A. Sreedhara Menon"
+    archiveOrPublisher: "DC Books / Sahitya Pravarthaka"
+    yearOrEdition: "1967 / rev."
+    url: "https://indianculture.gov.in/"
+  - title: "The Parsis of India: Preservation of Identity in Bombay City (incl. Qissa-i Sanjan)"
+    authorOrBody: "Jesse S. Palsetia"
+    archiveOrPublisher: "Brill"
+    yearOrEdition: "2001"
+    url: "https://archive.org/"
+estimatedMinutes: 25
+examTags:
+  - NCF-SE-2026
+  - Middle-Stage
+  - Pluralism-Heritage

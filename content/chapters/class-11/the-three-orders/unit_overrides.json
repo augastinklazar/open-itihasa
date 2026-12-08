@@ -1,0 +1,194 @@
+{
+  "chapterId": "c11-t04-three-orders",
+  "sparkHook": "How did heavy iron ploughs, padded horse-collars, cathedral towns, and the 1347 Black Death unravel Europe's Three Orders from the soil upward?",
+  "eraTag": "9th–16th Century CE",
+  "crossLinks": [
+    {
+      "chapterId": "c11-t03-nomadic-empires",
+      "grade": 11,
+      "slug": "nomadic-empires",
+      "title": "Nomadic Empires",
+      "relation": "Shows how 14th-century Eurasian trade routes connected Mongol lands to European markets and the 1347 plague."
+    },
+    {
+      "chapterId": "c11-t05-changing-cultural-traditions",
+      "grade": 11,
+      "slug": "changing-cultural-traditions",
+      "title": "Changing Cultural Traditions",
+      "relation": "Traces how medieval guild towns like Florence birthed Renaissance humanism and print."
+    }
+  ],
+  "timeGlitches": [
+    {
+      "id": "c11-ord-tg-01",
+      "statement": "In 1100 CE, French peasants tilled heavy clay soils with diesel tractors supplied by the Abbey of Cluny.",
+      "glitchToken": "diesel tractors",
+      "correction": "Eleventh-century peasants adopted heavy iron-tipped ploughs pulled by horses fitted with padded shoulder harnesses.",
+      "eraLabel": "c. 1100 CE",
+      "takeaway": "Iron ploughshares, horse-collars, and three-field rotation drove medieval European farm growth.",
+      "examFact": "Warm medieval climate (11th–13th c.) combined with better ploughs and watermills to raise population.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c11-ord-tg-02",
+      "statement": "In 1302 CE, French King Philip IV banned townspeople from attending the Estates General.",
+      "glitchToken": "banned townspeople from attending",
+      "correction": "In 1302 CE, Philip IV summoned representatives of the Third Estate (town burghers) alongside clergy and nobles.",
+      "eraLabel": "1302 CE",
+      "takeaway": "The 1302 Estates General reflected the growing financial weight of European towns and merchants.",
+      "examFact": "Guild towns emerged as a 'fourth order' outside classic feudal landlord-serf categories.",
+      "bigSixTag": "continuity_change"
+    }
+  ],
+  "dominoChains": [
+    {
+      "id": "c11-ord-dc-01",
+      "title": "Plough Innovation Fuels Urban Guilds",
+      "cause": "Heavy iron ploughs and three-field rotation raise grain and legume harvests",
+      "catalyst": "Growing population seeks markets beyond self-sufficient manors",
+      "consequence": "Chartered towns and craft guilds expand as a 'fourth order'",
+      "distractors": [
+        "All European cities close their gates until 1700",
+        "Nobles abolish castles and farm wheat themselves"
+      ],
+      "takeaway": "Rising agricultural surpluses financed cathedral towns, merchant fairs, and guild charters.",
+      "examFact": "By 1300, towns across Flanders, France, and northern Italy relied on silver money and guild rules.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c11-ord-dc-02",
+      "title": "The 1347 Black Death Shifts Rural Power",
+      "cause": "Little Ice Age famines weaken European nutrition after 1315",
+      "catalyst": "Black Death (1347–50) kills 20–33% of Europe's population",
+      "consequence": "Acute labour scarcity lets peasants demand cash wages and resist serfdom",
+      "distractors": [
+        "Serfdom spreads unconditionally across every English city",
+        "Population doubles between 1347 and 1352"
+      ],
+      "takeaway": "Demographic collapse undermined unpaid manorial labour in Western Europe despite wage-cap statutes.",
+      "examFact": "Peasant uprisings erupted in Flanders (1323), France (1358 Jacquerie), and England (1381).",
+      "bigSixTag": "cause_consequence"
+    }
+  ],
+  "meanwhileWorld": [
+    {
+      "id": "c11-ord-mw-01",
+      "anchorTitle": "Abbey of Cluny & Feudal Consolidation",
+      "anchorYearLabel": "10th–11th Century CE",
+      "anchorRegion": "Burgundy / Western Europe",
+      "prompt": "Around 985–1044 CE, as Cluny expanded monasteries in France, what flourished in South India?",
+      "contemporaryMatch": "The Chola Empire builds Brihadisvara at Thanjavur and casts lost-wax bronzes",
+      "distractors": [
+        "Cowasjee Davar opens Bombay's first steam cotton mill",
+        "831 deputies meet in Frankfurt's Paulskirche",
+        "Uruk scribes invent proto-cuneiform tablets"
+      ],
+      "takeaway": "Both medieval Europe and Chola South India anchored rural agrarian gifts inside major stone temple/abbey institutions.",
+      "examFact": "While Chola sabhas governed Kaveri irrigation, European monasteries administered manors and tithes.",
+      "bigSixTag": "continuity_change"
+    },
+    {
+      "id": "c11-ord-mw-02",
+      "anchorTitle": "Estates General (1302) & 14th-Century Crisis",
+      "anchorYearLabel": "1302–1350 CE",
+      "anchorRegion": "France & England",
+      "prompt": "In the early 1300s, as European towns and monarchs clashed over taxes, what unfolded in South Asia?",
+      "contemporaryMatch": "Alauddin Khalji's Delhi Sultanate reforms market prices and Harihara I founds Vijayanagara (1336)",
+      "distractors": [
+        "Augustus proclaims the Roman Principate",
+        "Mahatma Gandhi leads the 1930 Dandi Salt March",
+        "Gutenberg prints the 42-line Bible in Mainz"
+      ],
+      "takeaway": "The 14th century saw intense state fiscal experimentation across Europe, Delhi, and the Deccan.",
+      "examFact": "Ibn Battuta's travels in the 1330s–1340s recorded both Delhi Sultanate cities and the Black Death in West Asia.",
+      "bigSixTag": "perspective"
+    }
+  ],
+  "broadsheetForges": [
+    {
+      "id": "c11-ord-bf-01",
+      "prompt": "Assemble the 1302 Paris royal assembly notice.",
+      "correctHeadline": "King Philip IV Summons Three Estates to Paris Assembly",
+      "correctLocation": "Paris, Kingdom of France",
+      "correctQuote": "Clergy, nobles, and urban burghers meet to weigh royal taxation and sovereignty.",
+      "headlineDistractors": [
+        "Genghis Khan Convenes Onon River Quriltai",
+        "Caracalla Issues Constitutio Antoniniana"
+      ],
+      "locationDistractors": [
+        "Karakorum Steppe Capital",
+        "Arikamedu, Coromandel Coast"
+      ],
+      "quoteDistractors": [
+        "Decimal tuman regiments united nomadic clans.",
+        "Twin-handled wine jars docked at South Indian ports."
+      ],
+      "takeaway": "Summoning town delegates in 1302 showed monarchs could no longer ignore urban merchants.",
+      "examFact": "The 1302 Estates General became a key precedent in French constitutional history.",
+      "bigSixTag": "significance"
+    },
+    {
+      "id": "c11-ord-bf-02",
+      "prompt": "Assemble the 1381 post-plague social unrest dispatch.",
+      "correctHeadline": "Rural Villagers Protest Poll Taxes and Wage Caps After Black Death",
+      "correctLocation": "London & Kentish Villages, England",
+      "correctQuote": "Scarce farm labour refuses return to unpaid medieval serf obligations.",
+      "headlineDistractors": [
+        "Zollverein Abolishes German Tariff Walls",
+        "Wang Jie Stamps Tang Woodblock Scroll"
+      ],
+      "locationDistractors": [
+        "Dunhuang Cave 17, China",
+        "Bretton Woods, New Hampshire"
+      ],
+      "quoteDistractors": [
+        "Mulberry sheets carried seven joined sutra columns.",
+        "Forty-four nations agreed on pegged exchange rates."
+      ],
+      "takeaway": "Post-1347 demographic scarcity permanently weakened unpaid serfdom in Western Europe.",
+      "examFact": "Despite royal suppression in 1381, cash wages and tenant leases replaced most serfdom in England.",
+      "bigSixTag": "cause_consequence"
+    }
+  ],
+  "dilemmaCards": [
+    {
+      "id": "c11-ord-dil-01",
+      "roleTitle": "1150 Manor Steward",
+      "scenario": "Continuous two-crop planting is exhausting wheat soil while oxen plod slowly. How do you modernise the village manor?",
+      "leftChoice": "Switch to three-field rotation with iron ploughs and horse-collars",
+      "rightChoice": "Keep ploughing every strip twice a year with wooden scratch-ploughs",
+      "leftEffects": { "legitimacy": 12, "treasury": 14, "stability": 14 },
+      "rightEffects": { "legitimacy": -8, "treasury": -14, "stability": -10 },
+      "historicalPath": "left",
+      "takeaway": "Leaving one-third fallow and adding nitrogen-fixing legumes transformed medieval European yields.",
+      "examFact": "Higher protein from peas and beans also improved medieval rural health and population growth.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c11-ord-dil-02",
+      "roleTitle": "1240 Guild Town Mayor",
+      "scenario": "Runaway serfs from neighbouring baronies offer skilled weaving labour in your town. Do you hand them back or defend your charter?",
+      "leftChoice": "Uphold the one-year-and-a-day residency charter granting civic freedom",
+      "rightChoice": "Surrender all migrant artisans back to rural lords",
+      "leftEffects": { "legitimacy": 16, "treasury": 12, "stability": 10 },
+      "rightEffects": { "legitimacy": -16, "treasury": -12, "stability": -10 },
+      "historicalPath": "left",
+      "takeaway": "'Town air makes free' turned chartered European cities into magnets for artisan mobility.",
+      "examFact": "Merchants and craft guilds formed a self-governing fourth order inside medieval cities.",
+      "bigSixTag": "continuity_change"
+    },
+    {
+      "id": "c11-ord-dil-03",
+      "roleTitle": "1352 Estate Landlord",
+      "scenario": "After the Black Death, villagers refuse old unpaid week-work and demand higher cash wages. How do you keep fields planted?",
+      "leftChoice": "Negotiate fixed cash leases and paid day-wages with surviving tenants",
+      "rightChoice": "Leave fields empty while arresting workers under rigid wage-freeze laws",
+      "leftEffects": { "legitimacy": 12, "treasury": 10, "stability": 14 },
+      "rightEffects": { "legitimacy": -14, "treasury": -14, "stability": -16 },
+      "historicalPath": "left",
+      "takeaway": "Bargaining for cash rents steadily dismantled Western European serfdom after 1347.",
+      "examFact": "By contrast, landlords in parts of Eastern Europe later tightened serf controls.",
+      "bigSixTag": "perspective"
+    }
+  ]
+}

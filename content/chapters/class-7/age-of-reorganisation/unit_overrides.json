@@ -1,0 +1,194 @@
+{
+  "chapterId": "c7-p1-ch06-age-of-reorganisation",
+  "sparkHook": "Why did Indo-Greek envoys raise pillars in Vidisha, Roman ships unload wine at Arikamedu, and Chola engineers dam the Kaveri after 185 BCE?",
+  "eraTag": "c. 185 BCE – 300 CE",
+  "crossLinks": [
+    {
+      "chapterId": "c7-p1-ch05-rise-of-empires",
+      "grade": 7,
+      "slug": "rise-of-empires",
+      "title": "The Rise of Empires",
+      "relation": "Shows how regional kingdoms adapted Mauryan trunk roads, dams, and stone carving traditions."
+    },
+    {
+      "chapterId": "c7-p1-ch07-gupta-era",
+      "grade": 7,
+      "slug": "the-gupta-era",
+      "title": "The Gupta Era: An Age of Tireless Creativity",
+      "relation": "Traces how Kushan-Satavahana guilds and Sanskrit epigraphy paved the way for Gupta classicism."
+    }
+  ],
+  "timeGlitches": [
+    {
+      "id": "c7-reorg-tg-01",
+      "statement": "Around 150 CE, Shaka ruler Rudradaman I repaired Sudarshana Lake using reinforced concrete poured from railway mixers.",
+      "glitchToken": "reinforced concrete poured from railway mixers",
+      "correction": "Rudradaman's engineers rebuilt the breached stone-and-earth embankment using dressed stone blocks and local labour.",
+      "eraLabel": "150 CE",
+      "takeaway": "Ancient dams like Sudarshana Lake and Kallanai relied on skilled stone masonry, not modern concrete.",
+      "examFact": "Rudradaman's 150 CE Junagadh inscription is among the earliest extensive records in classical Sanskrit prose.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c7-reorg-tg-02",
+      "statement": "In 113 BCE, Indo-Greek envoy Heliodorus carved his Besnagar pillar in ancient Egyptian hieroglyphs.",
+      "glitchToken": "ancient Egyptian hieroglyphs",
+      "correction": "Heliodorus inscribed his dedication to Vasudeva in spoken Prakrit using the Indian Brahmi script.",
+      "eraLabel": "c. 113 BCE",
+      "takeaway": "Heliodorus adopted Indian Prakrit language and Brahmi script for his Vidisha pillar.",
+      "examFact": "Heliodorus arrived from the court of Indo-Greek King Antialcidas of Taxila.",
+      "bigSixTag": "perspective"
+    }
+  ],
+  "dominoChains": [
+    {
+      "id": "c7-reorg-dc-01",
+      "title": "Monsoon Winds Power Sangam Ports",
+      "cause": "Sailors master seasonal southwest and northeast monsoon wind reversals",
+      "catalyst": "Mediterranean merchant ships sail straight from the Red Sea to Muziris and Arikamedu",
+      "consequence": "Black pepper, pearls, and cotton bring Roman gold and wine amphorae to South India",
+      "distractors": [
+        "Sangam poets outlaw maritime trade with foreign sailors",
+        "Kaveri river ports dry up permanently"
+      ],
+      "takeaway": "Monsoon navigation turned Chera, Chola, and Pandya ports into hubs of Indo-Roman exchange.",
+      "examFact": "Tamil Sangam poetry describes Yavana (Mediterranean) ships arriving with gold and returning laden with pepper.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c7-reorg-dc-02",
+      "title": "Guild Wealth Keeps Stone Art Alive",
+      "cause": "Mauryan central authority fragments into regional kingdoms after 185 BCE",
+      "catalyst": "Urban merchant and artisan guilds prosper along trunk highways",
+      "consequence": "Collectives like Vidisha's ivory-carvers finance Sanchi's carved stone gateways",
+      "distractors": [
+        "All stone carving stops until 1800 CE",
+        "Guilds abandon trade routes for isolated caves"
+      ],
+      "takeaway": "Independent craft guilds sustained monumental architecture even without a single subcontinental empire.",
+      "examFact": "Hundreds of short Brahmi votive labels at Sanchi and Bharhut record everyday citizen gifts.",
+      "bigSixTag": "continuity_change"
+    }
+  ],
+  "meanwhileWorld": [
+    {
+      "id": "c7-reorg-mw-01",
+      "anchorTitle": "Kushan Empire & Indo-Roman Monsoon Sea Trade",
+      "anchorYearLabel": "1st–2nd Century CE",
+      "anchorRegion": "India & Silk Road",
+      "prompt": "During the 1st–2nd centuries CE, while Kushans linked India to Central Asia, what two empires anchored Eurasia's ends?",
+      "contemporaryMatch": "The Roman Empire in the Mediterranean and the Han Dynasty in China",
+      "distractors": [
+        "The Maratha Confederacy at Raigad",
+        "Harappan guilds at Lothal dockyard",
+        "Meiji railway engineers in Tokyo"
+      ],
+      "takeaway": "Kushan India and Sangam ports sat at the crossroads between Han China and Imperial Rome.",
+      "examFact": "Kushan gold dinars matched Roman aureus weight standards to ease trans-Eurasian trade.",
+      "bigSixTag": "significance"
+    },
+    {
+      "id": "c7-reorg-mw-02",
+      "anchorTitle": "Karikala Chola's Kallanai Dam on the Kaveri",
+      "anchorYearLabel": "c. 2nd Century CE",
+      "anchorRegion": "Kaveri Delta, Tamilakam",
+      "prompt": "Around the 2nd century CE, as Chola engineers built Kallanai across the Kaveri, what water feats happened in Rome?",
+      "contemporaryMatch": "Roman engineers build stone aqueducts and arches across Italy, Gaul, and Spain",
+      "distractors": [
+        "Sumerians press proto-cuneiform onto Uruk clay",
+        "James Prinsep deciphers Brahmi in Calcutta",
+        "Mahatma Gandhi walks from Sabarmati to Dandi"
+      ],
+      "takeaway": "Second-century CE Tamilakam and Rome both showcased durable stone hydraulic engineering.",
+      "examFact": "Kallanai's unmortared stone core diverted Kaveri floodwaters across the Thanjavur delta.",
+      "bigSixTag": "continuity_change"
+    }
+  ],
+  "broadsheetForges": [
+    {
+      "id": "c7-reorg-bf-01",
+      "prompt": "Assemble the 150 CE engineering bulletin from Gujarat.",
+      "correctHeadline": "Junagadh Dam Rebuilt Without Extra Taxes After Fierce Storm",
+      "correctLocation": "Girnar / Junagadh, Saurashtra",
+      "correctQuote": "Rudradaman's royal treasury funded engineers to restore Sudarshana Lake.",
+      "headlineDistractors": [
+        "British East India Company Enforces Sunset Law",
+        "Dholavira Opens Sixteen Island Reservoirs"
+      ],
+      "locationDistractors": [
+        "Pataliputra Wharf, Bihar",
+        "Mainz Print Shop, Rhineland"
+      ],
+      "quoteDistractors": [
+        "Ten gypsum signs hung above the North Gate.",
+        "Printed vernacular papers protested censorship."
+      ],
+      "takeaway": "Rudradaman's Sanskrit inscription highlights civic disaster relief and continuity with Mauryan works.",
+      "examFact": "Sudarshana Lake was originally built under Chandragupta Maurya and later repaired by Rudradaman and Skandagupta.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c7-reorg-bf-02",
+      "prompt": "Assemble the Sangam harbour report from South India.",
+      "correctHeadline": "Pepper Bales and Pearl Cargoes Greet Mediterranean Ships at Muziris",
+      "correctLocation": "Muziris & Arikamedu Coasts",
+      "correctQuote": "Tall ships brought wine amphorae and gold in exchange for Malabar spices.",
+      "headlineDistractors": [
+        "Vajji Elders Count Wooden Voting Pins",
+        "Frankfurt Assembly Drafts 1849 Constitution"
+      ],
+      "locationDistractors": [
+        "Hastinapura Trench, Uttar Pradesh",
+        "Bhimbetka Shelter, Raisen"
+      ],
+      "quoteDistractors": [
+        "Ground hematite coloured hunting scenes on quartzite.",
+        "Five-punch silver blanks standardized Magadhan taxes."
+      ],
+      "takeaway": "Archaeology at Arikamedu and Pattanam corroborates Sangam poems on booming Indian Ocean commerce.",
+      "examFact": "Roman writers like Pliny the Elder noted large Roman bullion outflows for Indian spices and textiles.",
+      "bigSixTag": "evidence"
+    }
+  ],
+  "dilemmaCards": [
+    {
+      "id": "c7-reorg-dil-01",
+      "roleTitle": "Saurashtra Governor (150 CE)",
+      "scenario": "A violent storm breaches the Sudarshana Lake embankment. Local ministers urge imposing heavy emergency forced labour and new taxes on villagers.",
+      "leftChoice": "Pay for skilled masons directly from the state treasury without forced labour",
+      "rightChoice": "Tax drought-hit farmers twice to rebuild the dam quickly",
+      "leftEffects": { "legitimacy": 18, "treasury": -10, "stability": 16 },
+      "rightEffects": { "legitimacy": -16, "treasury": 8, "stability": -16 },
+      "historicalPath": "left",
+      "takeaway": "Rudradaman's Junagadh inscription proudly records funding repairs from state coffers without burdening citizens.",
+      "examFact": "Inscriptions often highlight crisis relief to establish a ruler's moral legitimacy.",
+      "bigSixTag": "ethical_dimension"
+    },
+    {
+      "id": "c7-reorg-dil-02",
+      "roleTitle": "Kaveri Delta Water Planner",
+      "scenario": "Monsoon floods surge down the Kaveri river, threatening to wash away rice saplings and leave fields parched in dry months.",
+      "leftChoice": "Build a wide stone diversion weir (Kallanai) to channel floodwaters into delta canals",
+      "rightChoice": "Leave the river uncontrolled and abandon delta paddy fields",
+      "leftEffects": { "legitimacy": 16, "treasury": 12, "stability": 16 },
+      "rightEffects": { "legitimacy": -14, "treasury": -16, "stability": -14 },
+      "historicalPath": "left",
+      "takeaway": "Hydraulic engineering turned the Kaveri delta into one of India's most productive rice bowls.",
+      "examFact": "Karikala Chola's Kallanai remains a landmark of ancient South Asian civil engineering.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c7-reorg-dil-03",
+      "roleTitle": "Gandhara Sculpture Patron",
+      "scenario": "Greek-trained stone carvers and local Indian monks collaborate in Taxila. Should they reject foreign artistic drapery or blend techniques?",
+      "leftChoice": "Synthesize Greco-Roman sculptural realism with Indian Buddhist iconography",
+      "rightChoice": "Ban foreign artists from carving inside monastic workshops",
+      "leftEffects": { "legitimacy": 15, "treasury": 6, "stability": 14 },
+      "rightEffects": { "legitimacy": -12, "treasury": -6, "stability": -10 },
+      "historicalPath": "left",
+      "takeaway": "Gandhara and Mathura thrived through creative cross-cultural artistic exchange.",
+      "examFact": "Gandhara art flourished under Kushan rulers like Kanishka I along northwestern crossroads.",
+      "bigSixTag": "perspective"
+    }
+  ]
+}

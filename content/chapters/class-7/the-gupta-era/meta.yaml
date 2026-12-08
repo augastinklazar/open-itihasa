@@ -1,0 +1,48 @@
+id: c7-p1-ch07-gupta-era
+slug: the-gupta-era
+grade: 7
+book: "Exploring Society: India and Beyond (Part 1)"
+chapterNumber: "Part 1 Ch. 7"
+title: "The Gupta Era: An Age of Tireless Creativity"
+subtitle: "Prayaga Prashasti, Nalanda, Aryabhata & Classical Metallurgy (c. 320–550 CE)"
+theme: "Tapestry of the Past"
+era: "Classical Gupta Era (c. 320–550 CE)"
+yearRange: [320, 550]
+region: "Indo-Gangetic Plain, Malwa & Deccan Exchanges"
+syllabus_track: ncf_se_2026
+edition_status: active
+competencies:
+  - NCF-C2.1
+  - SEIXAS-EVIDENCE
+  - SEIXAS-SIGNIFICANCE
+archetypes:
+  - source-detective
+  - timeline
+  - retrieval
+bigSixFocus:
+  - evidence
+  - significance
+  - continuity_change
+plateIds:
+  - nalanda-gupta-coin
+  - ashoka-rock-edict
+citations:
+  - title: "Archaeological Site of Nalanda Mahavihara at Nalanda, Bihar (World Heritage Site No. 1502)"
+    authorOrBody: "UNESCO World Heritage Centre / Archaeological Survey of India"
+    archiveOrPublisher: "UNESCO"
+    yearOrEdition: "2016"
+    url: "https://whc.unesco.org/en/list/1502/"
+  - title: "Inscriptions of the Early Gupta Kings and Their Successors (Corpus Inscriptionum Indicarum Vol. III)"
+    authorOrBody: "J. F. Fleet (ed. D. R. Bhandarkar, B. Chhabra & G. S. Gai)"
+    archiveOrPublisher: "Archaeological Survey of India"
+    yearOrEdition: "1888 / rev. 1981"
+    url: "https://asi.nic.in/"
+  - title: "The Aryabhatiya of Aryabhata (499 CE)"
+    authorOrBody: "Walter Eugene Clark (trans.) / K. S. Shukla"
+    archiveOrPublisher: "University of Chicago Press / INSA"
+    yearOrEdition: "1930 / 1976"
+    url: "https://insa.nic.in/"
+estimatedMinutes: 30
+examTags:
+  - NCF-SE-2026
+  - UPSC-Foundation

@@ -1,0 +1,495 @@
+{
+  "chapterId": "c9-p1-ch05-state-society-1000ce",
+  "version": "2026-27.4",
+  "crossChapterLinks": [
+    {
+      "chapterId": "c7-p1-ch05-rise-of-empires",
+      "grade": 7,
+      "slug": "rise-of-empires",
+      "title": "The Rise of Empires",
+      "relation": "Deepens Mauryan political foundations into Sangam trade, Gupta culture, and 10th-century assemblies."
+    },
+    {
+      "chapterId": "c9-p2-ch03-resistance-resilience",
+      "grade": 9,
+      "slug": "resistance-and-resilience",
+      "title": "Resistance and Resilience (1000-1700 CE)",
+      "relation": "Continues Uttaramerur Chola sabha governance into the second millennium CE."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c9p1c5-lesson-0",
+      "chapterId": "c9-p1-ch05-state-society-1000ce",
+      "grade": 9,
+      "slug": "state-and-society-up-to-1000ce",
+      "lessonIndex": 0,
+      "kind": "concept",
+      "title": "Mahajanapadas & Mauryan Public Epigraphy",
+      "subtitle": "From iron-age republics and Magadha to Ashoka's Prakrit boulders",
+      "durationMin": 5,
+      "anchor": {
+        "eraLabel": "c. 600–185 BCE",
+        "region": "Pataliputra, Girnar & Dhauli",
+        "yearsAgoLabel": "About 2,600 to 2,200 years ago",
+        "hookQuestion": "How did iron tools and carved Prakrit boulders bind a subcontinent into India's first empire?"
+      },
+      "blocks": [
+        {
+          "id": "c9p1c5-l0-b1",
+          "kind": "story-beat",
+          "heading": "Kingdoms and Republics Along the Ganga",
+          "body": "Around 600 BCE, iron ploughshares, NBPW pottery, and punch-marked silver karshapanas sparked India's Second Urbanisation. Sixteen Mahajanapadas emerged—some hereditary monarchies like river-rich Magadha, and others collective gana-sanghas like Vajji where clan chiefs debated policy in shared assemblies.",
+          "glossaryTerms": ["Mahajanapada", "Gana-Sangha", "Karshapana"],
+          "audioNarration": "Around 600 BCE, iron ploughshares, NBPW pottery, and punch-marked silver karshapanas sparked India's Second Urbanisation. Sixteen Mahajanapadas emerged—some hereditary monarchies like river-rich Magadha, and others collective gana-sanghas like Vajji where clan chiefs debated policy in shared assemblies."
+        },
+        {
+          "id": "c9p1c5-l0-lens1",
+          "kind": "artifact-lens",
+          "title": "Inspect Ashoka's Brahmi Rock Edict & Sarnath Capital",
+          "plateId": "ashoka-rock-edict",
+          "intro": "Tap three pins on the Mauryan epigraphic plate to read Brahmi script, Chunar sandstone Lions, and the Dharmachakra.",
+          "pins": [
+            {
+              "id": "pin-c9p1c5-brahmi",
+              "x": 248,
+              "y": 265,
+              "label": "Brahmi Script & Prakrit Edicts",
+              "insight": "Everyday Prakrit carved in clear Brahmi let officials read Ashoka's policies aloud in markets and pilgrim towns.",
+              "examNote": "Deciphered in 1837–38 by James Prinsep; northwest edicts used Kharoshthi, Greek, and Aramaic."
+            },
+            {
+              "id": "pin-c9p1c5-lion",
+              "x": 615,
+              "y": 235,
+              "label": "Sarnath Chunar Sandstone Capital",
+              "insight": "Four back-to-back lions over a bull, horse, elephant, and lion abacus became India's State Emblem.",
+              "examNote": "Signature mirror-like Mauryan stone polish."
+            },
+            {
+              "id": "pin-c9p1c5-wheel",
+              "x": 615,
+              "y": 140,
+              "label": "24-Spoke Dharmachakra",
+              "insight": "Placed at the summit to represent moral law (Dhamma) above conquest.",
+              "examNote": "Major Rock Edict XIII documents remorse after Kalinga (c. 261 BCE)."
+            }
+          ]
+        },
+        {
+          "id": "c9p1c5-l0-qc1",
+          "kind": "quick-check",
+          "question": "Why did Ashoka carve his edicts in regional Prakrit languages (plus Greek and Aramaic in the northwest) rather than a single obscure court tongue?",
+          "options": [
+            "So ordinary townspeople and frontier residents could understand public laws and Dhamma principles directly",
+            "Because Mauryan stonemasons refused to carve vowels",
+            "To hide royal messages from merchants"
+          ],
+          "answer": "So ordinary townspeople and frontier residents could understand public laws and Dhamma principles directly",
+          "encouragingFeedback": "Spot on! Accessible language turned granite boulders into public noticeboards.",
+          "examPrecisionNote": "Ashoka's Dhamma Mahamattas toured provinces to promote tolerance and welfare."
+        }
+      ],
+      "retentionPrompt": "Catch a Mauryan print anachronism, trace Second Urbanisation, and weigh the governor's edict dilemma.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c9p1c5-tg-01"
+        },
+        {
+          "type": "domino-chain",
+          "cardId": "c9p1c5-dc-01"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c9p1c5-dil-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c9p1c5-l0-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Iron tools, NBPW pottery, and silver karshapanas powered sixteen Mahajanapadas and collective gana-sanghas.",
+          "After Kalinga (c. 261 BCE), Ashoka promoted Dhamma through multilingual public stone edicts.",
+          "Mauryan inscriptions and the Sarnath Lion Capital remain foundational sources for early Indian statecraft."
+        ],
+        "examPrecisionNote": "Secondary Key: Girnar rock uniquely preserves Mauryan (Ashoka), Saka (Rudradaman), and Gupta (Skandagupta) records."
+      }
+    },
+    {
+      "id": "c9p1c5-lesson-1",
+      "chapterId": "c9-p1-ch05-state-society-1000ce",
+      "grade": 9,
+      "slug": "state-and-society-up-to-1000ce",
+      "lessonIndex": 1,
+      "kind": "concept",
+      "title": "Guilds, Monsoon Ports & Sangam Kingdoms",
+      "subtitle": "Satavahanas, Kushans, and Indo-Roman maritime networks (200 BCE–300 CE)",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "c. 200 BCE–300 CE",
+        "region": "Deccan, Mathura, Muziris & Arikamedu",
+        "yearsAgoLabel": "About 2,000 years ago",
+        "hookQuestion": "How did seasonal Indian Ocean monsoon winds connect Tamil poets and Deccan guilds to Roman markets?"
+      },
+      "blocks": [
+        {
+          "id": "c9p1c5-l1-b1",
+          "kind": "story-beat",
+          "heading": "Guilds, Coins, and Monsoon Sails",
+          "body": "After Mauryan rule fragmented, Silk Road Kushan kings struck gold dinaras in the north while Satavahanas governed the Deccan. Meanwhile, artisan guilds (shrenis) acted as banks funding cave monasteries, and Tamil Sangam ports like Muziris and Arikamedu shipped pepper to Rome in monsoon vessels.",
+          "glossaryTerms": ["Sangam", "Amphora", "Denarius"],
+          "audioNarration": "After Mauryan rule fragmented, Silk Road Kushan kings struck gold dinaras in the north while Satavahanas governed the Deccan. Meanwhile, artisan guilds (shrenis) acted as banks funding cave monasteries, and Tamil Sangam ports like Muziris and Arikamedu shipped pepper to Rome in monsoon vessels."
+        },
+        {
+          "id": "c9p1c5-l1-map1",
+          "kind": "map-story",
+          "title": "States, Ports & Assemblies Up to 1000 CE",
+          "basemap": "india-physical-relief",
+          "intro": "Toggle layers to see imperial capitals alongside Girnar's rock archives, Arikamedu's Roman port, Nalanda, and Uttaramerur.",
+          "layers": [
+            {
+              "id": "c9p1c5-nodes",
+              "label": "Polity & Learning Centres",
+              "caption": "Pataliputra, Girnar, Arikamedu, Nalanda, Kannauj, and Uttaramerur trace 1,600 years of change.",
+              "showRivers": true,
+              "showPoints": true,
+              "showRoutes": false
+            },
+            {
+              "id": "c9p1c5-roads",
+              "label": "Uttarapatha & Dakshinapatha",
+              "caption": "Overland highways linked northern trade hubs with Deccan passes and Coromandel ports.",
+              "showRivers": true,
+              "showPoints": true,
+              "showRoutes": true
+            }
+          ],
+          "points": [
+            {
+              "id": "pt-pataliputra-c9",
+              "name": "Pataliputra",
+              "lat": 25.5941,
+              "lon": 85.1376,
+              "category": "capital",
+              "era": "c. 450 BCE–550 CE",
+              "year": -260,
+              "description": "Mauryan and early Gupta river capital.",
+              "plateId": "ashoka-rock-edict",
+              "significance": "Commanded Ganga-Son highways."
+            },
+            {
+              "id": "pt-girnar-edict",
+              "name": "Girnar (Junagadh)",
+              "lat": 21.5222,
+              "lon": 70.4579,
+              "category": "inscription",
+              "era": "c. 250 BCE–455 CE",
+              "year": -250,
+              "description": "Multi-dynasty boulder preserving Mauryan, Saka, and Gupta records.",
+              "plateId": "ashoka-rock-edict",
+              "significance": "Records Sudarshana Lake irrigation repairs."
+            },
+            {
+              "id": "pt-arikamedu",
+              "name": "Arikamedu (Poduke)",
+              "lat": 11.9019,
+              "lon": 79.8206,
+              "category": "port",
+              "era": "1st c. BCE–2nd c. CE",
+              "year": 50,
+              "description": "Coromandel port yielding Roman amphorae and bead workshops.",
+              "significance": "Direct proof of Indo-Roman trade."
+            },
+            {
+              "id": "pt-nalanda",
+              "name": "Nalanda Mahavihara",
+              "lat": 25.1357,
+              "lon": 85.4439,
+              "category": "monument",
+              "era": "5th–12th Century CE",
+              "year": 430,
+              "description": "UNESCO WHC #1502 monastic university.",
+              "plateId": "nalanda-gupta-coin",
+              "significance": "International centre of Asian scholarship."
+            },
+            {
+              "id": "pt-kannauj",
+              "name": "Kannauj",
+              "lat": 27.0514,
+              "lon": 79.9137,
+              "category": "capital",
+              "era": "7th–10th Century CE",
+              "year": 630,
+              "description": "Harsha's capital and prize of the Tripartite Struggle.",
+              "significance": "Shifted northern power centre upriver."
+            },
+            {
+              "id": "pt-uttaramerur",
+              "name": "Uttaramerur",
+              "lat": 12.6177,
+              "lon": 79.7564,
+              "category": "inscription",
+              "era": "919–921 CE",
+              "year": 921,
+              "description": "Chola temple inscriptions codifying village committee elections.",
+              "significance": "Benchmark of early rural self-governance."
+            }
+          ],
+          "routes": [
+            {
+              "id": "route-uttarapatha-dakshinapatha",
+              "name": "Uttarapatha & Dakshinapatha",
+              "kind": "overland",
+              "coordinates": [
+                [72.86, 33.74],
+                [79.9137, 27.0514],
+                [85.1376, 25.5941],
+                [75.1771, 20.0268],
+                [79.8206, 11.9019]
+              ],
+              "era": "c. 600 BCE–1000 CE",
+              "commodities": ["Pepper", "Silver", "Beads", "Manuscripts"],
+              "description": "Trunk corridors across northern and peninsular India."
+            }
+          ]
+        },
+        {
+          "id": "c9p1c5-l1-qc1",
+          "kind": "quick-check",
+          "question": "What archaeological evidence at Arikamedu (near Puducherry) confirms Sangam poetry about Yavana sea traders?",
+          "options": [
+            "Mediterranean Dressel 2-4 wine amphora sherds, Arretine tableware, and local glass bead workshops",
+            "Mauryan Prakrit pillars from Sarnath",
+            "Mughal Ain-i-Akbari revenue tables"
+          ],
+          "answer": "Mediterranean Dressel 2-4 wine amphora sherds, Arretine tableware, and local glass bead workshops",
+          "encouragingFeedback": "Spot on! Material pottery at Arikamedu matches Roman and Sangam literary accounts.",
+          "examPrecisionNote": "Inscriptions at Karle and Nasik also record Deccan guilds holding cash endowments at fixed interest."
+        }
+      ],
+      "retentionPrompt": "Connect Arikamedu to Rome, weigh port governance, and review Girnar's rock record.",
+      "retentionCards": [
+        {
+          "type": "meanwhile-world",
+          "cardId": "c9p1c5-mw-01"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c9p1c5-dil-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c9p1c5-l1-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Post-Mauryan India saw vibrant Kushan Silk Road exchange, Satavahana Deccan patronage, and Sangam maritime kingdoms.",
+          "Artisan guilds (shrenis) functioned as reliable local banks and civic donors.",
+          "Monsoon-wind sailing connected Muziris and Arikamedu directly to Red Sea and Roman markets."
+        ],
+        "examPrecisionNote": "Secondary Key: Satavahana royal inscriptions frequently record queens' names and gotras (e.g., Gautamiputra Satakarni)."
+      }
+    },
+    {
+      "id": "c9p1c5-lesson-2",
+      "chapterId": "c9-p1-ch05-state-society-1000ce",
+      "grade": 9,
+      "slug": "state-and-society-up-to-1000ce",
+      "lessonIndex": 2,
+      "kind": "concept",
+      "title": "Gupta Polity, Nalanda & Early Assemblies",
+      "subtitle": "From Samudragupta's gold dinars and Nalanda quadrangles to Uttaramerur (921 CE)",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "320–1000 CE",
+        "region": "Prayagraj, Nalanda, Kannauj & Uttaramerur",
+        "yearsAgoLabel": "About 1,000 to 1,700 years ago",
+        "hookQuestion": "Why did international scholars travel thousands of miles to Bihar while Tamil villages ran audited lotteries?"
+      },
+      "blocks": [
+        {
+          "id": "c9p1c5-l2-b1",
+          "kind": "story-beat",
+          "heading": "Gold Dinars, Prashastis & Nalanda",
+          "body": "Under the Guptas (c. 320–550 CE), Harishena composed the Sanskrit Prayaga Prashasti on the Allahabad Pillar, and Samudragupta issued gold dinars playing the veena. In the 5th century, Kumaragupta I endowed Nalanda Mahavihara, drawing Chinese travellers Xuanzang (637–642) and Yijing (673) to its brick quadrangles.",
+          "glossaryTerms": ["Prashasti", "Dinar", "Nalanda"],
+          "audioNarration": "Under the Guptas (c. 320–550 CE), Harishena composed the Sanskrit Prayaga Prashasti on the Allahabad Pillar, and Samudragupta issued gold dinars playing the veena. In the 5th century, Kumaragupta I endowed Nalanda Mahavihara, drawing Chinese travellers Xuanzang (637–642) and Yijing (673) to its brick quadrangles."
+        },
+        {
+          "id": "c9p1c5-l2-lens1",
+          "kind": "artifact-lens",
+          "title": "Inspect Samudragupta's Dinar & Nalanda's Site Plan",
+          "plateId": "nalanda-gupta-coin",
+          "intro": "Tap three spots on the classical plate to examine Gupta numismatics and Nalanda's brick monastery layout.",
+          "pins": [
+            {
+              "id": "pin-c9p1c5-dinar",
+              "x": 224,
+              "y": 260,
+              "label": "Lyrist Gold Dinar",
+              "insight": "High-purity gold coins projected cultural refinement alongside imperial sovereignty.",
+              "examNote": "Gupta gold dinars carry Sanskrit legends in Gupta Brahmi script."
+            },
+            {
+              "id": "pin-c9p1c5-t3",
+              "x": 505,
+              "y": 240,
+              "label": "Temple Site 3 (Great Stupa)",
+              "insight": "Seven concentric brick phases reflect centuries of sustained scholarly patronage.",
+              "examNote": "Core heritage zone covers 23 hectares (UNESCO WHC #1502)."
+            },
+            {
+              "id": "pin-c9p1c5-vihara",
+              "x": 635,
+              "y": 265,
+              "label": "Eleven Vihara Quadrangles",
+              "insight": "Rows of residential cells around shaded courtyards housed students from India, China, Tibet, and Southeast Asia.",
+              "examNote": "Supported by revenues from over 100 endowed villages (agraharas)."
+            }
+          ]
+        },
+        {
+          "id": "c9p1c5-l2-b2",
+          "kind": "story-beat",
+          "heading": "Samantas, Kannauj & Village Sabhas",
+          "body": "Meanwhile, tax-free agrahara grants empowered regional samantas. After Harshavardhana (606–647 CE), Palas, Pratiharas, and Rashtrakutas contested Kannauj. Far south in 919–921 CE, Uttaramerur's Chola temple inscriptions codified kudavolai pot-ticket lotteries choosing audited village tank committees.",
+          "glossaryTerms": ["Agrahara", "Samanta", "Tank Committee"],
+          "audioNarration": "Meanwhile, tax-free agrahara grants empowered regional samantas. After Harshavardhana (606–647 CE), Palas, Pratiharas, and Rashtrakutas contested Kannauj. Far south in 919–921 CE, Uttaramerur's Chola temple inscriptions codified kudavolai pot-ticket lotteries choosing audited village tank committees."
+        },
+        {
+          "id": "c9p1c5-l2-qc1",
+          "kind": "quick-check",
+          "question": "How did tax-free agrahara land grants gradually reshape Indian political power between 320 and 1000 CE?",
+          "options": [
+            "They expanded new farmland while transferring local fiscal and judicial authority to regional elites and samantas",
+            "They abolished all regional kingdoms in favour of direct rule from Rome",
+            "They prevented temples and monasteries from holding village revenues"
+          ],
+          "answer": "They expanded new farmland while transferring local fiscal and judicial authority to regional elites and samantas",
+          "encouragingFeedback": "Spot on! Decentralised revenue grants fostered strong regional kingdoms like the Palas, Pratiharas, Rashtrakutas, and Cholas.",
+          "examPrecisionNote": "Uttaramerur's 919–921 CE inscriptions show village sabhas operated strict checks even within royal spheres."
+        }
+      ],
+      "retentionPrompt": "Catch a Nalanda book glitch, trace agrahara decentralisation, and compare Tang China.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c9p1c5-tg-02"
+        },
+        {
+          "type": "domino-chain",
+          "cardId": "c9p1c5-dc-02"
+        },
+        {
+          "type": "meanwhile-world",
+          "cardId": "c9p1c5-mw-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c9p1c5-l2-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Samudragupta's gold dinars and Harishena's Prayaga Prashasti exemplify Gupta classical Sanskrit court culture.",
+          "Nalanda Mahavihara (founded 5th c. CE) thrived as an international residential university for over 700 years.",
+          "Post-Gupta agraharas fostered regional samantas and Pallava-Chola village sabhas like Uttaramerur (919–921 CE)."
+        ],
+        "examPrecisionNote": "UNESCO Key: Nalanda (#1502) and Uttaramerur (921 CE) show both trans-Asian scholarship and grassroots rural democracy."
+      }
+    },
+    {
+      "id": "c9p1c5-lesson-3",
+      "chapterId": "c9-p1-ch05-state-society-1000ce",
+      "grade": 9,
+      "slug": "state-and-society-up-to-1000ce",
+      "lessonIndex": 3,
+      "kind": "synthesis",
+      "title": "Chapter Synthesis Lab: Sixteen Centuries of Statecraft",
+      "subtitle": "Tracing continuities from Mahajanapadas and Ashoka to Nalanda and Chola sabhas",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "c. 600 BCE–1000 CE",
+        "region": "Pan-Indian Subcontinent",
+        "yearsAgoLabel": "6th c. BCE to 10th c. CE",
+        "hookQuestion": "How did Indian states evolve from central river capitals toward regional kingdoms and village assemblies by 1000 CE?"
+      },
+      "blocks": [
+        {
+          "id": "c9p1c5-l3-b1",
+          "kind": "story-beat",
+          "heading": "Reading Epigraphy Across Sixteen Centuries",
+          "body": "Looking across 600 BCE to 1000 CE, the language and locations of inscriptions tell the entire institutional story: from Ashoka's vernacular Prakrit crossroads boulders to Satavahana merchant caves, Harishena's Sanskrit prashasti, and Uttaramerur's Tamil village audit constitution.",
+          "glossaryTerms": ["Epigraphy", "Prashasti", "Tank Committee"],
+          "audioNarration": "Looking across 600 BCE to 1000 CE, the language and locations of inscriptions tell the entire institutional story: from Ashoka's vernacular Prakrit crossroads boulders to Satavahana merchant caves, Harishena's Sanskrit prashasti, and Uttaramerur's Tamil village audit constitution."
+        },
+        {
+          "id": "c9p1c5-l3-flow1",
+          "kind": "cause-flow",
+          "title": "Sixteen Centuries of State & Society (600 BCE–1000 CE)",
+          "steps": [
+            {
+              "stage": "Cause",
+              "label": "Iron agriculture & Magadhan states (600–185 BCE)",
+              "detail": "Ganga surpluses build cities, punch-marked silver coins, and Mauryan rock-edict administration."
+            },
+            {
+              "stage": "Turning Point",
+              "label": "Guild ports & Gupta endowments (200 BCE–650 CE)",
+              "detail": "Monsoon trade, Nalanda Mahavihara, and agrahara copper plates spread urban and rural networks."
+            },
+            {
+              "stage": "Outcome",
+              "label": "Regional states & village sabhas (650–1000 CE)",
+              "detail": "Kannauj's Tripartite powers and Chola Uttaramerur assemblies bridge directly into the second millennium."
+            }
+          ]
+        },
+        {
+          "id": "c9p1c5-l3-qc1",
+          "kind": "quick-check",
+          "question": "Why does comparing Ashokan edicts with Uttaramerur inscriptions show continuity alongside political change?",
+          "options": [
+            "Imperial focus shifted to regional kingdoms, yet public stone inscriptions remained the trusted way to announce civic rules openly",
+            "Both carved laws exclusively in Mesopotamian cuneiform",
+            "Neither text ever mentioned local officials or public duties"
+          ],
+          "answer": "Imperial focus shifted to regional kingdoms, yet public stone inscriptions remained the trusted way to announce civic rules openly",
+          "encouragingFeedback": "Insightful synthesis! Public epigraphy anchored civic accountability across more than twelve centuries.",
+          "examPrecisionNote": "Bridge forward: Chapter 3 of Part 2 ('Resistance and Resilience') continues Uttaramerur into the 1000–1700 CE era."
+        }
+      ],
+      "retentionPrompt": "Complete your Synthesis Lab with epigraphic comparison, auditor dilemma, and map pinpoint.",
+      "retentionCards": [
+        {
+          "type": "bias-decoder",
+          "cardId": "corrob-c9p1c5-01"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c9p1c5-dil-03"
+        },
+        {
+          "type": "route-weaver",
+          "customCard": {
+            "prompt": "Pinpoint Nalanda Mahavihara in Bihar, international scholarly centre founded under Kumaragupta I.",
+            "basemap": "india-physical-relief",
+            "mode": "pinpoint",
+            "targetPointId": "pt-nalanda",
+            "toleranceKm": 160,
+            "takeaway": "Nalanda Mahavihara drew scholars from China, Tibet, Korea, and Southeast Asia for over seven centuries.",
+            "examFact": "UNESCO WHC #1502; excavated brick quadrangles corroborate Xuanzang and Yijing."
+          }
+        }
+      ],
+      "takeaway": {
+        "id": "c9p1c5-l3-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "From 600 BCE Mahajanapadas to 1000 CE regional polities, Indian governance balanced central courts with guilds and village sabhas.",
+          "Inscriptions evolved from Mauryan Prakrit ethics to Sanskrit prashastis, copper-plate agraharas, and Tamil audit rules.",
+          "Corroborating coins, monuments, foreign travellers, and epigraphy corrects single-source court exaggeration."
+        ],
+        "examPrecisionNote": "Cross-Chapter Link: Continue to 'Resistance and Resilience (1000–1700 CE)' in Class 9 Part 2."
+      }
+    }
+  ]
+}

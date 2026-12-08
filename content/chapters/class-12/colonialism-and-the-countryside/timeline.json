@@ -1,0 +1,91 @@
+{
+  "chapterId": "c12-t09-colonialism-countryside",
+  "events": [
+    {
+      "id": "ev-c12-t9-perm-settlement",
+      "year": 1793,
+      "yearLabel": "1793 CE",
+      "title": "Cornwallis Enacts the Permanent Settlement",
+      "summary": "Fixed revenue demand permanently in Bengal and introduced the Sunset Law auctioning estates of defaulting zamindars (e.g., Burdwan 1797).",
+      "region": "Bengal Presidency",
+      "bigSix": ["cause_consequence", "significance"]
+    },
+    {
+      "id": "ev-c12-t9-fifth-report",
+      "year": 1813,
+      "yearLabel": "1813 CE",
+      "title": "Fifth Report Presented to British Parliament",
+      "summary": "1,002-page dossier of collector dispatches, tables, and petitions critiquing East India Company administration ahead of Charter Act reform.",
+      "region": "London & Bengal",
+      "bigSix": ["evidence", "perspective"]
+    },
+    {
+      "id": "ev-c12-t9-damin-hul",
+      "year": 1832,
+      "yearLabel": "1832–1856 CE",
+      "title": "Damin-i-Koh Demarcation & Santhal Hul (1855–56)",
+      "summary": "British demarcate Rajmahal foothills for Santhal plough settlers; rising state rents and diku debts spark Sidhu and Kanhu's 1855–56 uprising.",
+      "region": "Rajmahal Hills (Jharkhand)",
+      "bigSix": ["cause_consequence", "ethical_dimension"]
+    },
+    {
+      "id": "ev-c12-t9-cotton-boom",
+      "year": 1861,
+      "yearLabel": "1861–1865 CE",
+      "title": "American Civil War Cotton Boom & Bust",
+      "summary": "Lancashire mills turn to Bombay Deccan cotton; when US cotton returns in 1865, credit dries up while Ryotwari tax rates jump.",
+      "region": "Bombay Deccan",
+      "bigSix": ["cause_consequence"],
+      "plateId": "calico-weaver-loom"
+    },
+    {
+      "id": "ev-c12-t9-deccan-riots",
+      "year": 1875,
+      "yearLabel": "1875–1878 CE",
+      "title": "Deccan Riots at Supa & 1878 Commission Report",
+      "summary": "On 12 May 1875, indebted ryots burn moneylenders' bahi khata debt bonds; the 1878 Commission blames sahukars rather than colonial taxes.",
+      "region": "Poona & Ahmednagar",
+      "bigSix": ["evidence", "perspective"]
+    }
+  ],
+  "motifMatches": [
+    {
+      "id": "mm-c12-t9-01",
+      "prompt": "Match the Bengal rural actor to their economic role under the Permanent Settlement",
+      "leftItem": "Jotedar vs. Zamindar",
+      "rightItem": "Rich village peasants controlling local trade and sharecroppers vs. revenue-collecting estate holders facing Sunset auctions",
+      "eraLabel": "1793–1815 CE",
+      "explanation": "In North Bengal (Dinajpur), jotedars lived directly in villages and often deliberately delayed rent payments to weaken distant zamindars."
+    },
+    {
+      "id": "mm-c12-t9-02",
+      "prompt": "Match the Rajmahal Hills symbol to its historical conflict",
+      "leftItem": "The Hoe vs. The Plough",
+      "rightItem": "Paharia shifting hill cultivation vs. Santhal settled forest-clearing agriculture backed by colonial tax goals",
+      "eraLabel": "1810–1855 CE",
+      "explanation": "British officials favoured Santhals over Paharias to expand settled taxable fields, before Santhals themselves rose in 1855–56."
+    }
+  ],
+  "continuityCards": [
+    {
+      "id": "cc-c12-t9-01",
+      "theme": "Shift From Fixed Bengal Assessment to Flexible Ryotwari Revisions",
+      "statement": "Realising the 1793 Permanent Settlement locked Bengal's state share forever, British officials later adopted periodic Ryotwari re-assessments in Bombay and Madras.",
+      "classification": "change",
+      "periodStart": "1793 CE",
+      "periodEnd": "1875 CE",
+      "evidence": "Inspired partly by David Ricardo's rent theory, Bombay officials revised Ryotwari revenue upward every 30 years—triggering 1875 distress.",
+      "bigSix": "continuity_change"
+    },
+    {
+      "id": "cc-c12-t9-02",
+      "theme": "Official Archival Framing Protecting Colonial Revenue Dogma",
+      "statement": "From the 1813 Fifth Report to the 1878 Deccan Riots Commission, colonial inquiries routinely blamed local intermediaries rather than British revenue rates.",
+      "classification": "continuity",
+      "periodStart": "1813 CE",
+      "periodEnd": "1878 CE",
+      "evidence": "The 1878 Commission explicitly exonerated Ryotwari tax levels and placed sole blame on private sahukar moneylenders.",
+      "bigSix": "perspective"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "chapterId": "c11-t07-paths-modernisation",
+  "cards": [
+    {
+      "id": "rc-c11-mod-01",
+      "prompt": "What core goal did the Meiji Restoration slogan 'Fukoku Kyohei' represent in Japan after 1868?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "'Enrich the country, strengthen the army' through rapid industrialisation, railways, and universal schooling",
+        "'Close all harbours permanently to foreign ships and books'",
+        "'Divide Japan into independent medieval samurai domains'",
+        "'Abolish clocks and railways across Tokyo'"
+      ],
+      "answer": "'Enrich the country, strengthen the army' through rapid industrialisation, railways, and universal schooling",
+      "explanation": "Meiji reformers feared colonisation after China's Opium Wars and pursued rapid state-led economic and military modernisation.",
+      "bigSix": "cause_consequence",
+      "competencyCode": "CBSE-11-T7",
+      "examTags": ["CBSE-11"]
+    },
+    {
+      "id": "rc-c11-mod-02",
+      "prompt": "What event immediately sparked Beijing's May Fourth Movement on 4 May 1919?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "Outrage over the Treaty of Versailles transferring former German concessions in China to Japan",
+        "The opening of the Shimbashi–Yokohama railway line",
+        "The signing of the 1978 Four Modernisations decree",
+        "The arrival of Commodore Perry at Tokyo Bay"
+      ],
+      "answer": "Outrage over the Treaty of Versailles transferring former German concessions in China to Japan",
+      "explanation": "Despite China joining the Allied side in WWI, Versailles diplomats awarded Shandong concessions to Japan, igniting student protests.",
+      "bigSix": "cause_consequence",
+      "competencyCode": "CBSE-11-T7",
+      "examTags": ["CBSE-11"]
+    },
+    {
+      "id": "rc-c11-mod-03",
+      "prompt": "Assertion (A): Japan's 1889 Meiji Constitution created a parliament (Imperial Diet) while limiting full parliamentary democracy.\nReason (R): Modelled partly on Prussia, it kept ultimate sovereignty in the Emperor and shielded army and navy ministers from civilian Diet control.",
+      "questionType": "assertion_reason",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "answer": "Both A and R are true, and R is the correct explanation of A.",
+      "explanation": "That structural flaw later let military factions bypass civilian politicians during the 1930s expansion.",
+      "bigSix": "evidence",
+      "competencyCode": "SEIXAS-CAUSE",
+      "examTags": ["CBSE-11"]
+    },
+    {
+      "id": "rc-c11-mod-04",
+      "prompt": "Which 1947 constitutional clause marked Japan's dramatic post-WWII break with pre-war militarism?",
+      "questionType": "source_inference",
+      "difficulty": "standard",
+      "options": [
+        "Article 9, renouncing war as an instrument of national policy",
+        "The 1721 Calico Act",
+        "The 1834 Zollverein Customs Clause",
+        "Terra Nullius"
+      ],
+      "answer": "Article 9, renouncing war as an instrument of national policy",
+      "explanation": "Combined with land reform and dismantled zaibatsu monopolies, Article 9 directed Japan's energy into peaceful civilian recovery.",
+      "bigSix": "continuity_change",
+      "competencyCode": "CBSE-11-T7",
+      "examTags": ["CBSE-11"]
+    },
+    {
+      "id": "rc-c11-mod-05",
+      "prompt": "Arrange these East Asian milestones from earliest to latest: 1. People's Republic of China founded, 2. Meiji Restoration, 3. May Fourth Movement, 4. Shimbashi–Yokohama railway opens.",
+      "questionType": "chronology",
+      "difficulty": "standard",
+      "options": ["2 → 4 → 3 → 1", "4 → 2 → 3 → 1", "2 → 3 → 4 → 1", "1 → 2 → 3 → 4"],
+      "answer": "2 → 4 → 3 → 1",
+      "explanation": "Meiji Restoration (1868) → Shimbashi Railway (1872) → May Fourth Movement (1919) → PRC founded (1949).",
+      "bigSix": "continuity_change",
+      "competencyCode": "CBSE-11-T7",
+      "examTags": ["CBSE-11"]
+    },
+    {
+      "id": "rc-c11-mod-06",
+      "prompt": "Why do historians study Japan, China, South Korea, and Taiwan together when evaluating 'modernisation'?",
+      "questionType": "source_inference",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "They demonstrate that societies follow diverse political and economic pathways rather than copying one Western blueprint",
+        "Every East Asian state adopted the exact same constitution in 1889",
+        "None of them built railways or schools until 1995",
+        "All four remained isolated from world trade after 1978"
+      ],
+      "answer": "They demonstrate that societies follow diverse political and economic pathways rather than copying one Western blueprint",
+      "explanation": "Comparing Meiji top-down capitalism, China's 1949/1978 revolutions, and Korean/Taiwanese trajectories proves modernisation is plural.",
+      "bigSix": "perspective",
+      "competencyCode": "SEIXAS-CONTINUITY",
+      "examTags": ["CBSE-11"]
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "chapterId": "c11-t03-nomadic-empires",
+  "sparkHook": "How did a steppe confederation without permanent cities build the fastest relay network in Eurasia—and why do Mongol and Persian chroniclers tell sharply different stories?",
+  "eraTag": "1206–1400 CE",
+  "crossLinks": [
+    {
+      "chapterId": "c11-t02-empire-three-continents",
+      "grade": 11,
+      "slug": "empire-across-three-continents",
+      "title": "An Empire Across Three Continents",
+      "relation": "Contrasts Rome's sedentary Mediterranean cities with mobile Mongol steppe governance."
+    },
+    {
+      "chapterId": "c11-t04-three-orders",
+      "grade": 11,
+      "slug": "the-three-orders",
+      "title": "The Three Orders",
+      "relation": "Connects 14th-century Eurasian Silk Road corridors to trade growth and the Black Death in Europe."
+    }
+  ],
+  "timeGlitches": [
+    {
+      "id": "c11-nom-tg-01",
+      "statement": "At the 1206 Onon River quriltai, Genghis Khan wired his battle orders using electric Morse telegraph stations.",
+      "glitchToken": "electric Morse telegraph stations",
+      "correction": "Mongol rulers used mounted couriers riding between Yam postal relay stations armed with inscribed paiza passports.",
+      "eraLabel": "1206–1240 CE",
+      "takeaway": "The mounted Yam courier system achieved astonishing speed across Asia without modern technology.",
+      "examFact": "Yam stations stood roughly 25 miles apart and were supported by the qubcur herd-tax.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c11-nom-tg-02",
+      "statement": "Written around 1240 CE, the Secret History of the Mongols was printed on steam presses in London.",
+      "glitchToken": "printed on steam presses in London",
+      "correction": "The Secret History of the Mongols was compiled in Mongolian on the steppe and later preserved in Uyghur-Mongol and Chinese manuscripts.",
+      "eraLabel": "c. 1240 CE",
+      "takeaway": "The Secret History is the oldest surviving Mongolian literary account of Genghis Khan's rise.",
+      "examFact": "Comparing the Secret History with Persian chronicles by Juvaini and Rashid al-Din reveals diverse perspectives.",
+      "bigSixTag": "perspective"
+    }
+  ],
+  "dominoChains": [
+    {
+      "id": "c11-nom-dc-01",
+      "title": "Decimal Units Break Clan Vendettas",
+      "cause": "Steppe clans split into rival lineages prone to blood feuds",
+      "catalyst": "Genghis Khan integrates warriors into decimal units of 10 to 10,000",
+      "consequence": "Unified cavalry and siege corps conquer settled empires across Eurasia",
+      "distractors": [
+        "Nomads abandon horses permanently in 1206",
+        "Each clan keeps independent veto power over campaigns"
+      ],
+      "takeaway": "Reorganising tribes into decimal regiments forged unprecedented military cohesion.",
+      "examFact": "Loyal companions (anda and nokor) replaced aristocratic tribal chiefs in command.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c11-nom-dc-02",
+      "title": "From Conquests to Pax Mongolica",
+      "cause": "Mongol uluses span from China across Central Asia to the Black Sea",
+      "catalyst": "Khans expand Yam stations, issue paiza passes, and fund ortoq merchants",
+      "consequence": "Cross-cultural exchange of paper, printing, astronomy, and trade accelerates",
+      "distractors": [
+        "All Silk Road cities remain walled off from merchants until 1900",
+        "European kings conquer Karakorum in 1250"
+      ],
+      "takeaway": "Unified steppe policing lowered trade risks across Eurasia during the Pax Mongolica.",
+      "examFact": "Travellers like Marco Polo and William of Rubruck moved along Mongol-protected routes.",
+      "bigSixTag": "significance"
+    }
+  ],
+  "meanwhileWorld": [
+    {
+      "id": "c11-nom-mw-01",
+      "anchorTitle": "Genghis Khan Acclaimed at the Onon Quriltai",
+      "anchorYearLabel": "1206 CE",
+      "anchorRegion": "Mongolian Steppe",
+      "prompt": "In 1206 CE, as Temujin became Genghis Khan on the steppe, what was founded in North India?",
+      "contemporaryMatch": "Qutb al-Din Aibak inaugurates the Delhi Sultanate in northern India",
+      "distractors": [
+        "Mahatma Gandhi marches from Sabarmati to Dandi",
+        "Augustus creates the Roman Principate",
+        "Harappans construct Lothal's tidal dock"
+      ],
+      "takeaway": "1206 CE marked a decisive geopolitical turning point in both Mongolia and the Indo-Gangetic plain.",
+      "examFact": "Later Delhi Sultans like Alauddin Khalji fortified frontiers specifically against Chagatai Mongol raids.",
+      "bigSixTag": "continuity_change"
+    },
+    {
+      "id": "c11-nom-mw-02",
+      "anchorTitle": "Rashid al-Din's World History at Tabriz",
+      "anchorYearLabel": "c. 1307 CE",
+      "anchorRegion": "Ilkhanid Persia",
+      "prompt": "Around 1307 CE, as Rashid al-Din wrote world history in Tabriz, what shifted in Europe?",
+      "contemporaryMatch": "France's King Philip IV expands the 1302 Estates General amid papal conflicts",
+      "distractors": [
+        "Bismarck proclaims the German Empire at Versailles",
+        "Uruk clerks invent proto-cuneiform tablets",
+        "James Watt patents rotary steam engines"
+      ],
+      "takeaway": "Early 14th-century Persia and Europe both built multi-estate bureaucracies and legal records.",
+      "examFact": "Rashid al-Din's Jami' al-Tawarikh included chapters on China, India, Europe, and the steppe.",
+      "bigSixTag": "perspective"
+    }
+  ],
+  "broadsheetForges": [
+    {
+      "id": "c11-nom-bf-01",
+      "prompt": "Assemble the 1206 Onon River steppe proclamation.",
+      "correctHeadline": "Quriltai Assembly Proclaims Temujin as Genghis Khan",
+      "correctLocation": "Onon River, Mongolian Steppe",
+      "correctQuote": "Decimal regiments and yasa decrees unite felt-tent tribes into one polity.",
+      "headlineDistractors": [
+        "Caracalla Extends Roman Citizenship to Provincials",
+        "Cowasjee Davar Opens Bombay Cotton Mill"
+      ],
+      "locationDistractors": [
+        "Vindolanda Fort, Britain",
+        "Bretton Woods, New Hampshire"
+      ],
+      "quoteDistractors": [
+        "Bifid amphora handles secured Tuscan wine jars.",
+        "Forty-four nations drafted fixed exchange rates."
+      ],
+      "takeaway": "The 1206 quriltai transformed rival nomadic confederacies into a disciplined Eurasian empire.",
+      "examFact": "Genghis Khan lived c. 1162–1227 CE, leaving four major uluses to his sons and grandsons.",
+      "bigSixTag": "significance"
+    },
+    {
+      "id": "c11-nom-bf-02",
+      "prompt": "Assemble the 1300 CE Tabriz administrative decree.",
+      "correctHeadline": "Ghazan Khan Issues Edict Protecting Peasant Irrigation Canals",
+      "correctLocation": "Tabriz, Ilkhanid Persia",
+      "correctQuote": "Stable village harvests sustain imperial revenue far better than pillage.",
+      "headlineDistractors": [
+        "Martin Luther Posts Theses at Wittenberg",
+        "British Parliament Passes 1721 Calico Act"
+      ],
+      "locationDistractors": [
+        "Mainz, Rhine Valley",
+        "Dandi Coast, Gujarat"
+      ],
+      "quoteDistractors": [
+        "Movable metal punches sped up Latin pamphlets.",
+        "Seventy-eight volunteers collected sea salt."
+      ],
+      "takeaway": "Ilkhanid reforms under Ghazan Khan and Rashid al-Din aligned Mongol rulers with settled agriculture.",
+      "examFact": "Rashid al-Din urged Mongol princes to protect Iranian peasants and underground qanat canals.",
+      "bigSixTag": "continuity_change"
+    }
+  ],
+  "dilemmaCards": [
+    {
+      "id": "c11-nom-dil-01",
+      "roleTitle": "1206 Steppe Commander",
+      "scenario": "Defeated Tatars and Kereits fear revenge while loyal clans demand exclusive spoils. How do you organise the new confederation's army?",
+      "leftChoice": "Merge clans into decimal units led by merit-based companions",
+      "rightChoice": "Leave defeated tribes armed under old rival chiefs",
+      "leftEffects": { "legitimacy": 14, "treasury": 10, "stability": 16 },
+      "rightEffects": { "legitimacy": -14, "treasury": -8, "stability": -18 },
+      "historicalPath": "left",
+      "takeaway": "Decimal regiments broke ancestral blood feuds and forged unmatched steppe military coordination.",
+      "examFact": "A tuman consisted of 10,000 soldiers drawn across mixed lineage groups.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c11-nom-dil-02",
+      "roleTitle": "1295 Ilkhanid Vizier",
+      "scenario": "Nomadic commanders want Iranian farmland converted to horse pasture, while villages are abandoning taxed qanat canals. What policy do you urge?",
+      "leftChoice": "Protect peasant farms and fix transparent taxes to restore harvests",
+      "rightChoice": "Let pastoral cavalry seize cultivated orchards freely",
+      "leftEffects": { "legitimacy": 16, "treasury": 16, "stability": 14 },
+      "rightEffects": { "legitimacy": -16, "treasury": -16, "stability": -14 },
+      "historicalPath": "left",
+      "takeaway": "Rashid al-Din persuaded Ghazan Khan that protecting settled agriculture rebuilt state revenue.",
+      "examFact": "Ghazan Khan's reforms stabilised Ilkhanid Persia after decades of war and heavy taxation.",
+      "bigSixTag": "perspective"
+    },
+    {
+      "id": "c11-nom-dil-03",
+      "roleTitle": "1245 Relay Inspector",
+      "scenario": "Unauthorised nobles are seizing Yam post horses without paying. How do you regulate courier stations along the Silk Road?",
+      "leftChoice": "Enforce inscribed silver paiza passes for authorised riders only",
+      "rightChoice": "Allow any armed rider to confiscate station horses freely",
+      "leftEffects": { "legitimacy": 14, "treasury": 12, "stability": 14 },
+      "rightEffects": { "legitimacy": -14, "treasury": -12, "stability": -12 },
+      "historicalPath": "left",
+      "takeaway": "Paiza tablets curbed abuses and kept the Yam postal system reliable for envoys and merchants.",
+      "examFact": "Surviving paiza tablets are inscribed in Uyghur, Phags-pa, and Persian scripts.",
+      "bigSixTag": "evidence"
+    }
+  ]
+}

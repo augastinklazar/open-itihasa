@@ -151,7 +151,7 @@
     font-size: 0.9rem;
     line-height: 1.55;
     color: var(--ink-secondary);
-    animation: examReveal 220ms var(--ease-drawer) both;
+    animation: examReveal 240ms var(--ease-spring-spatial, cubic-bezier(0.34, 1.45, 0.64, 1)) both;
   }
 
   @keyframes examReveal {

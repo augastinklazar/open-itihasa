@@ -32,7 +32,8 @@
       "edition_status": "active",
       "competencies": ["CUET-314-U2", "UPSC-PRE-MAURYA"],
       "archetypes": ["source-detective", "map-cartography", "retrieval"],
-      "playable": false,
+      "slug": "kings-farmers-and-towns",
+      "playable": true,
       "examTags": ["CUET-314", "UPSC-Prelims"]
     },
     {
@@ -46,7 +47,8 @@
       "edition_status": "active",
       "competencies": ["CUET-314-U3", "UPSC-PRE-SOCIETY"],
       "archetypes": ["source-detective", "retrieval"],
-      "playable": false,
+      "slug": "kinship-caste-and-class",
+      "playable": true,
       "examTags": ["CUET-314", "UPSC-Prelims"]
     },
     {
@@ -60,7 +62,8 @@
       "edition_status": "active",
       "competencies": ["CUET-314-U4", "UPSC-PRE-ART"],
       "archetypes": ["source-detective", "timeline", "retrieval"],
-      "playable": false,
+      "slug": "thinkers-beliefs-and-buildings",
+      "playable": true,
       "examTags": ["CUET-314", "UPSC-Prelims"]
     },
     {
@@ -74,7 +77,8 @@
       "edition_status": "active",
       "competencies": ["CUET-314-U8", "UPSC-PRE-MUGHAL"],
       "archetypes": ["source-detective", "retrieval"],
-      "playable": false,
+      "slug": "peasants-zamindars-and-the-state",
+      "playable": true,
       "examTags": ["CUET-314", "UPSC-Prelims"]
     },
     {
@@ -103,7 +107,8 @@
       "edition_status": "active",
       "competencies": ["CUET-314-U7", "UPSC-PRE-VIJAYANAGARA"],
       "archetypes": ["map-cartography", "source-detective", "retrieval"],
-      "playable": false,
+      "slug": "imperial-capital-vijayanagara",
+      "playable": true,
       "examTags": ["CUET-314", "UPSC-Prelims"]
     },
     {
@@ -117,7 +122,8 @@
       "edition_status": "active",
       "competencies": ["CUET-314-U6", "UPSC-PRE-BHAKTI"],
       "archetypes": ["source-detective", "timeline", "retrieval"],
-      "playable": false,
+      "slug": "bhakti-sufi-traditions",
+      "playable": true,
       "examTags": ["CUET-314", "UPSC-Prelims"]
     },
     {
@@ -131,7 +137,8 @@
       "edition_status": "active",
       "competencies": ["CUET-314-U5", "UPSC-PRE-MEDIEVAL"],
       "archetypes": ["source-detective", "map-cartography", "retrieval"],
-      "playable": false,
+      "slug": "through-the-eyes-of-travellers",
+      "playable": true,
       "examTags": ["CUET-314", "UPSC-Prelims"]
     },
     {
@@ -145,7 +152,8 @@
       "edition_status": "active",
       "competencies": ["CUET-314-U10", "UPSC-PRE-MODERN"],
       "archetypes": ["source-detective", "timeline", "retrieval"],
-      "playable": false,
+      "slug": "colonialism-and-the-countryside",
+      "playable": true,
       "examTags": ["CUET-314", "UPSC-Prelims"]
     },
     {
@@ -159,7 +167,8 @@
       "edition_status": "active",
       "competencies": ["CUET-314-U11", "UPSC-PRE-1857"],
       "archetypes": ["source-detective", "map-cartography", "retrieval"],
-      "playable": false,
+      "slug": "rebels-and-the-raj",
+      "playable": true,
       "examTags": ["CUET-314", "UPSC-Prelims", "Trauma-Informed"]
     },
     {
@@ -218,7 +227,8 @@
       "edition_status": "active",
       "competencies": ["CUET-314-U15", "UPSC-PRE-POLITY"],
       "archetypes": ["source-detective", "timeline", "retrieval"],
-      "playable": false,
+      "slug": "framing-of-the-constitution",
+      "playable": true,
       "examTags": ["CUET-314", "UPSC-Prelims"]
     }
   ]

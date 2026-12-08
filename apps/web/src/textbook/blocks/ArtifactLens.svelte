@@ -142,7 +142,7 @@
   .lens-title { margin: 0.3rem 0 0; font-size: 1.16rem; }
   .lens-status {
     padding: 0.22rem 0.65rem; border-radius: 999px; background-color: var(--bg-folio);
-    border: 1px solid var(--border-manuscript); font-family: var(--font-mono); font-size: 0.78rem; font-weight: 600; color: var(--brand-indigo);
+    border: 1px solid var(--border-manuscript); font-family: var(--font-mono); font-size: 0.78rem; font-weight: 600; font-variant-numeric: tabular-nums; color: var(--brand-indigo);
   }
   .lens-intro { margin: 0 0 0.7rem; color: var(--ink-secondary); font-size: 0.95rem; }
   .lens-frame {
@@ -159,8 +159,8 @@
     border-radius: 999px; border: 2px solid #ffffff; background-color: var(--brand-indigo); color: #ffffff;
     font-family: var(--font-mono); font-size: 0.84rem; font-weight: 700; cursor: pointer;
     box-shadow: 0 2px 8px rgba(18, 37, 66, 0.35);
-    transition: transform 180ms var(--ease-out-quint), background-color 180ms var(--ease-out-quint),
-      box-shadow 180ms var(--ease-out-quint);
+    transition: transform 220ms var(--ease-spring-spatial, cubic-bezier(0.34, 1.45, 0.64, 1)), background-color 180ms var(--ease-effects, cubic-bezier(0.2, 0, 0, 1)),
+      box-shadow 180ms var(--ease-effects, cubic-bezier(0.2, 0, 0, 1));
   }
   :global([data-theme='high-contrast']) .lens-pin {
     color: #0b0f14;
@@ -192,8 +192,8 @@
   .lens-pill {
     min-height: 36px; padding: 0.25rem 0.7rem; border-radius: 999px; border: 1px solid var(--border-manuscript);
     background-color: var(--bg-folio); color: var(--ink-primary); font-size: 0.82rem; font-weight: 600; cursor: pointer;
-    transition: transform 150ms var(--ease-out-quint), border-color 150ms var(--ease-out-quint),
-      background-color 150ms var(--ease-out-quint);
+    transition: transform 180ms var(--ease-spring-spatial, cubic-bezier(0.34, 1.45, 0.64, 1)), border-color 160ms var(--ease-effects, cubic-bezier(0.2, 0, 0, 1)),
+      background-color 160ms var(--ease-effects, cubic-bezier(0.2, 0, 0, 1));
   }
   .lens-pill:hover { border-color: var(--brand-indigo); }
   .lens-pill:active { transform: scale(0.97); }
@@ -210,6 +210,9 @@
 
   @media (prefers-reduced-motion: reduce) {
     .pin-beacon { animation: none !important; opacity: 0; }
+    .lens-pin, .lens-pill { transition-duration: 0.01ms !important; }
   }
   :global([data-reduced-motion='true']) .pin-beacon { animation: none !important; opacity: 0; }
+  :global([data-reduced-motion='true']) .lens-pin,
+  :global([data-reduced-motion='true']) .lens-pill { transition-duration: 0.01ms !important; }
 </style>

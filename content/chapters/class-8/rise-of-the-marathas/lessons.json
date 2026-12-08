@@ -1,6 +1,6 @@
 {
   "chapterId": "c8-p1-ch03-rise-of-marathas",
-  "version": "2026-27.3",
+  "version": "2026-27.4",
   "crossChapterLinks": [
     {
       "chapterId": "c7-p1-ch05-rise-of-empires",
@@ -55,7 +55,7 @@
           "id": "c8-l0-map1",
           "kind": "map-story",
           "title": "Mountain Strongholds & Coastal Corridors",
-          "basemap": "india-soi-verified",
+          "basemap": "india-physical-relief",
           "intro": "Toggle layers to see how Sahyadri hill forts like Pratapgad and Raigad linked the Deccan plateau to Konkan ports.",
           "layers": [
             {
@@ -64,8 +64,7 @@
               "caption": "Pratapgad, Raigad, and island Sindhudurg guarded mountain passes and coastal bays.",
               "showRivers": true,
               "showPoints": true,
-              "showRoutes": false,
-              "showSoiOverlay": true
+              "showRoutes": false
             },
             {
               "id": "c8-konkan-lane",
@@ -73,8 +72,7 @@
               "caption": "Coastal patrols linked Surat's estuary down to Sindhudurg reef off Malvan.",
               "showRivers": true,
               "showPoints": true,
-              "showRoutes": true,
-              "showSoiOverlay": true
+              "showRoutes": true
             }
           ],
           "points": [
@@ -389,7 +387,7 @@
           "id": "c8-l2-map1",
           "kind": "map-story",
           "title": "From Sahyadri Core to Gingee & Pune",
-          "basemap": "india-soi-verified",
+          "basemap": "india-physical-relief",
           "intro": "Toggle layers to trace the 1690s southern shift to Gingee and the 18th-century administrative hub at Pune.",
           "layers": [
             {
@@ -398,8 +396,7 @@
               "caption": "Raigad, Pune (Shaniwar Wada), and Gingee anchored Maratha survival and expansion.",
               "showRivers": true,
               "showPoints": true,
-              "showRoutes": false,
-              "showSoiOverlay": true
+              "showRoutes": false
             },
             {
               "id": "c8-gingee-corridor",
@@ -407,8 +404,7 @@
               "caption": "Long-distance riders linked Maharashtra forts across the Deccan to Tamil Nadu.",
               "showRivers": true,
               "showPoints": true,
-              "showRoutes": true,
-              "showSoiOverlay": true
+              "showRoutes": true
             }
           ],
           "points": [
@@ -608,7 +604,7 @@
           "type": "route-weaver",
           "customCard": {
             "prompt": "Pinpoint Sindhudurg, the island sea fort built on Kurte reef off Malvan.",
-            "basemap": "india-soi-verified",
+            "basemap": "india-physical-relief",
             "mode": "pinpoint",
             "targetPointId": "pt-sindhudurg",
             "toleranceKm": 160,

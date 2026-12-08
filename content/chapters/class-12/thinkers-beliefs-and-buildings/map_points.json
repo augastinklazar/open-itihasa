@@ -1,0 +1,82 @@
+{
+  "chapterId": "c12-t04-thinkers-beliefs-buildings",
+  "basemap": "india-physical-relief",
+  "center": [78.5, 22.0],
+  "scale": 920,
+  "points": [
+    {
+      "id": "mp-c12-sanchi",
+      "name": "Sanchi (Raisen, MP)",
+      "lat": 23.4793,
+      "lon": 77.7397,
+      "category": "monument",
+      "era": "Mauryan–Satavahana",
+      "year": -100,
+      "description": "UNESCO Great Stupa No. 1 with carved Torana gateways preserved in situ through patronage of Shahjehan Begum and Sultan Jehan Begum.",
+      "plateId": "sanchi-torana",
+      "significance": "Benchmark monument of early Buddhist aniconic art and collective guild patronage."
+    },
+    {
+      "id": "mp-c12-amaravati",
+      "name": "Amaravati (Guntur, AP)",
+      "lat": 16.573,
+      "lon": 80.358,
+      "category": "monument",
+      "era": "Satavahana Era",
+      "year": 150,
+      "description": "Great Mahachaitya stupa surveyed by Colin Mackenzie (1797) and Walter Elliot (1854), whose limestone slabs were dispersed to Chennai and London.",
+      "significance": "Illustrates 19th-century antiquarian dispersal contrasting with Sanchi's preservation."
+    },
+    {
+      "id": "mp-c12-sarnath",
+      "name": "Sarnath (Varanasi, UP)",
+      "lat": 25.381,
+      "lon": 83.021,
+      "category": "monument",
+      "era": "Mauryan–Gupta",
+      "year": -528,
+      "description": "Deer Park where the Buddha delivered his First Sermon (Dhammachakkappavattana) and Ashoka erected the Lion Capital pillar.",
+      "plateId": "ashoka-rock-edict",
+      "significance": "Core pilgrimage site of the Buddhist Sangha and Dharmachakra symbolism."
+    },
+    {
+      "id": "mp-c12-barabar",
+      "name": "Barabar Hills (Jehanabad, Bihar)",
+      "lat": 25.005,
+      "lon": 85.063,
+      "category": "monument",
+      "era": "Mauryan (3rd c. BCE)",
+      "year": -250,
+      "description": "Oldest surviving rock-cut caves in India (Lomas Rishi, Sudama), carved by Ashoka for the Ajivika ascetic sect.",
+      "significance": "Shows Mauryan patronage beyond Buddhism and architectural translation of timber huts into polished granite."
+    },
+    {
+      "id": "mp-c12-ellora",
+      "name": "Ellora (Kailasanatha Temple)",
+      "lat": 20.0268,
+      "lon": 75.1771,
+      "category": "monument",
+      "era": "Rashtrakuta (8th c. CE)",
+      "year": 760,
+      "description": "Monolithic rock-cut Shiva temple carved top-down from basalt cliffs alongside Buddhist and Jaina cave complexes.",
+      "significance": "Peak of monolithic temple excavation and religious coexistence."
+    }
+  ],
+  "routes": [
+    {
+      "id": "rt-c12-sacred-pilgrimage",
+      "name": "Early Buddhist & Rock-Cut Architecture Belt",
+      "kind": "overland",
+      "coordinates": [
+        [85.063, 25.005],
+        [83.021, 25.381],
+        [77.7397, 23.4793],
+        [75.1771, 20.0268],
+        [80.358, 16.573]
+      ],
+      "era": "c. 3rd c. BCE–8th c. CE",
+      "commodities": ["Monastic Manuscripts", "Relics", "Artisan Guilds"],
+      "description": "Arc linking Barabar and Sarnath across Sanchi and Ellora to Amaravati in the Krishna valley."
+    }
+  ]
+}

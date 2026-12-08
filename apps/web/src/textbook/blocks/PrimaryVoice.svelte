@@ -106,7 +106,7 @@
     border-inline-start: 4px solid var(--accent-brass);
     background: linear-gradient(180deg, var(--bg-card) 0%, var(--bg-folio) 100%);
     transform-origin: top center;
-    animation: voiceUnfold 280ms var(--ease-drawer) both;
+    animation: voiceUnfold 300ms var(--ease-spring-spatial, cubic-bezier(0.34, 1.45, 0.64, 1)) both;
   }
 
   @keyframes voiceUnfold {

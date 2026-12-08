@@ -1,0 +1,105 @@
+{
+  "chapterId": "c7-p1-ch06-age-of-reorganisation",
+  "basemap": "india-physical-relief",
+  "center": [78.0, 21.0],
+  "scale": 1250,
+  "points": [
+    {
+      "id": "mp-reorg-vidisha",
+      "name": "Vidisha / Besnagar & Sanchi",
+      "lat": 23.52,
+      "lon": 77.81,
+      "category": "monument",
+      "era": "Shunga Era",
+      "year": -113,
+      "description": "Home to the Heliodorus Garudadhwaja Pillar (c. 113 BCE) and nearby Sanchi Stupa gateways.",
+      "plateId": "sanchi-torana",
+      "significance": "Showcases Indo-Greek cultural synthesis and guild patronage."
+    },
+    {
+      "id": "mp-reorg-udayagiri",
+      "name": "Udayagiri / Hathigumpha (Kalinga)",
+      "lat": 20.263,
+      "lon": 85.785,
+      "category": "inscription",
+      "era": "Chedi Dynasty",
+      "year": -50,
+      "description": "Rock-cut caves bearing King Kharavela's biographical Hathigumpha inscription in Prakrit.",
+      "significance": "Key epigraphic source for post-Mauryan eastern India."
+    },
+    {
+      "id": "mp-reorg-paithan",
+      "name": "Pratishthana (Paithan) & Nasik",
+      "lat": 19.475,
+      "lon": 75.385,
+      "category": "capital",
+      "era": "Satavahana Empire",
+      "year": 120,
+      "description": "Deccan Satavahana hub under Gautamiputra Satakarni, linked via Nanaghat to western ports.",
+      "significance": "Controlled trans-Deccan spice and cotton trade."
+    },
+    {
+      "id": "mp-reorg-junagadh",
+      "name": "Junagadh (Sudarshana Lake)",
+      "lat": 21.5222,
+      "lon": 70.4833,
+      "category": "inscription",
+      "era": "Western Kshatrapas",
+      "year": 150,
+      "description": "Rock bearing Rudradaman I's 150 CE Sanskrit inscription documenting repair of Sudarshana dam.",
+      "significance": "Earliest long inscription in ornate classical Sanskrit."
+    },
+    {
+      "id": "mp-reorg-mathura",
+      "name": "Mathura (Kushan Capital)",
+      "lat": 27.4924,
+      "lon": 77.6737,
+      "category": "trade_hub",
+      "era": "Kushan Empire",
+      "year": 127,
+      "description": "Red-sandstone sculptural workshop and southern Kushan hub complementary to Gandhara.",
+      "significance": "Pioneered early iconic Buddha and Bodhisattva sculpture."
+    },
+    {
+      "id": "mp-reorg-kallanai",
+      "name": "Kallanai / Puhar (Kaveri Delta)",
+      "lat": 10.831,
+      "lon": 78.818,
+      "category": "monument",
+      "era": "Sangam Chola",
+      "year": 150,
+      "description": "Ancient stone diversion dam across the Kaveri credited to Karikala Chola.",
+      "plateId": "chola-nataraja-bronze",
+      "significance": "Among the oldest water-diversion structures still functioning."
+    },
+    {
+      "id": "mp-reorg-arikamedu",
+      "name": "Arikamedu & Muziris Coast",
+      "lat": 11.9,
+      "lon": 79.82,
+      "category": "port",
+      "era": "Sangam Maritime Era",
+      "year": 50,
+      "description": "Coromandel port yielding Roman Dressel 2-4 amphora sherds, glass beads, and Tamil-Brahmi pottery.",
+      "significance": "Direct archaeological proof of Indo-Roman monsoon trade."
+    }
+  ],
+  "routes": [
+    {
+      "id": "rt-reorg-transpeninsular",
+      "name": "Kushan–Satavahana–Sangam Trade Web",
+      "kind": "overland",
+      "coordinates": [
+        [77.6737, 27.4924],
+        [77.81, 23.52],
+        [70.4833, 21.5222],
+        [75.385, 19.475],
+        [78.818, 10.831],
+        [79.82, 11.9]
+      ],
+      "era": "c. 185 BCE–300 CE",
+      "commodities": ["Pepper", "Roman gold", "Carnelian", "Silk", "Sandstone art"],
+      "description": "Connects northern Kushan passes, Deccan Satavahana valleys, and Sangam ports."
+    }
+  ]
+}

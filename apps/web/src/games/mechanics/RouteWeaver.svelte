@@ -283,12 +283,12 @@
 </div>
 
 <style>
-  .weaver-shell { display: grid; gap: 0.85rem; }
+  .weaver-shell { display: grid; gap: 0.85rem; min-width: 0; }
   .weaver-toolbar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.6rem; }
   .mode-badges { display: flex; align-items: center; flex-wrap: wrap; gap: 0.5rem; }
   .route-title { font-size: 0.88rem; font-weight: 700; color: var(--ink-secondary); }
   .soi-toggle { display: inline-flex; align-items: center; gap: 0.45rem; font-size: 0.85rem; font-weight: 700; color: var(--brand-indigo); cursor: pointer; min-height: 36px; }
-  .reticle-panel { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.75rem; padding: 0.85rem 1rem; }
+  .reticle-panel { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.75rem; padding: 0.85rem 1rem; font-variant-numeric: tabular-nums; }
   .nudge-group { display: flex; flex-wrap: wrap; gap: 0.4rem; }
   .nudge-btn { min-height: 40px; padding-inline: 0.75rem; font-size: 0.86rem; }
   .diagnostic-strip { margin: 0; padding: 0.65rem 0.9rem; border-radius: var(--radius-md); background: var(--bg-folio); border: 1px solid var(--border-brass); font-weight: 700; font-size: 0.92rem; }
@@ -296,9 +296,14 @@
   .trace-header { display: grid; gap: 0.25rem; font-size: 0.92rem; }
   .route-guide { font-size: 0.84rem; color: var(--ink-muted); }
   .waypoint-chips { display: flex; flex-wrap: wrap; gap: 0.45rem; }
-  .waypoint-btn { display: inline-flex; align-items: center; gap: 0.4rem; min-height: 40px; padding: 0.4rem 0.75rem; border-radius: 999px; border: 1px solid var(--border-manuscript); background: var(--bg-folio); color: var(--ink-primary); font-weight: 600; font-size: 0.86rem; cursor: pointer; }
+  .waypoint-btn { display: inline-flex; align-items: center; gap: 0.4rem; min-height: 40px; max-width: 100%; padding: 0.4rem 0.75rem; border-radius: 999px; border: 1px solid var(--border-manuscript); background: var(--bg-folio); color: var(--ink-primary); font-weight: 600; font-size: 0.86rem; cursor: pointer; transition: transform 180ms var(--ease-spring-spatial, cubic-bezier(0.34, 1.45, 0.64, 1)), background-color 160ms var(--ease-effects, cubic-bezier(0.2, 0, 0, 1)), border-color 160ms var(--ease-effects, cubic-bezier(0.2, 0, 0, 1)); }
+  .waypoint-btn:active:not(:disabled) { transform: scale(0.96); }
   .waypoint-btn.is-picked { background: var(--brand-indigo); color: #ffffff; border-color: var(--brand-indigo-deep); }
   :global([data-theme='high-contrast']) .waypoint-btn.is-picked { color: #0b0f14; }
-  .seq-num { display: inline-flex; align-items: center; justify-content: center; width: 20px; height: 20px; border-radius: 999px; background: var(--accent-brass); color: #ffffff; font-size: 0.75rem; font-weight: 800; }
+  .seq-num { display: inline-flex; align-items: center; justify-content: center; width: 20px; height: 20px; border-radius: 999px; background: var(--accent-brass); color: #ffffff; font-size: 0.75rem; font-weight: 800; font-variant-numeric: tabular-nums; }
   .trace-actions { display: flex; justify-content: flex-end; flex-wrap: wrap; gap: 0.5rem; }
+  @media (prefers-reduced-motion: reduce) {
+    .waypoint-btn { transition-duration: 0.01ms !important; }
+  }
+  :global([data-reduced-motion='true']) .waypoint-btn { transition-duration: 0.01ms !important; }
 </style>

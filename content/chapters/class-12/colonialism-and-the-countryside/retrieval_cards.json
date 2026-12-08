@@ -1,0 +1,141 @@
+{
+  "chapterId": "c12-t09-colonialism-countryside",
+  "cards": [
+    {
+      "id": "rc-c12-t9-01",
+      "prompt": "Why did 1797 Burdwan auction records contradict the Fifth Report's assumption that old Bengal zamindars were universally ruined?",
+      "questionType": "source_inference",
+      "difficulty": "standard",
+      "options": [
+        "Over 95% of auction sales were fictitious benami repurchases orchestrated by the Raja's own agents, alongside transfers to female family members",
+        "Burdwan zamindars stopped paying taxes permanently without any auctions",
+        "The Fifth Report praised zamindars for conquering London",
+        "Company officials returned all unpaid lands free of cost"
+      ],
+      "answer": "Over 95% of auction sales were fictitious benami repurchases orchestrated by the Raja's own agents, alongside transfers to female family members",
+      "explanation": "Zamindars outmanoeuvred the Sunset Law using benami agents, delayed bidding, lathiyals (armed retainers), and legal transfers to women relatives.",
+      "bigSix": "evidence",
+      "competencyCode": "CUET-314-U10",
+      "examTags": ["CBSE-Board-12", "CUET-314"]
+    },
+    {
+      "id": "rc-c12-t9-02",
+      "prompt": "In Francis Buchanan's account of Dinajpur (North Bengal), who were the 'jotedars' and why did they weaken zamindari control?",
+      "questionType": "recall",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Rich peasants who controlled vast village holdings, local trade, and moneylending over adhiyar sharecroppers—and deliberately delayed zamindar rents",
+        "British judges sitting in Calcutta Supreme Court",
+        "Paharia hill chiefs living exclusively in Jharkhand",
+        "Portuguese silk merchants operating out of Surat"
+      ],
+      "answer": "Rich peasants who controlled vast village holdings, local trade, and moneylending over adhiyar sharecroppers—and deliberately delayed zamindar rents",
+      "explanation": "Unlike absentee zamindars, jotedars lived inside villages and commanded direct loyalty from poor sharecroppers (adhiyars/bargadars).",
+      "bigSix": "perspective",
+      "competencyCode": "CUET-314-U10",
+      "examTags": ["CBSE-Board-12", "CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c12-t9-03",
+      "prompt": "Why was the 1813 Fifth Report (1,002 pages) both invaluable and potentially misleading for historians of colonial Bengal?",
+      "questionType": "source_inference",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "It preserved over 800 pages of collector reports and petitions, yet overstated zamindar collapse because Parliamentary critics used it to attack East India Company monopoly",
+        "It contained zero statistical tables or district reports",
+        "It was written in Sanskrit by Mughal courtiers",
+        "It covered only Bombay Presidency's cotton mills"
+      ],
+      "answer": "It preserved over 800 pages of collector reports and petitions, yet overstated zamindar collapse because Parliamentary critics used it to attack East India Company monopoly",
+      "explanation": "Understanding the political battle behind the 1813 Charter Act explains why the Fifth Report highlighted Company misgovernance.",
+      "bigSix": "evidence",
+      "competencyCode": "CUET-314-U10",
+      "examTags": ["CBSE-Board-12", "CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c12-t9-04",
+      "prompt": "Assertion (A): The 1859 Limitation Law was meant to protect Bombay Deccan ryots from perpetual debt, yet actually worsened their plight. Reason (R): Moneylenders forced ryots to sign fresh loan bonds every three years—compounding unpaid interest into new principal before old bonds expired.",
+      "questionType": "assertion_reason",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "answer": "Both A and R are true, and R is the correct explanation of A.",
+      "explanation": "The 1859 Limitation Law capped loan-bond validity at three years, which sahukars exploited by rolling unpaid debt into inflated new bonds.",
+      "bigSix": "cause_consequence",
+      "competencyCode": "CUET-314-U10",
+      "examTags": ["CBSE-Board-12", "CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c12-t9-05",
+      "prompt": "How did the 1861–65 American Civil War indirectly trigger the May 1875 Deccan Riots at Supa?",
+      "questionType": "source_inference",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Booming cotton credit during the US Civil War vanished after 1865 when American cotton returned—just as colonial Ryotwari revenue demands rose sharply",
+        "American soldiers invaded Poona district in 1875",
+        "Cotton cultivation was banned in Gujarat and Maharashtra in 1861",
+        "British mills stopped buying raw cotton permanently in 1860"
+      ],
+      "answer": "Booming cotton credit during the US Civil War vanished after 1865 when American cotton returned—just as colonial Ryotwari revenue demands rose sharply",
+      "explanation": "The post-1865 cotton bust collided with a 50–100% Ryotwari revenue revision, trapping peasants in sahukar debt bonds.",
+      "bigSix": "cause_consequence",
+      "competencyCode": "CBSE-12-T9",
+      "examTags": ["CBSE-Board-12", "CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c12-t9-06",
+      "prompt": "What administrative change followed the 1855–56 Santhal Hul uprising in the Damin-i-Koh region?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "The British carved out Santhal Pargana (~5,500 sq miles) from Bhagalpur and Birbhum with special protective regulations",
+        "All Santhals were deported to Bombay Presidency",
+        "The Permanent Settlement was abolished across Bengal",
+        "Paharia chiefs were appointed Governors of Calcutta"
+      ],
+      "answer": "The British carved out Santhal Pargana (~5,500 sq miles) from Bhagalpur and Birbhum with special protective regulations",
+      "explanation": "After suppressing the Hul, officials created Santhal Pargana to insulate the territory under special tenancy rules.",
+      "bigSix": "cause_consequence",
+      "competencyCode": "CUET-314-U10",
+      "examTags": ["CBSE-Board-12", "CUET-314"]
+    },
+    {
+      "id": "rc-c12-t9-07",
+      "prompt": "Arrange these colonial agrarian events in exact chronological order: (1) Deccan Riots break out at Supa, (2) Permanent Settlement enacted in Bengal, (3) Damin-i-Koh demarcated for Santhals, (4) Fifth Report submitted to British Parliament.",
+      "questionType": "chronology",
+      "difficulty": "standard",
+      "options": [
+        "2 → 4 → 3 → 1",
+        "4 → 2 → 3 → 1",
+        "2 → 3 → 4 → 1",
+        "1 → 2 → 3 → 4"
+      ],
+      "answer": "2 → 4 → 3 → 1",
+      "explanation": "Permanent Settlement (1793) → Fifth Report (1813) → Damin-i-Koh demarcation (1832) → Supa Deccan Riots (1875).",
+      "bigSix": "continuity_change",
+      "competencyCode": "CUET-314-U10",
+      "examTags": ["CBSE-Board-12", "CUET-314"]
+    },
+    {
+      "id": "rc-c12-t9-08",
+      "prompt": "Which market village in Poona district became the starting flashpoint on 12 May 1875 where ryots burned sahukar debt bonds?",
+      "questionType": "map_identification",
+      "difficulty": "standard",
+      "options": [
+        "Supa",
+        "Burdwan",
+        "Dinajpur",
+        "Damin-i-Koh"
+      ],
+      "answer": "Supa",
+      "explanation": "Supa (Poona district, Maharashtra) ignited the 1875 agrarian bond-burning protest that spread across Poona and Ahmednagar.",
+      "bigSix": "significance",
+      "competencyCode": "CBSE-12-T9",
+      "examTags": ["CBSE-Board-12", "CUET-314"]
+    }
+  ]
+}

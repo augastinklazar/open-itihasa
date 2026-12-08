@@ -1,0 +1,80 @@
+{
+  "chapterId": "c12-t07-vijayanagara",
+  "basemap": "india-physical-relief",
+  "center": [77.5, 16.5],
+  "scale": 1050,
+  "points": [
+    {
+      "id": "mp-c12-hampi",
+      "name": "Vijayanagara / Hampi",
+      "lat": 15.335,
+      "lon": 76.46,
+      "category": "capital",
+      "era": "Vijayanagara Empire (1336–1565)",
+      "year": 1509,
+      "description": "Imperial capital on the Tungabhadra river featuring Sacred Centre (Virupaksha, Vitthala), Royal Centre (Mahanavami Dibba, Lotus Mahal), and Hiriya Canal.",
+      "plateId": "vijayanagara-lotus-mahal",
+      "significance": "UNESCO World Heritage Site (#241); benchmark of hydraulic and cosmopolitan urbanism."
+    },
+    {
+      "id": "mp-c12-goa",
+      "name": "Goa (Horse-Trade Port)",
+      "lat": 15.4909,
+      "lon": 73.8278,
+      "category": "port",
+      "era": "15th–16th Century CE",
+      "year": 1510,
+      "description": "West coast port through which Arab and Portuguese traders imported high-grade cavalry horses vital to Vijayanagara warfare.",
+      "significance": "Explains Krishnadevaraya's Amuktamalyada policy of welcoming foreign horse merchants."
+    },
+    {
+      "id": "mp-c12-talikota",
+      "name": "Rakshasi-Tangadi (Talikota)",
+      "lat": 16.47,
+      "lon": 76.31,
+      "category": "battle",
+      "era": "23 January 1565",
+      "year": 1565,
+      "description": "Battlefield north of the Krishna-Tungabhadra zone where combined Bijapur, Ahmadnagar, and Golconda forces defeated Rama Raya's army.",
+      "significance": "Triggered the sacking of Hampi and Aravidu dynasty relocation southward to Penukonda and Chandragiri."
+    },
+    {
+      "id": "mp-c12-penukonda",
+      "name": "Penukonda (Andhra Pradesh)",
+      "lat": 14.083,
+      "lon": 77.593,
+      "category": "capital",
+      "era": "Late Aravidu Dynasty (post-1565)",
+      "year": 1567,
+      "description": "Post-1565 refuge capital of the Aravidu dynasty after Hampi's abandonment, before further shift to Chandragiri.",
+      "significance": "Demonstrates political continuity after Hampi's destruction."
+    },
+    {
+      "id": "mp-c12-thanjavur-nayaka",
+      "name": "Thanjavur (Nayaka Successor State)",
+      "lat": 10.787,
+      "lon": 79.1378,
+      "category": "capital",
+      "era": "16th–17th Century CE",
+      "year": 1570,
+      "description": "Southern Nayaka principality descended from Vijayanagara military-administrative commanders (amara-nayakas).",
+      "significance": "Illustrates how Amara-Nayaka lineages endured in Tamil Nadu after 1565."
+    }
+  ],
+  "routes": [
+    {
+      "id": "rt-c12-goa-hampi-penukonda",
+      "name": "Horse-Import & Imperial Relocation Corridor",
+      "kind": "overland",
+      "coordinates": [
+        [73.8278, 15.4909],
+        [76.46, 15.335],
+        [77.593, 14.083],
+        [79.1378, 10.787]
+      ],
+      "era": "c. 1500–1600 CE",
+      "commodities": ["Arabian & Persian Horses", "Spices", "Diamonds", "Cotton"],
+      "description": "Corridor carrying imported cavalry horses from Goa into Hampi and charting post-1565 Aravidu-Nayaka continuity southward."
+    }
+  ]
+}

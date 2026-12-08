@@ -1,0 +1,194 @@
+{
+  "chapterId": "c12-t06-bhakti-sufi-traditions",
+  "sparkHook": "How did an illiterate Varanasi weaver's verses enter Guru Arjan's 1604 Adi Granth alongside Tamil bronzes and Delhi Chishti songs?",
+  "eraTag": "c. 8th–18th Century CE",
+  "crossLinks": [
+    {
+      "chapterId": "c12-t05-eyes-of-travellers",
+      "grade": 12,
+      "slug": "through-the-eyes-of-travellers",
+      "title": "Through the Eyes of Travellers",
+      "relation": "Connects Ibn Battuta's Delhi Sultanate world with Chishti khanqahs and vernacular devotional mobility."
+    },
+    {
+      "chapterId": "c9-p2-ch03-resistance-resilience",
+      "grade": 9,
+      "slug": "resistance-and-resilience",
+      "title": "Resistance and Resilience (1000-1700 CE)",
+      "relation": "Deepens Guru Nanak and Guru Gobind Singh's Sikh community evolution through 1604–1706 scripture."
+    }
+  ],
+  "timeGlitches": [
+    {
+      "id": "c12-bs-tg-01",
+      "statement": "In 1604 CE, Guru Arjan compiled the Adi Granth at Amritsar by emailing manuscripts to Varanasi poets.",
+      "glitchToken": "emailing manuscripts",
+      "correction": "Scribes copied devotional hymns onto rag-paper pothis carried across Punjab, UP, and Rajasthan by travelling followers.",
+      "eraLabel": "1604 CE",
+      "takeaway": "Guru Arjan's 1604 Adi Granth brought Sikh Gurus' and Nirguna Bhagats' hymns into Gurmukhi script.",
+      "examFact": "Guru Gobind Singh added Guru Tegh Bahadur's hymns in 1706 to establish the Guru Granth Sahib.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c12-bs-tg-02",
+      "statement": "Around 945 CE, Chola king Parantaka I cast bronze images of Tamil Nayanar saints using electric arc furnaces.",
+      "glitchToken": "electric arc furnaces",
+      "correction": "Chola artisans used traditional lost-wax (madhuchista vidhana) beeswax moulds and charcoal-fired clay crucibles.",
+      "eraLabel": "c. 945–1010 CE",
+      "takeaway": "Chola kings consecrated lost-wax bronzes of Appar, Sambandar, and Sundarar inside royal temples.",
+      "examFact": "Rajaraja Chola I later commissioned Thanjavur's Brihadisvara temple and endowed Tamil Tevaram reciters.",
+      "bigSixTag": "significance"
+    }
+  ],
+  "dominoChains": [
+    {
+      "id": "c12-bs-dc-01",
+      "title": "From Oral Sants to Three Kabir Archives",
+      "cause": "Kabir sings sharp Nirguna dohas in Varanasi's artisan quarters",
+      "catalyst": "Travelling disciples adapt his songs across Awadhi, Punjabi, and Rajasthani idioms",
+      "consequence": "Three distinct manuscript corpora emerge: Bijak, Adi Granth (1604), and Panchvani",
+      "distractors": [
+        "Kabir bans all singing in vernacular languages",
+        "Chola emperors destroy every northern manuscript"
+      ],
+      "takeaway": "Oral circulation across regions explains why Kabir's verses share core ideas with distinct local wording.",
+      "examFact": "Some Kabir poems use ulatbansi ('upside-down' paradoxes) to challenge rigid dogma.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c12-bs-dc-02",
+      "title": "Chishti Khanqahs & Cultural Syncretism",
+      "cause": "Chishti masters establish open hospices (khanqahs) along trade towns",
+      "catalyst": "Unconditional langar meals, Hindavi verses, and Sama music draw artisans and yogis",
+      "consequence": "Shared local dialects carry Sufi devotion across Punjab, Delhi, Bengal, and Deccan",
+      "distractors": [
+        "Chishti shaikhs prohibit local languages inside hospices",
+        "Delhi Sultans dismantle all dargahs in 1350"
+      ],
+      "takeaway": "Chishti openness to local languages (Punjabi, Dakhani, Bengali) rooted Sufism deeply in Indian society.",
+      "examFact": "Dakhani Sufi lullabies (lorinama) and wedding songs (shadinama) carried spiritual themes into village homes.",
+      "bigSixTag": "continuity_change"
+    }
+  ],
+  "meanwhileWorld": [
+    {
+      "id": "c12-bs-mw-01",
+      "anchorTitle": "Basavanna Leads the Virashaiva Movement",
+      "anchorYearLabel": "12th Century CE",
+      "anchorRegion": "Karnataka, India",
+      "prompt": "In the 12th century, as Virashaivas composed Kannada vachanas in Karnataka, what rose in European towns?",
+      "contemporaryMatch": "Early European universities (Bologna, Paris) and Gothic cathedrals took shape",
+      "distractors": [
+        "Lord Cornwallis enacted Bengal's Permanent Settlement",
+        "Dr. B.R. Ambedkar chaired India's Drafting Committee",
+        "Vasco da Gama landed at Calicut in 1498"
+      ],
+      "takeaway": "Twelfth-century Karnataka's vachana reform coincided with major medieval institutional shifts across Eurasia.",
+      "examFact": "Akka Mahadevi and Basavanna used crisp Kannada prose-poems (vachanas) accessible to ordinary workers.",
+      "bigSixTag": "continuity_change"
+    },
+    {
+      "id": "c12-bs-mw-02",
+      "anchorTitle": "Guru Arjan Compiles the Adi Granth at Amritsar",
+      "anchorYearLabel": "1604 CE",
+      "anchorRegion": "Punjab, Mughal India",
+      "prompt": "In 1604 CE, as Guru Arjan compiled the Adi Granth in Amritsar, who ruled Agra and what opened in London?",
+      "contemporaryMatch": "Emperor Akbar neared the end of his reign (1605) as Shakespeare staged plays in London",
+      "distractors": [
+        "Ashoka inscribed Prakrit edicts at Girnar",
+        "John Marshall announced Harappan urban ruins",
+        "Rani Lakshmibai defended Jhansi Fort"
+      ],
+      "takeaway": "The 1604 Adi Granth emerged during the final years of Akbar's reign and early Stuart London.",
+      "examFact": "Akbar had earlier visited Ajmer 14 times and granted Guru Ram Das land support in Amritsar.",
+      "bigSixTag": "significance"
+    }
+  ],
+  "broadsheetForges": [
+    {
+      "id": "c12-bs-bf-01",
+      "prompt": "Assemble the 1604 Amritsar manuscript installation record.",
+      "correctHeadline": "Adi Granth Compiled in Gurmukhi Preserving Sikh Gurus and Bhagats",
+      "correctLocation": "Harmandir Sahib, Amritsar",
+      "correctQuote": "Hymns of Kabir, Baba Farid, Namdev, and Ravidas stand beside the Gurus' compositions.",
+      "headlineDistractors": [
+        "James Prinsep Decodes Mauryan Brahmi Scripts",
+        "Deccan Riots Commission Submits Report to Parliament"
+      ],
+      "locationDistractors": [
+        "Mandasor, Malwa",
+        "Lothal, Gujarat"
+      ],
+      "quoteDistractors": [
+        "Binary chert weights measured carnelian cargo.",
+        "Ten-year price tables fixed dastur rates."
+      ],
+      "takeaway": "The 1604 Adi Granth created an inclusive poetic archive across regional and sectarian lines.",
+      "examFact": "Gurmukhi script enabled wide devotional reading independent of Sanskrit or Persian elites.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c12-bs-bf-02",
+      "prompt": "Assemble the 1320s Delhi Chishti hospice chronicle.",
+      "correctHeadline": "Fawa'id al-Fu'ad Records Open Langar and Dialogues at Ghiyaspur",
+      "correctLocation": "Ghiyaspur Khanqah, Delhi",
+      "correctQuote": "Unsolicited gifts fed travellers daily while the Shaikh kept moral autonomy from court.",
+      "headlineDistractors": [
+        "B.B. Lal Excavates Painted Grey Ware at Hastinapur",
+        "Shahjehan Begum Declines Removal of Sanchi Toranas"
+      ],
+      "locationDistractors": [
+        "Hampi, Tungabhadra Basin",
+        "Burdwan, Bengal"
+      ],
+      "quoteDistractors": [
+        "Roman wine amphorae reached Arikamedu via Berenike.",
+        "Salt pans stretched from Dandi to Dharasana."
+      ],
+      "takeaway": "Contemporary malfuzat preserve grounded social history of Chishti hospices and visitors.",
+      "examFact": "Amir Hasan Sijzi compiled Nizamuddin Auliya's discourses between 1307 and 1322 CE.",
+      "bigSixTag": "evidence"
+    }
+  ],
+  "dilemmaCards": [
+    {
+      "id": "c12-bs-dil-01",
+      "roleTitle": "Chola Temple Patron (c. 945–1010 CE)",
+      "scenario": "Tamil Nayanar saints once mocked rigid temple orthodoxy, yet village assemblies now sing their Tevaram hymns daily. How do you respond?",
+      "leftChoice": "Sponsor Tamil Tevaram recitations and consecrate saint bronzes inside royal temples",
+      "rightChoice": "Ban vernacular Tamil hymns and restrict worship strictly to Sanskrit",
+      "leftEffects": { "legitimacy": 18, "treasury": -8, "stability": 16 },
+      "rightEffects": { "legitimacy": -16, "treasury": 5, "stability": -14 },
+      "historicalPath": "left",
+      "takeaway": "Chola kings embraced Tamil bhakti saints to anchor imperial authority in popular devotion.",
+      "examFact": "Parantaka I installed metal images of Appar, Sambandar, and Sundarar in c. 945 CE.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c12-bs-dil-02",
+      "roleTitle": "Chishti Shaikh at Delhi (c. 1315 CE)",
+      "scenario": "A Sultan offers tax-free villages and wants daily attendance at court, while poor travellers queue outside your khanqah.",
+      "leftChoice": "Accept unsolicited charity solely for immediate langar distribution, avoiding court office",
+      "rightChoice": "Become a salaried imperial officer and close the public kitchen",
+      "leftEffects": { "legitimacy": 18, "treasury": -5, "stability": 15 },
+      "rightEffects": { "legitimacy": -18, "treasury": 12, "stability": -12 },
+      "historicalPath": "left",
+      "takeaway": "Chishti masters maintained spiritual prestige by refusing court dependence and sharing gifts immediately.",
+      "examFact": "Nizamuddin Auliya famously avoided royal court summons while feeding thousands in Ghiyaspur.",
+      "bigSixTag": "perspective"
+    },
+    {
+      "id": "c12-bs-dil-03",
+      "roleTitle": "Bhakti Manuscript Historian",
+      "scenario": "You find a 17th-century biography claiming Mirabai never questioned palace rules, whereas her bhajans defy Rajput conventions.",
+      "leftChoice": "Prioritise contemporary bhajan poetry and inspect later hagiographies for sectarian edits",
+      "rightChoice": "Accept the 18th-century court hagiography uncritically as literal fact",
+      "leftEffects": { "legitimacy": 18, "treasury": 0, "stability": 14 },
+      "rightEffects": { "legitimacy": -16, "treasury": 0, "stability": -12 },
+      "historicalPath": "left",
+      "takeaway": "Historians weigh surviving songs against later hagiographies to uncover social tensions.",
+      "examFact": "Mirabai's preceptor was leatherworker-sant Raidas (Ravidas), challenging upper-caste palace norms.",
+      "bigSixTag": "evidence"
+    }
+  ]
+}

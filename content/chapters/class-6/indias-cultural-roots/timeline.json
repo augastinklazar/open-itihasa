@@ -1,0 +1,85 @@
+{
+  "chapterId": "c6-ch07-cultural-roots",
+  "events": [
+    {
+      "id": "ev-cr-vedas",
+      "year": -1500,
+      "yearLabel": "c. 1500–1000 BCE",
+      "title": "Composition & Oral Preservation of the Vedas",
+      "summary": "Four Vedic collections—Rig, Sama, Yajur, Atharva—are transmitted orally with strict phonetic precision.",
+      "region": "Sapta Sindhu & Upper Ganga",
+      "bigSix": ["continuity_change", "evidence"],
+      "plateId": "vedic-pgw-kashi-jar"
+    },
+    {
+      "id": "ev-cr-upanishads",
+      "year": -800,
+      "yearLabel": "c. 800–500 BCE",
+      "title": "Upanishadic Philosophical Dialogues",
+      "summary": "Thinkers like Uddalaka Aruni, Yajnavalkya, and Gargi explore Atman, Brahman, and inner self-inquiry.",
+      "region": "Kuru-Panchala & Videha",
+      "bigSix": ["perspective", "continuity_change"]
+    },
+    {
+      "id": "ev-cr-buddha-mahavira",
+      "year": -550,
+      "yearLabel": "6th Century BCE",
+      "title": "Teachings of Siddhartha Gautama & Vardhamana Mahavira",
+      "summary": "Buddhist Eightfold Path and Jain principles of Ahimsa and Anekantavada spread in everyday Pali and Prakrit.",
+      "region": "Eastern Ganga Plain",
+      "bigSix": ["significance", "perspective"]
+    },
+    {
+      "id": "ev-cr-sanchi-torana",
+      "year": -100,
+      "yearLabel": "c. 100 BCE – 50 CE",
+      "title": "Carving of Sanchi Stupa Gateways",
+      "summary": "Guilds, monks, and lay devotees carve Jataka narratives and folk tree-spirits onto Sanchi's four toranas.",
+      "region": "Vidisha / Sanchi",
+      "bigSix": ["evidence", "continuity_change"],
+      "plateId": "sanchi-torana"
+    }
+  ],
+  "motifMatches": [
+    {
+      "id": "mm-cr-01",
+      "prompt": "Match the philosophical concept to its tradition",
+      "leftItem": "Anekantavada (Many-sidedness of Truth)",
+      "rightItem": "Jain philosophy taught alongside Ahimsa and Aparigraha",
+      "eraLabel": "6th Century BCE onward",
+      "explanation": "Jainism teaches that reality has multiple facets, encouraging intellectual humility and non-violence.",
+      "plateId": "sanchi-torana"
+    },
+    {
+      "id": "mm-cr-02",
+      "prompt": "Match the teaching to its key Upanishadic/Buddhist context",
+      "leftItem": "Middle Path & Four Noble Truths",
+      "rightItem": "Siddhartha Gautama's first sermon at Sarnath deer park",
+      "eraLabel": "c. 528 BCE",
+      "explanation": "The Buddha avoided both extreme luxury and extreme self-starvation, emphasizing ethical conduct and mindfulness.",
+      "plateId": "sanchi-torana"
+    }
+  ],
+  "continuityCards": [
+    {
+      "id": "cc-cr-01",
+      "theme": "Oral Transmission & Dialogue",
+      "statement": "From Rigvedic hymns memorized by pitch accent to Pali sermons and folk tales, oral mastery preserved complex ideas across millennia.",
+      "classification": "continuity",
+      "periodStart": "1500 BCE",
+      "periodEnd": "Present",
+      "evidence": "UNESCO recognizes Vedic chanting for its extraordinary oral preservation fidelity.",
+      "bigSix": "continuity_change"
+    },
+    {
+      "id": "cc-cr-02",
+      "theme": "Shift From Costly Rituals to Inner Ethics",
+      "statement": "Upanishadic and Shramana thinkers questioned outward animal sacrifice, centering compassion, self-inquiry, and non-violence.",
+      "classification": "change",
+      "periodStart": "800 BCE",
+      "periodEnd": "200 BCE",
+      "evidence": "Documented in Brihadaranyaka Upanishad, Pali Nikayas, and Jain Agamas.",
+      "bigSix": "perspective"
+    }
+  ]
+}

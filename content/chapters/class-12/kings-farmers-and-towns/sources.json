@@ -1,0 +1,163 @@
+{
+  "chapterId": "c12-t02-kings-farmers-towns",
+  "sources": [
+    {
+      "id": "src-c12-ashoka-brahmi",
+      "title": "Ashokan Brahmi Rock & Pillar Edicts (Girnar, Kandahar & Allahabad)",
+      "type": "inscription",
+      "dateLabel": "c. 268–232 BCE",
+      "origin": "Girnar (Gujarat), Sarnath (UP) & Kandahar",
+      "plateId": "ashoka-rock-edict",
+      "excerpt": "Beloved of the Gods, King Piyadassi (Ashoka), appointed Dhamma Mahamattas to look after welfare across communities, urging restraint in speech, respect toward elders and ascetics, and recorded Kalinga's remorse in Major Rock Edict XIII.",
+      "translationNote": "Deciphered by James Prinsep in 1837–38 using Brahmi votive patterns from Sanchi and Kharoshthi bilingual Indo-Greek coins.",
+      "provenance": "Archaeological Survey of India; Corpus Inscriptionum Indicarum Vol. I (E. Hultzsch, 1925).",
+      "sourceCitation": "James Prinsep, Journal of the Asiatic Society of Bengal (1837–1838); E. Hultzsch, Corpus Inscriptionum Indicarum Vol. I: Inscriptions of Asoka (ASI, 1925).",
+      "reliabilityPrompt": "Why did Ashoka carve inscriptions in Prakrit (Brahmi/Kharoshthi) across trade crossroads, yet in Greek and Aramaic in Afghanistan?",
+      "biasIndicators": [
+        "Imperial edicts project idealized moral authority and remorse (Rock Edict XIII was omitted in Kalinga itself, replaced by Separate Edicts).",
+        "Stone inscriptions reflect royal state messaging rather than ordinary peasant voices."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-c12-brahmi-panel",
+          "x": 248,
+          "y": 240,
+          "radius": 58,
+          "label": "Devanampiya Piyadassi Script",
+          "detail": "Early Mauryan Brahmi was deciphered by James Prinsep in 1837–38, unlocking Ashoka's Prakrit edicts after matching Piyadassi with Pali chronicles.",
+          "bigSix": "evidence",
+          "clue": "Inspect the dressed inscription face on the granite boulder."
+        },
+        {
+          "id": "hs-c12-sarnath-capital",
+          "x": 615,
+          "y": 184,
+          "radius": 52,
+          "label": "Chunar Sandstone Lion Capital",
+          "detail": "Mirrored Chunar sandstone capitals crowned monolithic pillars stationed near monastic hubs and imperial highways.",
+          "bigSix": "significance",
+          "clue": "Notice the 24-spoke Dharmachakra and animal abacus on the right."
+        }
+      ],
+      "bigSix": ["evidence", "significance"]
+    },
+    {
+      "id": "src-c12-magadha-numismatics",
+      "title": "Silver Karshapana Coinage, Iron Tools & Guild Grants",
+      "type": "coin",
+      "dateLabel": "c. 500 BCE–400 CE",
+      "origin": "Magadha, Upper Ganga & Peninsular Ports",
+      "plateId": "magadha-iron-ganga",
+      "excerpt": "Cut-silver punch-marked karshapanas (~3.4 g), forged iron ploughshares from Singhbhum ore, and later Gupta gold dinars reveal how agrarian surplus financed salaried armies, urban guilds (shrenis), and Red Sea spice exports.",
+      "translationNote": "Cross-references early punch-marked coins with Kushana gold issues and Tamil Sangam port accounts.",
+      "provenance": "ASI Numismatic Corpus & Gupta Era Coin Hoards.",
+      "sourceCitation": "J. Allan, Catalogue of the Coins of Ancient India (British Museum, 1936); P.J. Turner, Roman Coins from India (Royal Numismatic Society, 1989).",
+      "reliabilityPrompt": "Why does finding fewer gold coins after c. 6th century CE provoke scholarly debate rather than proving complete economic collapse?",
+      "biasIndicators": [
+        "Gold coin scarcity may reflect recycling, bullion shifts, or credit instruments rather than vanished trade.",
+        "Royal coin legends emphasize sovereign prestige more than village barter."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-c12-karshapana-punch",
+          "x": 145,
+          "y": 215,
+          "radius": 48,
+          "label": "Five-Symbol Silver Karshapana",
+          "detail": "Standardized 32-ratti silver punch-marked coins issued by mahajanapada states and merchant guilds enabled monetized taxes.",
+          "bigSix": "evidence",
+          "clue": "Observe the sun, six-armed symbol, and three-arched hill punches."
+        },
+        {
+          "id": "hs-c12-iron-plough",
+          "x": 495,
+          "y": 215,
+          "radius": 48,
+          "label": "Socketed Iron Ploughshare",
+          "detail": "Deep-tilling iron shares boosted wet-rice cultivation in alluvial Ganga plains, though dry rocky zones still relied on hoes.",
+          "bigSix": "cause_consequence",
+          "clue": "Check Panel 2 linking Jharkhand iron belts to Magadhan surplus."
+        }
+      ],
+      "bigSix": ["evidence", "cause_consequence"]
+    },
+    {
+      "id": "src-c12-prayaga-prashasti",
+      "title": "Prayaga Prashasti & Prabhavati Gupta Copper Plate",
+      "type": "inscription",
+      "dateLabel": "c. 350–410 CE",
+      "origin": "Allahabad Pillar (Kausambi/Prayaga) & Poona Plates",
+      "plateId": "ashoka-rock-edict",
+      "excerpt": "Composed in ornate Sanskrit by court poet Harishena, the Prayaga Prashasti praises Samudragupta's victories and diplomacy, while Vakataka queen Prabhavati Gupta's Poona copper-plate charter records her independent donation of village Danguna.",
+      "translationNote": "Highlights contrast between celebratory prashasti poetry and legal land-grant charters.",
+      "provenance": "Corpus Inscriptionum Indicarum Vol. III; Epigraphia Indica Vol. XV (Poona Plates).",
+      "sourceCitation": "J.F. Fleet, Corpus Inscriptionum Indicarum Vol. III (1888); K.B. Pathak & K.N. Dikshit, Poona Plates of Prabhavati Gupta, Epigraphia Indica Vol. XV (1919–20).",
+      "reliabilityPrompt": "Why must historians treat Harishena's Prayaga Prashasti differently from Prabhavati Gupta's legal copper-plate charter?",
+      "biasIndicators": [
+        "Prashastis are royal panegyrics written by court poets to exalt the king, never objective battle logs.",
+        "Copper-plate grants survive selectively because recipients safeguarded them as legal property deeds."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-c12-pillar-palimpsest",
+          "x": 615,
+          "y": 310,
+          "radius": 46,
+          "label": "Multi-Era Pillar Palimpsest",
+          "detail": "The Allahabad Pillar bears Ashokan Prakrit edicts, Harishena's Sanskrit Gupta prashasti, and Jahangir's Persian inscription.",
+          "bigSix": "continuity_change",
+          "clue": "Inspect the monolithic Chunar sandstone shaft on the right panel."
+        }
+      ],
+      "bigSix": ["perspective", "evidence"]
+    }
+  ],
+  "corroborations": [
+    {
+      "id": "corr-c12-t2-01",
+      "prompt": "Compare Kautilya's Arthashastra, Megasthenes's Indica fragments, and Ashokan Edicts to assess Mauryan governance.",
+      "sourceIds": ["src-c12-ashoka-brahmi", "src-c12-prayaga-prashasti"],
+      "claim": "Claim: The Mauryan Empire enforced uniform bureaucratic control from Afghanistan to Karnataka identically in every village.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Qualified: Control was strongest around Pataliputra and provincial hubs (Taxila, Ujjayini, Tosali, Suvarnagiri), while frontier forests and distant regions retained autonomy.",
+          "isCorrect": true,
+          "feedback": "Exact! Historians emphasize uneven imperial control concentrated on key agricultural plains, mines, and communication arteries.",
+          "bigSixTag": "evidence"
+        },
+        {
+          "id": "opt-b",
+          "text": "Confirmed: All edicts were issued exclusively in Sanskrit and enforced uniform village courts across Tamilakam.",
+          "isCorrect": false,
+          "feedback": "Incorrect. Ashokan edicts used Prakrit, Greek, and Aramaic, and explicitly named Cholas, Pandyas, and Satiyaputras as southern neighbours.",
+          "bigSixTag": "perspective"
+        }
+      ],
+      "examTag": "CUET-314-U2"
+    },
+    {
+      "id": "corr-c12-t2-02",
+      "prompt": "What does Prabhavati Gupta's Poona copper-plate grant reveal about reading prescriptive legal texts alongside inscriptions?",
+      "sourceIds": ["src-c12-prayaga-prashasti", "src-c12-magadha-numismatics"],
+      "claim": "Claim: Normative Sanskrit Dharmashastras completely prevented all women from holding or granting land in early historic India.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Refuted: Prabhavati Gupta's Vakataka charter proves royal women exercised land-grant authority, showing law books were not universally enforced everywhere.",
+          "isCorrect": true,
+          "feedback": "Accurate source synthesis! Epigraphic deeds expose real-world exceptions to Brahmanical legal norms.",
+          "bigSixTag": "perspective"
+        },
+        {
+          "id": "opt-b",
+          "text": "Confirmed: Copper plates were strictly fictional poems with no legal force.",
+          "isCorrect": false,
+          "feedback": "Incorrect. Copper plates functioned as durable legal title deeds for agrahara grants.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "UPSC-Prelims"
+    }
+  ]
+}

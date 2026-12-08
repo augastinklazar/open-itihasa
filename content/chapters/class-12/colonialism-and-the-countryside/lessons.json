@@ -1,0 +1,447 @@
+{
+  "chapterId": "c12-t09-colonialism-countryside",
+  "version": "2026-27.4",
+  "crossChapterLinks": [
+    {
+      "chapterId": "c12-t08-peasants-zamindars-state",
+      "grade": 12,
+      "slug": "peasants-zamindars-and-the-state",
+      "title": "Peasants, Zamindars and the State",
+      "relation": "Contrasts flexible Mughal jama-hasil revenue with rigid British Permanent Settlement and Ryotwari rules."
+    },
+    {
+      "chapterId": "c12-t10-rebels-and-raj",
+      "grade": 12,
+      "slug": "rebels-and-the-raj",
+      "title": "Rebels and the Raj",
+      "relation": "Connects rural revenue dispossession in Bengal and Awadh (1856) with the 1857 uprising."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c12-cc-lesson-0",
+      "chapterId": "c12-t09-colonialism-countryside",
+      "grade": 12,
+      "slug": "colonialism-and-the-countryside",
+      "lessonIndex": 0,
+      "kind": "concept",
+      "title": "Sunset Law, Benami Auctions & Jotedars",
+      "subtitle": "How Bengal zamindars and rich village jotedars reshaped Cornwallis's 1793 Permanent Settlement",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1793–1813 CE",
+        "region": "Burdwan, Dinajpur & Calcutta (Bengal)",
+        "yearsAgoLabel": "About 230 years ago",
+        "hookQuestion": "How did a Bengal Raja lose his estates at sunset—and quietly buy 95% of them back?"
+      },
+      "blocks": [
+        {
+          "id": "c12-cc-l0-b1",
+          "kind": "story-beat",
+          "heading": "A Fixed Tax & Sunset Auctions",
+          "body": "Hoping to create reliable revenue and loyal landlords, Lord Cornwallis introduced Bengal's Permanent Settlement in 1793. Zamindars were no longer rural lords with police power, but fixed tax-collectors: if revenue missed sunset on the due date, the Sunset Law put their estates up for auction.",
+          "glossaryTerms": ["Permanent Settlement", "Zamindar"],
+          "audioNarration": "Hoping to create reliable revenue and loyal landlords, Lord Cornwallis introduced Bengal's Permanent Settlement in 1793. Zamindars were no longer rural lords with police power, but fixed tax-collectors: if revenue missed sunset on the due date, the Sunset Law put their estates up for auction."
+        },
+        {
+          "id": "c12-cc-l0-b2",
+          "kind": "story-beat",
+          "heading": "Benami Tricks & Village Jotedars",
+          "body": "High initial demands during depressed 1790s prices sparked huge defaults—yet 1797 Burdwan records prove 95% of sales were fictitious benami repurchases by the Raja's agents! Meanwhile inside Dinajpur villages, rich peasants called jotedars controlled local credit, sharecroppers (adhiyars), and delayed rents to weaken distant zamindars.",
+          "glossaryTerms": ["Permanent Settlement", "Zamindar"],
+          "audioNarration": "High initial demands during depressed 1790s prices sparked huge defaults—yet 1797 Burdwan records prove 95% of sales were fictitious benami repurchases by the Raja's agents! Meanwhile inside Dinajpur villages, rich peasants called jotedars controlled local credit, sharecroppers (adhiyars), and delayed rents to weaken distant zamindars."
+        },
+        {
+          "id": "c12-cc-l0-lens1",
+          "kind": "artifact-lens",
+          "title": "Compare Mughal Soil Grading With 1793 Permanent Settlement",
+          "plateId": "mughal-ain-miniature",
+          "intro": "Contrast pre-colonial seasonal revenue adjustments against Cornwallis's unyielding cash demand.",
+          "pins": [
+            {
+              "id": "pin-c12-cc-ain",
+              "x": 579,
+              "y": 230,
+              "label": "Shift From Graded Jama to Rigid Sunset Law",
+              "insight": "Mughal systems graded Polaj–Banjar soil and separated jama from hasil; Permanent Settlement froze an invariable high cash sum regardless of harvest.",
+              "examNote": "Fifth Report (1813) ran 1,002 pages with >800 pages of appendices documenting early auctions and petitions."
+            }
+          ]
+        },
+        {
+          "id": "c12-cc-l0-qc1",
+          "kind": "quick-check",
+          "question": "Why must historians read the famous 1813 Fifth Report cautiously rather than accepting its claims of total zamindar ruin literally?",
+          "options": [
+            "Parliamentary critics exaggerated Company misrule ahead of the 1813 Charter Act, overlooking benami repurchases and rising jotedar power",
+            "Because the Fifth Report was forged in France",
+            "Because no estates were ever auctioned in Bengal"
+          ],
+          "answer": "Parliamentary critics exaggerated Company misrule ahead of the 1813 Charter Act, overlooking benami repurchases and rising jotedar power",
+          "encouragingFeedback": "Exact archival judgement! Never read a Parliamentary report without asking what political debate produced it.",
+          "examPrecisionNote": "CUET 314 Detail: Zamindars also shielded property by transferring parts of estates to female family members, whose lands Company decrees spared."
+        }
+      ],
+      "retentionPrompt": "Catch the 1813 Fifth Report glitch and test Burdwan benami records against Westminster rhetoric.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c12-cc-tg-01"
+        },
+        {
+          "type": "bias-decoder",
+          "cardId": "corr-c12-t9-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c12-cc-l0-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "The 1793 Permanent Settlement fixed Bengal revenue forever and auctioned defaulting estates under the Sunset Law.",
+          "Zamindars resisted via benami auctions (95% at Burdwan 1797) while rich village jotedars consolidated local power in North Bengal.",
+          "The 1,002-page Fifth Report (1813) preserves vital official records yet reflects British Parliamentary politics against Company monopoly."
+        ],
+        "examPrecisionNote": "UPSC Prelims Key: Distinguish Zamindars (estate revenue holders), Jotedars (rich village peasants/haoladars/mandals), and Adhiyars/Bargadars (sharecroppers)."
+      }
+    },
+    {
+      "id": "c12-cc-lesson-1",
+      "chapterId": "c12-t09-colonialism-countryside",
+      "grade": 12,
+      "slug": "colonialism-and-the-countryside",
+      "lessonIndex": 1,
+      "kind": "concept",
+      "title": "The Hoe, the Plough & the Santhal Hul",
+      "subtitle": "How British forest clearance in Rajmahal Hills pitted Paharias, Santhals, and dikus into crisis",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1810–1856 CE",
+        "region": "Bhagalpur & Rajmahal Hills (Damin-i-Koh)",
+        "yearsAgoLabel": "About 170–215 years ago",
+        "hookQuestion": "Why did British officials promote the Santhal plough over the Paharia hoe—only to trigger a massive 1855 uprising?"
+      },
+      "blocks": [
+        {
+          "id": "c12-cc-l1-b1",
+          "kind": "story-beat",
+          "heading": "Buchanan's Gaze in Rajmahal",
+          "body": "Surveying Bhagalpur in 1810–11 for the East India Company, Francis Buchanan-Hamilton met hill Paharias practising shifting hoe cultivation and gathering mahua and silk cocoons. Viewing unploughed forests as wasted tax potential, British officials failed to tame Paharias and turned instead to Santhal migrants.",
+          "glossaryTerms": ["Damin-i-Koh"],
+          "audioNarration": "Surveying Bhagalpur in 1810–11 for the East India Company, Francis Buchanan-Hamilton met hill Paharias practising shifting hoe cultivation and gathering mahua and silk cocoons. Viewing unploughed forests as wasted tax potential, British officials failed to tame Paharias and turned instead to Santhal migrants."
+        },
+        {
+          "id": "c12-cc-l1-b2",
+          "kind": "story-beat",
+          "heading": "Damin-i-Koh & the 1855 Hul",
+          "body": "In 1832, officials demarcated Damin-i-Koh ('skirts of the hills') for Santhals clearing forest for settled plough fields—growing Santhal villages from 40 to over 1,470 by 1851. Yet soaring state taxes, diku moneylenders' compound interest, and zamindar claims ignited the 1855–56 Santhal Hul under Sidhu and Kanhu Murmu.",
+          "glossaryTerms": ["Damin-i-Koh", "Zamindar"],
+          "audioNarration": "In 1832, officials demarcated Damin-i-Koh ('skirts of the hills') for Santhals clearing forest for settled plough fields—growing Santhal villages from 40 to over 1,470 by 1851. Yet soaring state taxes, diku moneylenders' compound interest, and zamindar claims ignited the 1855–56 Santhal Hul under Sidhu and Kanhu Murmu."
+        },
+        {
+          "id": "c12-cc-l1-voice1",
+          "kind": "primary-voice",
+          "speaker": "Francis Buchanan-Hamilton, Bhagalpur Journal",
+          "dateLabel": "1810–1811 CE",
+          "originalQuote": "Paharia hill inhabitants viewed our survey party with deep suspicion, associating white officials with agents destroying their forest livelihood.",
+          "plainEnglish": "Even a Company surveyor noticed hill communities saw British mapping as a prelude to losing forest autonomy.",
+          "whyItMatters": "Reminds readers that Buchanan's observations were never neutral nature writing—his salary came from an expanding Company revenue state."
+        },
+        {
+          "id": "c12-cc-l1-qc1",
+          "kind": "quick-check",
+          "question": "How did the British response after suppressing the 1855–56 Santhal Hul reshape regional administration?",
+          "options": [
+            "They carved out a separate Santhal Pargana (~5,500 sq miles) from Bhagalpur and Birbhum governed by special protective laws",
+            "They returned Damin-i-Koh entirely to Paharia shifting cultivators",
+            "They abolished all British courts across India"
+          ],
+          "answer": "They carved out a separate Santhal Pargana (~5,500 sq miles) from Bhagalpur and Birbhum governed by special protective laws",
+          "encouragingFeedback": "Accurate post-Hul settlement! Creating Santhal Pargana acknowledged that ordinary Bengal regulations had failed tribal cultivators.",
+          "examPrecisionNote": "CUET 314 Contrast: Paharias used the hoe (shifting cultivation); Santhals were promoted for using the plough—symbolising settled colonial revenue extraction."
+        }
+      ],
+      "retentionPrompt": "Trace the Damin-i-Koh to Santhal Hul chain and weigh Buchanan's survey ethics.",
+      "retentionCards": [
+        {
+          "type": "domino-chain",
+          "cardId": "c12-cc-dc-02"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c12-cc-dil-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c12-cc-l1-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Company officials viewed forests through commercial revenue lenses, favouring Santhal plough settlers over Paharia hoe cultivators.",
+          "Demarcated in 1832, Damin-i-Koh expanded rapidly before high state rents and diku moneylenders triggered the 1855–56 Santhal Hul.",
+          "After suppressing the Hul under Sidhu and Kanhu Murmu, Britain carved out Santhal Pargana under special regulations."
+        ],
+        "examPrecisionNote": "UPSC Prelims Note: Remember Buchanan-Hamilton's Bhagalpur survey (1810–11) documented both Paharia suspicion and early Santhal clearances."
+      }
+    },
+    {
+      "id": "c12-cc-lesson-2",
+      "chapterId": "c12-t09-colonialism-countryside",
+      "grade": 12,
+      "slug": "colonialism-and-the-countryside",
+      "lessonIndex": 2,
+      "kind": "concept",
+      "title": "Ryotwari, Cotton Bust & Supa Debt Fires",
+      "subtitle": "How the US Civil War cotton shock and 1859 Limitation Law sparked the 1875 Deccan Riots",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1820–1878 CE",
+        "region": "Supa, Poona, Ahmednagar & Bombay Port",
+        "yearsAgoLabel": "About 150 years ago",
+        "hookQuestion": "How did a war in the American South lead Deccan villagers to burn account books in Maharashtra?"
+      },
+      "blocks": [
+        {
+          "id": "c12-cc-l2-b1",
+          "kind": "story-beat",
+          "heading": "Boom, Bust & the 30-Year Hike",
+          "body": "In Bombay Deccan, the Ryotwari system taxed peasants directly and re-assessed rates every thirty years. When the 1861–65 American Civil War starved Lancashire mills, Deccan cotton boomed on easy credit—only to crash in 1865 when American cotton returned, colliding violently with steep new revenue hikes.",
+          "glossaryTerms": ["Ryotwari", "Calico Acts"],
+          "audioNarration": "In Bombay Deccan, the Ryotwari system taxed peasants directly and re-assessed rates every thirty years. When the 1861–65 American Civil War starved Lancashire mills, Deccan cotton boomed on easy credit—only to crash in 1865 when American cotton returned, colliding violently with steep new revenue hikes."
+        },
+        {
+          "id": "c12-cc-l2-b2",
+          "kind": "story-beat",
+          "heading": "Limitation Law & Bahi Khatas",
+          "body": "When credit dried up, moneylenders (sahukars) weaponised the 1859 Limitation Law—requiring fresh debt bonds every three years that rolled unpaid interest into crushing principal. On 12 May 1875 at Supa (Poona), ryots attacked sahukar account books (bahi khatas) and burned deeds, sparking a major Parliamentary inquiry.",
+          "glossaryTerms": ["Ryotwari"],
+          "audioNarration": "When credit dried up, moneylenders (sahukars) weaponised the 1859 Limitation Law—requiring fresh debt bonds every three years that rolled unpaid interest into crushing principal. On 12 May 1875 at Supa (Poona), ryots attacked sahukar account books (bahi khatas) and burned deeds, sparking a major Parliamentary inquiry."
+        },
+        {
+          "id": "c12-cc-l2-lens1",
+          "kind": "artifact-lens",
+          "title": "Trace Textile Shifts Behind Deccan Cotton Volatility",
+          "plateId": "calico-weaver-loom",
+          "intro": "Examine how British tariffs and Lancashire mills turned India from finished-cloth exporter into volatile raw-cotton supplier.",
+          "pins": [
+            {
+              "id": "pin-c12-cc-lancashire",
+              "x": 610,
+              "y": 390,
+              "label": "Lancashire Raw-Cotton Dependency",
+              "insight": "After 1700/1721 Calico Acts and factory mechanisation, Britain relied on imported raw cotton—triggering Bombay's 1861–65 boom and 1865 crash.",
+              "examNote": "Cotton Supply Association (1857) pushed Indian cotton expansion ahead of the 1861 US Civil War."
+            }
+          ]
+        },
+        {
+          "id": "c12-cc-l2-map1",
+          "kind": "map-story",
+          "title": "Colonial Agrarian Flashpoints (1793–1875)",
+          "basemap": "india-physical-relief",
+          "intro": "Compare Permanent Settlement Bengal (Burdwan, Dinajpur), Rajmahal Hills (Damin-i-Koh), and Ryotwari Bombay Deccan (Supa, Bombay).",
+          "layers": [
+            {
+              "id": "colonial-countryside-sites",
+              "label": "Revenue & Revolt Nodes",
+              "caption": "From Burdwan and Damin-i-Koh in the east to Supa and Bombay cotton ports in the west.",
+              "showRivers": true,
+              "showPoints": true,
+              "showRoutes": true
+            }
+          ],
+          "points": [
+            {
+              "id": "mp-c12-burdwan",
+              "name": "Burdwan",
+              "lat": 23.2324,
+              "lon": 87.8615,
+              "category": "settlement",
+              "era": "1797 CE",
+              "year": 1797,
+              "description": "Permanent Settlement auction site famous for benami estate repurchases."
+            },
+            {
+              "id": "mp-c12-dinajpur",
+              "name": "Dinajpur",
+              "lat": 25.6279,
+              "lon": 88.6332,
+              "category": "settlement",
+              "era": "1795 CE",
+              "year": 1795,
+              "description": "North Bengal district showing jotedar dominance over adhiyar sharecroppers."
+            },
+            {
+              "id": "mp-c12-damin-i-koh",
+              "name": "Damin-i-Koh",
+              "lat": 24.85,
+              "lon": 87.6,
+              "category": "settlement",
+              "era": "1832–1856 CE",
+              "year": 1855,
+              "description": "Rajmahal foothills demarcated for Santhals; centre of 1855–56 Hul."
+            },
+            {
+              "id": "mp-c12-supa",
+              "name": "Supa (Poona)",
+              "lat": 18.366,
+              "lon": 74.38,
+              "category": "settlement",
+              "era": "1875 CE",
+              "year": 1875,
+              "description": "Village where ryots burned sahukar debt bonds on 12 May 1875."
+            },
+            {
+              "id": "mp-c12-bombay-cotton",
+              "name": "Bombay Port",
+              "lat": 18.9388,
+              "lon": 72.8355,
+              "category": "port",
+              "era": "1861–1869 CE",
+              "year": 1862,
+              "description": "Cotton export hub connecting Deccan ryots to Lancashire mills."
+            }
+          ],
+          "routes": [
+            {
+              "id": "rt-c12-deccan-cotton-export",
+              "name": "Deccan Cotton & Credit Corridor",
+              "kind": "overland",
+              "coordinates": [
+                [74.38, 18.366],
+                [73.8567, 18.5204],
+                [72.8355, 18.9388]
+              ],
+              "era": "1861–1875 CE",
+              "commodities": ["Raw Cotton", "Bahi Khata Deeds"],
+              "description": "Supply and credit trail connecting Supa farms to Bombay port."
+            }
+          ]
+        },
+        {
+          "id": "c12-cc-l2-qc1",
+          "kind": "quick-check",
+          "question": "Why did Deccan ryots specifically hunt for and burn moneylenders' 'bahi khatas' and written deeds in May 1875?",
+          "options": [
+            "Colonial courts treated signed paper bonds as unquestionable legal proof to seize peasants' ploughs, cattle, and land—replacing older customary limits on interest",
+            "Because bahi khatas contained cotton seeds",
+            "To protest against the Permanent Settlement in Bengal"
+          ],
+          "answer": "Colonial courts treated signed paper bonds as unquestionable legal proof to seize peasants' ploughs, cattle, and land—replacing older customary limits on interest",
+          "encouragingFeedback": "Exact legal-economic insight! Under British courts, written deeds broke customary rural limits (like interest never exceeding principal).",
+          "examPrecisionNote": "CUET 314 Key: In petitions to the Deccan Riots Commission, peasants contrasted customary pre-colonial norms ('interest <= principal') with rigid post-1859 British contract enforcement."
+        }
+      ],
+      "retentionPrompt": "Connect the 1861–1875 cotton chain and assemble the Supa debt-bond dispatch.",
+      "retentionCards": [
+        {
+          "type": "domino-chain",
+          "cardId": "c12-cc-dc-01"
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c12-cc-bf-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c12-cc-l2-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Bombay Deccan's Ryotwari system avoided fixed Permanent Settlement limits via 30-year revenue hikes.",
+          "The 1861–65 US Civil War cotton boom collapsed after 1865, colliding with tax hikes and 3-year Limitation Law debt rollovers.",
+          "On 12 May 1875 at Supa, ryots burned sahukar bahi khatas—protesting written legal traps enforceable in colonial courts."
+        ],
+        "examPrecisionNote": "UPSC Prelims Note: David Ricardo's rent theory influenced Bombay revenue officials to tax 'surplus' directly rather than empowering Bengal-style zamindars."
+      }
+    },
+    {
+      "id": "c12-cc-lesson-3",
+      "chapterId": "c12-t09-colonialism-countryside",
+      "grade": 12,
+      "slug": "colonialism-and-the-countryside",
+      "lessonIndex": 3,
+      "kind": "synthesis",
+      "title": "Synthesis Lab: Reading Colonial Archives Against Grain",
+      "subtitle": "Exposing hidden agendas inside the Fifth Report, Buchanan's surveys, and the 1878 Commission",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1793–1878 CE",
+        "region": "London, Bengal, Jharkhand & Bombay",
+        "yearsAgoLabel": "Spanning 85 years of colonial reports",
+        "hookQuestion": "Why did official colonial reports preserve deep rural evidence while hiding the state's own role in rural distress?"
+      },
+      "blocks": [
+        {
+          "id": "c12-cc-l3-b1",
+          "kind": "story-beat",
+          "heading": "Archives Built for Governance",
+          "body": "Colonial reports—from the 1813 Fifth Report and Buchanan-Hamilton's Bhagalpur survey to the 1878 Deccan Riots Commission—were never neutral academic essays. Parliamentary reformers, Company directors, and Bombay revenue officials each wrote to defend policy. Yet by cross-checking petitions, rent rolls, and omissions, historians uncover peasant resilience.",
+          "glossaryTerms": ["Permanent Settlement", "Ryotwari"],
+          "audioNarration": "Colonial reports—from the 1813 Fifth Report and Buchanan-Hamilton's Bhagalpur survey to the 1878 Deccan Riots Commission—were never neutral academic essays. Parliamentary reformers, Company directors, and Bombay revenue officials each wrote to defend policy. Yet by cross-checking petitions, rent rolls, and omissions, historians uncover peasant resilience."
+        },
+        {
+          "id": "c12-cc-l3-flow1",
+          "kind": "cause-flow",
+          "title": "How Historians Interrogate Official Colonial Reports",
+          "steps": [
+            {
+              "stage": "Cause",
+              "label": "Institutional Purpose of the Report",
+              "detail": "Identify who ordered the report (Parliament vs. Company vs. Bombay Government) and what policy it sought to attack or shield."
+            },
+            {
+              "stage": "Turning Point",
+              "label": "Local Records & Peasant Petitions",
+              "detail": "Check Burdwan auction ledgers, Dinajpur jotedar surveys, and ryot petitions buried inside appendices."
+            },
+            {
+              "stage": "Outcome",
+              "label": "Exposing Blame-Shifting",
+              "detail": "Prove how the 1878 Commission blamed sahukars to protect Ryotwari revenue dogma while preserving priceless debt statistics."
+            }
+          ]
+        },
+        {
+          "id": "c12-cc-l3-qc1",
+          "kind": "quick-check",
+          "question": "Why did the 1878 Deccan Riots Commission Report insist that British government land revenue was NOT a cause of the 1875 Supa riots?",
+          "options": [
+            "Admitting state tax rates crushed ryots would have undermined the legitimacy of colonial Ryotwari revenue policy across Bombay and Madras",
+            "Because Bombay Presidency collected zero land taxes between 1860 and 1875",
+            "Because the Commission consisted solely of Santhal village elders"
+          ],
+          "answer": "Admitting state tax rates crushed ryots would have undermined the legitimacy of colonial Ryotwari revenue policy across Bombay and Madras",
+          "encouragingFeedback": "Exact historiographical synthesis! Spotting what an official commission refuses to blame is key to critical reading.",
+          "examPrecisionNote": "Exam Synthesis: Pair 1813 Fifth Report (Bengal Permanent Settlement), 1810–11 Buchanan Survey (Rajmahal), and 1878 Deccan Riots Report (Bombay Ryotwari)."
+        }
+      ],
+      "retentionPrompt": "Test the 1878 Commission's bias, sequence 1793–1875 milestones, and evaluate official blind spots.",
+      "retentionCards": [
+        {
+          "type": "bias-decoder",
+          "cardId": "corr-c12-t9-02"
+        },
+        {
+          "type": "stratigraphy-dig",
+          "cardId": "strata-01"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c12-cc-dil-01"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c12-cc-dil-03"
+        }
+      ],
+      "takeaway": {
+        "id": "c12-cc-l3-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Official archives (Fifth Report 1813, Buchanan 1810–11, Deccan Commission 1878) require reading for institutional bias.",
+          "Cross-checking official summaries against district auction rolls and peasant petitions uncovers benami deals, jotedar power, and tax distress.",
+          "Colonial revenue pressure across Bengal, Rajmahal Hills, and Bombay Deccan set the wider rural stage leading toward 1857 and later agrarian politics."
+        ],
+        "examPrecisionNote": "Cross-Chapter Link: Compare Mughal revenue flexibility (Theme 8) with colonial rigidity here, and trace how rural dispossession fuelled 1857 in Theme 10."
+      }
+    }
+  ]
+}

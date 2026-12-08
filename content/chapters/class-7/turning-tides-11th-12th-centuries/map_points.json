@@ -1,0 +1,93 @@
+{
+  "chapterId": "c7-p2-ch04-turning-tides",
+  "basemap": "india-physical-relief",
+  "center": [78.5, 20.5],
+  "scale": 1200,
+  "points": [
+    {
+      "id": "mp-tt-thanjavur",
+      "name": "Thanjavur & Gangaikondacholapuram",
+      "lat": 10.7828,
+      "lon": 79.1318,
+      "category": "capital",
+      "era": "Imperial Cholas",
+      "year": 1010,
+      "description": "Imperial Chola capitals boasting the 66 m Brihadisvara Temple (1010 CE), lost-wax bronzes, and 1025 CE naval logs.",
+      "plateId": "chola-nataraja-bronze",
+      "significance": "UNESCO WHC #250 Great Living Chola Temples."
+    },
+    {
+      "id": "mp-tt-warangal",
+      "name": "Warangal / Orugallu (Kakatiyas)",
+      "lat": 17.956,
+      "lon": 79.615,
+      "category": "capital",
+      "era": "Kakatiya Dynasty",
+      "year": 1195,
+      "description": "Deccan fort and chain-tank irrigation capital later governed effectively by Queen Rudramadevi.",
+      "significance": "Model of semi-arid Deccan water harvesting and coastal trade."
+    },
+    {
+      "id": "mp-tt-belur",
+      "name": "Belur & Halebidu (Hoysalas)",
+      "lat": 13.162,
+      "lon": 75.86,
+      "category": "monument",
+      "era": "Hoysala Kingdom",
+      "year": 1117,
+      "description": "Star-planned soapstone temples famous for intricate lathe-turned pillars and sculpture (UNESCO WHC #1670).",
+      "significance": "Highlights southern Karnata architectural innovation."
+    },
+    {
+      "id": "mp-tt-kalyana",
+      "name": "Basavakalyana (Anubhava Mantapa)",
+      "lat": 17.875,
+      "lon": 76.95,
+      "category": "settlement",
+      "era": "12th Century CE",
+      "year": 1160,
+      "description": "Centre of Basavanna's Anubhava Mantapa where Virashaiva poets sang egalitarian Kannada Vachanas.",
+      "plateId": "kabir-bhakti-manuscript",
+      "significance": "Landmark of social reform and vernacular Bhakti."
+    },
+    {
+      "id": "mp-tt-tarain",
+      "name": "Tarain (Taraori, Haryana)",
+      "lat": 29.79,
+      "lon": 76.93,
+      "category": "battle",
+      "era": "Late 12th Century CE",
+      "year": 1192,
+      "description": "Site of the 1191 and 1192 CE battles between Prithviraj Chauhan and Muhammad Ghuri that reshaped northern India.",
+      "significance": "Military turning point leading to the Delhi Sultanate."
+    },
+    {
+      "id": "mp-tt-nagapattinam",
+      "name": "Nagapattinam Chola Port",
+      "lat": 10.7667,
+      "lon": 79.8417,
+      "category": "port",
+      "era": "11th Century CE",
+      "year": 1025,
+      "description": "Primary Chola port linking Bay of Bengal fleets toward Kadaram and Srivijaya in 1025 CE.",
+      "plateId": "chola-nataraja-bronze",
+      "significance": "Anchored Chola maritime diplomacy and guild exports."
+    }
+  ],
+  "routes": [
+    {
+      "id": "rt-tt-chola-bay",
+      "name": "Chola Maritime & Guild Sea Lane",
+      "kind": "maritime",
+      "coordinates": [
+        [79.1318, 10.7828],
+        [79.8417, 10.7667],
+        [80.28, 13.08],
+        [86.9, 19.8]
+      ],
+      "era": "11th–12th Century CE",
+      "commodities": ["Chola bronzes", "Textiles", "Camphor", "Spices"],
+      "description": "Eastern maritime corridor linking Kaveri delta ports with Odisha and Southeast Asia."
+    }
+  ]
+}

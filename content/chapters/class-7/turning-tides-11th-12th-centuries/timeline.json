@@ -1,0 +1,95 @@
+{
+  "chapterId": "c7-p2-ch04-turning-tides",
+  "events": [
+    {
+      "id": "ev-tt-brihadisvara",
+      "year": 1010,
+      "yearLabel": "1010 CE",
+      "title": "Rajaraja I Completes Brihadisvara Temple",
+      "summary": "Thanjavur's 66 m granite vimana rises without mortar while lost-wax Nataraja bronzes reach classical perfection.",
+      "region": "Thanjavur, Tamil Nadu",
+      "bigSix": ["significance", "evidence"],
+      "plateId": "chola-nataraja-bronze"
+    },
+    {
+      "id": "ev-tt-rajendra-srivijaya",
+      "year": 1025,
+      "yearLabel": "1025 CE",
+      "title": "Rajendra Chola's Maritime Expedition to Srivijaya",
+      "summary": "Chola naval forces sail across the Bay of Bengal to protect Tamil guild access across Sumatra and the Malay Peninsula.",
+      "region": "Bay of Bengal & Southeast Asia",
+      "bigSix": ["cause_consequence", "significance"],
+      "plateId": "chola-nataraja-bronze"
+    },
+    {
+      "id": "ev-tt-albiruni-ghazni",
+      "year": 1030,
+      "yearLabel": "c. 1000–1030 CE",
+      "title": "Ghaznavid Raids & Al-Biruni's Kitab al-Hind",
+      "summary": "Amid Mahmud of Ghazni's northwestern raids, scholar Al-Biruni learns Sanskrit and studies Indian mathematics and philosophy.",
+      "region": "Northwest India & Multan",
+      "bigSix": ["perspective", "evidence"]
+    },
+    {
+      "id": "ev-tt-hoysala-basava",
+      "year": 1160,
+      "yearLabel": "12th Century CE",
+      "title": "Hoysala Temples, Kakatiya Tanks & Basavanna's Vachanas",
+      "summary": "Deccan builders raise Belur-Halebidu and Telangana tanks while Basavanna and Akka Mahadevi champion egalitarian Kannada poetry.",
+      "region": "Karnataka & Telangana",
+      "bigSix": ["continuity_change", "perspective"],
+      "plateId": "kabir-bhakti-manuscript"
+    },
+    {
+      "id": "ev-tt-tarain",
+      "year": 1192,
+      "yearLabel": "1191–1192 CE",
+      "title": "Battles of Tarain & Northern Political Shift",
+      "summary": "Prithviraj Chauhan wins in 1191 before Muhammad Ghuri triumphs in 1192, opening northern plains to new Turko-Persian rule.",
+      "region": "Tarain (Haryana) & North India",
+      "bigSix": ["cause_consequence", "continuity_change"]
+    }
+  ],
+  "motifMatches": [
+    {
+      "id": "mm-tt-01",
+      "prompt": "Match the 11th-century Chola monument or event to its ruler",
+      "leftItem": "1010 CE Brihadisvara Temple & 1025 CE Srivijaya Fleet",
+      "rightItem": "Rajaraja I (Brihadisvara) & Rajendra Chola I (Srivijaya naval campaign)",
+      "eraLabel": "985–1044 CE",
+      "explanation": "Father and son turned the Kaveri delta into both an architectural powerhouse and an oceanic trade power.",
+      "plateId": "chola-nataraja-bronze"
+    },
+    {
+      "id": "mm-tt-02",
+      "prompt": "Match the 12th-century thinker to their social/intellectual contribution",
+      "leftItem": "Basavanna & Akka Mahadevi",
+      "rightItem": "Kannada Vachana poetry upholding dignity of labour and equality",
+      "eraLabel": "12th Century CE",
+      "explanation": "Their Anubhava Mantapa welcomed poets from working castes and women alongside scholars.",
+      "plateId": "kabir-bhakti-manuscript"
+    }
+  ],
+  "continuityCards": [
+    {
+      "id": "cc-tt-01",
+      "theme": "Lost-Wax Bronze Craft & Water Tanks",
+      "statement": "Through changing dynasties, South Indian cire-perdue bronze casting and Kakatiya/Chola irrigation networks endured as living crafts.",
+      "classification": "continuity",
+      "periodStart": "10th Century CE",
+      "periodEnd": "Present",
+      "evidence": "Swamimalai artisans still cast bronzes by madhuchista vidhana, and Telangana chain-tanks still hold monsoon water.",
+      "bigSix": "continuity_change"
+    },
+    {
+      "id": "cc-tt-02",
+      "theme": "Political Shift in Northern Plains After 1192",
+      "statement": "Following the Second Battle of Tarain (1192 CE), centralized Rajput confederacies gave way to Turko-Persian military rule centered at Delhi.",
+      "classification": "change",
+      "periodStart": "1191 CE",
+      "periodEnd": "1206 CE",
+      "evidence": "Documented in contemporary Persian chronicles and Prithviraja Vijaya traditions.",
+      "bigSix": "cause_consequence"
+    }
+  ]
+}

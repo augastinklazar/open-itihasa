@@ -127,6 +127,7 @@
     align-items: flex-start;
     gap: 0.6rem;
     width: 100%;
+    min-width: 0;
     min-height: var(--touch-target);
     padding: 0.6rem 0.85rem;
     border-radius: var(--radius-sm);
@@ -136,9 +137,12 @@
     font-family: inherit;
     font-size: 0.95rem;
     text-align: start;
+    overflow-wrap: anywhere;
     cursor: pointer;
-    transition: border-color 160ms var(--ease-out-quint), background-color 160ms var(--ease-out-quint),
-      transform 140ms var(--ease-out-quint), box-shadow 180ms var(--ease-out-quint);
+    transition: border-color 160ms var(--ease-effects, cubic-bezier(0.2, 0, 0, 1)),
+      background-color 160ms var(--ease-effects, cubic-bezier(0.2, 0, 0, 1)),
+      transform 180ms var(--ease-spring-spatial, cubic-bezier(0.34, 1.45, 0.64, 1)),
+      box-shadow 180ms var(--ease-effects, cubic-bezier(0.2, 0, 0, 1));
   }
 
   .qc-option:hover {
@@ -188,7 +192,7 @@
   .qc-feedback.is-match {
     border-color: var(--accent-emerald);
     border-inline-start: 4px solid var(--accent-emerald);
-    animation: qcCelebrationBurst 460ms var(--ease-out-quint) both;
+    animation: qcCelebrationBurst 460ms var(--ease-spring-spatial, cubic-bezier(0.34, 1.45, 0.64, 1)) both;
   }
 
   @keyframes qcCelebrationBurst {

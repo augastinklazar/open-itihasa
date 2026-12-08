@@ -1,5 +1,5 @@
 /**
- * Plain-English historical glossary covering all 9 Open Itihasa NCERT chapters (Classes 6–12).
+ * Plain-English historical glossary covering all 46 Open Itihasa NCERT chapters (Classes 6–12 & World History).
  * Provides safe, crash-proof tokenization for InlineGlossary.svelte.
  */
 
@@ -398,6 +398,269 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     plainEnglish: 'A 1931 truce where Gandhi paused Civil Disobedience to join London talks and the Viceroy freed peaceful prisoners.',
     examContext: 'Signed on 5 March 1931 before the Second Round Table Conference; coastal families regained local salt rights.',
     eraTag: '1931 CE',
+  },
+
+  // Class 6, 7, 9 & 12 — Prehistory, Early Historic, Gupta & Epigraphy
+  {
+    term: 'Microlith',
+    aliases: ['Microliths'],
+    plainEnglish: 'Tiny, sharp stone blades crafted by Mesolithic hunter-gatherers and fixed into bone or wood handles.',
+    examContext: 'Found in Mesolithic strata at Bhimbetka (Madhya Pradesh) and Bagor (Rajasthan) alongside hematite rock art.',
+    eraTag: 'c. 10,000–4000 BCE',
+  },
+  {
+    term: 'Epigraphy',
+    aliases: ['Epigraphic', 'Inscriptions', 'Inscription'],
+    plainEnglish: 'The study of ancient words carved onto stone pillars, temple walls, and copper plates.',
+    examContext: 'James Prinsep deciphered Ashokan Brahmi and Kharoshthi inscriptions in 1837–1838.',
+    eraTag: 'Ancient–Medieval',
+  },
+  {
+    term: 'Numismatics',
+    plainEnglish: 'Studying old coins to reconstruct kingdoms, trade routes, script changes, and metal purity.',
+    examContext: 'Indo-Greek portrait coins, Kushan and Gupta gold dinars, and Roman aurei found in South India.',
+    eraTag: 'c. 600 BCE–600 CE',
+  },
+  {
+    term: 'Painted Grey Ware',
+    aliases: ['PGW'],
+    plainEnglish: 'Fine, wheel-turned grey pottery painted with black geometric patterns from early Iron Age settlements.',
+    examContext: 'Dated c. 1200–600 BCE at Hastinapur (Period II) and Atranjikhera across the Upper Ganga-Yamuna Doab.',
+    eraTag: 'c. 1200–600 BCE',
+  },
+  {
+    term: 'NBPW',
+    aliases: ['Northern Black Polished Ware'],
+    plainEnglish: 'Shiny, mirror-black luxury pottery made during the rise of cities and kingdoms across northern India.',
+    examContext: 'Marks the Second Urbanisation (c. 600–200 BCE) across Kashi, Magadha, and Mauryan trade centres.',
+    eraTag: 'c. 600–200 BCE',
+  },
+  {
+    term: 'Janapada',
+    aliases: ['Janapadas'],
+    plainEnglish: 'A territory where a clan or people settled down and built their first shared towns and farms.',
+    examContext: 'Literally "where the people (jana) set foot (pada)"; sixteen Mahajanapadas grew out of earlier janapadas.',
+    eraTag: 'c. 1000–600 BCE',
+  },
+  {
+    term: 'Gana-Sangha',
+    aliases: ['Gana', 'Sangha'],
+    plainEnglish: 'An ancient Indian oligarchic republic ruled by an assembly of clan leaders instead of a single king.',
+    examContext: 'The Vajji confederacy at Vaishali and the Shakya clan operated through collective assemblies.',
+    eraTag: 'c. 600–400 BCE',
+  },
+  {
+    term: 'Prashasti',
+    aliases: ['Prashastis'],
+    plainEnglish: 'A poetic praise inscription carved to celebrate a ruler’s victories, genealogy, and royal gifts.',
+    examContext: 'Harishena’s Sanskrit Prayaga Prashasti on the Allahabad Pillar celebrates Samudragupta.',
+    eraTag: 'c. 2nd–12th Century CE',
+  },
+  {
+    term: 'Dinar',
+    aliases: ['Dinars', 'Suvarna'],
+    plainEnglish: 'High-purity gold coins issued by Gupta and Kushan emperors featuring royal portraits and deities.',
+    examContext: 'Samudragupta and Kumaragupta I issued diverse gold dinar types (Lyrist, Ashvamedha, Archer).',
+    eraTag: 'c. 320–550 CE',
+  },
+  {
+    term: 'Agrahara',
+    aliases: ['Brahmadeya'],
+    plainEnglish: 'Tax-free village land granted by a ruler to scholars, priests, or temples through an inscribed copper plate.',
+    examContext: 'Recorded from Gupta and Pallava-Chola copper-plate charters, reshaping rural revenue and literacy.',
+    eraTag: 'c. 4th–13th Century CE',
+  },
+  {
+    term: 'Samanta',
+    aliases: ['Samantas'],
+    plainEnglish: 'A regional lord who owed military troops and tribute to a higher king while governing local lands.',
+    examContext: 'Between the 6th and 12th centuries, powerful samantas like the Rashtrakutas founded their own dynasties.',
+    eraTag: 'c. 500–1200 CE',
+  },
+  {
+    term: 'Nalanda',
+    plainEnglish: 'A renowned monastic university in Bihar that drew scholars from across India, Tibet, China, and Southeast Asia.',
+    examContext: 'Endowed in the 5th century CE under Kumaragupta I; documented by Xuanzang and Yijing (UNESCO WHC #1502).',
+    eraTag: 'c. 427–1200 CE',
+  },
+  {
+    term: 'Sangam',
+    plainEnglish: 'Ancient Tamil poet-academies in Madurai whose anthologies describe Chera, Chola, and Pandya kingdoms and sea ports.',
+    examContext: 'Composed c. 300 BCE–300 CE; records ports like Muziris, Puhar, and Korkai trading with Rome.',
+    eraTag: 'c. 300 BCE–300 CE',
+  },
+  {
+    term: 'Gotra',
+    plainEnglish: 'A lineage name tracing a family’s descent from an ancient Vedic sage.',
+    examContext: 'Dharmashastra texts discussed gotra exogamy, though Satavahana queens often kept their natal gotras.',
+    eraTag: 'c. 600 BCE–500 CE',
+  },
+  {
+    term: 'Tirthankara',
+    aliases: ['Tirthankaras'],
+    plainEnglish: 'One of twenty-four spiritual teachers in Jainism who show the path across the ocean of rebirth.',
+    examContext: 'Vardhamana Mahavira (24th Tirthankara, 6th c. BCE) taught ahimsa, truthfulness, and non-possession.',
+    eraTag: 'c. 6th Century BCE',
+  },
+
+  // Class 7, 8 & 12 — Medieval Society, Travellers, Bhakti-Sufi & Mughals
+  {
+    term: 'Bhakti',
+    plainEnglish: 'Personal, loving devotion to the divine open to everyone regardless of caste, wealth, or gender.',
+    examContext: 'Spanned Alvars and Nayanars in Tamilakam, Virashaivas in Karnataka, and Kabir, Mirabai, and Guru Nanak.',
+    eraTag: 'c. 6th–17th Century CE',
+  },
+  {
+    term: 'Sufi',
+    aliases: ['Sufism', 'Silsila', 'Khanqah'],
+    plainEnglish: 'Islamic mystics who gathered in hospices (khanqahs) to teach devotion, music (sama), and service to the poor.',
+    examContext: 'Chishti masters like Nizamuddin Auliya and Muinuddin Chishti fostered vernacular poetry and community kitchens.',
+    eraTag: 'c. 11th–17th Century CE',
+  },
+  {
+    term: 'Amara-Nayaka',
+    aliases: ['Amara-Nayakas', 'Nayaka'],
+    plainEnglish: 'Military governors in the Vijayanagara Empire granted revenue districts in return for troops and tank upkeep.',
+    examContext: 'Collected agrarian taxes, maintained cavalry and elephants, and patronised temple architecture.',
+    eraTag: 'c. 14th–16th Century CE',
+  },
+  {
+    term: 'Mansabdar',
+    aliases: ['Mansabdari', 'Zat', 'Sawar'],
+    plainEnglish: 'A Mughal imperial rank system measuring an officer’s personal status (zat) and cavalry quota (sawar).',
+    examContext: 'Introduced under Akbar to grade civil and military nobles in a single transferable hierarchy.',
+    eraTag: '1570s–1707 CE',
+  },
+  {
+    term: 'Ain-i-Akbari',
+    plainEnglish: 'The detailed third volume of Abu’l Fazl’s Akbarnama recording Akbar’s administration, crops, and taxes.',
+    examContext: 'Compiled in the 1590s; classifies arable land into Polaj, Parauti, Chachar, and Banjar.',
+    eraTag: 'c. 1590–1598 CE',
+  },
+  {
+    term: 'Zabt',
+    aliases: ['Dahsala'],
+    plainEnglish: 'A Mughal land-tax method using measured fields and ten-year crop price averages to fix cash revenue rates.',
+    examContext: 'Developed under Raja Todar Mal in 1580 using bamboo measuring rods (jarib) linked with iron rings.',
+    eraTag: '1580 CE',
+  },
+  {
+    term: 'Zamindar',
+    aliases: ['Zamindars'],
+    plainEnglish: 'Landholders who collected taxes from peasants for the state and held hereditary rights over local estates.',
+    examContext: 'Under the 1793 Permanent Settlement in Bengal, zamindars faced strict Sunset Law estate auctions if taxes lapsed.',
+    eraTag: '16th–19th Century CE',
+  },
+  {
+    term: 'Rihla',
+    plainEnglish: 'The Arabic travel book dictated by Moroccan scholar Ibn Battuta describing 14th-century Delhi, ports, and postal relays.',
+    examContext: 'Records India’s uluq (horse) and dawa (foot) postal systems and thriving coastal trade under Muhammad bin Tughlaq.',
+    eraTag: '1333–1355 CE',
+  },
+
+  // Class 8, 10 & 12 — Colonial Economy, 1857 & Constitution
+  {
+    term: 'Permanent Settlement',
+    plainEnglish: 'A 1793 British revenue law in Bengal that locked zamindar tax payments forever and sold defaulting estates.',
+    examContext: 'Introduced by Lord Cornwallis; documented in the 1813 Fifth Report to the British Parliament.',
+    eraTag: '1793 CE',
+  },
+  {
+    term: 'Ryotwari',
+    plainEnglish: 'A colonial tax system in Bombay and Madras where officials assessed and collected revenue directly from peasants (ryots).',
+    examContext: 'High revenue demands and cotton-price crashes triggered the 1875 Deccan Riots against moneylender debt bonds.',
+    eraTag: '19th Century CE',
+  },
+  {
+    term: 'Damin-i-Koh',
+    plainEnglish: 'Foothill lands of the Rajmahal Hills demarcated by the British in 1832 for Santhal agricultural settlement.',
+    examContext: 'Rising rents, forest loss, and moneylender abuse sparked the Santhal Hul uprising of 1855–56.',
+    eraTag: '1832–1856 CE',
+  },
+  {
+    term: 'Calico Acts',
+    aliases: ['Calico', 'Chintz'],
+    plainEnglish: 'British laws of 1700 and 1721 banning painted and dyed Indian cotton cloth to shield English wool and silk mills.',
+    examContext: 'Spurred European import-substitution mechanisation, later reversing textile flows against Indian pit-loom weavers.',
+    eraTag: '1700–1721 CE',
+  },
+  {
+    term: 'Azamgarh Proclamation',
+    plainEnglish: 'An August 1857 rebel manifesto promising fair taxes, trade rights, and jobs to unite Hindus and Muslims.',
+    examContext: 'Dated 25 August 1857 and preserved via an English translation in the Delhi Gazette (29 September 1857).',
+    eraTag: '1857 CE',
+  },
+  {
+    term: 'Constituent Assembly',
+    plainEnglish: 'The elected Indian assembly that met from 1946 to 1949 to debate and write the Constitution of India.',
+    examContext: 'Held 11 sessions over 165 days under President Dr. Rajendra Prasad and Drafting Committee Chair Dr. B.R. Ambedkar.',
+    eraTag: '1946–1950 CE',
+  },
+  {
+    term: 'Objectives Resolution',
+    plainEnglish: 'The December 1946 pledge moved by Jawaharlal Nehru declaring India an independent republic guaranteeing justice and equality.',
+    examContext: 'Moved on 13 December 1946 and adopted unanimously on 22 January 1947; became the core of the Preamble.',
+    eraTag: '1946–1947 CE',
+  },
+
+  // Class 10 & 11 — World History (Rome, Mongols, Europe, Indigenous, East Asia)
+  {
+    term: 'Amphora',
+    aliases: ['Amphorae'],
+    plainEnglish: 'Tall two-handled clay jars used by Roman merchants to ship wine and olive oil across the Mediterranean and Indian Ocean.',
+    examContext: 'Dressel 2–4 amphora sherds excavated at Arikamedu (Puducherry) prove Indo-Roman monsoon trade.',
+    eraTag: '1st c. BCE–2nd c. CE',
+  },
+  {
+    term: 'Denarius',
+    aliases: ['Aureus', 'Solidus'],
+    plainEnglish: 'Standard Roman silver (denarius) and gold (aureus, later solidus) coins used across Europe, North Africa, and West Asia.',
+    examContext: 'Hoards of Roman silver denarii and gold aurei found in South India attest to the spice-and-textile trade balance.',
+    eraTag: 'c. 1st–5th Century CE',
+  },
+  {
+    term: 'Yasa',
+    plainEnglish: 'The legal and military code attributed to Genghis Khan that governed Mongol clans, scouts, and relay stations.',
+    examContext: 'Paired with the Yam horse-courier network to connect Karakorum with China, Iran, and Eastern Europe.',
+    eraTag: '13th Century CE',
+  },
+  {
+    term: 'Three Orders',
+    plainEnglish: 'Medieval European society’s division into clergy who prayed, nobles who fought, and peasants who farmed.',
+    examContext: 'Supported feudal manors through tithes, labour service, and fiefs until 14th-century plagues and towns weakened serfdom.',
+    eraTag: 'c. 9th–14th Century CE',
+  },
+  {
+    term: 'Humanism',
+    aliases: ['Renaissance'],
+    plainEnglish: 'A 14th–16th century European movement reviving classical Greek, Roman, and Arab scholarship to study human arts and reason.',
+    examContext: 'Grew in Italian city-states like Florence and Venice; spread rapidly through Gutenberg’s Mainz printing press.',
+    eraTag: 'c. 1350–1600 CE',
+  },
+  {
+    term: 'Zollverein',
+    plainEnglish: 'An 1834 customs union led by Prussia that abolished internal tariffs and standardised currencies across German states.',
+    examContext: 'Cut over 30 currencies down to two and built a unified railway market ahead of German political unification.',
+    eraTag: '1834 CE',
+  },
+  {
+    term: 'Frankfurt Parliament',
+    aliases: ['Paulskirche'],
+    plainEnglish: 'An all-German elected assembly that met in St. Paul’s Church in 1848 to draft a liberal national constitution.',
+    examContext: 'Offered the imperial crown to Friedrich Wilhelm IV of Prussia in March 1849, who rejected a crown from an elected body.',
+    eraTag: '1848–1849 CE',
+  },
+  {
+    term: 'Terra Nullius',
+    plainEnglish: 'A colonial legal fiction claiming land "belonged to nobody" in order to deny Indigenous peoples’ prior ownership.',
+    examContext: 'Used in Australia until overturned by the High Court’s 1992 Mabo judgment recognising native title.',
+    eraTag: '18th–20th Century CE',
+  },
+  {
+    term: 'Meiji Restoration',
+    plainEnglish: 'Japan’s 1868 political transformation that ended shogunate rule and rapidly built railways, schools, and modern industry.',
+    examContext: 'Guided by Fukoku Kyohei ("Enrich the country, strengthen the army"); opened the Shimbashi–Yokohama railway in 1872.',
+    eraTag: '1868–1912 CE',
   },
 ];
 

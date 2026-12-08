@@ -1,6 +1,6 @@
 {
   "chapterId": "c9-p2-ch03-resistance-resilience",
-  "basemap": "india-soi-verified",
+  "basemap": "india-physical-relief",
   "center": [81.0, 21.0],
   "scale": 1150,
   "points": [

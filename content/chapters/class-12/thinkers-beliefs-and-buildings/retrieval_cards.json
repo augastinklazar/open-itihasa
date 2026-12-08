@@ -1,0 +1,141 @@
+{
+  "chapterId": "c12-t04-thinkers-beliefs-buildings",
+  "cards": [
+    {
+      "id": "rc-c12-t4-01",
+      "prompt": "How did Shahjehan Begum and Sultan Jehan Begum of Bhopal ensure Sanchi Stupa's original gateways remained in India unlike Amaravati's sculptures?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "They refused removal of originals, offered plaster-cast copies to European museums, and funded site conservation, a museum, and John Marshall's publications",
+        "They buried the entire stupa permanently under concrete",
+        "They shipped all four toranas to the British Museum in 1854",
+        "They banned archaeologists from visiting Bhopal State"
+      ],
+      "answer": "They refused removal of originals, offered plaster-cast copies to European museums, and funded site conservation, a museum, and John Marshall's publications",
+      "explanation": "Sultan Jehan Begum funded the site museum, guest house, and John Marshall's three-volume Monuments of Sanchi, which Marshall dedicated to her.",
+      "bigSix": "significance",
+      "competencyCode": "CUET-314-U4",
+      "examTags": ["CBSE-Board-12", "CUET-314"]
+    },
+    {
+      "id": "rc-c12-t4-02",
+      "prompt": "Which Pali canonical text preserves verses composed by early Buddhist nuns (bhikkhunis) expressing spiritual liberation?",
+      "questionType": "recall",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Therigatha (part of the Khuddaka Nikaya in the Sutta Pitaka)",
+        "Vinaya Pitaka rules for novices only",
+        "Uttaradhyayana Sutra",
+        "Brihadaranyaka Upanishad"
+      ],
+      "answer": "Therigatha (part of the Khuddaka Nikaya in the Sutta Pitaka)",
+      "explanation": "Composed by ordained Buddhist women (theris), the Therigatha offers rare female spiritual voices in early South Asian literature.",
+      "bigSix": "perspective",
+      "competencyCode": "CUET-314-U4",
+      "examTags": ["CBSE-Board-12", "CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c12-t4-03",
+      "prompt": "In early Buddhist art at Sanchi Stupa No. 1, what did an empty seat beneath a tree and a wheel (Dharmachakra) signify respectively?",
+      "questionType": "source_inference",
+      "difficulty": "standard",
+      "options": [
+        "The Buddha's meditation/Enlightenment at Bodh Gaya, and his First Sermon at Sarnath",
+        "Royal coronation of Chandragupta Maurya, and a sun-dial",
+        "A Jaina Tirthankara's fasting seat, and an Ashokan chariot wheel",
+        "The death of Mahavira, and a Roman trading ship"
+      ],
+      "answer": "The Buddha's meditation/Enlightenment at Bodh Gaya, and his First Sermon at Sarnath",
+      "explanation": "Early Sanchi reliefs depicted the Buddha aniconically through the Bodhi seat (enlightenment), Dharmachakra (first sermon), and stupa (mahaparinibbana).",
+      "bigSix": "evidence",
+      "competencyCode": "CBSE-12-T4",
+      "examTags": ["CBSE-Board-12", "CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c12-t4-04",
+      "prompt": "Assertion (A): Nineteenth-century European scholars initially misread Amaravati and Elephanta sculptures as inferior to Greek art. Reason (R): Unfamiliar with Hindu and Buddhist textual traditions, early critics judged multi-armed deities and symbolic reliefs against classical Mediterranean naturalism.",
+      "questionType": "assertion_reason",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "answer": "Both A and R are true, and R is the correct explanation of A.",
+      "explanation": "Later art historians such as E.B. Havell and Ananda Coomaraswamy showed how symbolic form expressed philosophical ideals rather than failing anatomy.",
+      "bigSix": "perspective",
+      "competencyCode": "CUET-314-U4",
+      "examTags": ["CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c12-t4-05",
+      "prompt": "How did Mahayana Buddhism transform earlier Buddhist doctrine and artistic practice from the 1st century CE onward?",
+      "questionType": "recall",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "It elevated the ideal of the compassionate Bodhisattva who delays nibbana to help others, accompanied by worship of sculpted Buddha and Bodhisattva images",
+        "It banned all sculpture and dismantled every stupa across India",
+        "It replaced Pali and Sanskrit with English prose",
+        "It rejected the concept of compassion and merit"
+      ],
+      "answer": "It elevated the ideal of the compassionate Bodhisattva who delays nibbana to help others, accompanied by worship of sculpted Buddha and Bodhisattva images",
+      "explanation": "Mahayana ('Great Vehicle') emphasised Bodhisattvas and devotional image worship, calling earlier austere traditions Hinayana ('Lesser Vehicle').",
+      "bigSix": "continuity_change",
+      "competencyCode": "CUET-314-U4",
+      "examTags": ["CBSE-Board-12", "CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c12-t4-06",
+      "prompt": "What distinguishes the Ajivika rock-cut caves at Barabar Hills (3rd c. BCE) from the 8th-century CE Kailasanatha Temple at Ellora?",
+      "questionType": "source_inference",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Barabar caves hollowed small polished chambers inside granite hills for Ajivika ascetics, whereas Kailasanatha sculpted a full multi-storey temple top-down from a cliff",
+        "Barabar caves were built of baked Harappan bricks, while Ellora was built of wood",
+        "Ellora predates Barabar by 1,000 years",
+        "Barabar caves were built by British engineers"
+      ],
+      "answer": "Barabar caves hollowed small polished chambers inside granite hills for Ajivika ascetics, whereas Kailasanatha sculpted a full multi-storey temple top-down from a cliff",
+      "explanation": "Indian rock-cut architecture evolved over a millennium from Ashoka's simple Barabar caves to monumental Rashtrakuta monolithic temples at Ellora.",
+      "bigSix": "continuity_change",
+      "competencyCode": "CBSE-12-T4",
+      "examTags": ["CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c12-t4-07",
+      "prompt": "Arrange these monuments and preservation events in chronological sequence: (1) Kailasanatha Temple carved at Ellora, (2) Ashoka excavates Barabar Caves for Ajivikas, (3) Shahjehan Begum declines removal of Sanchi gateways, (4) Sanchi Stupa No. 1 Torana gateways carved.",
+      "questionType": "chronology",
+      "difficulty": "standard",
+      "options": [
+        "2 → 4 → 1 → 3",
+        "4 → 2 → 1 → 3",
+        "2 → 1 → 4 → 3",
+        "1 → 2 → 4 → 3"
+      ],
+      "answer": "2 → 4 → 1 → 3",
+      "explanation": "Barabar Caves date to c. 250 BCE, Sanchi Toranas to c. 100 BCE–50 CE, Ellora Kailasanatha to c. 760 CE, and Bhopal conservation to 1868–1919 CE.",
+      "bigSix": "continuity_change",
+      "competencyCode": "CUET-314-U4",
+      "examTags": ["CBSE-Board-12", "CUET-314"]
+    },
+    {
+      "id": "rc-c12-t4-08",
+      "prompt": "Which Andhra site's carved limestone stupa panels were sketched by Colin Mackenzie (1797) and later scattered to Madras, Calcutta, and the British Museum?",
+      "questionType": "map_identification",
+      "difficulty": "standard",
+      "options": [
+        "Amaravati",
+        "Sanchi",
+        "Deogarh",
+        "Barabar"
+      ],
+      "answer": "Amaravati",
+      "explanation": "Amaravati Mahachaitya in Guntur district (Andhra Pradesh) suffered heavy colonial removal before modern conservation norms existed.",
+      "bigSix": "cause_consequence",
+      "competencyCode": "CBSE-12-T4",
+      "examTags": ["CBSE-Board-12", "CUET-314"]
+    }
+  ]
+}

@@ -88,7 +88,7 @@
   }
 
   .oi-ring-fill {
-    transition: stroke-dashoffset 420ms var(--ease-out-quint), stroke 220ms ease;
+    transition: stroke-dashoffset 480ms var(--ease-spring-spatial), stroke 220ms var(--ease-effects);
   }
 
   .oi-ring-text {

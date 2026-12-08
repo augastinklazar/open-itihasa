@@ -1,0 +1,153 @@
+{
+  "chapterId": "c11-t04-three-orders",
+  "sources": [
+    {
+      "id": "src-c11-ord-bloch-feudal",
+      "title": "Marc Bloch's Feudal Society & Manorial Homage Records",
+      "type": "manuscript",
+      "dateLabel": "9th–13th Century CE (Historiography 1939)",
+      "origin": "France & Western Europe",
+      "plateId": "gutenberg-renaissance-folio",
+      "excerpt": "Under feudal ties of vassalage, a knight placed folded hands between his lord's palms, swearing loyalty in exchange for a landed fief—while beneath both orders, free peasants and bound serfs owed demesne labour, Church tithe, and royal taille.",
+      "translationNote": "Clean-room synthesis drawing on Marc Bloch's Annales analysis of geography, kinship, and manorial obligations.",
+      "provenance": "French medieval cartularies, Abbey of Cluny charters (BnF Gallica), and Marc Bloch's Feudal Society (1939–40).",
+      "sourceCitation": "Marc Bloch, Feudal Society (trans. L. A. Manyon, Routledge / University of Chicago Press, 1961); Abbey of Cluny Charters (BnF Gallica).",
+      "reliabilityPrompt": "Why did Marc Bloch insist historians examine soil types, plough harnesses, and rural customs alongside kings' treaties?",
+      "biasIndicators": [
+        "Clerical writers framed the Three Orders as permanent divine harmony while masking serf coercion",
+        "Estate surveys record lords' dues meticulously while rarely quoting peasant grievances directly"
+      ],
+      "hotspots": [
+        {
+          "id": "hs-ord-three-panel",
+          "x": 589,
+          "y": 210,
+          "radius": 58,
+          "label": "The Three Orders Hierarchy",
+          "detail": "Clergy (oratores), Nobility (bellatores), and Peasantry (laboratores) formed medieval Europe's idealised social model.",
+          "bigSix": "perspective",
+          "clue": "Inspect the Feudal Three Orders card at upper right."
+        },
+        {
+          "id": "hs-ord-folio",
+          "x": 224,
+          "y": 240,
+          "radius": 54,
+          "label": "Monastic Scriptoria & Literacy",
+          "detail": "For centuries, abbey scriptoria copied Latin manuscripts by hand before university towns and Gutenberg's press widened literacy.",
+          "bigSix": "continuity_change",
+          "clue": "Compare the manuscript folio tradition on the left."
+        }
+      ],
+      "bigSix": ["evidence", "perspective", "continuity_change"]
+    },
+    {
+      "id": "src-c11-ord-plough-towns",
+      "title": "11th–13th Century Agrarian Ledger: Heavy Ploughs, Watermills & Town Charters",
+      "type": "official_dispatch",
+      "dateLabel": "c. 1000–1300 CE",
+      "origin": "Northern France, Flanders & England",
+      "plateId": "gutenberg-renaissance-folio",
+      "excerpt": "Replacing scratch wooden ploughs with heavy iron mouldboard ploughs, padded horse-collars, and three-field rotation (winter wheat, spring oats/legumes, one-third fallow) doubled usable farmland—feeding cathedral towns where craft guilds negotiated liberty charters.",
+      "translationNote": "Clean-room synthesis of medieval agrarian surveys and municipal guild charters.",
+      "provenance": "English Domesday-era manorial surveys & French commune charters (Georges Duby rural economy corpus).",
+      "sourceCitation": "Georges Duby, Rural Economy and Country Life in the Medieval West (University of Pennsylvania Press, 1968).",
+      "reliabilityPrompt": "How did a shift from oxen yokes to padded horse-collars and three-field rotation spark the growth of European towns?",
+      "biasIndicators": [
+        "Town charters emphasise merchant guild privileges while excluding unskilled migrant day-labourers",
+        "Monastic estate rolls highlight higher rents without noting forest clearance pressures"
+      ],
+      "hotspots": [
+        {
+          "id": "hs-ord-crisis-line",
+          "x": 589,
+          "y": 238,
+          "radius": 44,
+          "label": "14th-Century Turning Point",
+          "detail": "Warm-period expansion hit ecological limits by 1300 as Little Ice Age cold rains and the 1347 Black Death struck.",
+          "bigSix": "cause_consequence",
+          "clue": "Check the bottom line of the Feudal Three Orders box."
+        }
+      ],
+      "bigSix": ["cause_consequence", "continuity_change"]
+    },
+    {
+      "id": "src-c11-ord-1302-1347",
+      "title": "1302 Estates General Summons & Post-1347 Plague Labour Statutes",
+      "type": "official_dispatch",
+      "dateLabel": "1302–1381 CE",
+      "origin": "Paris & Westminster",
+      "plateId": "gutenberg-renaissance-folio",
+      "excerpt": "In 1302, King Philip IV summoned clergy, nobles, and town commons to the Estates General to back royal taxes. After the 1347–1350 Black Death cut populations by up to a third, royal ordinances tried capping peasant wages—triggering revolts in 1358 and 1381.",
+      "translationNote": "Clean-room synthesis of 14th-century French royal summons and post-plague labour legislation.",
+      "provenance": "Archives nationales de France (1302 Estates General) & English Statutes of Labourers (1351).",
+      "sourceCitation": "Emmanuel Le Roy Ladurie, The Peasants of Languedoc (1974); Statutes of the Realm (25 Edw. 3, 1351).",
+      "reliabilityPrompt": "Why did post-1347 monarchs and nobles try to freeze wages by law—and why did those laws largely fail in Western Europe?",
+      "biasIndicators": [
+        "Royal statutes condemned surviving workers' wage demands as 'greed' rather than market scarcity",
+        "Chroniclers of the 1358 Jacquerie wrote from noble viewpoints hostile to armed villagers"
+      ],
+      "hotspots": [
+        {
+          "id": "hs-ord-transition",
+          "x": 589,
+          "y": 335,
+          "radius": 52,
+          "label": "Transition Toward Early Modern Europe",
+          "detail": "Serfdom declined in Western Europe, cash rents rose, and centralised royal monarchies laid groundwork for Renaissance cities.",
+          "bigSix": "continuity_change",
+          "clue": "Examine the Renaissance transition card below the Three Orders."
+        }
+      ],
+      "bigSix": ["cause_consequence", "perspective"]
+    }
+  ],
+  "corroborations": [
+    {
+      "id": "corr-c11-ord-towns",
+      "prompt": "Corroborate agrarian records with municipal guild charters to test how medieval towns emerged.",
+      "sourceIds": ["src-c11-ord-bloch-feudal", "src-c11-ord-plough-towns"],
+      "claim": "Medieval European towns grew completely independently of countryside agriculture and technology.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Refuted: Heavy iron ploughs, horse-collars, and three-field rotation created food surpluses and freed labour that sustained cathedral towns and craft guilds.",
+          "isCorrect": true,
+          "feedback": "Spot on! Agricultural productivity gains between 1000 and 1300 CE directly powered Europe's urban revival ('the fourth order').",
+          "bigSixTag": "cause_consequence"
+        },
+        {
+          "id": "opt-b",
+          "text": "Confirmed: Towns imported all daily grain by air from America in 1100 CE.",
+          "isCorrect": false,
+          "feedback": "Anachronistic and impossible—local rural grain surpluses fed medieval burghers and guilds.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "CBSE-11"
+    },
+    {
+      "id": "corr-c11-ord-plague",
+      "prompt": "Evaluate how the 1347–1350 Black Death altered bargaining power between lords and peasants.",
+      "sourceIds": ["src-c11-ord-1302-1347", "src-c11-ord-plough-towns"],
+      "claim": "Following the Black Death, surviving peasants in Western Europe lost all leverage and accepted unpaid serfdom permanently.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Refuted: Acute labour shortages enabled surviving peasants to demand higher wages and resist feudal re-enserfment through strikes and revolts (1358, 1381).",
+          "isCorrect": true,
+          "feedback": "Accurate synthesis! Even though revolts were crushed militarily, labour scarcity steadily eroded old feudal bondage in Western Europe.",
+          "bigSixTag": "continuity_change"
+        },
+        {
+          "id": "opt-b",
+          "text": "Confirmed: The 1351 Statute of Labourers tripled serfdom across France and England forever.",
+          "isCorrect": false,
+          "feedback": "Incorrect. Employers competed quietly for scarce workers, breaking wage caps over the next century.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "SEIXAS-CONTINUITY"
+    }
+  ]
+}

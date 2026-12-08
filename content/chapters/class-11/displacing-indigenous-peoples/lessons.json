@@ -1,0 +1,435 @@
+{
+  "chapterId": "c11-t06-displacing-indigenous",
+  "version": "2026-27.4",
+  "crossChapterLinks": [
+    {
+      "chapterId": "c11-t07-paths-modernisation",
+      "grade": 11,
+      "slug": "paths-to-modernisation",
+      "title": "Paths to Modernisation",
+      "relation": "Contrasts Western settler-frontier expansion with Meiji Japan and modern China's state reforms."
+    },
+    {
+      "chapterId": "c10-ch02-nationalism-india",
+      "grade": 10,
+      "slug": "nationalism-in-india",
+      "title": "Nationalism in India",
+      "relation": "Shares trauma-informed archival inquiry into state coercion and civic rights."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c11-dis-lesson-0",
+      "chapterId": "c11-t06-displacing-indigenous",
+      "grade": 11,
+      "slug": "displacing-indigenous-peoples",
+      "lessonIndex": 0,
+      "kind": "concept",
+      "title": "Settler Frontiers, Treaties & the Trail of Tears",
+      "subtitle": "How permanent land settlement displaced Native American nations despite constitutional resistance",
+      "durationMin": 6,
+      "contentAdvisory": {
+        "required": true,
+        "summary": "Examines forced Indigenous land dispossession and the 1838 Cherokee Trail of Tears strictly through legal petitions, bilingual newspapers, and treaty archives, never as gamified scoring.",
+        "reflectionPrompt": "Why did possessing written constitutions, farms, and courts still fail to shield the Cherokee Nation from federal removal in 1838?"
+      },
+      "anchor": {
+        "eraLabel": "1770s–1890s CE",
+        "region": "North America (Georgia to Plains)",
+        "yearsAgoLabel": "About 190 years ago",
+        "hookQuestion": "How did settler land hunger turn solemn diplomatic treaties into forced marches?"
+      },
+      "blocks": [
+        {
+          "id": "c11-dis-l0-b1",
+          "kind": "story-beat",
+          "heading": "Why Settler Colonies Wanted Land, Not Just Trade",
+          "body": "Early European traders in North America bargained with Indigenous hunters for furs. Once millions of European migrants cleared forests and fenced wheat farms, settler colonies sought permanent land possession—pressuring Indigenous nations to sign confusing treaties selling vast ancestral territories.",
+          "glossaryTerms": ["Settler Colonialism"],
+          "audioNarration": "Early European traders in North America bargained with Indigenous hunters for furs. Once millions of European migrants cleared forests and fenced wheat farms, settler colonies sought permanent land possession—pressuring Indigenous nations to sign confusing treaties selling vast ancestral territories."
+        },
+        {
+          "id": "c11-dis-l0-b2",
+          "kind": "story-beat",
+          "heading": "1830 Removal Act and Cherokee Resistance",
+          "body": "In Georgia, the Cherokee created a written syllabary, printed the bilingual Cherokee Phoenix, and farmed estates. Even after the US Supreme Court upheld Cherokee sovereignty in Worcester v. Georgia (1832), the 1830 Indian Removal Act drove ~15,000 Cherokee along the 1838 Trail of Tears, where ~4,000 died.",
+          "glossaryTerms": ["Trail of Tears"],
+          "audioNarration": "In Georgia, the Cherokee created a written syllabary, printed the bilingual Cherokee Phoenix, and farmed estates. Even after the US Supreme Court upheld Cherokee sovereignty in Worcester v. Georgia (1832), the 1830 Indian Removal Act drove ~15,000 Cherokee along the 1838 Trail of Tears, where ~4,000 died."
+        },
+        {
+          "id": "c11-dis-l0-voice1",
+          "kind": "primary-voice",
+          "speaker": "Cherokee National Council Memorial to Congress",
+          "dateLabel": "1830 CE",
+          "originalQuote": "We possess cultivated lands, written laws, and a printed press; we ask only that solemn treaties guaranteeing our borders be kept faithfully.",
+          "plainEnglish": "Cherokee leaders reminded Congress that they were an organised constitutional nation whose rights had already been affirmed by US treaties and courts.",
+          "whyItMatters": "Refutes nineteenth-century frontier myths claiming Indigenous communities neither farmed nor governed themselves."
+        },
+        {
+          "id": "c11-dis-l0-qc1",
+          "kind": "quick-check",
+          "question": "What did the Cherokee Nation accomplish before forced removal in 1838?",
+          "options": [
+            "They adopted a written alphabet (Sequoyah's syllabary), a constitution, farms, and the bilingual Cherokee Phoenix newspaper",
+            "They banned farming and reading across Georgia",
+            "They voluntarily voted to abandon all treaties in 1832"
+          ],
+          "answer": "They adopted a written alphabet (Sequoyah's syllabary), a constitution, farms, and the bilingual Cherokee Phoenix newspaper",
+          "encouragingFeedback": "Thoughtful reading! Evidence from New Echota dismantles the myth that Indigenous peoples lacked civic or agricultural institutions.",
+          "examPrecisionNote": "Also remember the 1832 Worcester v. Georgia Supreme Court ruling that federal authorities refused to enforce."
+        }
+      ],
+      "retentionPrompt": "Practise ethical archival verification on 1830–1838 Cherokee records.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c11-dis-tg-01"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c11-dis-dil-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c11-dis-l0-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Settler colonialism sought permanent Indigenous land rather than trade alliances alone.",
+          "The Cherokee built farms, written laws, and a bilingual press before the 1830 Indian Removal Act.",
+          "Despite winning Worcester v. Georgia (1832), ~15,000 Cherokee were forcibly marched west in 1838."
+        ],
+        "examPrecisionNote": "Remember also how transcontinental railroads and barbed-wire cattle ranches later displaced Plains peoples."
+      }
+    },
+    {
+      "id": "c11-dis-lesson-1",
+      "chapterId": "c11-t06-displacing-indigenous",
+      "grade": 11,
+      "slug": "displacing-indigenous-peoples",
+      "lessonIndex": 1,
+      "kind": "concept",
+      "title": "Railroads, the 1876 Indian Act & Terra Nullius",
+      "subtitle": "How reserves, assimilation schools, and colonial legal fictions operated across Canada and Australia",
+      "durationMin": 6,
+      "contentAdvisory": {
+        "required": true,
+        "summary": "Covers the 1876 Canadian Indian Act residential-school system and Australia's terra nullius doctrine through primary legal analysis without arcade scoring.",
+        "reflectionPrompt": "How did colonial laws treat cultural practices like Canada's potlatch and Australia's Country stewardship as signs of 'absence'?"
+      },
+      "anchor": {
+        "eraLabel": "1788–1950s CE",
+        "region": "Canada & Australia",
+        "yearsAgoLabel": "235 to 75 years ago",
+        "hookQuestion": "How could courts declare an inhabited continent 'belonging to no one'?"
+      },
+      "blocks": [
+        {
+          "id": "c11-dis-l1-b1",
+          "kind": "story-beat",
+          "heading": "The 1876 Indian Act and Residential Schools",
+          "body": "In Canada, the 1876 Indian Act regulated First Nations reserves, outlawed potlatch gift-giving ceremonies, and funded residential schools separating Indigenous children from families and languages. Meanwhile, transcontinental railways opened western prairies to European homesteaders, confining original inhabitants to small tracts.",
+          "glossaryTerms": ["Indian Act (1876)"],
+          "audioNarration": "In Canada, the 1876 Indian Act regulated First Nations reserves, outlawed potlatch gift-giving ceremonies, and funded residential schools separating Indigenous children from families and languages. Meanwhile, transcontinental railways opened western prairies to European homesteaders, confining original inhabitants to small tracts."
+        },
+        {
+          "id": "c11-dis-l1-lens1",
+          "kind": "artifact-lens",
+          "title": "Railways, Frontiers & Legal Frameworks",
+          "plateId": "modern-east-asia-rail",
+          "intro": "Inspect the railway blueprint and comparative settler-frontier note showing how rail lines and legal statutes reshaped Indigenous territories.",
+          "pins": [
+            {
+              "id": "pin-dis-rail",
+              "x": 248,
+              "y": 230,
+              "label": "19th-Century Railway Expansion",
+              "insight": "Railroads cut across Indigenous hunting grounds and prairies, accelerating settler fencing and resource extraction.",
+              "examNote": "Railways connected frontier farms directly to European grain and wool markets."
+            },
+            {
+              "id": "pin-dis-settler",
+              "x": 597,
+              "y": 392,
+              "label": "Settler Frontiers & Terra Nullius",
+              "insight": "In both the US and Australia, legal doctrines erased Indigenous stewardship before late-20th-century court reversals.",
+              "examNote": "Compare the 1838 Trail of Tears with Australia's terra nullius and 1992 Mabo ruling."
+            }
+          ]
+        },
+        {
+          "id": "c11-dis-l1-b2",
+          "kind": "story-beat",
+          "heading": "Australia and the Fiction of Terra Nullius",
+          "body": "When Britain established Sydney Cove in 1788, courts invoked terra nullius ('land belonging to no one'). Because Aboriginal peoples managed grasslands with controlled fire and kinship law rather than European fences, colonial law denied their ownership—excluding Indigenous Australians even from national census counts until 1967.",
+          "glossaryTerms": ["Terra Nullius"],
+          "audioNarration": "When Britain established Sydney Cove in 1788, courts invoked terra nullius ('land belonging to no one'). Because Aboriginal peoples managed grasslands with controlled fire and kinship law rather than European fences, colonial law denied their ownership—excluding Indigenous Australians even from national census counts until 1967."
+        },
+        {
+          "id": "c11-dis-l1-qc1",
+          "kind": "quick-check",
+          "question": "Why did British courts apply the doctrine of 'terra nullius' in colonial Australia?",
+          "options": [
+            "They claimed Indigenous Australians lacked European-style fenced farms and state sovereignty, ignoring customary Country stewardship",
+            "No human beings lived anywhere on the Australian continent before 1788",
+            "Aboriginal elders asked British courts to erase their own land titles"
+          ],
+          "answer": "They claimed Indigenous Australians lacked European-style fenced farms and state sovereignty, ignoring customary Country stewardship",
+          "encouragingFeedback": "Careful historical reading! Recognising terra nullius as a legal fiction explains why 20th-century land-rights cases mattered so deeply.",
+          "examPrecisionNote": "Also remember 'The Great Australian Silence'—historian W.E.H. Stanner's term for textbooks ignoring Indigenous history."
+        }
+      ],
+      "retentionPrompt": "Compare 1876 Canada with Bengal print culture and reflect on curating residential-school records.",
+      "retentionCards": [
+        {
+          "type": "meanwhile-world",
+          "cardId": "c11-dis-mw-02"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c11-dis-dil-03"
+        }
+      ],
+      "takeaway": {
+        "id": "c11-dis-l1-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Canada's 1876 Indian Act regulated reserves, banned potlatch ceremonies, and enforced residential-school assimilation.",
+          "In Australia, terra nullius ('land belonging to no one') ignored over 50,000 years of Aboriginal stewardship.",
+          "Transcontinental railways and fenced ranches transformed Indigenous homelands into settler agricultural markets."
+        ],
+        "examPrecisionNote": "Trauma-Informed Lens: Always pair statutory preambles with survivor and community testimony to spot institutional bias."
+      }
+    },
+    {
+      "id": "c11-dis-lesson-2",
+      "chapterId": "c11-t06-displacing-indigenous",
+      "grade": 11,
+      "slug": "displacing-indigenous-peoples",
+      "lessonIndex": 2,
+      "kind": "concept",
+      "title": "1967 Referendum, 1982 Treaties & Mabo (1992)",
+      "subtitle": "How Indigenous civic activism overturned terra nullius and reshaped modern constitutions",
+      "durationMin": 6,
+      "contentAdvisory": {
+        "required": true,
+        "summary": "Traces twentieth-century constitutional reform—Australia's 1967 Referendum, Canada's 1982 Constitution Act, and the 1992 Mabo ruling—in a calm, reflective format.",
+        "reflectionPrompt": "How did Eddie Koiki Mabo's ten-year court challenge turn historical evidence of gardening and kinship into national constitutional law?"
+      },
+      "anchor": {
+        "eraLabel": "1967–1993 CE",
+        "region": "Australia, Canada & United States",
+        "yearsAgoLabel": "60 to 30 years ago",
+        "hookQuestion": "How did Indigenous activism force modern courts to dismantle two centuries of colonial legal fiction?"
+      },
+      "blocks": [
+        {
+          "id": "c11-dis-l2-b1",
+          "kind": "story-beat",
+          "heading": "Breaking the Silence in Australia and Canada",
+          "body": "After World War II, Indigenous veterans and civil-rights organisers pressed for full citizenship. In May 1967, over 90% of Australian voters passed a referendum counting Aboriginal people in the census. In 1982, Canada's Constitution Act formally recognised existing Aboriginal and treaty rights under Section 35.",
+          "glossaryTerms": ["1967 Referendum"],
+          "audioNarration": "After World War II, Indigenous veterans and civil-rights organisers pressed for full citizenship. In May 1967, over 90% of Australian voters passed a referendum counting Aboriginal people in the census. In 1982, Canada's Constitution Act formally recognised existing Aboriginal and treaty rights under Section 35."
+        },
+        {
+          "id": "c11-dis-l2-map1",
+          "kind": "map-story",
+          "title": "Global Settler Frontiers & Rights Landmarks",
+          "basemap": "world-trade-routes",
+          "intro": "Explore New Echota and Tahlequah (US), Ottawa (Canada), and Botany Bay and Mer Island (Australia).",
+          "layers": [
+            {
+              "id": "dis-sites",
+              "label": "Removal & Recognition Sites",
+              "caption": "Traces the 1838 Trail of Tears alongside 20th-century legal reforms in Ottawa and Mer Island.",
+              "showPoints": true,
+              "showRoutes": true
+            }
+          ],
+          "points": [
+            {
+              "id": "mp-dis-new-echota",
+              "name": "New Echota, Georgia",
+              "lat": 34.5408,
+              "lon": -84.9094,
+              "category": "capital",
+              "era": "Cherokee Capital",
+              "year": 1828,
+              "description": "Cherokee publishing and constitutional capital before the 1838 Trail of Tears."
+            },
+            {
+              "id": "mp-dis-ottawa",
+              "name": "Ottawa, Canada",
+              "lat": 45.4215,
+              "lon": -75.6972,
+              "category": "capital",
+              "era": "Indian Act & 1982 Act",
+              "year": 1982,
+              "description": "Federal capital that enacted the 1876 Indian Act and 1982 Section 35 treaty protections."
+            },
+            {
+              "id": "mp-dis-mer-island",
+              "name": "Mer (Murray Island), Australia",
+              "lat": -9.9167,
+              "lon": 144.05,
+              "category": "settlement",
+              "era": "Mabo Ruling (1992)",
+              "year": 1992,
+              "description": "Homeland of Eddie Koiki Mabo, where Mabo v. Queensland overturned terra nullius.",
+              "plateId": "europe-1848-charter"
+            }
+          ],
+          "routes": [
+            {
+              "id": "rt-dis-trail-of-tears",
+              "name": "1838 Cherokee Removal Corridor",
+              "kind": "overland",
+              "coordinates": [
+                [-84.9094, 34.5408],
+                [-85.3097, 35.0456],
+                [-89.5181, 37.3059],
+                [-94.9699, 35.9154]
+              ],
+              "era": "1838–1839 CE",
+              "commodities": ["Forced Relocation"],
+              "description": "Path along which ~15,000 Cherokee citizens were marched from Georgia to Oklahoma."
+            }
+          ]
+        },
+        {
+          "id": "c11-dis-l2-b2",
+          "kind": "story-beat",
+          "heading": "Mabo v. Queensland (1992): Overturning Terra Nullius",
+          "body": "In 1982, Meriam man Eddie Koiki Mabo sued Queensland, proving his community cultivated and inherited Murray Island gardens continuously before 1788. On 3 June 1992, Australia's High Court rejected terra nullius as an unjust fiction and recognised Native Title—opening the door to national reconciliation.",
+          "glossaryTerms": ["Mabo v. Queensland"],
+          "audioNarration": "In 1982, Meriam man Eddie Koiki Mabo sued Queensland, proving his community cultivated and inherited Murray Island gardens continuously before 1788. On 3 June 1992, Australia's High Court rejected terra nullius as an unjust fiction and recognised Native Title—opening the door to national reconciliation."
+        },
+        {
+          "id": "c11-dis-l2-qc1",
+          "kind": "quick-check",
+          "question": "Why is the 1992 Mabo v. Queensland ruling considered a watershed in Australian history?",
+          "options": [
+            "It struck down the 200-year legal fiction of terra nullius and recognised Indigenous Native Title",
+            "It excluded Aboriginal Australians from the national census",
+            "It repealed Canada's 1982 Constitution Act"
+          ],
+          "answer": "It struck down the 200-year legal fiction of terra nullius and recognised Indigenous Native Title",
+          "encouragingFeedback": "Spot on! Mabo's ten-year legal battle transformed Australian property and constitutional law.",
+          "examPrecisionNote": "Also remember the 1975–1997 National Sorry Day / Bringing Them Home reports on Australia's Stolen Generations."
+        }
+      ],
+      "retentionPrompt": "Correct a 1992 Mabo misconception and assemble the High Court archival headline.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c11-dis-tg-02"
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c11-dis-bf-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c11-dis-l2-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Australia's 1967 Referendum (>90% Yes) ended census exclusion of Aboriginal and Torres Strait Islander peoples.",
+          "Canada's 1982 Constitution Act (Section 35) affirmed existing Aboriginal and treaty rights.",
+          "Mabo v. Queensland (1992) overturned terra nullius and established Native Title across Australia."
+        ],
+        "examPrecisionNote": "Reflective Note: Historical truth-telling (such as Canada's TRC and Australia's Sorry Day) connects archival evidence to civic repair."
+      }
+    },
+    {
+      "id": "c11-dis-lesson-3",
+      "chapterId": "c11-t06-displacing-indigenous",
+      "grade": 11,
+      "slug": "displacing-indigenous-peoples",
+      "lessonIndex": 3,
+      "kind": "synthesis",
+      "title": "Chapter Synthesis Lab: Treaties, Memory & Restitution",
+      "subtitle": "Synthesise North American and Australian archives with ethical, trauma-informed precision",
+      "durationMin": 6,
+      "contentAdvisory": {
+        "required": true,
+        "summary": "Concludes the chapter in a calm documentary synthesis mode examining treaty ethics, archival bias, and legal restitution with zero competitive points.",
+        "reflectionPrompt": "Looking across the United States, Canada, and Australia, what makes ethical archival practice vital when teaching histories of displacement?"
+      },
+      "anchor": {
+        "eraLabel": "1770s–1990s CE",
+        "region": "North America & Australia",
+        "yearsAgoLabel": "Two-Century Synthesis",
+        "hookQuestion": "How can reading colonial statutes alongside Indigenous memorials repair historical silences?"
+      },
+      "blocks": [
+        {
+          "id": "c11-dis-l3-b1",
+          "kind": "story-beat",
+          "heading": "Reading Past Settler Silences",
+          "body": "Colonial archives once portrayed Indigenous peoples as vanishing bystanders. Corroborating Cherokee newspapers, Meriam Island genealogies, and residential-school testimonies reveals living nations who contested dispossession in courts, kept languages alive, and reshaped modern constitutional democracies across North America and Australia.",
+          "glossaryTerms": ["Terra Nullius", "Mabo v. Queensland", "Trail of Tears"],
+          "audioNarration": "Colonial archives once portrayed Indigenous peoples as vanishing bystanders. Corroborating Cherokee newspapers, Meriam Island genealogies, and residential-school testimonies reveals living nations who contested dispossession in courts, kept languages alive, and reshaped modern constitutional democracies across North America and Australia."
+        },
+        {
+          "id": "c11-dis-l3-flow1",
+          "kind": "cause-flow",
+          "title": "From Dispossession to Constitutional Reckoning",
+          "steps": [
+            {
+              "stage": "Cause",
+              "label": "Settler Land Hunger & Legal Fictions",
+              "detail": "Fenced farming, railways, the 1830 Removal Act, and terra nullius displaced Indigenous communities."
+            },
+            {
+              "stage": "Turning Point",
+              "label": "Endurance & 1967–1982 Advocacy",
+              "detail": "Indigenous communities preserved culture through assimilation eras and led civil-rights campaigns."
+            },
+            {
+              "stage": "Outcome",
+              "label": "1992 Mabo & Truth Commissions",
+              "detail": "High courts and parliaments overturned terra nullius and began formal treaty and reconciliation frameworks."
+            }
+          ]
+        },
+        {
+          "id": "c11-dis-l3-qc1",
+          "kind": "quick-check",
+          "question": "Why must historians read both colonial statutes (like the 1830 Removal Act or 1876 Indian Act) and Indigenous memorials together?",
+          "options": [
+            "Colonial statutes show state power while Indigenous records reveal prior civic organisation, lived impact, and enduring agency",
+            "Indigenous memorials contain only European railway schedules",
+            "Colonial statutes already include full survivor interviews"
+          ],
+          "answer": "Colonial statutes show state power while Indigenous records reveal prior civic organisation, lived impact, and enduring agency",
+          "encouragingFeedback": "Thoughtful synthesis! Corroborating state files with community archives replaces silence with honest history.",
+          "examPrecisionNote": "Cross-Chapter Link: Continue to Class 11 Theme 7 to see how Japan and China faced Western imperial pressure along different modernisation paths."
+        }
+      ],
+      "retentionPrompt": "Practise ethical corroboration of terra nullius and reflect on the 1967 Referendum record.",
+      "retentionCards": [
+        {
+          "type": "bias-decoder",
+          "cardId": "corr-c11-dis-terranullius"
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c11-dis-bf-02"
+        },
+        {
+          "type": "domino-chain",
+          "cardId": "c11-dis-dc-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c11-dis-l3-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Settler colonialism used legal fictions (terra nullius) and removal/assimilation laws to claim Indigenous homelands.",
+          "Cherokee literacy, Meriam Island tenure, and First Nations oral archives prove enduring Indigenous civic agency.",
+          "The 1967 Referendum, 1982 Constitution Act, and 1992 Mabo ruling transformed modern constitutional recognition."
+        ],
+        "examPrecisionNote": "Field Journal Closing: Note how overturning terra nullius connects historical evidence directly to contemporary human rights."
+      }
+    }
+  ]
+}

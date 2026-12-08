@@ -1,0 +1,49 @@
+id: c12-t02-kings-farmers-towns
+slug: kings-farmers-and-towns
+grade: 12
+book: "Themes in Indian History Part I"
+chapterNumber: "Theme 2"
+title: "Kings, Farmers and Towns"
+subtitle: "Brahmi Epigraphy, Mauryan Administration & Gupta Prashastis (CUET 314 / UPSC)"
+theme: "Early States and Economies (c. 600 BCE-600 CE)"
+era: "Mahajanapadas, Mauryas, Kushanas & Guptas (c. 600 BCE–600 CE)"
+yearRange: [-600, 600]
+region: "Ganga Basin, Taxila, Ujjayini, Deccan & Tamilakam"
+syllabus_track: ncf_se_2026
+edition_status: active
+competencies:
+  - CBSE-12-T2
+  - CUET-314-U2
+  - SEIXAS-EVIDENCE
+archetypes:
+  - source-detective
+  - map-cartography
+  - timeline
+  - retrieval
+bigSixFocus:
+  - evidence
+  - significance
+  - cause_consequence
+plateIds:
+  - ashoka-rock-edict
+  - magadha-iron-ganga
+estimatedMinutes: 45
+citations:
+  - title: "Corpus Inscriptionum Indicarum, Vol. I: Inscriptions of Asoka"
+    authorOrBody: "E. Hultzsch (following James Prinsep, 1837–38)"
+    archiveOrPublisher: "Archaeological Survey of India (ASI), Oxford"
+    yearOrEdition: "1925 (Reprint ASI)"
+    url: "https://asi.nic.in/"
+  - title: "Corpus Inscriptionum Indicarum, Vol. III: Inscriptions of the Early Gupta Kings (Prayaga Prashasti)"
+    authorOrBody: "J.F. Fleet; D.R. Bhandarkar & B.Ch. Chhabra"
+    archiveOrPublisher: "Archaeological Survey of India / Epigraphia Indica"
+    yearOrEdition: "1888 / Rev. 1981"
+    url: "https://asi.nic.in/"
+  - title: "The Periplus of the Erythraean Sea & Roman Coin Hoards in South India"
+    authorOrBody: "Lionel Casson (ed.); P.J. Turner"
+    archiveOrPublisher: "Princeton University Press / Royal Numismatic Society"
+    yearOrEdition: "1989"
+examTags:
+  - CBSE-Board-12
+  - CUET-314
+  - UPSC-Prelims

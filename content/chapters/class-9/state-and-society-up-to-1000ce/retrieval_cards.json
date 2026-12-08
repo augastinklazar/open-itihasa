@@ -1,0 +1,107 @@
+{
+  "chapterId": "c9-p1-ch05-state-society-1000ce",
+  "cards": [
+    {
+      "id": "rc-c9p1c5-01",
+      "prompt": "How did political power in a 6th-century BCE gana-sangha (such as Vajji) differ from a monarchy like Magadha?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "A gana-sangha was governed by a collective assembly of clan chiefs debating decisions together, whereas Magadha concentrated hereditary authority in a single king.",
+        "Gana-sanghas were ruled by British governors.",
+        "Magadha had no iron tools or tax officers.",
+        "Gana-sanghas outlawed all assemblies."
+      ],
+      "answer": "A gana-sangha was governed by a collective assembly of clan chiefs debating decisions together, whereas Magadha concentrated hereditary authority in a single king.",
+      "explanation": "Early Buddhist and Jain texts describe collective decision-making in Vajji (Vaishali) and Shakya republics.",
+      "bigSix": "continuity_change",
+      "competencyCode": "NCF-S1.2",
+      "examTags": ["NCF-SE-2026", "Secondary-Stage"]
+    },
+    {
+      "id": "rc-c9p1c5-02",
+      "prompt": "Why does the single rock boulder at Girnar (Junagadh) hold exceptional value for historians studying ancient Indian governance?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "It preserves Ashokan Prakrit edicts alongside Saka ruler Rudradaman's 150 CE Sanskrit inscription and Skandagupta's 455 CE record of repairing Sudarshana Lake.",
+        "It lists every Mughal zamindar in Bengal.",
+        "It contains Mesopotamian cuneiform treaties.",
+        "It was carved by Chhatrapati Shivaji Maharaj in 1674."
+      ],
+      "answer": "It preserves Ashokan Prakrit edicts alongside Saka ruler Rudradaman's 150 CE Sanskrit inscription and Skandagupta's 455 CE record of repairing Sudarshana Lake.",
+      "explanation": "One boulder spans seven centuries of Mauryan, Saka, and Gupta public administration and hydraulic care.",
+      "bigSix": "evidence",
+      "competencyCode": "NCF-S1.2",
+      "examTags": ["NCF-SE-2026", "Secondary-Stage"]
+    },
+    {
+      "id": "rc-c9p1c5-03",
+      "prompt": "Order these events chronologically from earliest to latest: (I) Ashoka's Kalinga Edict, (II) Peak Indo-Roman trade at Arikamedu, (III) Uttaramerur Sabha inscriptions of Parantaka I, (IV) Foundation of Nalanda Mahavihara under Kumaragupta I.",
+      "questionType": "chronology",
+      "difficulty": "standard",
+      "options": [
+        "I -> II -> IV -> III",
+        "II -> I -> IV -> III",
+        "I -> IV -> II -> III",
+        "IV -> I -> II -> III"
+      ],
+      "answer": "I -> II -> IV -> III",
+      "explanation": "Kalinga occurred c. 261 BCE, Arikamedu peaked c. 1st c. BCE–2nd c. CE, Nalanda was founded in the 5th c. CE, and Uttaramerur inscriptions date to 919–921 CE.",
+      "bigSix": "continuity_change",
+      "competencyCode": "NCF-S1.2",
+      "examTags": ["NCF-SE-2026"]
+    },
+    {
+      "id": "rc-c9p1c5-04",
+      "prompt": "Assertion (A): Tax-free land grants (agraharas) and subordinate samanta lineages became prominent from the Gupta and post-Gupta centuries onward. Reason (R): Granting village revenue rights to religious institutions and regional lords helped clear new farmland while decentralising imperial authority.",
+      "questionType": "assertion_reason",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "answer": "Both A and R are true, and R is the correct explanation of A.",
+      "explanation": "Copper-plate agrahara grants simultaneously expanded agrarian settlement and nurtured semi-autonomous regional samantas.",
+      "bigSix": "cause_consequence",
+      "competencyCode": "SEIXAS-CAUSE",
+      "examTags": ["Secondary-Stage"]
+    },
+    {
+      "id": "rc-c9p1c5-05",
+      "prompt": "Why must historians read Harishena's Prayaga Prashasti alongside Gupta gold dinars and archaeological sites rather than taking every poetic phrase literally?",
+      "questionType": "source_inference",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "A prashasti is a royal praise composition designed to glorify the patron king, so cross-checking coins and ruins confirms actual territory and limits.",
+        "Prashastis were always written by enemy kings to mock rulers.",
+        "Harishena wrote in modern English prose.",
+        "Gold dinars prove Gupta kings banned poetry and music."
+      ],
+      "answer": "A prashasti is a royal praise composition designed to glorify the patron king, so cross-checking coins and ruins confirms actual territory and limits.",
+      "explanation": "Source criticism separates panegyric rhetoric from verifiable administrative control.",
+      "bigSix": "evidence",
+      "competencyCode": "SEIXAS-CAUSE",
+      "examTags": ["Secondary-Stage"]
+    },
+    {
+      "id": "rc-c9p1c5-06",
+      "prompt": "Which Coromandel coast port near Puducherry yielded Roman Dressel 2-4 amphora sherds alongside Sangam-era bead and textile dyeing vats?",
+      "questionType": "map_identification",
+      "difficulty": "standard",
+      "options": [
+        "Arikamedu",
+        "Kannauj",
+        "Nalanda",
+        "Girnar"
+      ],
+      "answer": "Arikamedu",
+      "explanation": "Excavations at Arikamedu (Poduke) uncovered Mediterranean amphorae and Arretine ware confirming Indo-Roman sea trade.",
+      "bigSix": "evidence",
+      "competencyCode": "NCF-S1.2",
+      "examTags": ["NCF-SE-2026"]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "chapterId": "c6-ch04-timeline-sources",
+  "cards": [
+    {
+      "id": "rc-c6-ts-01",
+      "prompt": "Which date happened earlier in history: 1500 BCE or 500 BCE?",
+      "questionType": "chronology",
+      "difficulty": "standard",
+      "options": ["1500 BCE", "500 BCE", "Both occurred in the same century", "Cannot be compared without CE dates"],
+      "answer": "1500 BCE",
+      "explanation": "Before Common Era (BCE) years count backward from 1 CE, so 1500 BCE is 1,000 years earlier than 500 BCE.",
+      "bigSix": "continuity_change",
+      "competencyCode": "NCF-C1.1",
+      "examTags": ["NCF-Class-6"]
+    },
+    {
+      "id": "rc-c6-ts-02",
+      "prompt": "How many years separate 1 BCE and 1 CE on the Gregorian historical timeline?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": ["1 year (there is no Year 0)", "2 years (Year 0 sits in between)", "100 years", "10 years"],
+      "answer": "1 year (there is no Year 0)",
+      "explanation": "The historical BCE/CE calendar jumps directly from 1 BCE to 1 CE without a Year 0.",
+      "bigSix": "evidence",
+      "competencyCode": "NCF-C1.1",
+      "examTags": ["NCF-Class-6"]
+    },
+    {
+      "id": "rc-c6-ts-03",
+      "prompt": "Which 1837 breakthrough unlocked Emperor Ashoka's rock and pillar edicts across India?",
+      "questionType": "source_inference",
+      "difficulty": "standard",
+      "options": [
+        "James Prinsep deciphered the early Brahmi script",
+        "V. S. Wakankar excavated Bhimbetka",
+        "Sir John Marshall mapped Lothal's tidal dockyard",
+        "Hiuen Tsiang translated palm-leaf manuscripts"
+      ],
+      "answer": "James Prinsep deciphered the early Brahmi script",
+      "explanation": "In 1837, James Prinsep unlocked Brahmi characters by matching short votive inscriptions and bilingual coins.",
+      "bigSix": "evidence",
+      "competencyCode": "SEIXAS-EVIDENCE",
+      "examTags": ["NCF-Class-6", "UPSC-Foundation"]
+    },
+    {
+      "id": "rc-c6-ts-04",
+      "prompt": "Where are the UNESCO-listed Bhimbetka quartzite rock shelters located?",
+      "questionType": "map_identification",
+      "difficulty": "standard",
+      "options": ["Vindhya Range, Raisen district (Madhya Pradesh)", "Great Rann of Kutch (Gujarat)", "Kaveri Delta (Tamil Nadu)", "Upper Assam Valley"],
+      "answer": "Vindhya Range, Raisen district (Madhya Pradesh)",
+      "explanation": "Bhimbetka sits in the Vindhyan foothills of Raisen district, Madhya Pradesh (UNESCO WHC #925).",
+      "bigSix": "evidence",
+      "competencyCode": "NCF-C1.1",
+      "examTags": ["NCF-Class-6", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c6-ts-05",
+      "prompt": "Assertion (A): Archaeologists excavate trenches carefully layer by layer rather than digging fast.\nReason (R): Disturbing soil strata destroys the relative chronological context showing which tools or pots came earlier.",
+      "questionType": "assertion_reason",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "answer": "Both A and R are true, and R is the correct explanation of A.",
+      "explanation": "Stratigraphic context links an artifact to its exact occupation floor and adjacent organic samples.",
+      "bigSix": "cause_consequence",
+      "competencyCode": "SEIXAS-EVIDENCE",
+      "examTags": ["UPSC-Foundation"]
+    },
+    {
+      "id": "rc-c6-ts-06",
+      "prompt": "Why do historians cross-check written royal inscriptions with archaeological remains and oral traditions?",
+      "questionType": "source_inference",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Each source carries bias or silence; combining material, written, and oral clues gives a fuller picture of ordinary and elite lives.",
+        "Written inscriptions are always forged while oral stories never change.",
+        "Archaeology only studies coins minted after 1800 CE.",
+        "Oral traditions replace the need for radiocarbon dating."
+      ],
+      "answer": "Each source carries bias or silence; combining material, written, and oral clues gives a fuller picture of ordinary and elite lives.",
+      "explanation": "Corroboration checks official royal claims against everyday pottery, bones, tools, and community memory.",
+      "bigSix": "perspective",
+      "competencyCode": "SEIXAS-EVIDENCE",
+      "examTags": ["UPSC-Foundation"]
+    }
+  ]
+}

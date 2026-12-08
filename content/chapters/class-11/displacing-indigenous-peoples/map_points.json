@@ -1,0 +1,80 @@
+{
+  "chapterId": "c11-t06-displacing-indigenous",
+  "basemap": "world-trade-routes",
+  "center": [-40.0, 20.0],
+  "scale": 190,
+  "points": [
+    {
+      "id": "mp-dis-new-echota",
+      "name": "New Echota, Georgia (Cherokee Capital)",
+      "lat": 34.5408,
+      "lon": -84.9094,
+      "category": "capital",
+      "era": "Cherokee Constitutional Republic",
+      "year": 1828,
+      "description": "Capital of the Cherokee Nation where the bilingual Cherokee Phoenix newspaper launched in 1828 before the 1838 forced removal.",
+      "significance": "Refutes settler myths of unorganised wilderness through printed laws and journalism."
+    },
+    {
+      "id": "mp-dis-tahlequah",
+      "name": "Tahlequah, Oklahoma (Trail of Tears Terminus)",
+      "lat": 35.9154,
+      "lon": -94.9699,
+      "category": "settlement",
+      "era": "1838 Forced Removal",
+      "year": 1838,
+      "description": "Indian Territory endpoint where surviving Cherokee citizens rebuilt schools and government after ~4,000 perished along the Trail of Tears.",
+      "significance": "Memorialises both forced displacement under the 1830 Act and community endurance."
+    },
+    {
+      "id": "mp-dis-ottawa",
+      "name": "Ottawa / First Nations Reserves (Canada)",
+      "lat": 45.4215,
+      "lon": -75.6972,
+      "category": "capital",
+      "era": "1876 Indian Act & 1982 Reform",
+      "year": 1876,
+      "description": "Federal capital that enacted the 1876 Indian Act and later recognised Aboriginal and treaty rights in Section 35 of the 1982 Constitution Act.",
+      "significance": "Traces Canada's arc from residential-school assimilation toward constitutional treaty recognition."
+    },
+    {
+      "id": "mp-dis-botany-bay",
+      "name": "Sydney Cove / Botany Bay (Australia)",
+      "lat": -33.8688,
+      "lon": 151.2093,
+      "category": "port",
+      "era": "Settler Colonisation & Terra Nullius",
+      "year": 1788,
+      "description": "Site of the 1788 British penal settlement claiming Eora Country under the legal fiction of terra nullius.",
+      "significance": "Anchor for examining pastoral frontier expansion and Aboriginal land stewardship."
+    },
+    {
+      "id": "mp-dis-mer-island",
+      "name": "Mer (Murray Island), Torres Strait",
+      "lat": -9.9167,
+      "lon": 144.05,
+      "category": "settlement",
+      "era": "Mabo Legal Victory (1992)",
+      "year": 1992,
+      "description": "Home of Eddie Koiki Mabo whose ten-year lawsuit overturned terra nullius in Mabo v. Queensland (No 2), establishing Native Title.",
+      "plateId": "europe-1848-charter",
+      "significance": "Historic 1992 judicial recognition of Indigenous Australian land rights."
+    }
+  ],
+  "routes": [
+    {
+      "id": "rt-dis-trail-of-tears",
+      "name": "1838 Cherokee Removal Corridor (Georgia to Oklahoma)",
+      "kind": "overland",
+      "coordinates": [
+        [-84.9094, 34.5408],
+        [-85.3097, 35.0456],
+        [-89.5181, 37.3059],
+        [-94.9699, 35.9154]
+      ],
+      "era": "1838–1839 CE",
+      "commodities": ["Forced Relocation Testimony", "Cherokee Legal Records"],
+      "description": "Overland and river corridor along which ~15,000 Cherokee citizens were marched westward under the 1830 Indian Removal Act."
+    }
+  ]
+}

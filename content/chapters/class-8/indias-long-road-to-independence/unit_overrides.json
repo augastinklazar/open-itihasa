@@ -1,0 +1,194 @@
+{
+  "chapterId": "c8-p2-ch02-long-road-independence",
+  "sparkHook": "From 1885 assemblies to Dandi's salt pans, Quit India, and the 1949 Constitution, how did citizens transform colonial subjects into a republic?",
+  "eraTag": "1885–1950 CE",
+  "crossLinks": [
+    {
+      "chapterId": "c8-p1-ch04-colonial-era",
+      "grade": 8,
+      "slug": "colonial-era-in-india",
+      "title": "The Colonial Era in India",
+      "relation": "Traces how pre-1858 economic extraction and rebellions fed modern nationalism."
+    },
+    {
+      "chapterId": "c10-ch02-nationalism-india",
+      "grade": 10,
+      "slug": "nationalism-in-india",
+      "title": "Nationalism in India",
+      "relation": "Deepens CBSE Board Map practice across Champaran, Amritsar, Dandi, and Congress sessions."
+    }
+  ],
+  "timeGlitches": [
+    {
+      "id": "c8p2c2-tg-01",
+      "statement": "In March 1930, Mahatma Gandhi travelled 385 kilometres from Sabarmati to Dandi by electric bullet train.",
+      "glitchToken": "by electric bullet train",
+      "correction": "Gandhi and 78 initial marchers walked on foot for 24 days, holding village assemblies every evening.",
+      "eraLabel": "1930 CE",
+      "takeaway": "Walking 385 km on foot over 24 days let villagers along the route join the peaceful march.",
+      "examFact": "The Dandi March ran from 12 March to 6 April 1930 against the 1882 Salt Act.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c8p2c2-tg-02",
+      "statement": "In November 1949, Prem Behari Narain Raizada laser-printed the Constitution of India using digital type.",
+      "glitchToken": "laser-printed",
+      "correction": "Raizada hand-calligraphed the English Constitution in flowing italic script while Nandalal Bose led border artwork.",
+      "eraLabel": "1949 CE",
+      "takeaway": "The original 1949 Constitution was hand-calligraphed and illuminated as a living cultural heirloom.",
+      "examFact": "Vasant Krishan Vaidya calligraphed the Hindi manuscript; both volumes reside in Parliament Library.",
+      "bigSixTag": "evidence"
+    }
+  ],
+  "dominoChains": [
+    {
+      "id": "c8p2c2-dc-01",
+      "title": "From Lahore Pledge to Coastal Salt",
+      "cause": "December 1929 Lahore Congress declares Purna Swaraj",
+      "catalyst": "Gandhi walks 385 km to break the Salt Act at Dandi",
+      "consequence": "Villagers, women, and coastal regions join nationwide Civil Disobedience",
+      "distractors": [
+        "Colonial officials abolish all salt taxes in January 1930",
+        "Nationalist leaders dissolve the Indian National Congress"
+      ],
+      "takeaway": "A simple kitchen necessity turned Purna Swaraj from a resolution into mass civic action.",
+      "examFact": "Parallel salt satyagrahas followed immediately in Vedaranyam (Tamil Nadu), Malabar, and coastal Odisha.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c8p2c2-dc-02",
+      "title": "From Mass Struggle to Constitutional Rights",
+      "cause": "Quit India, Prati Sarkars, and 1946 strikes end British legitimacy",
+      "catalyst": "Constituent Assembly deliberates 165 days across 11 sessions",
+      "consequence": "India becomes a Sovereign Democratic Republic with universal suffrage",
+      "distractors": [
+        "The Rowlatt Act becomes the opening clause of the Preamble",
+        "Voting remains restricted solely to European merchants"
+      ],
+      "takeaway": "Decades of protest culminated in written Fundamental Rights and equal adult voting in 1950.",
+      "examFact": "Adopted on 26 November 1949 and enforced on 26 January 1950, honouring the 1930 Independence pledge.",
+      "bigSixTag": "significance"
+    }
+  ],
+  "meanwhileWorld": [
+    {
+      "id": "c8p2c2-mw-01",
+      "anchorTitle": "Dandi Salt March & Civil Disobedience",
+      "anchorYearLabel": "1930 CE",
+      "anchorRegion": "Gujarat & India",
+      "prompt": "In 1930, as Indians defied the Salt Act peacefully, what gripped global economies?",
+      "contemporaryMatch": "The Great Depression slashes farm prices and livelihoods worldwide",
+      "distractors": [
+        "Emperor Ashoka carves Rock Edict XIII at Kalinga",
+        "Akbar introduces the 1580 Dahsala revenue schedule",
+        "Gutenberg prints the 42-line Mainz Bible"
+      ],
+      "takeaway": "Falling crop prices during the 1930s Great Depression heightened rural anger against fixed colonial taxes.",
+      "examFact": "Peasant no-tax campaigns in UP and Gujarat intersected directly with 1930s agricultural price crashes.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c8p2c2-mw-02",
+      "anchorTitle": "Adoption of the Constitution of India",
+      "anchorYearLabel": "1946–1949 CE",
+      "anchorRegion": "New Delhi",
+      "prompt": "While India's Constituent Assembly drafted Fundamental Rights (1946–49), what milestone occurred globally in 1948?",
+      "contemporaryMatch": "The United Nations adopts the Universal Declaration of Human Rights",
+      "distractors": [
+        "The Marathas construct Sindhudurg sea fort",
+        "Uruk priests record barley rations on clay",
+        "The East India Company gains Bengal Diwani"
+      ],
+      "takeaway": "Post-war global human rights charters and India's Fundamental Rights shared an anti-colonial democratic horizon.",
+      "examFact": "Indian delegates including Hansa Mehta helped shape inclusive wording in the 1948 UN Declaration.",
+      "bigSixTag": "ethical_dimension"
+    }
+  ],
+  "broadsheetForges": [
+    {
+      "id": "c8p2c2-bf-01",
+      "prompt": "Assemble the 6 April 1930 dispatch from Dandi on the Gujarat coast.",
+      "correctHeadline": "24-Day Sabarmati March Culminates in Coastal Salt Satyagraha at Dandi",
+      "correctLocation": "Dandi Coast, Gujarat",
+      "correctQuote": "Natural brine crystals defy the 1882 Salt Monopoly without violence.",
+      "headlineDistractors": [
+        "Todar Mal Replaces Survey Ropes with Bamboo Jaribs",
+        "Parliament Passes 1700 Calico Import Ban"
+      ],
+      "locationDistractors": [
+        "Raigad Fort, Western Ghats",
+        "Nalanda Mahavihara, Bihar"
+      ],
+      "quoteDistractors": [
+        "Ten-year price averages fix cash dasturs.",
+        "Steatite unicorn seals stamp Indus trade bales."
+      ],
+      "takeaway": "Dandi's coastal salt pan became the clearest symbol of non-violent mass defiance in 1930.",
+      "examFact": "78 initial ashram marchers grew into thousands along the 385 km route.",
+      "bigSixTag": "significance"
+    },
+    {
+      "id": "c8p2c2-bf-02",
+      "prompt": "Assemble the 26 November 1949 Constituent Assembly record from New Delhi.",
+      "correctHeadline": "Constituent Assembly Adopts Constitution Guaranteeing Equal Citizen Rights",
+      "correctLocation": "Constitution Hall, New Delhi",
+      "correctQuote": "We, the People resolve to secure Justice, Liberty, Equality, and Fraternity.",
+      "headlineDistractors": [
+        "East India Company Acquires Diwani of Bengal",
+        "Babur Wins First Battle of Panipat"
+      ],
+      "locationDistractors": [
+        "Azamgarh, Purvanchal",
+        "Hampi Lotus Mahal, Karnataka"
+      ],
+      "quoteDistractors": [
+        "Zamindars must pay fixed jama before sunset.",
+        "Ghurabs patrol shallow Konkan reefs."
+      ],
+      "takeaway": "The 1949 Constitution grounded Indian democracy in citizen-led sovereignty and universal suffrage.",
+      "examFact": "Dr. B.R. Ambedkar chaired the Drafting Committee; Dr. Rajendra Prasad presided over the Assembly.",
+      "bigSixTag": "ethical_dimension"
+    }
+  ],
+  "dilemmaCards": [
+    {
+      "id": "c8p2c2-dil-01",
+      "roleTitle": "Swadeshi Archivist (1906 CE)",
+      "scenario": "You are documenting the Swadeshi movement in Bengal. Will you record only political speeches or include handloom cooperatives and schools?",
+      "leftChoice": "Archive Swadeshi schools, handloom accounts, and vernacular songs",
+      "rightChoice": "Record only Calcutta Governor speeches",
+      "leftEffects": { "legitimacy": 15, "treasury": 4, "stability": 14 },
+      "rightEffects": { "legitimacy": -14, "treasury": 0, "stability": -10 },
+      "historicalPath": "left",
+      "takeaway": "Swadeshi built constructive institutions—national colleges, artisan guilds, and indigenous enterprise.",
+      "examFact": "The 1905 Partition of Bengal spurred Boycott and Atmashakti (self-reliance) campaigns.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c8p2c2-dil-02",
+      "roleTitle": "1930 Satyagraha Correspondent",
+      "scenario": "Censors tighten telegrams during Civil Disobedience. How should your weekly bulletin describe coastal protests?",
+      "leftChoice": "Report verified crowd discipline, women picketers, and salt-pan locations",
+      "rightChoice": "Exaggerate numbers without verifying coastal dispatches",
+      "leftEffects": { "legitimacy": 16, "treasury": 0, "stability": 14 },
+      "rightEffects": { "legitimacy": -16, "treasury": 0, "stability": -12 },
+      "historicalPath": "left",
+      "takeaway": "Accurate journalism during 1930 won moral credibility for non-violent Satyagraha globally.",
+      "examFact": "Verified press dispatches from Dandi and Dharasana drew international scrutiny to colonial force.",
+      "bigSixTag": "ethical_dimension"
+    },
+    {
+      "id": "c8p2c2-dil-03",
+      "roleTitle": "Constituent Assembly Member (1948 CE)",
+      "scenario": "Amid post-Partition refugee distress, some officials suggest delaying voting rights with literacy or property tests.",
+      "leftChoice": "Enact universal adult suffrage immediately for every adult citizen",
+      "rightChoice": "Restrict voting strictly to property taxpayers",
+      "leftEffects": { "legitimacy": 18, "treasury": 0, "stability": 15 },
+      "rightEffects": { "legitimacy": -18, "treasury": 0, "stability": -14 },
+      "historicalPath": "left",
+      "takeaway": "Adopting universal adult suffrage from Day One made India's republic genuinely inclusive.",
+      "examFact": "Article 326 established adult suffrage without property, gender, or literacy barriers.",
+      "bigSixTag": "significance"
+    }
+  ]
+}

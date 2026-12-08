@@ -1,0 +1,100 @@
+{
+  "chapterId": "c11-t02-empire-three-continents",
+  "events": [
+    {
+      "id": "ev-rom-27bce",
+      "year": -27,
+      "yearLabel": "27 BCE",
+      "title": "Augustus Establishes the Principate",
+      "summary": "Octavian receives the title Augustus, ruling as 'First Citizen' (Princeps) while retaining republican forms and commanding the army.",
+      "region": "Rome & Mediterranean",
+      "bigSix": ["significance", "cause_consequence"]
+    },
+    {
+      "id": "ev-rom-100ce",
+      "year": 100,
+      "yearLabel": "c. 70–117 CE",
+      "title": "High Empire Trade & Vindolanda Frontier Letters",
+      "summary": "Dressel 2-4 amphorae reach Arikamedu and Monte Testaccio grows while soldiers and families write ink tablets at Vindolanda.",
+      "region": "Britain to India",
+      "bigSix": ["evidence", "significance"],
+      "plateId": "roman-amphora-mediterranean"
+    },
+    {
+      "id": "ev-rom-212ce",
+      "year": 212,
+      "yearLabel": "212 CE",
+      "title": "Constitutio Antoniniana (Edict of Caracalla)",
+      "summary": "Extends Roman citizenship to nearly all free inhabitants across provinces, broadening tax revenues and civic identity.",
+      "region": "Pan-Mediterranean",
+      "bigSix": ["continuity_change", "cause_consequence"]
+    },
+    {
+      "id": "ev-rom-235ce",
+      "year": 235,
+      "yearLabel": "235–284 CE",
+      "title": "Crisis of the Third Century",
+      "summary": "Rapid turnover of twenty-five emperors, Sasanian wars, Germanic raids, and silver denarius debasement strain imperial administration.",
+      "region": "Roman Frontiers",
+      "bigSix": ["cause_consequence", "continuity_change"]
+    },
+    {
+      "id": "ev-rom-312ce",
+      "year": 312,
+      "yearLabel": "c. 312–330 CE",
+      "title": "Constantine's Gold Solidus & Constantinople",
+      "summary": "Following Diocletian's Tetrarchy, Constantine introduces the pure 4.5 g gold solidus and inaugurates Constantinople as eastern capital.",
+      "region": "Eastern Mediterranean",
+      "bigSix": ["significance", "continuity_change"]
+    },
+    {
+      "id": "ev-rom-527ce",
+      "year": 527,
+      "yearLabel": "527–565 CE",
+      "title": "Justinian's Law Code & Late Antiquity",
+      "summary": "Eastern Emperor Justinian codifies Roman civil law (Corpus Juris Civilis) and builds Hagia Sophia even as western provinces transform.",
+      "region": "Constantinople",
+      "bigSix": ["continuity_change", "significance"]
+    }
+  ],
+  "motifMatches": [
+    {
+      "id": "mm-rom-01",
+      "prompt": "Match the Roman coin or artifact to what it tells historians",
+      "leftItem": "Gold Solidus (Constantine, c. 312 CE)",
+      "rightItem": "4.5-gram pure gold standard that outlasted third-century silver inflation",
+      "eraLabel": "4th–7th c. CE",
+      "explanation": "Whereas the silver denarius collapsed during the Crisis of the Third Century, the gold solidus anchored Late Antique trade."
+    },
+    {
+      "id": "mm-rom-02",
+      "prompt": "Match the archaeological site to its primary-source evidence",
+      "leftItem": "Monte Testaccio (Rome)",
+      "rightItem": "Artificial mound of ~53 million discarded olive-oil amphorae proving massive urban imports",
+      "eraLabel": "1st–3rd c. CE",
+      "explanation": "Painted tituli picti inscriptions on Monte Testaccio shards identify Spanish and North African producers and customs weights."
+    }
+  ],
+  "continuityCards": [
+    {
+      "id": "cc-rom-01",
+      "theme": "City-Based Provincial Governance",
+      "statement": "Unlike Rome's western collapse in the 5th century, urban administration, Roman law, and gold coinage continued thriving in Constantinople.",
+      "classification": "continuity",
+      "periodStart": "330 CE",
+      "periodEnd": "630 CE",
+      "evidence": "Justinian's Corpus Juris Civilis and eastern Mediterranean trade cities remained vibrant into the 7th century.",
+      "bigSix": "continuity_change"
+    },
+    {
+      "id": "cc-rom-02",
+      "theme": "Silver Denarius to Gold Solidus Shift",
+      "statement": "Exhaustion of Spanish silver mines and 3rd-century wars forced Rome to abandon silver-based currency for Constantine's gold solidus.",
+      "classification": "change",
+      "periodStart": "27 BCE",
+      "periodEnd": "330 CE",
+      "evidence": "Denarius silver purity fell sharply after 235 CE before Constantine stabilised taxes in gold.",
+      "bigSix": "cause_consequence"
+    }
+  ]
+}

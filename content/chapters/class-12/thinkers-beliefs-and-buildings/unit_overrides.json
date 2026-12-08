@@ -1,0 +1,194 @@
+{
+  "chapterId": "c12-t04-thinkers-beliefs-buildings",
+  "sparkHook": "Why did Amaravati's carved marble slabs end up scattered across London and Chennai—while Sanchi's great stone gateways still stand in Madhya Pradesh?",
+  "eraTag": "c. 600 BCE–600 CE & Conservation",
+  "crossLinks": [
+    {
+      "chapterId": "c12-t02-kings-farmers-towns",
+      "grade": 12,
+      "slug": "kings-farmers-and-towns",
+      "title": "Kings, Farmers and Towns",
+      "relation": "Shows how Sanchi's short Brahmi 'danam' donor lines helped James Prinsep crack ancient Indian scripts."
+    },
+    {
+      "chapterId": "c7-p1-ch05-rise-of-empires",
+      "grade": 7,
+      "slug": "rise-of-empires",
+      "title": "The Rise of Empires",
+      "relation": "Connects Ashokan patronage of Barabar caves, Sarnath, and early stupa cores to later Satavahana expansions."
+    }
+  ],
+  "timeGlitches": [
+    {
+      "id": "c12-tbb-tg-01",
+      "statement": "In 1868, Shahjehan Begum of Bhopal preserved Sanchi Stupa's sandstone gateways by wrapping them in vulcanised synthetic polymer sheets.",
+      "glitchToken": "vulcanised synthetic polymer sheets",
+      "correction": "The Begums funded site upkeep, blocked removal of originals, and gave European museums plaster casts instead.",
+      "eraLabel": "1868–1919 CE",
+      "takeaway": "Shahjehan Begum and Sultan Jehan Begum saved Sanchi through plaster-cast diplomacy and museum patronage.",
+      "examFact": "John Marshall dedicated his 3-volume Monuments of Sanchi (1940) to Sultan Jehan Begum.",
+      "bigSixTag": "significance"
+    },
+    {
+      "id": "c12-tbb-tg-02",
+      "statement": "Early Buddhist artists at Sanchi photographed Siddhartha Gautama under the Bodhi tree instead of carving statues.",
+      "glitchToken": "photographed",
+      "correction": "Early Sanchi sculptors used carved stone aniconic emblems—an empty seat, Bodhi tree, footprints, or Dharmachakra wheel.",
+      "eraLabel": "c. 1st Century BCE",
+      "takeaway": "Early stupa panels honoured the Buddha symbolically before anthropomorphic Mahayana Buddha statues became common.",
+      "examFact": "Three key aniconic symbols: Bodhi tree/seat (Enlightenment), Dharmachakra (First Sermon), Stupa (Mahaparinibbana).",
+      "bigSixTag": "evidence"
+    }
+  ],
+  "dominoChains": [
+    {
+      "id": "c12-tbb-dc-01",
+      "title": "How Sanchi Survived While Amaravati Dispersed",
+      "cause": "Early 19th-century officials remove Amaravati marbles without local protection",
+      "catalyst": "H.H. Cole and Bhopal's Begums champion in-situ heritage conservation",
+      "consequence": "Sanchi's original Toranas remain standing while museums receive plaster casts",
+      "distractors": [
+        "Vidisha ivory-carvers dismantle Sanchi's northern gate",
+        "UNESCO destroys all regional plaster casts in 1900"
+      ],
+      "takeaway": "Princely patronage in Bhopal prevented Sanchi from suffering Amaravati's dispersal.",
+      "examFact": "Colin Mackenzie first sketched Amaravati in 1797; Walter Elliot removed slabs in 1854.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c12-tbb-dc-02",
+      "title": "From Kutagarashalas to Puranic & Mahayana Art",
+      "cause": "6th-century BCE thinkers debate sacrifice, karma, ahimsa, and liberation",
+      "catalyst": "Monastic orders and lay guilds fund stupas, rock caves, and scriptures",
+      "consequence": "Devotional Mahayana Bodhisattvas and Puranic garbhagriha temples flourish",
+      "distractors": [
+        "All sculptural art ends permanently across India after 100 BCE",
+        "Shalabhanjika figures are erased from every stone monument"
+      ],
+      "takeaway": "Philosophical debates matured into diverse architectural and sculptural traditions across a millennium.",
+      "examFact": "Ellora's Kailasanatha (8th c. CE) represents the pinnacle of monolithic top-down rock-cut architecture.",
+      "bigSixTag": "continuity_change"
+    }
+  ],
+  "meanwhileWorld": [
+    {
+      "id": "c12-tbb-mw-01",
+      "anchorTitle": "Sanchi Torana Gateways Carved by Vidisha Guilds",
+      "anchorYearLabel": "c. 100 BCE–50 CE",
+      "anchorRegion": "Central India",
+      "prompt": "Around 50 BCE–50 CE, as Vidisha artisans carved Sanchi's gateways, what connected Rome and Tamilakam?",
+      "contemporaryMatch": "Mediterranean ships carried Dressel 2–4 wine amphorae and Roman gold toward Muziris and Arikamedu",
+      "distractors": [
+        "Abu'l Fazl compiled Akbar's Ain-i-Akbari revenue tables",
+        "Santhal villagers cleared Damin-i-Koh foothills",
+        "Usha Mehta broadcast underground Congress Radio in Bombay"
+      ],
+      "takeaway": "Sanchi's collective merchant-and-artisan patronage unfolded during flourishing Indo-Mediterranean trade.",
+      "examFact": "An inscription on Sanchi's southern gateway credits ivory-workers of nearby Vidisha.",
+      "bigSixTag": "significance"
+    },
+    {
+      "id": "c12-tbb-mw-02",
+      "anchorTitle": "Sultan Jehan Begum Funds Sanchi Conservation & Museum",
+      "anchorYearLabel": "1912–1919 CE",
+      "anchorRegion": "Bhopal State, India",
+      "prompt": "Between 1912 and 1919, while Sultan Jehan Begum funded Marshall's Sanchi restoration, what swept Indian politics?",
+      "contemporaryMatch": "Gandhi returned from South Africa (1915) and led Champaran, Kheda, and Rowlatt protests (1917–19)",
+      "distractors": [
+        "Mauryan workers polished Barabar caves for Ajivika monks",
+        "Al-Biruni studied Sanskrit texts in Khwarizm and Punjab",
+        "Lord Cornwallis enacted the 1793 Permanent Settlement"
+      ],
+      "takeaway": "Sanchi's modern archaeological publication took shape right as mass Indian nationalism emerged.",
+      "examFact": "John Marshall lived in the guest house funded by Sultan Jehan Begum while authoring his Sanchi study.",
+      "bigSixTag": "continuity_change"
+    }
+  ],
+  "broadsheetForges": [
+    {
+      "id": "c12-tbb-bf-01",
+      "prompt": "Assemble the 1919 Bhopal heritage report on Sanchi Stupa.",
+      "correctHeadline": "Begums of Bhopal Safeguard Original Sanchi Gateways In Situ",
+      "correctLocation": "Sanchi, Bhopal State (Madhya Pradesh)",
+      "correctQuote": "Plaster casts satisfy distant museums while ancient stonework stays where pilgrims built it.",
+      "headlineDistractors": [
+        "Poona Plates Confirm Vakataka Royal Land Grant",
+        "Fifth Report Critiques Bengal Zamindar Auctions"
+      ],
+      "locationDistractors": [
+        "Hastinapur, Meerut District",
+        "Arikamedu, Coromandel Coast"
+      ],
+      "quoteDistractors": [
+        "Nickel trace tests matched copper ingots to Oman.",
+        "Ten-year price averages fixed cash dastur rates."
+      ],
+      "takeaway": "In-situ conservation preserved Sanchi's architectural integrity for future UNESCO listing.",
+      "examFact": "UNESCO inscribed the Buddhist Monuments at Sanchi as World Heritage Site #524 in 1989.",
+      "bigSixTag": "significance"
+    },
+    {
+      "id": "c12-tbb-bf-02",
+      "prompt": "Assemble the Sanchi sculptural survey report.",
+      "correctHeadline": "Aniconic Symbols and Shalabhanjika Brackets Frame Stupa No. 1",
+      "correctLocation": "Vidisha–Sanchi Corridor, Madhya Pradesh",
+      "correctQuote": "Empty seats, Bodhi trees, and wheels express enlightenment alongside folk auspicious art.",
+      "headlineDistractors": [
+        "Abdur Razzaq Surveys Seven Walls of Vijayanagara",
+        "Azamgarh Proclamation Calls for Interfaith Unity"
+      ],
+      "locationDistractors": [
+        "Barout Pargana, Uttar Pradesh",
+        "Mainz, Germany"
+      ],
+      "quoteDistractors": [
+        "Bigha-i-Ilahi rods measured fertile Polaj soils.",
+        "Congress Radio aired bulletins across Bombay."
+      ],
+      "takeaway": "Matching stone carvings with Pali texts prevented misreading Sanchi's folk and Buddhist symbols.",
+      "examFact": "James Fergusson initially misread Sanchi as a centre of tree and serpent worship before textual cross-checks.",
+      "bigSixTag": "evidence"
+    }
+  ],
+  "dilemmaCards": [
+    {
+      "id": "c12-tbb-dil-01",
+      "roleTitle": "Ruler of Bhopal State (1868)",
+      "scenario": "French and British curators ask to remove Sanchi's intact sandstone Torana gateway for display in Europe. How do you respond?",
+      "leftChoice": "Keep originals in situ, send plaster casts, and fund local conservation",
+      "rightChoice": "Let foreign ships dismantle and export the original carved stone arches",
+      "leftEffects": { "legitimacy": 20, "treasury": -10, "stability": 15 },
+      "rightEffects": { "legitimacy": -20, "treasury": 10, "stability": -15 },
+      "historicalPath": "left",
+      "takeaway": "Bhopal's Begums proved local heritage stewardship could satisfy scholarship without uprooting monuments.",
+      "examFact": "H.H. Cole wrote in the 1880s that museums ought to collect plaster casts while leaving originals on site.",
+      "bigSixTag": "ethical_dimension"
+    },
+    {
+      "id": "c12-tbb-dil-02",
+      "roleTitle": "Art Historian Comparing Sanchi & Amaravati",
+      "scenario": "You spot a tree-nymph Shalabhanjika bracket on Sanchi's Buddhist gateway. Do you dismiss it as out-of-place pagan decoration?",
+      "leftChoice": "Dismiss it as irrelevant error by careless stonemasons",
+      "rightChoice": "Explain how early Buddhism welcomed auspicious popular symbols into stupas",
+      "leftEffects": { "legitimacy": -15, "treasury": 0, "stability": -10 },
+      "rightEffects": { "legitimacy": 16, "treasury": 5, "stability": 14 },
+      "historicalPath": "right",
+      "takeaway": "Sacred monuments reflect living cultural exchange rather than isolated doctrinal purity.",
+      "examFact": "Elephants, lotuses, and Gajalakshmi panels similarly enriched Sanchi's gateways.",
+      "bigSixTag": "perspective"
+    },
+    {
+      "id": "c12-tbb-dil-03",
+      "roleTitle": "19th-Century Museum Curator",
+      "scenario": "European visitors puzzle over multi-armed Shiva sculptures from Ellora because they differ from Greek marble statues.",
+      "leftChoice": "Explain symbolic iconography using Sanskrit Puranic texts rather than Greek canons",
+      "rightChoice": "Label Indian sculpture defective whenever it diverges from Greek anatomy",
+      "leftEffects": { "legitimacy": 18, "treasury": 0, "stability": 14 },
+      "rightEffects": { "legitimacy": -18, "treasury": 0, "stability": -14 },
+      "historicalPath": "left",
+      "takeaway": "Understanding art requires reading the cultural and textual traditions that shaped its symbols.",
+      "examFact": "Early critics lacked textual keys; later scholars linked imagery directly to Puranic and Buddhist meanings.",
+      "bigSixTag": "perspective"
+    }
+  ]
+}

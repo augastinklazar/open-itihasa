@@ -1,0 +1,194 @@
+{
+  "chapterId": "c11-t05-changing-cultural-traditions",
+  "sparkHook": "Why did Europe's Renaissance need Arab translations, Venetian pocket books, and 1543 dissections—and why did women scholars still ask who the Renaissance left out?",
+  "eraTag": "14th–17th Century CE",
+  "crossLinks": [
+    {
+      "chapterId": "c11-t04-three-orders",
+      "grade": 11,
+      "slug": "the-three-orders",
+      "title": "The Three Orders",
+      "relation": "Shows how medieval Italian guild towns and universities grew into Renaissance humanist hubs."
+    },
+    {
+      "chapterId": "c10-ch05-print-culture",
+      "grade": 10,
+      "slug": "print-culture-modern-world",
+      "title": "Print Culture and the Modern World",
+      "relation": "Connects Gutenberg's Mainz press and 1517 Reformation tracts to global print revolutions."
+    }
+  ],
+  "timeGlitches": [
+    {
+      "id": "c11-ren-tg-01",
+      "statement": "In 1543, Andreas Vesalius corrected ancient Greek anatomy using MRI hospital scanners at Padua.",
+      "glitchToken": "MRI hospital scanners",
+      "correction": "In 1543, Andreas Vesalius performed hands-on human dissections in Padua and published engraved plates in De humani corporis fabrica.",
+      "eraLabel": "1543 CE",
+      "takeaway": "Vesalius transformed medicine in 1543 through direct human dissection and detailed woodcut engravings.",
+      "examFact": "Both Vesalius's Fabrica and Copernicus's De revolutionibus appeared in the same landmark year, 1543.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c11-ren-tg-02",
+      "statement": "Around 1455 in Mainz, Johann Gutenberg published the 42-line Bible using Chinese pearwood blocks carved by hand.",
+      "glitchToken": "Chinese pearwood blocks carved by hand",
+      "correction": "Gutenberg cast individual movable lead-tin-antimony metal letters, combined with oil ink and an adapted screw press.",
+      "eraLabel": "c. 1455 CE",
+      "takeaway": "Reusable cast metal type enabled European printers to reset pages for new books in hours.",
+      "examFact": "About 180 copies of the 42-line Bible were printed on paper and vellum around 1455.",
+      "bigSixTag": "continuity_change"
+    }
+  ],
+  "dominoChains": [
+    {
+      "id": "c11-ren-dc-01",
+      "title": "From Arabic Translations to Padua Science",
+      "cause": "Baghdad and Iberian scholars preserve and expand Greek science and medicine",
+      "catalyst": "Toledo and Sicilian translators render Ibn Sina, Ibn Rushd, and Ptolemy into Latin",
+      "consequence": "Italian universities train humanists and empirical scientists like Vesalius",
+      "distractors": [
+        "European scholars burn all Greek and Arabic scrolls in 1350",
+        "Florentine merchants ban mathematics and anatomy"
+      ],
+      "takeaway": "Renaissance learning grew out of cross-cultural Mediterranean translation, not European isolation.",
+      "examFact": "Ibn Sina's Canon of Medicine remained a core European medical text into the 16th century.",
+      "bigSixTag": "continuity_change"
+    },
+    {
+      "id": "c11-ren-dc-02",
+      "title": "Movable Type Fuels the 1517 Reformation",
+      "cause": "Martin Luther posts 95 Theses challenging Church indulgences at Wittenberg",
+      "catalyst": "German printers reproduce Luther's pamphlets and vernacular Bibles rapidly",
+      "consequence": "Reform spreads across Europe while prompting Catholic Counter-Reformation reforms",
+      "distractors": [
+        "All European printers switch back to parchment scrolls",
+        "Luther forbids followers from learning to read German"
+      ],
+      "takeaway": "Cheap movable-type pamphlets turned local theological disputes into continent-wide religious movements.",
+      "examFact": "By 1520, hundreds of thousands of Reformation pamphlets circulated across German towns.",
+      "bigSixTag": "cause_consequence"
+    }
+  ],
+  "meanwhileWorld": [
+    {
+      "id": "c11-ren-mw-01",
+      "anchorTitle": "Gutenberg's 42-Line Folio Press",
+      "anchorYearLabel": "c. 1455 CE",
+      "anchorRegion": "Mainz, Rhine Valley",
+      "prompt": "Around 1455, when Gutenberg printed in Mainz, which Indian poet-weaver's verses were circulating orally across Varanasi?",
+      "contemporaryMatch": "Kabir composes vernacular dohas challenging caste and ritual orthodoxy",
+      "distractors": [
+        "Cowasjee Davar launches Bombay's first steam cotton mill",
+        "Mahatma Gandhi leads the 1930 Dandi Salt March",
+        "Uruk scribes invent proto-cuneiform tablets"
+      ],
+      "takeaway": "While Gutenberg launched European metal print, Kabir and Bhakti poets democratised vernacular thought orally across India.",
+      "examFact": "Kabir's oral compositions were later compiled into the Bijak, Adi Granth (1604), and Panchvani.",
+      "bigSixTag": "perspective"
+    },
+    {
+      "id": "c11-ren-mw-02",
+      "anchorTitle": "Copernicus & Vesalius's Scientific Watershed",
+      "anchorYearLabel": "1543 CE",
+      "anchorRegion": "Nuremberg & Basel",
+      "prompt": "In 1543 CE, as Copernicus and Vesalius published in Europe, who ruled northern India from Delhi?",
+      "contemporaryMatch": "Sher Shah Suri standardises the silver rupiya and rebuilds the Grand Trunk Road",
+      "distractors": [
+        "Augustus creates the Roman Principate",
+        "British Parliament passes the 1721 Calico Act",
+        "Genghis Khan convenes the 1206 quriltai"
+      ],
+      "takeaway": "The 1540s saw revolutionary astronomy and anatomy in Europe alongside major imperial administration in North India.",
+      "examFact": "Within thirteen years of 1543, Portuguese presses also printed the first books in Goa (1556).",
+      "bigSixTag": "significance"
+    }
+  ],
+  "broadsheetForges": [
+    {
+      "id": "c11-ren-bf-01",
+      "prompt": "Assemble the 1543 scientific publication announcement.",
+      "correctHeadline": "Copernicus and Vesalius Challenge Ancient Astronomy and Anatomy",
+      "correctLocation": "Nuremberg & Basel University Presses",
+      "correctQuote": "Heliocentric orbits and human dissections replace blind deference to old dogma.",
+      "headlineDistractors": [
+        "King Philip IV Summons 1302 Estates General",
+        "44 Nations Sign 1944 Bretton Woods Accords"
+      ],
+      "locationDistractors": [
+        "Vindolanda Fort, Northern Britain",
+        "Karakorum Steppe Capital"
+      ],
+      "quoteDistractors": [
+        "Decimal tuman regiments united nomadic steppe clans.",
+        "Clergy and nobles claimed exemption from the taille."
+      ],
+      "takeaway": "1543 stands as the twin launchpad of modern empirical astronomy and anatomical medicine.",
+      "examFact": "Galileo Galilei later faced Inquisition censure in 1633 for defending Copernicus's system.",
+      "bigSixTag": "significance"
+    },
+    {
+      "id": "c11-ren-bf-02",
+      "prompt": "Assemble the 1517 Wittenberg Reformation dispatch.",
+      "correctHeadline": "Luther's Printed Theses Spark Vernacular Debate Over Church Reform",
+      "correctLocation": "Wittenberg, Saxony",
+      "correctQuote": "Translating scripture into German invites ordinary townsfolk to test church claims.",
+      "headlineDistractors": [
+        "Constantine Mints Pure Gold Solidus",
+        "Davar Opens Bombay Steam Cotton Mill"
+      ],
+      "locationDistractors": [
+        "Arikamedu, Coromandel Coast",
+        "Tabriz, Ilkhanid Persia"
+      ],
+      "quoteDistractors": [
+        "Dressel 2-4 wine jars anchored Red Sea cargos.",
+        "Silver paiza tablets secured relay station horses."
+      ],
+      "takeaway": "Cheap printed pamphlets propelled the Reformation far faster than earlier medieval reform movements.",
+      "examFact": "In 1517, Luther's Latin theses were rapidly translated into German and printed across towns.",
+      "bigSixTag": "cause_consequence"
+    }
+  ],
+  "dilemmaCards": [
+    {
+      "id": "c11-ren-dil-01",
+      "roleTitle": "1498 Venetian Publisher (Aldine Press)",
+      "scenario": "Scholars want portable Greek and Latin classics, while wealthy bishops prefer giant illustrated folios. Which format do you pioneer?",
+      "leftChoice": "Cast compact italic type and publish affordable pocket octavos",
+      "rightChoice": "Print only massive chained lectern folios for abbey libraries",
+      "leftEffects": { "legitimacy": 16, "treasury": 12, "stability": 12 },
+      "rightEffects": { "legitimacy": -10, "treasury": -4, "stability": -8 },
+      "historicalPath": "left",
+      "takeaway": "Aldus Manutius's portable octavos democratised classical learning across European students and cities.",
+      "examFact": "Aldus Manutius also invented italic typeface in Venice around 1500–1501.",
+      "bigSixTag": "significance"
+    },
+    {
+      "id": "c11-ren-dil-02",
+      "roleTitle": "1543 Paduan Anatomist",
+      "scenario": "Galen's 2nd-century medical books contradict what your own eyes see during human dissection. How do you publish?",
+      "leftChoice": "Trust direct anatomical observation and print accurate engravings",
+      "rightChoice": "Hide your dissection notes to avoid offending traditional professors",
+      "leftEffects": { "legitimacy": 16, "treasury": 4, "stability": 8 },
+      "rightEffects": { "legitimacy": -16, "treasury": 4, "stability": -10 },
+      "historicalPath": "left",
+      "takeaway": "Vesalius's 1543 Fabrica proved empirical observation outranks ancient textual authority.",
+      "examFact": "Padua's anatomy theatre trained generations of European physicians including William Harvey.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c11-ren-dil-03",
+      "roleTitle": "1500 Humanist Academy Dean",
+      "scenario": "Venetian scholar Cassandra Fedele excels in Latin and Greek oratory, yet statutes bar women from degrees and civic councils. What stance do you record?",
+      "leftChoice": "Document both women's intellectual brilliance and their institutional exclusion",
+      "rightChoice": "Claim Renaissance humanism granted equal public careers to every woman",
+      "leftEffects": { "legitimacy": 15, "treasury": 0, "stability": 10 },
+      "rightEffects": { "legitimacy": -15, "treasury": 2, "stability": -8 },
+      "historicalPath": "left",
+      "takeaway": "Honest history recognises Cassandra Fedele and Isabella d'Este while acknowledging patriarchal limits.",
+      "examFact": "Historian Joan Kelly famously asked: 'Did women have a Renaissance?'",
+      "bigSixTag": "perspective"
+    }
+  ]
+}

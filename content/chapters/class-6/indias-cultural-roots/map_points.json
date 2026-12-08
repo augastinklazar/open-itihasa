@@ -1,0 +1,82 @@
+{
+  "chapterId": "c6-ch07-cultural-roots",
+  "basemap": "india-physical-relief",
+  "center": [81.0, 24.5],
+  "scale": 1450,
+  "points": [
+    {
+      "id": "mp-cr-lumbini",
+      "name": "Lumbini",
+      "lat": 27.4698,
+      "lon": 83.2757,
+      "category": "monument",
+      "era": "6th–3rd Century BCE",
+      "year": -563,
+      "description": "Sacred grove in the Terai plains where Siddhartha Gautama was born; marked later by Ashoka's Rummindei Pillar.",
+      "significance": "UNESCO WHC #666 birthplace of Buddhism."
+    },
+    {
+      "id": "mp-cr-bodhgaya",
+      "name": "Bodh Gaya",
+      "lat": 24.6951,
+      "lon": 84.9914,
+      "category": "monument",
+      "era": "6th Century BCE onward",
+      "year": -528,
+      "description": "Bank of the Niranjana river where Siddhartha Gautama attained awakening beneath the Bodhi tree.",
+      "significance": "UNESCO WHC #1056 Mahabodhi sanctuary."
+    },
+    {
+      "id": "mp-cr-sarnath",
+      "name": "Sarnath (Rishipatana)",
+      "lat": 25.3811,
+      "lon": 83.0214,
+      "category": "monument",
+      "era": "6th–3rd Century BCE",
+      "year": -528,
+      "description": "Deer park near Kashi where the Buddha delivered his first teaching (Dharmachakrapravartana).",
+      "plateId": "vedic-pgw-kashi-jar",
+      "significance": "Birthplace of the Buddhist Sangha."
+    },
+    {
+      "id": "mp-cr-vaishali",
+      "name": "Vaishali (Kundagrama)",
+      "lat": 25.9915,
+      "lon": 85.1286,
+      "category": "settlement",
+      "era": "6th Century BCE",
+      "year": -540,
+      "description": "Vajji confederacy hub associated with Vardhamana Mahavira's birthplace at Kundagrama and early assemblies.",
+      "significance": "Heartland of Jain and Buddhist ethical movements."
+    },
+    {
+      "id": "mp-cr-sanchi",
+      "name": "Sanchi",
+      "lat": 23.4793,
+      "lon": 77.7398,
+      "category": "monument",
+      "era": "3rd Century BCE – 1st Century CE",
+      "year": -100,
+      "description": "Hilltop monastic complex preserving the Great Stupa and four carved sandstone torana gateways.",
+      "plateId": "sanchi-torana",
+      "significance": "UNESCO WHC #524 showcase of guild patronage and Buddhist art."
+    }
+  ],
+  "routes": [
+    {
+      "id": "rt-cr-shramana-circuit",
+      "name": "Ganga–Malwa Philosophical & Monastic Corridor",
+      "kind": "overland",
+      "coordinates": [
+        [83.2757, 27.4698],
+        [85.1286, 25.9915],
+        [84.9914, 24.6951],
+        [83.0214, 25.3811],
+        [77.7398, 23.4793]
+      ],
+      "era": "c. 600 BCE–100 CE",
+      "commodities": ["Pali/Prakrit teachings", "Craft guild donations", "Manuscripts"],
+      "description": "Connects Upanishadic and Shramana hubs across Bihar, UP, Nepal Terai, and Madhya Pradesh."
+    }
+  ]
+}

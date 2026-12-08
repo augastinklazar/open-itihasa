@@ -1,0 +1,99 @@
+{
+  "chapterId": "c10-ch03-making-global-world",
+  "events": [
+    {
+      "id": "ev-gw-silk-road",
+      "year": 200,
+      "yearLabel": "c. 1st c. BCE – 15th c. CE",
+      "title": "Silk Roads & Cowrie Trade Networks",
+      "summary": "Land and sea corridors carry Chinese silk, Indian spices and textiles, Maldivian cowries, and religious traditions across Afro-Eurasia.",
+      "region": "Afro-Eurasia",
+      "bigSix": ["continuity_change", "significance"]
+    },
+    {
+      "id": "ev-gw-1492",
+      "year": 1492,
+      "yearLabel": "1492–1550s CE",
+      "title": "Columbian Exchange & Potosi Silver",
+      "summary": "Biological exchange transfers crops like potatoes and chillies worldwide while smallpox devastates Indigenous Americans and Potosi silver fuels global trade.",
+      "region": "Americas & Global",
+      "bigSix": ["cause_consequence", "evidence"]
+    },
+    {
+      "id": "ev-gw-1846",
+      "year": 1846,
+      "yearLabel": "1846 CE",
+      "title": "Repeal of Britain's Corn Laws",
+      "summary": "Britain opens grain imports, spurring global prairie farming, railway construction, and mass overseas migration.",
+      "region": "Britain & Global Frontiers",
+      "bigSix": ["cause_consequence", "continuity_change"]
+    },
+    {
+      "id": "ev-gw-1890s",
+      "year": 1890,
+      "yearLabel": "1888–1896 CE",
+      "title": "Rinderpest Cattle Plague in Africa",
+      "summary": "Imported infected cattle spark rinderpest killing roughly 90% of East African herds, enabling colonial mine and plantation labour coercion.",
+      "region": "East & Southern Africa",
+      "bigSix": ["cause_consequence", "perspective"]
+    },
+    {
+      "id": "ev-gw-1929",
+      "year": 1929,
+      "yearLabel": "1929–1934 CE",
+      "title": "The Great Depression",
+      "summary": "Global agricultural prices collapse by roughly half; fixed colonial land revenue forces Indian peasants into debt and gold sales.",
+      "region": "Global & Colonial India",
+      "bigSix": ["cause_consequence", "perspective"]
+    },
+    {
+      "id": "ev-gw-1944",
+      "year": 1944,
+      "yearLabel": "July 1944",
+      "title": "Bretton Woods Conference Establishes IMF & World Bank",
+      "summary": "44 Allied nations build pegged exchange rates and post-war reconstruction institutions, later challenged by G-77 nations seeking equitable terms.",
+      "region": "Bretton Woods / Global",
+      "bigSix": ["significance", "continuity_change"]
+    }
+  ],
+  "motifMatches": [
+    {
+      "id": "mm-gw-01",
+      "prompt": "Match the 19th-century global shock to its social consequence",
+      "leftItem": "Rinderpest Cattle Plague (1890s Africa)",
+      "rightItem": "Destroyed 90% of livestock, pushing self-reliant herders into colonial wage labour",
+      "eraLabel": "1890s CE",
+      "explanation": "Colonial administrators monopolised surviving cattle to force Africans onto plantations and gold mines."
+    },
+    {
+      "id": "mm-gw-02",
+      "prompt": "Match the 20th-century institution to its 1944 founding mandate",
+      "leftItem": "International Monetary Fund (IMF)",
+      "rightItem": "Managed external surpluses, deficits, and fixed exchange rates after WWII",
+      "eraLabel": "1944 CE",
+      "explanation": "Created alongside the World Bank (IBRD) at Bretton Woods to prevent 1930s-style currency collapses."
+    }
+  ],
+  "continuityCards": [
+    {
+      "id": "cc-gw-01",
+      "theme": "Everyday Foods as Global History",
+      "statement": "Staples like potatoes, maize, chillies, and tomatoes became daily Indian and European foods only after post-1492 exchanges.",
+      "classification": "change",
+      "periodStart": "1492 CE",
+      "periodEnd": "1800 CE",
+      "evidence": "All four crops originated with Indigenous farmers in the Americas before crossing oceans.",
+      "bigSix": "continuity_change"
+    },
+    {
+      "id": "cc-gw-02",
+      "theme": "Global Flows of Trade, Labour, and Capital",
+      "statement": "World integration repeatedly combined commodity exports, human migration, and capital investment—though on unequal colonial terms.",
+      "classification": "continuity",
+      "periodStart": "1500s CE",
+      "periodEnd": "1990s CE",
+      "evidence": "Compare 16th-century Potosi silver and indentured labour with late-20th-century manufacturing shifts to Asia.",
+      "bigSix": "significance"
+    }
+  ]
+}

@@ -21,9 +21,10 @@
     isSynthesis = false,
   }: Props = $props();
 
-  type SceneComponent = Component<{ beatIndex?: number }>;
+  type SceneComponent = Component<{ beatIndex?: number; slug?: string }>;
 
   const SCENE_LOADERS: Record<string, () => Promise<{ default: SceneComponent }>> = {
+    // 9 Flagship Bespoke Scenes
     'beginnings-of-indian-civilisation': () => import('./HarappaScene.svelte'),
     'rise-of-empires': () => import('./EmpiresScene.svelte'),
     'rise-of-the-marathas': () => import('./MarathaScene.svelte'),
@@ -33,6 +34,55 @@
     'writing-and-city-life': () => import('./MesopotamiaScene.svelte'),
     'bricks-beads-and-bones': () => import('./ArchaeologyScene.svelte'),
     'mahatma-gandhi-nationalist-movement': () => import('./GandhiScene.svelte'),
+
+    // Prehistory, Sacred Geography & Early Cultural Roots (8 chapters)
+    'timeline-and-sources-of-history': () => import('./PrehistorySacredScene.svelte'),
+    'india-that-is-bharat': () => import('./PrehistorySacredScene.svelte'),
+    'indias-cultural-roots': () => import('./PrehistorySacredScene.svelte'),
+    'unity-in-diversity': () => import('./PrehistorySacredScene.svelte'),
+    'how-the-land-becomes-sacred': () => import('./PrehistorySacredScene.svelte'),
+    'early-humans-and-civilisation': () => import('./PrehistorySacredScene.svelte'),
+    'kinship-caste-and-class': () => import('./PrehistorySacredScene.svelte'),
+    'thinkers-beliefs-and-buildings': () => import('./PrehistorySacredScene.svelte'),
+
+    // Classical Polities, Coinage & Maritime Kingdoms (6 chapters)
+    'new-beginnings-cities-and-states': () => import('./ClassicalPolityScene.svelte'),
+    'age-of-reorganisation': () => import('./ClassicalPolityScene.svelte'),
+    'the-gupta-era': () => import('./ClassicalPolityScene.svelte'),
+    'empires-and-kingdoms-6th-10th': () => import('./ClassicalPolityScene.svelte'),
+    'state-and-society-up-to-1000ce': () => import('./ClassicalPolityScene.svelte'),
+    'kings-farmers-and-towns': () => import('./ClassicalPolityScene.svelte'),
+
+    // Medieval Architecture, Bhakti-Sufi, Travellers, Vijayanagara & Mughals (9 chapters)
+    'turning-tides-11th-12th-centuries': () => import('./MedievalDeccanMughalScene.svelte'),
+    'india-a-home-to-many': () => import('./MedievalDeccanMughalScene.svelte'),
+    'reshaping-indias-political-map': () => import('./MedievalDeccanMughalScene.svelte'),
+    'journey-through-indian-architecture': () => import('./MedievalDeccanMughalScene.svelte'),
+    'cultural-currents-13th-17th-centuries': () => import('./MedievalDeccanMughalScene.svelte'),
+    'through-the-eyes-of-travellers': () => import('./MedievalDeccanMughalScene.svelte'),
+    'bhakti-sufi-traditions': () => import('./MedievalDeccanMughalScene.svelte'),
+    'imperial-capital-vijayanagara': () => import('./MedievalDeccanMughalScene.svelte'),
+    'peasants-zamindars-and-the-state': () => import('./MedievalDeccanMughalScene.svelte'),
+
+    // Colonial Era, 1857, Long Road to Independence & Constitution (5 chapters)
+    'colonial-era-in-india': () => import('./ColonialArchiveScene.svelte'),
+    'indias-long-road-to-independence': () => import('./ColonialArchiveScene.svelte'),
+    'colonialism-and-the-countryside': () => import('./ColonialArchiveScene.svelte'),
+    'rebels-and-the-raj': () => import('./ColonialArchiveScene.svelte'),
+    'framing-of-the-constitution': () => import('./ColonialArchiveScene.svelte'),
+
+    // World History: Antiquity & Medieval (4 chapters)
+    'empire-across-three-continents': () => import('./WorldAntiquityMedievalScene.svelte'),
+    'nomadic-empires': () => import('./WorldAntiquityMedievalScene.svelte'),
+    'the-three-orders': () => import('./WorldAntiquityMedievalScene.svelte'),
+    'changing-cultural-traditions': () => import('./WorldAntiquityMedievalScene.svelte'),
+
+    // World History: Modernity, Industrialisation & Indigenous Displacement (5 chapters)
+    'rise-of-nationalism-in-europe': () => import('./ModernWorldScene.svelte'),
+    'making-of-a-global-world': () => import('./ModernWorldScene.svelte'),
+    'age-of-industrialisation': () => import('./ModernWorldScene.svelte'),
+    'displacing-indigenous-peoples': () => import('./ModernWorldScene.svelte'),
+    'paths-to-modernisation': () => import('./ModernWorldScene.svelte'),
   };
 
   let LoadedScene = $state<SceneComponent | null>(null);
@@ -68,6 +118,7 @@
 
   const safeTotal = $derived(Math.max(1, Math.floor(totalBeats)));
   const clampedBeat = $derived(Math.max(0, Math.min(safeTotal - 1, Math.floor(beatIndex))));
+  const beatProgress = $derived((clampedBeat + 1) / safeTotal);
   const dotIndices = $derived(Array.from({ length: safeTotal }, (_, i) => i));
   const stageCaption = $derived(
     [eraLabel, region].filter((part) => part.trim().length > 0).join(' · '),
@@ -87,7 +138,7 @@
 
     <div class="stage-viewport">
       {#if LoadedScene && loadedSlug === slug}
-        <LoadedScene beatIndex={clampedBeat} />
+        <LoadedScene beatIndex={clampedBeat} {slug} />
       {:else}
         <svg
           class="stage-fallback"
@@ -103,6 +154,7 @@
         </svg>
       {/if}
       <div class="stage-vignette" aria-hidden="true"></div>
+      <div class="stage-beat-hairline" style="--beat-progress: {beatProgress};" aria-hidden="true"></div>
     </div>
   </div>
 
@@ -169,6 +221,22 @@
     background:
       radial-gradient(ellipse at 50% 45%, transparent 62%, rgba(22, 45, 80, 0.08) 100%),
       linear-gradient(180deg, rgba(250, 246, 237, 0.06) 0%, transparent 18%, transparent 82%, rgba(23, 20, 17, 0.07) 100%);
+  }
+
+  .stage-beat-hairline {
+    position: absolute;
+    inset-inline: 0;
+    bottom: 0;
+    height: 3px;
+    pointer-events: none;
+    background: linear-gradient(90deg, var(--brand-indigo, #162D50), var(--accent-terracotta, #B84322), var(--accent-brass, #9E7823));
+    transform-origin: 0% 50%;
+    transform: scaleX(var(--beat-progress, 0.25));
+    transition: transform 420ms var(--ease-spring-spatial, cubic-bezier(0.34, 1.45, 0.64, 1));
+  }
+
+  :global([dir='rtl']) .stage-beat-hairline {
+    transform-origin: 100% 50%;
   }
 
   .corner-tick {
@@ -258,7 +326,8 @@
     height: 7px;
     border-radius: 999px;
     background: var(--border-manuscript, #D6C7A9);
-    transition: transform 420ms cubic-bezier(0.23, 1, 0.32, 1), opacity 300ms ease-out;
+    transition: transform 420ms var(--ease-spring-spatial, cubic-bezier(0.34, 1.45, 0.64, 1)),
+      opacity 300ms var(--ease-effects, cubic-bezier(0.2, 0, 0, 1));
   }
 
   .beat-dot.passed {
@@ -276,18 +345,21 @@
     font-family: var(--font-mono, ui-monospace, monospace);
     font-size: 0.72rem;
     font-weight: 600;
+    font-variant-numeric: tabular-nums;
     color: var(--ink-secondary, #433B30);
     min-width: 2.6rem;
     text-align: end;
   }
 
   @media (prefers-reduced-motion: reduce) {
-    .beat-dot {
+    .beat-dot,
+    .stage-beat-hairline {
       transition-duration: 0.01ms !important;
     }
   }
 
-  :global([data-reduced-motion="true"]) .beat-dot {
+  :global([data-reduced-motion="true"]) .beat-dot,
+  :global([data-reduced-motion="true"]) .stage-beat-hairline {
     transition-duration: 0.01ms !important;
   }
 </style>

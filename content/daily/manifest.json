@@ -280,6 +280,246 @@
       "explanation": "At Nagpur in December 1920, the Congress ratified the Non-Cooperation programme and reorganised provincial committees on linguistic lines.",
       "chapterId": "c10-ch02-nationalism-india",
       "examTags": ["CBSE-10-Board-Map", "UPSC-Prelims"]
+    },
+    {
+      "id": "daily-15-bhimbetka-chalcolithic",
+      "dateIndex": 14,
+      "title": "Vindhyan Quartzite Shelters & Superimposed Rock Art",
+      "plateId": "bhimbetka-rock-shelter",
+      "region": "Raisen / Vindhya Range (Madhya Pradesh)",
+      "eraLabel": "Mesolithic–Chalcolithic Continuum (c. 2000 BCE Chalcolithic Phase)",
+      "year": -2000,
+      "coordinates": [77.6131, 22.9383],
+      "hints": [
+        "Over 750 sandstone shelters across seven Vindhyan hills southeast of Bhopal, documented by V.S. Wakankar in 1957–58.",
+        "Hematite red ochre and kaolin white pigments preserve superimposed layers from Mesolithic hunters to Chalcolithic copper-using herders.",
+        "Excavations yielded geometric chert and chalcedony microliths alongside early rock-art palettes."
+      ],
+      "options": ["Bhimbetka", "Adamgarh", "Lakhudiyar", "Edakkal"],
+      "answer": "Bhimbetka",
+      "explanation": "Inscribed as UNESCO World Heritage Site #925 in 2003, Bhimbetka documents uninterrupted human shelter art from Palaeolithic-Mesolithic phases into Chalcolithic exchanges.",
+      "chapterId": "c6-ch04-timeline-sources",
+      "examTags": ["NCF-Class-6", "NCF-Class-9", "UNESCO-World-Heritage", "UPSC-Prelims"]
+    },
+    {
+      "id": "daily-16-hastinapur-pgw",
+      "dateIndex": 15,
+      "title": "Reduction-Fired Grey Dishes of the Upper Ganga Doab",
+      "plateId": "vedic-pgw-kashi-jar",
+      "region": "Upper Ganga-Yamuna Doab (Uttar Pradesh)",
+      "eraLabel": "Early Iron Age (c. 1200–600 BCE)",
+      "year": -900,
+      "coordinates": [78.02, 29.16],
+      "hints": [
+        "Type-site excavated by B.B. Lal for the Archaeological Survey of India in 1950–52.",
+        "Period II yielded wheel-thrown Painted Grey Ware (PGW) bowls painted with black manganese spirals above OCP layers.",
+        "Contemporaneous with early iron implements and post-Vedic Kuru settlement traditions."
+      ],
+      "options": ["Hastinapur", "Taxila", "Arikamedu", "Nagarjunakonda"],
+      "answer": "Hastinapur",
+      "explanation": "B.B. Lal's 1950–52 ASI excavation at Hastinapur established the stratigraphic sequence from Ochre Coloured Pottery through Painted Grey Ware to Northern Black Polished Ware.",
+      "chapterId": "c6-ch05-india-that-is-bharat",
+      "examTags": ["NCF-Class-6", "NCF-Class-7", "UPSC-Prelims"]
+    },
+    {
+      "id": "daily-17-nalanda-mahavihara",
+      "dateIndex": 16,
+      "title": "Brick Quadrangle University & Gupta Gold Patronage",
+      "plateId": "nalanda-gupta-coin",
+      "region": "Middle Ganga Plain (Bihar)",
+      "eraLabel": "Gupta & Post-Gupta Classical Era (c. 430 CE)",
+      "year": 430,
+      "coordinates": [85.4439, 25.1357],
+      "hints": [
+        "Originated as a major monastic mahavihara endowed under Gupta ruler Kumaragupta I (Mahendraditya).",
+        "Brick vihara courtyards and Temple 3 were excavated by the ASI between 1915 and 1937.",
+        "Described in 7th-century Chinese travelogues by Xuanzang and Yijing."
+      ],
+      "options": ["Nalanda", "Vikramashila", "Valabhi", "Sarnath"],
+      "answer": "Nalanda",
+      "explanation": "Nalanda Mahavihara (UNESCO WHC #1502) grew from 5th-century Gupta royal patronage into an international centre of logic, grammar, medicine, and Buddhist philosophy.",
+      "chapterId": "c7-p1-ch07-gupta-era",
+      "examTags": ["NCF-Class-7", "UNESCO-World-Heritage", "UPSC-Prelims"]
+    },
+    {
+      "id": "daily-18-varanasi-kabir",
+      "dateIndex": 17,
+      "title": "Sant Weaver's Dohas & Three Scribal Streams",
+      "plateId": "kabir-bhakti-manuscript",
+      "region": "Middle Ganga Plain (Uttar Pradesh)",
+      "eraLabel": "Bhakti Movement (15th Century CE)",
+      "year": 1470,
+      "coordinates": [82.9739, 25.3176],
+      "hints": [
+        "Home city of a 15th-century Julaha weaver-poet whose verses critique external ritualism in Bhojpuri-Awadhi.",
+        "His compositions survive in three distinct streams: the Bijak, the Adi Granth (1604), and the Rajasthan Panchvani.",
+        "Also known historically as Banaras and ancient Kashi."
+      ],
+      "options": ["Varanasi (Kashi)", "Amritsar", "Jaipur", "Thanjavur"],
+      "answer": "Varanasi (Kashi)",
+      "explanation": "Kabir composed and taught in 15th-century Varanasi; his oral dohas entered regional pothi manuscripts across Uttar Pradesh, Punjab, and Rajasthan.",
+      "chapterId": "c12-t06-bhakti-sufi-traditions",
+      "examTags": ["CBSE-12", "CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "daily-19-fatehpur-sikri-ain",
+      "dateIndex": 18,
+      "title": "Imperial Gazetteer of Polaj, Parauti & Dastur Rates",
+      "plateId": "mughal-ain-miniature",
+      "region": "Agra-Sikri Doab (Uttar Pradesh)",
+      "eraLabel": "Mughal Empire (c. 1595 CE)",
+      "year": 1595,
+      "coordinates": [77.6611, 27.0945],
+      "hints": [
+        "Akbar's red-sandstone capital complex near Agra where Abu'l Fazl compiled court chronicles and administrative surveys.",
+        "Book III of the Akbarnama—the Ain-i-Akbari—tabulates measured bighas, Dahsala silver revenue schedules, and Persian-wheel irrigation.",
+        "Illustrated folios from the royal kitabkhana survive in collections such as the V&A Museum."
+      ],
+      "options": ["Fatehpur Sikri", "Lahore", "Bijapur", "Burhanpur"],
+      "answer": "Fatehpur Sikri",
+      "explanation": "Compiled during the 1590s at Akbar's court, the Ain-i-Akbari remains our richest quantitative archive of 16th-century North Indian agriculture and revenue administration.",
+      "chapterId": "c12-t08-peasants-zamindars-state",
+      "examTags": ["CBSE-12", "CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "daily-20-masulipatnam-chintz",
+      "dateIndex": 19,
+      "title": "Coromandel Mordant-Dyed Chintz & Pit-Loom Port",
+      "plateId": "calico-weaver-loom",
+      "region": "Krishna-Godavari Coast (Andhra Pradesh)",
+      "eraLabel": "Early Modern Indian Ocean Trade (c. 1680 CE)",
+      "year": 1680,
+      "coordinates": [81.1389, 16.1875],
+      "hints": [
+        "Major Coromandel coast port famed for kalamkari painted and mordant-dyed cotton palampores.",
+        "Its madder-root reds and indigo blues sparked such European demand that England passed the 1700 and 1721 Calico Acts.",
+        "Artisans wove fine cotton yarn over humid ground pit looms."
+      ],
+      "options": ["Masulipatnam (Machilipatnam)", "Calicut", "Surat", "Dhaka"],
+      "answer": "Masulipatnam (Machilipatnam)",
+      "explanation": "Masulipatnam on the Coromandel coast exported mordant-dyed chintz across Southeast Asia and Europe before British tariffs and factory mills reversed textile flows.",
+      "chapterId": "c10-ch04-age-of-industrialisation",
+      "examTags": ["CBSE-10", "NCF-Class-8", "UPSC-Prelims"]
+    },
+    {
+      "id": "daily-21-azamgarh-1857",
+      "dateIndex": 20,
+      "title": "August 1857 Civic Ishtahar Preserved in the Delhi Gazette",
+      "plateId": "revolt-1857-proclamation",
+      "region": "Eastern Awadh / Purvanchal (Uttar Pradesh)",
+      "eraLabel": "Uprising of 1857 (25 August 1857)",
+      "year": 1857,
+      "coordinates": [83.1859, 26.0739],
+      "hints": [
+        "Named after an eastern UP town where a sweeping Urdu/Persian proclamation was issued on 25 August 1857.",
+        "Addressed five distinct groups—zamindars, merchants, public servants, artisans, and religious scholars—calling for interfaith unity.",
+        "Its English translation appeared in the Delhi Gazette on 29 September 1857."
+      ],
+      "options": ["Azamgarh", "Jhansi", "Barrackpore", "Satara"],
+      "answer": "Azamgarh",
+      "explanation": "The Azamgarh Proclamation (25 August 1857) articulated concrete economic and civic promises to unite Hindus and Muslims against East India Company rule.",
+      "chapterId": "c12-t10-rebels-and-raj",
+      "examTags": ["CBSE-12", "CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "daily-22-frankfurt-1848",
+      "dateIndex": 21,
+      "title": "St. Paul's Church Assembly & Draft Imperial Charter",
+      "plateId": "europe-1848-charter",
+      "region": "Main River Valley (Germany)",
+      "eraLabel": "1848 European Liberal Revolutions",
+      "year": 1848,
+      "coordinates": [8.6821, 50.1109],
+      "hints": [
+        "On 18 May 1848, 831 elected representatives gathered in the Paulskirche to draft a German constitution.",
+        "Proposed a constitutional monarchy led by a Volkshaus and Staatenhaus with guaranteed fundamental rights.",
+        "Collapsed after King Friedrich Wilhelm IV of Prussia rejected the offered crown in April 1849."
+      ],
+      "options": ["Frankfurt am Main", "Vienna", "Paris", "Turin"],
+      "answer": "Frankfurt am Main",
+      "explanation": "The 1848–1849 Frankfurt Parliament marked a watershed liberal attempt to build a unified German nation-state around parliamentary sovereignty and basic rights.",
+      "chapterId": "c10-ch01-nationalism-europe",
+      "examTags": ["CBSE-10", "World-History"]
+    },
+    {
+      "id": "daily-23-arikamedu-amphora",
+      "dateIndex": 22,
+      "title": "Bifid Wine Jars & Arretine Ware on the Coromandel Shore",
+      "plateId": "roman-amphora-mediterranean",
+      "region": "Ariyankuppam Estuary (Puducherry)",
+      "eraLabel": "Indo-Roman Monsoon Trade (1st Century CE)",
+      "year": 50,
+      "coordinates": [79.8211, 11.9022],
+      "hints": [
+        "Identified with the port of Poduke mentioned in the 1st-century CE Periplus of the Erythraean Sea.",
+        "Excavated stratigraphically by Mortimer Wheeler (1945) and Jean-Marie Casal (1947–50).",
+        "Yielded Dressel 2–4 Mediterranean wine amphorae alongside local Rouletted Ware and bead workshops."
+      ],
+      "options": ["Arikamedu (Poduke)", "Bharuch (Barygaza)", "Lothal", "Sopara"],
+      "answer": "Arikamedu (Poduke)",
+      "explanation": "Dressel 2–4 amphora sherds and Arretine red-glazed pottery at Arikamedu confirm direct maritime trade linking the Roman Mediterranean to Tamil ports.",
+      "chapterId": "c11-t02-empire-three-continents",
+      "examTags": ["CBSE-11", "UPSC-Prelims", "World-History"]
+    },
+    {
+      "id": "daily-24-mainz-gutenberg",
+      "dateIndex": 23,
+      "title": "42-Line Royal Folio & Oil-Based Metal Type",
+      "plateId": "gutenberg-renaissance-folio",
+      "region": "Rhineland (Germany)",
+      "eraLabel": "Early European Print Revolution (c. 1455 CE)",
+      "year": 1455,
+      "coordinates": [8.2741, 50.0012],
+      "hints": [
+        "Rhineland city where Johannes Gutenberg combined adjustable hand-mould lead-tin-antimony type with an adapted screw press.",
+        "Produced roughly 180 two-column royal folio copies with 42 lines per column around 1455.",
+        "Initial capitals were still rubricated by hand to resemble illuminated manuscripts."
+      ],
+      "options": ["Mainz", "Venice", "Florence", "Antwerp"],
+      "answer": "Mainz",
+      "explanation": "Gutenberg's Mainz workshop launched rapid book reproduction across Europe, accelerating Renaissance humanist scholarship and Reformation pamphleteering.",
+      "chapterId": "c11-t05-changing-cultural-traditions",
+      "examTags": ["CBSE-11", "CBSE-10", "World-History"]
+    },
+    {
+      "id": "daily-25-shimbashi-1872",
+      "dateIndex": 24,
+      "title": "Marker Zero Steam Terminus of the Meiji Era",
+      "plateId": "modern-east-asia-rail",
+      "region": "Kanto Plain (Japan)",
+      "eraLabel": "Meiji Modernisation (14 October 1872)",
+      "year": 1872,
+      "coordinates": [139.7614, 35.6658],
+      "hints": [
+        "Opened on 14 October 1872 as the northern terminus of Japan's first 29 km narrow-gauge railway to Yokohama.",
+        "Cut port-to-capital travel to 53 minutes under the Meiji slogan Fukoku Kyohei.",
+        "Reconstructed in Tokyo's Shiodome district around the original Marker Zero rail stones."
+      ],
+      "options": ["Shimbashi (Tokyo)", "Osaka", "Nagasaki", "Kyoto"],
+      "answer": "Shimbashi (Tokyo)",
+      "explanation": "The 1872 Shimbashi–Yokohama railway symbolised Meiji Japan's rapid state-backed adoption of industrial transport, standardised timetables, and telegraph networks.",
+      "chapterId": "c11-t07-paths-modernisation",
+      "examTags": ["CBSE-11", "World-History"]
+    },
+    {
+      "id": "daily-26-parliament-constitution",
+      "dateIndex": 25,
+      "title": "Hand-Calligraphed Italic Republic Charter (26 Nov 1949)",
+      "plateId": "constitution-calligraphy-1949",
+      "region": "New Delhi / Santiniketan (India)",
+      "eraLabel": "Constituent Assembly Debates (1946–1950 CE)",
+      "year": 1949,
+      "coordinates": [77.2081, 28.6172],
+      "hints": [
+        "Adopted on 26 November 1949 after 11 sessions and 165 days of debate chaired by Dr. Rajendra Prasad and Draft Committee Chair Dr. B.R. Ambedkar.",
+        "Prem Behari Narain Raizada hand-wrote the English manuscript in flowing italic script; Nandalal Bose's Santiniketan artists illuminated the borders.",
+        "Preserved in inert-gas cases inside the Parliament Library."
+      ],
+      "options": ["New Delhi (Parliament House)", "Shimla", "Calcutta", "Bombay"],
+      "answer": "New Delhi (Parliament House)",
+      "explanation": "Debated in Constitution Hall in New Delhi from December 1946 to November 1949, the Constitution of India came into full force on 26 January 1950.",
+      "chapterId": "c12-t12-framing-constitution",
+      "examTags": ["CBSE-12", "CUET-314", "UPSC-Prelims"]
     }
   ]
 }

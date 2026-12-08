@@ -1,0 +1,47 @@
+id: c6-ch08-unity-in-diversity
+slug: unity-in-diversity
+grade: 6
+book: "Exploring Society: India and Beyond"
+chapterNumber: "Theme C Ch. 8"
+title: "Unity in Diversity, or 'Many in the One'"
+subtitle: "Shared Grains, Pit-Loom Textiles, Harvest Calendars & Regional Epics"
+theme: "Our Cultural Heritage and Knowledge Traditions"
+era: "Ancient to Contemporary India (c. 500 BCE – Present)"
+yearRange: [-500, 2025]
+region: "All Regions of India"
+syllabus_track: ncf_se_2026
+edition_status: active
+competencies:
+  - NCF-C2.2
+  - SEIXAS-CONTINUITY
+archetypes:
+  - source-detective
+  - retrieval
+bigSixFocus:
+  - continuity_change
+  - perspective
+  - evidence
+plateIds:
+  - sanchi-torana
+  - calico-weaver-loom
+citations:
+  - title: "Coromandel Mordant-Dyed Cotton Chintz Palampore & Pit-Loom Heritage (Acc. 1982.66)"
+    authorOrBody: "The Metropolitan Museum of Art"
+    archiveOrPublisher: "Metropolitan Museum of Art, New York"
+    yearOrEdition: "18th Century CE / Digital Collection"
+    url: "https://www.metmuseum.org/art/collection/search/453160"
+  - title: "The Ramayana Tradition in Asia"
+    authorOrBody: "V. Raghavan (ed.)"
+    archiveOrPublisher: "Sahitya Akademi, New Delhi"
+    yearOrEdition: "1980"
+    url: "https://sahitya-akademi.gov.in/"
+  - title: "Traditional Handloom Textiles of India: Craft & Regional Clusters"
+    authorOrBody: "Office of the Development Commissioner (Handlooms)"
+    archiveOrPublisher: "Ministry of Textiles, Government of India"
+    yearOrEdition: "2020"
+    url: "https://handlooms.nic.in/"
+estimatedMinutes: 25
+examTags:
+  - NCF-SE-2026
+  - Middle-Stage
+  - SoI-Map-Context

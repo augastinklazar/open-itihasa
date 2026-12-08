@@ -1,0 +1,463 @@
+{
+  "chapterId": "c6-ch04-timeline-sources",
+  "version": "2026-27.4",
+  "crossChapterLinks": [
+    {
+      "chapterId": "c6-ch06-beginnings-civilisation",
+      "grade": 6,
+      "slug": "beginnings-of-indian-civilisation",
+      "title": "The Beginnings of Indian Civilisation",
+      "relation": "Applies stratigraphy and radiocarbon dating to Mature and Late Harappan settlement layers."
+    },
+    {
+      "chapterId": "c7-p1-ch05-rise-of-empires",
+      "grade": 7,
+      "slug": "rise-of-empires",
+      "title": "The Rise of Empires",
+      "relation": "Traces how deciphered Ashokan Brahmi edicts illuminated Mauryan governance."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c6-ts-lesson-0",
+      "chapterId": "c6-ch04-timeline-sources",
+      "grade": 6,
+      "slug": "timeline-and-sources-of-history",
+      "lessonIndex": 0,
+      "kind": "concept",
+      "title": "Counting Backward & Forward in Deep Time",
+      "subtitle": "BCE, CE, centuries, millennia, and why there is no Year 0",
+      "durationMin": 5,
+      "anchor": {
+        "eraLabel": "10,000 BCE – Present",
+        "region": "Global & Indian Timelines",
+        "yearsAgoLabel": "From 12,000 years ago to today",
+        "hookQuestion": "Why did 1500 BCE happen a full thousand years before 500 BCE?"
+      },
+      "blocks": [
+        {
+          "id": "c6-ts-l0-b1",
+          "kind": "story-beat",
+          "heading": "Two Directions From One Anchor",
+          "body": "Historians measure time like a giant number line anchored at the Common Era. Years after 1 CE count forward toward today. Years before it—marked BCE, Before Common Era—count backward. That is why 2500 BCE is much older than 500 BCE.",
+          "glossaryTerms": [],
+          "audioNarration": "Historians measure time like a giant number line anchored at the Common Era. Years after 1 CE count forward toward today. Years before it—marked BCE, Before Common Era—count backward. That is why 2500 BCE is much older than 500 BCE."
+        },
+        {
+          "id": "c6-ts-l0-b2",
+          "kind": "story-beat",
+          "heading": "No Year Zero on the Line",
+          "body": "Watch out for one famous trap: the Gregorian historical timeline has no Year 0. It steps straight from 1 BCE to 1 CE. When calculating how many years separate a BCE date and a CE date, add them and subtract one.",
+          "glossaryTerms": [],
+          "audioNarration": "Watch out for one famous trap: the Gregorian historical timeline has no Year 0. It steps straight from 1 BCE to 1 CE. When calculating how many years separate a BCE date and a CE date, add them and subtract one."
+        },
+        {
+          "id": "c6-ts-l0-flow1",
+          "kind": "cause-flow",
+          "title": "How Historians Group Vast Spans of Time",
+          "steps": [
+            {
+              "stage": "Cause",
+              "label": "Thousands of scattered dates",
+              "detail": "Single years are hard to compare across ten millennia of human settlements."
+            },
+            {
+              "stage": "Turning Point",
+              "label": "Decades, centuries, millennia",
+              "detail": "Grouping 10, 100, and 1,000 years lets historians label eras like '3rd century BCE' (300–201 BCE)."
+            },
+            {
+              "stage": "Outcome",
+              "label": "Clear cross-regional comparisons",
+              "detail": "Students can place Harappan towns alongside Egypt's pyramids on one shared BCE/CE scale."
+            }
+          ]
+        },
+        {
+          "id": "c6-ts-l0-qc1",
+          "kind": "quick-check",
+          "question": "Which century did the year 256 BCE belong to?",
+          "options": [
+            "The 3rd century BCE",
+            "The 2nd century BCE",
+            "The 3rd century CE"
+          ],
+          "answer": "The 3rd century BCE",
+          "encouragingFeedback": "Spot on! Because BCE counts backward, 300 to 201 BCE forms the 3rd century BCE.",
+          "examPrecisionNote": "Similarly, 2026 CE sits in the 21st century CE (2001–2100 CE), not the 20th century."
+        }
+      ],
+      "retentionPrompt": "Catch a calendar myth and compare deep prehistory across regions.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c6-ts-tg-02"
+        },
+        {
+          "type": "meanwhile-world",
+          "cardId": "c6-ts-mw-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c6-ts-l0-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "BCE years count backward from 1 CE, while CE years count forward toward the present.",
+          "There is no Year 0 between 1 BCE and 1 CE on historical timelines.",
+          "Decades (10 years), centuries (100 years), and millennia (1,000 years) organize long eras."
+        ],
+        "examPrecisionNote": "NCERT Key: 1st century CE = 1–100 CE; 3rd century BCE = 300–201 BCE."
+      }
+    },
+    {
+      "id": "c6-ts-lesson-1",
+      "chapterId": "c6-ch04-timeline-sources",
+      "grade": 6,
+      "slug": "timeline-and-sources-of-history",
+      "lessonIndex": 1,
+      "kind": "concept",
+      "title": "Reading Soil Layers & Rock Shelters",
+      "subtitle": "Prehistory, stratigraphy, microliths, and Bhimbetka's mineral pigments",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "c. 10,000–1500 BCE",
+        "region": "Bhimbetka, Vindhya Range (Madhya Pradesh)",
+        "yearsAgoLabel": "12,000 to 3,500 years ago",
+        "hookQuestion": "How can archaeologists read human stories from times before a single alphabet existed?"
+      },
+      "blocks": [
+        {
+          "id": "c6-ts-l1-b1",
+          "kind": "story-beat",
+          "heading": "Before Writing Came Stone and Paint",
+          "body": "For most of human existence, nobody wrote books or carved inscriptions. Historians call this prehistory. At Bhimbetka in Madhya Pradesh, quartzite overhangs sheltered early groups who shaped tiny Microlith stone blades and painted bison and dancers using red hematite ore.",
+          "glossaryTerms": ["Microlith"],
+          "audioNarration": "For most of human existence, nobody wrote books or carved inscriptions. Historians call this prehistory. At Bhimbetka in Madhya Pradesh, quartzite overhangs sheltered early groups who shaped tiny Microlith stone blades and painted bison and dancers using red hematite ore."
+        },
+        {
+          "id": "c6-ts-l1-lens1",
+          "kind": "artifact-lens",
+          "title": "Inspect Bhimbetka's Painted Shelter & Tool Floor",
+          "plateId": "bhimbetka-rock-shelter",
+          "intro": "Tap three pins on this UNESCO site study to connect wall pigments with buried stone tools.",
+          "pins": [
+            {
+              "id": "pin-ts-hematite",
+              "x": 270,
+              "y": 210,
+              "label": "Superimposed Hematite Paintings",
+              "insight": "Older red hematite hunting scenes sit underneath later white ochre layers, giving a visual sequence of phases.",
+              "examNote": "Bhimbetka (UNESCO WHC #925) was surveyed by V. S. Wakankar in 1957."
+            },
+            {
+              "id": "pin-ts-microlith",
+              "x": 540,
+              "y": 395,
+              "label": "Chert Microliths",
+              "insight": "Mesolithic communities hafted 1–3 cm blades into wooden spears and sickles to hunt and gather efficiently.",
+              "examNote": "Microliths mark the Mesolithic transition after c. 10,000 BCE."
+            },
+            {
+              "id": "pin-ts-pigment",
+              "x": 640,
+              "y": 250,
+              "label": "Ground Mineral Nodules",
+              "insight": "Worn hematite pebbles recovered in excavated floor layers prove artists prepared pigments inside the shelter.",
+              "examNote": "Links floor stratigraphy directly to cliff-face paintings."
+            }
+          ]
+        },
+        {
+          "id": "c6-ts-l1-b2",
+          "kind": "story-beat",
+          "heading": "Earth as a Layered Book",
+          "body": "When archaeologists dig carefully, they read Stratigraphy—soil layers stacked over centuries. Deeper undisturbed layers belong to earlier groups, while upper floors hold newer pots and metal tools. Radiocarbon testing of buried charcoal then pins calendar ages onto those layers.",
+          "glossaryTerms": ["Stratigraphy"],
+          "audioNarration": "When archaeologists dig carefully, they read Stratigraphy—soil layers stacked over centuries. Deeper undisturbed layers belong to earlier groups, while upper floors hold newer pots and metal tools. Radiocarbon testing of buried charcoal then pins calendar ages onto those layers."
+        },
+        {
+          "id": "c6-ts-l1-qc1",
+          "kind": "quick-check",
+          "question": "In an undisturbed archaeological trench, which artifacts are older?",
+          "options": [
+            "Artifacts resting in the deeper bottom stratum",
+            "Artifacts resting near modern topsoil",
+            "Artifacts made of brighter clay regardless of depth"
+          ],
+          "answer": "Artifacts resting in the deeper bottom stratum",
+          "encouragingFeedback": "Right! Superposition means earlier occupation floors lie beneath later soil buildup.",
+          "examPrecisionNote": "Stratigraphy gives relative age; radiocarbon (C-14) dating of organic charcoal gives absolute age ranges."
+        }
+      ],
+      "retentionPrompt": "Spot a Bhimbetka material glitch and sequence a trench dig.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c6-ts-tg-01"
+        },
+        {
+          "type": "domino-chain",
+          "cardId": "c6-ts-dc-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c6-ts-l1-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Prehistory covers ages before writing, studied through stone tools, bones, pottery, and rock art.",
+          "Bhimbetka shelters preserve superimposed hematite paintings above Mesolithic Microlith floors.",
+          "Stratigraphy sequences buried layers from bottom (oldest) to top (newest)."
+        ],
+        "examPrecisionNote": "UPSC / NCERT Key: V. S. Wakankar identified Bhimbetka (Raisen, MP) in 1957; inscribed UNESCO WHC #925 in 2003."
+      }
+    },
+    {
+      "id": "c6-ts-lesson-2",
+      "chapterId": "c6-ch04-timeline-sources",
+      "grade": 6,
+      "slug": "timeline-and-sources-of-history",
+      "lessonIndex": 2,
+      "kind": "concept",
+      "title": "Words in Stone, Copper & Living Memory",
+      "subtitle": "Epigraphy, Numismatics, manuscripts, and cross-checking voices",
+      "durationMin": 5,
+      "anchor": {
+        "eraLabel": "c. 3rd Century BCE – 1915 CE",
+        "region": "Girnar, Maski & Calcutta",
+        "yearsAgoLabel": "2,280 to 110 years ago",
+        "hookQuestion": "How did scholars unlock stone writing that nobody on Earth could read for over a thousand years?"
+      },
+      "blocks": [
+        {
+          "id": "c6-ts-l2-b1",
+          "kind": "story-beat",
+          "heading": "Messages Built to Outlast Paper",
+          "body": "Palm-leaf manuscripts decay quickly in humid monsoons and must be copied repeatedly. By contrast, Epigraphy studies words carved into granite boulders and copper plates that stay unchanged for millennia. Meanwhile, Numismatics studies coins to track trade, metals, and kings.",
+          "glossaryTerms": ["Epigraphy", "Numismatics"],
+          "audioNarration": "Palm-leaf manuscripts decay quickly in humid monsoons and must be copied repeatedly. By contrast, Epigraphy studies words carved into granite boulders and copper plates that stay unchanged for millennia. Meanwhile, Numismatics studies coins to track trade, metals, and kings."
+        },
+        {
+          "id": "c6-ts-l2-lens1",
+          "kind": "artifact-lens",
+          "title": "Decode an Ashokan Brahmi Rock Edict",
+          "plateId": "ashoka-rock-edict",
+          "intro": "Inspect how 1837 epigraphy paired stone script with bilingual clues to recover Mauryan history.",
+          "pins": [
+            {
+              "id": "pin-ts-edict-brahmi",
+              "x": 240,
+              "y": 175,
+              "label": "Brahmi Script Lines",
+              "insight": "James Prinsep deciphered Brahmi in 1837 by matching donor suffixes on Sanchi slabs and Greek-Brahmi coins.",
+              "examNote": "The 1915 Maski edict later proved 'Devanampiya Piyadassi' meant Ashoka."
+            },
+            {
+              "id": "pin-ts-edict-lion",
+              "x": 585,
+              "y": 165,
+              "label": "Polished Chunar Sandstone",
+              "insight": "Monolithic pillars linked archaeological stone craft with datable royal proclamations.",
+              "examNote": "Epigraphic evidence bridges silent monuments and written chronicles."
+            }
+          ]
+        },
+        {
+          "id": "c6-ts-l2-map1",
+          "kind": "map-story",
+          "title": "Key Sites That Built India's Timeline",
+          "basemap": "india-physical-relief",
+          "intro": "Explore how prehistoric rock shelters in Central India and Ashokan edicts in Gujarat and Karnataka anchor our timeline.",
+          "layers": [
+            {
+              "id": "ts-sites",
+              "label": "Prehistory & Epigraphy Sites",
+              "caption": "From Bhimbetka shelters to Girnar and Maski boulders, material clues cover thousands of years.",
+              "showRivers": true,
+              "showRelief": true,
+              "showPoints": true,
+              "showRoutes": false
+            },
+            {
+              "id": "ts-corridor",
+              "label": "Survey Network",
+              "caption": "Field surveys link prehistoric caves with early historic epigraphic landmarks.",
+              "showRivers": true,
+              "showRelief": true,
+              "showPoints": true,
+              "showRoutes": true
+            }
+          ],
+          "points": [
+            {
+              "id": "mp-ts-bhimbetka",
+              "name": "Bhimbetka Rock Shelters",
+              "lat": 22.9372,
+              "lon": 77.6125,
+              "category": "monument",
+              "era": "Paleolithic–Mesolithic",
+              "year": -8000,
+              "description": "Vindhyan quartzite shelters with hematite rock paintings and stratified stone tools.",
+              "plateId": "bhimbetka-rock-shelter",
+              "significance": "UNESCO WHC #925 prehistoric milestone."
+            },
+            {
+              "id": "mp-ts-girnar",
+              "name": "Girnar Rock Edict",
+              "lat": 21.5222,
+              "lon": 70.4833,
+              "category": "inscription",
+              "era": "Mauryan",
+              "year": -256,
+              "description": "Granite boulder recording Ashoka's Fourteen Major Rock Edicts.",
+              "plateId": "ashoka-rock-edict",
+              "significance": "Vital western Brahmi recension."
+            },
+            {
+              "id": "mp-ts-maski",
+              "name": "Maski Edict Site",
+              "lat": 15.95,
+              "lon": 76.65,
+              "category": "inscription",
+              "era": "Mauryan",
+              "year": -258,
+              "description": "Raichur edict explicitly naming 'Devanampiya Asoka'.",
+              "plateId": "ashoka-rock-edict",
+              "significance": "Proved Piyadassi was Emperor Ashoka."
+            }
+          ],
+          "routes": [
+            {
+              "id": "rt-ts-epigraphic-corridor",
+              "name": "Early Historic Epigraphic Survey Corridor",
+              "kind": "overland",
+              "coordinates": [
+                [70.4833, 21.5222],
+                [77.6125, 22.9372],
+                [76.65, 15.95]
+              ],
+              "era": "c. 260 BCE–1915 CE",
+              "commodities": ["Brahmi edicts", "Quartzite tools"],
+              "description": "Survey spine linking prehistoric shelters and Mauryan rock edicts."
+            }
+          ]
+        },
+        {
+          "id": "c6-ts-l2-qc1",
+          "kind": "quick-check",
+          "question": "Why are stone inscriptions often more reliable for checking exact ancient wording than copied manuscripts?",
+          "options": [
+            "Inscriptions stayed fixed in stone without later scribal copying changes",
+            "Stone inscriptions were rewritten every fifty years by poets",
+            "Manuscripts never existed in India before 1900 CE"
+          ],
+          "answer": "Inscriptions stayed fixed in stone without later scribal copying changes",
+          "encouragingFeedback": "Great distinction! Palm-leaf texts could pick up copyist errors over centuries, whereas stone kept original letters.",
+          "examPrecisionNote": "Epigraphy (inscriptions) and paleography (old scripts) anchor dates across South Asian history."
+        }
+      ],
+      "retentionPrompt": "Rebuild the 1837 decipherment chain and assemble the Bhimbetka field report.",
+      "retentionCards": [
+        {
+          "type": "domino-chain",
+          "cardId": "c6-ts-dc-01"
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c6-ts-bf-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c6-ts-l2-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Epigraphy reads permanent stone and copper-plate texts; Numismatics studies coins.",
+          "James Prinsep unlocked Ashokan Brahmi in 1837, confirmed later by the 1915 Maski edict.",
+          "Oral histories and archaeological tools fill gaps left by elite royal manuscripts."
+        ],
+        "examPrecisionNote": "CUET / UPSC Key: Distinguish archaeological sources (tools, pottery, monuments, coins) from literary and epigraphic sources."
+      }
+    },
+    {
+      "id": "c6-ts-lesson-3",
+      "chapterId": "c6-ch04-timeline-sources",
+      "grade": 6,
+      "slug": "timeline-and-sources-of-history",
+      "lessonIndex": 3,
+      "kind": "synthesis",
+      "title": "Chapter Synthesis Lab: The Historian's Toolkit",
+      "subtitle": "Corroborating material, written, and oral clues across timelines",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "c. 10,000 BCE – Present",
+        "region": "South Asia",
+        "yearsAgoLabel": "Across all historical periods",
+        "hookQuestion": "What happens when an inscription, a soil trench, and a local story disagree—or confirm each other?"
+      },
+      "blocks": [
+        {
+          "id": "c6-ts-l3-b1",
+          "kind": "story-beat",
+          "heading": "Why No Single Clue Is Enough",
+          "body": "One royal chronicle may boast of victories while ignoring village farmers. One broken cooking pot reveals meals, yet lacks names or dates. Real historians act like detectives: they cross-check archaeological Stratigraphy, stone Epigraphy, coins, and living oral memory together.",
+          "glossaryTerms": ["Stratigraphy", "Epigraphy"],
+          "audioNarration": "One royal chronicle may boast of victories while ignoring village farmers. One broken cooking pot reveals meals, yet lacks names or dates. Real historians act like detectives: they cross-check archaeological Stratigraphy, stone Epigraphy, coins, and living oral memory together."
+        },
+        {
+          "id": "c6-ts-l3-voice1",
+          "kind": "primary-voice",
+          "speaker": "James Prinsep (Asiatic Society Journal, Calcutta)",
+          "dateLabel": "1837 CE",
+          "originalQuote": "By comparing short votive inscriptions carved on the stone railings at Sanchi, each ending in two identical letters for 'gift', the ancient Brahmi alphabet yielded its sound values.",
+          "plainEnglish": "Patient comparison of short everyday donor lines cracked a long-forgotten script that unlocked centuries of Mauryan history.",
+          "whyItMatters": "Breakthroughs rarely come from guesswork—they come from systematic comparison of evidence."
+        },
+        {
+          "id": "c6-ts-l3-qc1",
+          "kind": "quick-check",
+          "question": "Which combination best exemplifies historical corroboration?",
+          "options": [
+            "Cross-checking excavated soil layers, stone inscriptions, coins, and oral traditions before drawing conclusions",
+            "Accepting one royal poem without checking physical remains",
+            "Ignoring prehistoric sites because they lack printed calendars"
+          ],
+          "answer": "Cross-checking excavated soil layers, stone inscriptions, coins, and oral traditions before drawing conclusions",
+          "encouragingFeedback": "Well reasoned! Independent lines of evidence catch biases and confirm reliable conclusions.",
+          "examPrecisionNote": "Seixas Big Six 'Evidence': Always ask who created a source, why it survived, and what other clues corroborate it."
+        }
+      ],
+      "retentionPrompt": "Take the supervisor's decision, test corroboration, and locate Bhimbetka.",
+      "retentionCards": [
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c6-ts-dil-01"
+        },
+        {
+          "type": "bias-decoder",
+          "cardId": "corr-c6-ts-02"
+        },
+        {
+          "type": "route-weaver",
+          "customCard": {
+            "prompt": "Pinpoint Bhimbetka, the UNESCO-listed Vindhyan rock shelter with hematite paintings.",
+            "basemap": "india-physical-relief",
+            "mode": "pinpoint",
+            "targetPointId": "mp-ts-bhimbetka",
+            "toleranceKm": 160,
+            "takeaway": "Bhimbetka in Madhya Pradesh preserves continuous stone-tool strata and mineral rock art.",
+            "examFact": "Bhimbetka (Raisen district, MP) spans Lower Paleolithic through Mesolithic and historic layers."
+          }
+        }
+      ],
+      "takeaway": {
+        "id": "c6-ts-l3-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Accurate timelines distinguish BCE (counting backward) from CE (counting forward) with no Year 0.",
+          "Prehistory relies on Stratigraphy, Microliths, and rock art; historic eras add Epigraphy and texts.",
+          "Corroborating material, written, and oral clues guards against single-source bias."
+        ],
+        "examPrecisionNote": "Next Step: Apply these archaeological detective skills directly to Harappan cities in Theme B Ch. 6."
+      }
+    }
+  ]
+}

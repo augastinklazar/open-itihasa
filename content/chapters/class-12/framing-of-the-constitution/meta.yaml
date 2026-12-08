@@ -1,0 +1,46 @@
+id: c12-t12-framing-constitution
+slug: framing-of-the-constitution
+grade: 12
+book: "Themes in Indian History Part III"
+chapterNumber: "Theme 12"
+title: "Framing of the Constitution"
+subtitle: "Constituent Assembly Debates, Objectives Resolution & Federal Safeguards (CUET 314 / UPSC)"
+theme: "The Beginning of a New Era"
+era: "Constituent Assembly Debates (9 Dec 1946 – 26 Jan 1950)"
+yearRange: [1946, 1950]
+region: "New Delhi (Constitution Hall) & Santiniketan"
+syllabus_track: ncf_se_2026
+edition_status: active
+competencies:
+  - CBSE-12-T12
+  - CUET-314-U15
+  - SEIXAS-SIGNIFICANCE
+archetypes:
+  - source-detective
+  - timeline
+  - retrieval
+bigSixFocus:
+  - significance
+  - perspective
+  - evidence
+plateIds:
+  - constitution-calligraphy-1949
+estimatedMinutes: 45
+citations:
+  - title: "Constituent Assembly Debates: Official Report (Vols. I–XII, 9 Dec 1946 – 24 Jan 1950)"
+    authorOrBody: "Constituent Assembly of India / Lok Sabha Secretariat"
+    archiveOrPublisher: "Parliament of India / ConstitutionofIndia.net (CLPR)"
+    yearOrEdition: "1946–1950 (Digital Archive)"
+    url: "https://www.constitutionofindia.net/"
+  - title: "The Indian Constitution: Cornerstone of a Nation"
+    authorOrBody: "Granville Austin"
+    archiveOrPublisher: "Oxford University Press"
+    yearOrEdition: "1966"
+  - title: "The Framing of India's Constitution (Select Documents & Study, 5 Vols.)"
+    authorOrBody: "B. Shiva Rao (ed.)"
+    archiveOrPublisher: "Indian Institute of Public Administration, New Delhi"
+    yearOrEdition: "1966–1968"
+examTags:
+  - CBSE-Board-12
+  - CUET-314
+  - UPSC-Prelims

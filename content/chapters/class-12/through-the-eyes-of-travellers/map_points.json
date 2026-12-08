@@ -1,0 +1,82 @@
+{
+  "chapterId": "c12-t05-eyes-of-travellers",
+  "basemap": "world-trade-routes",
+  "center": [52.0, 25.0],
+  "scale": 440,
+  "points": [
+    {
+      "id": "mp-c12-khwarizm",
+      "name": "Khwarizm (Uzbekistan)",
+      "lat": 41.55,
+      "lon": 60.63,
+      "category": "settlement",
+      "era": "10th–11th Century CE",
+      "year": 973,
+      "description": "Birthplace of scholar Abu Rayhan al-Biruni (973 CE), renowned centre of Persian, Arabic, and mathematical learning before 1017.",
+      "significance": "Origin of Al-Biruni's comparative linguistic and geometric method."
+    },
+    {
+      "id": "mp-c12-tangier",
+      "name": "Tangier (Morocco)",
+      "lat": 35.7595,
+      "lon": -5.834,
+      "category": "port",
+      "era": "14th Century CE",
+      "year": 1304,
+      "description": "Mediterranean-Atlantic port city where Ibn Battuta was born in 1304 before departing on 29 years of Afro-Eurasian travel.",
+      "significance": "Starting point of the Rihla journey across Dar al-Islam to India."
+    },
+    {
+      "id": "mp-c12-delhi-rihla",
+      "name": "Delhi (Tughlaq Capital)",
+      "lat": 28.6139,
+      "lon": 77.209,
+      "category": "capital",
+      "era": "14th–17th Century CE",
+      "year": 1334,
+      "description": "Described by Ibn Battuta with 28 gates and vast bazaars; later visited by Francois Bernier in the 17th-century Mughal court.",
+      "significance": "Anchor urban metropolis in both the Rihla and Travels in the Mogul Empire."
+    },
+    {
+      "id": "mp-c12-calicut",
+      "name": "Calicut (Kozhikode, Malabar)",
+      "lat": 11.2588,
+      "lon": 75.7804,
+      "category": "port",
+      "era": "14th Century CE",
+      "year": 1342,
+      "description": "Bustling Indian Ocean spice entrepot where Ibn Battuta boarded Chinese junks bound for Sumatra and Quanzhou.",
+      "plateId": "roman-amphora-mediterranean",
+      "significance": "Connected Arabian Sea dhows with East Asian maritime fleets."
+    },
+    {
+      "id": "mp-c12-paris",
+      "name": "Paris (France)",
+      "lat": 48.8566,
+      "lon": 2.3522,
+      "category": "capital",
+      "era": "17th Century CE",
+      "year": 1670,
+      "description": "Intellectual home where Francois Bernier published Travels in the Mogul Empire (1670) for Louis XIV's minister Colbert.",
+      "significance": "Shaped European Enlightenment debates on Oriental Despotism."
+    }
+  ],
+  "routes": [
+    {
+      "id": "rt-c12-battuta-corridor",
+      "name": "Ibn Battuta Overland & Monsoon Corridor (Tangier → Delhi → Calicut)",
+      "kind": "maritime",
+      "coordinates": [
+        [-5.834, 35.7595],
+        [31.2357, 30.0444],
+        [60.63, 41.55],
+        [68.1389, 27.3242],
+        [77.209, 28.6139],
+        [75.7804, 11.2588]
+      ],
+      "era": "1325–1347 CE",
+      "commodities": ["Textiles", "Spices", "Horses", "Manuscripts"],
+      "description": "Afro-Eurasian land and sea network traversed by Ibn Battuta from Morocco via Central Asia and Sind to Delhi and Malabar."
+    }
+  ]
+}

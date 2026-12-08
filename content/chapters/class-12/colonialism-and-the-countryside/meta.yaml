@@ -1,0 +1,46 @@
+id: c12-t09-colonialism-countryside
+slug: colonialism-and-the-countryside
+grade: 12
+book: "Themes in Indian History Part III"
+chapterNumber: "Theme 9"
+title: "Colonialism and the Countryside"
+subtitle: "Permanent Settlement, Fifth Report (1813), Santhal Hul & Deccan Riots (CUET 314 / UPSC)"
+theme: "Exploring Official Archives"
+era: "Colonial Land Revenue & Rural Resistance (1793–1878 CE)"
+yearRange: [1793, 1878]
+region: "Burdwan (Bengal), Rajmahal Hills (Damin-i-Koh) & Bombay Deccan (Supa)"
+syllabus_track: ncf_se_2026
+edition_status: active
+competencies:
+  - CBSE-12-T9
+  - CUET-314-U10
+  - SEIXAS-EVIDENCE
+archetypes:
+  - source-detective
+  - timeline
+  - retrieval
+bigSixFocus:
+  - evidence
+  - cause_consequence
+  - perspective
+plateIds:
+  - calico-weaver-loom
+  - mughal-ain-miniature
+estimatedMinutes: 45
+citations:
+  - title: "The Fifth Report from the Select Committee on the Affairs of the East India Company (1812/1813)"
+    authorOrBody: "British Parliament Select Committee (ed. Walter Kelly Firminger)"
+    archiveOrPublisher: "House of Commons / R. Cambray & Co., Calcutta"
+    yearOrEdition: "1813 / 1917–1918"
+  - title: "An Account of the District of Bhagalpur in 1810–11 (Rajmahal Hills Field Survey)"
+    authorOrBody: "Francis Buchanan-Hamilton"
+    archiveOrPublisher: "Bihar and Orissa Research Society / National Archives of India"
+    yearOrEdition: "1810–11 (pub. 1939)"
+  - title: "Report of the Commission Appointed in India to Inquire into the Causes of the Riots in the Districts of Poona and Ahmednagar (Deccan Riots Commission)"
+    authorOrBody: "Government of Bombay / British Parliamentary Papers"
+    archiveOrPublisher: "Bombay Government Central Press / National Archives of India"
+    yearOrEdition: "1878"
+examTags:
+  - CBSE-Board-12
+  - CUET-314
+  - UPSC-Prelims

@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" role="img" aria-labelledby="title-18 desc-18">
+  <title id="title-18">Indian Pit-Loom Weaver &amp; Coromandel Chintz Trade Specimen</title>
+  <desc id="desc-18">Archival plate illustrating an Indian ground pit-loom with suspended reed and foot treadles beside a mordant-dyed Coromandel calico palampore swatch and data on the 1700 and 1721 British Calico Acts.</desc>
+  <defs>
+    <linearGradient id="madderRed" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#B03A2E"/>
+      <stop offset="100%" stop-color="#7B241C"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="560" fill="#FBF7EE"/>
+  <rect x="18" y="18" width="764" height="524" fill="none" stroke="#9E7B2F" stroke-width="2"/>
+  <rect x="24" y="24" width="752" height="512" fill="none" stroke="#1B365D" stroke-width="1"/>
+
+  <text x="44" y="54" font-family="Georgia, serif" font-size="11" letter-spacing="2.4" fill="#9E7B2F" font-weight="bold">PLATE XVIII · INDIAN OCEAN TEXTILE ECONOMY · 17th–19th CENTURY CE</text>
+  <text x="44" y="82" font-family="Georgia, serif" font-size="22" fill="#1B365D" font-weight="bold">Indian Pit Loom &amp; Coromandel Chintz Trade</text>
+  <line x1="44" y1="94" x2="756" y2="94" stroke="#9E7B2F" stroke-width="1.2"/>
+
+  <!-- Left: Cross-Section Diagram of Ground Pit-Loom -->
+  <g transform="translate(46, 114)">
+    <rect x="0" y="0" width="398" height="344" rx="4" fill="#F4EDE0" stroke="#9E7B2F" stroke-width="1.4"/>
+    <text x="199" y="24" text-anchor="middle" font-family="Georgia, serif" font-size="12" fill="#1B365D" font-weight="bold">GROUND PIT-LOOM MECHANICS (CROSS-SECTION)</text>
+    <line x1="18" y1="34" x2="380" y2="34" stroke="#D1C2A5"/>
+
+    <!-- Earth Pit & Floor -->
+    <g transform="translate(24, 62)">
+      <!-- Earth ground line -->
+      <path d="M 0 154 L 220 154 L 220 202 L 290 202 L 290 154 L 350 154" fill="none" stroke="#6B5028" stroke-width="2.5"/>
+      <rect x="220" y="154" width="70" height="48" fill="#DFD1B8"/>
+      <text x="255" y="182" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#4A361C">TREADLE PIT</text>
+
+      <!-- Bamboo Overhead Frame & Heddles -->
+      <line x1="130" y1="22" x2="130" y2="154" stroke="#5A3F1A" stroke-width="3.5"/>
+      <line x1="210" y1="22" x2="210" y2="154" stroke="#5A3F1A" stroke-width="3.5"/>
+      <line x1="100" y1="22" x2="240" y2="22" stroke="#5A3F1A" stroke-width="4"/>
+
+      <!-- Warp Beam & Cloth Roller -->
+      <circle cx="42" cy="116" r="14" fill="#A67C46" stroke="#4D3516" stroke-width="1.8"/>
+      <text x="42" y="144" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#3D3122">Warp Beam</text>
+      <circle cx="292" cy="116" r="12" fill="#A67C46" stroke="#4D3516" stroke-width="1.8"/>
+      <text x="292" y="144" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#3D3122">Cloth Beam</text>
+
+      <!-- Shed & Warp Threads -->
+      <line x1="56" y1="116" x2="170" y2="96" stroke="#1B365D" stroke-width="1.4"/>
+      <line x1="56" y1="116" x2="170" y2="136" stroke="#1B365D" stroke-width="1.4"/>
+      <line x1="170" y1="96" x2="280" y2="116" stroke="#B84A27" stroke-width="1.8"/>
+      <line x1="170" y1="136" x2="280" y2="116" stroke="#B84A27" stroke-width="1.8"/>
+
+      <!-- Suspended Heddles & Reed -->
+      <rect x="160" y="64" width="20" height="84" fill="none" stroke="#8C6B32" stroke-width="2"/>
+      <line x1="170" y1="22" x2="170" y2="64" stroke="#5A3F1A" stroke-width="1.5"/>
+      <line x1="170" y1="148" x2="246" y2="196" stroke="#3D3122" stroke-width="1.4" stroke-dasharray="3 2"/>
+
+      <!-- Flying Shuttle -->
+      <path d="M 186 116 L 204 111 L 222 116 L 204 121 Z" fill="#9E7B2F" stroke="#4D3516"/>
+    </g>
+
+    <text x="20" y="294" font-family="sans-serif" font-size="9.5" fill="#1B365D" font-weight="bold">Why Pit Looms Excelled:</text>
+    <text x="20" y="311" font-family="sans-serif" font-size="9" fill="#3D3122">• Ground humidity kept ultra-fine cotton warp from snapping</text>
+    <text x="20" y="326" font-family="sans-serif" font-size="9" fill="#3D3122">• Centres: Dhaka (muslin), Masulipatnam (chintz), Surat (calico)</text>
+  </g>
+
+  <!-- Right: Mordant-Dyed Chintz Swatch & Calico Acts Timeline -->
+  <g transform="translate(464, 114)">
+    <rect x="0" y="0" width="292" height="344" rx="4" fill="#F4EDE0" stroke="#9E7B2F" stroke-width="1.4"/>
+    <text x="146" y="24" text-anchor="middle" font-family="Georgia, serif" font-size="12" fill="#1B365D" font-weight="bold">CHINTZ SWATCH &amp; TRADE SHIFT</text>
+    <line x1="16" y1="34" x2="276" y2="34" stroke="#D1C2A5"/>
+
+    <!-- Kalamkari / Chintz Tree-of-Life Floral Swatch -->
+    <g transform="translate(36, 48)">
+      <rect x="0" y="0" width="220" height="148" fill="#FAF4E6" stroke="#7B241C" stroke-width="2"/>
+      <rect x="8" y="8" width="204" height="132" fill="none" stroke="#1B365D" stroke-width="1" stroke-dasharray="4 2"/>
+      <!-- Floral Motifs in Madder Red & Indigo -->
+      <path d="M 110 132 C 110 92, 92 70, 110 32" fill="none" stroke="#5A4223" stroke-width="2.6"/>
+      <path d="M 110 96 C 84 88, 66 70, 56 54 M 110 82 C 138 74, 156 58, 166 44" fill="none" stroke="#5A4223" stroke-width="2"/>
+      <circle cx="110" cy="30" r="12" fill="url(#madderRed)"/>
+      <circle cx="54" cy="52" r="9" fill="#1B365D"/>
+      <circle cx="168" cy="42" r="9" fill="url(#madderRed)"/>
+      <circle cx="78" cy="102" r="7" fill="#9E7B2F"/>
+      <circle cx="144" cy="100" r="7" fill="#1B365D"/>
+    </g>
+
+    <g transform="translate(18, 212)" font-family="sans-serif">
+      <text x="0" y="0" font-size="10" fill="#1B365D" font-weight="bold">From Export Giant to Deindustrialisation:</text>
+      <text x="0" y="18" font-size="9" fill="#3D3122">• 1700 &amp; 1721 Calico Acts: Britain banned dyed</text>
+      <text x="0" y="32" font-size="9" fill="#3D3122">  Indian calicos to protect domestic wool/silk</text>
+      <text x="0" y="50" font-size="9" fill="#3D3122">• 1760s–1830s: Spinning jenny &amp; Lancashire mills</text>
+      <text x="0" y="64" font-size="9" fill="#3D3122">  reversed textile flows under East India Co. tariffs</text>
+      <text x="0" y="82" font-size="9" fill="#3D3122">• 1850s+: Handloom weavers survived via niche</text>
+      <text x="0" y="96" font-size="9" fill="#3D3122">  borders, Banarasi brocades, and coarse khadi</text>
+    </g>
+  </g>
+
+  <line x1="44" y1="478" x2="756" y2="478" stroke="#D1C2A5"/>
+  <text x="44" y="502" font-family="monospace" font-size="10.5" fill="#5A4A35">ACCESSION: OI-ARCH-018 | HUBS: MASULIPATNAM (16.19°N, 81.14°E) &amp; SURAT | LICENSE: CC0-1.0</text>
+  <text x="44" y="520" font-family="sans-serif" font-size="10" fill="#7A6542">Open Itihasa Clean-Room Archival Reconstruction · Coromandel Kalamkari &amp; Textile History</text>
+</svg>

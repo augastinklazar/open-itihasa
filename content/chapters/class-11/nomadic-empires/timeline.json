@@ -1,0 +1,91 @@
+{
+  "chapterId": "c11-t03-nomadic-empires",
+  "events": [
+    {
+      "id": "ev-nom-1162",
+      "year": 1162,
+      "yearLabel": "c. 1162 CE",
+      "title": "Birth of Temujin on the Mongolian Steppe",
+      "summary": "Temujin survives childhood poverty after his father Yesugei's murder and builds alliances across steppe clans.",
+      "region": "Mongolian Steppe",
+      "bigSix": ["cause_consequence", "perspective"]
+    },
+    {
+      "id": "ev-nom-1206",
+      "year": 1206,
+      "yearLabel": "1206 CE",
+      "title": "Onon River Quriltai Proclaims Genghis Khan",
+      "summary": "Tribal assembly acclaims Temujin as Genghis Khan ('Universal Ruler'), reorganising warriors into decimal tuman units.",
+      "region": "Onon River",
+      "bigSix": ["significance", "cause_consequence"]
+    },
+    {
+      "id": "ev-nom-1219",
+      "year": 1219,
+      "yearLabel": "1219–1221 CE",
+      "title": "Khwarazm Campaign & Siege Engineering",
+      "summary": "Following execution of Mongol envoys, cavalry and siege engines capture Bukhara, Samarkand, and Merv.",
+      "region": "Central Asia & Khorasan",
+      "bigSix": ["cause_consequence", "evidence"]
+    },
+    {
+      "id": "ev-nom-1240",
+      "year": 1240,
+      "yearLabel": "c. 1240 CE",
+      "title": "Secret History of the Mongols & Yam Expansion",
+      "summary": "Mongol royal chronicle is compiled under Ögedei Khan while Yam postal relays and paiza passes link Karakorum across Eurasia.",
+      "region": "Karakorum & Eurasia",
+      "bigSix": ["evidence", "perspective"],
+      "plateId": "kabir-bhakti-manuscript"
+    },
+    {
+      "id": "ev-nom-1295",
+      "year": 1295,
+      "yearLabel": "1295–1304 CE",
+      "title": "Ghazan Khan's Reforms & Rashid al-Din's Chronicle",
+      "summary": "Ilkhanid ruler Ghazan converts to Islam, protects Iranian peasants and qanats, and commissions Rashid al-Din's world history.",
+      "region": "Ilkhanid Persia",
+      "bigSix": ["continuity_change", "perspective"]
+    }
+  ],
+  "motifMatches": [
+    {
+      "id": "mm-nom-01",
+      "prompt": "Match the Mongol administrative institution to its exact function",
+      "leftItem": "Paiza (Gerege) Tablet",
+      "rightItem": "Inscribed metal passport granting envoys and merchants fresh horses and safe passage",
+      "eraLabel": "13th–14th c. CE",
+      "explanation": "Couriers presented paiza tablets at Yam relay posts spaced roughly 25 miles apart."
+    },
+    {
+      "id": "mm-nom-02",
+      "prompt": "Match the historical chronicler to their vantage point on the Mongols",
+      "leftItem": "Rashid al-Din (Jami' al-Tawarikh)",
+      "rightItem": "Ilkhanid vizier who documented Ghazan Khan's agrarian reforms alongside Mongol oral traditions",
+      "eraLabel": "c. 1307 CE",
+      "explanation": "Rashid al-Din warned rulers that raiding settled villages destroyed long-term tax revenue."
+    }
+  ],
+  "continuityCards": [
+    {
+      "id": "cc-nom-01",
+      "theme": "From Steppe Raids to Settled Bureaucracy",
+      "statement": "Within two generations after Genghis Khan, Mongol uluses in China (Yuan) and Persia (Ilkhanate) adopted settled tax reforms and protected peasants.",
+      "classification": "change",
+      "periodStart": "1206 CE",
+      "periodEnd": "1310 CE",
+      "evidence": "Contrast the 1220s Khorasan destruction with Qubilai Khan's and Ghazan Khan's agricultural edicts.",
+      "bigSix": "continuity_change"
+    },
+    {
+      "id": "cc-nom-02",
+      "theme": "Religious Pluralism & Caravan Protection",
+      "statement": "Across all four Mongol khanates, rulers consistently employed multi-faith administrators and guarded Silk Road merchants.",
+      "classification": "continuity",
+      "periodStart": "1206 CE",
+      "periodEnd": "1360 CE",
+      "evidence": "Buddhist, Christian, Muslim, and Daoist clerics received tax exemptions while ortoq merchant guilds prospered.",
+      "bigSix": "perspective"
+    }
+  ]
+}

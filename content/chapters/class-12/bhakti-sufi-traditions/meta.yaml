@@ -1,0 +1,46 @@
+id: c12-t06-bhakti-sufi-traditions
+slug: bhakti-sufi-traditions
+grade: 12
+book: "Themes in Indian History Part II"
+chapterNumber: "Theme 6"
+title: "Bhakti-Sufi Traditions"
+subtitle: "Alvars, Nayanars, Virashaivas, Chishti Khanqahs & Kabir Manuscripts (CUET 314 / UPSC)"
+theme: "Changes in Religious Beliefs and Devotional Texts"
+era: "Devotional Traditions & Manuscript Archives (c. 8th–18th Century CE)"
+yearRange: [700, 1750]
+region: "Tamilakam, Karnataka, Ajmer, Delhi, Varanasi, Punjab & Rajasthan"
+syllabus_track: ncf_se_2026
+edition_status: active
+competencies:
+  - CBSE-12-T6
+  - CUET-314-U6
+  - SEIXAS-CONTINUITY
+archetypes:
+  - source-detective
+  - timeline
+  - retrieval
+bigSixFocus:
+  - continuity_change
+  - perspective
+  - evidence
+plateIds:
+  - kabir-bhakti-manuscript
+  - chola-nataraja-bronze
+estimatedMinutes: 45
+citations:
+  - title: "A Weaver Named Kabir & The Bijak of Kabir"
+    authorOrBody: "Charlotte Vaudeville; Linda Hess & Shukdev Singh"
+    archiveOrPublisher: "Oxford University Press / Sahitya Akademi"
+    yearOrEdition: "1993 / 2002"
+  - title: "Speaking of Siva (Basavanna & Akka Mahadevi Vachanas) & Hymns for the Drowning"
+    authorOrBody: "A.K. Ramanujan"
+    archiveOrPublisher: "Penguin Classics / Princeton University Press"
+    yearOrEdition: "1973 / 1981"
+  - title: "Nizam ad-din Awliya: Morals for the Heart (Fawa'id al-Fu'ad) & The Sikhs of the Punjab"
+    authorOrBody: "Amir Hasan Sijzi (trans. Bruce B. Lawrence); J.S. Grewal"
+    archiveOrPublisher: "Paulist Press / Cambridge University Press"
+    yearOrEdition: "1992 / 1990"
+examTags:
+  - CBSE-Board-12
+  - CUET-314
+  - UPSC-Prelims

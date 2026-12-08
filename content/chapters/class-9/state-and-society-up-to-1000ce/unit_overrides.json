@@ -1,0 +1,194 @@
+{
+  "chapterId": "c9-p1-ch05-state-society-1000ce",
+  "sparkHook": "From Mauryan Prakrit boulders and Indo-Roman ports to Nalanda's 23-hectare campus and Chola sabhas, how did Indian states evolve up to 1000 CE?",
+  "eraTag": "c. 600 BCE–1000 CE",
+  "crossLinks": [
+    {
+      "chapterId": "c7-p1-ch05-rise-of-empires",
+      "grade": 7,
+      "slug": "rise-of-empires",
+      "title": "The Rise of Empires",
+      "relation": "Deepens Mauryan administrative foundations into post-Mauryan, Gupta, and early Chola society."
+    },
+    {
+      "chapterId": "c9-p2-ch03-resistance-resilience",
+      "grade": 9,
+      "slug": "resistance-and-resilience",
+      "title": "Resistance and Resilience (1000-1700 CE)",
+      "relation": "Continues Uttaramerur Chola sabha governance into the second millennium CE."
+    }
+  ],
+  "timeGlitches": [
+    {
+      "id": "c9p1c5-tg-01",
+      "statement": "Around 250 BCE, Mauryan officers read Ashoka's Prakrit edicts to villagers from printed Bengali broadsheets.",
+      "glitchToken": "printed Bengali broadsheets",
+      "correction": "Mauryan officials inscribed edicts onto granite boulders and Chunar sandstone pillars in Brahmi and Kharoshthi scripts.",
+      "eraLabel": "c. 250 BCE",
+      "takeaway": "Stone rock and pillar edicts served as durable public announcements along Mauryan highways.",
+      "examFact": "James Prinsep deciphered Ashokan Brahmi and Kharoshthi inscriptions in 1837–1838.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c9p1c5-tg-02",
+      "statement": "In the 7th century CE, Xuanzang studied Buddhist philosophy at Nalanda using steel steam presses.",
+      "glitchToken": "steel steam presses",
+      "correction": "Nalanda's library towers (Dharmaganja) preserved handwritten birch-bark and palm-leaf manuscripts copied by monastic scribes.",
+      "eraLabel": "c. 637 CE",
+      "takeaway": "Before movable type, monastic scriptoria like Nalanda multiplied books meticulously by hand on palm-leaf folios.",
+      "examFact": "Xuanzang (637–642 CE) and Yijing (673 CE) carried hundreds of Sanskrit manuscripts from Nalanda back to China.",
+      "bigSixTag": "evidence"
+    }
+  ],
+  "dominoChains": [
+    {
+      "id": "c9p1c5-dc-01",
+      "title": "Iron, Surpluses & the Second Urbanisation",
+      "cause": "Deep-tilling iron ploughshares spread across fertile Ganga alluvium",
+      "catalyst": "Agricultural surpluses and NBPW trade hubs mint silver karshapanas",
+      "consequence": "Sixteen walled Mahajanapadas and gana-sanghas rise by 600 BCE",
+      "distractors": [
+        "Northern India abandons river farming for desert herding",
+        "Bronze Age Uruk conquers Pataliputra"
+      ],
+      "takeaway": "Ganga-basin iron tools and monetised silver coinage propelled India's Second Urbanisation.",
+      "examFact": "Northern Black Polished Ware (NBPW) marks this urban expansion (c. 600–200 BCE).",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c9p1c5-dc-02",
+      "title": "Agrahara Grants & Samanta Decentralisation",
+      "cause": "Gupta and post-Gupta kings endow tax-free agrahara villages",
+      "catalyst": "Regional intermediaries (samantas) accumulate autonomous revenue and troops",
+      "consequence": "By 750–1000 CE, Palas, Pratiharas, Rashtrakutas, and Cholas shape regional states",
+      "distractors": [
+        "Every village committee at Uttaramerur is abolished in 921 CE",
+        "Indo-Roman amphora trade moves to the Arctic"
+      ],
+      "takeaway": "Land-grant decentralisation bridged classical empires and medieval regional kingdoms.",
+      "examFact": "Copper-plate charters documented permanent revenue transfers to scholars and temples.",
+      "bigSixTag": "continuity_change"
+    }
+  ],
+  "meanwhileWorld": [
+    {
+      "id": "c9p1c5-mw-01",
+      "anchorTitle": "Indo-Roman Monsoon Trade at Arikamedu & Muziris",
+      "anchorYearLabel": "1st c. BCE–2nd c. CE",
+      "anchorRegion": "South India & Mediterranean",
+      "prompt": "As Tamilakam ports exchanged pepper for gold at Arikamedu (1st c. CE), what empire unified Mediterranean sea lanes?",
+      "contemporaryMatch": "The Roman Empire under Augustus and early emperors connects Ostia, Alexandria, and Red Sea ports",
+      "distractors": [
+        "Chhatrapati Shivaji builds Sindhudurg sea fort",
+        "The Constituent Assembly debates Fundamental Rights",
+        "Sankardev establishes Assam's Namghars"
+      ],
+      "takeaway": "Monsoon sailing winds linked Sangam South India directly to Roman Red Sea and Mediterranean markets.",
+      "examFact": "Roman Dressel 2-4 amphora sherds and coin hoards in South India confirm the Periplus of the Erythraean Sea.",
+      "bigSixTag": "significance"
+    },
+    {
+      "id": "c9p1c5-mw-02",
+      "anchorTitle": "Xuanzang Visits Nalanda & Harshavardhana's Kannauj",
+      "anchorYearLabel": "c. 630–642 CE",
+      "anchorRegion": "Bihar & Uttar Pradesh",
+      "prompt": "While Xuanzang studied at Nalanda in 637–642 CE, which Chinese dynasty sponsored Silk Road scholarship?",
+      "contemporaryMatch": "The Tang Dynasty expands cosmopolitan Chang'an and trans-Asian Buddhist translation",
+      "distractors": [
+        "Harappan artisans carve steatite unicorn seals",
+        "The East India Company secures Bengal Diwani",
+        "Mesolithic hunters paint Bhimbetka Shelter III F-23"
+      ],
+      "takeaway": "Seventh-century Tang China and post-Gupta India sustained a vibrant overland and maritime scholarly network.",
+      "examFact": "Xuanzang's Si-Yu-Ki records both Harshavardhana's assemblies at Kannauj and Nalanda's curriculum.",
+      "bigSixTag": "continuity_change"
+    }
+  ],
+  "broadsheetForges": [
+    {
+      "id": "c9p1c5-bf-01",
+      "prompt": "Assemble the Mauryan epigraphic summary from Girnar and Sarnath.",
+      "correctHeadline": "Ashokan Prakrit Edicts Proclaim Dhamma Governance Along Empire Roads",
+      "correctLocation": "Girnar & Sarnath, Mauryan Empire",
+      "correctQuote": "Post-Kalinga remorse shifts policy from armed conquest to moral persuasion.",
+      "headlineDistractors": [
+        "Dahsala Survey Standardises Mughal Cash Rates",
+        "Permanent Settlement Auctions Bengal Estates"
+      ],
+      "locationDistractors": [
+        "Raigad Bastion, Western Ghats",
+        "Dandi Salt Pans, Gujarat"
+      ],
+      "quoteDistractors": [
+        "Cusped arches cool Hampi's royal pavilion.",
+        "Clay ration bowls feed Uruk canal crews."
+      ],
+      "takeaway": "Ashoka's stone edicts made ethical accountability visible across India in everyday Prakrit.",
+      "examFact": "Major Rock Edict XIII documents Ashoka's remorse after the c. 261 BCE Kalinga campaign.",
+      "bigSixTag": "ethical_dimension"
+    },
+    {
+      "id": "c9p1c5-bf-02",
+      "prompt": "Assemble the archival dossier on Gupta-era Nalanda Mahavihara.",
+      "correctHeadline": "Eleven Brick Quadrangles House International Scholars at Nalanda",
+      "correctLocation": "Nalanda, Middle Ganga Plain",
+      "correctQuote": "Endowed villages sustain debates in logic, grammar, astronomy, and medicine.",
+      "headlineDistractors": [
+        "Santhal Hul Mobilises Across Rajmahal Hills",
+        "British Parliament Enacts 1700 Calico Ban"
+      ],
+      "locationDistractors": [
+        "Azamgarh, Purvanchal",
+        "Bhimbetka Shelter III F-23, Vindhyas"
+      ],
+      "quoteDistractors": [
+        "Two-masted gurabs patrol shallow Konkan reefs.",
+        "Composite chert microliths tip Mesolithic spears."
+      ],
+      "takeaway": "Nalanda stood as Asia's premier residential university from the 5th to 12th centuries CE.",
+      "examFact": "UNESCO WHC #1502 protects Nalanda's 23-hectare core archaeological zone.",
+      "bigSixTag": "significance"
+    }
+  ],
+  "dilemmaCards": [
+    {
+      "id": "c9p1c5-dil-01",
+      "roleTitle": "Mauryan Provincial Governor (c. 255 BCE)",
+      "scenario": "Imperial decrees arrive from Pataliputra. Should you lock them inside office scrolls or carve them in local Prakrit at town crossroads?",
+      "leftChoice": "Carve Prakrit edicts at busy crossroads and read them on festival days",
+      "rightChoice": "Keep decrees private inside the magistrate's chamber",
+      "leftEffects": { "legitimacy": 18, "treasury": -4, "stability": 16 },
+      "rightEffects": { "legitimacy": -16, "treasury": 4, "stability": -12 },
+      "historicalPath": "left",
+      "takeaway": "Public edicts in Brahmi and Kharoshthi turned imperial Dhamma into shared civic law.",
+      "examFact": "Separate Rock Edicts at Dhauli and Jaugada specifically instructed magistrates to treat frontier citizens justly.",
+      "bigSixTag": "ethical_dimension"
+    },
+    {
+      "id": "c9p1c5-dil-02",
+      "roleTitle": "Sangam Port Magistrate at Arikamedu (1st c. CE)",
+      "scenario": "Roman ships arrive on southwest monsoon winds seeking black pepper and fine cotton. How do you regulate port trade?",
+      "leftChoice": "Provide secure guild warehouses and fair customs weighing",
+      "rightChoice": "Confiscate foreign wine amphorae without harbour receipts",
+      "leftEffects": { "legitimacy": 14, "treasury": 18, "stability": 14 },
+      "rightEffects": { "legitimacy": -14, "treasury": -16, "stability": -12 },
+      "historicalPath": "left",
+      "takeaway": "Predictable port customs made Coromandel and Malabar harbours thrive in Indo-Roman trade.",
+      "examFact": "Sangam poems and Arikamedu archaeology confirm flourishing pepper-for-gold exchanges.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c9p1c5-dil-03",
+      "roleTitle": "Uttaramerur Sabha Auditor (921 CE)",
+      "scenario": "A candidate for the village Tank Committee (eri-variyam) has not submitted last year's expenditure accounts. Should he enter the pot-ticket lottery?",
+      "leftChoice": "Disqualify defaulters and relatives per the stone-carved rules",
+      "rightChoice": "Allow un-audited candidates into the kudavolai pot anyway",
+      "leftEffects": { "legitimacy": 18, "treasury": 12, "stability": 16 },
+      "rightEffects": { "legitimacy": -18, "treasury": -10, "stability": -15 },
+      "historicalPath": "left",
+      "takeaway": "Strict conflict-of-interest and audit rules kept Chola village irrigation committees accountable.",
+      "examFact": "Parantaka I's 919 and 921 CE Uttaramerur inscriptions detail candidate age, property, and audit qualifications.",
+      "bigSixTag": "evidence"
+    }
+  ]
+}

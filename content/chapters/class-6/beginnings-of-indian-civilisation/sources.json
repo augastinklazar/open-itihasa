@@ -11,6 +11,7 @@
       "excerpt": "Carved in reverse (intaglio) onto a 3 cm square steatite tablet hardened by firing, showing a profiled bovine before a ritual stand and an upper register of concise script signs.",
       "translationNote": "The Harappan script remains undeciphered; short inscriptions averaging 5 signs likely encode names, titles, or guild marks.",
       "provenance": "Archaeological excavation context, Mature Harappan urban stratum.",
+      "sourceCitation": "J. Marshall (ed.), Mohenjo-daro and the Indus Civilization (ASI, 1931), Vol. II, Seal Corpus.",
       "reliabilityPrompt": "Why does the reverse-carved surface and perforated boss on the back tell archaeologists this was a functional stamp rather than a coin?",
       "biasIndicators": [
         "Represents urban commercial/administrative elites more visibly than rural farmers.",
@@ -60,6 +61,7 @@
       "excerpt": "A trapezoidal kiln-brick basin measuring approximately 214 m by 36 m, fitted with a 12 m inlet channel and wooden-shutter spillway connected to a palaeo-channel of the Sabarmati-Bhogavo delta.",
       "translationNote": "Archaeological plan reconstructed from excavated brick courses and burnt-clay sealings recovered in the adjacent 64-bay warehouse.",
       "provenance": "Excavations along the Saurashtra coastal plain.",
+      "sourceCitation": "S. R. Rao, Lothal: A Harappan Port Town (1955–62), Memoirs of the Archaeological Survey of India No. 78 (1979).",
       "reliabilityPrompt": "What excavated finds inside the adjacent warehouse corroborate that this basin handled maritime cargo rather than irrigation alone?",
       "biasIndicators": [
         "Architectural plans show peak phase capacity rather than seasonal silting repairs."
@@ -108,6 +110,7 @@
       "excerpt": "Stone-lined stepped water tanks surrounding a tri-partite fortified city (Citadel, Middle Town, Lower Town), paired with ten large white gypsum inlay signs originally mounted on a wooden plank above the North Gate.",
       "translationNote": "Stone masonry replaced pure brick architecture here because local sandstone beds were abundant on Khadir Island.",
       "provenance": "Excavated urban water-harvesting complex and gatehouse.",
+      "sourceCitation": "R. S. Bisht / ASI Dholavira Nomination Dossier, UNESCO World Heritage List No. 1645 (2021).",
       "reliabilityPrompt": "How does Dholavira's use of dressed sandstone instead of only baked brick demonstrate environmental adaptation within shared Harappan planning?",
       "biasIndicators": [
         "Monumental citadel walls outlast perishable timber superstructures."

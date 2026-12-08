@@ -1,0 +1,431 @@
+{
+  "chapterId": "c7-p2-ch05-home-to-many",
+  "version": "2026-27.4",
+  "crossChapterLinks": [
+    {
+      "chapterId": "c6-ch08-unity-in-diversity",
+      "grade": 6,
+      "slug": "unity-in-diversity",
+      "title": "Unity in Diversity, or 'Many in the One'",
+      "relation": "Shows how India's internal regional diversity expanded to welcome maritime diasporas."
+    },
+    {
+      "chapterId": "c7-p2-ch04-turning-tides",
+      "grade": 7,
+      "slug": "turning-tides-11th-12th-centuries",
+      "title": "Turning Tides: 11th and 12th Centuries",
+      "relation": "Connects Chola-era coastal guilds and Bhakti openness to plural coastal charters."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c7-hm-lesson-0",
+      "chapterId": "c7-p2-ch05-home-to-many",
+      "grade": 7,
+      "slug": "india-a-home-to-many",
+      "lessonIndex": 0,
+      "kind": "concept",
+      "title": "Copper Charters of the Malabar Coast",
+      "subtitle": "How the 849 CE Tharisapalli and c. 1000 CE Cochin Plates protected diverse guilds",
+      "durationMin": 5,
+      "anchor": {
+        "eraLabel": "c. 1st–11th Century CE",
+        "region": "Kollam & Kochi (Malabar Coast)",
+        "yearsAgoLabel": "1,175 to 1,025 years ago",
+        "hookQuestion": "Why do ancient copper plates in Kerala carry witness signatures in four completely different languages?"
+      },
+      "blocks": [
+        {
+          "id": "c7-hm-l0-b1",
+          "kind": "story-beat",
+          "heading": "Written Promises in Durable Copper",
+          "body": "Monsoon spice ships turned Malabar ports like Kollam and Kodungallur into bustling crossroads. In 849 CE, Chera rulers issued the Tharisapalli Copper Plates protecting the St. Thomas Christian community—signed by witnesses in Arabic, Pahlavi, and Hebrew alongside local Vatteluttu script.",
+          "glossaryTerms": ["Epigraphy"],
+          "audioNarration": "Monsoon spice ships turned Malabar ports like Kollam and Kodungallur into bustling crossroads. In 849 CE, Chera rulers issued the Tharisapalli Copper Plates protecting the St. Thomas Christian community—signed by witnesses in Arabic, Pahlavi, and Hebrew alongside local Vatteluttu script."
+        },
+        {
+          "id": "c7-hm-l0-lens1",
+          "kind": "artifact-lens",
+          "title": "Link Royal Charters to Cosmopolitan Maritime Guilds",
+          "plateId": "chola-nataraja-bronze",
+          "intro": "Inspect South Indian royal epigraphic traditions and Indian Ocean metalwork shaped by thriving port guilds.",
+          "pins": [
+            {
+              "id": "pin-hm-charter",
+              "x": 570,
+              "y": 310,
+              "label": "Legal & Temple Charters",
+              "insight": "Around 1000 CE, Bhaskara Ravi Varman granted Jewish leader Joseph Rabban the Cochin Plates and Anjuvannam guild headship.",
+              "examNote": "Cochin Jewish Copper Plates are preserved at Kochi's Paradesi Synagogue."
+            },
+            {
+              "id": "pin-hm-trade",
+              "x": 240,
+              "y": 290,
+              "label": "Indian Ocean Guild Networks",
+              "insight": "Christian, Jewish, Muslim, and local Tamil/Malayalam guilds cooperated along shared spice and bronze corridors.",
+              "examNote": "Anjuvannam and Manigramam were key medieval South Indian merchant guilds."
+            }
+          ]
+        },
+        {
+          "id": "c7-hm-l0-qc1",
+          "kind": "quick-check",
+          "question": "What do the 849 CE Tharisapalli Plates and c. 1000 CE Cochin Plates reveal about medieval Kerala rulers?",
+          "options": [
+            "They gave Christian and Jewish communities formal legal, tax, and guild protections in durable copper",
+            "They forbade any ships from West Asia from landing in India",
+            "They forced every merchant to speak only classical Latin"
+          ],
+          "answer": "They gave Christian and Jewish communities formal legal, tax, and guild protections in durable copper",
+          "encouragingFeedback": "Spot on! Copper charters turned religious pluralism into reliable coastal law.",
+          "examPrecisionNote": "Tharisapalli Plates (849 CE) and Cochin Plates (c. 1000 CE) are core primary sources of Indian Ocean pluralism."
+        }
+      ],
+      "retentionPrompt": "Take the 849 CE magistrate's decision and assemble the Kollam charter report.",
+      "retentionCards": [
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c7-hm-dil-01"
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c7-hm-bf-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c7-hm-l0-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "The 849 CE Tharisapalli Plates protected Kollam's St. Thomas Christians with Arabic, Pahlavi, Hebrew, and Vatteluttu witnesses.",
+          "Around 1000 CE, Bhaskara Ravi Varman conferred Anjuvannam guild rights on Jewish merchant Joseph Rabban.",
+          "Copper-plate charters anchored trust across diverse Indian Ocean merchant communities."
+        ],
+        "examPrecisionNote": "UPSC Key: Anjuvannam was an association of West Asian/maritime merchants (Jewish, Christian, Muslim, Zoroastrian) operating on Indian coasts."
+      }
+    },
+    {
+      "id": "c7-hm-lesson-1",
+      "chapterId": "c7-p2-ch05-home-to-many",
+      "grade": 7,
+      "slug": "india-a-home-to-many",
+      "lessonIndex": 1,
+      "kind": "concept",
+      "title": "Sanjan, Konkan & Coastal Sanctuary",
+      "subtitle": "Parsis, Bene Israel, Arab-Malabar Mappilas, and Siddis along western ports",
+      "durationMin": 5,
+      "anchor": {
+        "eraLabel": "c. 8th–17th Century CE",
+        "region": "Sanjan (Gujarat), Konkan & Kozhikode",
+        "yearsAgoLabel": "1,100 to 400 years ago",
+        "hookQuestion": "How did newcomers fleeing distant persecution become lifelong contributors to Gujarat, Maharashtra, and Kerala?"
+      },
+      "blocks": [
+        {
+          "id": "c7-hm-l1-b1",
+          "kind": "story-beat",
+          "heading": "Sugar in a Bowl of Milk",
+          "body": "According to the Qissa-i Sanjan, Zoroastrian refugees from Iran—the Parsis—landed at Sanjan in Gujarat and asked ruler Jadi Rana for shelter. Adopting Gujarati speech while tending their sacred fire, they integrated smoothly—just as Konkan's Marathi-speaking Bene Israel and African-origin Siddis enriched western coasts.",
+          "glossaryTerms": [],
+          "audioNarration": "According to the Qissa-i Sanjan, Zoroastrian refugees from Iran—the Parsis—landed at Sanjan in Gujarat and asked ruler Jadi Rana for shelter. Adopting Gujarati speech while tending their sacred fire, they integrated smoothly—just as Konkan's Marathi-speaking Bene Israel and African-origin Siddis enriched western coasts."
+        },
+        {
+          "id": "c7-hm-l1-map1",
+          "kind": "map-story",
+          "title": "Western Coast Sanctuary & Trade Ports",
+          "basemap": "india-physical-relief",
+          "intro": "Explore how ports from Sanjan and Alibaug to Kozhikode, Kochi, and Kollam welcomed diverse communities.",
+          "layers": [
+            {
+              "id": "hm-ports",
+              "label": "Sanctuary & Guild Ports",
+              "caption": "Gujarat, Konkan, and Malabar coasts received refugees and merchants across centuries.",
+              "showRivers": true,
+              "showRelief": true,
+              "showPoints": true,
+              "showRoutes": false
+            },
+            {
+              "id": "hm-sea-lane",
+              "label": "Arabian Sea Monsoon Corridor",
+              "caption": "Seasonal winds brought ships smoothly between the Persian Gulf, Red Sea, and western India.",
+              "showRivers": true,
+              "showRelief": true,
+              "showPoints": true,
+              "showRoutes": true
+            }
+          ],
+          "points": [
+            {
+              "id": "mp-hm-sanjan",
+              "name": "Sanjan (Gujarat)",
+              "lat": 20.197,
+              "lon": 72.796,
+              "category": "port",
+              "era": "c. 8th–10th Century CE",
+              "year": 936,
+              "description": "Historic landing place of Parsi refugees commemorated in Qissa-i Sanjan.",
+              "plateId": "kabir-bhakti-manuscript",
+              "significance": "Origin of India's Parsi community."
+            },
+            {
+              "id": "mp-hm-konkan",
+              "name": "Konkan Coast (Bene Israel & Siddis)",
+              "lat": 18.64,
+              "lon": 72.87,
+              "category": "settlement",
+              "era": "Historic to Early Modern",
+              "year": 1500,
+              "description": "Marathi-speaking Bene Israel and Siddi coastal communities.",
+              "significance": "Deep linguistic and maritime integration."
+            },
+            {
+              "id": "mp-hm-kozhikode",
+              "name": "Kozhikode (Calicut)",
+              "lat": 11.2588,
+              "lon": 75.7804,
+              "category": "port",
+              "era": "14th–15th Century",
+              "year": 1400,
+              "description": "Zamorin port praised by Ibn Battuta and Ming Admiral Zheng He.",
+              "significance": "Neutral maritime customs haven."
+            },
+            {
+              "id": "mp-hm-kochi",
+              "name": "Kochi / Kodungallur",
+              "lat": 9.96,
+              "lon": 76.26,
+              "category": "port",
+              "era": "c. 1000 CE",
+              "year": 1000,
+              "description": "Home to Cochin Jewish Copper Plates and early Christian/Islamic sites.",
+              "plateId": "chola-nataraja-bronze",
+              "significance": "Model of Malabar multi-faith harbour life."
+            },
+            {
+              "id": "mp-hm-kollam",
+              "name": "Kollam (Quilon)",
+              "lat": 8.8932,
+              "lon": 76.6141,
+              "category": "port",
+              "era": "849 CE",
+              "year": 849,
+              "description": "Site of the multilingual 849 CE Tharisapalli Copper Plates.",
+              "significance": "Key Indian Ocean spice port."
+            }
+          ],
+          "routes": [
+            {
+              "id": "rt-hm-arabian-sea-hospitality",
+              "name": "Western Coast Sanctuary Corridor",
+              "kind": "maritime",
+              "coordinates": [
+                [72.796, 20.197],
+                [72.87, 18.64],
+                [75.7804, 11.2588],
+                [76.26, 9.96],
+                [76.6141, 8.8932]
+              ],
+              "era": "1st–17th Century CE",
+              "commodities": ["Pepper", "Textiles", "Copper charters"],
+              "description": "Connected Gujarat, Konkan, and Kerala harbours."
+            }
+          ]
+        },
+        {
+          "id": "c7-hm-l1-qc1",
+          "kind": "quick-check",
+          "question": "How did coastal groups like the Parsis in Gujarat and Bene Israel in Maharashtra balance old and new identities?",
+          "options": [
+            "They adopted Gujarati and Marathi as daily languages while preserving their ancestral religious faiths and customs",
+            "They refused to learn any Indian language for a thousand years",
+            "They abandoned all sacred traditions immediately upon landing"
+          ],
+          "answer": "They adopted Gujarati and Marathi as daily languages while preserving their ancestral religious faiths and customs",
+          "encouragingFeedback": "Spot on! Preserving inner faith while embracing local speech and craft built lasting harmony.",
+          "examPrecisionNote": "Similarly, Kerala's Mappila, Christian, and Jewish communities developed vibrant Malayalam literary and musical traditions."
+        }
+      ],
+      "retentionPrompt": "Rebuild the sugar-in-milk integration chain and assemble the Sanjan report.",
+      "retentionCards": [
+        {
+          "type": "domino-chain",
+          "cardId": "c7-hm-dc-02"
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c7-hm-bf-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c7-hm-l1-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Zoroastrian (Parsi) migrants at Sanjan were welcomed and became vital contributors to Gujarat and Indian civic life.",
+          "Konkan's Bene Israel and Siddi communities blended regional Marathi speech with distinct heritage.",
+          "Neutral customs laws at Kozhikode drew Arab, Chinese, and European ships alike."
+        ],
+        "examPrecisionNote": "NCERT Key: Remember the Qissa-i Sanjan metaphor—sweetening the bowl without making it overflow."
+      }
+    },
+    {
+      "id": "c7-hm-lesson-2",
+      "chapterId": "c7-p2-ch05-home-to-many",
+      "grade": 7,
+      "slug": "india-a-home-to-many",
+      "lessonIndex": 2,
+      "kind": "concept",
+      "title": "Shared Manuscripts & Living Pluralism",
+      "subtitle": "How Tibetan scholars, Sufis, and Bhakti poets wove cross-cultural synthesis",
+      "durationMin": 5,
+      "anchor": {
+        "eraLabel": "13th–20th Century CE",
+        "region": "Northern Plains, Deccan & Himalayas",
+        "yearsAgoLabel": "Across eight centuries",
+        "hookQuestion": "How did everyday poetry, architecture, and hospitality turn diverse arrivals into one plural culture?"
+      },
+      "blocks": [
+        {
+          "id": "c7-hm-l2-b1",
+          "kind": "story-beat",
+          "heading": "Languages Borrowing From Neighbours",
+          "body": "Hospitality extended far beyond harbours. Across inland towns, Sufi khanqahs offered shared meals (langar) to all visitors, while Bhakti-Sufi manuscripts wove Persian, Arabic, Sanskrit, and regional words together. Centuries later, India's hospitality continued—welcoming Tibetan refugees and scholars preserving ancient Himalayan wisdom.",
+          "glossaryTerms": ["Sufi", "Bhakti"],
+          "audioNarration": "Hospitality extended far beyond harbours. Across inland towns, Sufi khanqahs offered shared meals (langar) to all visitors, while Bhakti-Sufi manuscripts wove Persian, Arabic, Sanskrit, and regional words together. Centuries later, India's hospitality continued—welcoming Tibetan refugees and scholars preserving ancient Himalayan wisdom."
+        },
+        {
+          "id": "c7-hm-l2-lens1",
+          "kind": "artifact-lens",
+          "title": "Examine Plural Cultural Transmission in Manuscripts",
+          "plateId": "kabir-bhakti-manuscript",
+          "intro": "Inspect the rag-paper pothi folio and regional anthology comparison showing cross-community preservation.",
+          "pins": [
+            {
+              "id": "pin-hm-pothi",
+              "x": 255,
+              "y": 270,
+              "label": "Rag-Paper Pothi Manuscript",
+              "insight": "Paper-making technology spread along Central Asian routes while traditional oblong Indian pothi binding stayed alive.",
+              "examNote": "Even physical book formats fused West/Central Asian papermaking with Indian pothi traditions."
+            },
+            {
+              "id": "pin-hm-anthologies",
+              "x": 585,
+              "y": 280,
+              "label": "Cross-Community Anthologies",
+              "insight": "Sikh, Kabirpanthi, and Rajasthani collections preserved verses from Hindu weavers, Muslim Sufis, and artisans side by side.",
+              "examNote": "Adi Granth (1604) famously included compositions by Kabir, Ravidas, Namdev, and Baba Farid."
+            }
+          ]
+        },
+        {
+          "id": "c7-hm-l2-qc1",
+          "kind": "quick-check",
+          "question": "How does the 1604 Adi Granth reflect India's tradition of being 'a home to many'?",
+          "options": [
+            "It compiled devotional hymns from Sikh Gurus alongside Hindu and Muslim saint-poets across diverse regions and castes",
+            "It excluded every poet outside a single royal court",
+            "It was written exclusively in ancient Greek"
+          ],
+          "answer": "It compiled devotional hymns from Sikh Gurus alongside Hindu and Muslim saint-poets across diverse regions and castes",
+          "encouragingFeedback": "Spot on! Shared anthologies preserved diverse voices across communities and regions.",
+          "examPrecisionNote": "Baba Farid (Multan), Namdev (Maharashtra), Ravidas & Kabir (Varanasi) all share pages in the Guru Granth Sahib."
+        }
+      ],
+      "retentionPrompt": "Compare Ming Admiral Zheng He's visit and spot a Cochin charter glitch.",
+      "retentionCards": [
+        {
+          "type": "meanwhile-world",
+          "cardId": "c7-hm-mw-02"
+        },
+        {
+          "type": "time-glitch",
+          "cardId": "c7-hm-tg-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c7-hm-l2-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Sufi hospices, Bhakti gatherings, and Sikh langars nurtured open community hospitality.",
+          "Manuscripts like the Adi Granth and Gujarati/Marathi Parsi works wove diverse traditions together.",
+          "From medieval coastal ports to 20th-century Tibetan sanctuaries, India repeatedly offered refuge."
+        ],
+        "examPrecisionNote": "CUET Key: Even Indian bookcraft combined papermaking via Central Asia with traditional pothi manuscript framing."
+      }
+    },
+    {
+      "id": "c7-hm-lesson-3",
+      "chapterId": "c7-p2-ch05-home-to-many",
+      "grade": 7,
+      "slug": "india-a-home-to-many",
+      "lessonIndex": 3,
+      "kind": "synthesis",
+      "title": "Chapter Synthesis Lab: Atithi Devo Bhava in History",
+      "subtitle": "Connecting ancient coastal charters to India's plural cultural heritage",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "c. 1st–20th Century CE",
+        "region": "Pan-Indian Coasts & Highlands",
+        "yearsAgoLabel": "Two millennia of living pluralism",
+        "hookQuestion": "What three historical pillars enabled India to welcome so many distinct peoples peacefully?"
+      },
+      "blocks": [
+        {
+          "id": "c7-hm-l3-b1",
+          "kind": "story-beat",
+          "heading": "Three Pillars of Welcome",
+          "body": "Why did Jews, St. Thomas Christians, Parsis, Arab-Malabar traders, Siddis, and Tibetans all find lasting homes in India? Three pillars worked together: monsoon trade openness, durable legal protections like Kerala's copper charters, and cultural flexibility—allowing newcomers to keep sacred faiths while sharing local tongues.",
+          "glossaryTerms": ["Epigraphy", "Bhakti"],
+          "audioNarration": "Why did Jews, St. Thomas Christians, Parsis, Arab-Malabar traders, Siddis, and Tibetans all find lasting homes in India? Three pillars worked together: monsoon trade openness, durable legal protections like Kerala's copper charters, and cultural flexibility—allowing newcomers to keep sacred faiths while sharing local tongues."
+        },
+        {
+          "id": "c7-hm-l3-qc1",
+          "kind": "quick-check",
+          "question": "Which statement best captures why 'India, a Home to Many' matters for understanding Indian history?",
+          "options": [
+            "India's culture grew stronger over centuries by welcoming diverse migrants, protecting their rights, and exchanging ideas across languages",
+            "India sealed all ports and forbade cross-cultural exchange",
+            "Only one single community ever lived along India's coasts"
+          ],
+          "answer": "India's culture grew stronger over centuries by welcoming diverse migrants, protecting their rights, and exchanging ideas across languages",
+          "encouragingFeedback": "Well said! Plural openness and legal trust turned diverse arrivals into enduring fellow citizens.",
+          "examPrecisionNote": "You have now completed Classes 6 & 7—ready to explore the medieval and early modern transformations of Class 8!"
+        }
+      ],
+      "retentionPrompt": "Take Jadi Rana's Sanjan choice, verify Kerala copper plates, and pinpoint Kochi.",
+      "retentionCards": [
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c7-hm-dil-02"
+        },
+        {
+          "type": "bias-decoder",
+          "cardId": "corr-c7-hm-01"
+        },
+        {
+          "type": "route-weaver",
+          "customCard": {
+            "prompt": "Pinpoint Kochi on the Malabar coast, home to the c. 1000 CE Cochin Jewish Copper Plates.",
+            "basemap": "india-physical-relief",
+            "mode": "pinpoint",
+            "targetPointId": "mp-hm-kochi",
+            "toleranceKm": 160,
+            "takeaway": "Kochi and nearby Kodungallur exemplify centuries of Christian, Jewish, Muslim, and Hindu coexistence.",
+            "examFact": "Bhaskara Ravi Varman's Cochin Plates granted Joseph Rabban Anjuvannam guild headship c. 1000 CE."
+          }
+        }
+      ],
+      "takeaway": {
+        "id": "c7-hm-l3-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Tharisapalli (849 CE) and Cochin (c. 1000 CE) copper plates legally protected minority coastal guilds.",
+          "Parsis, Bene Israel, Siddis, Mappilas, and later Tibetan communities enriched regional Indian life.",
+          "Plural hospitality—keeping sacred heritage while sharing local speech—shaped India as a home to many."
+        ],
+        "examPrecisionNote": "Cross-Chapter Link: Ready for Class 8—see how regional kingdoms, Mughals, and Marathas reshaped India's political map."
+      }
+    }
+  ]
+}

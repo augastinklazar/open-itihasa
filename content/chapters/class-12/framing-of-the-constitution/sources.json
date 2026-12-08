@@ -1,0 +1,153 @@
+{
+  "chapterId": "c12-t12-framing-constitution",
+  "sources": [
+    {
+      "id": "src-c12-objectives-res-1946",
+      "title": "Objectives Resolution (13 Dec 1946) & Constituent Assembly Debates",
+      "type": "official_dispatch",
+      "dateLabel": "9 Dec 1946 – 22 Jan 1947",
+      "origin": "Constitution Hall, New Delhi",
+      "plateId": "constitution-calligraphy-1949",
+      "excerpt": "Moved by Jawaharlal Nehru on 13 December 1946 and adopted unanimously on 22 January 1947, the Objectives Resolution proclaimed India an 'Independent Sovereign Republic' guaranteeing justice, equality, freedom of thought and worship, and safeguards for minorities, backward areas, and depressed classes—anchoring the Preamble adopted on 26 November 1949.",
+      "translationNote": "Verbatim parliamentary archive preserved across 12 volumes of Constituent Assembly Debates (165 plenary sitting days across 11 sessions).",
+      "provenance": "Constituent Assembly Debates Vol. I–II (Lok Sabha Secretariat / ConstitutionofIndia.net).",
+      "sourceCitation": "Constituent Assembly Debates, Vol. I (13 December 1946) & Vol. II (22 January 1947), Lok Sabha Secretariat / ConstitutionofIndia.net.",
+      "reliabilityPrompt": "Why did Somnath Lahiri's December 1946 critique of the British Cabinet Mission spur Assembly leaders to clarify sovereign independence?",
+      "biasIndicators": [
+        "Formed via indirect provincial elections in 1946 and dominated (~82%) by Congress, yet included diverse independent, Dalit, Adivasi, women, and opposition voices.",
+        "Debates occurred amid acute post-1946 communal tension and Partition negotiations."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-c12-t12-preamble",
+          "x": 232,
+          "y": 270,
+          "radius": 68,
+          "label": "Illuminated Preamble & Calligraphy",
+          "detail": "Calligraphed in italic script by Prem Behari Narain Raizada (Hindi by Vasant K. Vaidya) with Nandalal Bose's Santiniketan borders, codifying Justice, Liberty, Equality, and Fraternity.",
+          "bigSix": "significance",
+          "clue": "Inspect the illuminated Preamble folio on the left."
+        },
+        {
+          "id": "hs-c12-t12-sessions",
+          "x": 597,
+          "y": 280,
+          "radius": 66,
+          "label": "11 Sessions & 165 Days of Debate",
+          "detail": "Over 2 years, 11 months, and 18 days, Drafting Committee Chair Dr. B.R. Ambedkar, Advisor B.N. Rau, and Chief Draftsman S.N. Mukherjee refined over 2,000 amendments.",
+          "bigSix": "evidence",
+          "clue": "Examine the Constituent Assembly milestone cards on the right."
+        }
+      ],
+      "bigSix": ["significance", "evidence"]
+    },
+    {
+      "id": "src-c12-rights-minorities-cad",
+      "title": "Debates on Separate Electorates, Adivasis & Dalit Safeguards (1947–1949)",
+      "type": "official_dispatch",
+      "dateLabel": "August 1947 – November 1948",
+      "origin": "Constituent Assembly Floor, New Delhi",
+      "plateId": "constitution-calligraphy-1949",
+      "excerpt": "When B. Pocker Bahadur proposed retaining separate electorates in August 1947, Begum Aizaz Rasul, Govind Ballabh Pant, and Sardar Patel argued separate electorates isolated minorities and fostered conflict. N.G. Ranga defined India's poor masses as the true vulnerable minority, Jaipal Singh Munda defended Adivasi dignity, and Dakshayani Velayudhan alongside Ambedkar pressed for moral and legal abolition of untouchability.",
+      "translationNote": "Cross-references floor speeches from Volumes V–VII of the Constituent Assembly Debates.",
+      "provenance": "Constituent Assembly Debates, Official Report (Vols. V & VII), Parliament Library, New Delhi.",
+      "sourceCitation": "Constituent Assembly Debates, Vol. V (27–28 August 1947) & Vol. VII (November 1948); Granville Austin, The Indian Constitution (OUP, 1966).",
+      "reliabilityPrompt": "How did Hansa Mehta, Dakshayani Velayudhan, and Jaipal Singh Munda widen the Assembly's definition of equality beyond electoral arithmetic?",
+      "biasIndicators": [
+        "Partition trauma strongly pushed major speakers away from colonial separate electorates toward shared citizenship.",
+        "Recorded floor debates capture formal speeches while committee sub-debates occurred behind closed doors in B. Shiva Rao's select documents."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-c12-t12-drafting",
+          "x": 597,
+          "y": 236,
+          "radius": 48,
+          "label": "Drafting Committee & Safeguards",
+          "detail": "Appointed on 29 August 1947 under Dr. B.R. Ambedkar, the Drafting Committee balanced Fundamental Rights (Article 17 untouchability ban) with reserved seats.",
+          "bigSix": "perspective",
+          "clue": "Check the 29 Aug 1947 Drafting Committee entry on the right."
+        }
+      ],
+      "bigSix": ["perspective", "ethical_dimension"]
+    },
+    {
+      "id": "src-c12-federal-language-cad",
+      "title": "Federal Fiscal Powers & the Language Compromise (1948–1949)",
+      "type": "official_dispatch",
+      "dateLabel": "1948 – September 1949",
+      "origin": "Constituent Assembly, New Delhi",
+      "plateId": "constitution-calligraphy-1949",
+      "excerpt": "K. Santhanam from Madras warned that an overly centralised Union would leave provinces begging for funds, while Ambedkar and Gopalaswami Ayyangar backed a strong Centre with three legislative lists (Union, State, Concurrent). When R.V. Dhulekar pressed for Hindi alone, T.A. Ramalingam Chettiar and Durgabai Deshmukh urged accommodation—yielding the 1949 compromise naming Hindi in Devanagari the official language while keeping English for 15 years.",
+      "translationNote": "Synthesises Volumes VII–IX floor debates on Centre-State relations and Part XVII language provisions.",
+      "provenance": "Constituent Assembly Debates Vol. VII–IX (1948–1949); Granville Austin (1966).",
+      "sourceCitation": "Constituent Assembly Debates, Vol. IX (12–14 September 1949); B. Shiva Rao (ed.), The Framing of India's Constitution (1968).",
+      "reliabilityPrompt": "Why did the Assembly avoid declaring any single 'national language', choosing 'official language' compromise instead?",
+      "biasIndicators": [
+        "Northern Hindi-belt speakers and southern/eastern members held sharp regional anxieties over administrative access.",
+        "The Munshi-Ayyangar formula emerged through painstaking committee consensus rather than a one-sided majority imposition."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-c12-t12-republic",
+          "x": 597,
+          "y": 344,
+          "radius": 48,
+          "label": "26 Jan 1950 Republican Enforcement",
+          "detail": "Signed by 284 members on 24 January 1950 and enforced on 26 January 1950—honouring the 1930 Purna Swaraj date.",
+          "bigSix": "continuity_change",
+          "clue": "Check the final milestone box at lower right."
+        }
+      ],
+      "bigSix": ["cause_consequence", "perspective"]
+    }
+  ],
+  "corroborations": [
+    {
+      "id": "corr-c12-t12-01",
+      "prompt": "Evaluate how the Constituent Assembly decided the debate over separate electorates in August 1947.",
+      "sourceIds": ["src-c12-rights-minorities-cad", "src-c12-objectives-res-1946"],
+      "claim": "Claim: Muslim and Dalit members unanimously demanded preserving colonial separate electorates inside independent India.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Refuted: While B. Pocker Bahadur argued for separate electorates, Begum Aizaz Rasul, Dakshayani Velayudhan, and Dr. Ambedkar backed joint electorates with constitutional safeguards and reservations.",
+          "isCorrect": true,
+          "feedback": "Exact floor-debate accuracy! Begum Aizaz Rasul specifically warned separate electorates isolated minorities politically.",
+          "bigSixTag": "perspective"
+        },
+        {
+          "id": "opt-b",
+          "text": "Confirmed: No member spoke against separate electorates during 1947–1949.",
+          "isCorrect": false,
+          "feedback": "Incorrect. Sardar Patel, Govind Ballabh Pant, Begum Aizaz Rasul, and others argued strongly against separate electorates.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "CUET-314-U15"
+    },
+    {
+      "id": "corr-c12-t12-02",
+      "prompt": "Assess how the Assembly resolved the intense 1949 Language Debate.",
+      "sourceIds": ["src-c12-federal-language-cad", "src-c12-objectives-res-1946"],
+      "claim": "Claim: The Constitution immediately outlawed English and regional languages on 26 January 1950 in favour of compulsory Hindi nationwide.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Refuted: Under the Munshi–Ayyangar compromise, Hindi in Devanagari was named the Union's official language while English continued for 15 years alongside scheduled regional languages.",
+          "isCorrect": true,
+          "feedback": "Spot on! Accommodation by T.A. Ramalingam Chettiar, Durgabai Deshmukh, and the Language Committee preserved linguistic unity.",
+          "bigSixTag": "cause_consequence"
+        },
+        {
+          "id": "opt-b",
+          "text": "Confirmed: R.V. Dhulekar's proposal to make Hindi the sole legal language from day one passed unchanged.",
+          "isCorrect": false,
+          "feedback": "Incorrect. Southern and eastern members strongly objected, leading to the 15-year bilingual transition formula.",
+          "bigSixTag": "perspective"
+        }
+      ],
+      "examTag": "UPSC-Prelims"
+    }
+  ]
+}

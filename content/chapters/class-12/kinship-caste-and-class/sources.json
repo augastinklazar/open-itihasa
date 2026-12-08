@@ -1,0 +1,153 @@
+{
+  "chapterId": "c12-t03-kinship-caste-class",
+  "sources": [
+    {
+      "id": "src-c12-bori-critical",
+      "title": "BORI Critical Edition of the Mahabharata (Prolegomena, 1933–1966)",
+      "type": "manuscript",
+      "dateLabel": "c. 500 BCE–400 CE (Edited 1919–1966)",
+      "origin": "Pune (Bhandarkar Oriental Research Institute)",
+      "plateId": "vedic-pgw-kashi-jar",
+      "excerpt": "Collating 1,259 Sanskrit manuscripts across Sharada, Kashmiri, Bengali, Devanagari, Telugu, and Malayalam scripts showed both a shared core narrative and vast regional variations documented in critical footnotes.",
+      "translationNote": "Separates earlier narrative verses (akhyana) from later didactic sections added over centuries.",
+      "provenance": "Bhandarkar Oriental Research Institute, Pune (19-volume Critical Edition led by V.S. Sukthankar).",
+      "sourceCitation": "V.S. Sukthankar, Prolegomena to the Adi Parvan of the Mahabharata: Critical Edition (BORI, Pune, 1933–1966).",
+      "reliabilityPrompt": "Why did Sukthankar warn scholars that critical footnotes are just as historically valuable as the main reconstructed text?",
+      "biasIndicators": [
+        "Manuscript preservation reflects Brahmana scribal and courtly patronage traditions across India.",
+        "Didactic sections such as the Bhagavad Gita or Shanti Parva reflect later philosophical debates layered onto older stories."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-c12-t3-hastinapur",
+          "x": 605,
+          "y": 270,
+          "radius": 58,
+          "label": "Hastinapur PGW/NBPW Stratigraphy",
+          "detail": "B.B. Lal's 1951–52 ASI digs at Hastinapur revealed modest mud-brick and wattle-and-daub homes in Period II (PGW), contrasting with lavish epic palace descriptions.",
+          "bigSix": "evidence",
+          "clue": "Inspect the Period I–III stratigraphic column on the right."
+        },
+        {
+          "id": "hs-c12-t3-pgw-dish",
+          "x": 240,
+          "y": 252,
+          "radius": 62,
+          "label": "Painted Grey Ware Horizon",
+          "detail": "Wheel-thrown PGW bowls (c. 1200–600 BCE) anchor early Iron Age Upper Doab settlements referenced in epic geography.",
+          "bigSix": "continuity_change",
+          "clue": "Examine the fine grey manganese-painted thali on the left."
+        }
+      ],
+      "bigSix": ["evidence", "perspective"]
+    },
+    {
+      "id": "src-c12-satavahana-nasik",
+      "title": "Satavahana Metronymics & Mandasor Silk-Weavers Guild Inscription",
+      "type": "inscription",
+      "dateLabel": "c. 2nd–5th Century CE",
+      "origin": "Nasik (Maharashtra) & Mandasor (Madhya Pradesh)",
+      "plateId": "sanchi-torana",
+      "excerpt": "Satavahana inscriptions record rulers carrying maternal names (Gotamiputa, Vasithiputa) and queens retaining natal gotras, while the 437/473 CE Mandasor stone inscription tracks a silk-weavers' shreni migrating from Lata (Gujarat) to build a temple and diversify crafts.",
+      "translationNote": "Cross-checks Brahmanical Dharmashastra ideals of fixed gotra transfer and rigid occupational caste against epigraphic records.",
+      "provenance": "Epigraphia Indica Vol. VIII (Nasik) & Corpus Inscriptionum Indicarum Vol. III (Mandasor).",
+      "sourceCitation": "Emile Senart, Nasik Cave Inscriptions, Epigraphia Indica Vol. VIII (1905–06); J.F. Fleet, Mandasor Stone Inscription of Kumaragupta and Bandhuvarman, CII Vol. III (1888).",
+      "reliabilityPrompt": "How do Satavahana metronymics and the Mandasor weavers' inscription complicate textbook stereotypes of rigid caste and kinship?",
+      "biasIndicators": [
+        "Royal and wealthy guild donors left stone inscriptions, whereas poorer jatis rarely commissioned monumental records.",
+        "Matrilineal names (metronymics) still coexisted with patrilineal throne succession among Satavahanas."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-c12-t3-votive",
+          "x": 644,
+          "y": 390,
+          "radius": 52,
+          "label": "Guild & Donor Votive Corpus",
+          "detail": "Collective inscriptions at Sanchi and Mandasor document how artisan shrenis pooled wealth for public monuments and charity.",
+          "bigSix": "significance",
+          "clue": "Check the Votive Inscriptions register at the lower right."
+        }
+      ],
+      "bigSix": ["perspective", "evidence"]
+    },
+    {
+      "id": "src-c12-buddhist-faxian",
+      "title": "Sutta Pitaka Critiques & Faxian/Xuanzang Accounts of Social Exclusion",
+      "type": "manuscript",
+      "dateLabel": "c. 3rd c. BCE–7th c. CE",
+      "origin": "Pali Canon & Chinese Pilgrim Travelogues",
+      "plateId": "sanchi-torana",
+      "excerpt": "In the Majjhima Nikaya, King Avantiputta debates Katyayana on whether wealth rather than varna birth commands labour; centuries later, pilgrims Faxian (5th c. CE) and Xuanzang (7th c. CE) observe chandalas forced to sound clappers outside towns and live apart.",
+      "translationNote": "Pairs early Buddhist philosophical critiques of varna hierarchy with later eyewitness accounts of untouchability in practice.",
+      "provenance": "Pali Text Society editions; James Legge (Faxian, 1886) and Samuel Beal (Xuanzang) translations.",
+      "sourceCitation": "Majjhima Nikaya (Madhura Sutta), Pali Text Society; James Legge, A Record of Buddhistic Kingdoms (Oxford, 1886).",
+      "reliabilityPrompt": "Why must we distinguish Buddhist critiques of Brahmana varna claims from real-world persistence of severe exclusion observed by Faxian?",
+      "biasIndicators": [
+        "Buddhist texts present moral critiques of Brahmana birth privilege while still retaining status hierarchies around householders and elites.",
+        "Foreign pilgrims observed urban gates and roads rather than internal village dynamics."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-c12-t3-torana-donors",
+          "x": 175,
+          "y": 230,
+          "radius": 54,
+          "label": "Diverse Patronage on Gateways",
+          "detail": "Ivory-carvers from Vidisha, women donors, and householders inscribed their gifts on Sanchi's gateways regardless of royal status.",
+          "bigSix": "perspective",
+          "clue": "Look at the carved gateway pillars on the left."
+        }
+      ],
+      "bigSix": ["perspective", "ethical_dimension"]
+    }
+  ],
+  "corroborations": [
+    {
+      "id": "corr-c12-t3-01",
+      "prompt": "Compare Satavahana inscriptions at Nasik with Manusmriti gotra rules.",
+      "sourceIds": ["src-c12-satavahana-nasik", "src-c12-bori-critical"],
+      "claim": "Claim: Every royal dynasty in early historic India strictly erased women's natal gotra names upon marriage as prescribed by Brahmanical Dharmashastras.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Refuted: Satavahana queens such as Gotami and Vasithi retained their father's gotra names, and kings adopted metronymics—yet succession to the throne remained patrilineal.",
+          "isCorrect": true,
+          "feedback": "Nuanced synthesis! Satavahana inscriptions reveal hybrid practice: maternal gotra retention alongside patrilineal kingship.",
+          "bigSixTag": "evidence"
+        },
+        {
+          "id": "opt-b",
+          "text": "Confirmed: No Satavahana inscription ever mentions a mother's gotra.",
+          "isCorrect": false,
+          "feedback": "Incorrect. Names like Gotamiputa Satakani literally mean 'son of Gotami'.",
+          "bigSixTag": "perspective"
+        }
+      ],
+      "examTag": "CUET-314-U3"
+    },
+    {
+      "id": "corr-c12-t3-02",
+      "prompt": "Compare B.B. Lal's 1951–52 Hastinapur excavations with Mahabharata urban descriptions.",
+      "sourceIds": ["src-c12-bori-critical", "src-c12-buddhist-faxian"],
+      "claim": "Claim: Archaeology at Hastinapur proves the earliest Mahabharata core described stone skyscrapers and gilded multi-storeyed halls existing in 1000 BCE.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Refuted: Hastinapur Period II (c. 12th–7th c. BCE) yielded mud and mud-brick houses with PGW pottery; grand city descriptions entered the epic centuries later as urbanism matured.",
+          "isCorrect": true,
+          "feedback": "Exact! B.B. Lal's stratigraphy highlights how later urban imagery was woven into older narrative cores over time.",
+          "bigSixTag": "continuity_change"
+        },
+        {
+          "id": "opt-b",
+          "text": "Confirmed: Period II at Hastinapur consisted purely of marble palaces.",
+          "isCorrect": false,
+          "feedback": "Incorrect. Period II structures were built of mud and wattle-and-daub.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "UPSC-Prelims"
+    }
+  ]
+}

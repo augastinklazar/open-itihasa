@@ -1,0 +1,54 @@
+id: "c8-p2-ch02-long-road-independence"
+slug: "indias-long-road-to-independence"
+grade: 8
+book: "Exploring Society: India and Beyond (Part 2)"
+chapterNumber: "Part 2 Ch. 2"
+title: "India's Long Road to Independence"
+subtitle: "Constitutional Politics, Mass Satyagraha, Partition Reflection & Republican Foundations (1885–1950)"
+theme: "Tapestry of the Past"
+era: "1885 CE - 1950 CE"
+yearRange: [1885, 1950]
+region: "Pan-Indian Subcontinent"
+syllabus_track: "ncf_se_2026"
+edition_status: "under_revision"
+statusNote: "Advisory: NCERT Class 8 Exploring Society Part 2 is under revision following the Supreme Court recall of its Judiciary chapter; verify updated print pagination before formal school testing."
+competencies:
+  - "NCF-C1.6"
+  - "SEIXAS-SIGNIFICANCE"
+  - "SEIXAS-ETHICS"
+archetypes:
+  - "timeline"
+  - "source-detective"
+  - "retrieval"
+  - "chronicle"
+  - "map-cartography"
+bigSixFocus:
+  - "significance"
+  - "ethical_dimension"
+  - "evidence"
+plateIds:
+  - "dandi-salt-march-1930"
+  - "constitution-calligraphy-1949"
+content_advisory:
+  required: true
+  summary: "Examines colonial repression in 1919 Amritsar, wartime sacrifices, and the displacement of the 1947 Partition strictly through documentary evidence and calm civic reflection, never as scoreable gameplay."
+  reflectionPrompt: "How did ordinary citizens, women, peasants, and Constitution-makers turn decades of sacrifice into shared democratic rights by 1950?"
+estimatedMinutes: 35
+citations:
+  - title: "Collected Works of Mahatma Gandhi — Navajivan Dispatches on the Dandi Salt March (Vol. 43)"
+    authorOrBody: "Mahatma Gandhi (Navajivan / Sabarmati Ashram)"
+    archiveOrPublisher: "Publications Division, Ministry of Information & Broadcasting, Government of India"
+    yearOrEdition: "1930 CE (Collected Works edition)"
+    url: "https://www.gandhiheritageportal.org/"
+  - title: "Constituent Assembly Debates (Official Report, Vols. I–XI, 9 Dec 1946 – 24 Jan 1950)"
+    authorOrBody: "Constituent Assembly of India"
+    archiveOrPublisher: "Lok Sabha Secretariat / Parliament Library, New Delhi"
+    yearOrEdition: "1946–1950 CE"
+    url: "https://www.constitutionofindia.net/"
+  - title: "Quit India & Parallel Government Records (1942–1945) in Towards Freedom Series"
+    authorOrBody: "Indian Council of Historical Research (ICHR) / National Archives of India"
+    archiveOrPublisher: "Oxford University Press / NAI, New Delhi"
+    yearOrEdition: "2008"
+examTags:
+  - "NCF-SE-2026"
+  - "Under-Revision"

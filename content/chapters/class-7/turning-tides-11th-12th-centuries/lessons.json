@@ -1,0 +1,426 @@
+{
+  "chapterId": "c7-p2-ch04-turning-tides",
+  "version": "2026-27.4",
+  "crossChapterLinks": [
+    {
+      "chapterId": "c7-p2-ch03-empires-6th-10th",
+      "grade": 7,
+      "slug": "empires-and-kingdoms-6th-10th",
+      "title": "Empires and Kingdoms: 6th to 10th Centuries",
+      "relation": "Follows the Cholas from Parantaka I's assemblies to Rajaraja I and Rajendra I."
+    },
+    {
+      "chapterId": "c9-p2-ch03-resistance-resilience",
+      "grade": 9,
+      "slug": "resistance-and-resilience",
+      "title": "Resistance and Resilience (1000-1700 CE)",
+      "relation": "Extends medieval hydraulic resilience, Kakatiya engineering, and cultural continuity."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c7-tt-lesson-0",
+      "chapterId": "c7-p2-ch04-turning-tides",
+      "grade": 7,
+      "slug": "turning-tides-11th-12th-centuries",
+      "lessonIndex": 0,
+      "kind": "concept",
+      "title": "Imperial Cholas: Bronzes, Temples & Fleets",
+      "subtitle": "Rajaraja I's Brihadisvara (1010 CE) and Rajendra I's 1025 CE sea expedition",
+      "durationMin": 5,
+      "anchor": {
+        "eraLabel": "985–1070 CE",
+        "region": "Thanjavur & Bay of Bengal",
+        "yearsAgoLabel": "About 1,000 years ago",
+        "hookQuestion": "How did a South Indian river kingdom become a global sea power reaching Sumatra and China?"
+      },
+      "blocks": [
+        {
+          "id": "c7-tt-l0-b1",
+          "kind": "story-beat",
+          "heading": "Granite Towers and Liquid Bronze",
+          "body": "Under Rajaraja I (985–1014 CE) and Rajendra I (1014–1044 CE), the Chola Empire reached its height. In 1010 CE, builders completed Thanjavur's 66-metre Brihadisvara temple without mortar, while lost-wax sculptors cast luminous bronze Nataraja statues and Tamil guilds sailed toward Southeast Asia.",
+          "glossaryTerms": ["Tank Committee"],
+          "audioNarration": "Under Rajaraja I (985–1014 CE) and Rajendra I (1014–1044 CE), the Chola Empire reached its height. In 1010 CE, builders completed Thanjavur's 66-metre Brihadisvara temple without mortar, while lost-wax sculptors cast luminous bronze Nataraja statues and Tamil guilds sailed toward Southeast Asia."
+        },
+        {
+          "id": "c7-tt-l0-lens1",
+          "kind": "artifact-lens",
+          "title": "Inspect Chola Lost-Wax Bronze & Thanjavur Proportions",
+          "plateId": "chola-nataraja-bronze",
+          "intro": "Tap the Nataraja bronze and Brihadisvara elevation to examine Chola engineering and metallurgical mastery.",
+          "pins": [
+            {
+              "id": "pin-tt-nataraja",
+              "x": 240,
+              "y": 290,
+              "label": "Madhuchista Vidhana Bronze",
+              "insight": "Sculptors modelled beeswax, coated it in clay, drained the melted wax, and poured molten bronze alloy.",
+              "examNote": "Chola bronzes were portable sacred art carried in seasonal temple processions."
+            },
+            {
+              "id": "pin-tt-vimana",
+              "x": 570,
+              "y": 295,
+              "label": "66 m Brihadisvara Vimana",
+              "insight": "Inscribed walls preserve exact records of dancers, weavers, village loans, and Rajendra's 1025 CE naval raid.",
+              "examNote": "Inscribed with Gangaikondacholapuram and Darasuram as UNESCO WHC #250."
+            }
+          ]
+        },
+        {
+          "id": "c7-tt-l0-qc1",
+          "kind": "quick-check",
+          "question": "Which combination explains the Bay of Bengal becoming a busy Chola trade corridor in the 11th century?",
+          "options": [
+            "Strong Kaveri delta rice wealth, Tamil merchant guilds, and Rajendra I's 1025 CE naval reach to Srivijaya",
+            "Banning every merchant ship from leaving Nagapattinam",
+            "Steamships built with modern steel boilers"
+          ],
+          "answer": "Strong Kaveri delta rice wealth, Tamil merchant guilds, and Rajendra I's 1025 CE naval reach to Srivijaya",
+          "encouragingFeedback": "Spot on! Agriculture, guilds, and maritime diplomacy worked together.",
+          "examPrecisionNote": "Song Chinese records confirm Chola embassies arriving in China in 1015, 1033, and 1077 CE."
+        }
+      ],
+      "retentionPrompt": "Take the 1025 CE maritime decision and trace Kaveri-to-ocean power.",
+      "retentionCards": [
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c7-tt-dil-01"
+        },
+        {
+          "type": "domino-chain",
+          "cardId": "c7-tt-dc-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c7-tt-l0-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Rajaraja I completed the 66 m granite Brihadisvara Temple at Thanjavur in 1010 CE.",
+          "Chola artisans perfected madhuchista vidhana (lost-wax) bronze casting.",
+          "Rajendra Chola I projected naval power to Srivijaya (1025 CE) to safeguard Asian guild sea routes."
+        ],
+        "examPrecisionNote": "UNESCO Key: Great Living Chola Temples (WHC #250) include Thanjavur, Gangaikondacholapuram, and Darasuram."
+      }
+    },
+    {
+      "id": "c7-tt-lesson-1",
+      "chapterId": "c7-p2-ch04-turning-tides",
+      "grade": 7,
+      "slug": "turning-tides-11th-12th-centuries",
+      "lessonIndex": 1,
+      "kind": "concept",
+      "title": "Hoysalas, Kakatiyas & Northern Turning Tides",
+      "subtitle": "Deccan tanks and star-temples alongside Al-Biruni and the Battles of Tarain",
+      "durationMin": 5,
+      "anchor": {
+        "eraLabel": "1000–1206 CE",
+        "region": "Deccan, Malwa, Haryana & Bihar",
+        "yearsAgoLabel": "1,025 to 820 years ago",
+        "hookQuestion": "How did north and south India experience very different turning tides between 1000 and 1200 CE?"
+      },
+      "blocks": [
+        {
+          "id": "c7-tt-l1-b1",
+          "kind": "story-beat",
+          "heading": "Regional Innovation Across the Deccan",
+          "body": "Across central and southern India, regional kingdoms flourished: Paramara Raja Bhoja built Malwa's vast Bhojpur lake; Hoysalas carved intricate soapstone star-temples at Belur and Halebidu; and Kakatiyas of Warangal linked cascading chain-tanks across Telangana—supporting thriving coastal trade later led by Queen Rudramadevi.",
+          "glossaryTerms": [],
+          "audioNarration": "Across central and southern India, regional kingdoms flourished: Paramara Raja Bhoja built Malwa's vast Bhojpur lake; Hoysalas carved intricate soapstone star-temples at Belur and Halebidu; and Kakatiyas of Warangal linked cascading chain-tanks across Telangana—supporting thriving coastal trade later led by Queen Rudramadevi."
+        },
+        {
+          "id": "c7-tt-l1-b2",
+          "kind": "story-beat",
+          "heading": "Shifts Along the Northwest Frontier",
+          "body": "In the northwest, Mahmud of Ghazni raided towns between 1000 and 1027 CE—accompanied by scholar Al-Biruni, who studied Sanskrit astronomy in Kitab al-Hind (1030 CE). Later, Prithviraj Chauhan defeated Muhammad Ghuri at Tarain in 1191 CE, before Ghuri's 1192 CE victory transformed northern governance.",
+          "glossaryTerms": [],
+          "audioNarration": "In the northwest, Mahmud of Ghazni raided towns between 1000 and 1027 CE—accompanied by scholar Al-Biruni, who studied Sanskrit astronomy in Kitab al-Hind (1030 CE). Later, Prithviraj Chauhan defeated Muhammad Ghuri at Tarain in 1191 CE, before Ghuri's 1192 CE victory transformed northern governance."
+        },
+        {
+          "id": "c7-tt-l1-map1",
+          "kind": "map-story",
+          "title": "11th–12th Century Power & Cultural Nodes",
+          "basemap": "india-physical-relief",
+          "intro": "Explore Chola ports, Kakatiya and Hoysala centres, Basavakalyana, and Tarain across India.",
+          "layers": [
+            {
+              "id": "tt-sites",
+              "label": "Regional Centres & Turning Points",
+              "caption": "From Tarain in Haryana to Warangal, Belur, Kalyana, and Thanjavur, distinct regional stories unfolded.",
+              "showRivers": true,
+              "showRelief": true,
+              "showPoints": true,
+              "showRoutes": false
+            },
+            {
+              "id": "tt-maritime",
+              "label": "Bay of Bengal Sea Lanes",
+              "caption": "Chola merchant guilds and naval expeditions connected Tamil ports across eastern waters.",
+              "showRivers": true,
+              "showRelief": true,
+              "showPoints": true,
+              "showRoutes": true
+            }
+          ],
+          "points": [
+            {
+              "id": "mp-tt-thanjavur",
+              "name": "Thanjavur (Brihadisvara)",
+              "lat": 10.7828,
+              "lon": 79.1318,
+              "category": "capital",
+              "era": "Imperial Chola",
+              "year": 1010,
+              "description": "Chola capital and 66 m granite temple.",
+              "plateId": "chola-nataraja-bronze",
+              "significance": "UNESCO WHC #250."
+            },
+            {
+              "id": "mp-tt-warangal",
+              "name": "Warangal (Kakatiya)",
+              "lat": 17.956,
+              "lon": 79.615,
+              "category": "capital",
+              "era": "Kakatiya",
+              "year": 1195,
+              "description": "Telangana fort and chain-tank engineering capital.",
+              "significance": "Semi-arid irrigation innovation."
+            },
+            {
+              "id": "mp-tt-belur",
+              "name": "Belur & Halebidu",
+              "lat": 13.162,
+              "lon": 75.86,
+              "category": "monument",
+              "era": "Hoysala",
+              "year": 1117,
+              "description": "Soapstone star-planned temples (WHC #1670).",
+              "significance": "Peak of Karnata sculptural precision."
+            },
+            {
+              "id": "mp-tt-tarain",
+              "name": "Tarain (Haryana)",
+              "lat": 29.79,
+              "lon": 76.93,
+              "category": "battle",
+              "era": "Late 12th Century",
+              "year": 1192,
+              "description": "Site of the 1191 and 1192 CE battles between Prithviraj Chauhan and Muhammad Ghuri.",
+              "significance": "Pivot toward the Delhi Sultanate."
+            }
+          ],
+          "routes": [
+            {
+              "id": "rt-tt-chola-bay",
+              "name": "Chola Maritime Sea Lane",
+              "kind": "maritime",
+              "coordinates": [
+                [79.1318, 10.7828],
+                [79.8417, 10.7667],
+                [80.28, 13.08],
+                [86.9, 19.8]
+              ],
+              "era": "11th–12th Century",
+              "commodities": ["Bronzes", "Textiles", "Spices"],
+              "description": "Eastern maritime trade route."
+            }
+          ]
+        },
+        {
+          "id": "c7-tt-l1-qc1",
+          "kind": "quick-check",
+          "question": "Why did Bakhtiyar Khalji's raids in the late 1190s leave a major mark on eastern Indian scholarship?",
+          "options": [
+            "They damaged major Buddhist monastic centres including Nalanda and Vikramashila",
+            "They founded three new maritime ports on the Gujarat coast",
+            "They carved the Ellora Kailasanatha temple"
+          ],
+          "answer": "They damaged major Buddhist monastic centres including Nalanda and Vikramashila",
+          "encouragingFeedback": "Spot on! Surviving scholars carried rare manuscripts across Nepal and Tibet.",
+          "examPrecisionNote": "Check how medieval Tibetan sources preserved many Sanskrit Buddhist works lost in Bihar."
+        }
+      ],
+      "retentionPrompt": "Design Kakatiya chain-tanks and compare 11th–12th century Song China.",
+      "retentionCards": [
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c7-tt-dil-02"
+        },
+        {
+          "type": "meanwhile-world",
+          "cardId": "c7-tt-mw-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c7-tt-l1-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Hoysalas (Belur-Halebidu) and Kakatiyas (Warangal chain-tanks) led regional Deccan architecture and hydrology.",
+          "Al-Biruni's 1030 CE Kitab al-Hind documented Indian science and culture amid Ghaznavid frontier raids.",
+          "The 1191–1192 CE Battles of Tarain initiated new Turko-Persian political rule across northern plains."
+        ],
+        "examPrecisionNote": "UPSC Key: Kakatiya Queen Rudramadevi (13th c.) and Motupalli abhaya-shasana port charter built directly on 12th-c. Kakatiya foundations."
+      }
+    },
+    {
+      "id": "c7-tt-lesson-2",
+      "chapterId": "c7-p2-ch04-turning-tides",
+      "grade": 7,
+      "slug": "turning-tides-11th-12th-centuries",
+      "lessonIndex": 2,
+      "kind": "concept",
+      "title": "Ramanuja, Basavanna & Vernacular Bhakti",
+      "subtitle": "How spoken poetry challenged caste barriers and renewed social ethics",
+      "durationMin": 5,
+      "anchor": {
+        "eraLabel": "11th–12th Century CE",
+        "region": "Tamilakam & Karnataka",
+        "yearsAgoLabel": "About 860 years ago",
+        "hookQuestion": "How did everyday craftspeople and women poets reshape spiritual life through short Kannada songs?"
+      },
+      "blocks": [
+        {
+          "id": "c7-tt-l2-b1",
+          "kind": "story-beat",
+          "heading": "Poetry From Workshops and Courtyards",
+          "body": "While kings built towering shrines, 11th–12th century Bhakti thinkers transformed everyday faith. Philosopher Ramanujacharya taught inclusive devotion in Tamil Nadu, while in Karnataka Basavanna and Akka Mahadevi sang sharp Kannada Vachanas at the Anubhava Mantapa—honouring honest labour over birth rank.",
+          "glossaryTerms": ["Bhakti"],
+          "audioNarration": "While kings built towering shrines, 11th–12th century Bhakti thinkers transformed everyday faith. Philosopher Ramanujacharya taught inclusive devotion in Tamil Nadu, while in Karnataka Basavanna and Akka Mahadevi sang sharp Kannada Vachanas at the Anubhava Mantapa—honouring honest labour over birth rank."
+        },
+        {
+          "id": "c7-tt-l2-lens1",
+          "kind": "artifact-lens",
+          "title": "Trace Bhakti Manuscript & Oral Transmission",
+          "plateId": "kabir-bhakti-manuscript",
+          "intro": "Inspect how oral vernacular verses travelled into preserved regional pothi manuscripts across later centuries.",
+          "pins": [
+            {
+              "id": "pin-tt-folio",
+              "x": 255,
+              "y": 270,
+              "label": "Vernacular Devotional Stream",
+              "insight": "12th-century Kannada Vachanas pioneered plain-speech critique of inequality echoed later by Kabir, Ravidas, and Mirabai.",
+              "examNote": "Everyday imagery (looms, pottery wheels, rivers) replaced elitist technical jargon."
+            },
+            {
+              "id": "pin-tt-anthology",
+              "x": 585,
+              "y": 280,
+              "label": "Regional Preservation",
+              "insight": "Communities memorized and copied devotional songs in local scripts across centuries.",
+              "examNote": "Oral plus manuscript preservation kept artisan and women's voices alive."
+            }
+          ]
+        },
+        {
+          "id": "c7-tt-l2-qc1",
+          "kind": "quick-check",
+          "question": "What central social principle did Basavanna's Anubhava Mantapa uphold in 12th-century Karnataka?",
+          "options": [
+            "Spiritual equality and dignity of honest daily work (kayaka) regardless of caste or gender",
+            "Restricting poetry exclusively to royal ministers",
+            "Replacing Kannada with Greek inscriptions"
+          ],
+          "answer": "Spiritual equality and dignity of honest daily work (kayaka) regardless of caste or gender",
+          "encouragingFeedback": "Spot on! The Anubhava Mantapa gathered weavers, cobblers, farmers, and women poets in equal debate.",
+          "examPrecisionNote": "Basavanna famously compared a stationary stone temple with the living human body as a moving temple."
+        }
+      ],
+      "retentionPrompt": "Rebuild the vernacular Bhakti chain and assemble the Kalyana bulletin.",
+      "retentionCards": [
+        {
+          "type": "domino-chain",
+          "cardId": "c7-tt-dc-02"
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c7-tt-bf-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c7-tt-l2-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Ramanujacharya and 12th-century Virashaivas brought devotion closer to everyday communities.",
+          "Basavanna and Akka Mahadevi composed Kannada Vachanas challenging birth-based inequality.",
+          "Spoken vernacular poetry became a lasting bridge between spiritual ethics and daily labour."
+        ],
+        "examPrecisionNote": "CUET Key: Compare Tamil Alvars/Nayanars (6th–9th c.) and Karnataka Vachanas (12th c.) as foundations of pan-Indian Bhakti."
+      }
+    },
+    {
+      "id": "c7-tt-lesson-3",
+      "chapterId": "c7-p2-ch04-turning-tides",
+      "grade": 7,
+      "slug": "turning-tides-11th-12th-centuries",
+      "lessonIndex": 3,
+      "kind": "synthesis",
+      "title": "Chapter Synthesis Lab: Continuity Amid Change",
+      "subtitle": "Seeing 11th–12th century India beyond a single narrative",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "c. 985–1206 CE",
+        "region": "Pan-Indian Subcontinent",
+        "yearsAgoLabel": "1,040 to 820 years ago",
+        "hookQuestion": "How do Chola sea trade, Deccan water tanks, Tarain, and Vachanas together explain this turning-tide era?"
+      },
+      "blocks": [
+        {
+          "id": "c7-tt-l3-b1",
+          "kind": "story-beat",
+          "heading": "Multiple Tides Moving Together",
+          "body": "No single battle sums up two full centuries across an entire subcontinent. While Tarain altered northern thrones in 1192 CE, Chola guilds crossed the Bay of Bengal, Kakatiya tanks watered Telangana, Hoysalas carved Belur, and Vachana poets reshaped social thought—preparing India's cosmopolitan medieval future.",
+          "glossaryTerms": ["Bhakti", "Tank Committee"],
+          "audioNarration": "No single battle sums up two full centuries across an entire subcontinent. While Tarain altered northern thrones in 1192 CE, Chola guilds crossed the Bay of Bengal, Kakatiya tanks watered Telangana, Hoysalas carved Belur, and Vachana poets reshaped social thought—preparing India's cosmopolitan medieval future."
+        },
+        {
+          "id": "c7-tt-l3-qc1",
+          "kind": "quick-check",
+          "question": "Why is studying both northern frontier battles and southern Chola/Deccan developments essential for 11th–12th century history?",
+          "options": [
+            "Because major maritime trade, hydraulic engineering, temple art, and social reform unfolded concurrently across regions",
+            "Because southern India was completely uninhabited before 1200 CE",
+            "Because Chola fleets sailed down the Indus River into Tarain"
+          ],
+          "answer": "Because major maritime trade, hydraulic engineering, temple art, and social reform unfolded concurrently across regions",
+          "encouragingFeedback": "Well reasoned! Balancing north, Deccan, and south prevents narrow single-region narratives.",
+          "examPrecisionNote": "Next in Part 2 Ch. 5: Discover how maritime trade and royal charters made coastal India a welcoming home to diverse global communities."
+        }
+      ],
+      "retentionPrompt": "Take the Kalyana host's decision, test Vachana evidence, and pinpoint Thanjavur.",
+      "retentionCards": [
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c7-tt-dil-03"
+        },
+        {
+          "type": "bias-decoder",
+          "cardId": "corr-c7-tt-02"
+        },
+        {
+          "type": "route-weaver",
+          "customCard": {
+            "prompt": "Pinpoint Thanjavur in Tamil Nadu, capital of Rajaraja Chola I's Brihadisvara Temple.",
+            "basemap": "india-physical-relief",
+            "mode": "pinpoint",
+            "targetPointId": "mp-tt-thanjavur",
+            "toleranceKm": 160,
+            "takeaway": "Thanjavur anchors the Kaveri delta heartland of Imperial Chola temples and lost-wax bronzes.",
+            "examFact": "Completed in 1010 CE, Brihadisvara's vimana rises 66 metres in dressed granite."
+          }
+        }
+      ],
+      "takeaway": {
+        "id": "c7-tt-l3-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Chola temples, bronzes, and 1025 CE Srivijaya expeditions marked peak Tamil maritime power.",
+          "Hoysalas and Kakatiyas paired artistic innovation with semi-arid chain-tank irrigation.",
+          "Tarain (1191–92 CE) shifted northern politics while vernacular Bhakti poets democratized devotion."
+        ],
+        "examPrecisionNote": "Cross-Chapter Link: Continue to Part 2 Ch. 5 ('India, a Home to Many') to explore India's coastal charters and plural diasporas."
+      }
+    }
+  ]
+}

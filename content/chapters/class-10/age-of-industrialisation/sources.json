@@ -1,0 +1,153 @@
+{
+  "chapterId": "c10-ch04-age-of-industrialisation",
+  "sources": [
+    {
+      "id": "src-c10-ind-calico-pitloom",
+      "title": "Indian Pit-Loom Engineering & the 1700/1721 Calico Acts",
+      "type": "artifact",
+      "dateLabel": "1700–1830 CE",
+      "origin": "Masulipatnam, Dhaka & London",
+      "plateId": "calico-weaver-loom",
+      "excerpt": "Before British factory supremacy, Britain enacted the 1700 and 1721 Calico Acts banning imported dyed Indian cottons to shelter wool and silk makers—proof that Indian pit-loom weavers set the world benchmark for fine muslin and colourfast chintz.",
+      "translationNote": "Clean-room museum dossier pairing Indian ground pit-loom physics with Parliamentary protectionist statutes.",
+      "provenance": "Coromandel textile collections & Statutes of the Realm (11 Will. 3 c. 10; 7 Geo. 1 c. 7).",
+      "sourceCitation": "Giorgio Riello, Cotton: The Fabric that Made the Modern World (Cambridge University Press, 2013); Met Museum Coromandel Chintz Corpus.",
+      "reliabilityPrompt": "Why did British textile guilds lobby Parliament for the 1700 and 1721 Calico Acts before Lancashire had invented power looms?",
+      "biasIndicators": [
+        "British protectionist pamphlets portrayed Indian cotton imports as a threat to English employment",
+        "European tariff records overlook the skilled botanical chemistry behind Indian mordant dyeing"
+      ],
+      "hotspots": [
+        {
+          "id": "hs-ind-pitloom",
+          "x": 240,
+          "y": 230,
+          "radius": 58,
+          "label": "Earth Treadle Pit Mechanics",
+          "detail": "Sitting with feet in an earthen pit kept warp yarn moist and prevented delicate high-count muslin threads from snapping.",
+          "bigSix": "evidence",
+          "clue": "Inspect the treadle pit and warp beam on the left."
+        },
+        {
+          "id": "hs-ind-calico-acts",
+          "x": 610,
+          "y": 360,
+          "radius": 54,
+          "label": "1700 & 1721 Calico Acts",
+          "detail": "Protectionist laws barred dyed Indian calicos in Britain, spurring British inventors to mechanise cotton spinning and printing.",
+          "bigSix": "cause_consequence",
+          "clue": "Check the textile shift timeline below the floral swatch."
+        }
+      ],
+      "bigSix": ["evidence", "cause_consequence", "continuity_change"]
+    },
+    {
+      "id": "src-c10-ind-gomastha-dispatch",
+      "title": "East India Company Gomastha Contract & Bengal Weaver Petitions",
+      "type": "official_dispatch",
+      "dateLabel": "1765–1813 CE",
+      "origin": "Dacca & Murshidabad (Bengal)",
+      "plateId": "calico-weaver-loom",
+      "excerpt": "Following the 1765 Diwani grant, East India Company gomasthas paid advances directly to weavers, forbade sales to rival European or local traders, and levied fines for delayed cloth—replacing village merchant brokers with salaried Company overseers.",
+      "translationNote": "Clean-room synthesis of Fort William commercial regulations and weaver complaint petitions.",
+      "provenance": "Fort William Commercial Department Consultations, National Archives of India.",
+      "sourceCitation": "Hameeda Hossain, The Company Weavers of Bengal: The East India Company and the Organization of Textile Production in Bengal 1750–1813 (Oxford University Press, 1988).",
+      "reliabilityPrompt": "How did salaried Company gomasthas alter the bargaining power that Bengal weavers once held with local merchants?",
+      "biasIndicators": [
+        "Company commercial letters blame weavers' poverty on laziness while ignoring forced advance prices",
+        "Official inspection books omit village migration when weavers abandoned looms"
+      ],
+      "hotspots": [
+        {
+          "id": "hs-ind-weaver-survive",
+          "x": 610,
+          "y": 405,
+          "radius": 52,
+          "label": "Handloom Adaptation",
+          "detail": "Despite Lancashire imports, weavers survived by adopting the fly shuttle and weaving bordered saris and coarse cloth mills could not imitate cheaply.",
+          "bigSix": "perspective",
+          "clue": "Read the bottom note on 1850s+ handloom survival."
+        }
+      ],
+      "bigSix": ["perspective", "cause_consequence", "evidence"]
+    },
+    {
+      "id": "src-c10-ind-bombay-ads",
+      "title": "Early Indian Mill Prospectuses & Chromolithograph Trade Labels",
+      "type": "newspaper",
+      "dateLabel": "1854–1925 CE",
+      "origin": "Bombay, Calcutta & Nagpur",
+      "plateId": "print-vernacular-broadsheet",
+      "excerpt": "Starting with Cowasjee Nanabhoy Davar's 1854 Bombay Spinning and Weaving Company and expanding through wartime orders in 1914–1918, Indian entrepreneurs paired steam factories with printed labels urging buyers to support domestic swadeshi cloth.",
+      "translationNote": "Clean-room archival summary of early Indian joint-stock mill prospectuses and printed cloth labels.",
+      "provenance": "Indian Industrial Commission (1916–18) & early Bombay Presidency newspaper advertisements.",
+      "sourceCitation": "Report of the Indian Industrial Commission 1916–1918 (Calcutta, 1918); Morris D. Morris, The Emergence of an Industrial Labor Force in India (University of California Press, 1965).",
+      "reliabilityPrompt": "Why did both Manchester exporters and Indian swadeshi mills print mythological figures and patriotic slogans onto cloth labels?",
+      "biasIndicators": [
+        "Promotional advertisements promise prosperity while glossing over 12-hour shifts and jobber recruitment fees",
+        "Mill prospectuses emphasise shareholder dividends over workers' housing conditions"
+      ],
+      "hotspots": [
+        {
+          "id": "hs-ind-print-ads",
+          "x": 569,
+          "y": 240,
+          "radius": 54,
+          "label": "Printed Commercial Broadsheets",
+          "detail": "Vernacular presses printed cloth labels, mill calendars, and swadeshi advertisements reaching rural markets.",
+          "bigSix": "significance",
+          "clue": "Inspect the printed three-column layout on the right."
+        }
+      ],
+      "bigSix": ["significance", "evidence"]
+    }
+  ],
+  "corroborations": [
+    {
+      "id": "corr-c10-ind-handloom",
+      "prompt": "Test the common claim that British power looms erased all Indian handloom weaving by 1860.",
+      "sourceIds": ["src-c10-ind-calico-pitloom", "src-c10-ind-gomastha-dispatch"],
+      "claim": "Indian handloom weaving collapsed completely in the 19th century and played no role in the 20th-century economy.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Refuted: While export weavers suffered under gomasthas and tariffs, surviving weavers adopted fly shuttles and dominated coarse cloth and intricate bordered saris.",
+          "isCorrect": true,
+          "feedback": "Exact! Between 1900 and 1940, Indian handloom cloth production actually expanded significantly alongside Bombay and Ahmedabad mills.",
+          "bigSixTag": "continuity_change"
+        },
+        {
+          "id": "opt-b",
+          "text": "Confirmed: All handlooms in Bengal and South India were dismantled permanently by 1855.",
+          "isCorrect": false,
+          "feedback": "Overstated. Millions of handloom weavers persisted by serving niche markets that power looms could not profitably replicate.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "CBSE-Periodic-Assessment-Only"
+    },
+    {
+      "id": "corr-c10-ind-machines",
+      "prompt": "Compare Victorian British labour records with textile invention timelines regarding the pace of mechanisation.",
+      "sourceIds": ["src-c10-ind-calico-pitloom", "src-c10-ind-bombay-ads"],
+      "claim": "Once James Watt patented steam engine improvements, employers everywhere scrapped human craft immediately.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Nuanced: High machine costs, repair risks, and abundant seasonal labour led many British and Indian workshops to retain hand skills well into the 1840s and beyond.",
+          "isCorrect": true,
+          "feedback": "Strong historical reasoning! Technological change was uneven, and both hand-labour and factories coexisted for generations.",
+          "bigSixTag": "continuity_change"
+        },
+        {
+          "id": "opt-b",
+          "text": "Confirmed: By 1800, every British tailors' shop and dockyard used steam robots.",
+          "isCorrect": false,
+          "feedback": "Incorrect. Seasonal trades, docks, and fine bespoke goods depended overwhelmingly on human labour.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "SEIXAS-CAUSE"
+    }
+  ]
+}

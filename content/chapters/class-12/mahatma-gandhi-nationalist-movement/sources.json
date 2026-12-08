@@ -11,6 +11,7 @@
       "excerpt": "Colonial Fortnightly Report (late March 1930): Mr. Gandhi's pedestrian tour through Kheda and Broach districts attracts curious villagers, yet District Collectors anticipate the theatrical salt gesture will dissipate once monsoon winds arrive. Nationalist Press Dispatch (6 April 1930): Across 240 miles, village headmen tendered resignations along the Sabarmati–Dandi route; by dawn at Dandi beach, natural salt crust collected in open defiance of the Salt Act signalled coordinated coastal satyagraha from Bombay to Vedaranyam.",
       "translationNote": "Clean-room comparative archival digest contrasting Home Department Fortnightly intelligence assessments with contemporary press dispatches.",
       "provenance": "National Archives of India (Home Political files, 1930) paired with Young India and Bombay Chronicle coverage of the 24-day Salt March.",
+      "sourceCitation": "National Archives of India, Home Department (Political) Fortnightly Reports, March–April 1930; Collected Works of Mahatma Gandhi, Vol. 43 (1930).",
       "reliabilityPrompt": "Why did early March 1930 colonial Fortnightly Reports underestimate the political reach of the Salt March?",
       "biasIndicators": [
         "Colonial officials framed rural turnout as passive curiosity ('theatrical tour') to reassure Delhi superiors",
@@ -60,6 +61,7 @@
       "excerpt": "Webb Miller Dispatch (United Press): Column after column of unarmed volunteers under Sarojini Naidu walked calmly toward the salt depot barbed wire; none raised an arm to ward off steel-shod lathis, and wounded marchers were carried on stretchers to improvised sheds without breaking non-violent ranks. Official Communique: Police exercised necessary minimum force to disperse an illegal trespass, noting few grave injuries.",
       "translationNote": "Trauma-informed, non-sensationalised clean-room summary of Webb Miller's documented May 1930 cable contrasted with government press notes.",
       "provenance": "Published internationally via United Press (May 1930) alongside Government of Bombay press communiques.",
+      "sourceCitation": "Webb Miller, United Press dispatch from Dharasana (21 May 1930), reprinted in I Found No Peace (1936); Bombay Presidency Press Notes, NAI Home Political 1930.",
       "reliabilityPrompt": "How did international eyewitness cables at Dharasana undermine colonial legitimacy even when police held physical control of the salt pans?",
       "biasIndicators": [
         "Official communique employs neutral bureaucratic phrasing ('minimum force', 'illegal trespass') to obscure severe injuries",
@@ -99,6 +101,7 @@
       "excerpt": "Clandestine Cyclostyled Bulletin (August 1942): With Congress leaders detained overnight under Defence of India Rules, citizens in towns and villages must act as their own guides—boycotting colonial courts, relaying verified news via underground radio, and sustaining parallel village administration in Satara and Midnapore. Viceroy Linlithgow Telegram to Churchill (31 August 1942): Described the disturbance as the gravest rebellion faced by British authority since 1857.",
       "translationNote": "Clean-room pairing of 1942 underground cyclostyled leaflets and high-level colonial war-cabinet telegrams.",
       "provenance": "Compiled from 1942 Bombay clandestine bulletins, Usha Mehta's Congress Radio transcripts, and Transfer of Power cabinet telegrams.",
+      "sourceCitation": "Nicholas Mansergh (ed.), The Transfer of Power 1942–47, Vol. II (HMSO, 1971), Linlithgow to Churchill, 31 August 1942; NAI Quit India Underground Bulletins (1942).",
       "reliabilityPrompt": "What does Viceroy Linlithgow's comparison to 1857 reveal about the scale of the 1942 uprising after top Congress leaders were jailed?",
       "biasIndicators": [
         "Underground broadsheets emphasise popular unity while masking debates between non-violent and sabotage factions",

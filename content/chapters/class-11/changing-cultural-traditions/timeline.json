@@ -1,0 +1,100 @@
+{
+  "chapterId": "c11-t05-changing-cultural-traditions",
+  "events": [
+    {
+      "id": "ev-ren-1341",
+      "year": 1341,
+      "yearLabel": "1304–1374 CE",
+      "title": "Petrarch Champions Studia Humanitatis",
+      "summary": "Italian poet Francesco Petrarch revives classical Latin letters and human-centred moral history across Italian city-states.",
+      "region": "Italy",
+      "bigSix": ["significance", "continuity_change"]
+    },
+    {
+      "id": "ev-ren-1455",
+      "year": 1455,
+      "yearLabel": "c. 1455 CE",
+      "title": "Gutenberg Prints the 42-Line Bible in Mainz",
+      "summary": "Movable metal alloy type and oil ink cut book production time dramatically, spreading presses to over 200 European cities by 1500.",
+      "region": "Mainz / Europe",
+      "bigSix": ["cause_consequence", "evidence"],
+      "plateId": "gutenberg-renaissance-folio"
+    },
+    {
+      "id": "ev-ren-1495",
+      "year": 1495,
+      "yearLabel": "1490s–1501 CE",
+      "title": "Aldus Manutius Octavos & Cassandra Fedele",
+      "summary": "Venice leads humanist printing with affordable pocket editions while women scholars like Cassandra Fedele contest educational exclusion.",
+      "region": "Venice & Mantua",
+      "bigSix": ["perspective", "evidence"]
+    },
+    {
+      "id": "ev-ren-1517",
+      "year": 1517,
+      "yearLabel": "31 October 1517",
+      "title": "Martin Luther's 95 Theses & Reformation",
+      "summary": "Luther challenges indulgences at Wittenberg; German printed pamphlets and vernacular Bibles divide Western Christianity.",
+      "region": "German States",
+      "bigSix": ["cause_consequence", "significance"]
+    },
+    {
+      "id": "ev-ren-1543",
+      "year": 1543,
+      "yearLabel": "1543 CE",
+      "title": "Copernicus & Vesalius Transform Science",
+      "summary": "Copernicus publishes his heliocentric model while Andreas Vesalius publishes direct anatomical studies from human dissection.",
+      "region": "Nuremberg & Basel",
+      "bigSix": ["significance", "evidence"]
+    },
+    {
+      "id": "ev-ren-1610",
+      "year": 1610,
+      "yearLabel": "1610–1632 CE",
+      "title": "Galileo's Telescope & Empirical Astronomy",
+      "summary": "Galileo observes Jupiter's moons and lunar craters, confirming Copernican motion through direct observation and geometry.",
+      "region": "Padua & Florence",
+      "bigSix": ["evidence", "continuity_change"]
+    }
+  ],
+  "motifMatches": [
+    {
+      "id": "mm-ren-01",
+      "prompt": "Match the 1543 treatise to its scientific breakthrough",
+      "leftItem": "Copernicus — De revolutionibus (1543)",
+      "rightItem": "Mathematical model placing the Sun rather than Earth at the centre of planetary orbits",
+      "eraLabel": "1543 CE",
+      "explanation": "Copernicus hesitated for years before publishing; later Galileo and Kepler supplied telescopic and elliptical proof."
+    },
+    {
+      "id": "mm-ren-02",
+      "prompt": "Match the medieval Arab thinker to their influence on European universities",
+      "leftItem": "Ibn Sina (Avicenna) & Ibn Rushd (Averroes)",
+      "rightItem": "Translated Arabic medicine and Aristotelian philosophy that anchored European curricula",
+      "eraLabel": "12th–15th c. CE",
+      "explanation": "Ibn Sina's Canon of Medicine and Ibn Rushd's commentaries circulated across Toledo, Padua, and Paris."
+    }
+  ],
+  "continuityCards": [
+    {
+      "id": "cc-ren-01",
+      "theme": "Medieval Roots vs. 'Sudden Rebirth'",
+      "statement": "Modern historians like Peter Burke show Renaissance humanism built continuously upon 12th-century universities and Arab translations.",
+      "classification": "continuity",
+      "periodStart": "1150 CE",
+      "periodEnd": "1550 CE",
+      "evidence": "Bologna, Padua, and Paris universities trained jurists and physicians centuries before 1450.",
+      "bigSix": "continuity_change"
+    },
+    {
+      "id": "cc-ren-02",
+      "theme": "Empirical Observation Over Ancient Dogma",
+      "statement": "From 1543 onward, astronomers and anatomists increasingly trusted direct dissection and telescopic measurement over unquestioned ancient texts.",
+      "classification": "change",
+      "periodStart": "1543 CE",
+      "periodEnd": "1650 CE",
+      "evidence": "Vesalius corrected Galen through human dissection while Galileo observed sunspots and Jupiter's moons.",
+      "bigSix": "significance"
+    }
+  ]
+}

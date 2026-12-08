@@ -1,0 +1,100 @@
+{
+  "chapterId": "c11-t06-displacing-indigenous",
+  "events": [
+    {
+      "id": "ev-dis-1788",
+      "year": 1788,
+      "yearLabel": "1788 CE",
+      "title": "British Settlement at Botany Bay & Terra Nullius",
+      "summary": "British penal colony arrives on Eora lands, asserting terra nullius despite centuries of Aboriginal fire-stick stewardship and kinship law.",
+      "region": "Australia",
+      "bigSix": ["ethical_dimension", "perspective"]
+    },
+    {
+      "id": "ev-dis-1830",
+      "year": 1830,
+      "yearLabel": "1830–1838 CE",
+      "title": "Indian Removal Act & Cherokee Trail of Tears",
+      "summary": "Despite Worcester v. Georgia (1832) upholding Cherokee sovereignty, federal troops march ~15,000 Cherokee citizens west in 1838; ~4,000 die.",
+      "region": "United States",
+      "bigSix": ["ethical_dimension", "cause_consequence"]
+    },
+    {
+      "id": "ev-dis-1876",
+      "year": 1876,
+      "yearLabel": "1876 CE",
+      "title": "Canadian Indian Act & Residential Schools",
+      "summary": "Federal statute regulates reserve status, bans potlatch ceremonies, and supports residential schools removing First Nations children from families.",
+      "region": "Canada",
+      "bigSix": ["ethical_dimension", "evidence"]
+    },
+    {
+      "id": "ev-dis-1967",
+      "year": 1967,
+      "yearLabel": "27 May 1967",
+      "title": "Australian Constitutional Referendum",
+      "summary": "Over 90% of Australian voters approve counting Aboriginal and Torres Strait Islander citizens in the census and enabling federal legislation.",
+      "region": "Australia",
+      "bigSix": ["continuity_change", "significance"]
+    },
+    {
+      "id": "ev-dis-1982",
+      "year": 1982,
+      "yearLabel": "1982 CE",
+      "title": "Canada Recognises Aboriginal & Treaty Rights",
+      "summary": "Section 35 of Canada's Constitution Act formally affirms existing Aboriginal and treaty rights after sustained Indigenous civic advocacy.",
+      "region": "Canada",
+      "bigSix": ["continuity_change", "perspective"]
+    },
+    {
+      "id": "ev-dis-1992",
+      "year": 1992,
+      "yearLabel": "3 June 1992",
+      "title": "Mabo v. Queensland Overturns Terra Nullius",
+      "summary": "High Court of Australia rejects terra nullius as a discriminatory fiction and recognises pre-existing Native Title on Murray Island.",
+      "region": "Australia",
+      "bigSix": ["ethical_dimension", "significance"],
+      "plateId": "europe-1848-charter"
+    }
+  ],
+  "motifMatches": [
+    {
+      "id": "mm-dis-01",
+      "prompt": "Match the legal doctrine or ruling to its historical meaning",
+      "leftItem": "Terra Nullius ('Nobody's Land')",
+      "rightItem": "18th–20th c. colonial fiction claiming Australia had no prior owners, overturned in Mabo (1992)",
+      "eraLabel": "1788–1992 CE",
+      "explanation": "Because Indigenous Australians managed Country without European-style fences, colonial courts ignored their prior sovereignty."
+    },
+    {
+      "id": "mm-dis-02",
+      "prompt": "Match the 19th-century North American record to what it proves",
+      "leftItem": "Cherokee Phoenix Newspaper (1828)",
+      "rightItem": "Bilingual Cherokee-English weekly proving organised literacy and constitutional self-government prior to 1838 removal",
+      "eraLabel": "1828–1838 CE",
+      "explanation": "Sequoyah's Cherokee syllabary enabled rapid literacy and bilingual publishing before the Trail of Tears."
+    }
+  ],
+  "continuityCards": [
+    {
+      "id": "cc-dis-01",
+      "theme": "Persistence of Indigenous Sovereignty & Culture",
+      "statement": "Despite forced removals, reserve laws, and residential schools, Indigenous communities preserved languages, kinship laws, and won modern constitutional recognition.",
+      "classification": "continuity",
+      "periodStart": "1788 CE",
+      "periodEnd": "1992 CE",
+      "evidence": "Tracked from 1830 Cherokee legal memorials through the 1967 Referendum, Canada's 1982 Constitution Act, and 1992 Mabo ruling.",
+      "bigSix": "continuity_change"
+    },
+    {
+      "id": "cc-dis-02",
+      "theme": "Dismantling Colonial Legal Fictions",
+      "statement": "Late-20th-century courts and referendums reversed earlier legal doctrines like terra nullius and exclusion from national censuses.",
+      "classification": "change",
+      "periodStart": "1967 CE",
+      "periodEnd": "1993 CE",
+      "evidence": "1967 Australian Referendum (>90% Yes) and 1992 Mabo v. Queensland decision.",
+      "bigSix": "ethical_dimension"
+    }
+  ]
+}

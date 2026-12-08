@@ -1,0 +1,102 @@
+{
+  "chapterId": "c11-t06-displacing-indigenous",
+  "cards": [
+    {
+      "id": "rc-c11-dis-01",
+      "prompt": "How did 'settler colonialism' in North America and Australia differ fundamentally from earlier European trading posts in Asia?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "Settlers sought permanent occupation of Indigenous land for farms, ranches, and towns rather than merely coastal trade depots",
+        "Settlers refused to clear forests or build fenced farms anywhere",
+        "European migrants signed permanent loyalty oaths to Cherokee courts",
+        "Australia exported all its sheep wool directly from Uruk"
+      ],
+      "answer": "Settlers sought permanent occupation of Indigenous land for farms, ranches, and towns rather than merely coastal trade depots",
+      "explanation": "Whereas trading-post empires relied on existing Asian producers, settler colonies displaced Indigenous populations to seize land directly.",
+      "bigSix": "cause_consequence",
+      "competencyCode": "CBSE-11-T6",
+      "examTags": ["CBSE-11", "Trauma-Informed"]
+    },
+    {
+      "id": "rc-c11-dis-02",
+      "prompt": "What did the High Court of Australia decide in Mabo v. Queensland (No 2) on 3 June 1992?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "It overturned the colonial fiction of terra nullius and recognised pre-existing Indigenous Native Title to land",
+        "It prohibited Indigenous Australians from being counted in the census",
+        "It enforced the 1830 US Indian Removal Act in Queensland",
+        "It declared all Australian beaches private property of railway companies"
+      ],
+      "answer": "It overturned the colonial fiction of terra nullius and recognised pre-existing Indigenous Native Title to land",
+      "explanation": "Eddie Koiki Mabo's case proved Murray Islanders held continuous customary land tenure prior to 1788 British claims.",
+      "bigSix": "ethical_dimension",
+      "competencyCode": "CBSE-11-T6",
+      "examTags": ["CBSE-11", "Trauma-Informed"]
+    },
+    {
+      "id": "rc-c11-dis-03",
+      "prompt": "Assertion (A): In 1838, US federal authorities forcibly marched roughly 15,000 Cherokee citizens westward along the Trail of Tears.\nReason (R): The Cherokee Nation had never developed written laws, farms, or a Supreme Court ruling defending its sovereignty.",
+      "questionType": "assertion_reason",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "A is true, but R is false.",
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is false, but R is true."
+      ],
+      "answer": "A is true, but R is false.",
+      "explanation": "The Cherokee possessed farms, a written constitution, the bilingual Cherokee Phoenix, and even won Worcester v. Georgia (1832) before federal enforcement ignored the court.",
+      "bigSix": "evidence",
+      "competencyCode": "SEIXAS-ETHICS",
+      "examTags": ["CBSE-11", "Trauma-Informed"]
+    },
+    {
+      "id": "rc-c11-dis-04",
+      "prompt": "Why did the 1967 Australian Referendum represent a major constitutional turning point?",
+      "questionType": "source_inference",
+      "difficulty": "standard",
+      "options": [
+        "Over 90% of voters approved counting Aboriginal Australians in the national census and allowing federal laws on their behalf",
+        "It introduced terra nullius into Australian law for the first time",
+        "It banned Aboriginal languages from primary schools",
+        "It ceded Murray Island to Canada"
+      ],
+      "answer": "Over 90% of voters approved counting Aboriginal Australians in the national census and allowing federal laws on their behalf",
+      "explanation": "Before 1967, Section 127 of the Australian Constitution excluded Aboriginal people from official population counts.",
+      "bigSix": "continuity_change",
+      "competencyCode": "CBSE-11-T6",
+      "examTags": ["CBSE-11", "Trauma-Informed"]
+    },
+    {
+      "id": "rc-c11-dis-05",
+      "prompt": "Arrange these Indigenous rights and policy milestones from earliest to latest: 1. Mabo v. Queensland, 2. US Indian Removal Act, 3. Australian Referendum, 4. Canadian Indian Act.",
+      "questionType": "chronology",
+      "difficulty": "standard",
+      "options": ["2 → 4 → 3 → 1", "4 → 2 → 3 → 1", "2 → 3 → 4 → 1", "1 → 2 → 3 → 4"],
+      "answer": "2 → 4 → 3 → 1",
+      "explanation": "Indian Removal Act (1830) → Canadian Indian Act (1876) → Australian Referendum (1967) → Mabo v. Queensland (1992).",
+      "bigSix": "continuity_change",
+      "competencyCode": "CBSE-11-T6",
+      "examTags": ["CBSE-11", "Trauma-Informed"]
+    },
+    {
+      "id": "rc-c11-dis-06",
+      "prompt": "What does comparing nineteenth-century settler frontier myths ('vanishing race') against Cherokee, Canadian First Nations, and Australian archives reveal?",
+      "questionType": "source_inference",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Settler myths masked deliberate legal dispossession and assimilation while Indigenous peoples actively contested policies and preserved living cultures",
+        "Indigenous nations voluntarily donated all land in exchange for railway shares",
+        "No Indigenous protests or court cases occurred before 1990",
+        "Environmental fire-stick stewardship began only after 1967"
+      ],
+      "answer": "Settler myths masked deliberate legal dispossession and assimilation while Indigenous peoples actively contested policies and preserved living cultures",
+      "explanation": "From Chief John Ross's 1830 memorials to Eddie Mabo's 1992 case and Canada's Truth and Reconciliation records, archives show sustained Indigenous agency.",
+      "bigSix": "perspective",
+      "competencyCode": "SEIXAS-PERSPECTIVES",
+      "examTags": ["CBSE-11", "Trauma-Informed"]
+    }
+  ]
+}

@@ -2,6 +2,25 @@
   "chapterId": "c12-t01-bricks-beads-bones",
   "events": [
     {
+      "id": "ev-c12-mature-peak",
+      "year": -2600,
+      "yearLabel": "c. 2600–1900 BCE",
+      "title": "Mature Harappan Standardisation & Gulf Trade",
+      "summary": "Specialised craft sites (Chanhudaro, Nageshwar), cubical chert weights, and maritime links with Magan and Dilmun peak.",
+      "region": "Indus–Gujarat–Persian Gulf",
+      "bigSix": ["significance", "cause_consequence"],
+      "plateId": "lothal-dockyard-plan"
+    },
+    {
+      "id": "ev-c12-post-1900",
+      "year": -1900,
+      "yearLabel": "c. 1900 BCE onward",
+      "title": "Late Harappan Material Transformation",
+      "summary": "Disappearance of seals, script, long-distance trade beads, and standard weights; rise of regional rural cultures.",
+      "region": "Gujarat, Haryana & Swat",
+      "bigSix": ["continuity_change"]
+    },
+    {
       "id": "ev-c12-cunningham-1875",
       "year": 1875,
       "yearLabel": "1875 CE",
@@ -28,25 +47,6 @@
       "summary": "Corrects Marshall's horizontal equal-depth digging by excavating along natural geological and cultural soil strata.",
       "region": "ASI Field Methods",
       "bigSix": ["evidence", "continuity_change"]
-    },
-    {
-      "id": "ev-c12-mature-peak",
-      "year": -2600,
-      "yearLabel": "c. 2600–1900 BCE",
-      "title": "Mature Harappan Standardisation & Gulf Trade",
-      "summary": "Specialised craft sites (Chanhudaro, Nageshwar), cubical chert weights, and maritime links with Magan and Dilmun peak.",
-      "region": "Indus–Gujarat–Persian Gulf",
-      "bigSix": ["significance", "cause_consequence"],
-      "plateId": "lothal-dockyard-plan"
-    },
-    {
-      "id": "ev-c12-post-1900",
-      "year": -1900,
-      "yearLabel": "c. 1900 BCE onward",
-      "title": "Late Harappan Material Transformation",
-      "summary": "Disappearance of seals, script, long-distance trade beads, and standard weights; rise of regional rural cultures.",
-      "region": "Gujarat, Haryana & Swat",
-      "bigSix": ["continuity_change"]
     }
   ],
   "motifMatches": [

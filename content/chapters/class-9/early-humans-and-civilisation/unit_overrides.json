@@ -1,0 +1,194 @@
+{
+  "chapterId": "c9-p1-ch04-early-humans",
+  "sparkHook": "From Bhimbetka's painted quartzite caves and Mehrgarh's 7000 BCE granaries to Uruk's clay tallies, how did humans build cities?",
+  "eraTag": "c. 10,000–2000 BCE",
+  "crossLinks": [
+    {
+      "chapterId": "c6-ch06-beginnings-civilisation",
+      "grade": 6,
+      "slug": "beginnings-of-indian-civilisation",
+      "title": "The Beginnings of Indian Civilisation",
+      "relation": "Continues from Neolithic Mehrgarh into Harappan cities at Mohenjo-daro, Lothal, and Dholavira."
+    },
+    {
+      "chapterId": "c11-t01-writing-city-life",
+      "grade": 11,
+      "slug": "writing-and-city-life",
+      "title": "Writing and City Life",
+      "relation": "Deepens primary analysis of Uruk cuneiform administration and Mesopotamian urban life."
+    }
+  ],
+  "timeGlitches": [
+    {
+      "id": "c9p1c4-tg-01",
+      "statement": "Around 7000 BCE at Mehrgarh, Neolithic farmers recorded wheat harvests using iron printing presses.",
+      "glitchToken": "iron printing presses",
+      "correction": "Neolithic Mehrgarh (c. 7000 BCE) pre-dated both writing and iron metallurgy by millennia, relying on mud-brick granaries and stone sickles.",
+      "eraLabel": "c. 7000 BCE",
+      "takeaway": "Mehrgarh demonstrates early farming and mud-brick storage long before metals or scripts emerged.",
+      "examFact": "Excavations at Mehrgarh on the Kachi Plain date early barley, wheat, and zebu cattle to c. 7000 BCE.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c9p1c4-tg-02",
+      "statement": "Around 3200 BCE in Uruk, temple clerks tracked barley rations on rag-paper pothi books.",
+      "glitchToken": "rag-paper pothi books",
+      "correction": "Sumerian scribes impressed wedge-shaped proto-cuneiform signs onto wet river clay using a triangular reed stylus.",
+      "eraLabel": "c. 3200 BCE",
+      "takeaway": "Mesopotamian writing used locally abundant river clay and reeds, surviving millennia when baked or dried.",
+      "examFact": "Early Uruk tablets used sexagesimal (base-60) numerals to audit grain and livestock.",
+      "bigSixTag": "evidence"
+    }
+  ],
+  "dominoChains": [
+    {
+      "id": "c9p1c4-dc-01",
+      "title": "The Neolithic Surplus Chain",
+      "cause": "Post-Ice Age warming enables wild barley and wheat domestication",
+      "catalyst": "Villagers build permanent mud-brick houses and storage granaries",
+      "consequence": "Full-time potters, weavers, and builders emerge beyond daily farming",
+      "distractors": [
+        "All rivers vanish permanently from Eurasia",
+        "Communities abandon pottery and permanent shelters"
+      ],
+      "takeaway": "Storable grain surpluses made sedentary population growth and specialised crafts possible.",
+      "examFact": "Compartmented mud-brick storage rooms appear in early Mehrgarh and Fertile Crescent sites.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c9p1c4-dc-02",
+      "title": "Why Accounting Sparked Writing",
+      "cause": "Bronze Age cities like Uruk coordinate thousands of workers and imports",
+      "catalyst": "Clerks impress numerical clay tokens and pictographs onto tablets",
+      "consequence": "Standardised proto-cuneiform script preserves contracts and laws",
+      "distractors": [
+        "Cities outlaw grain storage and trade",
+        "Scribes switch from clay back to Palaeolithic stone choppers"
+      ],
+      "takeaway": "Complex urban distribution—not leisure poetry—triggered the invention of early bookkeeping scripts.",
+      "examFact": "Uruk IV–III tablets record barley rations, bevelled-rim bowls, and cylinder sealings.",
+      "bigSixTag": "significance"
+    }
+  ],
+  "meanwhileWorld": [
+    {
+      "id": "c9p1c4-mw-01",
+      "anchorTitle": "Neolithic Farming Villages at Mehrgarh",
+      "anchorYearLabel": "c. 7000 BCE",
+      "anchorRegion": "Kachi Plain, Balochistan",
+      "prompt": "Around 7000 BCE, as Mehrgarh farmers harvested barley and tended zebu cattle, what took shape in West Asia?",
+      "contemporaryMatch": "Fertile Crescent towns like Jericho and Catalhoyuk cultivate emmer wheat in mud-brick settlements",
+      "distractors": [
+        "Ashoka carves Rock Edict XIII at Dhauli",
+        "Chhatrapati Shivaji Maharaj celebrates his 1674 coronation",
+        "Gutenberg prints the 42-line Bible at Mainz"
+      ],
+      "takeaway": "Independent Neolithic farming transitions reshaped both the Fertile Crescent and South Asia's borderlands.",
+      "examFact": "Mehrgarh and Jericho both show early mud-brick architecture before copper tools became widespread.",
+      "bigSixTag": "continuity_change"
+    },
+    {
+      "id": "c9p1c4-mw-02",
+      "anchorTitle": "Mature Bronze Age Cities & Gulf Trade",
+      "anchorYearLabel": "c. 2600–2000 BCE",
+      "anchorRegion": "Indus Basin & Mesopotamia",
+      "prompt": "While Harappan ports traded carnelian with Mesopotamia (2600–2000 BCE), what arose along the Nile?",
+      "contemporaryMatch": "Old Kingdom Egypt builds stone pyramids and administers flood agriculture",
+      "distractors": [
+        "Raja Todar Mal institutes the 1580 Dahsala system",
+        "The Santhal Hul erupts in Damin-i-Koh",
+        "The 1930 Salt March reaches Dandi"
+      ],
+      "takeaway": "Three major river-valley civilisations—Indus, Mesopotamia, and Egypt—flourished concurrently in the 3rd millennium BCE.",
+      "examFact": "Akkadian texts name Meluhha (Indus), Magan (Oman), and Dilmun (Bahrain) as maritime partners.",
+      "bigSixTag": "significance"
+    }
+  ],
+  "broadsheetForges": [
+    {
+      "id": "c9p1c4-bf-01",
+      "prompt": "Assemble the archaeological report on Bhimbetka Shelter III F-23.",
+      "correctHeadline": "Four-Metre Stratigraphy Links Microliths to Hematite Rock Paintings",
+      "correctLocation": "Vindhya Range, Madhya Pradesh",
+      "correctQuote": "Rubbed iron-oxide nodules inside dated layers anchor the wall art's age.",
+      "headlineDistractors": [
+        "Constituent Assembly Adopts Universal Suffrage",
+        "Maratha Fleet Anchors at Sindhudurg Reef"
+      ],
+      "locationDistractors": [
+        "Uruk White Temple, Euphrates",
+        "Thanjavur Granite Plinth, Tamil Nadu"
+      ],
+      "quoteDistractors": [
+        "Sexagesimal wedges tally thirty gur of temple barley.",
+        "Iron-ringed bamboo jaribs eliminate rope stretch."
+      ],
+      "takeaway": "Combining tool stratigraphy with pigment analysis dates prehistoric rock shelters reliably.",
+      "examFact": "Discovered by V.S. Wakankar (1957); Shelter III F-23 excavated by V.N. Misra & S. Haas (1973).",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c9p1c4-bf-02",
+      "prompt": "Assemble the museum summary for the c. 3200 BCE Uruk tablet.",
+      "correctHeadline": "Wedge-Pressed Clay Tablets Track Barley Rations in Base-60 Numerals",
+      "correctLocation": "Uruk, Southern Mesopotamia",
+      "correctQuote": "Cut reed styluses turned pictographs into fast urban accounting records.",
+      "headlineDistractors": [
+        "Calico Acts Ban Dyed Indian Cottons",
+        "Guru Arjan Dev Compiles 1604 Adi Granth"
+      ],
+      "locationDistractors": [
+        "Mehrgarh Kachi Plain, Balochistan",
+        "Patan Stepwell, Gujarat"
+      ],
+      "quoteDistractors": [
+        "Lunate chert blades fit into wooden spear shafts.",
+        "Hemp ropes stretched during humid monsoon surveys."
+      ],
+      "takeaway": "Uruk's clay archives demonstrate how urban rationing gave birth to systematic writing.",
+      "examFact": "Bevelled-rim bowls and ruled clay registers mark early Uruk institutional labour.",
+      "bigSixTag": "cause_consequence"
+    }
+  ],
+  "dilemmaCards": [
+    {
+      "id": "c9p1c4-dil-01",
+      "roleTitle": "Field Archaeologist at Bhimbetka",
+      "scenario": "Your trench exposes overlapping chert microliths and red ochre nodules beneath Chalcolithic pottery. Crew members want to clear soil quickly.",
+      "leftChoice": "Grid every 5 cm spit carefully and map each find's stratum",
+      "rightChoice": "Shovel fast and sort all stone blades together afterwards",
+      "leftEffects": { "legitimacy": 18, "treasury": -4, "stability": 16 },
+      "rightEffects": { "legitimacy": -18, "treasury": 6, "stability": -14 },
+      "historicalPath": "left",
+      "takeaway": "Stratigraphic discipline is irreplaceable: once soil layers are dug away unrecorded, context is lost forever.",
+      "examFact": "Shelter III F-23 preserved nearly 4 metres of undisturbed cultural sequence.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c9p1c4-dil-02",
+      "roleTitle": "Mehrgarh Village Elder (c. 6500 BCE)",
+      "scenario": "A bumper barley harvest fills baskets. Should families consume everything immediately or build compartmented mud-brick storage?",
+      "leftChoice": "Build shared mud-brick granaries and diversify with zebu herding",
+      "rightChoice": "Leave surplus grain unstored outside on open riverbanks",
+      "leftEffects": { "legitimacy": 14, "treasury": 16, "stability": 16 },
+      "rightEffects": { "legitimacy": -10, "treasury": -16, "stability": -14 },
+      "historicalPath": "left",
+      "takeaway": "Permanent storage turned seasonal harvests into year-round village security and population growth.",
+      "examFact": "Mehrgarh Period I–II reveals multi-room mud-brick storage structures.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c9p1c4-dil-03",
+      "roleTitle": "Uruk Granary Scribe (c. 3100 BCE)",
+      "scenario": "Hundreds of canal workers draw daily barley rations. Verbal memory causes constant disputes over totals.",
+      "leftChoice": "Impress standardised base-60 clay tablets and roll cylinder seals",
+      "rightChoice": "Trust memory alone without clay tallies or seals",
+      "leftEffects": { "legitimacy": 16, "treasury": 16, "stability": 15 },
+      "rightEffects": { "legitimacy": -14, "treasury": -14, "stability": -14 },
+      "historicalPath": "left",
+      "takeaway": "Permanent clay records and cylinder-seal signatures enabled trust at urban scale.",
+      "examFact": "Mesopotamian cylinder seals rolled continuous ownership bands across wet clay stoppers.",
+      "bigSixTag": "significance"
+    }
+  ]
+}

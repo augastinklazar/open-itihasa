@@ -1,0 +1,194 @@
+{
+  "chapterId": "c12-t02-kings-farmers-towns",
+  "sparkHook": "How did an 1837 Calcutta mint officer decode forgotten Ashokan stone lines and rewrite 1,200 years of Magadhan kings, iron ploughs, and guilds?",
+  "eraTag": "c. 600 BCE–600 CE",
+  "crossLinks": [
+    {
+      "chapterId": "c7-p1-ch05-rise-of-empires",
+      "grade": 7,
+      "slug": "rise-of-empires",
+      "title": "The Rise of Empires",
+      "relation": "Introduces Magadha, Kautilya's Arthashastra, and Ashoka's Dhamma expanded here through epigraphy."
+    },
+    {
+      "chapterId": "c12-t01-bricks-beads-bones",
+      "grade": 12,
+      "slug": "bricks-beads-and-bones",
+      "title": "Bricks, Beads and Bones",
+      "relation": "Contrasts undeciphered Harappan seals with deciphered Brahmi and Kharoshthi state archives."
+    }
+  ],
+  "timeGlitches": [
+    {
+      "id": "c12-kft-tg-01",
+      "statement": "In 1838, James Prinsep decoded Ashokan Brahmi edicts by running a copper-plate printing press over Greek coins.",
+      "glitchToken": "copper-plate printing press",
+      "correction": "Prinsep compared short Sanchi votive endings ('danam') and bilingual Indo-Greek coin legends by eye.",
+      "eraLabel": "1837–1838 CE",
+      "takeaway": "Prinsep deciphered Brahmi and Kharoshthi through patient comparative epigraphy, not printing presses.",
+      "examFact": "Sri Lankan Pali chronicles (Dipavamsa and Mahavamsa) helped link Piyadassi to Ashoka.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c12-kft-tg-02",
+      "statement": "Harishena engraved Samudragupta's Sanskrit Prayaga Prashasti onto a Chunar pillar using rotary hydraulic drills.",
+      "glitchToken": "rotary hydraulic drills",
+      "correction": "Stonecutters carved Harishena's Sanskrit verses onto the existing Mauryan pillar with iron chisels.",
+      "eraLabel": "c. 350 CE",
+      "takeaway": "The Allahabad Pillar bears Ashokan Prakrit edicts, Harishena's Gupta prashasti, and Jahangir's inscription.",
+      "examFact": "Prashastis were royal praise poems composed in ornate Sanskrit by court poets.",
+      "bigSixTag": "evidence"
+    }
+  ],
+  "dominoChains": [
+    {
+      "id": "c12-kft-dc-01",
+      "title": "Iron Surplus to Magadhan Empire",
+      "cause": "Rich alluvial Ganga plains meet nearby Singhbhum iron ore deposits",
+      "catalyst": "Iron-tipped ploughshares and paddy transplantation boost grain surplus",
+      "consequence": "Monetized taxes fund walled towns, guilds, and Mauryan armies",
+      "distractors": [
+        "All Ganga cities abandon farming for deep-sea whaling",
+        "Silver karshapanas are banned by Sanchi ivory carvers"
+      ],
+      "takeaway": "Ecology, iron metallurgy, and river transport enabled Magadha's rise over rival mahajanapadas.",
+      "examFact": "Rajagriha (hill-fort) gave way to Pataliputra (water-fort at the Ganga–Son confluence).",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c12-kft-dc-02",
+      "title": "Deciphering Early Historic India",
+      "cause": "Short votive inscriptions at Sanchi repeat the closing word 'danam'",
+      "catalyst": "James Prinsep matches Brahmi values and bilingual Indo-Greek Kharoshthi legends",
+      "consequence": "Piyadassi is identified as Ashoka, anchoring early Indian chronology",
+      "distractors": [
+        "Harappan steatite seals are translated into Tamil Sangam verse",
+        "Gupta gold dinars are re-dated to the 18th century"
+      ],
+      "takeaway": "Prinsep's 1837–38 decipherments unlocked political history across six centuries of stone and coin records.",
+      "examFact": "Kharoshthi was read right-to-left in the northwest, while Brahmi ran left-to-right.",
+      "bigSixTag": "significance"
+    }
+  ],
+  "meanwhileWorld": [
+    {
+      "id": "c12-kft-mw-01",
+      "anchorTitle": "Ashoka Inscribes Dhamma Edicts & Sends Envoys",
+      "anchorYearLabel": "c. 260–250 BCE",
+      "anchorRegion": "Mauryan Empire",
+      "prompt": "In the 250s BCE, as Ashoka carved Greek-Aramaic edicts near Kandahar, which dynasties ruled the Mediterranean?",
+      "contemporaryMatch": "Hellenistic kings such as Antiochus II and Ptolemy II ruled Syria and Egypt",
+      "distractors": [
+        "Vijayanagara kings fortified Hampi along the Tungabhadra",
+        "Gutenberg printed 42-line Latin Bibles in Mainz",
+        "Lord Cornwallis enacted Bengal's Permanent Settlement"
+      ],
+      "takeaway": "Major Rock Edict XIII explicitly names contemporary Hellenistic monarchs in Egypt, Syria, and Macedonia.",
+      "examFact": "Named rulers include Antiyoka (Antiochus II), Turamaya (Ptolemy II), and Maga (Magas of Cyrene).",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c12-kft-mw-02",
+      "anchorTitle": "Periplus & Roman Coin Hoards at Arikamedu",
+      "anchorYearLabel": "c. 1st Century CE",
+      "anchorRegion": "Tamilakam & Red Sea",
+      "prompt": "During the 1st century CE, as Tamil ports exported black pepper, what moved across Egypt's Red Sea ports?",
+      "contemporaryMatch": "Roman ships sailed from Berenike carrying silver denarii, gold aurei, and Dressel 2–4 wine amphorae",
+      "distractors": [
+        "East India Company clippers auctioned Burdwan estates",
+        "Chanhudaro drilled carnelian beads for Akkadian Ur",
+        "Constituent Assembly members debated Objectives Resolution"
+      ],
+      "takeaway": "Roman coin hoards in Coimbatore and amphora sherds at Arikamedu confirm monsoon maritime exchange.",
+      "examFact": "Pliny the Elder complained in 77 CE about Roman gold flowing eastward for Indian pepper and muslin.",
+      "bigSixTag": "significance"
+    }
+  ],
+  "broadsheetForges": [
+    {
+      "id": "c12-kft-bf-01",
+      "prompt": "Assemble the 1838 Asiatic Society announcement of Brahmi decipherment.",
+      "correctHeadline": "Brahmi and Kharoshthi Decoded: 'Piyadassi' Linked to Emperor Ashoka",
+      "correctLocation": "Calcutta, Asiatic Society of Bengal",
+      "correctQuote": "Sanchi gift records and Sri Lankan Pali chronicles unlock Mauryan pillar texts.",
+      "headlineDistractors": [
+        "John Marshall Announces Harappan Great Bath",
+        "Fifth Report Debated in British Parliament"
+      ],
+      "locationDistractors": [
+        "Hampi Zenana, Karnataka",
+        "Dandi Beach, Gujarat"
+      ],
+      "quoteDistractors": [
+        "Chert cubes followed binary increments to 12,800.",
+        "Ten-year Dahsala tables fixed silver jama per bigha."
+      ],
+      "takeaway": "Connecting Indian epigraphy with Sri Lankan Pali chronicles created a verified timeline for early empires.",
+      "examFact": "Prinsep published his breakthrough in the Journal of the Asiatic Society of Bengal (1837–38).",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c12-kft-bf-02",
+      "prompt": "Assemble the c. 400 CE Vakataka copper-plate archive note.",
+      "correctHeadline": "Prabhavati Gupta Grants Village Danguna via Inscribed Copper Charter",
+      "correctLocation": "Poona / Vakataka Realm, Deccan",
+      "correctQuote": "Royal status enabled land patronage despite restrictive Dharmashastra rules.",
+      "headlineDistractors": [
+        "Todar Mal Introduces Bamboo Jarib Survey",
+        "Colin Mackenzie Maps Hampi Ruins"
+      ],
+      "locationDistractors": [
+        "Mainz, Rhine Valley",
+        "Shortughai, Badakhshan"
+      ],
+      "quoteDistractors": [
+        "Steam locomotives linked Yokohama to Tokyo.",
+        "Clandestine radio bypassed wartime press censors."
+      ],
+      "takeaway": "Copper-plate charters document regional realities that complicate abstract legal treatises.",
+      "examFact": "Prabhavati Gupta was the daughter of Chandragupta II and regent in the Vakataka court.",
+      "bigSixTag": "perspective"
+    }
+  ],
+  "dilemmaCards": [
+    {
+      "id": "c12-kft-dil-01",
+      "roleTitle": "1837 Epigraphist at Calcutta Mint",
+      "scenario": "Hundreds of stone squeezes show 'Devanampiya Piyadassi', yet early readers guess he was a local Sri Lankan prince. How do you verify identity?",
+      "leftChoice": "Cross-check geographical spread of pillars with Dipavamsa and Mahavamsa",
+      "rightChoice": "Guess based on medieval legends without checking script provenance",
+      "leftEffects": { "legitimacy": 18, "treasury": 0, "stability": 14 },
+      "rightEffects": { "legitimacy": -16, "treasury": 0, "stability": -12 },
+      "historicalPath": "left",
+      "takeaway": "Cross-checking inscriptions against external dated chronicles prevented centuries of misattribution.",
+      "examFact": "Only a few edicts (Maski, Gujarra, Nittur, Udegolam) name 'Ashoka' explicitly alongside 'Devanampiya'.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c12-kft-dil-02",
+      "roleTitle": "Gupta Era Social Historian",
+      "scenario": "Harishena's Prayaga Prashasti portrays Samudragupta as invincible, while rural charters reveal local samantas and guilds. How do you frame Gupta power?",
+      "leftChoice": "Treat prashasti verses as literal eyewitness casualty counts",
+      "rightChoice": "Balance royal poetic ideology with samanta grants and guild records",
+      "leftEffects": { "legitimacy": -15, "treasury": 0, "stability": -10 },
+      "rightEffects": { "legitimacy": 16, "treasury": 5, "stability": 14 },
+      "historicalPath": "right",
+      "takeaway": "Prashastis reveal royal ideals and political geography, not neutral statistical journalism.",
+      "examFact": "Samantas (feudatories) maintained local troops and paid homage when the imperial centre weakened.",
+      "bigSixTag": "perspective"
+    },
+    {
+      "id": "c12-kft-dil-03",
+      "roleTitle": "Girnar Hydraulic Commissioner (c. 150 CE)",
+      "scenario": "Monsoon floods breach the Mauryan Sudarshana Lake embankment. Local merchants fear ruinous emergency taxes to rebuild the dam.",
+      "leftChoice": "Fund repairs from the royal treasury without imposing extra forced labour",
+      "rightChoice": "Levy double grain taxes and unpaid corvee labour on peasants",
+      "leftEffects": { "legitimacy": 16, "treasury": -10, "stability": 15 },
+      "rightEffects": { "legitimacy": -15, "treasury": 12, "stability": -14 },
+      "historicalPath": "left",
+      "takeaway": "Rudradaman's Girnar inscription boasts that he rebuilt Sudarshana Lake using treasury funds alone.",
+      "examFact": "The Girnar dam stood for centuries, repaired again by Skandagupta's governor Parnadatta in 455 CE.",
+      "bigSixTag": "cause_consequence"
+    }
+  ]
+}

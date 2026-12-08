@@ -1,0 +1,87 @@
+{
+  "chapterId": "c7-p1-ch06-age-of-reorganisation",
+  "cards": [
+    {
+      "id": "rc-c7-reorg-01",
+      "prompt": "Which Indo-Greek ambassador erected the Garudadhwaja pillar at Besnagar (Vidisha) around 113 BCE in honour of Vasudeva?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": ["Heliodorus", "Megasthenes", "Faxian", "Ptolemy"],
+      "answer": "Heliodorus",
+      "explanation": "Heliodorus, envoy of King Antialcidas of Taxila, erected the Besnagar column inscribed in Prakrit.",
+      "bigSix": "perspective",
+      "competencyCode": "NCF-C1.4",
+      "examTags": ["NCF-Class-7", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c7-reorg-02",
+      "prompt": "Who built the stone Kallanai (Grand Anicut) across the Kaveri river to irrigate the Chola delta?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": ["Karikala Chola", "Pushyamitra Shunga", "Rudradaman I", "Harshavardhana"],
+      "answer": "Karikala Chola",
+      "explanation": "Sangam traditions credit Karikala Chola with the Kallanai diversion dam across the Kaveri in Tamil Nadu.",
+      "bigSix": "continuity_change",
+      "competencyCode": "NCF-C1.4",
+      "examTags": ["NCF-Class-7", "UPSC-Foundation"]
+    },
+    {
+      "id": "rc-c7-reorg-03",
+      "prompt": "Which 150 CE Sanskrit inscription at Junagadh records the emergency repair of the Mauryan-built Sudarshana Lake dam?",
+      "questionType": "source_inference",
+      "difficulty": "standard",
+      "options": [
+        "Rudradaman I's Junagadh Rock Inscription",
+        "Kharavela's Hathigumpha Inscription",
+        "Ravikirti's Aihole Prashasti",
+        "Parantaka I's Uttaramerur Inscription"
+      ],
+      "answer": "Rudradaman I's Junagadh Rock Inscription",
+      "explanation": "Shaka ruler Rudradaman I repaired the embankment from his own treasury without imposing extra forced labour.",
+      "bigSix": "evidence",
+      "competencyCode": "NCF-C1.4",
+      "examTags": ["NCF-Class-7", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c7-reorg-04",
+      "prompt": "Which Coromandel coast port yielded Roman Dressel 2-4 wine amphorae and Tamil-Brahmi pottery sherds?",
+      "questionType": "map_identification",
+      "difficulty": "standard",
+      "options": ["Arikamedu (near Puducherry)", "Hastinapura (UP)", "Taxila (Punjab)", "Kalibangan (Rajasthan)"],
+      "answer": "Arikamedu (near Puducherry)",
+      "explanation": "Excavations at Arikamedu uncovered Mediterranean amphorae and bead workshops tied to Sangam maritime trade.",
+      "bigSix": "evidence",
+      "competencyCode": "NCF-C1.4",
+      "examTags": ["NCF-Class-7", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c7-reorg-05",
+      "prompt": "Arrange these post-Mauryan rulers and landmarks chronologically (earliest to latest): 1. Rudradaman's Junagadh Sanskrit inscription (150 CE), 2. Heliodorus Besnagar Pillar (c. 113 BCE), 3. Fall of the Mauryan dynasty (c. 185 BCE).",
+      "questionType": "chronology",
+      "difficulty": "cuet_upsc",
+      "options": ["3 → 2 → 1", "2 → 3 → 1", "1 → 2 → 3", "3 → 1 → 2"],
+      "answer": "3 → 2 → 1",
+      "explanation": "Mauryan collapse (185 BCE) preceded Heliodorus's pillar (c. 113 BCE) and Rudradaman's Junagadh record (150 CE).",
+      "bigSix": "continuity_change",
+      "competencyCode": "SEIXAS-CONTINUITY",
+      "examTags": ["UPSC-Foundation"]
+    },
+    {
+      "id": "rc-c7-reorg-06",
+      "prompt": "Assertion (A): Gandhara and Mathura sculptural schools emerged simultaneously during the Kushan era with distinct visual styles.\nReason (R): Gandhara workshops fused Hellenistic-Roman drapery with grey schist, while Mathura carved warm indigenous red sandstone rooted in yaksha traditions.",
+      "questionType": "assertion_reason",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "answer": "Both A and R are true, and R is the correct explanation of A.",
+      "explanation": "Under Kushan patronage (1st–3rd c. CE), regional workshops developed complementary styles of Buddhist, Jain, and Hindu sculpture.",
+      "bigSix": "perspective",
+      "competencyCode": "SEIXAS-CONTINUITY",
+      "examTags": ["UPSC-Foundation"]
+    }
+  ]
+}

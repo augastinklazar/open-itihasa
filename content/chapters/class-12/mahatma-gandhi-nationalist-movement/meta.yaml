@@ -37,6 +37,21 @@ content_advisory:
   required: true
   summary: "Contains primary historical testimony regarding colonial lathi charges against unarmed satyagrahis at Dharasana Salt Works (May 1930) and state repression during the 1942 Quit India movement, presented in a non-sensationalised archival format."
   reflectionPrompt: "In your Field Journal, reflect on how eyewitness journalism and colonial police reports framed the same non-violent protest differently, and why historical evidence demands weighing human dignity alongside political strategy."
+citations:
+  - title: "The Collected Works of Mahatma Gandhi (CWMG), Vols. 15–98 (1915–1948)"
+    authorOrBody: "Mahatma Gandhi (ed. Publications Division)"
+    archiveOrPublisher: "Ministry of Information & Broadcasting, Government of India / Gandhi Heritage Portal"
+    yearOrEdition: "1958–1994 (Electronic rev. 1999)"
+    url: "https://www.gandhiheritageportal.org/"
+  - title: "Home Political Files (Civil Disobedience & Quit India Fortnightly Reports, 1930–1943)"
+    authorOrBody: "Government of India Home Department"
+    archiveOrPublisher: "National Archives of India (NAI), New Delhi"
+    yearOrEdition: "1930–1943 (Abhilekh Patal)"
+    url: "https://www.abhilekh-patal.in/"
+  - title: "I Found No Peace: The Journal of a Foreign Correspondent (Dharasana Salt Raid Dispatch, May 1930)"
+    authorOrBody: "Webb Miller (United Press)"
+    archiveOrPublisher: "Simon & Schuster / Transfer of Power Vol. II (HMSO, 1971)"
+    yearOrEdition: "1936 / 1971"
 examTags:
   - "CBSE-Board-12"
   - "CUET-314"

@@ -1,0 +1,47 @@
+id: c12-t03-kinship-caste-class
+slug: kinship-caste-and-class
+grade: 12
+book: "Themes in Indian History Part I"
+chapterNumber: "Theme 3"
+title: "Kinship, Caste and Class"
+subtitle: "The Mahabharata Critical Edition, Gotra Rules & Social Stratigraphy (CUET 314 / UPSC)"
+theme: "Early Societies (c. 600 BCE-600 CE)"
+era: "Early Societies & Textual Transmission (c. 600 BCE–600 CE; BORI 1919–1966)"
+yearRange: [-600, 600]
+region: "Upper Ganga-Yamuna Doab, Deccan (Satavahanas) & Pune (BORI)"
+syllabus_track: ncf_se_2026
+edition_status: active
+competencies:
+  - CBSE-12-T3
+  - CUET-314-U3
+  - SEIXAS-PERSPECTIVES
+archetypes:
+  - source-detective
+  - retrieval
+bigSixFocus:
+  - perspective
+  - evidence
+  - continuity_change
+plateIds:
+  - vedic-pgw-kashi-jar
+  - sanchi-torana
+estimatedMinutes: 45
+citations:
+  - title: "The Mahabharata: Critical Edition (19 Volumes, Prolegomena to Adi Parvan)"
+    authorOrBody: "V.S. Sukthankar, S.K. Belvalkar, R.N. Dandekar et al."
+    archiveOrPublisher: "Bhandarkar Oriental Research Institute (BORI), Pune"
+    yearOrEdition: "1933–1966"
+    url: "https://bori.ac.in/"
+  - title: "Excavations at Hastinapura and Other Explorations in the Upper Ganga and Sutlej Basins (1950–52)"
+    authorOrBody: "B.B. Lal"
+    archiveOrPublisher: "Ancient India No. 10 & 11, Archaeological Survey of India (ASI)"
+    yearOrEdition: "1954–1955"
+    url: "https://asi.nic.in/"
+  - title: "Nasik Cave Inscriptions of Gautami Balasiri and Gotamiputa Satakani"
+    authorOrBody: "Emile Senart (Epigraphia Indica Vol. VIII)"
+    archiveOrPublisher: "Archaeological Survey of India (ASI)"
+    yearOrEdition: "1905–1906"
+examTags:
+  - CBSE-Board-12
+  - CUET-314
+  - UPSC-Prelims

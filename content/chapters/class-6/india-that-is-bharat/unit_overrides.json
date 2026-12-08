@@ -1,0 +1,194 @@
+{
+  "chapterId": "c6-ch05-india-that-is-bharat",
+  "sparkHook": "Why does India's Constitution name both 'India' and 'Bharat'? Follow ancient river hymns, stone edicts, and foreign maps to uncover the answer.",
+  "eraTag": "c. 1500 BCE – 1950 CE",
+  "crossLinks": [
+    {
+      "chapterId": "c6-ch04-timeline-sources",
+      "grade": 6,
+      "slug": "timeline-and-sources-of-history",
+      "title": "Timeline and Sources of History",
+      "relation": "Uses epigraphy and stratigraphic pottery from Hastinapura to verify literary place names."
+    },
+    {
+      "chapterId": "c7-p1-ch08-land-becomes-sacred",
+      "grade": 7,
+      "slug": "how-the-land-becomes-sacred",
+      "title": "How the Land Becomes Sacred",
+      "relation": "Shows how pilgrimage circuits across mountains and rivers deepened Bharata's shared geography."
+    }
+  ],
+  "timeGlitches": [
+    {
+      "id": "c6-bh-tg-01",
+      "statement": "In 518 BCE, Persian Emperor Darius I read European printed atlases and named the Indus frontier 'Hindush'.",
+      "glitchToken": "European printed atlases",
+      "correction": "Darius I inscribed 'Hindush' in cuneiform on rock at Naqsh-e-Rustam, adapting the Sanskrit river name Sindhu.",
+      "eraLabel": "c. 518 BCE",
+      "takeaway": "Achaemenid inscriptions adapted 'Sindhu' to 'Hindush' nearly two thousand years before printed atlases.",
+      "examFact": "In Old Persian, initial 's' shifted to 'h', turning Sindhu into Hindu / Hindush.",
+      "bigSixTag": "perspective"
+    },
+    {
+      "id": "c6-bh-tg-02",
+      "statement": "In 640 CE, Tang pilgrim Xuanzang sailed by steamship to India and coined 'Yindu' from the Kaveri river.",
+      "glitchToken": "steamship to India and coined 'Yindu' from the Kaveri",
+      "correction": "Xuanzang travelled overland via Central Asia and standardized 'Yindu' in Chinese from the river Sindhu.",
+      "eraLabel": "629–645 CE",
+      "takeaway": "Xuanzang journeyed overland and adopted 'Yindu' from Sindhu, replacing earlier Chinese terms like Shendu.",
+      "examFact": "Xuanzang recorded his 16-year travels in the Great Tang Records on the Western Regions.",
+      "bigSixTag": "evidence"
+    }
+  ],
+  "dominoChains": [
+    {
+      "id": "c6-bh-dc-01",
+      "title": "How One River Named a Subcontinent",
+      "cause": "Merchants and armies cross the northwestern river Sindhu",
+      "catalyst": "Old Persian speakers shift 's' to 'h' ('Hindush'), and Greeks drop the 'h'",
+      "consequence": "Greek 'Indoi' and Latin 'India' enter Mediterranean and global geography",
+      "distractors": [
+        "Roman sailors rename the Himalayas after Ceylon",
+        "Sanskrit scribes outlaw river names in poetry"
+      ],
+      "takeaway": "Phonetic shifts across Persian and Greek turned the river Sindhu into 'India'.",
+      "examFact": "Herodotus (5th century BCE) used 'India' in Greek prose based on Persian reports.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c6-bh-dc-02",
+      "title": "Natural Borders Shape Bharata",
+      "cause": "Himalayan peaks in the north and oceans on three sides frame the land",
+      "catalyst": "Mauryan edicts use Jambudvipa while Puranic verses define Bharata",
+      "consequence": "Indigenous cultural geography endures into Article 1 of India's Constitution",
+      "distractors": [
+        "Colonial officials invent the name Bharata in 1947",
+        "Hastinapura bans travellers from crossing the Vindhyas"
+      ],
+      "takeaway": "Ancient epigraphy and Sanskrit poetry long viewed the mountain-to-sea landmass as one cultural realm.",
+      "examFact": "Vishnu Purana II.3.1 defines Bharata as the land north of the ocean and south of the snowy mountains.",
+      "bigSixTag": "continuity_change"
+    }
+  ],
+  "meanwhileWorld": [
+    {
+      "id": "c6-bh-mw-01",
+      "anchorTitle": "Darius I Inscribes 'Hindush' at Naqsh-e-Rustam",
+      "anchorYearLabel": "c. 518 BCE",
+      "anchorRegion": "Indus Basin & Persia",
+      "prompt": "Around 518 BCE, as Persian scribes wrote 'Hindush', what unfolded in the Mediterranean?",
+      "contemporaryMatch": "Classical Greek city-states like Athens develop early democracy and record 'Indoi'",
+      "distractors": [
+        "British East India Company charters Bombay docks",
+        "Gutenberg invents movable metal type in Mainz",
+        "Vijayanagara builds the Vittala stone chariot"
+      ],
+      "takeaway": "Fifth-century BCE Persia connected the Indus valley directly to classical Greece in writing.",
+      "examFact": "Greek historians like Herodotus learned about 'India' through Achaemenid Persian administration.",
+      "bigSixTag": "perspective"
+    },
+    {
+      "id": "c6-bh-mw-02",
+      "anchorTitle": "Xuanzang Records 'Yindu' in the Tang Empire",
+      "anchorYearLabel": "c. 629–645 CE",
+      "anchorRegion": "Nalanda & Chang'an",
+      "prompt": "While Xuanzang studied at Nalanda and wrote 'Yindu' (629–645 CE), which dynasty ruled China?",
+      "contemporaryMatch": "The Tang Dynasty turns Chang'an into a cosmopolitan Silk Road capital",
+      "distractors": [
+        "Harappan guilds carve unicorn steatite seals",
+        "Ashoka sends envoys to Seleucid Syria",
+        "Shivaji crowns himself Chhatrapati at Raigad"
+      ],
+      "takeaway": "Tang China's Silk Road openness carried Xuanzang's geographic term 'Yindu' into East Asian archives.",
+      "examFact": "Xuanzang visited India during Harshavardhana's reign in the 7th century CE.",
+      "bigSixTag": "significance"
+    }
+  ],
+  "broadsheetForges": [
+    {
+      "id": "c6-bh-bf-01",
+      "prompt": "Assemble the Mauryan epigraphic entry on subcontinental geography.",
+      "correctHeadline": "Brahmagiri Rock Edict Proclaims Dhamma Across Jambudvipa",
+      "correctLocation": "Brahmagiri, Karnataka",
+      "correctQuote": "Throughout Jambudvipa, communities heard Prakrit messages of mutual care.",
+      "headlineDistractors": [
+        "Dutch Ships Anchor at Masulipatnam Factory",
+        "Lothal Dockyard Opens Tidal Sluices"
+      ],
+      "locationDistractors": [
+        "Mainz Print Shop, Rhineland",
+        "Yokohama Rail Terminus, Japan"
+      ],
+      "quoteDistractors": [
+        "Movable lead type produced forty Latin Bibles.",
+        "Steam locomotives linked coastal ports in one hour."
+      ],
+      "takeaway": "Ashoka's Minor Rock Edicts demonstrate early usage of Jambudvipa from north to south India.",
+      "examFact": "Jambudvipa appears in Minor Rock Edict I at Brahmagiri, Maski, and Rupnath.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c6-bh-bf-02",
+      "prompt": "Assemble the Silk Road scholar's geographic note.",
+      "correctHeadline": "Xuanzang Adopts 'Yindu' After Sixteen Years Studying Indian Texts",
+      "correctLocation": "Chang'an, Tang Empire",
+      "correctQuote": "From the river Sindhu comes the name Yindu, shining like moonlight.",
+      "headlineDistractors": [
+        "Calico Acts Restrict Coromandel Chintz",
+        "Meiji Charter Abolishes Shogunate Estates"
+      ],
+      "locationDistractors": [
+        "Dholavira Castle, Kachchh",
+        "Raigad Maha Darwaza, Konkan"
+      ],
+      "quoteDistractors": [
+        "Uniform 1:2:4 bricks fortified every rampart.",
+        "Eight ministers audited Konkan customs logs."
+      ],
+      "takeaway": "Xuanzang carefully linked Chinese geographic terminology back to the river Sindhu.",
+      "examFact": "Earlier Chinese chronicles used 'Shendu' or 'Tianzhu' before Xuanzang popularized 'Yindu'.",
+      "bigSixTag": "perspective"
+    }
+  ],
+  "dilemmaCards": [
+    {
+      "id": "c6-bh-dil-01",
+      "roleTitle": "1949 Constitution Drafting Clerk",
+      "scenario": "Some members want only 'India' for international treaties; others want only 'Bharat' to honour ancient heritage. How should Article 1 read?",
+      "leftChoice": "Recognize both names together: 'India, that is Bharat'",
+      "rightChoice": "Erase one name completely from the constitutional text",
+      "leftEffects": { "legitimacy": 16, "treasury": 0, "stability": 16 },
+      "rightEffects": { "legitimacy": -16, "treasury": 0, "stability": -14 },
+      "historicalPath": "left",
+      "takeaway": "Article 1 honoured both India's global river-derived name and its millennia-old indigenous name.",
+      "examFact": "Article 1(1) of the Constitution states: 'India, that is Bharat, shall be a Union of States.'",
+      "bigSixTag": "continuity_change"
+    },
+    {
+      "id": "c6-bh-dil-02",
+      "roleTitle": "Hastinapur Archaeologist (1951)",
+      "scenario": "Press reporters claim a single grey pot proves every epic poem is literal history, while critics dismiss the site entirely. How do you report?",
+      "leftChoice": "Publish exact stratigraphy of Painted Grey Ware and iron layers without exaggeration",
+      "rightChoice": "Declare every poetic battle verified down to the hour",
+      "leftEffects": { "legitimacy": 15, "treasury": 0, "stability": 12 },
+      "rightEffects": { "legitimacy": -15, "treasury": 0, "stability": -10 },
+      "historicalPath": "left",
+      "takeaway": "Archaeology documents material settlement strata carefully without stretching evidence beyond what soil shows.",
+      "examFact": "B. B. Lal's 1954–55 report established the chronological horizon of Painted Grey Ware.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c6-bh-dil-03",
+      "roleTitle": "Tang Silk Road Translator",
+      "scenario": "Chinese scholars already use three different spellings—Shendu, Tianzhu, and Yindu—for India. Which should you standardize in court records?",
+      "leftChoice": "Trace pronunciation directly to the river Sindhu and standardize 'Yindu'",
+      "rightChoice": "Treat each spelling as three separate continents",
+      "leftEffects": { "legitimacy": 12, "treasury": 4, "stability": 14 },
+      "rightEffects": { "legitimacy": -10, "treasury": -4, "stability": -12 },
+      "historicalPath": "left",
+      "takeaway": "Tracing etymology to Sindhu prevented geographic confusion across East Asian records.",
+      "examFact": "Xuanzang explained the shift from Shendu and Tianzhu to Yindu in his 7th-century travelogue.",
+      "bigSixTag": "perspective"
+    }
+  ]
+}

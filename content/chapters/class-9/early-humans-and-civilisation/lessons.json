@@ -1,0 +1,504 @@
+{
+  "chapterId": "c9-p1-ch04-early-humans",
+  "version": "2026-27.4",
+  "crossChapterLinks": [
+    {
+      "chapterId": "c6-ch06-beginnings-civilisation",
+      "grade": 6,
+      "slug": "beginnings-of-indian-civilisation",
+      "title": "The Beginnings of Indian Civilisation",
+      "relation": "Follows South Asia's arc from Neolithic Mehrgarh into planned Harappan cities."
+    },
+    {
+      "chapterId": "c11-t01-writing-city-life",
+      "grade": 11,
+      "slug": "writing-and-city-life",
+      "title": "Writing and City Life",
+      "relation": "Deepens archival study of Uruk's cuneiform script and Mesopotamian trade."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c9p1c4-lesson-0",
+      "chapterId": "c9-p1-ch04-early-humans",
+      "grade": 9,
+      "slug": "early-humans-and-civilisation",
+      "lessonIndex": 0,
+      "kind": "concept",
+      "title": "Reading Soil & Stone: Palaeolithic to Mesolithic",
+      "subtitle": "How Bhimbetka Shelter III F-23 strata and geometric microliths trace prehistory",
+      "durationMin": 5,
+      "anchor": {
+        "eraLabel": "c. 300,000–4000 BCE",
+        "region": "Vindhya Range (Bhimbetka) & Afro-Eurasia",
+        "yearsAgoLabel": "Over 12,000 to 6,000 years ago",
+        "hookQuestion": "How can archaeologists build an accurate timeline when zero written dates exist?"
+      },
+      "blocks": [
+        {
+          "id": "c9p1c4-l0-b1",
+          "kind": "story-beat",
+          "heading": "Reading Earth Like Pages",
+          "body": "For over ninety-nine per cent of human history, people left stone tools, hearths, and rock paintings rather than books. At Bhimbetka Shelter III F-23 in Madhya Pradesh, archaeologists dug four metres of soil layers—finding older heavy quartzite choppers below delicate Mesolithic chert microliths.",
+          "glossaryTerms": ["Stratigraphy", "Microlith"],
+          "audioNarration": "For over ninety-nine per cent of human history, people left stone tools, hearths, and rock paintings rather than books. At Bhimbetka Shelter III F-23 in Madhya Pradesh, archaeologists dug four metres of soil layers—finding older heavy quartzite choppers below delicate Mesolithic chert microliths."
+        },
+        {
+          "id": "c9p1c4-l0-lens1",
+          "kind": "artifact-lens",
+          "title": "Inspect Bhimbetka Shelter III F-23 & Microliths",
+          "plateId": "bhimbetka-rock-shelter",
+          "intro": "Tap three pins on the museum plate to connect cave paintings, tiny chert blades, and floor-layer pigment finds.",
+          "pins": [
+            {
+              "id": "pin-c9p1c4-art",
+              "x": 180,
+              "y": 240,
+              "label": "Superimposed Rock Art",
+              "insight": "Red hematite hunters and bison overlap white kaolin dancers, revealing multiple occupational eras.",
+              "examNote": "Discovered by V.S. Wakankar in 1957; inscribed as UNESCO WHC #925."
+            },
+            {
+              "id": "pin-c9p1c4-micro",
+              "x": 580,
+              "y": 210,
+              "label": "Geometric Chert Microliths",
+              "insight": "1–3 cm lunates, trapezes, and triangles were glued into wooden shafts to make composite arrows and sickles.",
+              "examNote": "Marks the Mesolithic technological shift (c. 10,000–4000 BCE)."
+            },
+            {
+              "id": "pin-c9p1c4-ochre",
+              "x": 620,
+              "y": 385,
+              "label": "Rubbed Hematite Nodules",
+              "insight": "Ground pigment lumps inside dated soil strata tie wall paintings directly to Mesolithic layers.",
+              "examNote": "Excavated in 1973 by V.N. Misra and Susan Haas."
+            }
+          ]
+        },
+        {
+          "id": "c9p1c4-l0-qc1",
+          "kind": "quick-check",
+          "question": "Why are tiny 1–3 cm Mesolithic microliths considered a major technological leap over heavy Palaeolithic hand-axes?",
+          "options": [
+            "They could be mounted in wood or bone shafts as light, replaceable blades for composite spears and harvest sickles",
+            "They were melted from liquid bronze inside brick kilns",
+            "They were only used as decorative wall tiles"
+          ],
+          "answer": "They could be mounted in wood or bone shafts as light, replaceable blades for composite spears and harvest sickles",
+          "encouragingFeedback": "Exact deduction! Composite microliths stretched stone efficiency and enabled agile post-Ice Age hunting.",
+          "examPrecisionNote": "Stratigraphy confirms microliths sit above Palaeolithic core tools and below Chalcolithic pottery."
+        }
+      ],
+      "retentionPrompt": "Weigh Bhimbetka excavation discipline and assemble the Shelter III F-23 report.",
+      "retentionCards": [
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c9p1c4-dil-01"
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c9p1c4-bf-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c9p1c4-l0-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Stratigraphy reads undisturbed soil layers from bottom (oldest) to top (newest).",
+          "Bhimbetka Shelter III F-23 preserves a continuous sequence from Palaeolithic choppers to Mesolithic microliths and rock art.",
+          "Composite chert microliths let Holocene foragers build lighter, repairable tools."
+        ],
+        "examPrecisionNote": "NCERT / Secondary Key: UNESCO WHC #925 (Bhimbetka) was discovered by V.S. Wakankar in 1957."
+      }
+    },
+    {
+      "id": "c9p1c4-lesson-1",
+      "chapterId": "c9-p1-ch04-early-humans",
+      "grade": 9,
+      "slug": "early-humans-and-civilisation",
+      "lessonIndex": 1,
+      "kind": "concept",
+      "title": "The Neolithic Transition: Farms & Granaries",
+      "subtitle": "From wild foraging to Mehrgarh (c. 7000 BCE) and the Fertile Crescent",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "c. 10,000–4500 BCE",
+        "region": "Mehrgarh (Kachi Plain) & Fertile Crescent",
+        "yearsAgoLabel": "About 9,000 years ago",
+        "hookQuestion": "Why did planting barley and building mud-brick storage rooms change human society forever?"
+      },
+      "blocks": [
+        {
+          "id": "c9p1c4-l1-b1",
+          "kind": "story-beat",
+          "heading": "Sowing Seeds, Building Granaries",
+          "body": "As Ice Age glaciers retreated, warmer climates expanded wild grains across West, South, and East Asia. Around 7000 BCE at Mehrgarh on the Kachi Plain, families grew barley and wheat, herded zebu cattle, and built compartmented mud-brick storage houses long before wheel-thrown pottery appeared.",
+          "glossaryTerms": [],
+          "audioNarration": "As Ice Age glaciers retreated, warmer climates expanded wild grains across West, South, and East Asia. Around 7000 BCE at Mehrgarh on the Kachi Plain, families grew barley and wheat, herded zebu cattle, and built compartmented mud-brick storage houses long before wheel-thrown pottery appeared."
+        },
+        {
+          "id": "c9p1c4-l1-map1",
+          "kind": "map-story",
+          "title": "From Cave Shelters to Bronze Age Rivers",
+          "basemap": "world-trade-routes",
+          "intro": "Toggle layers to see early Neolithic sites alongside the Bronze Age maritime corridor linking India, the Gulf, Mesopotamia, and Egypt.",
+          "layers": [
+            {
+              "id": "c9p1c4-neolithic",
+              "label": "Prehistoric & Neolithic Hubs",
+              "caption": "Bhimbetka, Mehrgarh, and Jericho trace the transition from foraging to early grain villages.",
+              "showRivers": true,
+              "showPoints": true,
+              "showRoutes": false
+            },
+            {
+              "id": "c9p1c4-bronze",
+              "label": "Bronze Age Trade Belt",
+              "caption": "Mohenjo-daro, Uruk, and Memphis formed contemporary river civilisations linked by Gulf shipping.",
+              "showRivers": true,
+              "showPoints": true,
+              "showRoutes": true
+            }
+          ],
+          "points": [
+            {
+              "id": "pt-bhimbetka",
+              "name": "Bhimbetka",
+              "lat": 22.9372,
+              "lon": 77.6125,
+              "category": "monument",
+              "era": "c. 10,000–1500 BCE",
+              "year": -10000,
+              "description": "Mesolithic rock art and microlith shelter.",
+              "plateId": "bhimbetka-rock-shelter",
+              "significance": "Prehistoric stratigraphic anchor."
+            },
+            {
+              "id": "pt-mehrgarh",
+              "name": "Mehrgarh",
+              "lat": 29.3833,
+              "lon": 67.6167,
+              "category": "settlement",
+              "era": "c. 7000 BCE",
+              "year": -7000,
+              "description": "Neolithic barley, wheat, cattle, and mud-brick granary settlement.",
+              "significance": "Forerunner of Indus urbanism."
+            },
+            {
+              "id": "pt-mohenjodaro",
+              "name": "Mohenjo-daro",
+              "lat": 27.3242,
+              "lon": 68.1357,
+              "category": "settlement",
+              "era": "c. 2600–1900 BCE",
+              "year": -2500,
+              "description": "Planned Lower Indus Bronze Age city.",
+              "significance": "Mastery of brick drainage and urban grids."
+            },
+            {
+              "id": "pt-uruk",
+              "name": "Uruk",
+              "lat": 31.3222,
+              "lon": 45.6361,
+              "category": "capital",
+              "era": "c. 3500–2400 BCE",
+              "year": -3200,
+              "description": "Mesopotamian birthplace of proto-cuneiform tablets.",
+              "plateId": "uruk-cuneiform-tablet",
+              "significance": "Urban bookkeeping and ziggurats."
+            },
+            {
+              "id": "pt-memphis-nile",
+              "name": "Memphis (Nile Valley)",
+              "lat": 29.8447,
+              "lon": 31.2508,
+              "category": "capital",
+              "era": "c. 2686–2181 BCE",
+              "year": -2600,
+              "description": "Old Kingdom Egyptian capital along the Nile.",
+              "significance": "Contemporary river-valley state."
+            }
+          ],
+          "routes": [
+            {
+              "id": "route-bronze-exchange",
+              "name": "Meluhha–Dilmun–Uruk Corridor",
+              "kind": "maritime",
+              "coordinates": [
+                [72.2494, 22.5214],
+                [67.6167, 29.3833],
+                [50.5577, 26.2285],
+                [45.6361, 31.3222]
+              ],
+              "era": "c. 2600–1900 BCE",
+              "commodities": ["Carnelian", "Lapis lazuli", "Copper", "Barley"],
+              "description": "Gulf trade corridor linking South Asia and Mesopotamia."
+            }
+          ]
+        },
+        {
+          "id": "c9p1c4-l1-flow1",
+          "kind": "cause-flow",
+          "title": "How Farming Created Specialised Craft Societies",
+          "steps": [
+            {
+              "stage": "Cause",
+              "label": "Grain domestication & herding",
+              "detail": "Wheat, barley, rice, and cattle provide predictable seasonal calories."
+            },
+            {
+              "stage": "Turning Point",
+              "label": "Permanent mud-brick storage",
+              "detail": "Granaries at Mehrgarh and West Asia support larger sedentary families."
+            },
+            {
+              "stage": "Outcome",
+              "label": "Craft specialisation & trade",
+              "detail": "Surplus food supports full-time potters, weavers, metallurgists, and long-distance traders."
+            }
+          ]
+        },
+        {
+          "id": "c9p1c4-l1-qc1",
+          "kind": "quick-check",
+          "question": "Why did pottery become far more common in settled Neolithic villages than among mobile Palaeolithic bands?",
+          "options": [
+            "Settled households needed heavy fired clay jars to store grain, boil legumes, and guard surpluses from pests",
+            "Nomadic hunters lacked fire completely",
+            "River clay only appeared on Earth after 3000 BCE"
+          ],
+          "answer": "Settled households needed heavy fired clay jars to store grain, boil legumes, and guard surpluses from pests",
+          "encouragingFeedback": "Spot on! Heavy breakable pots fit permanent villages and grain storage perfectly.",
+          "examPrecisionNote": "Early Mehrgarh (aceramic Period IA, c. 7000 BCE) built mud-brick granaries even before pottery arrived in Period IB/II."
+        }
+      ],
+      "retentionPrompt": "Spot a Mehrgarh anachronism, trace the Neolithic surplus chain, and compare contemporary West Asian towns.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c9p1c4-tg-01"
+        },
+        {
+          "type": "domino-chain",
+          "cardId": "c9p1c4-dc-01"
+        },
+        {
+          "type": "meanwhile-world",
+          "cardId": "c9p1c4-mw-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c9p1c4-l1-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Post-Ice Age warming supported independent agricultural transitions in West Asia, South Asia, and East Asia.",
+          "Mehrgarh (c. 7000 BCE) preserves early domesticated barley, wheat, zebu cattle, and mud-brick granaries.",
+          "Stored food surpluses enabled settled populations, pottery, and full-time craft specialisation."
+        ],
+        "examPrecisionNote": "NCF / Secondary Key: The 'Neolithic Revolution' unfolded gradually over millennia rather than in a single sudden leap."
+      }
+    },
+    {
+      "id": "c9p1c4-lesson-2",
+      "chapterId": "c9-p1-ch04-early-humans",
+      "grade": 9,
+      "slug": "early-humans-and-civilisation",
+      "lessonIndex": 2,
+      "kind": "concept",
+      "title": "Bronze Age Cities, Writing & Gulf Trade",
+      "subtitle": "Uruk's clay cuneiform tallies alongside Harappan cities and Nile kingdoms",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "c. 3500–1900 BCE",
+        "region": "Uruk, Indus Basin & Nile Valley",
+        "yearsAgoLabel": "About 5,200 to 4,000 years ago",
+        "hookQuestion": "Why did the world's oldest surviving clay tablets count barley rations rather than royal poetry?"
+      },
+      "blocks": [
+        {
+          "id": "c9p1c4-l2-b1",
+          "kind": "story-beat",
+          "heading": "Why Clay Needed a Reed Stylus",
+          "body": "Around 3200 BCE in southern Iraq, the temple city of Uruk coordinated thousands of canal diggers, weavers, and herdsmen. Temple scribes pressed a wedge-cut reed stylus into wet clay—creating proto-cuneiform tablets with base-60 numerals to audit barley rations and copper shipments.",
+          "glossaryTerms": ["Uruk", "Cuneiform", "Ziggurat"],
+          "audioNarration": "Around 3200 BCE in southern Iraq, the temple city of Uruk coordinated thousands of canal diggers, weavers, and herdsmen. Temple scribes pressed a wedge-cut reed stylus into wet clay—creating proto-cuneiform tablets with base-60 numerals to audit barley rations and copper shipments."
+        },
+        {
+          "id": "c9p1c4-l2-lens1",
+          "kind": "artifact-lens",
+          "title": "Inspect the Uruk Cuneiform Tablet & Ziggurat Plan",
+          "plateId": "uruk-cuneiform-tablet",
+          "intro": "Tap three pins on the Mesopotamian plate to decode barley tallies, the Anu Ziggurat, and reed-stylus writing.",
+          "pins": [
+            {
+              "id": "pin-c9p1c4-tally",
+              "x": 205,
+              "y": 215,
+              "label": "Barley & Sexagesimal Tallies",
+              "insight": "Ruled boxes record barley measures using circular tens and vertical wedge ones in a base-60 system.",
+              "examNote": "Our 60-minute hour and 360-degree circle descend from Mesopotamian base-60 math."
+            },
+            {
+              "id": "pin-c9p1c4-zig",
+              "x": 572,
+              "y": 240,
+              "label": "Anu Ziggurat Platform",
+              "insight": "Stepped mud-brick platforms anchored urban civic life, storing grain alongside ritual worship.",
+              "examNote": "Built of sun-dried mud brick in stone-scarce southern Mesopotamia."
+            },
+            {
+              "id": "pin-c9p1c4-stylus",
+              "x": 525,
+              "y": 395,
+              "label": "Triangular Reed Stylus",
+              "insight": "Fast wedge impressions replaced slow drawn pictographs, allowing full phonetic sentences over time.",
+              "examNote": "Cylinder seals rolled continuous ownership bands across clay jar stoppers."
+            }
+          ]
+        },
+        {
+          "id": "c9p1c4-l2-b2",
+          "kind": "story-beat",
+          "heading": "Bronze Age Trade Across Oceans",
+          "body": "Because river plains lacked copper, tin, and precious stones, Bronze Age cities traded far afield. Akkadian cuneiform tablets mention ships arriving from Dilmun (Bahrain), copper-rich Magan (Oman), and Meluhha—the Indus-Sarasvati cities whose carnelian beads and unicorn seals linked Gujarat to Iraq.",
+          "glossaryTerms": ["Meluhha", "Dilmun", "Magan"],
+          "audioNarration": "Because river plains lacked copper, tin, and precious stones, Bronze Age cities traded far afield. Akkadian cuneiform tablets mention ships arriving from Dilmun (Bahrain), copper-rich Magan (Oman), and Meluhha—the Indus-Sarasvati cities whose carnelian beads and unicorn seals linked Gujarat to Iraq."
+        },
+        {
+          "id": "c9p1c4-l2-qc1",
+          "kind": "quick-check",
+          "question": "How did Mesopotamian cylinder seals differ mechanically from Harappan stamp seals?",
+          "options": [
+            "Mesopotamian cylinder seals rolled continuous scenes onto wet clay, whereas square Harappan steatite seals stamped a single square motif",
+            "Mesopotamian seals were carved out of plastic",
+            "Harappan seals were never used on trade packages"
+          ],
+          "answer": "Mesopotamian cylinder seals rolled continuous scenes onto wet clay, whereas square Harappan steatite seals stamped a single square motif",
+          "encouragingFeedback": "Sharp comparison! Both protected cargo security across Gulf trade routes.",
+          "examPrecisionNote": "Indus-style seals and carnelian beads excavated in Mesopotamia corroborate Akkadian mentions of Meluhha."
+        }
+      ],
+      "retentionPrompt": "Catch a Uruk writing anachronism, trace bookkeeping's origin, and build the Uruk museum card.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c9p1c4-tg-02"
+        },
+        {
+          "type": "domino-chain",
+          "cardId": "c9p1c4-dc-02"
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c9p1c4-bf-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c9p1c4-l2-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Proto-cuneiform writing at Uruk (c. 3200 BCE) grew out of barley, livestock, and labour accounting.",
+          "Bronze Age river civilisations depended on long-distance imports of copper, tin, timber, and lapis lazuli.",
+          "Mesopotamia, Egypt, and the Harappan Civilisation (Meluhha) formed contemporary, interconnected urban worlds."
+        ],
+        "examPrecisionNote": "Comparative Key: Uruk used mud-brick ziggurats and cylinder seals; Harappan cities built 1:2:4 fired-brick drains and square steatite seals."
+      }
+    },
+    {
+      "id": "c9p1c4-lesson-3",
+      "chapterId": "c9-p1-ch04-early-humans",
+      "grade": 9,
+      "slug": "early-humans-and-civilisation",
+      "lessonIndex": 3,
+      "kind": "synthesis",
+      "title": "Chapter Synthesis Lab: From Caves to Cities",
+      "subtitle": "Connecting Bhimbetka, Mehrgarh, Uruk, and the Indus urban world",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "c. 10,000–1900 BCE",
+        "region": "South Asia, Mesopotamia & Egypt",
+        "yearsAgoLabel": "Prehistory to Bronze Age",
+        "hookQuestion": "What chain of everyday innovations turned small foraging shelters into planned cities?"
+      },
+      "blocks": [
+        {
+          "id": "c9p1c4-l3-b1",
+          "kind": "story-beat",
+          "heading": "Three Revolutions Beneath Modern Life",
+          "body": "Every time we check a 60-minute clock, eat domesticated wheat, or sign a contract, we inherit innovations born before 2000 BCE. Composite stone tools, Mehrgarh grain storage, and Uruk clay accounting linked ecology, technology, and social organisation into lasting civilisations.",
+          "glossaryTerms": ["Stratigraphy", "Cuneiform"],
+          "audioNarration": "Every time we check a 60-minute clock, eat domesticated wheat, or sign a contract, we inherit innovations born before 2000 BCE. Composite stone tools, Mehrgarh grain storage, and Uruk clay accounting linked ecology, technology, and social organisation into lasting civilisations."
+        },
+        {
+          "id": "c9p1c4-l3-flow1",
+          "kind": "cause-flow",
+          "title": "Long Arc From Foraging to Urban Networks",
+          "steps": [
+            {
+              "stage": "Cause",
+              "label": "Holocene warming & microliths (c. 10,000 BCE)",
+              "detail": "Bhimbetka and Mesolithic groups refine composite stone tools and seasonal foraging."
+            },
+            {
+              "stage": "Turning Point",
+              "label": "Neolithic storage at Mehrgarh (c. 7000 BCE)",
+              "detail": "Barley cultivation, herding, and mud-brick granaries anchor sedentary villages."
+            },
+            {
+              "stage": "Outcome",
+              "label": "Bronze Age cities & scripts (3200–1900 BCE)",
+              "detail": "Uruk, Egypt, and the Indus Civilisation trade metals, beads, and goods under sealed tallies."
+            }
+          ]
+        },
+        {
+          "id": "c9p1c4-l3-qc1",
+          "kind": "quick-check",
+          "question": "Why does comparing Bhimbetka Shelter III F-23 with Uruk clay tablets teach two different historical skills?",
+          "options": [
+            "Bhimbetka teaches reading soil stratigraphy and stone typology without text, while Uruk adds decoding written accounting archives",
+            "Bhimbetka contains printed books while Uruk has only flint tools",
+            "Both sites date exclusively to 1000 CE"
+          ],
+          "answer": "Bhimbetka teaches reading soil stratigraphy and stone typology without text, while Uruk adds decoding written accounting archives",
+          "encouragingFeedback": "Spot on! History combines material archaeology with written archives wherever both survive.",
+          "examPrecisionNote": "Bridge forward: Chapter 5 ('State and Society up to 1000 CE') traces how Iron Age India grew from janapadas into classical empires."
+        }
+      ],
+      "retentionPrompt": "Complete your Synthesis Lab with archaeological corroboration, scribe dilemma, and map pinpoint.",
+      "retentionCards": [
+        {
+          "type": "bias-decoder",
+          "cardId": "corrob-c9p1c4-01"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c9p1c4-dil-03"
+        },
+        {
+          "type": "route-weaver",
+          "customCard": {
+            "prompt": "Pinpoint Mehrgarh on the Kachi Plain, key Neolithic farming site c. 7000 BCE.",
+            "basemap": "world-trade-routes",
+            "mode": "pinpoint",
+            "targetPointId": "pt-mehrgarh",
+            "toleranceKm": 220,
+            "takeaway": "Mehrgarh preserves South Asia's earliest dated Neolithic barley-wheat farming and mud-brick granaries.",
+            "examFact": "Excavated by J.-F. Jarrige on the Kachi Plain along the Bolan pass route."
+          }
+        }
+      ],
+      "takeaway": {
+        "id": "c9p1c4-l3-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Prehistory relies on stratigraphy, microlith typology, and rock art such as Bhimbetka Shelter III F-23.",
+          "Neolithic farming and storage at Mehrgarh (c. 7000 BCE) laid foundations for specialised Bronze Age societies.",
+          "Uruk cuneiform accounting and Indus-Gulf maritime trade linked distant regions by 2500 BCE."
+        ],
+        "examPrecisionNote": "Cross-Chapter Link: Deepen Harappan urbanism in Class 6 'The Beginnings of Indian Civilisation' or Mesopotamian writing in Class 11."
+      }
+    }
+  ]
+}

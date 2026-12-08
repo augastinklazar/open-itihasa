@@ -1,0 +1,104 @@
+{
+  "chapterId": "c8-p1-ch02-reshaping-political-map",
+  "events": [
+    {
+      "id": "ev-sultanate-1206",
+      "year": 1206,
+      "yearLabel": "1206–1526 CE",
+      "title": "Establishment and Expansion of the Delhi Sultanate",
+      "summary": "Five successive dynasties govern from Delhi using iqta revenue assignments, silver tankas, and fortified garrison towns across northern India.",
+      "region": "Indo-Gangetic Plain",
+      "bigSix": ["continuity_change", "cause_consequence"],
+      "causes": ["Breakup of earlier regional Rajput kingdoms in northern India"],
+      "consequences": ["Expansion of Persianate administrative records and urban market towns"]
+    },
+    {
+      "id": "ev-vijayanagara-1336",
+      "year": 1336,
+      "yearLabel": "1336–1565 CE",
+      "title": "Rise of Vijayanagara and the Bahmani Sultanate",
+      "summary": "Harihara I and Bukka I establish Vijayanagara on the Tungabhadra while the Bahmani Sultanate emerges in the northern Deccan, transforming peninsular warfare and trade.",
+      "region": "Deccan & Tungabhadra Basin",
+      "bigSix": ["significance", "cause_consequence"],
+      "plateId": "vijayanagara-lotus-mahal",
+      "causes": ["Retreat of Delhi Sultanate control from southern provinces in the 1330s"],
+      "consequences": ["Flourishing temple-towns, Amara-Nayaka governance, and Indo-Islamic court architecture"]
+    },
+    {
+      "id": "ev-panipat-1526",
+      "year": 1526,
+      "yearLabel": "1526 CE",
+      "title": "First Battle of Panipat & Foundation of Mughal Rule",
+      "summary": "Babur uses matchlock muskets and field artillery (tulughma tactics) at Panipat to defeat Ibrahim Lodi, inaugurating the Mughal Empire in northern India.",
+      "region": "Panipat / Indo-Gangetic Plain",
+      "bigSix": ["cause_consequence"],
+      "causes": ["Introduction of coordinated gunpowder artillery and mobile cavalry flanking"],
+      "consequences": ["Shift from the Delhi Sultanate to Mughal imperial consolidation"]
+    },
+    {
+      "id": "ev-dahsala-1580",
+      "year": 1580,
+      "yearLabel": "1580–1595 CE",
+      "title": "Todar Mal's Dahsala Survey & Ain-i-Akbari",
+      "summary": "Akbar standardises the Mansabdari rank hierarchy and ten-year Dahsala land-tax rates measured in bigha-i-ilahi, documented in Abu'l Fazl's Ain-i-Akbari.",
+      "region": "Northern & Central India",
+      "bigSix": ["evidence", "significance"],
+      "plateId": "mughal-ain-miniature",
+      "causes": ["Need for predictable cash revenue across diverse agricultural zones"],
+      "consequences": ["Monetised rural markets and detailed district-level crop records"]
+    },
+    {
+      "id": "ev-regional-1671",
+      "year": 1671,
+      "yearLabel": "1564–1707 CE",
+      "title": "Regional Polities Contest Imperial Expansion",
+      "summary": "From Rani Durgavati's Gond state and Maharana Pratap at Haldighati (1576) to Ahom resistance at Saraighat (1671) and the Khalsa (1699), regional polities reshape India's political map.",
+      "region": "Gondwana, Mewar, Assam & Punjab",
+      "bigSix": ["perspective", "continuity_change"],
+      "causes": ["Overextension of imperial campaigns and rising local agrarian assertions"],
+      "consequences": ["Emergence of multi-polar regional kingdoms in the early 18th century"]
+    }
+  ],
+  "motifMatches": [
+    {
+      "id": "motif-zabt-jarib",
+      "prompt": "Match this Mughal revenue instrument to its administrative function.",
+      "leftItem": "Bamboo jarib joined with iron rings",
+      "rightItem": "Preventing seasonal rope shrinkage during crop surveys",
+      "eraLabel": "1580 CE",
+      "explanation": "Rigid bamboo links standardised the bigha-i-ilahi across wet and dry seasons under Raja Todar Mal.",
+      "plateId": "mughal-ain-miniature"
+    },
+    {
+      "id": "motif-lotus-synthesis",
+      "prompt": "Match this Hampi monument detail to what it proves about 15th-century India.",
+      "leftItem": "Cusped Sultanate arches beneath Dravida stepped roofs",
+      "rightItem": "Cultural exchange across rival Deccan courts",
+      "eraLabel": "15th–16th Century CE",
+      "explanation": "Vijayanagara's Lotus Mahal proves military rivals shared craft styles, titles, and diplomatic etiquette.",
+      "plateId": "vijayanagara-lotus-mahal"
+    }
+  ],
+  "continuityCards": [
+    {
+      "id": "cc-monetised-tax",
+      "theme": "Revenue & Monetisation",
+      "statement": "From Sher Shah Suri's silver rupiya and measured pattas to Akbar's Zabt-Dahsala system, 16th-century rulers progressively shifted agrarian taxes toward standardised cash assessments.",
+      "classification": "continuity",
+      "periodStart": "1540 CE",
+      "periodEnd": "1707 CE",
+      "evidence": "Ain-i-Akbari Book III records cash dastur schedules by crop and pargana.",
+      "bigSix": "continuity_change"
+    },
+    {
+      "id": "cc-gunpowder-decentralisation",
+      "theme": "Political Geography",
+      "statement": "India's political map shifted from a single Delhi-centred empire toward a multipolar mosaic of Maratha, Ahom, Sikh, Rajput, and Deccan regional powers by 1707.",
+      "classification": "change",
+      "periodStart": "1556 CE",
+      "periodEnd": "1707 CE",
+      "evidence": "Protracted Deccan wars strained Mughal mansab-jagir assignments while regional kingdoms consolidated local fiscal bases.",
+      "bigSix": "continuity_change"
+    }
+  ]
+}

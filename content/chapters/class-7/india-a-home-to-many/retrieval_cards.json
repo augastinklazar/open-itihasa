@@ -1,0 +1,87 @@
+{
+  "chapterId": "c7-p2-ch05-home-to-many",
+  "cards": [
+    {
+      "id": "rc-c7-hm-01",
+      "prompt": "Which languages appear as witness signatures on the 849 CE Tharisapalli Copper Plates of Kollam alongside local Tamil-Malayalam (Vatteluttu)?",
+      "questionType": "source_inference",
+      "difficulty": "standard",
+      "options": [
+        "Kufic Arabic, Middle Persian (Pahlavi), and Hebrew / Judeo-Persian",
+        "Latin, French, and Spanish",
+        "Japanese Kanji and Cyrillic",
+        "Harappan unicorn pictographs only"
+      ],
+      "answer": "Kufic Arabic, Middle Persian (Pahlavi), and Hebrew / Judeo-Persian",
+      "explanation": "The multilingual witness block on the 849 CE Tharisapalli Plates proves Muslim, Zoroastrian/Christian, and Jewish traders cooperated at Kollam.",
+      "bigSix": "evidence",
+      "competencyCode": "NCF-C2.3",
+      "examTags": ["NCF-Class-7", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c7-hm-02",
+      "prompt": "To whom did Chera monarch Bhaskara Ravi Varman issue the c. 1000 CE Cochin Jewish Copper Plates?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": ["Joseph Rabban (Issuppu Irappan)", "Mar Sapir Iso", "Jadi Rana", "Ibn Battuta"],
+      "answer": "Joseph Rabban (Issuppu Irappan)",
+      "explanation": "Preserved at the Paradesi Synagogue in Mattancherry, Kochi, the plates granted Rabban leadership of the Anjuvannam guild.",
+      "bigSix": "significance",
+      "competencyCode": "NCF-C2.3",
+      "examTags": ["NCF-Class-7", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c7-hm-03",
+      "prompt": "Which 16th-century Persian narrative records Zoroastrian (Parsi) refugees landing at Sanjan on the Gujarat coast and receiving asylum from Jadi Rana?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": ["Qissa-i Sanjan", "Arthashastra", "Harshacharita", "Ain-i-Akbari"],
+      "answer": "Qissa-i Sanjan",
+      "explanation": "Composed c. 1599–1600 CE, the Qissa-i Sanjan chronicles the early Parsi refuge and the lighting of the sacred Iranshah fire.",
+      "bigSix": "perspective",
+      "competencyCode": "NCF-C2.3",
+      "examTags": ["NCF-Class-7"]
+    },
+    {
+      "id": "rc-c7-hm-04",
+      "prompt": "Along which western Indian coast did the Marathi-speaking Bene Israel community and African-origin Siddi sailors settle and integrate?",
+      "questionType": "map_identification",
+      "difficulty": "standard",
+      "options": ["The Konkan Coast (Maharashtra)", "The Assam Brahmaputra Valley", "The Kashmir Valley", "The Kaveri Delta"],
+      "answer": "The Konkan Coast (Maharashtra)",
+      "explanation": "Konkan coastal towns (around Alibaug, Raigad, and Janjira) hosted both Bene Israel oil-pressers and Siddi maritime communities.",
+      "bigSix": "continuity_change",
+      "competencyCode": "NCF-C2.3",
+      "examTags": ["NCF-Class-7"]
+    },
+    {
+      "id": "rc-c7-hm-05",
+      "prompt": "Arrange these documented milestones of India's coastal pluralism in chronological order (earliest to latest): 1. Composition of Qissa-i Sanjan (c. 1600 CE), 2. Tharisapalli Plates at Kollam (849 CE), 3. Cochin Jewish Copper Plates (c. 1000 CE).",
+      "questionType": "chronology",
+      "difficulty": "cuet_upsc",
+      "options": ["2 → 3 → 1", "3 → 2 → 1", "1 → 2 → 3", "2 → 1 → 3"],
+      "answer": "2 → 3 → 1",
+      "explanation": "Tharisapalli (849 CE) came first, followed by Cochin Jewish Plates (c. 1000 CE) and the written Qissa-i Sanjan (c. 1599–1600 CE).",
+      "bigSix": "continuity_change",
+      "competencyCode": "SEIXAS-PERSPECTIVES",
+      "examTags": ["UPSC-Foundation"]
+    },
+    {
+      "id": "rc-c7-hm-06",
+      "prompt": "Assertion (A): Pre-modern Indian coastal kingdoms protected minority religious communities through formal legal instruments.\nReason (R): Royal copper-plate charters in Kerala granted land, tax rights, and guild privileges to Christian and Jewish merchants without forcing religious conversion.",
+      "questionType": "assertion_reason",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "answer": "Both A and R are true, and R is the correct explanation of A.",
+      "explanation": "Surviving copper plates offer hard material proof of institutionalized pluralism and commercial trust.",
+      "bigSix": "evidence",
+      "competencyCode": "SEIXAS-PERSPECTIVES",
+      "examTags": ["UPSC-Foundation"]
+    }
+  ]
+}

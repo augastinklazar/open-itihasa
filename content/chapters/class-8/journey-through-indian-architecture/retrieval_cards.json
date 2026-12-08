@@ -1,0 +1,107 @@
+{
+  "chapterId": "c8-p2-ch03-indian-architecture",
+  "cards": [
+    {
+      "id": "rc-c8p2c3-01",
+      "prompt": "What distinguishes the construction method of Cave 16 (Kailasa Temple) at Ellora from freestanding masonry temples like Brihadisvara at Thanjavur?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "Kailasa was carved top-downwards out of a single solid basalt cliff, whereas Brihadisvara was built upwards using interlocking granite blocks.",
+        "Kailasa was built from sun-dried mud bricks, whereas Brihadisvara used cast iron.",
+        "Kailasa was built in 1648 CE, whereas Brihadisvara was carved in 250 BCE.",
+        "Both were carved underground inside Patan stepwells."
+      ],
+      "answer": "Kailasa was carved top-downwards out of a single solid basalt cliff, whereas Brihadisvara was built upwards using interlocking granite blocks.",
+      "explanation": "Ellora Cave 16 (Rashtrakuta Krishna I, c. 760 CE) used subtractive rock-cut sculpting; Thanjavur (c. 1010 CE) used mortarless stacked granite.",
+      "bigSix": "evidence",
+      "competencyCode": "NCF-C2.1",
+      "examTags": ["NCF-SE-2026", "UPSC-Art-Culture"]
+    },
+    {
+      "id": "rc-c8p2c3-02",
+      "prompt": "What architectural innovation defines Rani ki Vav at Patan, Gujarat?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "A seven-storey inverted subterranean temple stepwell that harvests monsoon groundwater while shielding it from desert evaporation",
+        "A 66-metre granite Chola tower",
+        "A Buddhist stupa dome surrounded by four sandstone toranas",
+        "A Mughal marble double dome on the Yamuna bank"
+      ],
+      "answer": "A seven-storey inverted subterranean temple stepwell that harvests monsoon groundwater while shielding it from desert evaporation",
+      "explanation": "Commissioned by Chaulukya Queen Udayamati in the 11th century, Rani ki Vav is UNESCO WHC #922.",
+      "bigSix": "significance",
+      "competencyCode": "NCF-C2.1",
+      "examTags": ["NCF-SE-2026", "UPSC-Art-Culture"]
+    },
+    {
+      "id": "rc-c8p2c3-03",
+      "prompt": "Order these monuments chronologically from earliest to latest: (I) Sanchi Torana Gateways, (II) Ellora Kailasa Temple, (III) Brihadisvara Temple at Thanjavur, (IV) Taj Mahal at Agra.",
+      "questionType": "chronology",
+      "difficulty": "standard",
+      "options": [
+        "I -> II -> III -> IV",
+        "II -> I -> III -> IV",
+        "I -> III -> II -> IV",
+        "III -> I -> II -> IV"
+      ],
+      "answer": "I -> II -> III -> IV",
+      "explanation": "Sanchi toranas date c. 100 BCE–50 CE, Ellora Cave 16 c. 756–773 CE, Brihadisvara c. 1010 CE, and Taj Mahal 1632–48 CE.",
+      "bigSix": "continuity_change",
+      "competencyCode": "SEIXAS-CONTINUITY",
+      "examTags": ["NCF-SE-2026"]
+    },
+    {
+      "id": "rc-c8p2c3-04",
+      "prompt": "Assertion (A): Sanchi Stupa No. 1 reflects broad community patronage rather than solely royal funding. Reason (R): Hundreds of Brahmi inscriptions on its railings and gateways name merchants, monks, nuns, and ivory-carving guilds from Vidisha.",
+      "questionType": "assertion_reason",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "answer": "Both A and R are true, and R is the correct explanation of A.",
+      "explanation": "Donative epigraphy proves urban shrenis and lay devotees jointly financed Sanchi's carved stone enclosure.",
+      "bigSix": "evidence",
+      "competencyCode": "NCF-C2.1",
+      "examTags": ["UPSC-Art-Culture"]
+    },
+    {
+      "id": "rc-c8p2c3-05",
+      "prompt": "Why do architectural historians cite Hampi's Lotus Mahal as evidence against rigid cultural isolation in medieval India?",
+      "questionType": "source_inference",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "It seamlessly pairs multi-lobed Indo-Islamic cusped arches with nine stepped Dravida-style pyramidal roof towers inside Vijayanagara's royal zone.",
+        "It was built by British engineers in 1858 using cast iron.",
+        "It contains zero arches and zero Dravida elements.",
+        "It was carved out of a single basalt boulder in Bihar."
+      ],
+      "answer": "It seamlessly pairs multi-lobed Indo-Islamic cusped arches with nine stepped Dravida-style pyramidal roof towers inside Vijayanagara's royal zone.",
+      "explanation": "Secular royal pavilions freely blended architectural forms across political boundaries.",
+      "bigSix": "continuity_change",
+      "competencyCode": "SEIXAS-CONTINUITY",
+      "examTags": ["UPSC-Art-Culture", "Under-Revision"]
+    },
+    {
+      "id": "rc-c8p2c3-06",
+      "prompt": "Where does the 66-metre interlocking granite Brihadisvara Temple vimana stand?",
+      "questionType": "map_identification",
+      "difficulty": "standard",
+      "options": [
+        "Thanjavur, Tamil Nadu",
+        "Patan, Gujarat",
+        "Sanchi, Madhya Pradesh",
+        "Ellora, Maharashtra"
+      ],
+      "answer": "Thanjavur, Tamil Nadu",
+      "explanation": "Completed around 1010 CE by Rajaraja Chola I in the Kaveri delta city of Thanjavur.",
+      "bigSix": "evidence",
+      "competencyCode": "NCF-C2.1",
+      "examTags": ["NCF-SE-2026"]
+    }
+  ]
+}

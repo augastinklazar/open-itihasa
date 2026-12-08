@@ -1,0 +1,95 @@
+{
+  "chapterId": "c7-p2-ch05-home-to-many",
+  "events": [
+    {
+      "id": "ev-hm-malabar-early",
+      "year": 100,
+      "yearLabel": "1st–7th Century CE",
+      "title": "Early Jewish, Christian & Arab Contacts on Malabar Coast",
+      "summary": "Monsoon spice trade brings early Jewish, St. Thomas Christian, and Arab mercantile settlers into Kerala ports.",
+      "region": "Kodungallur / Malabar",
+      "bigSix": ["continuity_change"]
+    },
+    {
+      "id": "ev-hm-tharisapalli",
+      "year": 849,
+      "yearLabel": "849 CE",
+      "title": "Tharisapalli Copper Plates at Kollam",
+      "summary": "Chera ruler grants land and guild privileges to Syrian Christian community, witnessed in Arabic, Pahlavi, Hebrew, and Vatteluttu.",
+      "region": "Kollam, Kerala",
+      "bigSix": ["evidence", "perspective"],
+      "plateId": "chola-nataraja-bronze"
+    },
+    {
+      "id": "ev-hm-sanjan-parsi",
+      "year": 936,
+      "yearLabel": "c. 8th–10th Century CE",
+      "title": "Zoroastrian (Parsi) Settlement at Sanjan",
+      "summary": "Fleeing persecution in Iran, Zoroastrians receive asylum in Gujarat and enrich local commerce, shipcraft, and literature.",
+      "region": "Sanjan, Gujarat",
+      "bigSix": ["perspective", "continuity_change"],
+      "plateId": "kabir-bhakti-manuscript"
+    },
+    {
+      "id": "ev-hm-cochin-plates",
+      "year": 1000,
+      "yearLabel": "c. 1000 CE",
+      "title": "Bhaskara Ravi Varman Grants Cochin Jewish Copper Plates",
+      "summary": "Chera monarch confers headship of the Anjuvannam guild and 72 hereditary civic rights upon Jewish leader Joseph Rabban.",
+      "region": "Kochi / Muziris Coast",
+      "bigSix": ["evidence", "significance"],
+      "plateId": "chola-nataraja-bronze"
+    },
+    {
+      "id": "ev-hm-siddi-tibetan",
+      "year": 1600,
+      "yearLabel": "14th–20th Century CE",
+      "title": "Cosmopolitan Ports, Siddis & Modern Refuge",
+      "summary": "Kozhikode's neutral trade charters, Konkan Bene Israel & Siddi communities, and modern Tibetan settlements continue India's asylum heritage.",
+      "region": "Konkan, Kerala, Gujarat & Himalayas",
+      "bigSix": ["continuity_change", "perspective"]
+    }
+  ],
+  "motifMatches": [
+    {
+      "id": "mm-hm-01",
+      "prompt": "Match the royal copper-plate charter to the community it protected",
+      "leftItem": "Tharisapalli (849 CE) & Cochin (c. 1000 CE) Plates",
+      "rightItem": "St. Thomas Christians at Kollam (849 CE) and Cochin Jews under Joseph Rabban (c. 1000 CE)",
+      "eraLabel": "9th–11th Century CE",
+      "explanation": "Both Chera copper-plate grants legally anchored religious and commercial autonomy for coastal minorities.",
+      "plateId": "chola-nataraja-bronze"
+    },
+    {
+      "id": "mm-hm-02",
+      "prompt": "Match the coastal diaspora community to its regional integration hallmark",
+      "leftItem": "Parsis at Sanjan & Bene Israel in Konkan",
+      "rightItem": "Adopted Gujarati and Marathi daily speech while preserving Zoroastrian and Jewish heritage",
+      "eraLabel": "Medieval to Present",
+      "explanation": "Both communities blended smoothly into local Indian languages and civic life without losing sacred identity.",
+      "plateId": "kabir-bhakti-manuscript"
+    }
+  ],
+  "continuityCards": [
+    {
+      "id": "cc-hm-01",
+      "theme": "Hospitality & Sanctuary Across Eras",
+      "statement": "From Zoroastrian refugees at Sanjan and Syrian/Jewish merchant guilds in Kerala to modern Tibetan communities, India repeatedly offered refuge.",
+      "classification": "continuity",
+      "periodStart": "849 CE",
+      "periodEnd": "Present",
+      "evidence": "Tharisapalli Plates (849 CE), Cochin Plates (c. 1000 CE), Qissa-i Sanjan, and Dharamshala settlements.",
+      "bigSix": "continuity_change"
+    },
+    {
+      "id": "cc-hm-02",
+      "theme": "Sugar in Milk: Bilingual Cultural Synthesis",
+      "statement": "Incoming communities adopted Malayalam, Marathi, Gujarati, and Hindustani idioms while adding new architectural, culinary, and literary motifs.",
+      "classification": "change",
+      "periodStart": "9th Century CE",
+      "periodEnd": "Present",
+      "evidence": "Judeo-Malayalam songs, Parsi Gujarati theatre, and Dakhni/Hindustani Sufi-Bhakti poetry.",
+      "bigSix": "perspective"
+    }
+  ]
+}

@@ -58,6 +58,20 @@ const VALID_RETENTION_TYPES = new Set([
   'broadsheet-forge',
 ]);
 
+const TRAUMA_INFORMED_CHAPTERS = new Set([
+  'c8-p1-ch04-colonial-era',
+  'c8-p2-ch02-long-road-independence',
+  'c10-ch02-nationalism-india',
+  'c11-t06-displacing-indigenous',
+  'c12-t10-rebels-and-raj',
+  'c12-t11-mahatma-gandhi',
+]);
+const CLASS_8_PART2_UNDER_REVISION = new Set([
+  'c8-p2-ch02-long-road-independence',
+  'c8-p2-ch03-indian-architecture',
+  'c8-p2-ch08-cultural-currents',
+]);
+
 let lessonsCount = 0;
 
 const errors = [];
@@ -98,6 +112,7 @@ const syllabusFiles = [
   { file: 'ncert-legacy.json', requireCount: null },
   { file: 'cuet-314.json', requireCount: null },
 ];
+const playableSyllabusByDir = new Map();
 
 for (const spec of syllabusFiles) {
   const full = path.join(ROOT, 'content', 'syllabi', spec.file);
@@ -132,14 +147,24 @@ for (const spec of syllabusFiles) {
     if (!Array.isArray(ch.archetypes) || ch.archetypes.length === 0) {
       fail(`${ref}: archetypes must be a non-empty array.`);
     }
-    if (ch.playable === true && spec.file === 'ncert-2026-27.json') {
+    if (ch.playable === true && (spec.file === 'ncert-2026-27.json' || spec.file === 'cuet-314.json')) {
       if (!ch.slug) {
         fail(`${ref}: playable chapter missing slug.`);
+      } else if (spec.file === 'cuet-314.json' && ch.grade !== 12) {
+        fail(`${ref}: playable CUET 314 unit must map to grade 12 (found grade ${ch.grade}).`);
       } else {
         const dir = path.join(ROOT, 'content', 'chapters', `class-${ch.grade}`, ch.slug);
         if (!fs.existsSync(dir)) {
           fail(`${ref}: playable chapter directory missing (${path.relative(ROOT, dir)}).`);
         }
+        if (spec.file === 'ncert-2026-27.json') {
+          playableSyllabusByDir.set(`class-${ch.grade}/${ch.slug}`, ch);
+        }
+      }
+    }
+    if (spec.file === 'ncert-2026-27.json' && CLASS_8_PART2_UNDER_REVISION.has(ch.id)) {
+      if (ch.edition_status !== 'under_revision' || typeof ch.statusNote !== 'string' || !ch.statusNote.trim()) {
+        fail(`${ref}: Class 8 Part 2 chapter must retain edition_status "under_revision" and a non-empty statusNote.`);
       }
     }
   }
@@ -185,15 +210,26 @@ function flattenKeys(obj, prefix = '') {
   return keys;
 }
 
+const extractPlaceholders = (str) =>
+  [...String(str).matchAll(/\{([a-zA-Z0-9_]+)\}/g)].map((m) => m[1]).sort();
+
 const enLocale = readJson(path.join(ROOT, 'content', 'locales', 'en.json'), 'locale en');
-const enKeys = enLocale ? flattenKeys(enLocale).map(([k]) => k) : [];
+const enEntries = enLocale ? flattenKeys(enLocale) : [];
 for (const lang of REQUIRED_LOCALES) {
   const loc = readJson(path.join(ROOT, 'content', 'locales', `${lang}.json`), `locale ${lang}`);
   if (!loc) continue;
   const map = new Map(flattenKeys(loc));
-  for (const key of enKeys) {
+  for (const [key, enVal] of enEntries) {
     if (!map.has(key) || typeof map.get(key) !== 'string' || !map.get(key).trim()) {
       fail(`content/locales/${lang}.json: missing or empty key "${key}".`);
+      continue;
+    }
+    const expectedPh = extractPlaceholders(enVal);
+    const actualPh = extractPlaceholders(map.get(key));
+    if (expectedPh.join(',') !== actualPh.join(',')) {
+      fail(
+        `content/locales/${lang}.json: placeholder mismatch for "${key}" (expected {${expectedPh.join('},{')}}, found {${actualPh.join('},{')}}).`,
+      );
     }
   }
 }
@@ -220,8 +256,8 @@ if (fs.existsSync(chaptersRoot)) {
   }
 }
 
-if (chapterDirs.length < 9) {
-  fail(`Expected at least 9 playable chapter cartridges, found ${chapterDirs.length}.`);
+if (chapterDirs.length !== 46) {
+  fail(`Expected exactly 46 playable chapter cartridges, found ${chapterDirs.length}.`);
 }
 
 for (const chDir of chapterDirs) {
@@ -263,6 +299,20 @@ for (const chDir of chapterDirs) {
       fail(`${relDir}/meta.yaml: missing "${reqField}".`);
     }
   }
+  const syllabusChapter = playableSyllabusByDir.get(`${chDir.gradeDir}/${chDir.slug}`);
+  if (!syllabusChapter) {
+    fail(`${relDir}/meta.yaml: no playable entry found in ncert-2026-27.json for ${chDir.gradeDir}/${chDir.slug}.`);
+  } else {
+    if (meta.id !== syllabusChapter.id) {
+      fail(`${relDir}/meta.yaml: meta.id "${meta.id}" !== syllabusChapter.id "${syllabusChapter.id}".`);
+    }
+    if (meta.slug !== syllabusChapter.slug) {
+      fail(`${relDir}/meta.yaml: meta.slug "${meta.slug}" !== syllabusChapter.slug "${syllabusChapter.slug}".`);
+    }
+    if (meta.grade !== syllabusChapter.grade) {
+      fail(`${relDir}/meta.yaml: meta.grade "${meta.grade}" !== syllabusChapter.grade "${syllabusChapter.grade}".`);
+    }
+  }
   if (!VALID_TRACKS.has(meta.syllabus_track)) {
     fail(`${relDir}/meta.yaml: invalid syllabus_track "${meta.syllabus_track}".`);
   }
@@ -284,6 +334,41 @@ for (const chDir of chapterDirs) {
         fail(`${relDir}/meta.yaml: unknown plateId "${pid}".`);
       }
     }
+  }
+  if (CLASS_8_PART2_UNDER_REVISION.has(meta.id)) {
+    if (meta.edition_status !== 'under_revision' || typeof meta.statusNote !== 'string' || !meta.statusNote.trim()) {
+      fail(`${relDir}/meta.yaml: Class 8 Part 2 chapter must retain edition_status "under_revision" and non-empty statusNote.`);
+    }
+  }
+  if (TRAUMA_INFORMED_CHAPTERS.has(meta.id)) {
+    if (
+      !meta.content_advisory ||
+      meta.content_advisory.required !== true ||
+      typeof meta.content_advisory.summary !== 'string' ||
+      !meta.content_advisory.summary.trim() ||
+      typeof meta.content_advisory.reflectionPrompt !== 'string' ||
+      !meta.content_advisory.reflectionPrompt.trim()
+    ) {
+      fail(`${relDir}/meta.yaml: trauma-informed chapter must define content_advisory (required: true, summary, reflectionPrompt).`);
+    }
+  }
+  if (!Array.isArray(meta.citations) || meta.citations.length < 2) {
+    fail(`${relDir}/meta.yaml: expected >= 2 verified citations, found ${Array.isArray(meta.citations) ? meta.citations.length : 0}.`);
+  } else {
+    meta.citations.forEach((cit, idx) => {
+      if (
+        !cit ||
+        typeof cit.title !== 'string' ||
+        !cit.title.trim() ||
+        typeof cit.authorOrBody !== 'string' ||
+        !cit.authorOrBody.trim() ||
+        typeof cit.archiveOrPublisher !== 'string' ||
+        !cit.archiveOrPublisher.trim() ||
+        !String(cit.yearOrEdition ?? '').trim()
+      ) {
+        fail(`${relDir}/meta.yaml: citations[${idx}] must include non-empty title, authorOrBody, archiveOrPublisher, and yearOrEdition.`);
+      }
+    });
   }
 
   // story.ink.json
@@ -373,9 +458,13 @@ for (const chDir of chapterDirs) {
     if (!Array.isArray(timeline.events) || timeline.events.length === 0) {
       fail(`${relDir}/timeline.json: events must be non-empty.`);
     } else {
-      for (const ev of timeline.events) {
+      for (let i = 0; i < timeline.events.length; i++) {
+        const ev = timeline.events[i];
         if (typeof ev.year !== 'number' || !ev.title || !ev.yearLabel) {
           fail(`${relDir}/timeline.json (${ev.id}): invalid event fields.`);
+        }
+        if (i > 0 && typeof timeline.events[i - 1].year === 'number' && typeof ev.year === 'number' && ev.year < timeline.events[i - 1].year) {
+          fail(`${relDir}/timeline.json (${ev.id}): events out of chronological order (${timeline.events[i - 1].year} -> ${ev.year}).`);
         }
         if (ev.plateId && !validPlateIds.has(ev.plateId)) {
           fail(`${relDir}/timeline.json (${ev.id}): unknown plateId "${ev.plateId}".`);
@@ -405,6 +494,9 @@ for (const chDir of chapterDirs) {
         }
         if (!card.prompt || !card.answer || !card.explanation) {
           fail(`${relDir}/retrieval_cards.json (${card.id}): missing prompt, answer, or explanation.`);
+        }
+        if (Array.isArray(card.options) && !card.options.includes(card.answer)) {
+          fail(`${relDir}/retrieval_cards.json (${card.id}): answer "${card.answer}" not found in options.`);
         }
       }
     }
@@ -585,8 +677,12 @@ for (const chDir of chapterDirs) {
       if (!lessonsFile.version || typeof lessonsFile.version !== 'string') {
         fail(`${relDir}/lessons.json: missing version string.`);
       }
-      if (!Array.isArray(lessonsFile.crossChapterLinks) || lessonsFile.crossChapterLinks.length === 0) {
-        fail(`${relDir}/lessons.json: crossChapterLinks must be a non-empty array.`);
+      if (
+        !Array.isArray(lessonsFile.crossChapterLinks) ||
+        lessonsFile.crossChapterLinks.length < 1 ||
+        lessonsFile.crossChapterLinks.length > 2
+      ) {
+        fail(`${relDir}/lessons.json: crossChapterLinks must contain 1–2 links.`);
       } else {
         for (const link of lessonsFile.crossChapterLinks) {
           if (!link.chapterId || typeof link.grade !== 'number' || !link.slug || !link.title || !link.relation) {
@@ -639,14 +735,16 @@ for (const chDir of chapterDirs) {
             fail(`${lRef}: incomplete anchor object.`);
           }
 
-          if (chDir.slug === 'nationalism-in-india' && idx === 0) {
+          if (TRAUMA_INFORMED_CHAPTERS.has(meta.id)) {
             if (
               !lesson.contentAdvisory ||
               lesson.contentAdvisory.required !== true ||
-              !lesson.contentAdvisory.summary ||
-              !lesson.contentAdvisory.reflectionPrompt
+              typeof lesson.contentAdvisory.summary !== 'string' ||
+              !lesson.contentAdvisory.summary.trim() ||
+              typeof lesson.contentAdvisory.reflectionPrompt !== 'string' ||
+              !lesson.contentAdvisory.reflectionPrompt.trim()
             ) {
-              fail(`${lRef}: trauma-informed contentAdvisory (required: true) is mandatory for 1919 Rowlatt/Amritsar lesson.`);
+              fail(`${lRef}: trauma-informed contentAdvisory (required: true, summary, reflectionPrompt) is mandatory across all 4 lessons.`);
             }
           }
 
@@ -743,9 +841,42 @@ for (const chDir of chapterDirs) {
           if (!lesson.retentionPrompt || !Array.isArray(lesson.retentionCards) || lesson.retentionCards.length < 2) {
             fail(`${lRef}: missing retentionPrompt or < 2 retentionCards.`);
           } else {
+            const validCardIds = new Set();
+            const registerCardId = (rawId, prefixTag) => {
+              if (!rawId) return;
+              validCardIds.add(rawId);
+              validCardIds.add(`${meta.id}-${prefixTag}${rawId}`);
+            };
+            if (sources && Array.isArray(sources.sources)) {
+              for (const s of sources.sources) registerCardId(s.id, 'xray-');
+            }
+            if (sources && Array.isArray(sources.corroborations)) {
+              for (const c of sources.corroborations) registerCardId(c.id, 'bias-');
+            }
+            if (cards && Array.isArray(cards.cards)) {
+              for (const rcItem of cards.cards) registerCardId(rcItem.id, 'ret-');
+            }
+            if (overrides) {
+              for (const tg of overrides.timeGlitches ?? []) registerCardId(tg.id, 'glitch-');
+              for (const dc of overrides.dominoChains ?? []) registerCardId(dc.id, 'domino-');
+              for (const mw of overrides.meanwhileWorld ?? []) registerCardId(mw.id, 'meanwhile-');
+              for (const bf of overrides.broadsheetForges ?? []) registerCardId(bf.id, 'broadsheet-');
+              for (const dil of overrides.dilemmaCards ?? []) registerCardId(dil.id, 'dilemma-');
+            }
+            if (mapPoints) {
+              for (const pt of mapPoints.points ?? []) registerCardId(pt.id, 'map-pin-');
+              for (const rt of mapPoints.routes ?? []) registerCardId(rt.id, 'map-route-');
+            }
+            if (timeline && Array.isArray(timeline.events) && timeline.events.length > 0) {
+              validCardIds.add('strata-01');
+              validCardIds.add(`${meta.id}-strata-01`);
+            }
+
             for (const rc of lesson.retentionCards) {
               if (!VALID_RETENTION_TYPES.has(rc.type) || (!rc.cardId && !rc.customCard)) {
                 fail(`${lRef}: invalid retentionCard type "${rc.type}" or missing cardId/customCard.`);
+              } else if (rc.cardId && !validCardIds.has(rc.cardId)) {
+                fail(`${lRef}: retentionCard cardId "${rc.cardId}" (type "${rc.type}") not found in chapter pools (sources, retrieval_cards, unit_overrides, map_points, or stratigraphy).`);
               }
             }
           }
@@ -763,6 +894,10 @@ for (const chDir of chapterDirs) {
       }
     }
   }
+}
+
+if (lessonsCount !== 46) {
+  fail(`Expected exactly 46 Living Textbook lessons.json files, found ${lessonsCount}.`);
 }
 
 // 6. Verify sync-public-content.mjs copies content/ (including unit_overrides.json and lessons.json)

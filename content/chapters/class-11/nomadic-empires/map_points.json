@@ -1,0 +1,81 @@
+{
+  "chapterId": "c11-t03-nomadic-empires",
+  "basemap": "world-trade-routes",
+  "center": [78.0, 42.0],
+  "scale": 270,
+  "points": [
+    {
+      "id": "mp-nom-karakorum",
+      "name": "Karakorum (Orkhon Valley)",
+      "lat": 47.1975,
+      "lon": 102.838,
+      "category": "capital",
+      "era": "Mongol Imperial Capital",
+      "year": 1220,
+      "description": "Steppe capital founded in the Orkhon valley featuring multi-faith quarters, workshops, and the central Yam relay hub.",
+      "significance": "Heart of early Mongol imperial administration before Qubilai's shift to Khanbaliq."
+    },
+    {
+      "id": "mp-nom-samarkand",
+      "name": "Samarkand (Transoxiana)",
+      "lat": 39.6542,
+      "lon": 66.9597,
+      "category": "trade_hub",
+      "era": "Khwarazm Campaign & Silk Road",
+      "year": 1220,
+      "description": "Silk Road oasis city captured in 1220 whose surviving artisans were relocated across Mongol workshops before revival under Chagatai rule.",
+      "significance": "Illustrates both siege devastation and forced artisanal transfer."
+    },
+    {
+      "id": "mp-nom-tabriz",
+      "name": "Tabriz (Ilkhanid Capital)",
+      "lat": 38.0962,
+      "lon": 46.2738,
+      "category": "capital",
+      "era": "Ilkhanate Persia",
+      "year": 1265,
+      "description": "Cosmopolitan Ilkhanid capital where Rashid al-Din compiled the Jami' al-Tawarikh and Ghazan Khan promoted agrarian and fiscal reform.",
+      "plateId": "kabir-bhakti-manuscript",
+      "significance": "Demonstrates Mongol adaptation to settled Persian administration."
+    },
+    {
+      "id": "mp-nom-sarai",
+      "name": "Sarai (Golden Horde / Volga)",
+      "lat": 47.175,
+      "lon": 47.42,
+      "category": "settlement",
+      "era": "Ulus of Jochi",
+      "year": 1242,
+      "description": "Lower Volga capital of the Golden Horde linking Russian principalities, Kipchak steppes, and Black Sea Genoese merchants.",
+      "significance": "Anchored western steppe trade and overland links to Europe."
+    },
+    {
+      "id": "mp-nom-khanbaliq",
+      "name": "Khanbaliq / Dadu (Beijing)",
+      "lat": 39.9042,
+      "lon": 116.4074,
+      "category": "capital",
+      "era": "Yuan Dynasty (Qubilai Khan)",
+      "year": 1271,
+      "description": "Imperial Yuan capital built by Genghis Khan's grandson Qubilai Khan, integrating paper currency, Yam relays, and Silk Road trade.",
+      "significance": "Connected East Asian administration directly to Eurasian caravans."
+    }
+  ],
+  "routes": [
+    {
+      "id": "rt-nom-yam-steppe",
+      "name": "Pax Mongolica Yam Relay Corridor (Khanbaliq–Karakorum–Samarkand–Tabriz–Sarai)",
+      "kind": "overland",
+      "coordinates": [
+        [116.4074, 39.9042],
+        [102.838, 47.1975],
+        [66.9597, 39.6542],
+        [46.2738, 38.0962],
+        [47.42, 47.175]
+      ],
+      "era": "13th–14th Century CE",
+      "commodities": ["Imperial Dispatches", "Silk", "Porcelain", "Silver Paiza Caravans"],
+      "description": "Steppe and oasis Yam relay stations carrying envoys, silver bullion, and Silk Road goods from China to the Black Sea."
+    }
+  ]
+}

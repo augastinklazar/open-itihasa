@@ -1,0 +1,535 @@
+{
+  "chapterId": "c8-p2-ch03-indian-architecture",
+  "version": "2026-27.4",
+  "crossChapterLinks": [
+    {
+      "chapterId": "c8-p1-ch02-reshaping-political-map",
+      "grade": 8,
+      "slug": "reshaping-indias-political-map",
+      "title": "Reshaping India's Political Map",
+      "relation": "Links Sultanate, Vijayanagara, and Mughal political centres to their surviving architecture."
+    },
+    {
+      "chapterId": "c9-p2-ch03-resistance-resilience",
+      "grade": 9,
+      "slug": "resistance-and-resilience",
+      "title": "Resistance and Resilience (1000-1700 CE)",
+      "relation": "Connects Chola temple epigraphy and Hampi's monuments to civic water systems."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c8p2c3-lesson-0",
+      "chapterId": "c8-p2-ch03-indian-architecture",
+      "grade": 8,
+      "slug": "journey-through-indian-architecture",
+      "lessonIndex": 0,
+      "kind": "concept",
+      "title": "Stupas, Toranas & Monolithic Rock-Cut Caves",
+      "subtitle": "How Sanchi guilds and Ellora cliff-carvers turned timber traditions into enduring stone",
+      "durationMin": 5,
+      "anchor": {
+        "eraLabel": "c. 250 BCE–800 CE",
+        "region": "Sanchi (Madhya Pradesh) & Ellora (Maharashtra)",
+        "yearsAgoLabel": "About 2,200 to 1,250 years ago",
+        "hookQuestion": "How do you carve an entire multi-storey temple backwards—starting from its roof down into a solid cliff?"
+      },
+      "blocks": [
+        {
+          "id": "c8p2c3-l0-b1",
+          "kind": "story-beat",
+          "heading": "Guild Signatures at Sanchi",
+          "body": "At Sanchi Stupa No. 1, hundreds of short Brahmi inscriptions prove that merchants, monks, nuns, and craft guilds funded the monument together. One southern gateway relief even names ivory-carvers from nearby Vidisha who translated wooden joinery and ivory detail into enduring sandstone.",
+          "glossaryTerms": ["Stupa", "Epigraphy"],
+          "audioNarration": "At Sanchi Stupa No. 1, hundreds of short Brahmi inscriptions prove that merchants, monks, nuns, and craft guilds funded the monument together. One southern gateway relief even names ivory-carvers from nearby Vidisha who translated wooden joinery and ivory detail into enduring sandstone."
+        },
+        {
+          "id": "c8p2c3-l0-lens1",
+          "kind": "artifact-lens",
+          "title": "Inspect Sanchi Stupa No. 1 & the Northern Torana",
+          "plateId": "sanchi-torana",
+          "intro": "Tap three pins on the architectural elevation to identify the stupa dome, carved gateways, and early symbolic storytelling.",
+          "pins": [
+            {
+              "id": "pin-c8p2c3-torana",
+              "x": 172,
+              "y": 170,
+              "label": "Curved Volute Torana",
+              "insight": "Three curved sandstone crossbeams imitate wooden palace gateways without mortar.",
+              "examNote": "Southern torana carries an inscription crediting Vidisha ivory carvers."
+            },
+            {
+              "id": "pin-c8p2c3-anda",
+              "x": 344,
+              "y": 240,
+              "label": "Anda Dome & Harmika",
+              "insight": "The hemispherical anda enclosed sacred relics beneath a square harmika railing and triple umbrella.",
+              "examNote": "Mauryan brick core was later enlarged and stone-faced under Shunga-Satavahana patronage."
+            },
+            {
+              "id": "pin-c8p2c3-sym",
+              "x": 635,
+              "y": 190,
+              "label": "Aniconic Symbols",
+              "insight": "Dharmachakra, footprints, and Bodhi tree represent the Buddha before human statues became common.",
+              "examNote": "UNESCO World Heritage Site #524."
+            }
+          ]
+        },
+        {
+          "id": "c8p2c3-l0-b2",
+          "kind": "story-beat",
+          "heading": "Carving Top-Down at Ellora",
+          "body": "Centuries later at Ellora Cave 16 (c. 756–773 CE), Rashtrakuta artisans under King Krishna I did not stack stones upward. Instead, they cut trenches deep into a basalt hillside and sculpted the entire Kailasa temple—courtyard, elephants, and spire—from the roof down.",
+          "glossaryTerms": [],
+          "audioNarration": "Centuries later at Ellora Cave 16 (c. 756–773 CE), Rashtrakuta artisans under King Krishna I did not stack stones upward. Instead, they cut trenches deep into a basalt hillside and sculpted the entire Kailasa temple—courtyard, elephants, and spire—from the roof down."
+        },
+        {
+          "id": "c8p2c3-l0-qc1",
+          "kind": "quick-check",
+          "question": "Why does an inscription mentioning Vidisha ivory-carvers on Sanchi's gateway matter to historians?",
+          "options": [
+            "It shows craft guilds adapted luxury ivory and timber carving skills into monumental sandstone architecture funded by the public",
+            "It proves ivory tusks held up the stone dome",
+            "It shows Sanchi was built only in the 17th century"
+          ],
+          "answer": "It shows craft guilds adapted luxury ivory and timber carving skills into monumental sandstone architecture funded by the public",
+          "encouragingFeedback": "Sharp eye! Collective shreni patronage and cross-craft transfer explain Sanchi's detail.",
+          "examPrecisionNote": "Early Indian stone monuments frequently preserve wooden beam, rafter, and railing shapes."
+        }
+      ],
+      "retentionPrompt": "Spot a Sanchi anachronism, trace urban guild patronage, and build the Sanchi museum card.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c8p2c3-tg-02"
+        },
+        {
+          "type": "domino-chain",
+          "cardId": "c8p2c3-dc-01"
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c8p2c3-bf-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c8p2c3-l0-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Sanchi Stupa No. 1 reflects broad civic patronage by merchants, nuns, monks, and Vidisha guilds.",
+          "Stone toranas preserve early Indian timber carpentry in curved volute beams and carved railings.",
+          "Ellora Cave 16 (Kailasa) demonstrates top-down monolithic rock-cut subtraction in Deccan basalt."
+        ],
+        "examPrecisionNote": "Edition Note: Class 8 Part 2 is under_revision; UNESCO WHC #524 (Sanchi) and #243 (Ellora) architectural dates remain verified."
+      }
+    },
+    {
+      "id": "c8p2c3-lesson-1",
+      "chapterId": "c8-p2-ch03-indian-architecture",
+      "grade": 8,
+      "slug": "journey-through-indian-architecture",
+      "lessonIndex": 1,
+      "kind": "concept",
+      "title": "Nagara, Dravida & Subterranean Stepwells",
+      "subtitle": "Granite vimanas in Thanjavur, Nagara shikharas, and Patan's 7-storey Rani ki Vav",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "600–1300 CE",
+        "region": "Thanjavur, Khajuraho, Konark & Patan",
+        "yearsAgoLabel": "About 1,000 years ago",
+        "hookQuestion": "Why did Chola temples rise skyward in granite while Gujarat built inverted seven-storey temples underground?"
+      },
+      "blocks": [
+        {
+          "id": "c8p2c3-l1-b1",
+          "kind": "story-beat",
+          "heading": "Two Temple Idioms and One Granite Giant",
+          "body": "Across medieval India, northern Nagara temples favoured curved beehive shikharas (as at Khajuraho and Konark), while southern Dravida temples rose in stepped pyramidal vimanas. Completed around 1010 CE under Rajaraja Chola I, Thanjavur's Brihadisvara vimana reaches 66 metres using interlocking mortarless granite.",
+          "glossaryTerms": [],
+          "audioNarration": "Across medieval India, northern Nagara temples favoured curved beehive shikharas (as at Khajuraho and Konark), while southern Dravida temples rose in stepped pyramidal vimanas. Completed around 1010 CE under Rajaraja Chola I, Thanjavur's Brihadisvara vimana reaches 66 metres using interlocking mortarless granite."
+        },
+        {
+          "id": "c8p2c3-l1-lens1",
+          "kind": "artifact-lens",
+          "title": "Inspect Thanjavur's 66m Vimana & Temple Records",
+          "plateId": "chola-nataraja-bronze",
+          "intro": "Tap three pins on the Chola plate to link granite engineering, lost-wax bronzes, and stone wall archives.",
+          "pins": [
+            {
+              "id": "pin-c8p2c3-vimana",
+              "x": 630,
+              "y": 240,
+              "label": "66-Metre Interlocking Vimana",
+              "insight": "Built of dry-fitted granite blocks without lime mortar, rising 13 stepped tiers above the sanctum.",
+              "examNote": "Completed c. 1010 CE under Rajaraja I; part of UNESCO WHC #250."
+            },
+            {
+              "id": "pin-c8p2c3-bronze",
+              "x": 280,
+              "y": 230,
+              "label": "Lost-Wax Panchaloha Bronzes",
+              "insight": "Hollow temple halls and pillared mandapas were designed to showcase cast-bronze festival processions.",
+              "examNote": "Madhuchishta vidhana (lost-wax casting) paired sculpture with architectural space."
+            },
+            {
+              "id": "pin-c8p2c3-plinth",
+              "x": 610,
+              "y": 385,
+              "label": "Public Stone Wall Ledgers",
+              "insight": "Granite base walls carved every grant of paddy, ghee, musicians' wages, and bronze gifts.",
+              "examNote": "Turns the monument itself into a primary economic archive."
+            }
+          ]
+        },
+        {
+          "id": "c8p2c3-l1-b2",
+          "kind": "story-beat",
+          "heading": "Turning Architecture Upside Down for Water",
+          "body": "In dry northern Gujarat, open ponds lost half their water to fierce summer sun. During the 11th century at Patan, Queen Udayamati commissioned Rani ki Vav—an inverted seven-storey subterranean temple-stepwell whose shaded stone pavilions cooled monsoon groundwater and welcomed weary travellers.",
+          "glossaryTerms": [],
+          "audioNarration": "In dry northern Gujarat, open ponds lost half their water to fierce summer sun. During the 11th century at Patan, Queen Udayamati commissioned Rani ki Vav—an inverted seven-storey subterranean temple-stepwell whose shaded stone pavilions cooled monsoon groundwater and welcomed weary travellers."
+        },
+        {
+          "id": "c8p2c3-l1-qc1",
+          "kind": "quick-check",
+          "question": "What distinguishes a classic Dravida temple tower (vimana) from a northern Nagara shikhara?",
+          "options": [
+            "A Dravida vimana rises in stepped horizontal tiers, whereas a Nagara shikhara curves inward in a beehive silhouette",
+            "Dravida temples were built only underground while Nagara temples stood in the ocean",
+            "Nagara temples banned all stone sculpture"
+          ],
+          "answer": "A Dravida vimana rises in stepped horizontal tiers, whereas a Nagara shikhara curves inward in a beehive silhouette",
+          "encouragingFeedback": "Crystal clear! And in the Deccan, Vesara monuments blended both traditions.",
+          "examPrecisionNote": "UPSC Art & Culture Key: Nagara (North), Dravida (South), and Vesara (Deccan/Chalukya-Hoysala hybrid)."
+        }
+      ],
+      "retentionPrompt": "Catch a Thanjavur crane glitch, trace Gujarat stepwells, and forge the Brihadisvara survey.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c8p2c3-tg-01"
+        },
+        {
+          "type": "domino-chain",
+          "cardId": "c8p2c3-dc-02"
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c8p2c3-bf-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c8p2c3-l1-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Nagara curved shikharas, Dravida stepped vimanas, and Deccan Vesara styles adapted to regional stone and tradition.",
+          "Thanjavur's Brihadisvara temple (1010 CE) unites a 66-metre mortarless granite tower with inscribed civic records.",
+          "Rani ki Vav at Patan (11th c.) turned water conservation into an inverted subterranean sculptural masterpiece."
+        ],
+        "examPrecisionNote": "UNESCO Key: Great Living Chola Temples (#250) and Rani ki Vav (#922) anchor classical engineering comparisons."
+      }
+    },
+    {
+      "id": "c8p2c3-lesson-2",
+      "chapterId": "c8-p2-ch03-indian-architecture",
+      "grade": 8,
+      "slug": "journey-through-indian-architecture",
+      "lessonIndex": 2,
+      "kind": "concept",
+      "title": "Trabeate Meets Arcuate: Hampi to the Taj Mahal",
+      "subtitle": "True arches, domes, charbagh gardens, and shared craft workshops (1200–1700 CE)",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1200–1700 CE",
+        "region": "Delhi, Hampi, Fatehpur Sikri & Agra",
+        "yearsAgoLabel": "About 380 to 700 years ago",
+        "hookQuestion": "What happens when post-and-lintel sandstone artisans meet true arches, lime vaults, and Persianate gardens?"
+      },
+      "blocks": [
+        {
+          "id": "c8p2c3-l2-b1",
+          "kind": "story-beat",
+          "heading": "Two Structural Systems Blending",
+          "body": "Earlier Indian temples spanned gaps with trabeate flat lintels and corbelled arches. From the 13th century, Sultanate builders brought voussoir true arches and domes using lime mortar. Soon regional workshops fused both—putting Indian lotus finials, chhatri kiosks, and carved brackets alongside vaulted halls.",
+          "glossaryTerms": [],
+          "audioNarration": "Earlier Indian temples spanned gaps with trabeate flat lintels and corbelled arches. From the 13th century, Sultanate builders brought voussoir true arches and domes using lime mortar. Soon regional workshops fused both—putting Indian lotus finials, chhatri kiosks, and carved brackets alongside vaulted halls."
+        },
+        {
+          "id": "c8p2c3-l2-lens1",
+          "kind": "artifact-lens",
+          "title": "Inspect Hampi's Lotus Mahal & Vittala Stone Chariot",
+          "plateId": "vijayanagara-lotus-mahal",
+          "intro": "Tap three spots on the Hampi plate to compare courtly Indo-Islamic synthesis with Vijayanagara granite carving.",
+          "pins": [
+            {
+              "id": "pin-c8p2c3-larch",
+              "x": 395,
+              "y": 295,
+              "label": "Multi-Foliated True Arches",
+              "insight": "Plastered cusped arches cooled the two-storey Zenana pavilion beneath Vijayanagara court vaults.",
+              "examNote": "Clear proof of Deccan artistic synthesis across political rivalries."
+            },
+            {
+              "id": "pin-c8p2c3-lroof",
+              "x": 400,
+              "y": 145,
+              "label": "Stepped Pyramidal Roofs",
+              "insight": "Nine tiered Dravida-style spires crown the pavilion above Sultanate-inspired arches.",
+              "examNote": "Exemplifies Vijayanagara secular court architecture."
+            },
+            {
+              "id": "pin-c8p2c3-chariot",
+              "x": 635,
+              "y": 385,
+              "label": "Vittala Temple Stone Chariot",
+              "insight": "Granite shrine sculpted as a processional chariot with carved wheels.",
+              "examNote": "Paired with musical granite pillars in the adjacent mandapa."
+            }
+          ]
+        },
+        {
+          "id": "c8p2c3-l2-map1",
+          "kind": "map-story",
+          "title": "Architectural Landmarks Across India",
+          "basemap": "india-physical-relief",
+          "intro": "Explore six UNESCO-recognised sites spanning sandstone stupas, basalt caves, granite temples, stepwells, and marble gardens.",
+          "layers": [
+            {
+              "id": "c8p2c3-ancient-early",
+              "label": "Monumental Landmarks",
+              "caption": "Sanchi, Ellora, Patan, Thanjavur, Hampi, and Agra show regional stone and climate mastery.",
+              "showRivers": true,
+              "showPoints": true,
+              "showRoutes": false
+            },
+            {
+              "id": "c8p2c3-guilds",
+              "label": "Craft Guild Corridors",
+              "caption": "Artisan guilds carried sculptural motifs and Shilpa manuals from central India to the Kaveri delta.",
+              "showRivers": true,
+              "showPoints": true,
+              "showRoutes": true
+            }
+          ],
+          "points": [
+            {
+              "id": "pt-sanchi",
+              "name": "Sanchi",
+              "lat": 23.4793,
+              "lon": 77.7399,
+              "category": "monument",
+              "era": "c. 250 BCE–50 CE",
+              "year": -100,
+              "description": "Great Stupa No. 1 and four carved sandstone toranas.",
+              "plateId": "sanchi-torana",
+              "significance": "Guild-funded Buddhist stone monument."
+            },
+            {
+              "id": "pt-ellora-kailasa",
+              "name": "Ellora (Cave 16)",
+              "lat": 20.0268,
+              "lon": 75.1771,
+              "category": "monument",
+              "era": "c. 760 CE",
+              "year": 760,
+              "description": "Top-down monolithic basalt Kailasa temple.",
+              "significance": "Rashtrakuta rock-cut engineering."
+            },
+            {
+              "id": "pt-patan-rani-ki-vav",
+              "name": "Patan (Rani ki Vav)",
+              "lat": 23.8589,
+              "lon": 72.1017,
+              "category": "monument",
+              "era": "11th Century CE",
+              "year": 1063,
+              "description": "Seven-storey inverted temple stepwell.",
+              "significance": "Subterranean monsoon water architecture."
+            },
+            {
+              "id": "pt-thanjavur-brihadisvara",
+              "name": "Thanjavur",
+              "lat": 10.7828,
+              "lon": 79.1318,
+              "category": "monument",
+              "era": "c. 1010 CE",
+              "year": 1010,
+              "description": "66-metre granite Brihadisvara temple vimana.",
+              "plateId": "chola-nataraja-bronze",
+              "significance": "Pinnacle of Dravida stonework."
+            },
+            {
+              "id": "pt-hampi-arch",
+              "name": "Hampi",
+              "lat": 15.335,
+              "lon": 76.46,
+              "category": "monument",
+              "era": "14th–16th Century CE",
+              "year": 1520,
+              "description": "Lotus Mahal and Vittala stone chariot.",
+              "plateId": "vijayanagara-lotus-mahal",
+              "significance": "Indo-Islamic and Dravida synthesis."
+            },
+            {
+              "id": "pt-agra-taj-fatehpur",
+              "name": "Agra",
+              "lat": 27.1751,
+              "lon": 78.0421,
+              "category": "monument",
+              "era": "1565–1653 CE",
+              "year": 1648,
+              "description": "Taj Mahal double dome, charbagh, and pietra dura marble inlay.",
+              "significance": "Culmination of Mughal architectural symmetry."
+            }
+          ],
+          "routes": [
+            {
+              "id": "route-craft-guilds",
+              "name": "Peninsular Stonecraft Exchange",
+              "kind": "overland",
+              "coordinates": [
+                [77.7399, 23.4793],
+                [75.1771, 20.0268],
+                [76.46, 15.335],
+                [79.1318, 10.7828]
+              ],
+              "era": "c. 200 BCE–1600 CE",
+              "commodities": ["Sculptors", "Shilpa manuals"],
+              "description": "Craft corridor linking central India, the Deccan, and Tamil Nadu."
+            }
+          ]
+        },
+        {
+          "id": "c8p2c3-l2-qc1",
+          "kind": "quick-check",
+          "question": "How did Mughal double domes (like at Humayun's Tomb and the Taj Mahal) improve building proportions?",
+          "options": [
+            "An outer tall dome created grandeur on the skyline while a lower inner ceiling kept interior chambers human-scaled and cool",
+            "Two domes were built upside down inside stepwells",
+            "Double domes banned marble and sandstone from the walls"
+          ],
+          "answer": "An outer tall dome created grandeur on the skyline while a lower inner ceiling kept interior chambers human-scaled and cool",
+          "encouragingFeedback": "Spot on! Double domes solved an engineering-and-proportion challenge simultaneously.",
+          "examPrecisionNote": "Humayun's Tomb (1569–70) pioneered the Mughal charbagh (four-part) garden tomb and double dome in India."
+        }
+      ],
+      "retentionPrompt": "Compare medieval architecture worldwide and weigh the Hampi synthesis dilemma.",
+      "retentionCards": [
+        {
+          "type": "meanwhile-world",
+          "cardId": "c8p2c3-mw-01"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c8p2c3-dil-03"
+        }
+      ],
+      "takeaway": {
+        "id": "c8p2c3-l2-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "True arches and lime-mortar domes merged with Indian trabeate brackets, chhatri kiosks, and lotus motifs.",
+          "Hampi's Lotus Mahal pairs Indo-Islamic cusped arches with stepped Dravida roofs.",
+          "Humayun's Tomb and the Taj Mahal perfected double domes, charbagh gardens, and pietra dura inlay."
+        ],
+        "examPrecisionNote": "UPSC Art & Culture Key: Pietra dura (parchin kari) sets semi-precious stones seamlessly into marble."
+      }
+    },
+    {
+      "id": "c8p2c3-lesson-3",
+      "chapterId": "c8-p2-ch03-indian-architecture",
+      "grade": 8,
+      "slug": "journey-through-indian-architecture",
+      "lessonIndex": 3,
+      "kind": "synthesis",
+      "title": "Chapter Synthesis Lab: Stone, Water & Craft",
+      "subtitle": "Reading monuments as primary evidence for engineering, climate, and cultural exchange",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "c. 250 BCE–1700 CE",
+        "region": "Pan-Indian Subcontinent",
+        "yearsAgoLabel": "Over two millennia of craft",
+        "hookQuestion": "If all paper books vanished, what could standing Indian monuments still tell historians?"
+      },
+      "blocks": [
+        {
+          "id": "c8p2c3-l3-b1",
+          "kind": "story-beat",
+          "heading": "Monuments as Open History Books",
+          "body": "Standing monuments carry dates, donor guilds, water channels, and tool marks right in their stone. Reading Sanchi's carved rails, Patan's subterranean stairs, Thanjavur's inscribed plinths, and Hampi's arched roofs reveals how ordinary artisans adapted engineering to geography and shared ideas across borders.",
+          "glossaryTerms": ["Stupa", "Epigraphy"],
+          "audioNarration": "Standing monuments carry dates, donor guilds, water channels, and tool marks right in their stone. Reading Sanchi's carved rails, Patan's subterranean stairs, Thanjavur's inscribed plinths, and Hampi's arched roofs reveals how ordinary artisans adapted engineering to geography and shared ideas across borders."
+        },
+        {
+          "id": "c8p2c3-l3-flow1",
+          "kind": "cause-flow",
+          "title": "Two Millennia of Architectural Evolution",
+          "steps": [
+            {
+              "stage": "Cause",
+              "label": "Regional stone & monsoon climate",
+              "detail": "Sandstone, basalt, granite, and semi-arid heat demand tailored local construction methods."
+            },
+            {
+              "stage": "Turning Point",
+              "label": "Guild exchange & arcuate fusion",
+              "detail": "Timber joins move into stone; later trabeate pillars blend with true arches and domes."
+            },
+            {
+              "stage": "Outcome",
+              "label": "Living plural architectural heritage",
+              "detail": "Stupas, cave temples, Nagara-Dravida towers, stepwells, and Mughal tombs record shared craft."
+            }
+          ]
+        },
+        {
+          "id": "c8p2c3-l3-qc1",
+          "kind": "quick-check",
+          "question": "Which combination best demonstrates how water management shaped Indian architectural design?",
+          "options": [
+            "Patan's subterranean Rani ki Vav stepwell, Chola temple pushkarini tanks, and Mughal charbagh water channels",
+            "Eliminating all pools and channels around cities",
+            "Importing glacier ice from Antarctica"
+          ],
+          "answer": "Patan's subterranean Rani ki Vav stepwell, Chola temple pushkarini tanks, and Mughal charbagh water channels",
+          "encouragingFeedback": "Spot on! Sacred, civic, and royal builders all engineered beauty around water.",
+          "examPrecisionNote": "Next: Chapter 8 ('Cultural Currents') explores the Bhakti and Sufi poets whose verses echoed inside these very temple and khanqah courtyards."
+        }
+      ],
+      "retentionPrompt": "Complete your Synthesis Lab with craft comparison, Ellora dilemma, and map pinpoint.",
+      "retentionCards": [
+        {
+          "type": "bias-decoder",
+          "cardId": "corrob-c8p2c3-01"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c8p2c3-dil-02"
+        },
+        {
+          "type": "route-weaver",
+          "customCard": {
+            "prompt": "Pinpoint Patan in Gujarat, home of the 11th-century Rani ki Vav stepwell.",
+            "basemap": "india-physical-relief",
+            "mode": "pinpoint",
+            "targetPointId": "pt-patan-rani-ki-vav",
+            "toleranceKm": 160,
+            "takeaway": "Rani ki Vav at Patan combined monsoon storage with seven subterranean levels of sculpture.",
+            "examFact": "Commissioned by Chaulukya Queen Udayamati; inscribed as UNESCO WHC #922."
+          }
+        }
+      ],
+      "takeaway": {
+        "id": "c8p2c3-l3-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Indian architecture adapted brilliantly to local stone (sandstone, basalt, granite, marble) and climate.",
+          "Inscriptions on monuments like Sanchi and Brihadisvara reveal guild labour and civic patronage.",
+          "Trabeate and arcuate engineering blended across medieval courts into uniquely Indian forms."
+        ],
+        "examPrecisionNote": "Cross-Chapter Link: Connect Hampi and Thanjavur architecture to 'Cultural Currents (13th–17th Centuries)'."
+      }
+    }
+  ]
+}

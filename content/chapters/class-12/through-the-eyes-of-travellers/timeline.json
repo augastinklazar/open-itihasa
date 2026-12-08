@@ -1,0 +1,82 @@
+{
+  "chapterId": "c12-t05-eyes-of-travellers",
+  "events": [
+    {
+      "id": "ev-c12-t5-albiruni",
+      "year": 1030,
+      "yearLabel": "1017–1030 CE",
+      "title": "Al-Biruni Studies Sanskrit & Writes Kitab-ul-Hind",
+      "summary": "Brought from Khwarizm to Ghazni in 1017, Al-Biruni studies Sanskrit works in Punjab and composes his 80-chapter Arabic treatise on Indian sciences, religion, and caste.",
+      "region": "Ghazni & Punjab",
+      "bigSix": ["evidence", "perspective"]
+    },
+    {
+      "id": "ev-c12-t5-battuta-sind",
+      "year": 1333,
+      "yearLabel": "1333–1347 CE",
+      "title": "Ibn Battuta Arrives in Sind & Serves in Delhi",
+      "summary": "Reaching Sind overland in 1333, Ibn Battuta serves as Qazi of Delhi under Muhammad bin Tughlaq and observes uluq/dawa posts, Daulatabad bazaars, and Malabar shipping.",
+      "region": "Sind, Delhi & Malabar",
+      "bigSix": ["significance", "evidence"],
+      "plateId": "roman-amphora-mediterranean"
+    },
+    {
+      "id": "ev-c12-t5-rihla",
+      "year": 1355,
+      "yearLabel": "c. 1355 CE",
+      "title": "Dictation of the Rihla in Morocco",
+      "summary": "Upon returning to Fez, Ibn Battuta dictates his Arabic travel narrative (Rihla) with scholar Ibn Juzayy, preserving rich 14th-century Asian social details.",
+      "region": "Morocco",
+      "bigSix": ["evidence"]
+    },
+    {
+      "id": "ev-c12-t5-bernier",
+      "year": 1656,
+      "yearLabel": "1656–1668 CE",
+      "title": "François Bernier in Mughal India",
+      "summary": "French physician serves Dara Shikoh and Daneshmand Khan, publishing Travels in the Mogul Empire (1670) contrasting Mughal crown-land claims with European private property.",
+      "region": "Delhi, Agra, Kashmir & Paris",
+      "bigSix": ["perspective", "cause_consequence"]
+    }
+  ],
+  "motifMatches": [
+    {
+      "id": "mm-c12-t5-01",
+      "prompt": "Match the 14th-century Sultanate postal system to Ibn Battuta's description",
+      "leftItem": "Uluq vs. Dawa",
+      "rightItem": "Royal horse post (every 4 miles) vs. Foot runner post (3 stations per mile)",
+      "eraLabel": "1333–1342 CE",
+      "explanation": "Ibn Battuta marvelled that dawa foot couriers carrying bells covered 50 days' journey from Sind to Delhi in just five days."
+    },
+    {
+      "id": "mm-c12-t5-02",
+      "prompt": "Match the European intellectual theory to Bernier's 1670 travelogue",
+      "leftItem": "Montesquieu's Oriental Despotism & Marx's Asiatic Mode",
+      "rightItem": "Derived from Bernier's exaggerated claim of total Mughal crown land ownership",
+      "eraLabel": "17th–19th Century CE",
+      "explanation": "European theorists uncritically built political models on Bernier's polemical claim that no private land property existed in Asia."
+    }
+  ],
+  "continuityCards": [
+    {
+      "id": "cc-c12-t5-01",
+      "theme": "Cosmopolitan Mobility Across Dar al-Islam",
+      "statement": "Between 1000 and 1500 CE, shared Arabic-Persian scholarship, Sufi networks, and qazi appointments enabled scholars like Al-Biruni and Ibn Battuta to move across continents.",
+      "classification": "continuity",
+      "periodStart": "1000 CE",
+      "periodEnd": "1500 CE",
+      "evidence": "Moroccan jurist Ibn Battuta could step directly into judicial office as Qazi of Delhi under Muhammad bin Tughlaq.",
+      "bigSix": "continuity_change"
+    },
+    {
+      "id": "cc-c12-t5-02",
+      "theme": "Shift From Sanskrit Textual Inquiry to Comparative European Polemic",
+      "statement": "Unlike Al-Biruni's inward comparative study of Sanskrit philosophy, 17th-century European visitors like Bernier framed India primarily to critique European monarchy.",
+      "classification": "change",
+      "periodStart": "1030 CE",
+      "periodEnd": "1670 CE",
+      "evidence": "Compare Kitab-ul-Hind's three-step analytical structure with Bernier's letters to French minister Colbert.",
+      "bigSix": "perspective"
+    }
+  ]
+}

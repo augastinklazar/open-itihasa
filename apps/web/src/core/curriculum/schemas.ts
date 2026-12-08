@@ -353,9 +353,14 @@ export interface PathUnit {
   slug: string;
   chapterNumber: string | number;
   title: string;
+  subtitle?: string;
   era: string;
+  region?: string;
   arcId: ArcId;
   arcTitle: string;
+  edition_status?: EditionStatus;
+  statusNote?: string;
+  contentAdvisoryRequired?: boolean;
   plateIds: string[];
   crossLinks: CrossLink[];
   nodes: PathNode[];
@@ -421,6 +426,14 @@ export interface ContentAdvisory {
   reflectionPrompt: string;
 }
 
+export interface CitationEntry {
+  title: string;
+  authorOrBody: string;
+  archiveOrPublisher: string;
+  yearOrEdition: string;
+  url?: string;
+}
+
 export interface ChapterMeta {
   id: string;
   slug: string;
@@ -441,6 +454,7 @@ export interface ChapterMeta {
   bigSixFocus: BigSixTag[];
   plateIds?: string[];
   content_advisory?: ContentAdvisory;
+  citations?: CitationEntry[];
   estimatedMinutes?: number;
   examTags?: string[];
 }
@@ -478,6 +492,7 @@ export interface PrimarySource {
   excerpt: string;
   translationNote?: string;
   provenance: string;
+  sourceCitation?: string;
   reliabilityPrompt?: string;
   biasIndicators?: string[];
   hotspots: SourceHotspot[];

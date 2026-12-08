@@ -1,0 +1,97 @@
+{
+  "chapterId": "c6-ch04-timeline-sources",
+  "events": [
+    {
+      "id": "ev-ts-paleolithic",
+      "year": -10000,
+      "yearLabel": "c. 10,000+ BCE",
+      "title": "Early Hunter-Gatherers at Bhimbetka",
+      "summary": "Quartzite shelters in the Vindhyas preserve Acheulean to Mesolithic occupation floors long before metal or writing.",
+      "region": "Central India (Vindhya Range)",
+      "bigSix": ["evidence"],
+      "plateId": "bhimbetka-rock-shelter"
+    },
+    {
+      "id": "ev-ts-mesolithic-art",
+      "year": -5000,
+      "yearLabel": "c. 8000–3000 BCE",
+      "title": "Mesolithic Microliths & Hematite Cave Art",
+      "summary": "Small chert blades and mineral-pigment hunting and dance scenes record communal life on rock walls.",
+      "region": "Madhya Pradesh & Rajasthan",
+      "bigSix": ["evidence", "continuity_change"],
+      "plateId": "bhimbetka-rock-shelter"
+    },
+    {
+      "id": "ev-ts-ashoka-brahmi",
+      "year": -256,
+      "yearLabel": "c. 256 BCE",
+      "title": "Ashoka's Dated Prakrit Stone Edicts",
+      "summary": "Royal decrees in Brahmi and Kharosthi scripts anchor early Indian history with verifiable regnal dates.",
+      "region": "Pan-Indian Subcontinent",
+      "bigSix": ["significance", "evidence"],
+      "plateId": "ashoka-rock-edict"
+    },
+    {
+      "id": "ev-ts-prinsep-1837",
+      "year": 1837,
+      "yearLabel": "1837 CE",
+      "title": "James Prinsep Deciphers Brahmi Script",
+      "summary": "Comparing short Sanchi votive labels and bilingual coins unlocks Mauryan inscriptions after centuries of silence.",
+      "region": "Calcutta / Asiatic Society",
+      "bigSix": ["cause_consequence", "evidence"],
+      "plateId": "ashoka-rock-edict"
+    },
+    {
+      "id": "ev-ts-wakankar-1957",
+      "year": 1957,
+      "yearLabel": "1957 CE",
+      "title": "V. S. Wakankar Surveys Bhimbetka",
+      "summary": "Systematic surveys bring hundreds of painted Vindhyan rock shelters into modern archaeological scholarship.",
+      "region": "Raisen, Madhya Pradesh",
+      "bigSix": ["significance"],
+      "plateId": "bhimbetka-rock-shelter"
+    }
+  ],
+  "motifMatches": [
+    {
+      "id": "mm-ts-01",
+      "prompt": "Match the historical clue type to what it reveals best",
+      "leftItem": "Stratigraphy & Microlith Layers",
+      "rightItem": "Relative sequence of prehistoric human tools before writing",
+      "eraLabel": "Prehistory (c. 10,000–3000 BCE)",
+      "explanation": "Undisturbed soil layers allow archaeologists to order stone tools and pottery from oldest at the bottom to newest on top.",
+      "plateId": "bhimbetka-rock-shelter"
+    },
+    {
+      "id": "mm-ts-02",
+      "prompt": "Match the source discipline to its primary evidence",
+      "leftItem": "Epigraphy (Stone Inscriptions)",
+      "rightItem": "Direct contemporary decrees, names, and regnal years carved in stone",
+      "eraLabel": "Early Historic (c. 3rd Century BCE)",
+      "explanation": "Unlike later copied manuscripts, stone inscriptions survive unchanged from the moment they were chiselled.",
+      "plateId": "ashoka-rock-edict"
+    }
+  ],
+  "continuityCards": [
+    {
+      "id": "cc-ts-01",
+      "theme": "Oral Memory & Living Traditions",
+      "statement": "Community songs, genealogies, and seasonal stories carried local memory across generations alongside written records.",
+      "classification": "continuity",
+      "periodStart": "Prehistory",
+      "periodEnd": "Present",
+      "evidence": "Oral traditions preserved place histories and craft knowledge even where stone inscriptions were absent.",
+      "bigSix": "continuity_change"
+    },
+    {
+      "id": "cc-ts-02",
+      "theme": "From Relative Layers to Radiocarbon Dates",
+      "statement": "Twentieth-century physics added radiocarbon dating of charcoal and bone to older relative soil stratigraphy.",
+      "classification": "change",
+      "periodStart": "19th Century",
+      "periodEnd": "21st Century",
+      "evidence": "Radiocarbon (C-14) decay measures organic age in years, sharpening prehistoric timelines worldwide.",
+      "bigSix": "evidence"
+    }
+  ]
+}

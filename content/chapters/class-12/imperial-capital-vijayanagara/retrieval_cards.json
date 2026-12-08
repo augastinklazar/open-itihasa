@@ -1,0 +1,141 @@
+{
+  "chapterId": "c12-t07-vijayanagara",
+  "cards": [
+    {
+      "id": "rc-c12-t7-01",
+      "prompt": "Who prepared the first systematic modern survey map of Hampi's ruins in 1800 CE by combining field surveys with Virupaksha temple priests' accounts?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "Colonel Colin Mackenzie",
+        "Sir John Marshall",
+        "James Prinsep",
+        "R.E.M. Wheeler"
+      ],
+      "answer": "Colonel Colin Mackenzie",
+      "explanation": "Engineer and antiquarian Colin Mackenzie (later first Surveyor-General of India in 1815) mapped Hampi in 1800.",
+      "bigSix": "evidence",
+      "competencyCode": "CUET-314-U7",
+      "examTags": ["CBSE-Board-12", "CUET-314"]
+    },
+    {
+      "id": "rc-c12-t7-02",
+      "prompt": "Why did Persian envoy Abdur Razzaq (1443) express astonishment at Vijayanagara's seven concentric fortification walls?",
+      "questionType": "source_inference",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "The outer granite walls enclosed agricultural fields, gardens, and Hiriya canal farms—protecting food supplies against siege without mortar",
+        "The walls were built out of imported Roman marble",
+        "No people lived inside the outer fortifications",
+        "They surrounded only the Virupaksha shrine"
+      ],
+      "answer": "The outer granite walls enclosed agricultural fields, gardens, and Hiriya canal farms—protecting food supplies against siege without mortar",
+      "explanation": "Wedge-shaped granite blocks locked cleanly by gravity without mortar, shielding harvests during months-long medieval sieges.",
+      "bigSix": "significance",
+      "competencyCode": "CUET-314-U7",
+      "examTags": ["CBSE-Board-12", "CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c12-t7-03",
+      "prompt": "In Krishnadevaraya's Telugu work on statecraft, Amuktamalyada, why did the emperor advise kings to treat distant maritime horse merchants generously?",
+      "questionType": "source_inference",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "To secure a steady monopoly of superior imported cavalry horses and elephants rather than letting rival Deccan kings obtain them",
+        "Because horses were used solely for pulling temple chariots",
+        "To discourage all foreign trade at Goa",
+        "Because Vijayanagara exported horses to Arabia"
+      ],
+      "answer": "To secure a steady monopoly of superior imported cavalry horses and elephants rather than letting rival Deccan kings obtain them",
+      "explanation": "Cavalry superiority depended on importing Arab and Central Asian horses via Portuguese and Kudirai Chetti networks.",
+      "bigSix": "cause_consequence",
+      "competencyCode": "CUET-314-U7",
+      "examTags": ["CBSE-Board-12", "CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c12-t7-04",
+      "prompt": "Assertion (A): The Lotus Mahal inside Hampi's Royal Centre challenges simplistic claims of total cultural separation between Vijayanagara and the Deccan Sultanates. Reason (R): Its two-storeyed arcade combines Sultanate-style multi-lobed foliated arches and lime-plaster vaulting with stepped Dravida pyramidal roof towers.",
+      "questionType": "assertion_reason",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "answer": "Both A and R are true, and R is the correct explanation of A.",
+      "explanation": "Alongside the Elephant Stables and title 'Hindu Suratrana', the Lotus Mahal proves vigorous architectural dialogue.",
+      "bigSix": "continuity_change",
+      "competencyCode": "CUET-314-U7",
+      "examTags": ["CBSE-Board-12", "CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c12-t7-05",
+      "prompt": "What were the core responsibilities and political risks of Vijayanagara's Amara-Nayaka commanders?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "They collected land taxes in granted territories to maintain horses, elephants, and temples—yet powerful Nayakas eventually asserted autonomy after 1565",
+        "They served only as Portuguese ship captains in Goa",
+        "They refused to collect agrarian revenue or maintain troops",
+        "They ruled strictly from Pataliputra"
+      ],
+      "answer": "They collected land taxes in granted territories to maintain horses, elephants, and temples—yet powerful Nayakas eventually asserted autonomy after 1565",
+      "explanation": "Amara-Nayakas delivered annual tribute and military contingents, but several carved out independent Nayaka kingdoms (Madurai, Thanjavur, Gingee) in the 16th–17th centuries.",
+      "bigSix": "cause_consequence",
+      "competencyCode": "CBSE-12-T7",
+      "examTags": ["CBSE-Board-12", "CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c12-t7-06",
+      "prompt": "Which four dynasties ruled the Vijayanagara Empire in exact chronological sequence from 1336 CE onward?",
+      "questionType": "chronology",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Sangama → Saluva → Tuluva → Aravidu",
+        "Tuluva → Sangama → Saluva → Aravidu",
+        "Saluva → Sangama → Aravidu → Tuluva",
+        "Sangama → Tuluva → Saluva → Aravidu"
+      ],
+      "answer": "Sangama → Saluva → Tuluva → Aravidu",
+      "explanation": "Sangamas founded the empire (1336–1485), Saluvas ruled briefly (1485–1503), Tuluvas peaked under Krishnadevaraya (1503–1570), and Aravidus governed from Penukonda/Chandragiri post-1565.",
+      "bigSix": "continuity_change",
+      "competencyCode": "CUET-314-U7",
+      "examTags": ["CBSE-Board-12", "CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c12-t7-07",
+      "prompt": "Why do archaeologists treat 19th-century monument names like 'Lotus Mahal' and 'Queen's Bath' cautiously?",
+      "questionType": "source_inference",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "They were coined by British visitors centuries after 1565, so the buildings' exact original courtly functions remain open to architectural interpretation",
+        "They were carved in Sanskrit directly above the doors in 1336",
+        "They were translated from Harappan seals",
+        "They prove the buildings were built in 1800"
+      ],
+      "answer": "They were coined by British visitors centuries after 1565, so the buildings' exact original courtly functions remain open to architectural interpretation",
+      "explanation": "The Lotus Mahal may have functioned as a council chamber or summer pavilion rather than solely a queen's chamber.",
+      "bigSix": "evidence",
+      "competencyCode": "CBSE-12-T7",
+      "examTags": ["CBSE-Board-12", "CUET-314"]
+    },
+    {
+      "id": "rc-c12-t7-08",
+      "prompt": "After the 1565 defeat at Rakshasi-Tangadi (Talikota), to which southern fortified town did the Aravidu dynasty initially shift its capital?",
+      "questionType": "map_identification",
+      "difficulty": "standard",
+      "options": [
+        "Penukonda",
+        "Goa",
+        "Hastinapur",
+        "Ajmer"
+      ],
+      "answer": "Penukonda",
+      "explanation": "Tirumala Raya relocated the imperial court from ruined Hampi to Penukonda (Andhra Pradesh) and later Chandragiri.",
+      "bigSix": "significance",
+      "competencyCode": "CUET-314-U7",
+      "examTags": ["CBSE-Board-12", "CUET-314"]
+    }
+  ]
+}

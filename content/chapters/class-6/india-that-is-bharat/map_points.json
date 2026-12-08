@@ -1,0 +1,71 @@
+{
+  "chapterId": "c6-ch05-india-that-is-bharat",
+  "basemap": "india-physical-relief",
+  "center": [77.0, 24.5],
+  "scale": 1350,
+  "points": [
+    {
+      "id": "mp-bh-sindhu",
+      "name": "Sapta Sindhu Basin (Punjab / Indus)",
+      "lat": 31.5,
+      "lon": 73.0,
+      "category": "settlement",
+      "era": "Vedic & Achaemenid Era",
+      "year": -1200,
+      "description": "Seven-river region praised in the Rigveda; the river Sindhu gave rise to Persian 'Hindush' and Greek 'India'.",
+      "significance": "Origin of both Sapta Sindhu hymns and external names for the subcontinent."
+    },
+    {
+      "id": "mp-bh-hastinapur",
+      "name": "Hastinapura (Upper Ganga)",
+      "lat": 29.16,
+      "lon": 78.02,
+      "category": "settlement",
+      "era": "Early Iron Age (PGW)",
+      "year": -1000,
+      "description": "Kuru heartland excavated by B. B. Lal (1950–52), yielding Painted Grey Ware pottery.",
+      "plateId": "vedic-pgw-kashi-jar",
+      "significance": "Links early epic geography with stratified Iron Age archaeology."
+    },
+    {
+      "id": "mp-bh-brahmagiri",
+      "name": "Brahmagiri (Chitradurga, Karnataka)",
+      "lat": 14.81,
+      "lon": 76.81,
+      "category": "inscription",
+      "era": "Mauryan Empire",
+      "year": -258,
+      "description": "Ashokan Minor Rock Edict naming Jambudvipa in Prakrit across the southern Deccan.",
+      "plateId": "ashoka-rock-edict",
+      "significance": "Demonstrates pan-subcontinental geographical reach in the 3rd century BCE."
+    },
+    {
+      "id": "mp-bh-kashi",
+      "name": "Kashi (Varanasi)",
+      "lat": 25.3176,
+      "lon": 82.9739,
+      "category": "trade_hub",
+      "era": "Early Historic",
+      "year": -700,
+      "description": "Ancient urban centre on the Ganga preserving continuous PGW and NBPW cultural strata.",
+      "plateId": "vedic-pgw-kashi-jar",
+      "significance": "Connected northern plains across trade and pilgrimage routes."
+    }
+  ],
+  "routes": [
+    {
+      "id": "rt-bh-sindhu-ganga",
+      "name": "Sapta Sindhu to Ganga–Deccan Cultural Spine",
+      "kind": "overland",
+      "coordinates": [
+        [73.0, 31.5],
+        [78.02, 29.16],
+        [82.9739, 25.3176],
+        [76.81, 14.81]
+      ],
+      "era": "c. 1200 BCE–650 CE",
+      "commodities": ["Vedic hymns", "PGW ceramics", "Prakrit edicts", "Pilgrim accounts"],
+      "description": "Traces how names and geographic unity linked northwestern rivers to the Ganga basin and southern peninsula."
+    }
+  ]
+}

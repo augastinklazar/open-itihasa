@@ -1,0 +1,97 @@
+{
+  "chapterId": "c6-ch07-cultural-roots",
+  "cards": [
+    {
+      "id": "rc-c6-cr-01",
+      "prompt": "What does the famous Rigvedic line 'Ekam sat vipra bahudha vadanti' express?",
+      "questionType": "source_inference",
+      "difficulty": "standard",
+      "options": [
+        "Truth is one, though wise sages speak of it in many ways",
+        "Only a single city is permitted to chant hymns",
+        "All trade weights must double in binary steps",
+        "Kings should never hold public debates"
+      ],
+      "answer": "Truth is one, though wise sages speak of it in many ways",
+      "explanation": "Rigveda 1.164.46 articulates an early pluralistic outlook recognizing multiple ways of expressing truth.",
+      "bigSix": "perspective",
+      "competencyCode": "NCF-C2.1",
+      "examTags": ["NCF-Class-6"]
+    },
+    {
+      "id": "rc-c6-cr-02",
+      "prompt": "Which three core vows stand at the heart of Vardhamana Mahavira's Jain teachings?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "Ahimsa (non-violence), Anekantavada (many-sided truth), and Aparigraha (non-possession)",
+        "Only military conquest and taxation",
+        "Strict adherence to Greek geometry",
+        "Banning all dialogue between teachers and students"
+      ],
+      "answer": "Ahimsa (non-violence), Anekantavada (many-sided truth), and Aparigraha (non-possession)",
+      "explanation": "Jain ethics emphasize non-harming in thought, word, and deed alongside humility toward multiple perspectives.",
+      "bigSix": "significance",
+      "competencyCode": "NCF-C2.1",
+      "examTags": ["NCF-Class-6", "UPSC-Foundation"]
+    },
+    {
+      "id": "rc-c6-cr-03",
+      "prompt": "Where did Siddhartha Gautama deliver his first discourse (Dharmachakrapravartana) after awakening at Bodh Gaya?",
+      "questionType": "map_identification",
+      "difficulty": "standard",
+      "options": ["Sarnath (near Varanasi)", "Dholavira (Gujarat)", "Thanjavur (Tamil Nadu)", "Hastinapura (UP)"],
+      "answer": "Sarnath (near Varanasi)",
+      "explanation": "At Sarnath's deer park, the Buddha taught the Four Noble Truths and the Noble Eightfold Path.",
+      "bigSix": "evidence",
+      "competencyCode": "NCF-C2.1",
+      "examTags": ["NCF-Class-6", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c6-cr-04",
+      "prompt": "How did Upanishadic thinkers like Uddalaka Aruni and Gargi shift ancient Indian inquiry?",
+      "questionType": "source_inference",
+      "difficulty": "standard",
+      "options": [
+        "They moved beyond outward ritual mechanics to ask open questions about inner self (atman), cosmic unity (brahman), and ethics",
+        "They outlawed spoken debates in Videha",
+        "They replaced all language with steatite picture seals",
+        "They focused exclusively on naval architecture"
+      ],
+      "answer": "They moved beyond outward ritual mechanics to ask open questions about inner self (atman), cosmic unity (brahman), and ethics",
+      "explanation": "The Upanishads record lively dialogues featuring women scholars like Gargi and everyday metaphors like salt in water.",
+      "bigSix": "continuity_change",
+      "competencyCode": "NCF-C2.1",
+      "examTags": ["NCF-Class-6"]
+    },
+    {
+      "id": "rc-c6-cr-05",
+      "prompt": "Arrange these spiritual and cultural milestones in chronological order (earliest to latest): 1. Carving of Sanchi's stone toranas, 2. Early Rigvedic oral hymns, 3. Teachings of the Buddha and Mahavira.",
+      "questionType": "chronology",
+      "difficulty": "cuet_upsc",
+      "options": ["2 → 3 → 1", "3 → 2 → 1", "1 → 2 → 3", "2 → 1 → 3"],
+      "answer": "2 → 3 → 1",
+      "explanation": "Early Vedic hymns (c. 1500–1000 BCE) preceded the 6th-century BCE Shramana movements and Sanchi's 1st-century BCE stone gateways.",
+      "bigSix": "continuity_change",
+      "competencyCode": "SEIXAS-CONTINUITY",
+      "examTags": ["UPSC-Foundation"]
+    },
+    {
+      "id": "rc-c6-cr-06",
+      "prompt": "Assertion (A): Tribal and folk traditions of sacred groves and tree reverence are distinct from, yet connected to, classical Indian philosophy.\nReason (R): Carved monuments like Sanchi Stupa incorporated folk yakshi tree-spirits alongside Buddhist symbols, reflecting mutual cultural exchange.",
+      "questionType": "assertion_reason",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "answer": "Both A and R are true, and R is the correct explanation of A.",
+      "explanation": "Classical and folk traditions continually interacted across sculpture, sacred trees, and ecological customs.",
+      "bigSix": "perspective",
+      "competencyCode": "SEIXAS-PERSPECTIVES",
+      "examTags": ["UPSC-Foundation"]
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" role="img" aria-labelledby="title-22 desc-22">
+  <title id="title-22">Mainz 42-Line Royal Folio &amp; European Knowledge Transition</title>
+  <desc id="desc-22">Archival plate displaying a Mainz 42-line two-column folio layout (c. 1455) with hand-rubricated illuminated initial beside a comparison of the medieval Three Orders manor estate and Renaissance humanist printing networks.</desc>
+  <rect width="800" height="560" fill="#FBF7EE"/>
+  <rect x="18" y="18" width="764" height="524" fill="none" stroke="#9E7B2F" stroke-width="2"/>
+  <rect x="24" y="24" width="752" height="512" fill="none" stroke="#1B365D" stroke-width="1"/>
+
+  <text x="44" y="54" font-family="Georgia, serif" font-size="11" letter-spacing="2.4" fill="#9E7B2F" font-weight="bold">PLATE XXII · MEDIEVAL TO RENAISSANCE EUROPE · 11th–16th CENTURY CE</text>
+  <text x="44" y="82" font-family="Georgia, serif" font-size="22" fill="#1B365D" font-weight="bold">Mainz 42-Line Folio &amp; Humanist Print Shift</text>
+  <line x1="44" y1="94" x2="756" y2="94" stroke="#9E7B2F" stroke-width="1.2"/>
+
+  <!-- Left: 42-Line Royal Folio Spread (43 x 30 cm) -->
+  <g transform="translate(46, 114)">
+    <rect x="0" y="0" width="356" height="344" rx="4" fill="#E8DCC3" stroke="#5E462B" stroke-width="2"/>
+    <rect x="22" y="18" width="312" height="308" fill="#FAF5EA" stroke="#8C7452" stroke-width="1.2"/>
+
+    <!-- Illuminated Rubricated Initial 'I' -->
+    <rect x="42" y="42" width="40" height="58" fill="#1B365D" stroke="#9E7B2F" stroke-width="2"/>
+    <text x="62" y="84" text-anchor="middle" font-family="Georgia, serif" font-size="38" fill="#F6DF87" font-weight="bold">I</text>
+
+    <!-- Two Columns of Blackletter Print Bars -->
+    <g stroke="#241B10" stroke-width="3">
+      <!-- Column 1 -->
+      <line x1="90" y1="48" x2="168" y2="48"/>
+      <line x1="90" y1="60" x2="168" y2="60"/>
+      <line x1="90" y1="72" x2="168" y2="72"/>
+      <line x1="90" y1="84" x2="168" y2="84"/>
+      <line x1="90" y1="96" x2="168" y2="96"/>
+      <line x1="42" y1="112" x2="168" y2="112"/>
+      <line x1="42" y1="124" x2="168" y2="124"/>
+      <line x1="42" y1="136" x2="168" y2="136"/>
+      <line x1="42" y1="148" x2="168" y2="148"/>
+      <line x1="42" y1="160" x2="168" y2="160"/>
+      <line x1="42" y1="172" x2="168" y2="172"/>
+      <line x1="42" y1="184" x2="168" y2="184"/>
+      <line x1="42" y1="196" x2="168" y2="196"/>
+      <line x1="42" y1="208" x2="168" y2="208"/>
+      <line x1="42" y1="220" x2="168" y2="220"/>
+      <line x1="42" y1="232" x2="168" y2="232"/>
+      <line x1="42" y1="244" x2="168" y2="244"/>
+
+      <!-- Column 2 -->
+      <line x1="186" y1="48" x2="312" y2="48" stroke="#9E2A2B"/>
+      <line x1="186" y1="60" x2="312" y2="60"/>
+      <line x1="186" y1="72" x2="312" y2="72"/>
+      <line x1="186" y1="84" x2="312" y2="84"/>
+      <line x1="186" y1="96" x2="312" y2="96"/>
+      <line x1="186" y1="112" x2="312" y2="112"/>
+      <line x1="186" y1="124" x2="312" y2="124"/>
+      <line x1="186" y1="136" x2="312" y2="136"/>
+      <line x1="186" y1="148" x2="312" y2="148"/>
+      <line x1="186" y1="160" x2="312" y2="160"/>
+      <line x1="186" y1="172" x2="312" y2="172"/>
+      <line x1="186" y1="184" x2="312" y2="184"/>
+      <line x1="186" y1="196" x2="312" y2="196"/>
+      <line x1="186" y1="208" x2="312" y2="208"/>
+      <line x1="186" y1="220" x2="312" y2="220"/>
+      <line x1="186" y1="232" x2="312" y2="232"/>
+      <line x1="186" y1="244" x2="312" y2="244"/>
+    </g>
+
+    <text x="178" y="274" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" fill="#1B365D" font-weight="bold">ROYAL FOLIO · 43 × 30 cm · 42 LINES / COLUMN</text>
+    <text x="178" y="292" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#4A361C">Mainz c. 1455 · Lead-tin-antimony alloy type &amp; oil ink</text>
+    <text x="178" y="308" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#4A361C">~180 copies (paper &amp; vellum) hand-illuminated</text>
+  </g>
+
+  <!-- Right: Three Orders vs. Renaissance Humanism -->
+  <g transform="translate(422, 114)">
+    <rect x="0" y="0" width="334" height="344" rx="4" fill="#F4EDE0" stroke="#9E7B2F" stroke-width="1.4"/>
+    <text x="167" y="24" text-anchor="middle" font-family="Georgia, serif" font-size="12" fill="#1B365D" font-weight="bold">FROM THREE ORDERS TO HUMANISM</text>
+    <line x1="16" y1="34" x2="318" y2="34" stroke="#D1C2A5"/>
+
+    <g transform="translate(18, 48)" font-family="sans-serif">
+      <rect x="0" y="0" width="298" height="96" rx="4" fill="#FBF7EE" stroke="#9E7B2F"/>
+      <text x="12" y="20" font-size="10.5" fill="#8E2D1A" font-weight="bold">Feudal Three Orders (c. 9th–14th c. CE)</text>
+      <text x="12" y="38" font-size="9" fill="#3D3122">• Clergy (Oratores): Tithe &amp; abbey manuscripts</text>
+      <text x="12" y="54" font-size="9" fill="#3D3122">• Nobility (Bellatores): Fiefs, castles &amp; knights</text>
+      <text x="12" y="70" font-size="9" fill="#3D3122">• Peasantry (Laboratores): Free &amp; serf labour (taille)</text>
+      <text x="12" y="86" font-size="8.8" fill="#5A4223">14th c. crisis: Little Ice Age, famine &amp; Black Death (1347)</text>
+
+      <rect x="0" y="112" width="298" height="114" rx="4" fill="#EEF2F8" stroke="#1B365D"/>
+      <text x="12" y="132" font-size="10.5" fill="#1B365D" font-weight="bold">Renaissance &amp; Print Revolution (14th–16th c.)</text>
+      <text x="12" y="150" font-size="9" fill="#3D3122">• Italian city-states (Florence, Venice) &amp; studia humanitatis</text>
+      <text x="12" y="166" font-size="9" fill="#3D3122">• Arab-Greek translations (Ibn Sina, Ibn Rushd, Ptolemy)</text>
+      <text x="12" y="182" font-size="9" fill="#3D3122">• Gutenberg’s press &amp; Aldus Manutius pocket octavos</text>
+      <text x="12" y="198" font-size="9" fill="#3D3122">• Copernicus (1543) &amp; Galileo empirical astronomy</text>
+      <text x="12" y="214" font-size="9" fill="#3D3122">• Vernacular Bibles &amp; Reformation pamphlets (1517)</text>
+    </g>
+
+    <text x="18" y="302" font-family="sans-serif" font-size="9" fill="#3D3122">• Extant copies held in Library of Congress &amp; British Library</text>
+    <text x="18" y="318" font-family="sans-serif" font-size="9" fill="#3D3122">• Connects Class 11 Themes 4–5 with Class 10 Print Culture</text>
+  </g>
+
+  <line x1="44" y1="478" x2="756" y2="478" stroke="#D1C2A5"/>
+  <text x="44" y="502" font-family="monospace" font-size="10.5" fill="#5A4A35">ACCESSION: OI-ARCH-022 | ORIGIN: MAINZ (50.00°N, 8.27°E) / FLORENCE | LICENSE: CC0-1.0</text>
+  <text x="44" y="520" font-family="sans-serif" font-size="10" fill="#7A6542">Open Itihasa Clean-Room Archival Reconstruction · NCERT Class 11 Themes 4 &amp; 5</text>
+</svg>

@@ -1,0 +1,100 @@
+{
+  "chapterId": "c11-t07-paths-modernisation",
+  "events": [
+    {
+      "id": "ev-mod-1868",
+      "year": 1868,
+      "yearLabel": "1868 CE",
+      "title": "Meiji Restoration in Japan",
+      "summary": "Tokugawa shogunate falls; new leadership centralises domains, abolishes samurai stipends, and launches Fukoku Kyohei reforms.",
+      "region": "Japan",
+      "bigSix": ["cause_consequence", "significance"]
+    },
+    {
+      "id": "ev-mod-1872",
+      "year": 1872,
+      "yearLabel": "1872 & 1889 CE",
+      "title": "Shimbashi–Yokohama Railway & Meiji Constitution",
+      "summary": "Japan opens its first railway (14 Oct 1872) and universal schooling, followed by the Prussian-modelled 1889 Meiji Constitution.",
+      "region": "Tokyo–Yokohama",
+      "bigSix": ["evidence", "continuity_change"],
+      "plateId": "modern-east-asia-rail"
+    },
+    {
+      "id": "ev-mod-1911",
+      "year": 1911,
+      "yearLabel": "1911–1912 CE",
+      "title": "Xinhai Revolution & Sun Yat-sen's Republic",
+      "summary": "Qing Dynasty collapses after 2,000+ years of imperial rule; Sun Yat-sen champions Nationalism, Democracy, and People's Livelihood.",
+      "region": "China",
+      "bigSix": ["cause_consequence", "significance"]
+    },
+    {
+      "id": "ev-mod-1919",
+      "year": 1919,
+      "yearLabel": "4 May 1919",
+      "title": "May Fourth Movement in Beijing",
+      "summary": "Outrage over Versailles concessions sparks student protests, vernacular prose reform, and calls for 'Mr Science and Mr Democracy'.",
+      "region": "Beijing, China",
+      "bigSix": ["perspective", "cause_consequence"]
+    },
+    {
+      "id": "ev-mod-1949",
+      "year": 1949,
+      "yearLabel": "1 October 1949",
+      "title": "Founding of the People's Republic of China",
+      "summary": "Following anti-Japanese war and civil war, the Chinese Communist Party under Mao Zedong proclaims the PRC in Beijing.",
+      "region": "China",
+      "bigSix": ["continuity_change", "significance"]
+    },
+    {
+      "id": "ev-mod-1964",
+      "year": 1964,
+      "yearLabel": "1964 & 1978 CE",
+      "title": "Tokyo Shinkansen & China's 1978 Opening",
+      "summary": "Pacifist post-war Japan unveils the 1964 Shinkansen bullet train, while Deng Xiaoping launches China's 1978 Four Modernisations.",
+      "region": "East Asia",
+      "bigSix": ["continuity_change", "significance"]
+    }
+  ],
+  "motifMatches": [
+    {
+      "id": "mm-mod-01",
+      "prompt": "Match the East Asian slogan or principle to its historical programme",
+      "leftItem": "Fukoku Kyohei ('Enrich the country, strengthen the army')",
+      "rightItem": "Meiji Japan's state-led drive uniting zaibatsu industry, schooling, and modern military",
+      "eraLabel": "1868–1905 CE",
+      "explanation": "Meiji leaders believed economic strength and military readiness were essential to escape Western unequal treaties."
+    },
+    {
+      "id": "mm-mod-02",
+      "prompt": "Match the 20th-century Chinese turning point to its core idea",
+      "leftItem": "Sun Yat-sen's Three Principles (San Min Chu I)",
+      "rightItem": "Nationalism, Democracy, and People's Livelihood guiding China's 1911 Republican transition",
+      "eraLabel": "1911–1925 CE",
+      "explanation": "Both the Guomindang and early reformers invoked Sun Yat-sen's Three Principles."
+    }
+  ],
+  "continuityCards": [
+    {
+      "id": "cc-mod-01",
+      "theme": "Tradition Reworked Into Modern Institutions",
+      "statement": "Neither Japan nor China simply erased its past; both adapted indigenous bureaucracy, family networks, and ethical idioms to modern industry.",
+      "classification": "continuity",
+      "periodStart": "1868 CE",
+      "periodEnd": "1990s CE",
+      "evidence": "Meiji state used imperial loyalty while post-war firms and Chinese reformers adapted community ties.",
+      "bigSix": "continuity_change"
+    },
+    {
+      "id": "cc-mod-02",
+      "theme": "Japan's Shift From Militarism to Post-1945 Pacifism",
+      "statement": "After 1945 defeat, Japan broke decisively with pre-war militarism via Article 9, land reform, and civilian high-tech growth.",
+      "classification": "change",
+      "periodStart": "1945 CE",
+      "periodEnd": "1990s CE",
+      "evidence": "1947 Constitution Article 9 renounced war while 1964 Tokyo Olympics and Shinkansen showcased civilian engineering.",
+      "bigSix": "continuity_change"
+    }
+  ]
+}

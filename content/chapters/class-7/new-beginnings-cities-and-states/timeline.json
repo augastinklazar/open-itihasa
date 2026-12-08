@@ -1,0 +1,86 @@
+{
+  "chapterId": "c7-p1-ch04-new-beginnings",
+  "events": [
+    {
+      "id": "ev-nb-janapadas",
+      "year": -1000,
+      "yearLabel": "c. 1000–600 BCE",
+      "title": "Emergence of Janapadas & Painted Grey Ware",
+      "summary": "Clans settle permanent agricultural territories across Punjab and the Upper Ganga-Yamuna Doab.",
+      "region": "Upper Ganga Plain",
+      "bigSix": ["continuity_change"],
+      "plateId": "vedic-pgw-kashi-jar"
+    },
+    {
+      "id": "ev-nb-second-urban",
+      "year": -600,
+      "yearLabel": "c. 600 BCE",
+      "title": "Second Urbanisation & Sixteen Mahajanapadas",
+      "summary": "Iron ploughshares, rice surpluses, NBPW pottery, and fortified capitals mark sixteen major kingdoms and republics.",
+      "region": "Indo-Gangetic & Malwa Plains",
+      "bigSix": ["cause_consequence", "significance"],
+      "plateId": "magadha-iron-ganga"
+    },
+    {
+      "id": "ev-nb-coins-roads",
+      "year": -500,
+      "yearLabel": "c. 500 BCE",
+      "title": "Silver Karshapanas & Trunk Trade Roads",
+      "summary": "Standardized punch-marked silver coins accelerate trade along Uttarapatha (north) and Dakshinapatha (south) routes.",
+      "region": "Subcontinent",
+      "bigSix": ["evidence", "cause_consequence"],
+      "plateId": "magadha-iron-ganga"
+    },
+    {
+      "id": "ev-nb-southern-states",
+      "year": -350,
+      "yearLabel": "c. 4th–3rd Century BCE",
+      "title": "Early Chera, Chola & Pandya Polities",
+      "summary": "Southern river deltas and pearl/spice coasts nurture early Tamil chiefdoms alongside northern cities.",
+      "region": "Tamilakam & Peninsula",
+      "bigSix": ["continuity_change"]
+    }
+  ],
+  "motifMatches": [
+    {
+      "id": "mm-nb-01",
+      "prompt": "Match the 6th-century BCE state form to its historical example",
+      "leftItem": "Gana-Sangha (Assembly Republic)",
+      "rightItem": "Vajji Confederacy at Vaishali & Malla",
+      "eraLabel": "c. 600–450 BCE",
+      "explanation": "Unlike single-king monarchies, Gana-Sanghas settled disputes and policy inside clan assemblies (santhagara).",
+      "plateId": "magadha-iron-ganga"
+    },
+    {
+      "id": "mm-nb-02",
+      "prompt": "Match the archaeological pottery marker to its historical phase",
+      "leftItem": "Northern Black Polished Ware (NBPW)",
+      "rightItem": "Second Urbanisation cities & Mahajanapada trade hubs",
+      "eraLabel": "c. 600–200 BCE",
+      "explanation": "Lustrous black NBPW replaced earlier Painted Grey Ware as cities, coins, and guilds expanded.",
+      "plateId": "vedic-pgw-kashi-jar"
+    }
+  ],
+  "continuityCards": [
+    {
+      "id": "cc-nb-01",
+      "theme": "Second Urbanisation vs Harappan First Urbanisation",
+      "statement": "Over a millennium after Harappan cities faded, walled towns, drains, and standard weights/coins re-emerged across the Ganga plains.",
+      "classification": "change",
+      "periodStart": "1900 BCE",
+      "periodEnd": "600 BCE",
+      "evidence": "Shift from Bronze Age Indus brick grids to Iron Age Ganga NBPW ramparts and silver coins.",
+      "bigSix": "continuity_change"
+    },
+    {
+      "id": "cc-nb-02",
+      "theme": "Enduring Trunk Highways",
+      "statement": "The Uttarapatha and Dakshinapatha corridors pioneered during the Mahajanapada era remained India's prime trade arteries for centuries.",
+      "classification": "continuity",
+      "periodStart": "600 BCE",
+      "periodEnd": "Present",
+      "evidence": "Cities like Varanasi, Ujjain, and Patna still sit along these ancient river and land junctions.",
+      "bigSix": "continuity_change"
+    }
+  ]
+}

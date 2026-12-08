@@ -1,0 +1,132 @@
+{
+  "chapterId": "c7-p1-ch06-age-of-reorganisation",
+  "sources": [
+    {
+      "id": "src-c7-reorg-sanchi-guilds",
+      "title": "Post-Mauryan Sanchi Torana Gateways & Vidisha Guild Patronage",
+      "type": "monument",
+      "dateLabel": "c. 150 BCE – 50 CE",
+      "origin": "Sanchi / Vidisha (Madhya Pradesh)",
+      "plateId": "sanchi-torana",
+      "excerpt": "During the Shunga and Satavahana periods, Sanchi Stupa No. 1 was encased in stone and crowned with four elaborately carved torana gateways bearing over 600 Prakrit votive inscriptions—including one by the ivory-carvers guild of Vidisha.",
+      "translationNote": "Epigraphic and architectural record of post-Mauryan collective patronage.",
+      "provenance": "Sanchi UNESCO WHC #524; ASI Epigraphic Survey.",
+      "sourceCitation": "J. Marshall & A. Foucher, The Monuments of Sanchi (ASI, 1940); UNESCO WHC No. 524.",
+      "reliabilityPrompt": "Why do hundreds of small donor inscriptions from ivory-workers, monks, and householders challenge the view that post-Mauryan India fell into economic decline?",
+      "biasIndicators": [
+        "Stone religious monuments outlast secular guildhalls and wooden merchant docks.",
+        "Donor inscriptions list prosperous contributors while omitting unpaid labourers."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-reorg-torana",
+          "x": 400,
+          "y": 140,
+          "radius": 44,
+          "label": "Shunga-Satavahana Stone Toranas",
+          "detail": "Volute architraves and delicate relief narrative bands replaced earlier Mauryan brick and timber railings.",
+          "bigSix": "continuity_change",
+          "clue": "Compare Mauryan brick cores with post-Mauryan carved stone."
+        },
+        {
+          "id": "hs-reorg-vidisha",
+          "x": 275,
+          "y": 310,
+          "radius": 44,
+          "label": "Vidisha Guild Signature",
+          "detail": "Nearby Vidisha (home also to the Heliodorus Garudadhwaja pillar) sustained wealthy craft guilds.",
+          "bigSix": "evidence",
+          "clue": "Artisans proud of their skill signed the gateway."
+        }
+      ],
+      "bigSix": ["evidence", "continuity_change"]
+    },
+    {
+      "id": "src-c7-reorg-kallanai-sangam",
+      "title": "Sangam Kaveri Hydrology & Lost-Wax Bronze Heritage",
+      "type": "monument",
+      "dateLabel": "c. 1st–3rd Century CE (with later Chola continuity)",
+      "origin": "Kaveri Delta / Puhar & Uraiyur (Tamilakam)",
+      "plateId": "chola-nataraja-bronze",
+      "excerpt": "Sangam anthologies such as Pattinappalai celebrate bustling ports like Puhar and Chola ruler Karikala's stone waterworks across the Kaveri (Kallanai), laying hydraulic and artistic foundations later expanded under Imperial Chola bronzes and temples.",
+      "translationNote": "Historical correlation of early Sangam Tamil literature with Kaveri delta irrigation continuity.",
+      "provenance": "Sangam corpus (Pattinappalai, Purananuru) & Kaveri delta hydrological records.",
+      "sourceCitation": "K. A. Nilakanta Sastri, A History of South India (OUP, 1955); Epigraphia Indica / ASI South Indian Reports.",
+      "reliabilityPrompt": "How do Sangam poems, Roman coin hoards in Coimbatore, and the Kallanai dam corroborate prosperity in early Tamilakam?",
+      "biasIndicators": [
+        "Sangam court poems praise royal generosity and warrior honour alongside vivid descriptions of harbour markets."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-reorg-kaveri",
+          "x": 570,
+          "y": 310,
+          "radius": 48,
+          "label": "Kaveri Delta Hydraulic Continuity",
+          "detail": "Stone anicuts and delta canals harnessed monsoon floods to turn Thanjavur into a long-lasting rice granary.",
+          "bigSix": "continuity_change",
+          "clue": "Link Sangam Kaveri agriculture to later Chola prosperity."
+        },
+        {
+          "id": "hs-reorg-craft",
+          "x": 240,
+          "y": 290,
+          "radius": 48,
+          "label": "Metalwork & Maritime Exchange",
+          "detail": "South Indian metalcraft, pearls, and pepper drew Mediterranean gold and amphorae to Arikamedu and Muziris.",
+          "bigSix": "evidence",
+          "clue": "Check trade links across the Arabian Sea and Bay of Bengal."
+        }
+      ],
+      "bigSix": ["continuity_change", "evidence", "perspective"]
+    }
+  ],
+  "corroborations": [
+    {
+      "id": "corr-c7-reorg-01",
+      "prompt": "Why does combining the Junagadh Rock Inscription (c. 150 CE) with Sangam poetry and Sanchi donor slabs disprove calling 185 BCE–300 CE a 'dark age'?",
+      "sourceIds": ["src-c7-reorg-sanchi-guilds", "src-c7-reorg-kallanai-sangam"],
+      "claim": "Post-Mauryan regional kingdoms sustained civic irrigation, guild wealth, Sanskrit-Prakrit literature, and global sea trade.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Water dams like Sudarshana Lake and Kallanai, guild-funded art at Sanchi, and Indo-Roman sea commerce prove sustained economic and cultural vitality.",
+          "isCorrect": true,
+          "feedback": "Correct! Political fragmentation did not halt urban guilds, science, irrigation, or transoceanic trade.",
+          "bigSixTag": "continuity_change"
+        },
+        {
+          "id": "opt-b",
+          "text": "Because every regional ruler rebuilt Pataliputra into an identical single empire in 150 CE.",
+          "isCorrect": false,
+          "feedback": "Incorrect. Multiple regional powers—Satavahanas, Shakas, Kushans, Chedis, and Sangam kingdoms—thrived simultaneously.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "NCF-C1.4"
+    },
+    {
+      "id": "corr-c7-reorg-02",
+      "prompt": "What do the Heliodorus Pillar at Besnagar and Kushan gold coins together reveal about cross-cultural exchange?",
+      "sourceIds": ["src-c7-reorg-sanchi-guilds"],
+      "claim": "Central Asian and Indo-Greek newcomers adopted Indian scripts, faiths, and artistic motifs.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Foreign envoys and rulers like Heliodorus and Kanishka patronized Indian deities, Buddhist councils, and local Prakrit/Sanskrit inscriptions.",
+          "isCorrect": true,
+          "feedback": "Exact! Cultural exchange flowed vibrantly across Gandhara, Mathura, and central India.",
+          "bigSixTag": "perspective"
+        },
+        {
+          "id": "opt-b",
+          "text": "Indo-Greeks banned Indian languages in Vidisha and Taxila.",
+          "isCorrect": false,
+          "feedback": "Incorrect. Heliodorus wrote his dedication in Prakrit using Brahmi script.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "SEIXAS-PERSPECTIVES"
+    }
+  ]
+}

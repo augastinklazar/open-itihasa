@@ -1,0 +1,194 @@
+{
+  "chapterId": "c12-t09-colonialism-countryside",
+  "sparkHook": "Why did 95% of 1797 Bengal estate auctions secretly stay with the same Raja—and how did the American Civil War trigger debt-bond burnings near Pune?",
+  "eraTag": "1793–1878 CE",
+  "crossLinks": [
+    {
+      "chapterId": "c12-t08-peasants-zamindars-state",
+      "grade": 12,
+      "slug": "peasants-zamindars-and-the-state",
+      "title": "Peasants, Zamindars and the State",
+      "relation": "Contrasts flexible Mughal jama-hasil revenue with rigid British Permanent Settlement and Ryotwari rules."
+    },
+    {
+      "chapterId": "c12-t10-rebels-and-raj",
+      "grade": 12,
+      "slug": "rebels-and-the-raj",
+      "title": "Rebels and the Raj",
+      "relation": "Connects rural revenue dispossession in Bengal and Awadh (1856) with the 1857 uprising."
+    }
+  ],
+  "timeGlitches": [
+    {
+      "id": "c12-cc-tg-01",
+      "statement": "In 1813, British MPs downloaded the 1,002-page Fifth Report via parliamentary telegraph cables from Calcutta.",
+      "glitchToken": "telegraph cables",
+      "correction": "District dispatches and tables sailed by East Indiaman ships to London for the 1813 Select Committee print.",
+      "eraLabel": "1813 CE",
+      "takeaway": "The 1813 Fifth Report compiled 1,002 pages of letters, petitions, and tables shipped from Bengal.",
+      "examFact": "Over 800 pages of the Fifth Report comprised appendices of zamindar petitions and collector reports.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c12-cc-tg-02",
+      "statement": "On 12 May 1875 at Supa, Deccan ryots protested high taxes by erasing sahukar ledgers from cloud spreadsheets.",
+      "glitchToken": "cloud spreadsheets",
+      "correction": "Indebted peasants seized and burned paper account books (bahi khatas) and debt bonds held by village sahukars.",
+      "eraLabel": "1875 CE",
+      "takeaway": "Deccan ryots targeted paper debt bonds (bahi khatas) because written deeds enforced court property seizures.",
+      "examFact": "The 1859 Limitation Law let sahukars roll unpaid interest into inflated new bonds every three years.",
+      "bigSixTag": "cause_consequence"
+    }
+  ],
+  "dominoChains": [
+    {
+      "id": "c12-cc-dc-01",
+      "title": "From US Civil War to Supa Debt Fires",
+      "cause": "1861 US Civil War cuts American cotton exports to Lancashire mills",
+      "catalyst": "Bombay cotton boom collapses in 1865 right as Ryotwari revenue rates surge",
+      "consequence": "Trapped by 3-year Limitation Law bonds, Supa ryots burn bahi khatas in 1875",
+      "distractors": [
+        "Cornwallis introduces Permanent Settlement in Poona in 1875",
+        "Santhals build cotton factories in Dinajpur"
+      ],
+      "takeaway": "Global cotton shocks plus rigid Ryotwari taxes pushed Bombay Deccan peasants into acute debt crisis.",
+      "examFact": "The 1878 Deccan Riots Commission refused to blame state Ryotwari revenue hikes.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c12-cc-dc-02",
+      "title": "The Hoe, the Plough & the 1855 Santhal Hul",
+      "cause": "British officers distrust Paharia shifting cultivation in Rajmahal forests",
+      "catalyst": "Officials demarcate Damin-i-Koh in 1832 for Santhal plough settlements",
+      "consequence": "Soaring colonial taxes and diku moneylender debt spark the 1855–56 Santhal Hul",
+      "distractors": [
+        "Paharias buy Lancashire steam looms in 1832",
+        "Santhals peacefully surrender all land to zamindars without protest"
+      ],
+      "takeaway": "Colonial forest clearance initially promoted Santhal settlers before heavy taxation provoked the 1855 Hul.",
+      "examFact": "Following the Hul, Britain created Santhal Pargana (~5,500 sq miles) under special regulations.",
+      "bigSixTag": "cause_consequence"
+    }
+  ],
+  "meanwhileWorld": [
+    {
+      "id": "c12-cc-mw-01",
+      "anchorTitle": "Permanent Settlement Enacted in Bengal",
+      "anchorYearLabel": "1793 CE",
+      "anchorRegion": "Bengal Presidency, India",
+      "prompt": "In 1793 CE, as Lord Cornwallis fixed Bengal zamindari taxes, what transformed France?",
+      "contemporaryMatch": "The French Revolution abolished feudal dues and established the First French Republic",
+      "distractors": [
+        "Abu'l Fazl completed the Ain-i-Akbari in Lahore",
+        "Gandhi led the Dandi Salt March",
+        "Colin Mackenzie retired from Hampi in 1920"
+      ],
+      "takeaway": "Cornwallis's conservative landed-property experiment in Bengal unfolded during Europe's revolutionary 1790s.",
+      "examFact": "Cornwallis sought loyal gentlemanly improving landlords modelled on British Whig estates.",
+      "bigSixTag": "continuity_change"
+    },
+    {
+      "id": "c12-cc-mw-02",
+      "anchorTitle": "Deccan Riots Commission Report Submitted",
+      "anchorYearLabel": "1878 CE",
+      "anchorRegion": "Bombay & Westminster",
+      "prompt": "In 1878 CE, the year Parliament received the Deccan Riots Report, what press law passed in India?",
+      "contemporaryMatch": "Viceroy Lord Lytton enacted the Vernacular Press Act curbing Indian-language newspapers",
+      "distractors": [
+        "Akbar introduced Todar Mal's Dahsala system",
+        "Guru Arjan compiled the Adi Granth at Amritsar",
+        "Babur fought at Panipat"
+      ],
+      "takeaway": "The late 1870s paired harsh famine and agrarian unrest with tighter colonial press censorship.",
+      "examFact": "The Deccan Agriculturists' Relief Act (1879) followed the 1878 Commission Report.",
+      "bigSixTag": "continuity_change"
+    }
+  ],
+  "broadsheetForges": [
+    {
+      "id": "c12-cc-bf-01",
+      "prompt": "Assemble the 1797 Burdwan Revenue Collectorate audit.",
+      "correctHeadline": "Burdwan Auctions Reveal Benami Repurchases and Rising Jotedar Clout",
+      "correctLocation": "Burdwan & Dinajpur, Bengal",
+      "correctQuote": "Ninety-five percent of Sunset Law lots returned quietly to Raja agents.",
+      "headlineDistractors": [
+        "Prayaga Prashasti Carved on Allahabad Pillar",
+        "Abdur Razzaq Surveys Seven Hampi Walls"
+      ],
+      "locationDistractors": [
+        "Supa, Poona District",
+        "Taxila, Uttarapatha"
+      ],
+      "quoteDistractors": [
+        "Dawa runners carried brass bells every third of a mile.",
+        "Chert weights scaled binary up to 12,800."
+      ],
+      "takeaway": "District auction records exposed how Bengal zamindars adapted behind the Fifth Report's alarmist prose.",
+      "examFact": "Jotedars in North Bengal actively encouraged ryots to delay rent payments to zamindars.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c12-cc-bf-02",
+      "prompt": "Assemble the May 1875 Supa inquiry digest.",
+      "correctHeadline": "Indebted Deccan Ryots Burn Bahi Khatas After Cotton Bust",
+      "correctLocation": "Supa, Poona District (Bombay Presidency)",
+      "correctQuote": "Post-1865 cotton crash and rigid Ryotwari revenue drove peasants to target debt bonds.",
+      "headlineDistractors": [
+        "BORI Completes Mahabharata Critical Edition",
+        "Adi Granth Installed in Amritsar"
+      ],
+      "locationDistractors": [
+        "Amritsar, Punjab",
+        "Sanchi, Bhopal State"
+      ],
+      "quoteDistractors": [
+        "Polaj fields yielded crops every season without fallow.",
+        "Plaster casts guarded Sanchi stone gateways."
+      ],
+      "takeaway": "Ryots targeted specific written debt bonds rather than looting indiscriminately—a disciplined protest against legal traps.",
+      "examFact": "After Supa (12 May 1875), protests spread to over 30 villages across Poona and Ahmednagar.",
+      "bigSixTag": "cause_consequence"
+    }
+  ],
+  "dilemmaCards": [
+    {
+      "id": "c12-cc-dil-01",
+      "roleTitle": "Parliamentary Historian (1813 Fifth Report)",
+      "scenario": "You read dramatic Fifth Report pages claiming old Bengal zamindars collapsed completely, yet district rent rolls show rich jotedars and benami deals.",
+      "leftChoice": "Cross-check Westminster political bias against Burdwan and Dinajpur records",
+      "rightChoice": "Repeat Parliamentary criticisms uncritically as complete rural reality",
+      "leftEffects": { "legitimacy": 18, "treasury": 0, "stability": 15 },
+      "rightEffects": { "legitimacy": -16, "treasury": 0, "stability": -14 },
+      "historicalPath": "left",
+      "takeaway": "Official reports preserve rich detail yet must be read alongside the political battles that produced them.",
+      "examFact": "Free-trade critics used the Fifth Report in 1813 to end the East India Company's Indian trade monopoly.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c12-cc-dil-02",
+      "roleTitle": "Rajmahal Surveyor (1811)",
+      "scenario": "Paharia villagers greet your survey team with fear, while Company bosses want forests cleared for taxable plough agriculture.",
+      "leftChoice": "Document Paharia forest livelihoods fairly while noting how Company revenue goals shaped your lens",
+      "rightChoice": "Dismiss all forest dwellers as lazy obstacles to Company profit",
+      "leftEffects": { "legitimacy": 16, "treasury": 0, "stability": 14 },
+      "rightEffects": { "legitimacy": -16, "treasury": 8, "stability": -14 },
+      "historicalPath": "left",
+      "takeaway": "Buchanan-Hamilton's detailed journals still reflect the Company's commercial bias against forest mobility.",
+      "examFact": "Augustus Cleveland earlier tried a pacification pension policy in the 1780s before Damin-i-Koh.",
+      "bigSixTag": "perspective"
+    },
+    {
+      "id": "c12-cc-dil-03",
+      "roleTitle": "1878 Deccan Commission Analyst",
+      "scenario": "Ryotwari taxes jumped 50–100% right after cotton prices crashed, yet senior officials pressure your report to blame only sahukar moneylenders.",
+      "leftChoice": "Blame private moneylenders solely to shield colonial tax rates from critique",
+      "rightChoice": "Expose both Limitation Law bond tricks and rigid state Ryotwari revenue hikes",
+      "leftEffects": { "legitimacy": -18, "treasury": 10, "stability": -14 },
+      "rightEffects": { "legitimacy": 18, "treasury": -4, "stability": 15 },
+      "historicalPath": "right",
+      "takeaway": "Official colonial commissions often shielded state revenue policy by blaming local intermediaries.",
+      "examFact": "The 1878 Commission explicitly denied that government revenue demand caused the 1875 riots.",
+      "bigSixTag": "evidence"
+    }
+  ]
+}

@@ -26,6 +26,7 @@ path = [
   "content/daily/**",
   "assets/media/**",
   "README.md",
+  "DESIGN_REFERENCES.md",
   "CONTENT_POLICY.md",
   "CONTRIBUTING.md",
   "PRIVACY.md",

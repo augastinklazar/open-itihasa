@@ -1,0 +1,100 @@
+{
+  "chapterId": "c10-ch04-age-of-industrialisation",
+  "events": [
+    {
+      "id": "ev-ind-1700-1721",
+      "year": 1721,
+      "yearLabel": "1700 & 1721 CE",
+      "title": "British Calico Acts Restrict Indian Cloth",
+      "summary": "Parliament prohibits dyed and printed Indian cottons in England to protect domestic wool and silk manufacturers.",
+      "region": "Britain & India",
+      "bigSix": ["cause_consequence", "evidence"],
+      "plateId": "calico-weaver-loom"
+    },
+    {
+      "id": "ev-ind-1764",
+      "year": 1764,
+      "yearLabel": "1764 CE",
+      "title": "James Hargreaves Invents the Spinning Jenny",
+      "summary": "Multi-spindle spinning frame speeds up yarn production dramatically, triggering protests from hand-spinners.",
+      "region": "Lancashire, Britain",
+      "bigSix": ["cause_consequence", "perspective"]
+    },
+    {
+      "id": "ev-ind-1765",
+      "year": 1765,
+      "yearLabel": "1765 CE",
+      "title": "Company Gomasthas Oversee Bengal Weavers",
+      "summary": "After acquiring Bengal Diwani rights, the East India Company enforces monopoly advances through paid gomasthas.",
+      "region": "Bengal",
+      "bigSix": ["cause_consequence", "perspective"]
+    },
+    {
+      "id": "ev-ind-1781",
+      "year": 1781,
+      "yearLabel": "1781 CE",
+      "title": "James Watt's Rotary Steam Engine Patent",
+      "summary": "Watt improves Newcomen's steam engine, freeing factories from riverbanks—though adoption remained gradual into the 1840s.",
+      "region": "Britain",
+      "bigSix": ["continuity_change", "evidence"]
+    },
+    {
+      "id": "ev-ind-1854",
+      "year": 1854,
+      "yearLabel": "July 1854",
+      "title": "First Indian Cotton Mill Opens in Bombay",
+      "summary": "Cowasjee Nanabhoy Davar launches the Bombay Spinning and Weaving Company, followed by Ahmedabad (1861) and Bengal jute mills (1855).",
+      "region": "Western India",
+      "bigSix": ["significance", "continuity_change"]
+    },
+    {
+      "id": "ev-ind-1914",
+      "year": 1914,
+      "yearLabel": "1914–1918 CE",
+      "title": "Wartime Demand Expands Indian Factories",
+      "summary": "With British mills diverted to war production, Indian factories supply jute bags, army uniforms, tents, and boots.",
+      "region": "Pan-India",
+      "bigSix": ["cause_consequence", "significance"]
+    }
+  ],
+  "motifMatches": [
+    {
+      "id": "mm-ind-01",
+      "prompt": "Match the 18th-century role or invention to its industrial impact",
+      "leftItem": "Spinning Jenny (1764)",
+      "rightItem": "Enabled one worker to turn multiple spindles simultaneously, multiplying yarn output",
+      "eraLabel": "1764 CE",
+      "explanation": "Women who depended on hand-spinning initially opposed the Spinning Jenny over fears of losing income."
+    },
+    {
+      "id": "mm-ind-02",
+      "prompt": "Match the colonial intermediary to their workplace role",
+      "leftItem": "Jobber (Sardar / Mistri)",
+      "rightItem": "Trusted older factory hand who recruited village migrants and arranged rooms and credit",
+      "eraLabel": "1860–1930 CE",
+      "explanation": "Indian mill owners relied on jobbers to recruit workers from Ratnagiri, Kanpur, and rural districts."
+    }
+  ],
+  "continuityCards": [
+    {
+      "id": "cc-ind-01",
+      "theme": "Coexistence of Hand-Labour and Steam",
+      "statement": "Both in Victorian Britain and 20th-century India, hand artisans adapted alongside mechanised factories rather than disappearing overnight.",
+      "classification": "continuity",
+      "periodStart": "1760 CE",
+      "periodEnd": "1940 CE",
+      "evidence": "Handloom weavers adopted fly shuttles to craft coarse cloth and bordered saris mills could not replicate cheaply.",
+      "bigSix": "continuity_change"
+    },
+    {
+      "id": "cc-ind-02",
+      "theme": "From Textile Exporter to Importer—and Back",
+      "statement": "India shifted from the world's leading fine cotton exporter (pre-1750) to importing Manchester cloth (1850s), before rebuilding domestic mills.",
+      "classification": "change",
+      "periodStart": "1750 CE",
+      "periodEnd": "1920 CE",
+      "evidence": "Piece-goods share of Indian exports fell sharply after 1810, then Bombay, Ahmedabad, and WWI demand revived Indian mills.",
+      "bigSix": "cause_consequence"
+    }
+  ]
+}

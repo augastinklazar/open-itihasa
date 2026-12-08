@@ -30,6 +30,22 @@ plateIds:
   - harappan-unicorn-seal
   - lothal-dockyard-plan
   - dholavira-reservoirs
+citations:
+  - title: "Dholavira: a Harappan City (World Heritage Site No. 1645)"
+    authorOrBody: "UNESCO World Heritage Centre / Archaeological Survey of India"
+    archiveOrPublisher: "UNESCO"
+    yearOrEdition: "2021"
+    url: "https://whc.unesco.org/en/list/1645/"
+  - title: "Mohenjo-daro and the Indus Civilization"
+    authorOrBody: "Sir John Marshall (ed.)"
+    archiveOrPublisher: "Archaeological Survey of India / Arthur Probsthain"
+    yearOrEdition: "1931"
+    url: "https://asi.nic.in/"
+  - title: "Lothal: A Harappan Port Town (1955–62), Memoirs of the ASI No. 78"
+    authorOrBody: "S. R. Rao"
+    archiveOrPublisher: "Archaeological Survey of India"
+    yearOrEdition: "1979"
+    url: "https://asi.nic.in/"
 estimatedMinutes: 35
 examTags:
   - NCF-SE-2026

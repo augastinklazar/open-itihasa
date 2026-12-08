@@ -1,0 +1,464 @@
+{
+  "chapterId": "c6-ch08-unity-in-diversity",
+  "version": "2026-27.4",
+  "crossChapterLinks": [
+    {
+      "chapterId": "c6-ch07-cultural-roots",
+      "grade": 6,
+      "slug": "indias-cultural-roots",
+      "title": "India's Cultural Roots",
+      "relation": "Traces the ancient philosophical pluralism behind India's diverse regional heritage."
+    },
+    {
+      "chapterId": "c8-p1-ch03-rise-of-marathas",
+      "grade": 8,
+      "slug": "rise-of-the-marathas",
+      "title": "The Rise of the Marathas",
+      "relation": "Shows how regional languages and devotional poetry nourished local civic pride."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c6-ud-lesson-0",
+      "chapterId": "c6-ch08-unity-in-diversity",
+      "grade": 6,
+      "slug": "unity-in-diversity",
+      "lessonIndex": 0,
+      "kind": "concept",
+      "title": "Grains, Spices & Harvest Calendars",
+      "subtitle": "How shared staples and mid-January festivals link every region of India",
+      "durationMin": 5,
+      "anchor": {
+        "eraLabel": "Ancient to Present",
+        "region": "All Regions of India",
+        "yearsAgoLabel": "Living agricultural heritage",
+        "hookQuestion": "Why do kitchens from Ladakh to Kerala share turmeric, pulses, and rice—yet cook completely different dishes?"
+      },
+      "blocks": [
+        {
+          "id": "c6-ud-l0-b1",
+          "kind": "story-beat",
+          "heading": "Shared Pantry, Local Kitchens",
+          "body": "Travel across India and every region surprises your palate. Yet beneath that variety sit shared staple grains—rice, wheat, and hardy millets like bajra, jowar, and ragi—alongside pulses, turmeric, ginger, and black pepper traded across hills, plains, and coasts for millennia.",
+          "glossaryTerms": [],
+          "audioNarration": "Travel across India and every region surprises your palate. Yet beneath that variety sit shared staple grains—rice, wheat, and hardy millets like bajra, jowar, and ragi—alongside pulses, turmeric, ginger, and black pepper traded across hills, plains, and coasts for millennia."
+        },
+        {
+          "id": "c6-ud-l0-b2",
+          "kind": "story-beat",
+          "heading": "One Sun, Many Harvest Songs",
+          "body": "Every mid-January, communities across India celebrate the same seasonal turn. Farmers in Tamil Nadu boil sweet Pongal rice; families in Punjab light Lohri bonfires; Assam feasts at Magh Bihu; Gujarat fills skies with Uttarayan kites; and northern plains mark Makara Sankranti.",
+          "glossaryTerms": [],
+          "audioNarration": "Every mid-January, communities across India celebrate the same seasonal turn. Farmers in Tamil Nadu boil sweet Pongal rice; families in Punjab light Lohri bonfires; Assam feasts at Magh Bihu; Gujarat fills skies with Uttarayan kites; and northern plains mark Makara Sankranti."
+        },
+        {
+          "id": "c6-ud-l0-flow1",
+          "kind": "cause-flow",
+          "title": "How Climate Shapes Diversity Within Unity",
+          "steps": [
+            {
+              "stage": "Cause",
+              "label": "Varied monsoon & soil zones",
+              "detail": "Coastal deltas, dry plateaus, and river floodplains favour different crops and spices."
+            },
+            {
+              "stage": "Turning Point",
+              "label": "Shared seasonal calendars & trade",
+              "detail": "Communities track common solar harvests while exchanging pepper, cardamom, salt, and grains."
+            },
+            {
+              "stage": "Outcome",
+              "label": "Many in the One",
+              "detail": "Distinct regional cuisines and harvest celebrations flourish atop shared agricultural roots."
+            }
+          ]
+        },
+        {
+          "id": "c6-ud-l0-qc1",
+          "kind": "quick-check",
+          "question": "What do Makara Sankranti, Pongal, Lohri, Magh Bihu, and Uttarayan have in common?",
+          "options": [
+            "They are regional celebrations of the same mid-January harvest and solar transition",
+            "They all celebrate the exact same single coastal monsoon storm in July",
+            "They began only after railways opened in 1853"
+          ],
+          "answer": "They are regional celebrations of the same mid-January harvest and solar transition",
+          "encouragingFeedback": "Spot on! One seasonal milestone inspires rich regional foods, songs, and traditions.",
+          "examPrecisionNote": "Millets (jowar, bajra, ragi), rice, wheat, pulses, and spices form India's shared foundational food web."
+        }
+      ],
+      "retentionPrompt": "Compare regional harvests and take the festival calendar decision.",
+      "retentionCards": [
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c6-ud-dil-02"
+        },
+        {
+          "type": "bias-decoder",
+          "cardId": "corr-c6-ud-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c6-ud-l0-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Shared staples—rice, wheat, millets, pulses, and spices—adapt into distinct regional cuisines.",
+          "Mid-January harvest festivals (Pongal, Lohri, Magh Bihu, Uttarayan, Makara Sankranti) unite diverse states.",
+          "Ecological variation creates cultural richness rather than division."
+        ],
+        "examPrecisionNote": "NCERT Key: 'Many in the One' captures how shared Indian themes express themselves through vibrant local diversity."
+      }
+    },
+    {
+      "id": "c6-ud-lesson-1",
+      "chapterId": "c6-ch08-unity-in-diversity",
+      "grade": 6,
+      "slug": "unity-in-diversity",
+      "lessonIndex": 1,
+      "kind": "concept",
+      "title": "Pit Looms, Natural Dyes & Unstitched Cloth",
+      "subtitle": "From Coromandel chintz and Banarasi silk to Patola and Muga",
+      "durationMin": 5,
+      "anchor": {
+        "eraLabel": "17th–21st Century CE",
+        "region": "Coromandel, Gujarat, Varanasi, Tamil Nadu & Assam",
+        "yearsAgoLabel": "Craft traditions across centuries",
+        "hookQuestion": "How did one simple idea—an unstitched handwoven cloth—produce dozens of distinct regional weaves?"
+      },
+      "blocks": [
+        {
+          "id": "c6-ud-l1-b1",
+          "kind": "story-beat",
+          "heading": "One Loom, A Hundred Patterns",
+          "body": "Long before sewing machines, Indians turned unstitched woven cloth—saris and dhotis—into an art form. Weavers sat at sunken ground pit looms where cool earth kept fine cotton threads supple, crafting Banarasi brocade, Kanjeevaram silk, golden Assam Muga, Gujarat Patola, and Coromandel chintz.",
+          "glossaryTerms": ["Calico Acts"],
+          "audioNarration": "Long before sewing machines, Indians turned unstitched woven cloth—saris and dhotis—into an art form. Weavers sat at sunken ground pit looms where cool earth kept fine cotton threads supple, crafting Banarasi brocade, Kanjeevaram silk, golden Assam Muga, Gujarat Patola, and Coromandel chintz."
+        },
+        {
+          "id": "c6-ud-l1-lens1",
+          "kind": "artifact-lens",
+          "title": "Inspect a Ground Pit Loom & Mordant-Dyed Chintz",
+          "plateId": "calico-weaver-loom",
+          "intro": "Tap the earthen treadle pit and Coromandel floral swatch to see why Indian handlooms led global textile trade.",
+          "pins": [
+            {
+              "id": "pin-ud-pit",
+              "x": 230,
+              "y": 380,
+              "label": "Humidity-Control Treadle Pit",
+              "insight": "Digging the treadle pit into earthen floors kept cotton yarns naturally humid and elastic in hot weather.",
+              "examNote": "Pit looms were adapted locally across Bengal, Andhra, Tamil Nadu, and Uttar Pradesh."
+            },
+            {
+              "id": "pin-ud-chintz",
+              "x": 585,
+              "y": 240,
+              "label": "Washfast Madder & Indigo Chintz",
+              "insight": "Alum and iron mordants locked bright madder reds and indigo blues permanently into cotton fibres.",
+              "examNote": "Global craze for Indian chintz led England to pass the 1700 and 1721 Calico Acts."
+            }
+          ]
+        },
+        {
+          "id": "c6-ud-l1-map1",
+          "kind": "map-story",
+          "title": "India's Handloom & Cultural Clusters",
+          "basemap": "india-soi-verified",
+          "intro": "Explore handloom and festival centres across the verified Survey of India map.",
+          "layers": [
+            {
+              "id": "ud-hubs",
+              "label": "Craft & Heritage Clusters",
+              "caption": "From Patan and Varanasi to Sualkuchi, Masulipatnam, and Kanchipuram, every region enriched India's craft map.",
+              "showRivers": true,
+              "showRelief": false,
+              "showPoints": true,
+              "showRoutes": false,
+              "showSoiOverlay": true
+            },
+            {
+              "id": "ud-network",
+              "label": "Exchange Spine",
+              "caption": "Merchants carried dyes, raw silk, spices, and regional stories between coastal and river hubs.",
+              "showRivers": true,
+              "showRelief": false,
+              "showPoints": true,
+              "showRoutes": true,
+              "showSoiOverlay": true
+            }
+          ],
+          "points": [
+            {
+              "id": "mp-ud-varanasi",
+              "name": "Varanasi (Banarasi Brocade)",
+              "lat": 25.3176,
+              "lon": 82.9739,
+              "category": "trade_hub",
+              "era": "Historic to Modern",
+              "year": 1600,
+              "description": "Renowned handloom hub for Banarasi silk brocades and literary heritage.",
+              "plateId": "calico-weaver-loom",
+              "significance": "Anchors Ganga-plain weaving craft."
+            },
+            {
+              "id": "mp-ud-masulipatnam",
+              "name": "Masulipatnam (Chintz)",
+              "lat": 16.1875,
+              "lon": 81.1389,
+              "category": "port",
+              "era": "17th–19th Century",
+              "year": 1700,
+              "description": "Coromandel port famous for Kalamkari and mordant-dyed cotton chintz.",
+              "plateId": "calico-weaver-loom",
+              "significance": "Global symbol of Indian natural dye mastery."
+            },
+            {
+              "id": "mp-ud-sualkuchi",
+              "name": "Sualkuchi (Assam Muga)",
+              "lat": 26.1667,
+              "lon": 91.5667,
+              "category": "trade_hub",
+              "era": "Medieval to Modern",
+              "year": 1500,
+              "description": "Brahmaputra valley centre of golden Muga silk and Magh Bihu.",
+              "significance": "Showcases northeastern biodiversity and weaving."
+            },
+            {
+              "id": "mp-ud-patan",
+              "name": "Patan (Gujarat Patola)",
+              "lat": 23.8493,
+              "lon": 72.1266,
+              "category": "trade_hub",
+              "era": "Medieval to Modern",
+              "year": 1400,
+              "description": "Home of double-ikat Patola silk, Bandhani, and Uttarayan celebrations.",
+              "plateId": "calico-weaver-loom",
+              "significance": "Precision resist-dyeing geometry."
+            },
+            {
+              "id": "mp-ud-kanchipuram",
+              "name": "Kanchipuram (Tamilakam)",
+              "lat": 12.8342,
+              "lon": 79.7036,
+              "category": "settlement",
+              "era": "Ancient to Modern",
+              "year": 1150,
+              "description": "Southern weaving centre and home to Tamil epic & Pongal traditions.",
+              "significance": "Anchors South Indian silk and literary craft."
+            }
+          ],
+          "routes": [
+            {
+              "id": "rt-ud-craft-network",
+              "name": "Pan-Indian Craft & Story Network",
+              "kind": "overland",
+              "coordinates": [
+                [72.1266, 23.8493],
+                [82.9739, 25.3176],
+                [91.5667, 26.1667],
+                [81.1389, 16.1875],
+                [79.7036, 12.8342]
+              ],
+              "era": "Ancient to Modern",
+              "commodities": ["Handlooms", "Spices", "Epics"],
+              "description": "Cross-regional craft exchange."
+            }
+          ]
+        },
+        {
+          "id": "c6-ud-l1-qc1",
+          "kind": "quick-check",
+          "question": "What made Indian Coromandel chintz so sought-after worldwide in the 17th century?",
+          "options": [
+            "Madder and indigo mordant dyeing kept bright floral cotton colours washfast in water",
+            "It was woven from synthetic nylon spun in steam factories",
+            "It could only be worn once before dissolving"
+          ],
+          "answer": "Madder and indigo mordant dyeing kept bright floral cotton colours washfast in water",
+          "encouragingFeedback": "Exactly! Mordant dye chemistry made Indian textiles brighter and longer-lasting than European woollens.",
+          "examPrecisionNote": "England passed the Calico Acts (1700, 1721) specifically to restrict popular Indian printed cottons."
+        }
+      ],
+      "retentionPrompt": "Catch a textile anachronism and rebuild the craft diversity chain.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c6-ud-tg-01"
+        },
+        {
+          "type": "domino-chain",
+          "cardId": "c6-ud-dc-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c6-ud-l1-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Unstitched cloth like the sari and dhoti connects regions through diverse weaves and draping styles.",
+          "Ground pit looms and natural mordant dyeing powered India's global handloom reputation.",
+          "Regional clusters—from Patan and Banaras to Sualkuchi and Kanchipuram—thrived on local materials."
+        ],
+        "examPrecisionNote": "UPSC / NCERT Key: Indian chintz sparked European import-substitution bans (1700/1721 Calico Acts)."
+      }
+    },
+    {
+      "id": "c6-ud-lesson-2",
+      "chapterId": "c6-ch08-unity-in-diversity",
+      "grade": 6,
+      "slug": "unity-in-diversity",
+      "lessonIndex": 2,
+      "kind": "concept",
+      "title": "Fables, Epics & Regional Voices",
+      "subtitle": "How the Panchatantra, Ramayana, and Mahabharata spoke every local tongue",
+      "durationMin": 5,
+      "anchor": {
+        "eraLabel": "c. 200 BCE – 18th Century CE",
+        "region": "Pan-Indian Literary Landscape",
+        "yearsAgoLabel": "Over 2,000 years of storytelling",
+        "hookQuestion": "How did the same fables and epics become deeply local treasures in Tamil, Bengali, Kannada, and Awadhi?"
+      },
+      "blocks": [
+        {
+          "id": "c6-ud-l2-b1",
+          "kind": "story-beat",
+          "heading": "Travelling Stories That Put Down Roots",
+          "body": "Ancient stories crossed mountains and rivers effortlessly. Animal fables of the Panchatantra were retold across Indian tongues and translated into fifty global languages. Meanwhile, Kambar in Tamil, Krittivas in Bengali, Pampa in Kannada, and Tulsidas in Awadhi gave shared epics vivid local voice.",
+          "glossaryTerms": [],
+          "audioNarration": "Ancient stories crossed mountains and rivers effortlessly. Animal fables of the Panchatantra were retold across Indian tongues and translated into fifty global languages. Meanwhile, Kambar in Tamil, Krittivas in Bengali, Pampa in Kannada, and Tulsidas in Awadhi gave shared epics vivid local voice."
+        },
+        {
+          "id": "c6-ud-l2-lens1",
+          "kind": "artifact-lens",
+          "title": "See Visual Storytelling Across Language Borders",
+          "plateId": "sanchi-torana",
+          "intro": "Tap Sanchi's carved story bands and donor pillars to see how visual narratives united pilgrims from distant regions.",
+          "pins": [
+            {
+              "id": "pin-ud-frieze",
+              "x": 400,
+              "y": 245,
+              "label": "Carved Narrative Friezes",
+              "insight": "Moral stories carved in stone could be understood by visitors regardless of which spoken language they brought from home.",
+              "examNote": "Jataka tales share motifs with Panchatantra fables."
+            },
+            {
+              "id": "pin-ud-donors",
+              "x": 275,
+              "y": 330,
+              "label": "Pan-Regional Pilgrims & Guilds",
+              "insight": "Donor labels record travellers from Malwa, the Deccan, and north India sharing one monument.",
+              "examNote": "Visual art reinforced oral and literary story networks."
+            }
+          ]
+        },
+        {
+          "id": "c6-ud-l2-qc1",
+          "kind": "quick-check",
+          "question": "Why did poets like Kambar (Tamil) and Tulsidas (Awadhi) compose epics in regional spoken languages?",
+          "options": [
+            "So ordinary villagers and local communities could sing and understand shared stories in their mother tongues",
+            "Because Sanskrit manuscripts were banned in South India",
+            "To hide the stories from travelling merchants"
+          ],
+          "answer": "So ordinary villagers and local communities could sing and understand shared stories in their mother tongues",
+          "encouragingFeedback": "Spot on! Vernacular retellings brought shared characters into everyday village courtyards.",
+          "examPrecisionNote": "Sahitya Akademi documents hundreds of regional, folk, and tribal Ramayana and Mahabharata traditions."
+        }
+      ],
+      "retentionPrompt": "Compare the Panchatantra's global journey and assemble the epic heritage dispatch.",
+      "retentionCards": [
+        {
+          "type": "meanwhile-world",
+          "cardId": "c6-ud-mw-01"
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c6-ud-bf-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c6-ud-l2-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Panchatantra animal fables spread across Indian languages and into 50+ global languages.",
+          "Kamba Ramayanam, Krittivasi Ramayana, Pampa Bharata, and Ramcharitmanas localized shared epics.",
+          "Tribal and folk communities preserved their own distinctive songs and versions of epic heritage."
+        ],
+        "examPrecisionNote": "CUET Key: Panchatantra was translated into Middle Persian (Pahlavi) as Kalila wa Dimna in the 6th century CE."
+      }
+    },
+    {
+      "id": "c6-ud-lesson-3",
+      "chapterId": "c6-ch08-unity-in-diversity",
+      "grade": 6,
+      "slug": "unity-in-diversity",
+      "lessonIndex": 3,
+      "kind": "synthesis",
+      "title": "Chapter Synthesis Lab: Many in the One",
+      "subtitle": "How food, textiles, festivals, and epics weave one living tapestry",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "Ancient to Present",
+        "region": "All Regions of India",
+        "yearsAgoLabel": "Living heritage today",
+        "hookQuestion": "Why does diversity strengthen—rather than weaken—India's cultural unity?"
+      },
+      "blocks": [
+        {
+          "id": "c6-ud-l3-b1",
+          "kind": "story-beat",
+          "heading": "A Tapestry, Not a Blank Sheet",
+          "body": "Unity in India never meant forcing every town to eat one meal, wear one weave, or speak one tongue. Just as pit-loom threads cross warp and weft to make strong fabric, shared grains, harvest rhythms, handlooms, and travelling epics weave many regional voices into one heritage.",
+          "glossaryTerms": [],
+          "audioNarration": "Unity in India never meant forcing every town to eat one meal, wear one weave, or speak one tongue. Just as pit-loom threads cross warp and weft to make strong fabric, shared grains, harvest rhythms, handlooms, and travelling epics weave many regional voices into one heritage."
+        },
+        {
+          "id": "c6-ud-l3-qc1",
+          "kind": "quick-check",
+          "question": "Which metaphor best summarizes 'Unity in Diversity' in Indian history?",
+          "options": [
+            "A handwoven cloth where distinct regional threads interlace to form one strong fabric",
+            "An empty sheet where every regional variation is erased",
+            "Isolated islands that never exchanged crops, fabrics, or stories"
+          ],
+          "answer": "A handwoven cloth where distinct regional threads interlace to form one strong fabric",
+          "encouragingFeedback": "Well said! Shared roots and mutual exchange tie distinct regional crafts and languages together.",
+          "examPrecisionNote": "Review how Class 6 Themes B and C move from deep time and Bharata's geography to cultural roots and living diversity."
+        }
+      ],
+      "retentionPrompt": "Take the archivist's preservation choice, test epic adaptation, and pinpoint Assam's Muga silk hub.",
+      "retentionCards": [
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c6-ud-dil-03"
+        },
+        {
+          "type": "bias-decoder",
+          "cardId": "corr-c6-ud-02"
+        },
+        {
+          "type": "route-weaver",
+          "customCard": {
+            "prompt": "Pinpoint Sualkuchi in Assam's Brahmaputra Valley, famed for golden Muga silk and Magh Bihu.",
+            "basemap": "india-soi-verified",
+            "mode": "pinpoint",
+            "targetPointId": "mp-ud-sualkuchi",
+            "toleranceKm": 160,
+            "takeaway": "Sualkuchi in Assam anchors India's unique golden Muga silk and Magh Bihu harvest traditions.",
+            "examFact": "Assam is home to rare wild golden Muga silk alongside vibrant Bihu agricultural festivals."
+          }
+        }
+      ],
+      "takeaway": {
+        "id": "c6-ud-l3-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Shared staple grains, spices, and mid-January solar harvests link India's diverse ecological zones.",
+          "Pit-loom handlooms and natural dyes turn shared unstitched garments into dozens of regional art forms.",
+          "Regional epic retellings and Panchatantra fables prove diversity enriches a shared cultural fabric."
+        ],
+        "examPrecisionNote": "Cross-Chapter Link: Ready for Class 7—discover how 16 Mahajanapadas and cities emerged across these regional landscapes."
+      }
+    }
+  ]
+}

@@ -55,8 +55,8 @@
     letter-spacing: 0.01em;
     cursor: pointer;
     user-select: none;
-    transition: transform 150ms var(--ease-out-quint), box-shadow 150ms var(--ease-out-quint),
-      background-color 150ms var(--ease-out-quint), border-color 150ms var(--ease-out-quint);
+    transition: transform 240ms var(--ease-spring-spatial), box-shadow var(--transition-fast),
+      background-color var(--transition-fast), border-color var(--transition-fast);
   }
 
   .oi-btn-sm {

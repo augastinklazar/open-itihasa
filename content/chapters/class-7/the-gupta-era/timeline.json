@@ -1,0 +1,95 @@
+{
+  "chapterId": "c7-p1-ch07-gupta-era",
+  "events": [
+    {
+      "id": "ev-gp-chandragupta1",
+      "year": 319,
+      "yearLabel": "319–335 CE",
+      "title": "Chandragupta I Launches the Gupta Era",
+      "summary": "Marriage alliance with the Lichchhavis strengthens Magadha; the Gupta calendar era begins in 319–320 CE.",
+      "region": "Middle Ganga Plain",
+      "bigSix": ["significance"],
+      "plateId": "nalanda-gupta-coin"
+    },
+    {
+      "id": "ev-gp-samudragupta",
+      "year": 335,
+      "yearLabel": "c. 335–375 CE",
+      "title": "Samudragupta & Prayaga Prashasti",
+      "summary": "Harishena inscribes Samudragupta's northern conquests and southern tributary diplomacy on the Allahabad Pillar.",
+      "region": "Prayaga & Subcontinent",
+      "bigSix": ["evidence", "perspective"],
+      "plateId": "ashoka-rock-edict"
+    },
+    {
+      "id": "ev-gp-faxian",
+      "year": 399,
+      "yearLabel": "399–414 CE",
+      "title": "Chandragupta II, Mehrauli Pillar & Faxian's Visit",
+      "summary": "Chinese monk Faxian observes safe travel, charitable hospitals in Pataliputra, and thriving towns under Chandragupta II.",
+      "region": "Delhi, Malwa & Magadha",
+      "bigSix": ["evidence", "continuity_change"]
+    },
+    {
+      "id": "ev-gp-nalanda",
+      "year": 427,
+      "yearLabel": "c. 427 CE",
+      "title": "Kumaragupta I Endows Nalanda Mahavihara",
+      "summary": "Nalanda begins expanding into a vast residential centre of Buddhist and secular scholarship.",
+      "region": "Nalanda, Bihar",
+      "bigSix": ["significance"],
+      "plateId": "nalanda-gupta-coin"
+    },
+    {
+      "id": "ev-gp-aryabhata",
+      "year": 499,
+      "yearLabel": "499 CE",
+      "title": "Aryabhata Completes the Aryabhatiya",
+      "summary": "At age 23 in Kusumapura, Aryabhata explains Earth's axial rotation, shadow-based eclipses, and decimal place-value math.",
+      "region": "Kusumapura (Pataliputra)",
+      "bigSix": ["significance", "cause_consequence"]
+    }
+  ],
+  "motifMatches": [
+    {
+      "id": "mm-gp-01",
+      "prompt": "Match the Gupta-era scholar or poet to their landmark achievement",
+      "leftItem": "Aryabhata (499 CE)",
+      "rightItem": "Explained Earth's daily rotation and geometric cause of eclipses in the Aryabhatiya",
+      "eraLabel": "Late 5th Century CE",
+      "explanation": "Aryabhata also computed pi closely and laid foundations for trigonometry and decimal algebra.",
+      "plateId": "nalanda-gupta-coin"
+    },
+    {
+      "id": "mm-gp-02",
+      "prompt": "Match the Gupta monument or record to its primary historical clue",
+      "leftItem": "Prayaga Prashasti (Allahabad Pillar)",
+      "rightItem": "Harishena's Sanskrit record of Samudragupta's northern & southern policies",
+      "eraLabel": "c. 360 CE",
+      "explanation": "Carved beneath Ashoka's older Prakrit edicts, it distinguishes direct northern rule from southern capture-and-release diplomacy.",
+      "plateId": "ashoka-rock-edict"
+    }
+  ],
+  "continuityCards": [
+    {
+      "id": "cc-gp-01",
+      "theme": "Evolution of the Brahmi Script",
+      "statement": "Mauryan Brahmi strokes evolved into rounded, ornamental Gupta Brahmi, which in turn shaped Devanagari, Bengali, Gujarati, and southern scripts.",
+      "classification": "continuity",
+      "periodStart": "250 BCE",
+      "periodEnd": "Present",
+      "evidence": "Visible directly side by side on the Allahabad Chunar sandstone pillar.",
+      "bigSix": "continuity_change"
+    },
+    {
+      "id": "cc-gp-02",
+      "theme": "From Direct Empire to Tributary Decentralisation",
+      "statement": "Unlike Mauryan central governors everywhere, Gupta rulers let defeated southern kings keep local thrones as tribute-paying allies.",
+      "classification": "change",
+      "periodStart": "250 BCE",
+      "periodEnd": "375 CE",
+      "evidence": "Harishena's Prayaga Prashasti contrasts Aryavarta annexation with Dakshinapatha grahana-moksha.",
+      "bigSix": "cause_consequence"
+    }
+  ]
+}

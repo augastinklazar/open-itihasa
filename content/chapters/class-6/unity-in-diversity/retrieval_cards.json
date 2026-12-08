@@ -1,0 +1,97 @@
+{
+  "chapterId": "c6-ch08-unity-in-diversity",
+  "cards": [
+    {
+      "id": "rc-c6-ud-01",
+      "prompt": "Which group of festivals all celebrate the mid-January solar harvest turn across different parts of India?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "Makara Sankranti, Pongal, Lohri, Magh Bihu, and Uttarayan",
+        "Only Diwali and Holi in October",
+        "European Bastille Day and May Day",
+        "Harvest festivals celebrated exclusively in Sri Lanka"
+      ],
+      "answer": "Makara Sankranti, Pongal, Lohri, Magh Bihu, and Uttarayan",
+      "explanation": "Across Tamil Nadu, Punjab, Assam, Gujarat, and northern states, communities mark the mid-January harvest under local names.",
+      "bigSix": "continuity_change",
+      "competencyCode": "NCF-C2.2",
+      "examTags": ["NCF-Class-6"]
+    },
+    {
+      "id": "rc-c6-ud-02",
+      "prompt": "Why did traditional Indian handloom weavers use ground pit looms for delicate cotton threads?",
+      "questionType": "source_inference",
+      "difficulty": "standard",
+      "options": [
+        "Earth moisture inside the treadle pit kept cotton yarns cool, supple, and less prone to snapping",
+        "Pit looms ran on steam coal stored underground",
+        "Pit looms banned any natural vegetable dyes",
+        "Only royal families could stand near an above-ground loom"
+      ],
+      "answer": "Earth moisture inside the treadle pit kept cotton yarns cool, supple, and less prone to snapping",
+      "explanation": "Ground humidity preserved thread elasticity, enabling ultra-fine weaves across Masulipatnam, Dhaka, and Banaras.",
+      "bigSix": "evidence",
+      "competencyCode": "NCF-C2.2",
+      "examTags": ["NCF-Class-6"]
+    },
+    {
+      "id": "rc-c6-ud-03",
+      "prompt": "Which famous collection of Indian animal fables travelled from Sanskrit into more than fifty languages across India, West Asia, and Europe?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": ["The Panchatantra", "The Arthashastra", "The Ain-i-Akbari", "The Rihla"],
+      "answer": "The Panchatantra",
+      "explanation": "Panchatantra animal fables taught practical wisdom and circulated widely across Indian regional languages and Eurasia.",
+      "bigSix": "significance",
+      "competencyCode": "NCF-C2.2",
+      "examTags": ["NCF-Class-6", "UPSC-Foundation"]
+    },
+    {
+      "id": "rc-c6-ud-04",
+      "prompt": "Which region of India is renowned for golden Muga silk weaving and the Magh Bihu harvest feast?",
+      "questionType": "map_identification",
+      "difficulty": "standard",
+      "options": ["Assam (Brahmaputra Valley)", "Kachchh (Gujarat)", "Malwa Plateau (MP)", "Goa Coast"],
+      "answer": "Assam (Brahmaputra Valley)",
+      "explanation": "Sualkuchi and the Brahmaputra valley are famed for wild golden Muga silk and Bihu harvest celebrations.",
+      "bigSix": "perspective",
+      "competencyCode": "NCF-C2.2",
+      "examTags": ["NCF-Class-6"]
+    },
+    {
+      "id": "rc-c6-ud-05",
+      "prompt": "Assertion (A): Regional retellings of the Ramayana and Mahabharata strengthened cultural unity rather than fracturing it.\nReason (R): Poets in Tamil, Bengali, Kannada, and Awadhi—plus tribal folk singers—adapted shared core stories to local landscapes, values, and idioms.",
+      "questionType": "assertion_reason",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "answer": "Both A and R are true, and R is the correct explanation of A.",
+      "explanation": "Allowing local languages and folk traditions to own shared narratives created deep emotional unity across diverse regions.",
+      "bigSix": "perspective",
+      "competencyCode": "SEIXAS-CONTINUITY",
+      "examTags": ["UPSC-Foundation"]
+    },
+    {
+      "id": "rc-c6-ud-06",
+      "prompt": "What does the survival of unstitched garments like the sari and dhoti across dozens of regional weaving styles illustrate?",
+      "questionType": "source_inference",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Continuity in shared form paired with extraordinary regional diversity in yarns, dyes, borders, and draping techniques",
+        "Complete uniformity imposed by 19th-century factory mills",
+        "Absence of silk or cotton cultivation outside Kerala",
+        "That ancient Indians never traded textiles across regional borders"
+      ],
+      "answer": "Continuity in shared form paired with extraordinary regional diversity in yarns, dyes, borders, and draping techniques",
+      "explanation": "One shared textile concept—an unstitched handwoven cloth—blossomed into Banarasi, Kanjeevaram, Patola, Pochampally, and Muga traditions.",
+      "bigSix": "continuity_change",
+      "competencyCode": "SEIXAS-CONTINUITY",
+      "examTags": ["UPSC-Foundation"]
+    }
+  ]
+}

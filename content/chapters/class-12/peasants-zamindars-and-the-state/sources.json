@@ -1,0 +1,163 @@
+{
+  "chapterId": "c12-t08-peasants-zamindars-state",
+  "sources": [
+    {
+      "id": "src-c12-ain-revenue",
+      "title": "Ain-i-Akbari Book III (Mulk-abadi): Land Grades & Dahsala Dasturs",
+      "type": "manuscript",
+      "dateLabel": "c. 1590–1598 CE",
+      "origin": "Fatehpur Sikri / Lahore / Agra Imperial Chancery",
+      "plateId": "mughal-ain-miniature",
+      "excerpt": "Completed in 1598 after five revisions, Abu'l Fazl's Ain-i-Akbari records Raja Todar Mal's survey of Polaj (annual), Parauti (1–2 year fallow), Chachar (3–4 year fallow), and Banjar (5+ years uncultivated) lands measured in bighas with iron-linked bamboo jaribs to fix silver jama and hasil rates.",
+      "translationNote": "Synthesises Persian Mulk-abadi statistical tables with Blochmann and Jarrett's Asiatic Society translations.",
+      "provenance": "Ain-i-Akbari (Book III of Akbarnama); V&A Akbarnama MS I.S. 2-1896 comparative visual corpus.",
+      "sourceCitation": "Abu'l Fazl Allami, The Ain-i-Akbari, Vol. II, trans. H.S. Jarrett (Calcutta: Asiatic Society of Bengal, 1891); Irfan Habib, The Agrarian System of Mughal India (OUP, 1999).",
+      "reliabilityPrompt": "Why must historians treat the Ain-i-Akbari as a court-centred statistical ideal rather than an error-free census of every subah?",
+      "biasIndicators": [
+        "Written under Akbar's patronage by Abu'l Fazl, presenting imperial tax collection as harmonious and orderly.",
+        "Detailed survey figures cover northern plains far more thoroughly than Bengal, Orissa, or hilly forest belts."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-c12-t8-saqiya",
+          "x": 290,
+          "y": 314,
+          "radius": 52,
+          "label": "Persian Wheel (Saqiya / Rahat)",
+          "detail": "Animal-powered wooden gear-wheels lifted groundwater into terraced crop channels, expanding rabi and jins-i-kamil cultivation alongside canals like Shah Nahr.",
+          "bigSix": "cause_consequence",
+          "clue": "Inspect the spoked water wheel and clay pots on the left miniature."
+        },
+        {
+          "id": "hs-c12-t8-landclass",
+          "x": 579,
+          "y": 230,
+          "radius": 62,
+          "label": "Fourfold Land Classification",
+          "detail": "Grading fields into Polaj, Parauti, Chachar, and Banjar adjusted tax demands to soil recovery rather than taxing fallow land flatly.",
+          "bigSix": "evidence",
+          "clue": "Read the Polaj–Banjar revenue table on the upper right."
+        },
+        {
+          "id": "hs-c12-t8-terms",
+          "x": 579,
+          "y": 372,
+          "radius": 56,
+          "label": "Khud-kashta, Pahi-kashta & Jins-i-kamil",
+          "detail": "Resident villagers (khud-kashta) and mobile cultivators (pahi-kashta) grew staples plus cash crops (cotton, sugarcane) settled in silver rupees.",
+          "bigSix": "perspective",
+          "clue": "Check the Key Agrarian Terms list at lower right."
+        }
+      ],
+      "bigSix": ["evidence", "cause_consequence"]
+    },
+    {
+      "id": "src-c12-panchayat-women",
+      "title": "Rajasthani, Marathi & Gujarati Village Records on Panchayats & Women's Work",
+      "type": "official_dispatch",
+      "dateLabel": "17th–18th Century CE",
+      "origin": "Eastern Rajasthan, Maharashtra & Gujarat Parganas",
+      "plateId": "mughal-ain-miniature",
+      "excerpt": "Surviving regional documents in Rajasthani and Marathi record village panchayats pooling funds via patwari ledgers to dig wells, discipline caste-boundary breaches, and settle petitions—including women spinning yarn, sifting grain, inheriting artisan rights in western India, and lodging complaints against infidelity or tax abuse.",
+      "translationNote": "Complements Abu'l Fazl's Persian imperial overview with vernacular village-level documentation.",
+      "provenance": "Rajasthan State Archives (Bikaner) & Peshwa Daftar regional records cited in agrarian historiography.",
+      "sourceCitation": "Irfan Habib, The Agrarian System of Mughal India (1999); Dilbagh Singh, The State, Landlords and Peasants: Rajasthan in the 18th Century (1990).",
+      "reliabilityPrompt": "Why do surviving western Indian records show both women's economic indispensability and strict gendered taboos?",
+      "biasIndicators": [
+        "Village panchayats were dominated by upper-caste elder men, even though lower-caste groups could sometimes petition them.",
+        "Menstruating women faced ritual taboos around touching ploughs in western India or potter's wheels in Bengal despite performing heavy field labour."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-c12-t8-panchayat-note",
+          "x": 579,
+          "y": 395,
+          "radius": 45,
+          "label": "Panchayat & Muqaddam Governance",
+          "detail": "Village headmen (muqaddam/mandal) worked with patwari accountants and caste panchayats to mediate disputes and flood relief.",
+          "bigSix": "perspective",
+          "clue": "Examine the village panchayat & muqaddam note on the right."
+        }
+      ],
+      "bigSix": ["perspective", "evidence"]
+    },
+    {
+      "id": "src-c12-silver-bullion",
+      "title": "Global Silver Inflows, Giovanni Careri & Mughal Mint Output",
+      "type": "coin",
+      "dateLabel": "c. 1580–1695 CE",
+      "origin": "Surat, Agra & European/Ottoman Trade Lanes",
+      "plateId": "mughal-ain-miniature",
+      "excerpt": "Italian traveller Giovanni Careri (c. 1690) tracked American and European silver flowing across the Atlantic and Ottoman/Safavid realms straight into Mughal ports to buy cotton, silk, and indigo—expanding silver rupiya circulation so deeply that even village taxes shifted from grain to cash.",
+      "translationNote": "Links Mughal agrarian cash-taxation (jama/hasil) to early modern global bullion networks.",
+      "provenance": "Giovanni Francesco Gemelli Careri, Giro del Mondo (1699); Shireen Moosvi, Economy of the Mughal Empire (1987).",
+      "sourceCitation": "Shireen Moosvi, The Economy of the Mughal Empire c. 1595 (OUP, 1987); Giovanni Careri, Voyage Round the World (1699).",
+      "reliabilityPrompt": "How did New World silver mines in Peru and Mexico end up financing village revenue payments in Bengal and Agra?",
+      "biasIndicators": [
+        "Imperial mint records track silver coinage clearly, whereas rural non-monetised barter and jajmani grain shares remain less visible.",
+        "Mughal expansion into eastern Bengal and southern plains relied on cash-crop demand and forest clearance."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-c12-t8-jama",
+          "x": 214,
+          "y": 420,
+          "radius": 48,
+          "label": "Bigha Survey & Silver Cash Assessment",
+          "detail": "Measuring fields in Bigha-i-Ilahi enabled cash dastur schedules paid in stable Mughal silver rupiyas.",
+          "bigSix": "cause_consequence",
+          "clue": "Check the bottom banner of the illuminated folio."
+        }
+      ],
+      "bigSix": ["cause_consequence", "significance"]
+    }
+  ],
+  "corroborations": [
+    {
+      "id": "corr-c12-t8-01",
+      "prompt": "Evaluate the role of Mughal Zamindars in 16th–17th century agrarian society.",
+      "sourceIds": ["src-c12-ain-revenue", "src-c12-panchayat-women"],
+      "claim": "Claim: Mughal Zamindars were powerless tax clerks who owned no personal property and never clashed with either peasants or the state.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Refuted: Zamindars held personal milkiyat estates, commanded fortresses (qilachas) and armed retainers, collected state revenue, and sometimes led peasant-backed rebellions against imperial officers.",
+          "isCorrect": true,
+          "feedback": "Exact Mughal historiography! Zamindars sat ambiguously between state revenue extraction and local rural patronage.",
+          "bigSixTag": "perspective"
+        },
+        {
+          "id": "opt-b",
+          "text": "Confirmed: Zamindars were forbidden from owning horses, forts, or milkiyat lands.",
+          "isCorrect": false,
+          "feedback": "Incorrect. The Ain-i-Akbari records huge combined cavalry, infantry, and artillery contingents maintained by zamindars.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "CUET-314-U5"
+    },
+    {
+      "id": "corr-c12-t8-02",
+      "prompt": "Assess how historians treat Abu'l Fazl's Ain-i-Akbari alongside regional Rajasthani and Gujarati documents.",
+      "sourceIds": ["src-c12-ain-revenue", "src-c12-silver-bullion"],
+      "claim": "Claim: The Ain-i-Akbari gives a flawless, unbiased statistical view of every Indian village from Kabul to Orissa.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Refuted: Historians note minor arithmetic slips, uneven coverage beyond core northern subahs (especially Bengal/Orissa), and court-centric framing—requiring regional records for balance.",
+          "isCorrect": true,
+          "feedback": "Spot on! Recognising both the Ain's unmatched quantitative depth and its northern court bias is core Class 12 method.",
+          "bigSixTag": "evidence"
+        },
+        {
+          "id": "opt-b",
+          "text": "Confirmed: Abu'l Fazl personally interviewed every peasant woman in Bengal before 1598.",
+          "isCorrect": false,
+          "feedback": "Incorrect. Bengal's detailed crop-rate data was not surveyed under zabt like Agra or Lahore.",
+          "bigSixTag": "perspective"
+        }
+      ],
+      "examTag": "UPSC-Prelims"
+    }
+  ]
+}

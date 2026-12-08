@@ -1,0 +1,85 @@
+{
+  "chapterId": "c6-ch08-unity-in-diversity",
+  "events": [
+    {
+      "id": "ev-ud-panchatantra",
+      "year": -200,
+      "yearLabel": "c. 200 BCE – 300 CE",
+      "title": "Composition & Global Journey of Panchatantra",
+      "summary": "Wise animal fables composed in Sanskrit are retold in dozens of Indian languages and translated across Asia and Europe.",
+      "region": "Pan-Indian & Eurasia",
+      "bigSix": ["continuity_change", "perspective"],
+      "plateId": "sanchi-torana"
+    },
+    {
+      "id": "ev-ud-kamba",
+      "year": 1180,
+      "yearLabel": "12th Century CE",
+      "title": "Kamba Ramayanam & Regional Epic Classics",
+      "summary": "Kambar composes the Tamil Ramayanam, joining regional classics like Kannada Pampa Bharata and later Bengali Krittivasi Ramayana.",
+      "region": "Tamilakam & Eastern/Southern India",
+      "bigSix": ["perspective", "continuity_change"]
+    },
+    {
+      "id": "ev-ud-tulsidas",
+      "year": 1574,
+      "yearLabel": "1574 CE",
+      "title": "Ramcharitmanas in Everyday Awadhi",
+      "summary": "Tulsidas composes Ramcharitmanas in spoken Awadhi, making epic poetry accessible to rural and urban communities across north India.",
+      "region": "Varanasi / Ayodhya",
+      "bigSix": ["continuity_change"]
+    },
+    {
+      "id": "ev-ud-chintz-calico",
+      "year": 1700,
+      "yearLabel": "17th–18th Century CE",
+      "title": "Global Demand for Indian Chintz & Handlooms",
+      "summary": "Indian mordant-dyed cottons and pit-loom silks reach peak global demand, prompting protective 1700/1721 Calico Acts in Britain.",
+      "region": "Coromandel, Gujarat & Bengal",
+      "bigSix": ["evidence", "cause_consequence"],
+      "plateId": "calico-weaver-loom"
+    }
+  ],
+  "motifMatches": [
+    {
+      "id": "mm-ud-01",
+      "prompt": "Match the regional mid-January harvest festival to its state/region",
+      "leftItem": "Magh Bihu & Pongal",
+      "rightItem": "Assam (Magh Bihu) and Tamil Nadu (Pongal) marking the same solar harvest turn",
+      "eraLabel": "Living Tradition",
+      "explanation": "Across India, mid-January brings Makara Sankranti, Lohri, Uttarayan, Pongal, and Magh Bihu under varied regional customs.",
+      "plateId": "calico-weaver-loom"
+    },
+    {
+      "id": "mm-ud-02",
+      "prompt": "Match the regional handloom textile to its craft hallmark",
+      "leftItem": "Coromandel Chintz & Patola",
+      "rightItem": "Natural alum-madder dyeing (Coromandel) and double-ikat resist weaving (Patan)",
+      "eraLabel": "17th–21st Century",
+      "explanation": "Every region specialized in distinct fibres, weaves, and natural dye techniques.",
+      "plateId": "calico-weaver-loom"
+    }
+  ],
+  "continuityCards": [
+    {
+      "id": "cc-ud-01",
+      "theme": "Unstitched Drapes Across Centuries",
+      "statement": "Unstitched garments such as the sari and dhoti remained continuous everyday and ceremonial wear, adapted to dozens of regional weaves and draping styles.",
+      "classification": "continuity",
+      "periodStart": "Ancient India",
+      "periodEnd": "Present",
+      "evidence": "Depicted on Sanchi sandstone reliefs and woven today across Banaras, Kanchipuram, Pochampally, and Assam.",
+      "bigSix": "continuity_change"
+    },
+    {
+      "id": "cc-ud-02",
+      "theme": "Regional Language Retellings of Shared Epics",
+      "statement": "Epics once transmitted in Sanskrit were creatively re-imagined in Tamil, Kannada, Bengali, Awadhi, Assamese, and tribal oral versions.",
+      "classification": "change",
+      "periodStart": "10th Century CE",
+      "periodEnd": "Present",
+      "evidence": "Kamba Ramayanam, Pampa Bharata, Krittivasi Ramayana, and Ramcharitmanas documented by Sahitya Akademi.",
+      "bigSix": "perspective"
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "chapterId": "c12-t08-peasants-zamindars-state",
+  "sparkHook": "How did New World silver mines in Peru finance village cash taxes in Akbar's Agra—and what did Abu'l Fazl's statistical gazetteer leave out?",
+  "eraTag": "16th–17th Century CE",
+  "crossLinks": [
+    {
+      "chapterId": "c12-t05-eyes-of-travellers",
+      "grade": 12,
+      "slug": "through-the-eyes-of-travellers",
+      "title": "Through the Eyes of Travellers",
+      "relation": "Uses Ain-i-Akbari peasant rights and silver-rupiya records to test Francois Bernier's crown-land claim."
+    },
+    {
+      "chapterId": "c8-p1-ch03-rise-of-marathas",
+      "grade": 8,
+      "slug": "rise-of-the-marathas",
+      "title": "The Rise of the Marathas",
+      "relation": "Contrasts Mughal zamindar-mansabdar administration with Deccan swarajya revenue and village forts."
+    }
+  ],
+  "timeGlitches": [
+    {
+      "id": "c12-pzs-tg-01",
+      "statement": "In 1580 CE, Raja Todar Mal measured fertile Polaj fields across Agra using laser rangefinders before compiling Dahsala schedules.",
+      "glitchToken": "laser rangefinders",
+      "correction": "Mughal surveyors used bamboo measuring rods (jarib) joined with iron rings to calculate bigha-i-ilahi acreage.",
+      "eraLabel": "1580–1598 CE",
+      "takeaway": "Bamboo-and-iron jaribs replaced earlier fluctuating rope measurements under Akbar's revenue reforms.",
+      "examFact": "Dahsala averaged ten years of crop yields and prices (1570–1580) to fix fair cash dastur rates.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c12-pzs-tg-02",
+      "statement": "In 1598 CE, Abu'l Fazl printed the five-times-revised Ain-i-Akbari on steam-powered rotary presses in Fatehpur Sikri.",
+      "glitchToken": "steam-powered rotary presses",
+      "correction": "Imperial kitabkhana calligraphers and painters hand-copied and illuminated Ain-i-Akbari manuscripts in Nastaliq.",
+      "eraLabel": "1598 CE",
+      "takeaway": "Abu'l Fazl revised the Ain-i-Akbari five times by hand in the imperial kitabkhana before completing it in 1598.",
+      "examFact": "The Ain-i-Akbari forms the third volume of the Akbarnama.",
+      "bigSixTag": "evidence"
+    }
+  ],
+  "dominoChains": [
+    {
+      "id": "c12-pzs-dc-01",
+      "title": "Global Silver & Village Cash Crops",
+      "cause": "European and Asian merchants demand Indian cottons, silk, and indigo",
+      "catalyst": "American and European silver pours into Surat and Mughal mints",
+      "consequence": "Silver rupiyas circulate widely, enabling peasants to pay taxes in cash",
+      "distractors": [
+        "Akbar bans all silver coinage across Bengal",
+        "Indian villages stop cultivating sugarcane and cotton"
+      ],
+      "takeaway": "Global bullion flows connected distant ports directly to Mughal village cash assessment.",
+      "examFact": "Italian traveller Giovanni Careri (c. 1690) traced how world silver flowed into India.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c12-pzs-dc-02",
+      "title": "Panchayats & Peasant Bargaining",
+      "cause": "Vast uncultivated forest frontiers remain open across the 17th century",
+      "catalyst": "Village elders and muqaddams mediate tax burdens or peasants migrate as pahi-kashta",
+      "consequence": "Officials negotiate revenue concessions rather than risking deserted villages",
+      "distractors": [
+        "Peasants are legally chained to fields with zero movement",
+        "Village panchayats never maintain community funds"
+      ],
+      "takeaway": "Abundant frontier land and village panchayat unity gave cultivators real bargaining leverage.",
+      "examFact": "Panchayat common funds financed bund repairs, famine relief, and bribes or fees to touring clerks.",
+      "bigSixTag": "perspective"
+    }
+  ],
+  "meanwhileWorld": [
+    {
+      "id": "c12-pzs-mw-01",
+      "anchorTitle": "Abu'l Fazl Completes the Ain-i-Akbari",
+      "anchorYearLabel": "1598 CE",
+      "anchorRegion": "Lahore & Agra",
+      "prompt": "In 1598 CE, as Abu'l Fazl completed the Ain-i-Akbari, which Persian ruler built Isfahan's imperial square?",
+      "contemporaryMatch": "Safavid Shah Abbas I ruled Iran and made Isfahan a shimmering capital",
+      "distractors": [
+        "Lord Cornwallis enacted the 1793 Permanent Settlement",
+        "Ashoka issued Prakrit Rock Edicts at Girnar",
+        "Gandhi launched the 1930 Dandi Salt March"
+      ],
+      "takeaway": "Akbar's Mughal statecraft flourished alongside Safavid Iran under Shah Abbas I and Ottoman power.",
+      "examFact": "Mughal, Safavid, and Ottoman chronicles all exchanged Persian courtly vocabulary.",
+      "bigSixTag": "continuity_change"
+    },
+    {
+      "id": "c12-pzs-mw-02",
+      "anchorTitle": "American Crops Enter Indian Fields",
+      "anchorYearLabel": "Early 17th Century CE",
+      "anchorRegion": "Rural Mughal India",
+      "prompt": "Around 1604–1620, as tobacco, maize, and chillies spread in India, what global exchange moved plants across oceans?",
+      "contemporaryMatch": "Post-1492 Columbian Exchange ships linked American crops via Spanish Manila and Portuguese Goa to Asia",
+      "distractors": [
+        "Harappan ships unloaded lapis lazuli at Akkadian Ur",
+        "James Prinsep decoded Brahmi inscriptions at Calcutta",
+        "Santhals settled Damin-i-Koh in 1832"
+      ],
+      "takeaway": "Trans-oceanic Iberian voyages introduced maize, tomatoes, potatoes, and chillies into Indian village diets.",
+      "examFact": "Akbar reportedly encountered tobacco smoking for the first time in 1604 after nobles returned from the Deccan.",
+      "bigSixTag": "cause_consequence"
+    }
+  ],
+  "broadsheetForges": [
+    {
+      "id": "c12-pzs-bf-01",
+      "prompt": "Assemble the 1598 Mughal imperial chancery gazetteer note.",
+      "correctHeadline": "Ain-i-Akbari Compiles Five-Times-Verified Land Grades and Dastur Tables",
+      "correctLocation": "Lahore & Agra Imperial Chancery",
+      "correctQuote": "Polaj, Parauti, Chachar, and Banjar grades align jama assessments with soil recovery.",
+      "headlineDistractors": [
+        "Fifth Report Critiques Bengal Permanent Settlement",
+        "Colin Mackenzie Maps Hampi Virupaksha Ruins"
+      ],
+      "locationDistractors": [
+        "Burdwan, Bengal",
+        "Amritsar, Punjab"
+      ],
+      "quoteDistractors": [
+        "Chert cubes scaled binary up to 12,800.",
+        "Foot runners carried bells every third of a mile."
+      ],
+      "takeaway": "The Ain-i-Akbari remains a premier quantitative record of 16th-century Asian agrarian administration.",
+      "examFact": "H. Blochmann (1873) and H.S. Jarrett (1891–94) translated the Ain into English.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c12-pzs-bf-02",
+      "prompt": "Assemble the 17th-century Rajasthani pargana village archive summary.",
+      "correctHeadline": "Village Panchayats and Women Cultivators Sustain Pargana Economy",
+      "correctLocation": "Eastern Rajasthan & Gujarat Parganas",
+      "correctQuote": "Patwari ledgers record community bund repairs while women spin, weed, and petition courts.",
+      "headlineDistractors": [
+        "Constituent Assembly Adopts Objectives Resolution",
+        "R.E.M. Wheeler Re-Excavates Mohenjo-daro"
+      ],
+      "locationDistractors": [
+        "Pataliputra, Magadha",
+        "Mainz, Germany"
+      ],
+      "quoteDistractors": [
+        "Wedge-shaped granite blocks locked without mortar.",
+        "Unarmed marchers walked toward Dharasana pans."
+      ],
+      "takeaway": "Regional vernacular documents recover village agency and women's labour invisible in court tables.",
+      "examFact": "Western Indian records show women sometimes inherited artisan rights and petitioned panchayats directly.",
+      "bigSixTag": "perspective"
+    }
+  ],
+  "dilemmaCards": [
+    {
+      "id": "c12-pzs-dil-01",
+      "roleTitle": "Imperial Amil-Guzar (Revenue Collector)",
+      "scenario": "Monsoon rains arrive late in an Agra pargana. Peasants offer grain in kind instead of silver cash, while your superiors demand full jama.",
+      "leftChoice": "Accept revenue in kind flexibly per imperial rules so farmers do not abandon fields",
+      "rightChoice": "Confiscate plough oxen to force immediate silver payment",
+      "leftEffects": { "legitimacy": 18, "treasury": -4, "stability": 16 },
+      "rightEffects": { "legitimacy": -18, "treasury": 8, "stability": -18 },
+      "historicalPath": "left",
+      "takeaway": "Akbar's regulations instructed amil-guzars to prefer cash yet never refuse grain payments during hardship.",
+      "examFact": "In-kind options (kankut, batai, khet-batai) coexisted with cash zabt assessments.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c12-pzs-dil-02",
+      "roleTitle": "Village Muqaddam (Headman)",
+      "scenario": "A flood breaks the village irrigation tank embankment. Distant Mughal officials will not arrive for months.",
+      "leftChoice": "Use shared panchayat common funds and collective labour to repair the bund now",
+      "rightChoice": "Wait passively for an imperial grant from Agra while fields dry up",
+      "leftEffects": { "legitimacy": 18, "treasury": -5, "stability": 16 },
+      "rightEffects": { "legitimacy": -16, "treasury": 0, "stability": -16 },
+      "historicalPath": "left",
+      "takeaway": "Village panchayats funded tanks, canals, and flood embankments autonomously from community pools.",
+      "examFact": "Muqaddams held office via village elders' consent and oversaw patwari accounts.",
+      "bigSixTag": "continuity_change"
+    },
+    {
+      "id": "c12-pzs-dil-03",
+      "roleTitle": "20th-Century Economic Historian",
+      "scenario": "You notice the Ain-i-Akbari gives meticulous crop tables for Agra and Lahore, yet omits detailed measurement figures for eastern Bengal.",
+      "leftChoice": "Assume eastern Bengal grew zero crops during Akbar's reign",
+      "rightChoice": "Acknowledge uneven administrative reach and consult Bengali and Dutch records",
+      "leftEffects": { "legitimacy": -18, "treasury": 0, "stability": -12 },
+      "rightEffects": { "legitimacy": 18, "treasury": 0, "stability": 15 },
+      "historicalPath": "right",
+      "takeaway": "Source criticism spots where imperial statistical grids stopped—turning to regional archives to fill gaps.",
+      "examFact": "Historians pair Persian Mughal chronicles with regional archival papers and European factory lists.",
+      "bigSixTag": "evidence"
+    }
+  ]
+}

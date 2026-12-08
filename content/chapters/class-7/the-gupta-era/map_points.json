@@ -1,0 +1,94 @@
+{
+  "chapterId": "c7-p1-ch07-gupta-era",
+  "basemap": "india-physical-relief",
+  "center": [80.0, 24.5],
+  "scale": 1350,
+  "points": [
+    {
+      "id": "mp-gp-pataliputra",
+      "name": "Pataliputra / Kusumapura",
+      "lat": 25.6127,
+      "lon": 85.1589,
+      "category": "capital",
+      "era": "Gupta Empire",
+      "year": 320,
+      "description": "Early Gupta political core and scholarly city where Aryabhata completed the Aryabhatiya in 499 CE.",
+      "plateId": "nalanda-gupta-coin",
+      "significance": "Heart of Gupta coinage and astronomical scholarship."
+    },
+    {
+      "id": "mp-gp-prayagraj",
+      "name": "Prayaga (Allahabad Pillar)",
+      "lat": 25.4358,
+      "lon": 81.8463,
+      "category": "inscription",
+      "era": "Mauryan & Gupta",
+      "year": 360,
+      "description": "Confluence site bearing Ashoka's edicts alongside Harishena's Sanskrit Prayaga Prashasti for Samudragupta.",
+      "plateId": "ashoka-rock-edict",
+      "significance": "Premier epigraphic chronicle of Gupta statecraft."
+    },
+    {
+      "id": "mp-gp-nalanda",
+      "name": "Nalanda Mahavihara",
+      "lat": 25.1357,
+      "lon": 85.4439,
+      "category": "monument",
+      "era": "Gupta & Post-Gupta",
+      "year": 427,
+      "description": "International brick monastic university founded under Kumaragupta I (UNESCO WHC #1502).",
+      "plateId": "nalanda-gupta-coin",
+      "significance": "Drew scholars from China, Tibet, Korea, and Southeast Asia."
+    },
+    {
+      "id": "mp-gp-mehrauli",
+      "name": "Mehrauli Iron Pillar (Delhi)",
+      "lat": 28.5245,
+      "lon": 77.1855,
+      "category": "monument",
+      "era": "Gupta Era",
+      "year": 400,
+      "description": "7.2-metre, 6-tonne forged iron column dedicated by King Chandra (Chandragupta II) that resisted rust for over 1,600 years.",
+      "significance": "World landmark of ancient passive-film iron metallurgy."
+    },
+    {
+      "id": "mp-gp-ujjayini",
+      "name": "Ujjayini (Malwa)",
+      "lat": 23.1765,
+      "lon": 75.7885,
+      "category": "trade_hub",
+      "era": "Gupta Era",
+      "year": 405,
+      "description": "Western Gupta centre linked to Chandragupta II Vikramaditya, Kalidasa, and classical astronomy.",
+      "significance": "Western literary, commercial, and meridian hub."
+    },
+    {
+      "id": "mp-gp-ajanta",
+      "name": "Ajanta Caves",
+      "lat": 20.5519,
+      "lon": 75.7033,
+      "category": "monument",
+      "era": "Vakataka–Gupta Horizon",
+      "year": 470,
+      "description": "Rock-cut Buddhist caves in Maharashtra preserving luminous mineral-tempera murals (UNESCO WHC #242).",
+      "significance": "Pinnacle of classical South Asian painting and rock architecture."
+    }
+  ],
+  "routes": [
+    {
+      "id": "rt-gp-faxian-route",
+      "name": "Classical Learning & Faxian Observation Corridor",
+      "kind": "overland",
+      "coordinates": [
+        [77.1855, 28.5245],
+        [75.7885, 23.1765],
+        [81.8463, 25.4358],
+        [85.1589, 25.6127],
+        [85.4439, 25.1357]
+      ],
+      "era": "c. 320–550 CE",
+      "commodities": ["Gold dinars", "Sanskrit manuscripts", "Astronomical treatises"],
+      "description": "Links Delhi's metallurgical pillar, Ujjain, Prayaga, Pataliputra, and Nalanda."
+    }
+  ]
+}

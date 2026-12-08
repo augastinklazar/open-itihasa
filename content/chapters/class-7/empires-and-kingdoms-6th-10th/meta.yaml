@@ -1,0 +1,47 @@
+id: c7-p2-ch03-empires-6th-10th
+slug: empires-and-kingdoms-6th-10th
+grade: 7
+book: "Exploring Society: India and Beyond (Part 2)"
+chapterNumber: "Part 2 Ch. 3"
+title: "Empires and Kingdoms: 6th to 10th Centuries"
+subtitle: "Harsha, Chalukyas, Pallavas, the Kannauj Tripartite Struggle & Chola Sabhas"
+theme: "Tapestry of the Past"
+era: "Early Medieval India (c. 550–1000 CE)"
+yearRange: [550, 1000]
+region: "Kannauj, Bengal, Deccan & Tamilakam"
+syllabus_track: ncf_se_2026
+edition_status: active
+competencies:
+  - NCF-C1.4
+  - SEIXAS-CAUSE
+archetypes:
+  - map-cartography
+  - timeline
+  - retrieval
+bigSixFocus:
+  - cause_consequence
+  - evidence
+  - continuity_change
+plateIds:
+  - chola-nataraja-bronze
+  - nalanda-gupta-coin
+citations:
+  - title: "Aihole Inscription of Pulakeshin II (634 CE) & Uttaramerur Inscriptions of Parantaka I (Epigraphia Indica Vol. VI & XXII)"
+    authorOrBody: "F. Kielhorn / K. V. Subrahmanya Aiyar"
+    archiveOrPublisher: "Archaeological Survey of India (Epigraphia Indica)"
+    yearOrEdition: "1900 / 1933"
+    url: "https://asi.nic.in/"
+  - title: "Ellora Caves (WHC #243) & Group of Monuments at Mahabalipuram (WHC #249)"
+    authorOrBody: "UNESCO World Heritage Centre / Archaeological Survey of India"
+    archiveOrPublisher: "UNESCO"
+    yearOrEdition: "1983 / 1984"
+    url: "https://whc.unesco.org/en/list/243/"
+  - title: "History of Medieval India (800–1700)"
+    authorOrBody: "Satish Chandra"
+    archiveOrPublisher: "Orient BlackSwan"
+    yearOrEdition: "2007"
+    url: "https://orientblackswan.com/"
+estimatedMinutes: 30
+examTags:
+  - NCF-SE-2026
+  - UPSC-Foundation

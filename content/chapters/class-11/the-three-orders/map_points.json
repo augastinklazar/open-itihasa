@@ -1,0 +1,80 @@
+{
+  "chapterId": "c11-t04-three-orders",
+  "basemap": "world-trade-routes",
+  "center": [5.0, 47.0],
+  "scale": 880,
+  "points": [
+    {
+      "id": "mp-ord-cluny",
+      "name": "Abbey of Cluny (Burgundy, 910 CE)",
+      "lat": 46.4345,
+      "lon": 4.659,
+      "category": "monument",
+      "era": "First Order (Clergy)",
+      "year": 910,
+      "description": "Influential Benedictine abbey in Burgundy spearheading monastic reform, liturgy, and vast land endowments.",
+      "significance": "Exemplifies the spiritual and landed power of the medieval First Order."
+    },
+    {
+      "id": "mp-ord-paris",
+      "name": "Paris (Estates General, 1302)",
+      "lat": 48.8566,
+      "lon": 2.3522,
+      "category": "capital",
+      "era": "New Monarchies",
+      "year": 1302,
+      "description": "Royal capital where King Philip IV convened clergy, nobles, and townspeople in 1302 to rally support and centralise royal taxation.",
+      "significance": "Landmark in the rise of European representative assemblies and royal states."
+    },
+    {
+      "id": "mp-ord-bruges",
+      "name": "Bruges / Flanders (Guild Towns)",
+      "lat": 51.2093,
+      "lon": 3.2247,
+      "category": "trade_hub",
+      "era": "Fourth Order (Burghers)",
+      "year": 1200,
+      "description": "Prosperous Flemish cloth-guild city demonstrating how merchant towns bought civic charters outside manorial lordship.",
+      "significance": "Illustrates 'town air makes free' and commercial urban expansion."
+    },
+    {
+      "id": "mp-ord-london",
+      "name": "London (Peasants' Revolt, 1381)",
+      "lat": 51.5074,
+      "lon": -0.1278,
+      "category": "capital",
+      "era": "14th-Century Crisis",
+      "year": 1381,
+      "description": "English royal capital marched upon in 1381 by peasants resisting poll taxes and post-Black Death wage freezes.",
+      "significance": "Marks the social friction accompanying the decline of Western European serfdom."
+    },
+    {
+      "id": "mp-ord-florence",
+      "name": "Florence / Northern Italy",
+      "lat": 43.7696,
+      "lon": 11.2558,
+      "category": "trade_hub",
+      "era": "Urban Banking Transition",
+      "year": 1340,
+      "description": "Merchant banking republic linking Mediterranean wool trade to early Renaissance humanism.",
+      "plateId": "gutenberg-renaissance-folio",
+      "significance": "Bridges medieval guild towns in Theme 4 with Renaissance culture in Theme 5."
+    }
+  ],
+  "routes": [
+    {
+      "id": "rt-ord-champagne-fairs",
+      "name": "Flanders–Paris–Champagne–Italy Trade Corridor",
+      "kind": "overland",
+      "coordinates": [
+        [3.2247, 51.2093],
+        [2.3522, 48.8566],
+        [4.659, 46.4345],
+        [11.2558, 43.7696]
+      ],
+      "era": "12th–14th Century CE",
+      "commodities": ["Flemish Woollens", "Silver Coins", "Italian Spices"],
+      "description": "Commercial axis linking northern cloth towns through French fair towns and monasteries to Italian banking republics."
+    }
+  ]
+}

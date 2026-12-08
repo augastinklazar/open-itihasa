@@ -1,0 +1,95 @@
+{
+  "chapterId": "c12-t02-kings-farmers-towns",
+  "basemap": "india-physical-relief",
+  "center": [78.5, 22.0],
+  "scale": 920,
+  "points": [
+    {
+      "id": "mp-c12-pataliputra",
+      "name": "Pataliputra (Patna)",
+      "lat": 25.611,
+      "lon": 85.144,
+      "category": "capital",
+      "era": "Magadha / Mauryan / Gupta",
+      "year": -321,
+      "description": "Imperial river-fort capital at the Ganga–Son confluence commanding alluvial grain, iron routes, and riverine shipping.",
+      "plateId": "magadha-iron-ganga",
+      "significance": "Core administrative centre of Mauryan and Gupta polities."
+    },
+    {
+      "id": "mp-c12-taxila",
+      "name": "Taxila (Takshashila)",
+      "lat": 33.746,
+      "lon": 72.787,
+      "category": "trade_hub",
+      "era": "Mauryan Provincial Capital",
+      "year": -260,
+      "description": "North-western provincial headquarters and university hub linking Uttarapatha highways to Bactria and Central Asia.",
+      "significance": "Key Mauryan frontier node and Kharoshthi-Greek contact zone."
+    },
+    {
+      "id": "mp-c12-ujjayini",
+      "name": "Ujjayini (Ujjain)",
+      "lat": 23.1765,
+      "lon": 75.7885,
+      "category": "trade_hub",
+      "era": "Mauryan & Satavahana Era",
+      "year": -250,
+      "description": "Malwa provincial centre controlling overland trade routes linking the Ganga basin with western ports like Bhrigukachchha.",
+      "significance": "Major Dakshinapatha junction and astronomical centre."
+    },
+    {
+      "id": "mp-c12-girnar",
+      "name": "Girnar (Junagadh)",
+      "lat": 21.5222,
+      "lon": 70.4579,
+      "category": "inscription",
+      "era": "Mauryan to Gupta",
+      "year": 150,
+      "description": "Granite boulder bearing Ashokan Prakrit edicts, Rudradaman's Sanskrit Sudarshana Lake repair inscription (c. 150 CE), and Skandagupta's record.",
+      "plateId": "ashoka-rock-edict",
+      "significance": "Documents 700 years of hydraulic engineering and script shifts."
+    },
+    {
+      "id": "mp-c12-prayaga",
+      "name": "Prayaga (Allahabad Pillar)",
+      "lat": 25.4358,
+      "lon": 81.8463,
+      "category": "inscription",
+      "era": "Mauryan / Gupta",
+      "year": 350,
+      "description": "Monolithic Chunar sandstone pillar inscribed with Ashokan Dhamma edicts and Harishena's Sanskrit Prayaga Prashasti for Samudragupta.",
+      "plateId": "ashoka-rock-edict",
+      "significance": "Benchmark epigraphic palimpsest spanning Mauryan and Gupta rule."
+    },
+    {
+      "id": "mp-c12-arikamedu",
+      "name": "Arikamedu (Poduke)",
+      "lat": 11.902,
+      "lon": 79.821,
+      "category": "port",
+      "era": "Early Historic / Sangam",
+      "year": 50,
+      "description": "Coromandel coastal port yielding Roman Dressel 2–4 wine amphorae, Arretine ware, and glass-bead workshops.",
+      "significance": "Proves Indian Ocean monsoon trade described in the Periplus."
+    }
+  ],
+  "routes": [
+    {
+      "id": "rt-c12-uttarapatha-dakshinapatha",
+      "name": "Uttarapatha & Malwa-Gujarat Corridor",
+      "kind": "overland",
+      "coordinates": [
+        [72.787, 33.746],
+        [77.674, 27.492],
+        [81.8463, 25.4358],
+        [85.144, 25.611],
+        [75.7885, 23.1765],
+        [72.995, 21.705]
+      ],
+      "era": "c. 600 BCE–600 CE",
+      "commodities": ["Iron", "NBPW Pottery", "Carnelian", "Pepper", "Gold Dinars"],
+      "description": "Subcontinental highway network connecting Taxila, Mathura, Prayaga, Pataliputra, Ujjayini, and Bhrigukachchha."
+    }
+  ]
+}

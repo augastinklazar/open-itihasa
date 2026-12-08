@@ -1,0 +1,92 @@
+{
+  "chapterId": "c12-t07-vijayanagara",
+  "events": [
+    {
+      "id": "ev-c12-t7-founding",
+      "year": 1336,
+      "yearLabel": "1336 CE",
+      "title": "Harihara & Bukka Found Vijayanagara",
+      "summary": "Sangama brothers establish the 'City of Victory' along the Tungabhadra river, invoking Virupaksha as guardian deity of the state.",
+      "region": "Hampi, Karnataka",
+      "bigSix": ["significance", "cause_consequence"]
+    },
+    {
+      "id": "ev-c12-t7-razzaq",
+      "year": 1443,
+      "yearLabel": "1443 CE",
+      "title": "Abdur Razzaq Visits Seven-Walled Capital",
+      "summary": "Timurid-Persian envoy Abdur Razzaq documents seven concentric dry-fitted stone walls enclosing farmland, gardens, and royal quarters.",
+      "region": "Hampi Royal Centre",
+      "bigSix": ["evidence"],
+      "plateId": "vijayanagara-lotus-mahal"
+    },
+    {
+      "id": "ev-c12-t7-krishnadevaraya",
+      "year": 1509,
+      "yearLabel": "1509–1529 CE",
+      "title": "Tuluva Zenith under Krishnadevaraya",
+      "summary": "Golden age of military expansion, Goa horse trade, Telugu Amuktamalyada, Nagalapuram township, and monumental temple raya gopurams.",
+      "region": "Peninsular India",
+      "bigSix": ["significance", "continuity_change"],
+      "plateId": "vijayanagara-lotus-mahal"
+    },
+    {
+      "id": "ev-c12-t7-talikota",
+      "year": 1565,
+      "yearLabel": "23 January 1565",
+      "title": "Battle of Rakshasi-Tangadi (Talikota)",
+      "summary": "Combined forces of Bijapur, Ahmadnagar, and Golconda defeat Rama Raya; Hampi is sacked and the Aravidu dynasty shifts to Penukonda.",
+      "region": "Deccan / Tungabhadra",
+      "bigSix": ["cause_consequence"]
+    },
+    {
+      "id": "ev-c12-t7-mackenzie",
+      "year": 1800,
+      "yearLabel": "1800 CE",
+      "title": "Colin Mackenzie Surveys Hampi Ruins",
+      "summary": "First Surveyor-General of India drafts Hampi's inaugural modern site map using field surveys and local Virupaksha temple records.",
+      "region": "Hampi / East India Company Survey",
+      "bigSix": ["evidence", "significance"]
+    }
+  ],
+  "motifMatches": [
+    {
+      "id": "mm-c12-t7-01",
+      "prompt": "Match the Vijayanagara institutional or architectural feature to its purpose",
+      "leftItem": "Amara-Nayaka System",
+      "rightItem": "Military governors granted territories (amaram) to collect taxes, maintain troops, and repair irrigation tanks",
+      "eraLabel": "14th–16th Century CE",
+      "explanation": "Inspired partly by Delhi Sultanate iqta practices, Amara-Nayakas integrated regional agriculture and army logistics—though some rebelled after 1565."
+    },
+    {
+      "id": "mm-c12-t7-02",
+      "prompt": "Match the Hampi urban zone to its landmark monument",
+      "leftItem": "Royal Centre vs. Sacred Centre",
+      "rightItem": "Mahanavami Dibba & Lotus Mahal vs. Virupaksha & Vitthala Temples",
+      "eraLabel": "14th–16th Century CE",
+      "explanation": "Yet temples also stood in the Royal Centre (Hazara Rama) and bazaars lined the Sacred Centre—showing tight spatial overlap."
+    }
+  ],
+  "continuityCards": [
+    {
+      "id": "cc-c12-t7-01",
+      "theme": "Cosmopolitan Indo-Islamic Architectural Blending",
+      "statement": "Vijayanagara royal pavilions such as the Lotus Mahal and Elephant Stables adopted Deccan Sultanate vaulted domes and cusped arches alongside Dravida roofs.",
+      "classification": "change",
+      "periodStart": "1336 CE",
+      "periodEnd": "1565 CE",
+      "evidence": "Lime-plaster brick arches and domed chambers inside Hampi's Zenana enclosure.",
+      "bigSix": "continuity_change"
+    },
+    {
+      "id": "cc-c12-t7-02",
+      "theme": "Sacred Guardian Tradition of Virupaksha & Pampadevi",
+      "statement": "Even after Hampi's political abandonment in 1565, worship and local memory around the Virupaksha shrine persisted continuously down to Colin Mackenzie's 1800 visit.",
+      "classification": "continuity",
+      "periodStart": "1336 CE",
+      "periodEnd": "1800 CE",
+      "evidence": "Virupaksha priests supplied Mackenzie with historical traditions in 1800, and the temple remains active today.",
+      "bigSix": "continuity_change"
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "chapterId": "c7-p1-ch04-new-beginnings",
+  "sparkHook": "Iron axes clear dense Ganga jungles while silver coins replace barter. Why did India's Second Urbanisation spark both kings and republics?",
+  "eraTag": "c. 1000–300 BCE",
+  "crossLinks": [
+    {
+      "chapterId": "c6-ch06-beginnings-civilisation",
+      "grade": 6,
+      "slug": "beginnings-of-indian-civilisation",
+      "title": "The Beginnings of Indian Civilisation",
+      "relation": "Compares Harappan Bronze Age First Urbanisation with Iron Age Second Urbanisation in the Ganga plains."
+    },
+    {
+      "chapterId": "c7-p1-ch05-rise-of-empires",
+      "grade": 7,
+      "slug": "rise-of-empires",
+      "title": "The Rise of Empires",
+      "relation": "Follows how one of the sixteen Mahajanapadas—Magadha—unified northern and peninsular corridors."
+    }
+  ],
+  "timeGlitches": [
+    {
+      "id": "c7-nb-tg-01",
+      "statement": "Around 550 BCE, elders of the Vajji Gana-Sangha at Vaishali cast paper ballots printed in Delhi.",
+      "glitchToken": "paper ballots printed in Delhi",
+      "correction": "Gana-Sangha assembly members debated orally and used wooden voting slips (shalaka) centuries before paper printing.",
+      "eraLabel": "c. 550 BCE",
+      "takeaway": "Vaishali's Gana-Sangha used oral debate and wooden voting rods, long before paper printing.",
+      "examFact": "Buddhist Vinaya texts describe shalaka-grahaka officials counting coloured wooden voting pins in assemblies.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c7-nb-tg-02",
+      "statement": "During the 6th century BCE, Ganga farmers used diesel tractors to turn alluvial clay soils.",
+      "glitchToken": "diesel tractors",
+      "correction": "Farmers harnessed oxen to iron-tipped wooden ploughshares forged from Chota Nagpur and Singhbhum ores.",
+      "eraLabel": "c. 600 BCE",
+      "takeaway": "Socketed iron ploughshares pulled by oxen unlocked heavy Ganga river clay around 600 BCE.",
+      "examFact": "Iron metallurgy and wet-rice transplantation lifted yields across the middle Ganga plain.",
+      "bigSixTag": "cause_consequence"
+    }
+  ],
+  "dominoChains": [
+    {
+      "id": "c7-nb-dc-01",
+      "title": "From Iron Tools to Second Urbanisation",
+      "cause": "Communities smelt iron ores into sharp axes and deep ploughshares",
+      "catalyst": "Cleared alluvial fields produce steady grain surpluses across Janapadas",
+      "consequence": "Artisans, merchants, and rulers cluster in fortified NBPW cities",
+      "distractors": [
+        "Every city abandons farming and closes river ports",
+        "Copper seals replace iron tools permanently"
+      ],
+      "takeaway": "Iron farming surpluses enabled specialized craftspeople and fortified Mahajanapada towns.",
+      "examFact": "Northern Black Polished Ware (NBPW) and ring wells characterize 6th-century BCE urban layers.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c7-nb-dc-02",
+      "title": "Coinage Fuels Trunk-Road Commerce",
+      "cause": "Barter slows down long-distance trade between sixteen rival states",
+      "catalyst": "States and guilds stamp standardized silver karshapana punch-marked coins",
+      "consequence": "Uttarapatha and Dakshinapatha routes boom with urban guilds and tax revenue",
+      "distractors": [
+        "Vajji shuts down all markets in Vaishali",
+        "Merchants refuse to cross the Ganga river"
+      ],
+      "takeaway": "Silver karshapanas turned regional river hubs into interconnected subcontinental markets.",
+      "examFact": "Early karshapanas were standardized to 32 rattis (~3.4 grams) of silver.",
+      "bigSixTag": "evidence"
+    }
+  ],
+  "meanwhileWorld": [
+    {
+      "id": "c7-nb-mw-01",
+      "anchorTitle": "Vaishali Gana-Sangha & 16 Mahajanapadas",
+      "anchorYearLabel": "c. 550–500 BCE",
+      "anchorRegion": "Ganga Plain",
+      "prompt": "While Vaishali ran an assembly republic in 550–500 BCE, what political experiment grew in Greece?",
+      "contemporaryMatch": "Athens develops citizen assembly democracy and the Roman Republic forms",
+      "distractors": [
+        "Vijayanagara builds the Lotus Mahal",
+        "Harappans carve unicorn steatite seals",
+        "British Raj builds Bombay textile mills"
+      ],
+      "takeaway": "Citizen and clan assemblies emerged concurrently in Vaishali, Athens, and early Rome around 500 BCE.",
+      "examFact": "Both Vajji Gana-Sanghas and Greek poleis debated policy in civic halls rather than under absolute monarchs.",
+      "bigSixTag": "continuity_change"
+    },
+    {
+      "id": "c7-nb-mw-02",
+      "anchorTitle": "NBPW Cities & Silver Punch-Marked Coins",
+      "anchorYearLabel": "c. 500 BCE",
+      "anchorRegion": "Northern India",
+      "prompt": "Around 500 BCE, as silver karshapanas circulated in Magadha and Kosala, what coin innovation appeared in Lydia and Persia?",
+      "contemporaryMatch": "Achaemenid Persia issues gold Darics and silver Sigloi coins across West Asia",
+      "distractors": [
+        "Gutenberg prints the 42-line Bible",
+        "Meiji Japan opens its first steam railway",
+        "Constituent Assembly meets in New Delhi"
+      ],
+      "takeaway": "Standardized metallic coinage appeared almost simultaneously in India, Persia, and the Aegean.",
+      "examFact": "Indian punch-marked coins used hammered rectangular/round blanks stamped with punches, unlike cast Greek coins.",
+      "bigSixTag": "significance"
+    }
+  ],
+  "broadsheetForges": [
+    {
+      "id": "c7-nb-bf-01",
+      "prompt": "Assemble the archival dispatch from the Vajji republic.",
+      "correctHeadline": "Vaishali Clan Assembly Votes by Wooden Slips on Frontier Defence",
+      "correctLocation": "Vaishali Santhagara, Bihar",
+      "correctQuote": "Elders debated every proposal openly before counting coloured voting pins.",
+      "headlineDistractors": [
+        "Lothal Tidal Gates Open for Omani Copper",
+        "British Parliament Passes 1721 Calico Act"
+      ],
+      "locationDistractors": [
+        "Hampi Bazaar, Karnataka",
+        "Mainz Print Shop, Germany"
+      ],
+      "quoteDistractors": [
+        "Chert cubes verified carnelian weights on scales.",
+        "Ten-year price averages fixed zabt revenue."
+      ],
+      "takeaway": "Gana-Sanghas relied on structured assembly debate and voting slips rather than one king's command.",
+      "examFact": "Vaishali hosted the Vajji confederacy of eight allied clans including the Lichchhavis.",
+      "bigSixTag": "perspective"
+    },
+    {
+      "id": "c7-nb-bf-02",
+      "prompt": "Assemble the archaeological report on Second Urbanisation towns.",
+      "correctHeadline": "Glossy Black Pottery & Brick Ramparts Mark New Ganga Cities",
+      "correctLocation": "Kaushambi & Kashi",
+      "correctQuote": "Ring wells and iron tools sit directly above older Painted Grey Ware layers.",
+      "headlineDistractors": [
+        "Satyagraha Volunteers Evaporate Coastal Salt",
+        "Mughal Kitabkhana Illustrates Akbarnama"
+      ],
+      "locationDistractors": [
+        "Dandi Coast, Gujarat",
+        "Shimbashi Station, Tokyo"
+      ],
+      "quoteDistractors": [
+        "Eight ministers audited Konkan sea customs.",
+        "Hematite pebbles coloured quartzite shelter walls."
+      ],
+      "takeaway": "Stratigraphy across Kaushambi and Kashi proves rapid urban expansion around 600 BCE.",
+      "examFact": "Soakage terracotta ring wells improved urban waste management in NBPW towns.",
+      "bigSixTag": "evidence"
+    }
+  ],
+  "dilemmaCards": [
+    {
+      "id": "c7-nb-dil-01",
+      "roleTitle": "Vaishali Assembly Speaker",
+      "scenario": "A frontier crisis demands fast action. Several impatient chiefs urge scrapping long santhagara debates to crown one permanent dictator.",
+      "leftChoice": "Preserve open assembly consultation and rotating leadership checks",
+      "rightChoice": "Abolish the assembly and crown a single hereditary ruler",
+      "leftEffects": { "legitimacy": 16, "treasury": 2, "stability": 14 },
+      "rightEffects": { "legitimacy": -16, "treasury": 4, "stability": -12 },
+      "historicalPath": "left",
+      "takeaway": "Buddhist texts note Vajji stayed resilient as long as its elders met in harmony and respected consensus.",
+      "examFact": "The Mahaparinibbana Sutta lists seven conditions of Vajjian strength, starting with frequent public assemblies.",
+      "bigSixTag": "continuity_change"
+    },
+    {
+      "id": "c7-nb-dil-02",
+      "roleTitle": "Kashi Guild Merchant",
+      "scenario": "Caravans from Taxila arrive with wool and lapis while your carts carry iron tools and fine cloth. Barter disputes delay every transaction.",
+      "leftChoice": "Adopt weighed silver punch-marked karshapanas stamped by trusted guilds",
+      "rightChoice": "Demand exact grain-sack barter for every single caravan",
+      "leftEffects": { "legitimacy": 12, "treasury": 16, "stability": 12 },
+      "rightEffects": { "legitimacy": -8, "treasury": -14, "stability": -10 },
+      "historicalPath": "left",
+      "takeaway": "Punch-marked silver coins slashed transaction delays across India's trunk trade highways.",
+      "examFact": "Karshapana coins carried up to five punched symbols representing issuing authorities and guilds.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c7-nb-dil-03",
+      "roleTitle": "Kaushambi City Builder",
+      "scenario": "Rapidly growing urban lanes face overflowing household waste. Should builders invest in terracotta ring wells or dump refuse outside the mud ramparts?",
+      "leftChoice": "Sink deep terracotta soakage ring wells inside household courtyards",
+      "rightChoice": "Dump household waste directly onto open market streets",
+      "leftEffects": { "legitimacy": 14, "treasury": -6, "stability": 16 },
+      "rightEffects": { "legitimacy": -14, "treasury": 6, "stability": -16 },
+      "historicalPath": "left",
+      "takeaway": "Terracotta ring wells became a signature sanitation innovation of Second Urbanisation towns.",
+      "examFact": "Excavations at Kaushambi, Kashi, and Hastinapur uncovered stacked terracotta ring wells in Period III (NBPW).",
+      "bigSixTag": "evidence"
+    }
+  ]
+}

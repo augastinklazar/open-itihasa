@@ -1,0 +1,485 @@
+{
+  "chapterId": "c12-t02-kings-farmers-towns",
+  "version": "2026-27.4",
+  "crossChapterLinks": [
+    {
+      "chapterId": "c7-p1-ch05-rise-of-empires",
+      "grade": 7,
+      "slug": "rise-of-empires",
+      "title": "The Rise of Empires",
+      "relation": "Introduces Magadha, Kautilya's Arthashastra, and Ashoka's Dhamma expanded here through epigraphy."
+    },
+    {
+      "chapterId": "c12-t01-bricks-beads-bones",
+      "grade": 12,
+      "slug": "bricks-beads-and-bones",
+      "title": "Bricks, Beads and Bones",
+      "relation": "Contrasts undeciphered Harappan seals with deciphered Brahmi and Kharoshthi state archives."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c12-kft-lesson-0",
+      "chapterId": "c12-t02-kings-farmers-towns",
+      "grade": 12,
+      "slug": "kings-farmers-and-towns",
+      "lessonIndex": 0,
+      "kind": "concept",
+      "title": "Cracking Brahmi & Reading Mauryan Pillars",
+      "subtitle": "How James Prinsep unlocked Devanampiya Piyadassi and reshaped 1,200 years of Indian chronology",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "c. 600–185 BCE & 1837 CE",
+        "region": "Calcutta, Sanchi, Girnar & Kandahar",
+        "yearsAgoLabel": "Over 2,200 years ago",
+        "hookQuestion": "How did matching two tiny letters on Sanchi railings unlock Emperor Ashoka's forgotten stone proclamations?"
+      },
+      "blocks": [
+        {
+          "id": "c12-kft-l0-b1",
+          "kind": "story-beat",
+          "heading": "Prinsep's 1837 Breakthrough",
+          "body": "In the 1830s, nobody could read India's oldest stone inscriptions. Calcutta Mint officer James Prinsep noticed short donor lines at Sanchi always ended in the same two letters—danam, meaning gift. By 1838, comparing Prakrit grammar and Indo-Greek coins unlocked Brahmi and Kharoshthi scripts.",
+          "glossaryTerms": ["Epigraphy", "Prakrit"],
+          "audioNarration": "In the 1830s, nobody could read India's oldest stone inscriptions. Calcutta Mint officer James Prinsep noticed short donor lines at Sanchi always ended in the same two letters—danam, meaning gift. By 1838, comparing Prakrit grammar and Indo-Greek coins unlocked Brahmi and Kharoshthi scripts."
+        },
+        {
+          "id": "c12-kft-l0-b2",
+          "kind": "story-beat",
+          "heading": "An Uneven Mauryan Footprint",
+          "body": "Deciphered edicts revealed Devanampiya Piyadassi was Mauryan emperor Ashoka. Yet Mauryan control was never uniform everywhere. Administration clustered around Pataliputra and four hubs—Taxila, Ujjayini, Tosali, and Suvarnagiri—guarding fertile Magadha plains, gold routes, and passes while forest dwellers kept local autonomy.",
+          "glossaryTerms": ["Magadha", "Pataliputra", "Dhamma"],
+          "audioNarration": "Deciphered edicts revealed Devanampiya Piyadassi was Mauryan emperor Ashoka. Yet Mauryan control was never uniform everywhere. Administration clustered around Pataliputra and four hubs—Taxila, Ujjayini, Tosali, and Suvarnagiri—guarding fertile Magadha plains, gold routes, and passes while forest dwellers kept local autonomy."
+        },
+        {
+          "id": "c12-kft-l0-lens1",
+          "kind": "artifact-lens",
+          "title": "Inspect the Ashokan Brahmi Edict & Chunar Lion Capital",
+          "plateId": "ashoka-rock-edict",
+          "intro": "Examine how script choice and sandstone monuments communicated imperial Dhamma along trade crossroads.",
+          "pins": [
+            {
+              "id": "pin-c12-kft-brahmi",
+              "x": 248,
+              "y": 240,
+              "label": "Brahmi Script (Devanampiya Piyadassi)",
+              "insight": "Most edicts used Prakrit in Brahmi so ordinary passers-by understood them; northwestern Kandahar used Greek and Aramaic for local readers.",
+              "examNote": "Only four Minor Rock Edicts—Maski, Gujarra, Nittur, and Udegolam—explicitly name 'Ashoka' alongside 'Devanampiya'."
+            },
+            {
+              "id": "pin-c12-kft-sarnath",
+              "x": 615,
+              "y": 184,
+              "label": "Sarnath Chunar Sandstone Capital",
+              "insight": "Quarried near Varanasi and polished to a mirror sheen, monolithic pillars stood at Buddhist pilgrimage centres and highways.",
+              "examNote": "Major Rock Edict XIII records remorse over Kalinga (~261 BCE) and names Hellenistic kings."
+            }
+          ]
+        },
+        {
+          "id": "c12-kft-l0-voice1",
+          "kind": "primary-voice",
+          "speaker": "Ashoka's Major Rock Edict XIII (Kandahar / Shahbazgarhi)",
+          "dateLabel": "c. 256 BCE",
+          "originalQuote": "Eight years after consecration, Beloved of the Gods conquered Kalinga; witnessing immense suffering moved him toward conquest by Dhamma across borders reaching Hellenistic kings.",
+          "plainEnglish": "After Kalinga's bloodshed, Ashoka shifted public policy toward moral persuasion (Dhamma) and sent envoys to Syria, Egypt, and Macedonia.",
+          "whyItMatters": "Naming Hellenistic kings lets historians date Ashoka's reign precisely and compare royal remorse across regions—noting Edict XIII was omitted inside Kalinga itself."
+        },
+        {
+          "id": "c12-kft-l0-qc1",
+          "kind": "quick-check",
+          "question": "Why did Ashoka issue his Kandahar bilingual edicts in Greek and Aramaic rather than Brahmi Prakrit?",
+          "options": [
+            "To communicate directly in languages and scripts understood by populations along the northwestern frontier",
+            "Because Brahmi had not yet been invented in Magadha",
+            "Because Greek was the everyday language of Pataliputra farmers"
+          ],
+          "answer": "To communicate directly in languages and scripts understood by populations along the northwestern frontier",
+          "encouragingFeedback": "Sharp linguistic reasoning! Script adaptation reflects practical imperial communication across diverse regions.",
+          "examPrecisionNote": "CUET 314 Key: Kharoshthi (right-to-left) served Punjab/Gandhara; Greek & Aramaic served Afghanistan; Brahmi (left-to-right) served the rest of India."
+        }
+      ],
+      "retentionPrompt": "Spot the 1838 decipherment glitch and sync Ashoka's 250s BCE Hellenistic contemporaries.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c12-kft-tg-01"
+        },
+        {
+          "type": "meanwhile-world",
+          "cardId": "c12-kft-mw-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c12-kft-l0-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "James Prinsep decoded Brahmi and Kharoshthi in 1837–38 using Sanchi votive patterns and bilingual Indo-Greek coins.",
+          "Mauryan administration concentrated around Pataliputra and four provincial hubs (Taxila, Ujjayini, Tosali, Suvarnagiri).",
+          "Ashoka adapted Prakrit, Greek, and Aramaic scripts to communicate Dhamma policies across diverse frontier zones."
+        ],
+        "examPrecisionNote": "UPSC / CUET Anchor: Sri Lankan chronicles (Dipavamsa, Mahavamsa) confirmed 'Devanampiya Piyadassi' referred to Ashoka."
+      }
+    },
+    {
+      "id": "c12-kft-lesson-1",
+      "chapterId": "c12-t02-kings-farmers-towns",
+      "grade": 12,
+      "slug": "kings-farmers-and-towns",
+      "lessonIndex": 1,
+      "kind": "concept",
+      "title": "Iron Ploughs, Gahapatis & Guild Towns",
+      "subtitle": "How alluvial rice surplus, silver karshapanas, and shrenis reshaped countryside and urban exchange",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "c. 600 BCE–300 CE",
+        "region": "Ganga Valley, Central India & Tamilakam",
+        "yearsAgoLabel": "About 2,400 years ago",
+        "hookQuestion": "Did iron ploughs transform every Indian farm equally—or did rural inequality sharpen between landowners and workers?"
+      },
+      "blocks": [
+        {
+          "id": "c12-kft-l1-b1",
+          "kind": "story-beat",
+          "heading": "Uneven Farming, Sharper Ranks",
+          "body": "From 600 BCE, iron-tipped ploughshares turned heavy alluvial Ganga clay, boosting paddy yields. Yet semi-arid Punjab and rocky central hills kept using hoes instead. Pali stories and Tamil Sangam poems record unequal villages: wealthy Vellalar or Gahapati landowners, Uzhavar ploughmen, and landless Adimai workers.",
+          "glossaryTerms": ["Alluvium", "Sangam"],
+          "audioNarration": "From 600 BCE, iron-tipped ploughshares turned heavy alluvial Ganga clay, boosting paddy yields. Yet semi-arid Punjab and rocky central hills kept using hoes instead. Pali stories and Tamil Sangam poems record unequal villages: wealthy Vellalar or Gahapati landowners, Uzhavar ploughmen, and landless Adimai workers."
+        },
+        {
+          "id": "c12-kft-l1-b2",
+          "kind": "story-beat",
+          "heading": "Guilds, Coins and Monsoon Ports",
+          "body": "By 600 BCE, NBPW cities rose along river and caravan roads. Artisans and merchants formed guilds called shrenis that bought raw goods, regulated quality, and bankrolled stupa gifts. Silver Karshapanas, Kushana gold dinars, and Roman coins at Arikamedu show monetized trade linking Bengal to the Red Sea.",
+          "glossaryTerms": ["NBPW", "Karshapana", "Numismatics"],
+          "audioNarration": "By 600 BCE, NBPW cities rose along river and caravan roads. Artisans and merchants formed guilds called shrenis that bought raw goods, regulated quality, and bankrolled stupa gifts. Silver Karshapanas, Kushana gold dinars, and Roman coins at Arikamedu show monetized trade linking Bengal to the Red Sea."
+        },
+        {
+          "id": "c12-kft-l1-lens1",
+          "kind": "artifact-lens",
+          "title": "Inspect Magadha's Silver Karshapana & Iron Ploughshare",
+          "plateId": "magadha-iron-ganga",
+          "intro": "Examine the material foundations—coinage, metallurgy, and river shipping—that powered second urbanisation.",
+          "pins": [
+            {
+              "id": "pin-c12-kft-coin",
+              "x": 145,
+              "y": 215,
+              "label": "Punch-Marked Karshapana",
+              "insight": "Cut silver coins stamped with royal and merchant guild marks enabled salaried armies and cash tax collection across Mahajanapada towns.",
+              "examNote": "Indo-Greeks introduced the first coins bearing rulers' portraits and names in India (2nd c. BCE); Kushanas issued India's first large-scale gold coins."
+            },
+            {
+              "id": "pin-c12-kft-plough",
+              "x": 495,
+              "y": 215,
+              "label": "Singhbhum Iron Ploughshare",
+              "insight": "Access to nearby Jharkhand iron mines gave Magadha heavy agricultural ploughs and weapons, though hoe farming persisted in hilly regions.",
+              "examNote": "Jatakas reveal tension between hungry peasants and royal tax collectors demanding grain during famines."
+            }
+          ]
+        },
+        {
+          "id": "c12-kft-l1-map1",
+          "kind": "map-story",
+          "title": "Towns, Passes & Monsoon Ports (c. 600 BCE–300 CE)",
+          "basemap": "india-physical-relief",
+          "intro": "Trace the overland Uttarapatha–Dakshinapatha corridors linking Taxila and Pataliputra to Ujjayini and Arikamedu.",
+          "layers": [
+            {
+              "id": "early-towns",
+              "label": "Capitals & Ports",
+              "caption": "Pataliputra anchored river trade; Taxila guarded northwestern passes; Arikamedu shipped spices.",
+              "showRivers": true,
+              "showPoints": true,
+              "showRoutes": true
+            }
+          ],
+          "points": [
+            {
+              "id": "mp-c12-pataliputra",
+              "name": "Pataliputra (Patna)",
+              "lat": 25.611,
+              "lon": 85.144,
+              "category": "capital",
+              "era": "Magadha / Mauryan",
+              "year": -321,
+              "description": "River-fort capital commanding Ganga–Son shipping and iron-rich hinterlands."
+            },
+            {
+              "id": "mp-c12-taxila",
+              "name": "Taxila (Takshashila)",
+              "lat": 33.746,
+              "lon": 72.787,
+              "category": "trade_hub",
+              "era": "Mauryan Provincial Hub",
+              "year": -260,
+              "description": "Uttarapatha terminus connecting India to Central Asia and Hellenistic kingdoms."
+            },
+            {
+              "id": "mp-c12-ujjayini",
+              "name": "Ujjayini (Ujjain)",
+              "lat": 23.1765,
+              "lon": 75.7885,
+              "category": "trade_hub",
+              "era": "Early Historic",
+              "year": -250,
+              "description": "Malwa crossroads linking the Ganga basin to western Arabian Sea ports."
+            },
+            {
+              "id": "mp-c12-arikamedu",
+              "name": "Arikamedu (Poduke)",
+              "lat": 11.902,
+              "lon": 79.821,
+              "category": "port",
+              "era": "Sangam / Indo-Roman",
+              "year": 50,
+              "description": "Coromandel port yielding Dressel 2–4 wine amphorae and Mediterranean Arretine ware."
+            }
+          ],
+          "routes": [
+            {
+              "id": "rt-c12-uttarapatha-dakshinapatha",
+              "name": "Uttarapatha & Malwa Corridor",
+              "kind": "overland",
+              "coordinates": [
+                [72.787, 33.746],
+                [81.8463, 25.4358],
+                [85.144, 25.611],
+                [75.7885, 23.1765]
+              ],
+              "era": "c. 600 BCE–300 CE",
+              "commodities": ["Iron", "NBPW", "Spices", "Silver Karshapanas"],
+              "description": "Inland trade network linking northwestern passes, Ganga towns, and Malwa."
+            }
+          ]
+        },
+        {
+          "id": "c12-kft-l1-qc1",
+          "kind": "quick-check",
+          "question": "What does the Periplus of the Erythraean Sea together with Roman coin hoards in Coimbatore confirm?",
+          "options": [
+            "Active Indian Ocean trade exchanging black pepper, fine cloth, and gemstones for Roman silver and gold coinage",
+            "That Rome directly conquered all Sangam kingdoms in Tamilakam",
+            "That Indian merchants refused to accept metal coins"
+          ],
+          "answer": "Active Indian Ocean trade exchanging black pepper, fine cloth, and gemstones for Roman silver and gold coinage",
+          "encouragingFeedback": "Spot on! Greek maritime logs and Tamilakam coin hoards independently corroborate monsoon exchange.",
+          "examPrecisionNote": "CUET 314 Coin Chronology: Punch-marked coins (c. 6th c. BCE+) → Indo-Greek portrait coins (2nd c. BCE) → Kushana gold dinars (1st c. CE) → Gupta gold dinars (4th–5th c. CE)."
+        }
+      ],
+      "retentionPrompt": "Connect Magadha's iron surplus chain and sync 1st-century CE Indo-Roman maritime trade.",
+      "retentionCards": [
+        {
+          "type": "domino-chain",
+          "cardId": "c12-kft-dc-01"
+        },
+        {
+          "type": "meanwhile-world",
+          "cardId": "c12-kft-mw-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c12-kft-l1-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Iron ploughshares and paddy transplantation boosted Ganga valley yields, while hoe agriculture persisted in hilly tracts.",
+          "Pali and Tamil Sangam texts reveal rural hierarchy: Vellalar/Gahapati landowners, Uzhavar ploughmen, and Adimai labourers.",
+          "Merchant shrenis, punch-marked coins, Kushana-Gupta gold dinars, and Roman hoards connected inland towns to sea lanes."
+        ],
+        "examPrecisionNote": "CUET 314 / UPSC Note: Yaudheya tribal republics in Punjab-Haryana also issued thousands of copper coins, proving non-monarchical states minted currency."
+      }
+    },
+    {
+      "id": "c12-kft-lesson-2",
+      "chapterId": "c12-t02-kings-farmers-towns",
+      "grade": 12,
+      "slug": "kings-farmers-and-towns",
+      "lessonIndex": 2,
+      "kind": "concept",
+      "title": "Prashastis, Copper Plates & Silent Limits",
+      "subtitle": "Evaluating Samudragupta's eulogy, Prabhavati Gupta's land grant, and what stone records leave unsaid",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "c. 150–600 CE",
+        "region": "Prayaga, Girnar & Vakataka Deccan",
+        "yearsAgoLabel": "About 1,600 years ago",
+        "hookQuestion": "Why does a royal copper plate signed by a queen contradict ancient Sanskrit law books?"
+      },
+      "blocks": [
+        {
+          "id": "c12-kft-l2-b1",
+          "kind": "story-beat",
+          "heading": "Praise Poems vs. Legal Deeds",
+          "body": "By the fourth century CE, Gupta power relied heavily on subordinate Samantas—local lords owing troops and tribute. Court poet Harishena's Sanskrit Prashasti on the Allahabad Pillar celebrates Samudragupta as divine warrior. Meanwhile, surviving copper-plate Agrahara deeds record permanent tax-free village grants to scholars and temples.",
+          "glossaryTerms": ["Prashasti", "Samanta", "Agrahara"],
+          "audioNarration": "By the fourth century CE, Gupta power relied heavily on subordinate Samantas—local lords owing troops and tribute. Court poet Harishena's Sanskrit Prashasti on the Allahabad Pillar celebrates Samudragupta as divine warrior. Meanwhile, surviving copper-plate Agrahara deeds record permanent tax-free village grants to scholars and temples."
+        },
+        {
+          "id": "c12-kft-l2-b2",
+          "kind": "story-beat",
+          "heading": "A Queen's Signature Overrules Law Books",
+          "body": "Sanskrit Dharmashastras stated women could not independently own land. Yet Vakataka queen regent Prabhavati Gupta—daughter of Chandragupta II—issued a copper-plate grant donating village Danguna. Epigraphy proves real royal practice varied, though weathered letters and elite patronage still leave ordinary farmers' thoughts largely unrecorded.",
+          "glossaryTerms": ["Epigraphy", "Agrahara"],
+          "audioNarration": "Sanskrit Dharmashastras stated women could not independently own land. Yet Vakataka queen regent Prabhavati Gupta—daughter of Chandragupta II—issued a copper-plate grant donating village Danguna. Epigraphy proves real royal practice varied, though weathered letters and elite patronage still leave ordinary farmers' thoughts largely unrecorded."
+        },
+        {
+          "id": "c12-kft-l2-flow1",
+          "kind": "cause-flow",
+          "title": "How Copper-Plate Land Grants Reshaped Early Rural Authority",
+          "steps": [
+            {
+              "stage": "Cause",
+              "label": "Expanding Sanskritic & Temple Patronage",
+              "detail": "Kings and royal regents sought legitimacy and cultivated frontier lands by issuing tax-free agrahara charters."
+            },
+            {
+              "stage": "Turning Point",
+              "label": "Transfer of Local Revenue & Judicial Rights",
+              "detail": "Donees received shares of salt, mineral, and agrarian dues previously collected directly by royal officers."
+            },
+            {
+              "stage": "Outcome",
+              "label": "Debated Political Decentralisation",
+              "detail": "Historians debate whether grants weakened royal treasuries or integrated new peasant communities into state alliances."
+            }
+          ]
+        },
+        {
+          "id": "c12-kft-l2-voice1",
+          "kind": "primary-voice",
+          "speaker": "Prabhavati Gupta's Poona Copper-Plate Charter",
+          "dateLabel": "c. 390–410 CE",
+          "originalQuote": "Commanding village householders and cultivators of Danguna, the Vakataka queen mother grants this land free of royal entry, salt-digging claims, and police dues.",
+          "plainEnglish": "As regent for her minor sons, Prabhavati Gupta directly transferred village revenue and immunities on a durable copper deed.",
+          "whyItMatters": "Proves royal elite women wielded real property authority despite normative Dharmashastra restrictions—while showing copper plates ordered villagers to obey new landlords."
+        },
+        {
+          "id": "c12-kft-l2-qc1",
+          "kind": "quick-check",
+          "question": "Which limitation must historians keep in mind when relying primarily on inscriptions from 600 BCE–600 CE?",
+          "options": [
+            "Not everything politically or socially important was engraved in stone, and surviving royal records reflect elite perspectives",
+            "Inscriptions never mention names of kings or dates",
+            "Copper plates dissolve within five years in dry archives"
+          ],
+          "answer": "Not everything politically or socially important was engraved in stone, and surviving royal records reflect elite perspectives",
+          "encouragingFeedback": "Critical historical judgement! Knowing what an archive omits is as important as reading what survives.",
+          "examPrecisionNote": "NCERT Four Limits of Epigraphy: faint/damaged letters, uncertain regional meanings, incomplete survival, and elite bias omitting everyday rural experience."
+        }
+      ],
+      "retentionPrompt": "Assemble Prabhavati Gupta's copper-plate archive note and resolve a Gupta source dilemma.",
+      "retentionCards": [
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c12-kft-bf-02"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c12-kft-dil-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c12-kft-l2-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Harishena's Prayaga Prashasti illustrates poetic Gupta kingship idealising Samudragupta alongside regional Samantas.",
+          "Prabhavati Gupta's copper-plate charter proves royal women exercised land-grant authority despite restrictive legal codes.",
+          "Epigraphists weigh technical limits (faint letters, lost stones) and social bias (absence of ordinary labouring voices)."
+        ],
+        "examPrecisionNote": "UPSC Prelims Contrast: Prashastis exalt royal prestige; Agrahara copper plates record binding tax immunities and village boundaries."
+      }
+    },
+    {
+      "id": "c12-kft-lesson-3",
+      "chapterId": "c12-t02-kings-farmers-towns",
+      "grade": 12,
+      "slug": "kings-farmers-and-towns",
+      "lessonIndex": 3,
+      "kind": "synthesis",
+      "title": "Synthesis Lab: Cross-Checking Stones, Coins & Texts",
+      "subtitle": "Integrating 1,200 years of epigraphic, numismatic, and archaeological evidence for CUET 314 & UPSC",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "c. 600 BCE–600 CE",
+        "region": "Subcontinental & Indian Ocean Archive",
+        "yearsAgoLabel": "600 BCE to 600 CE",
+        "hookQuestion": "How do coins, stone pillars, and law texts check each other's blind spots?"
+      },
+      "blocks": [
+        {
+          "id": "c12-kft-l3-b1",
+          "kind": "story-beat",
+          "heading": "No Single Source Tells the Whole Story",
+          "body": "Stone pillars record Ashoka's Dhamma, yet Pali Jatakas hint at peasant resentment over royal taxes. Prashastis hail divine kingship, while Gupta Dinars and Yaudheya copper coins trace shifting markets. Reading epigraphy beside stratigraphy, Tamil Sangam verse, and foreign travel logs exposes both bias and truth.",
+          "glossaryTerms": ["Epigraphy", "Prashasti", "Dinar"],
+          "audioNarration": "Stone pillars record Ashoka's Dhamma, yet Pali Jatakas hint at peasant resentment over royal taxes. Prashastis hail divine kingship, while Gupta Dinars and Yaudheya copper coins trace shifting markets. Reading epigraphy beside stratigraphy, Tamil Sangam verse, and foreign travel logs exposes both bias and truth."
+        },
+        {
+          "id": "c12-kft-l3-flow1",
+          "kind": "cause-flow",
+          "title": "Triangulating Early Historic Evidence (600 BCE–600 CE)",
+          "steps": [
+            {
+              "stage": "Cause",
+              "label": "Genre & Patronage Bias",
+              "detail": "Edicts and prashastis project royal ideals; Dharmashastras prescribe norms that real communities sometimes bent."
+            },
+            {
+              "stage": "Turning Point",
+              "label": "Material Cross-Verification",
+              "detail": "Excavated NBPW strata, punch-marked and gold coins, and Arikamedu amphorae test literary claims against physical proof."
+            },
+            {
+              "stage": "Outcome",
+              "label": "Multi-Vocal Historical Synthesis",
+              "detail": "Combining Tamil Sangam poems, Jatakas, copper deeds, and Prinsep's epigraphy reconstructs kings, farmers, and guilds together."
+            }
+          ]
+        },
+        {
+          "id": "c12-kft-l3-qc1",
+          "kind": "quick-check",
+          "question": "Why did later 20th-century Indian historians widen early historic research beyond dynastic kings and battles?",
+          "options": [
+            "They integrated agrarian ecology, caste/peasant structures, coin flows, and urban guild networks from inscriptions and archaeology",
+            "Because all royal inscriptions disappeared in 1947",
+            "Because James Prinsep only translated poetry about flowers"
+          ],
+          "answer": "They integrated agrarian ecology, caste/peasant structures, coin flows, and urban guild networks from inscriptions and archaeology",
+          "encouragingFeedback": "Exact historiographical insight! Mid-20th-century scholarship shifted focus from pure dynastic lists to social and economic processes.",
+          "examPrecisionNote": "Exam Synthesis: Always pair political shifts (Mahajanapadas → Mauryas → Kushanas → Guptas) with economic tools (iron, Karshapanas, Dinars, Agrahara)."
+        }
+      ],
+      "retentionPrompt": "Corroborate Mauryan reach, order the 1,200-year stratigraphy, and weigh Girnar's hydraulic dilemma.",
+      "retentionCards": [
+        {
+          "type": "bias-decoder",
+          "cardId": "corr-c12-t2-01"
+        },
+        {
+          "type": "stratigraphy-dig",
+          "cardId": "strata-01"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c12-kft-dil-01"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c12-kft-dil-03"
+        }
+      ],
+      "takeaway": {
+        "id": "c12-kft-l3-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Triangulating epigraphy, numismatics, archaeology, and literary traditions overcomes the bias of any single genre.",
+          "The 600 BCE–600 CE arc saw iron-backed farming, second urbanisation, monetized guilds, and agrahara land grants.",
+          "Historians interrogate both silences and royal rhetoric when reconstructing early Indian society."
+        ],
+        "examPrecisionNote": "Cross-Chapter Link: Deepen early state mechanics in Class 7 (Rise of Empires) and compare Harappan undeciphered seals in Class 12 Theme 1."
+      }
+    }
+  ]
+}

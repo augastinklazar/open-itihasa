@@ -1,0 +1,103 @@
+{
+  "chapterId": "c6-ch05-india-that-is-bharat",
+  "events": [
+    {
+      "id": "ev-bh-rigveda",
+      "year": -1500,
+      "yearLabel": "c. 1500–1000 BCE",
+      "title": "Sapta Sindhu & the Bharata Clan",
+      "summary": "The Rigveda celebrates the seven rivers (Sapta Sindhu) and records the Bharata people of northwestern India.",
+      "region": "Punjab & Indus Basin",
+      "bigSix": ["evidence", "perspective"],
+      "plateId": "vedic-pgw-kashi-jar"
+    },
+    {
+      "id": "ev-bh-darius",
+      "year": -518,
+      "yearLabel": "c. 518 BCE",
+      "title": "Achaemenid Inscriptions Record 'Hindush'",
+      "summary": "Persian King Darius I lists 'Hindush' at Naqsh-e-Rustam, adapting Sanskrit 'Sindhu' into Old Persian.",
+      "region": "Lower Indus & Persia",
+      "bigSix": ["perspective", "evidence"]
+    },
+    {
+      "id": "ev-bh-jambudvipa",
+      "year": -258,
+      "yearLabel": "c. 258 BCE",
+      "title": "Ashoka Uses 'Jambudvipa' in Stone Edicts",
+      "summary": "Minor Rock Edicts across Karnataka and central India refer to the entire subcontinent as Jambudvipa.",
+      "region": "Pan-Indian Subcontinent",
+      "bigSix": ["significance", "continuity_change"],
+      "plateId": "ashoka-rock-edict"
+    },
+    {
+      "id": "ev-bh-vishnu-purana",
+      "year": 400,
+      "yearLabel": "Early Centuries CE",
+      "title": "Vishnu Purana Defines Bharata-varsha",
+      "summary": "Classical Sanskrit poetry frames Bharata as the territory bounded by the Himalayas in the north and the ocean in the south.",
+      "region": "Indian Subcontinent",
+      "bigSix": ["continuity_change", "perspective"]
+    },
+    {
+      "id": "ev-bh-xuanzang",
+      "year": 629,
+      "yearLabel": "629–645 CE",
+      "title": "Xuanzang Standardizes 'Yindu' in Chinese",
+      "summary": "Travelling across India for 16 years, Tang scholar Xuanzang establishes 'Yindu'—derived from Sindhu—for Chinese records.",
+      "region": "China & India",
+      "bigSix": ["perspective"]
+    },
+    {
+      "id": "ev-bh-constitution",
+      "year": 1950,
+      "yearLabel": "1950 CE",
+      "title": "Constitution Article 1: 'India, that is Bharat'",
+      "summary": "India's founding charter brings both the global river-derived name and the ancient indigenous name into Article 1.",
+      "region": "New Delhi",
+      "bigSix": ["significance", "continuity_change"]
+    }
+  ],
+  "motifMatches": [
+    {
+      "id": "mm-bh-01",
+      "prompt": "Match the external historical name to the civilisation that coined it",
+      "leftItem": "Hindush (from Sindhu)",
+      "rightItem": "Achaemenid Persian inscriptions under Darius I (c. 518 BCE)",
+      "eraLabel": "6th Century BCE",
+      "explanation": "Old Persian replaced initial 's' with 'h', turning Sindhu into Hindu / Hindush.",
+      "plateId": "ashoka-rock-edict"
+    },
+    {
+      "id": "mm-bh-02",
+      "prompt": "Match the indigenous geographic term to its primary source",
+      "leftItem": "Jambudvipa",
+      "rightItem": "Ashoka's 3rd-century BCE Minor Rock Edicts",
+      "eraLabel": "Mauryan Era",
+      "explanation": "Ashokan Prakrit inscriptions use Jambudvipa ('land of the jamun tree') for the subcontinent.",
+      "plateId": "ashoka-rock-edict"
+    }
+  ],
+  "continuityCards": [
+    {
+      "id": "cc-bh-01",
+      "theme": "River Sindhu as Global Root",
+      "statement": "Persian 'Hindush', Greek 'Indoi', Latin 'India', Arabic 'Al-Hind', and Chinese 'Yindu' all sprang from the river Sindhu.",
+      "classification": "continuity",
+      "periodStart": "518 BCE",
+      "periodEnd": "Present",
+      "evidence": "Recorded continuously in Achaemenid stone inscriptions, Greek histories, and Tang travelogues.",
+      "bigSix": "continuity_change"
+    },
+    {
+      "id": "cc-bh-02",
+      "theme": "From Clan Name to Constitutional Republic",
+      "statement": "'Bharata' expanded from a Vedic people in the Rigveda into a subcontinental geographic ideal and modern Article 1.",
+      "classification": "change",
+      "periodStart": "1500 BCE",
+      "periodEnd": "1950 CE",
+      "evidence": "Traceable from Rigvedic hymns through Mahabharata, Vishnu Purana, and Constituent Assembly Debates.",
+      "bigSix": "significance"
+    }
+  ]
+}

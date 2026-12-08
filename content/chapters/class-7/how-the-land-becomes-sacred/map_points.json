@@ -1,0 +1,92 @@
+{
+  "chapterId": "c7-p1-ch08-land-becomes-sacred",
+  "basemap": "india-physical-relief",
+  "center": [78.5, 21.5],
+  "scale": 1200,
+  "points": [
+    {
+      "id": "mp-sc-badrinath",
+      "name": "Badrinath (Himalayan Dham)",
+      "lat": 30.7433,
+      "lon": 79.4938,
+      "category": "monument",
+      "era": "Ancient to Living",
+      "year": 800,
+      "description": "High-altitude Garhwal Himalayan pilgrimage site near the Alaknanda river, northern anchor of the Char Dham circuit.",
+      "significance": "Links Himalayan watersheds to pan-Indian pilgrimage."
+    },
+    {
+      "id": "mp-sc-prayagraj",
+      "name": "Prayagraj (Triveni Sangam)",
+      "lat": 25.425,
+      "lon": 81.883,
+      "category": "settlement",
+      "era": "Ancient to Living",
+      "year": -200,
+      "description": "Sacred confluence of the Ganga and Yamuna (with the legendary Sarasvati), hosting ancient Kumbh gatherings.",
+      "significance": "Celebrated in Rigvedic and Puranic river reverence."
+    },
+    {
+      "id": "mp-sc-shatrunjaya",
+      "name": "Shatrunjaya (Palitana, Gujarat)",
+      "lat": 21.522,
+      "lon": 71.816,
+      "category": "monument",
+      "era": "Early Historic to Living",
+      "year": 500,
+      "description": "Sacred hilltop complex in Saurashtra revered as a foremost Jain tirtha alongside Sammed Shikharji.",
+      "significance": "Demonstrates Jain sacred mountain geography."
+    },
+    {
+      "id": "mp-sc-sanchi",
+      "name": "Sanchi & Bodh Gaya Circuit",
+      "lat": 23.4793,
+      "lon": 77.7398,
+      "category": "monument",
+      "era": "3rd Century BCE onward",
+      "year": -100,
+      "description": "UNESCO-listed Buddhist pilgrimage landmark connecting Malwa crossroads to Bodh Gaya and Nalanda.",
+      "plateId": "sanchi-torana",
+      "significance": "Cross-regional monastic and lay pilgrimage hub."
+    },
+    {
+      "id": "mp-sc-rameswaram",
+      "name": "Rameswaram (Southern Dham)",
+      "lat": 9.2881,
+      "lon": 79.3174,
+      "category": "monument",
+      "era": "Ancient to Living",
+      "year": 900,
+      "description": "Coastal island sanctuary in Tamil Nadu pairing southern pilgrimage with northern Kashi and Badrinath.",
+      "significance": "Southern anchor of India's north-south tirtha axis."
+    },
+    {
+      "id": "mp-sc-kavu",
+      "name": "Western Ghats Devrai & Kerala Kavu Groves",
+      "lat": 10.52,
+      "lon": 76.21,
+      "category": "settlement",
+      "era": "Traditional Living Ecology",
+      "year": 1200,
+      "description": "Community-protected old-growth forest patches safeguarding endemic species, medicinal plants, and water springs.",
+      "significance": "Living link between sacredness and biodiversity conservation."
+    }
+  ],
+  "routes": [
+    {
+      "id": "rt-sc-char-dham-spine",
+      "name": "North–South & East–West Tirtha Axis",
+      "kind": "overland",
+      "coordinates": [
+        [79.4938, 30.7433],
+        [81.883, 25.425],
+        [77.7398, 23.4793],
+        [71.816, 21.522],
+        [79.3174, 9.2881]
+      ],
+      "era": "Ancient to Present",
+      "commodities": ["Pilgrim hospitality", "Manuscripts", "Sacred water", "Ideas"],
+      "description": "Illustrates how north-south and east-west pilgrimages wove India's physical geography into shared memory."
+    }
+  ]
+}

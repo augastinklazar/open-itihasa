@@ -132,9 +132,14 @@
   .bf-group { margin: 0; padding: 0; border: 0; }
   .bf-group legend { font-size: 0.78rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: var(--ink-muted); margin-bottom: 0.35rem; }
   .bf-chips { display: flex; flex-wrap: wrap; gap: 0.4rem; }
-  .bf-chip { min-height: var(--touch-target); padding: 0.4rem 0.75rem; border-radius: var(--radius-sm); border: 1px solid var(--border-manuscript); background: var(--bg-card); color: var(--ink-primary); font-size: 0.85rem; text-align: start; cursor: pointer; transition: border-color var(--transition-fast), background-color var(--transition-fast); }
-  .bf-chip:hover:not(:disabled) { border-color: var(--brand-indigo); }
+  .bf-chip { min-height: var(--touch-target); max-width: 100%; padding: 0.4rem 0.75rem; border-radius: var(--radius-sm); border: 1px solid var(--border-manuscript); background: var(--bg-card); color: var(--ink-primary); font-size: 0.85rem; text-align: start; cursor: pointer; transition: transform 180ms var(--ease-spring-spatial, cubic-bezier(0.34, 1.45, 0.64, 1)), border-color 160ms var(--ease-effects, cubic-bezier(0.2, 0, 0, 1)), background-color 160ms var(--ease-effects, cubic-bezier(0.2, 0, 0, 1)); }
+  .bf-chip:hover:not(:disabled) { border-color: var(--brand-indigo); transform: translateY(-1px); }
+  .bf-chip:active:not(:disabled) { transform: scale(0.97); }
   .bf-chip.is-active { background: var(--brand-indigo); color: #ffffff; border-color: var(--brand-indigo-deep); font-weight: 700; }
   :global([data-theme='high-contrast']) .bf-chip.is-active { color: #0b0f14; }
   .bf-actions { margin-top: 0.85rem; }
+  @media (prefers-reduced-motion: reduce) {
+    .bf-chip { transition-duration: 0.01ms !important; }
+  }
+  :global([data-reduced-motion='true']) .bf-chip { transition-duration: 0.01ms !important; }
 </style>

@@ -1,0 +1,51 @@
+id: c12-t10-rebels-and-raj
+slug: rebels-and-the-raj
+grade: 12
+book: "Themes in Indian History Part III"
+chapterNumber: "Theme 10"
+title: "Rebels and the Raj"
+subtitle: "Azamgarh Proclamation, Awadh Taluqdars & 1857 Visual Propaganda (CUET 314 / UPSC)"
+theme: "The Revolt of 1857 and Its Representations"
+era: "The Uprising of 1857–1858 CE"
+yearRange: [1856, 1858]
+region: "Meerut, Delhi, Lucknow (Awadh), Kanpur, Jhansi, Barout & Azamgarh"
+syllabus_track: ncf_se_2026
+edition_status: active
+competencies:
+  - CBSE-12-T10
+  - CUET-314-U11
+  - SEIXAS-PERSPECTIVES
+  - SEIXAS-ETHICS
+archetypes:
+  - source-detective
+  - map-cartography
+  - retrieval
+bigSixFocus:
+  - perspective
+  - ethical_dimension
+  - evidence
+plateIds:
+  - revolt-1857-proclamation
+content_advisory:
+  required: true
+  summary: "Examines the 1857–1858 uprising, wartime loss of civilian and sepoy lives, and harsh British punitive reprisals strictly through archival proclamations, dispatches, and visual-propaganda analysis, without gamifying violence or suffering."
+  reflectionPrompt: "In your Field Journal, reflect on why almost all surviving visual records of 1857 come from British illustrated presses while rebel Urdu and Persian proclamations survive largely through English intelligence translations."
+citations:
+  - title: "Freedom Struggle in Uttar Pradesh (Vols. I–V: Azamgarh Proclamation & 1857 Ishtahars)"
+    authorOrBody: "S.A.A. Rizvi & M.L. Bhargava (eds.)"
+    archiveOrPublisher: "Publications Bureau, Information Dept. UP / National Archives of India"
+    yearOrEdition: "1957–1960"
+  - title: "Awadh in Revolt, 1857–1858: A Study of Popular Resistance"
+    authorOrBody: "Rudrangshu Mukherjee"
+    archiveOrPublisher: "Oxford University Press, New Delhi"
+    yearOrEdition: "1984"
+  - title: "Four Rebels of Eighteen-Fifty-Seven (Shah Mal & Maulvi Ahmadullah Shah)"
+    authorOrBody: "Gautam Bhadra (Subaltern Studies IV, ed. Ranajit Guha)"
+    archiveOrPublisher: "Oxford University Press, New Delhi"
+    yearOrEdition: "1985"
+estimatedMinutes: 45
+examTags:
+  - CBSE-Board-12
+  - CUET-314
+  - UPSC-Prelims
+  - Trauma-Informed

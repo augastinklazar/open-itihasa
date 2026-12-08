@@ -1,0 +1,194 @@
+{
+  "chapterId": "c6-ch08-unity-in-diversity",
+  "sparkHook": "Why do Pongal, Lohri, Magh Bihu, and Uttarayan celebrate the same January sun—and how do pit looms weave diversity into one cloth?",
+  "eraTag": "c. 500 BCE – Present",
+  "crossLinks": [
+    {
+      "chapterId": "c6-ch07-cultural-roots",
+      "grade": 6,
+      "slug": "indias-cultural-roots",
+      "title": "India's Cultural Roots",
+      "relation": "Traces the ancient philosophical pluralism behind India's diverse regional traditions."
+    },
+    {
+      "chapterId": "c8-p1-ch03-rise-of-marathas",
+      "grade": 8,
+      "slug": "rise-of-the-marathas",
+      "title": "The Rise of the Marathas",
+      "relation": "Shows how regional languages and devotional traditions supported resilient local polities."
+    }
+  ],
+  "timeGlitches": [
+    {
+      "id": "c6-ud-tg-01",
+      "statement": "In the 17th century, Masulipatnam weavers dyed Coromandel chintz using synthetic petroleum pigments imported from Manchester.",
+      "glitchToken": "synthetic petroleum pigments imported from Manchester",
+      "correction": "Indian dyers mastered washfast natural madder root, indigo, and mineral mordant chemistry centuries before synthetic dyes.",
+      "eraLabel": "17th Century CE",
+      "takeaway": "Coromandel chintz relied on plant-and-mineral mordant dyeing long before synthetic industrial dyes.",
+      "examFact": "European demand for washfast Indian chintz led Britain to pass the 1700 and 1721 Calico Acts.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c6-ud-tg-02",
+      "statement": "In 1180 CE, Tamil poet Kambar translated the Ramayana using electric printing presses in Madras.",
+      "glitchToken": "electric printing presses",
+      "correction": "Kambar composed the Tamil Ramayanam in the 12th century CE; it circulated for centuries via palm-leaf manuscripts and oral recitation.",
+      "eraLabel": "12th Century CE",
+      "takeaway": "Regional Indian epics spread through palm-leaf manuscripts and oral performances centuries before printing.",
+      "examFact": "Kamba Ramayanam (Tamil), Pampa Bharata (Kannada), and Ramcharitmanas (Awadhi) show rich regional adaptation.",
+      "bigSixTag": "continuity_change"
+    }
+  ],
+  "dominoChains": [
+    {
+      "id": "c6-ud-dc-01",
+      "title": "Climate, Pit Looms & Global Cloth",
+      "cause": "Diverse climates grow cotton, mulberry, tassar, and golden Muga silk across India",
+      "catalyst": "Weavers combine humidity-regulating pit looms with regional ikat, brocade, and mordant dyes",
+      "consequence": "One shared tradition of unstitched cloth blooms into dozens of distinct regional weaves",
+      "distractors": [
+        "All regions wear only heavy wool imported by caravan",
+        "Mordant dyeing techniques disappear before 1000 CE"
+      ],
+      "takeaway": "Regional ecology and loom engineering turned shared cotton-and-silk skills into vibrant local textiles.",
+      "examFact": "Ground pit looms used natural soil moisture to keep fine cotton warp yarns strong while weaving.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c6-ud-dc-02",
+      "title": "Many Voices Sharing One Story",
+      "cause": "Merchants, pilgrims, and storytellers travel between distant river valleys",
+      "catalyst": "Poets adapt Panchatantra fables and epics into Tamil, Bengali, Awadhi, and folk idioms",
+      "consequence": "Communities across India share common characters while treasuring local cultural flavours",
+      "distractors": [
+        "Every state bans translations into regional languages",
+        "Folk singers erase all animal characters from fables"
+      ],
+      "takeaway": "Translating and adapting shared stories into regional tongues built lasting unity across diversity.",
+      "examFact": "The Panchatantra travelled from Sanskrit into over 50 languages across India, West Asia, and Europe.",
+      "bigSixTag": "perspective"
+    }
+  ],
+  "meanwhileWorld": [
+    {
+      "id": "c6-ud-mw-01",
+      "anchorTitle": "Panchatantra Fables Circulate Across Languages",
+      "anchorYearLabel": "c. 300–600 CE",
+      "anchorRegion": "India & West Asia",
+      "prompt": "As Panchatantra fables spread across India and reached Persia (Kalila wa Dimna), what linked Afro-Eurasia?",
+      "contemporaryMatch": "Silk Road and Indian Ocean caravans carry texts, spices, and textiles across empires",
+      "distractors": [
+        "Steam locomotives cross Japan from Shimbashi to Yokohama",
+        "Mahatma Gandhi marches to Dandi beach",
+        "Harappans construct Mohenjo-daro's Great Bath"
+      ],
+      "takeaway": "Trade routes carried Indian fables like the Panchatantra into Persian, Arabic, and European literature.",
+      "examFact": "Translated into Middle Persian (Pahlavi) in the 6th century CE as Kalila wa Dimna.",
+      "bigSixTag": "significance"
+    },
+    {
+      "id": "c6-ud-mw-02",
+      "anchorTitle": "Coromandel Chintz & Global Textile Fame",
+      "anchorYearLabel": "1700–1721 CE",
+      "anchorRegion": "Coromandel & Surat",
+      "prompt": "In 1700–1721, while Indian chintz amazed European buyers, how did Britain respond?",
+      "contemporaryMatch": "British Parliament passes the Calico Acts banning imported dyed Indian cottons",
+      "distractors": [
+        "Ashoka sends Dhamma envoys to Macedonia",
+        "Sumerian scribes invent proto-cuneiform clay tablets",
+        "Vijayanagara builds the Hampi Lotus Mahal"
+      ],
+      "takeaway": "Indian mordant-dyed textiles were so prized globally that Britain enacted protective Calico bans.",
+      "examFact": "The Calico Acts (1700, 1721) shielded English woollen mills from Indian cotton textiles.",
+      "bigSixTag": "cause_consequence"
+    }
+  ],
+  "broadsheetForges": [
+    {
+      "id": "c6-ud-bf-01",
+      "prompt": "Assemble the handloom craft archive record.",
+      "correctHeadline": "Pit-Loom Weavers & Natural Mordant Dyers Anchor Regional Craft Clusters",
+      "correctLocation": "Masulipatnam & Kanchipuram",
+      "correctQuote": "Earthen treadle pits keep fine cotton supple beneath madder and indigo motifs.",
+      "headlineDistractors": [
+        "Mauryan Pillars Quarried From Chunar Sandstone",
+        "Constituent Assembly Opens Debate in New Delhi"
+      ],
+      "locationDistractors": [
+        "Bhimbetka Quartzite Cliffs, Raisen",
+        "Uruk Ziggurat, Mesopotamia"
+      ],
+      "quoteDistractors": [
+        "Five punch marks stamped silver karshapanas.",
+        "Hematite pebbles painted hunters above chert blades."
+      ],
+      "takeaway": "Regional textile clusters united craft engineering with local ecological dye traditions.",
+      "examFact": "India's textile map spans Banarasi brocade, Kanjeevaram silk, Patola double-ikat, and Assam Muga.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c6-ud-bf-02",
+      "prompt": "Assemble the literary heritage bulletin on shared epics.",
+      "correctHeadline": "Kamba, Krittivas, and Tulsidas Re-Imagine Shared Epics in Living Tongues",
+      "correctLocation": "Thanjavur, Bengal & Varanasi",
+      "correctQuote": "Regional poetry carried familiar characters into every village courtyard and festival.",
+      "headlineDistractors": [
+        "Dholavira Reservoirs Catch Monsoon Streams",
+        "Frankfurt Parliament Drafts 1849 Charter"
+      ],
+      "locationDistractors": [
+        "Lothal Dockyard, Kachchh Gulf",
+        "Maski Granite Boulder, Karnataka"
+      ],
+      "quoteDistractors": [
+        "Steatite unicorn seals verified cargo bales.",
+        "Brahmi letters named Devanampiya Asoka."
+      ],
+      "takeaway": "Regional-language classics turned shared epic traditions into living everyday heritage.",
+      "examFact": "Every major Indian language—and many tribal oral traditions—preserves unique epic retellings.",
+      "bigSixTag": "perspective"
+    }
+  ],
+  "dilemmaCards": [
+    {
+      "id": "c6-ud-dil-01",
+      "roleTitle": "Museum Textile Curator",
+      "scenario": "Exhibition space is tight. A planner wants to display only royal gold-thread Banarasi silk and drop rural cotton weaves and tribal embroidery.",
+      "leftChoice": "Showcase everyday cotton pit-loom fabrics and tribal textiles beside silk brocades",
+      "rightChoice": "Exclude rural weaves and show only courtly silk",
+      "leftEffects": { "legitimacy": 16, "treasury": 2, "stability": 14 },
+      "rightEffects": { "legitimacy": -16, "treasury": 4, "stability": -12 },
+      "historicalPath": "left",
+      "takeaway": "Everyday spinners, dyers, and tribal embroiderers shaped India's textile diversity alongside royal workshops.",
+      "examFact": "Handloom clusters across all states reflect local cotton, silk, wool, and natural dye ecosystems.",
+      "bigSixTag": "perspective"
+    },
+    {
+      "id": "c6-ud-dil-02",
+      "roleTitle": "Festival Calendar Designer",
+      "scenario": "Students assume Pongal, Lohri, Magh Bihu, and Uttarayan are unrelated holidays because each state has different names and dishes.",
+      "leftChoice": "Highlight how all mark mid-January harvest gratitude under distinct local traditions",
+      "rightChoice": "List only one state's festival and ignore the others",
+      "leftEffects": { "legitimacy": 15, "treasury": 0, "stability": 15 },
+      "rightEffects": { "legitimacy": -15, "treasury": 0, "stability": -12 },
+      "historicalPath": "left",
+      "takeaway": "Mid-January harvest festivals illustrate 'many in the one' across India's diverse regions.",
+      "examFact": "Makara Sankranti aligns with the sun's apparent northward transit (Uttarayana) and winter-spring harvests.",
+      "bigSixTag": "continuity_change"
+    },
+    {
+      "id": "c6-ud-dil-03",
+      "roleTitle": "Regional Manuscript Archivist",
+      "scenario": "A donor offers funds to preserve only Sanskrit epic copies while discarding Tamil, Bengali, and oral tribal versions as 'non-standard'.",
+      "leftChoice": "Preserve Sanskrit alongside Tamil, Bengali, Awadhi, and folk versions equally",
+      "rightChoice": "Discard all regional-language epic manuscripts",
+      "leftEffects": { "legitimacy": 18, "treasury": -4, "stability": 16 },
+      "rightEffects": { "legitimacy": -18, "treasury": 4, "stability": -16 },
+      "historicalPath": "left",
+      "takeaway": "Regional retellings are core proof of how diverse Indian communities made shared stories their own.",
+      "examFact": "Sahitya Akademi studies document hundreds of regional and oral Ramayana-Mahabharata traditions.",
+      "bigSixTag": "continuity_change"
+    }
+  ]
+}

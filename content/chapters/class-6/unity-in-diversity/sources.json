@@ -1,0 +1,132 @@
+{
+  "chapterId": "c6-ch08-unity-in-diversity",
+  "sources": [
+    {
+      "id": "src-c6-ud-calico-loom",
+      "title": "Ground Pit-Loom Mechanism & Coromandel Mordant-Dyed Chintz Specimen",
+      "type": "artifact",
+      "dateLabel": "17th–19th Century CE",
+      "origin": "Masulipatnam, Surat & Regional Handloom Clusters",
+      "plateId": "calico-weaver-loom",
+      "excerpt": "Indian artisans used sunken ground pit looms—keeping cotton threads supple in natural earth humidity—alongside madder and indigo mordant dyeing to craft patterned fabrics prized across India and global sea lanes.",
+      "translationNote": "Technical craft reconstruction comparing Coromandel chintz mordant dyeing with regional handloom clusters.",
+      "provenance": "Metropolitan Museum of Art textile specimen & Ministry of Textiles handloom archive.",
+      "sourceCitation": "The Metropolitan Museum of Art (Acc. 1982.66); Ministry of Textiles Traditional Handloom Craft Clusters (2020).",
+      "reliabilityPrompt": "Why did weavers sink treadles into an earthen pit beneath the loom rather than building every loom high above the floor?",
+      "biasIndicators": [
+        "Museum collections preserve fine export chintz and royal silk brocades more often than everyday homespun khadi.",
+        "Written European trade ledgers focus on port prices rather than the daily skill of rural spinners and dyers."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-ud-pit",
+          "x": 230,
+          "y": 380,
+          "radius": 50,
+          "label": "Humidity-Control Treadle Pit",
+          "detail": "Sitting with feet inside an earthen pit kept delicate handspun cotton warp threads cool and elastic during dry summers.",
+          "bigSix": "evidence",
+          "clue": "Notice how local climate shaped loom engineering."
+        },
+        {
+          "id": "hs-ud-chintz",
+          "x": 585,
+          "y": 240,
+          "radius": 52,
+          "label": "Madder & Indigo Mordant Chintz",
+          "detail": "Washfast floral dyes used alum and iron mordants—chemistry mastered across Coromandel, Gujarat, and Rajasthan.",
+          "bigSix": "continuity_change",
+          "clue": "Compare mordant dyeing with regional ikat and bandhani traditions."
+        }
+      ],
+      "bigSix": ["evidence", "continuity_change"]
+    },
+    {
+      "id": "src-c6-ud-sanchi-stories",
+      "title": "Stone Story Carvings at Sanchi & Pan-Indian Narrative Heritage",
+      "type": "monument",
+      "dateLabel": "c. 100 BCE – 17th Century CE",
+      "origin": "Sanchi (Madhya Pradesh) & Regional Literary Centres",
+      "plateId": "sanchi-torana",
+      "excerpt": "Carved sandstone panels on Sanchi's gateways visually narrate Jataka fables that parallel the Panchatantra and regional Ramayana/Mahabharata traditions—stories retold across Tamil, Bengali, Assamese, Kannada, and tribal songs.",
+      "translationNote": "Comparative cultural synthesis linking Sanchi visual storytelling with Sahitya Akademi regional epic studies.",
+      "provenance": "Sanchi UNESCO WHC #524 stone reliefs and Sahitya Akademi comparative literary archives.",
+      "sourceCitation": "V. Raghavan (ed.), The Ramayana Tradition in Asia (Sahitya Akademi, 1980); UNESCO WHC No. 524.",
+      "reliabilityPrompt": "How does carving moral stories in public stone gateways mirror the spread of Panchatantra and epic retellings across India?",
+      "biasIndicators": [
+        "Written manuscripts record famous poets like Kamba or Tulsidas while oral tribal retellings often went unrecorded until modern ethnography."
+      ],
+      "hotspots": [
+        {
+          "id": "hs-ud-narratives",
+          "x": 400,
+          "y": 245,
+          "radius": 52,
+          "label": "Carved Architrave Story Bands",
+          "detail": "Continuous horizontal stone friezes allowed pilgrims from distant regions who spoke different languages to read shared moral stories visually.",
+          "bigSix": "perspective",
+          "clue": "Visual fables bridged regional speech differences."
+        },
+        {
+          "id": "hs-ud-pillars",
+          "x": 275,
+          "y": 330,
+          "radius": 45,
+          "label": "Regional Guild Diversity",
+          "detail": "Donations carved in Brahmi show artisans and travellers from Malwa, the Deccan, and the Ganga plain converging at one monument.",
+          "bigSix": "continuity_change",
+          "clue": "Look at how pilgrimage and trade knit distant areas together."
+        }
+      ],
+      "bigSix": ["perspective", "continuity_change"]
+    }
+  ],
+  "corroborations": [
+    {
+      "id": "corr-c6-ud-01",
+      "prompt": "How do India's mid-January harvest festivals (Pongal, Makara Sankranti, Lohri, Magh Bihu, Uttarayan) demonstrate 'many in the one'?",
+      "sourceIds": ["src-c6-ud-calico-loom", "src-c6-ud-sanchi-stories"],
+      "claim": "Distinct regional customs celebrate a shared seasonal and agricultural milestone across India.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Diverse local songs, sweets, and rituals across Tamil Nadu, Punjab, Assam, and Gujarat all mark the same mid-January harvest and solar transition.",
+          "isCorrect": true,
+          "feedback": "Correct! Different regional expressions grow from one shared ecological and seasonal rhythm.",
+          "bigSixTag": "continuity_change"
+        },
+        {
+          "id": "opt-b",
+          "text": "An imperial decree forced every state to cook the exact same dish with identical spices.",
+          "isCorrect": false,
+          "feedback": "Incorrect. Regional crops like sesame, sugarcane, rice, and jaggery shaped distinct local celebratory dishes.",
+          "bigSixTag": "perspective"
+        }
+      ],
+      "examTag": "NCF-C2.2"
+    },
+    {
+      "id": "corr-c6-ud-02",
+      "prompt": "Why did the Panchatantra fables and Ramayana-Mahabharata epics circulate so widely across India and Asia?",
+      "sourceIds": ["src-c6-ud-sanchi-stories"],
+      "claim": "Regional translation and folk adaptation kept shared stories alive in local idioms.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Poets, storytellers, and sculptors continually adapted shared plots into regional languages, folk songs, and local landscapes.",
+          "isCorrect": true,
+          "feedback": "Exact! Adaptability in Tamil, Bengali, Kannada, Awadhi, and tribal lore gave epics lasting shared resonance.",
+          "bigSixTag": "perspective"
+        },
+        {
+          "id": "opt-b",
+          "text": "Because printing presses distributed identical Sanskrit paperbacks in 400 BCE.",
+          "isCorrect": false,
+          "feedback": "Incorrect. Oral performance, palm-leaf manuscripts, and carved art carried these stories long before modern printing.",
+          "bigSixTag": "evidence"
+        }
+      ],
+      "examTag": "SEIXAS-CONTINUITY"
+    }
+  ]
+}

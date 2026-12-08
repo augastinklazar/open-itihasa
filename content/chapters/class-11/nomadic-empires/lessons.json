@@ -1,0 +1,408 @@
+{
+  "chapterId": "c11-t03-nomadic-empires",
+  "version": "2026-27.4",
+  "crossChapterLinks": [
+    {
+      "chapterId": "c11-t02-empire-three-continents",
+      "grade": 11,
+      "slug": "empire-across-three-continents",
+      "title": "An Empire Across Three Continents",
+      "relation": "Contrasts sedentary Roman city administration with mobile Mongol steppe governance."
+    },
+    {
+      "chapterId": "c11-t04-three-orders",
+      "grade": 11,
+      "slug": "the-three-orders",
+      "title": "The Three Orders",
+      "relation": "Shows how 14th-century Eurasian caravan routes linked Mongol lands to European trade and plague."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c11-nom-lesson-0",
+      "chapterId": "c11-t03-nomadic-empires",
+      "grade": 11,
+      "slug": "nomadic-empires",
+      "lessonIndex": 0,
+      "kind": "concept",
+      "title": "1206 Quriltai & Decimal Cavalry Power",
+      "subtitle": "How Temujin unified scattered steppe clans into an integrated Eurasian force",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1162–1227 CE",
+        "region": "Mongolian Steppe & Onon River",
+        "yearsAgoLabel": "About 820 years ago",
+        "hookQuestion": "How did a youth orphaned on the Mongolian steppe build the largest contiguous land empire in history?"
+      },
+      "blocks": [
+        {
+          "id": "c11-nom-l0-b1",
+          "kind": "story-beat",
+          "heading": "Temujin to Genghis Khan (1206)",
+          "body": "Steppe pastoralists needed grain, iron, and textiles from settled neighbours like China, while cities sought horses and furs. Born c. 1162, Temujin overcame his father's murder and clan betrayal by forging sworn friendships (anda). At the 1206 Onon River quriltai, elders proclaimed him Genghis Khan, 'Universal Ruler'.",
+          "glossaryTerms": ["Quriltai"],
+          "audioNarration": "Steppe pastoralists needed grain, iron, and textiles from settled neighbours like China, while cities sought horses and furs. Born c. 1162, Temujin overcame his father's murder and clan betrayal by forging sworn friendships (anda). At the 1206 Onon River quriltai, elders proclaimed him Genghis Khan, 'Universal Ruler'."
+        },
+        {
+          "id": "c11-nom-l0-b2",
+          "kind": "story-beat",
+          "heading": "Decimal Units and Siege Adaptation",
+          "body": "Genghis Khan erased old tribal blood-feuds by regrouping soldiers into mixed decimal regiments of ten, hundred, thousand, and ten-thousand (tuman) led by loyal companions (nokor). Equally vital, Mongol armies recruited Chinese and Persian siege engineers—turning mobile horse-archers into masters of walled cities from Beijing to Samarkand.",
+          "glossaryTerms": ["Tuman"],
+          "audioNarration": "Genghis Khan erased old tribal blood-feuds by regrouping soldiers into mixed decimal regiments of ten, hundred, thousand, and ten-thousand (tuman) led by loyal companions (nokor). Equally vital, Mongol armies recruited Chinese and Persian siege engineers—turning mobile horse-archers into masters of walled cities from Beijing to Samarkand."
+        },
+        {
+          "id": "c11-nom-l0-qc1",
+          "kind": "quick-check",
+          "question": "Why did Genghis Khan's decimal reorganisation transform Mongol military politics?",
+          "options": [
+            "Mixing defeated clans into units of 10 to 10,000 replaced old tribal loyalties with unified command",
+            "It forbade Mongol soldiers from riding horses in winter",
+            "It handed military command strictly to Roman senators"
+          ],
+          "answer": "Mixing defeated clans into units of 10 to 10,000 replaced old tribal loyalties with unified command",
+          "encouragingFeedback": "Exact! Breaking aristocratic tribal identities created disciplined loyalty across multi-ethnic campaigns.",
+          "examPrecisionNote": "Also remember Mongol recruitment of skilled siege engineers, naphtha throwers, and craftsmen from conquered towns."
+        }
+      ],
+      "retentionPrompt": "Trace the decimal-unit domino chain and weigh a 1206 steppe commander's choice.",
+      "retentionCards": [
+        {
+          "type": "domino-chain",
+          "cardId": "c11-nom-dc-01"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c11-nom-dil-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c11-nom-l0-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "At the 1206 Onon River quriltai, Temujin was proclaimed Genghis Khan ('Universal Ruler').",
+          "Decimal military organisation (units of 10 to 10,000) replaced rival tribal clans with unified discipline.",
+          "Combining steppe cavalry speed with captured siege engineering enabled victories across China and Central Asia."
+        ],
+        "examPrecisionNote": "Comparative Cue: Contrast the 1206 Mongol quriltai with the 1206 founding of the Delhi Sultanate in North India."
+      }
+    },
+    {
+      "id": "c11-nom-lesson-1",
+      "chapterId": "c11-t03-nomadic-empires",
+      "grade": 11,
+      "slug": "nomadic-empires",
+      "lessonIndex": 1,
+      "kind": "concept",
+      "title": "The Yam Courier Network, Paiza & Pax Mongolica",
+      "subtitle": "How postal relays and silver passports knit China, Persia, and Europe together",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1227–1350 CE",
+        "region": "Karakorum, Khanbaliq, Tabriz & Sarai",
+        "yearsAgoLabel": "About 750 years ago",
+        "hookQuestion": "How could royal orders travel thousands of miles across Asia faster than any medieval European king could ride?"
+      },
+      "blocks": [
+        {
+          "id": "c11-nom-l1-b1",
+          "kind": "story-beat",
+          "heading": "Yam Relays and Silver Paiza Passports",
+          "body": "Once conquests split into four uluses under Genghis Khan's sons, Mongol rulers maintained unity through the Yam—a chain of relay posts spaced roughly 25 miles apart supplying fresh horses and riders. Envoys and ortoq merchants carried inscribed metal paiza (gerege) tablets guaranteeing safe passage and lodging.",
+          "glossaryTerms": ["Yam", "Paiza"],
+          "audioNarration": "Once conquests split into four uluses under Genghis Khan's sons, Mongol rulers maintained unity through the Yam—a chain of relay posts spaced roughly 25 miles apart supplying fresh horses and riders. Envoys and ortoq merchants carried inscribed metal paiza (gerege) tablets guaranteeing safe passage and lodging."
+        },
+        {
+          "id": "c11-nom-l1-map1",
+          "kind": "map-story",
+          "title": "The Eurasian Yam & Silk Road Corridor",
+          "basemap": "world-trade-routes",
+          "intro": "Explore the trans-continental corridor linking Khanbaliq, Karakorum, Samarkand, Tabriz, and Sarai.",
+          "layers": [
+            {
+              "id": "nom-yam-routes",
+              "label": "Four Ulus Capitals & Yam",
+              "caption": "Unified relay networks connected Yuan China, the Chagatai Khanate, Ilkhanid Persia, and the Golden Horde.",
+              "showPoints": true,
+              "showRoutes": true
+            }
+          ],
+          "points": [
+            {
+              "id": "mp-nom-karakorum",
+              "name": "Karakorum",
+              "lat": 47.1975,
+              "lon": 102.838,
+              "category": "capital",
+              "era": "Mongol Capital",
+              "year": 1220,
+              "description": "Orkhon valley hub anchored by multi-faith workshops and the Yam."
+            },
+            {
+              "id": "mp-nom-tabriz",
+              "name": "Tabriz (Ilkhanate)",
+              "lat": 38.0962,
+              "lon": 46.2738,
+              "category": "capital",
+              "era": "Ilkhanate Persia",
+              "year": 1265,
+              "description": "Cosmopolitan Persian court where Rashid al-Din compiled world history.",
+              "plateId": "kabir-bhakti-manuscript"
+            },
+            {
+              "id": "mp-nom-khanbaliq",
+              "name": "Khanbaliq (Beijing)",
+              "lat": 39.9042,
+              "lon": 116.4074,
+              "category": "capital",
+              "era": "Yuan Dynasty",
+              "year": 1271,
+              "description": "Qubilai Khan's imperial capital linking East Asian goods to Silk Road relays."
+            }
+          ],
+          "routes": [
+            {
+              "id": "rt-nom-yam-steppe",
+              "name": "Pax Mongolica Yam Corridor",
+              "kind": "overland",
+              "coordinates": [
+                [116.4074, 39.9042],
+                [102.838, 47.1975],
+                [66.9597, 39.6542],
+                [46.2738, 38.0962],
+                [47.42, 47.175]
+              ],
+              "era": "13th–14th c. CE",
+              "commodities": ["Silk", "Spices", "Paper", "Dispatches"],
+              "description": "Overland postal and caravan highway linking East Asia to the Black Sea."
+            }
+          ]
+        },
+        {
+          "id": "c11-nom-l1-b2",
+          "kind": "story-beat",
+          "heading": "Yasa and Sedentary Adaptation",
+          "body": "Early conquests shattered Persian qanat irrigation canals, yet later rulers adapted. In Yuan China, Qubilai Khan protected farms; in Iran, Ilkhan Ghazan Khan (1295–1304) and vizier Rashid al-Din curbed pastoral raids on villages, weaving ancestral yasa decrees together with Islamic and Confucian statecraft.",
+          "glossaryTerms": ["Yasa"],
+          "audioNarration": "Early conquests shattered Persian qanat irrigation canals, yet later rulers adapted. In Yuan China, Qubilai Khan protected farms; in Iran, Ilkhan Ghazan Khan (1295–1304) and vizier Rashid al-Din curbed pastoral raids on villages, weaving ancestral yasa decrees together with Islamic and Confucian statecraft."
+        },
+        {
+          "id": "c11-nom-l1-qc1",
+          "kind": "quick-check",
+          "question": "How did pastoralists finance the fast Yam horse-relay network across the Mongol Empire?",
+          "options": [
+            "Through a dedicated herd-tax (qubcur) contributing horses and supplies for courier stations",
+            "By selling Dressel 2-4 olive oil amphorae in Rome",
+            "By abolishing all trade taxes across Silk Road cities"
+          ],
+          "answer": "Through a dedicated herd-tax (qubcur) contributing horses and supplies for courier stations",
+          "encouragingFeedback": "Spot on! The qubcur levy sustained horses and riders at relay stations across vast steppe distances.",
+          "examPrecisionNote": "Also remember the bajar tax paid by merchants for armed road protection."
+        }
+      ],
+      "retentionPrompt": "Catch a Yam courier glitch and weigh Ghazan Khan's 1295 farm reform.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c11-nom-tg-01"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c11-nom-dil-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c11-nom-l1-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "The Yam postal relay system and silver paiza passports knit four Mongol uluses into the Pax Mongolica.",
+          "Mongol rulers maintained religious pluralism and partnered with ortoq merchant associations across Eurasia.",
+          "Under Qubilai Khan and Ghazan Khan, Mongol courts shifted from early destruction toward protecting peasant agriculture."
+        ],
+        "examPrecisionNote": "Key Concept: Yasa began as Genghis Khan's practical decrees and evolved into a sacred ancestral code."
+      }
+    },
+    {
+      "id": "c11-nom-lesson-2",
+      "chapterId": "c11-t03-nomadic-empires",
+      "grade": 11,
+      "slug": "nomadic-empires",
+      "lessonIndex": 2,
+      "kind": "concept",
+      "title": "Reading Chroniclers: Secret History vs. Persian Courts",
+      "subtitle": "Why vantage point matters when comparing Mongol, Persian, and European accounts",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1240–1316 CE",
+        "region": "Mongolia & Tabriz",
+        "yearsAgoLabel": "About 720 years ago",
+        "hookQuestion": "How can one empire look like ruthless ruin to one chronicler and disciplined order to another?"
+      },
+      "blocks": [
+        {
+          "id": "c11-nom-l2-b1",
+          "kind": "story-beat",
+          "heading": "Why Nomads Left Fewer Written Records",
+          "body": "Steppe nomads produced few permanent stone archives, so historians long relied on horrified accounts by settled Persian, Chinese, and European clerks. Yet the Mongolian-written Secret History of the Mongols (c. 1240), Persian administrator Juvaini (1260), and vizier Rashid al-Din (c. 1307) offer richer, contrasting evidence.",
+          "glossaryTerms": ["Secret History of the Mongols"],
+          "audioNarration": "Steppe nomads produced few permanent stone archives, so historians long relied on horrified accounts by settled Persian, Chinese, and European clerks. Yet the Mongolian-written Secret History of the Mongols (c. 1240), Persian administrator Juvaini (1260), and vizier Rashid al-Din (c. 1307) offer richer, contrasting evidence."
+        },
+        {
+          "id": "c11-nom-l2-lens1",
+          "kind": "artifact-lens",
+          "title": "Compare Manuscript Streams & Multi-Faith Archives",
+          "plateId": "kabir-bhakti-manuscript",
+          "intro": "Inspect how oral steppe traditions entered Uyghur-Mongol and Persian manuscript streams across Eurasia.",
+          "pins": [
+            {
+              "id": "pin-nom-ms",
+              "x": 238,
+              "y": 250,
+              "label": "Oral Memory to Manuscript",
+              "insight": "The Secret History preserved Mongolian epic genealogy in Uyghur script before Ming scholars transcribed it phonetically.",
+              "examNote": "Unlike urban chronicles, the Secret History records Genghis Khan's own family tensions and steppe alliances."
+            },
+            {
+              "id": "pin-nom-streams",
+              "x": 605,
+              "y": 240,
+              "label": "Three Parallel Perspectives",
+              "insight": "Balancing Mongolian, Persian (Juvaini/Rashid al-Din), and European accounts exposes urban bias and Mongol self-justification alike.",
+              "examNote": "Critical CBSE skill: distinguish Juvaini's eyewitness mixed awe from Rashid al-Din's later Ilkhanid reform prose."
+            }
+          ]
+        },
+        {
+          "id": "c11-nom-l2-voice1",
+          "kind": "primary-voice",
+          "speaker": "Rashid al-Din, Jami' al-Tawarikh (Ilkhanid Vizier)",
+          "dateLabel": "c. 1307 CE",
+          "originalQuote": "If the peasantry are plundered and their qanat canals broken, whence shall the treasury draw grain and horses for the army next year?",
+          "plainEnglish": "A Persian minister advises his Mongol ruler that protecting village farmers enriches the state far more reliably than looting.",
+          "whyItMatters": "Shows how settled bureaucrats reshaped Mongol governance from conquest into sustained fiscal administration."
+        },
+        {
+          "id": "c11-nom-l2-qc1",
+          "kind": "quick-check",
+          "question": "Why is Ata-Malik Juvaini's 13th-century Persian chronicle such a complex historical source?",
+          "options": [
+            "He lamented the destruction of Khorasan's cities yet praised Genghis Khan's military discipline while serving Mongol governors",
+            "He lived in 19th-century London and never visited Iran",
+            "He wrote solely to celebrate Roman wine amphorae"
+          ],
+          "answer": "He lamented the destruction of Khorasan's cities yet praised Genghis Khan's military discipline while serving Mongol governors",
+          "encouragingFeedback": "Thoughtful reading! Juvaini's torn loyalties remind historians to weigh a writer's political position carefully.",
+          "examPrecisionNote": "Pair Juvaini (Tarikh-i Jahangushay) with Rashid al-Din (Jami' al-Tawarikh) and the Secret History."
+        }
+      ],
+      "retentionPrompt": "Catch a Secret History glitch and compare 1307 Tabriz with contemporary Europe.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c11-nom-tg-02"
+        },
+        {
+          "type": "meanwhile-world",
+          "cardId": "c11-nom-mw-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c11-nom-l2-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "The Secret History of the Mongols (c. 1240) provides an insider Mongolian account of Temujin's rise.",
+          "Persian chroniclers Juvaini and Rashid al-Din reveal shifting tensions between urban devastation and Ilkhanid reform.",
+          "Cross-checking steppe, Persian, Chinese, and European sources corrects one-sided stereotypes of nomadic empires."
+        ],
+        "examPrecisionNote": "Big Six Focus: Perspective—how author audience and political role shape historical accounts."
+      }
+    },
+    {
+      "id": "c11-nom-lesson-3",
+      "chapterId": "c11-t03-nomadic-empires",
+      "grade": 11,
+      "slug": "nomadic-empires",
+      "lessonIndex": 3,
+      "kind": "synthesis",
+      "title": "Chapter Synthesis Lab: Steppe Mobility & World History",
+      "subtitle": "Synthesise 1206–1400 military logistics, Pax Mongolica trade, and chronicler perspectives",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1206–1400 CE",
+        "region": "Eurasia",
+        "yearsAgoLabel": "Two-Century Synthesis",
+        "hookQuestion": "How did nomadic steppe communities temporarily unify Eurasia—and why did their successors integrate into settled empires?"
+      },
+      "blocks": [
+        {
+          "id": "c11-nom-l3-b1",
+          "kind": "story-beat",
+          "heading": "Beyond 'Steppe vs. Sown'",
+          "body": "Nomadic empires never lived sealed off from settled cities. Steppe pastures supplied cavalry mobility, while conquered cities supplied siege craft, scribes, and tax bases. Through decimal units, the Yam relay, paiza passes, and evolving yasa laws, Mongol rule transformed Eurasian trade, technology transfer, and historiography.",
+          "glossaryTerms": ["Quriltai", "Yam", "Yasa"],
+          "audioNarration": "Nomadic empires never lived sealed off from settled cities. Steppe pastures supplied cavalry mobility, while conquered cities supplied siege craft, scribes, and tax bases. Through decimal units, the Yam relay, paiza passes, and evolving yasa laws, Mongol rule transformed Eurasian trade, technology transfer, and historiography."
+        },
+        {
+          "id": "c11-nom-l3-flow1",
+          "kind": "cause-flow",
+          "title": "From Steppe Unification to Settled Khanates",
+          "steps": [
+            {
+              "stage": "Cause",
+              "label": "1206 Unification & Decimal Regiments",
+              "detail": "Genghis Khan ended clan feuds via mixed tuman units and recruited skilled siege engineers."
+            },
+            {
+              "stage": "Turning Point",
+              "label": "Yam Relays & Four Uluses",
+              "detail": "Paiza passes and postal posts turned vast conquered territories into the Pax Mongolica trade corridor."
+            },
+            {
+              "stage": "Outcome",
+              "label": "Agrarian & Cultural Synthesis",
+              "detail": "Rulers like Qubilai Khan and Ghazan Khan adopted settled tax bureaus while invoking ancestral yasa."
+            }
+          ]
+        },
+        {
+          "id": "c11-nom-l3-qc1",
+          "kind": "quick-check",
+          "question": "Which historical synthesis best captures the legacy of the Mongol Empire across Eurasia?",
+          "options": [
+            "Though early conquests devastated cities, subsequent Yam relays, paiza passes, and multi-faith courts accelerated Eurasian trade and knowledge exchange",
+            "Mongol khans permanently ended all silk and spice trade between China and Iran",
+            "No written histories or legal codes survived from any Mongol khanate"
+          ],
+          "answer": "Though early conquests devastated cities, subsequent Yam relays, paiza passes, and multi-faith courts accelerated Eurasian trade and knowledge exchange",
+          "encouragingFeedback": "Locked in! That balanced judgement integrates both conquest destruction and Pax Mongolica exchange.",
+          "examPrecisionNote": "Cross-Chapter Link: Continue to Class 11 Theme 4 to see how Eurasian trade corridors also carried plague to feudal Europe in 1347."
+        }
+      ],
+      "retentionPrompt": "Corroborate Mongol vs. Persian sources, assemble Ghazan's 1300 decree, and trace Pax Mongolica.",
+      "retentionCards": [
+        {
+          "type": "bias-decoder",
+          "cardId": "corr-c11-nom-sources"
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c11-nom-bf-02"
+        },
+        {
+          "type": "domino-chain",
+          "cardId": "c11-nom-dc-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c11-nom-l3-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Genghis Khan's 1206 decimal army and siege integration propelled rapid conquests across Asia and eastern Europe.",
+          "The Yam courier system, qubcur tax, and silver paiza passports anchored the Pax Mongolica.",
+          "Comparing the Secret History with Juvaini and Rashid al-Din highlights how settled scribes and steppe rulers reshaped each other."
+        ],
+        "examPrecisionNote": "Indian Connection: Remember how Delhi Sultans built defensive frontiers against Chagatai Mongol incursions in the 13th–14th centuries."
+      }
+    }
+  ]
+}

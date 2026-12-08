@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" role="img" aria-labelledby="title-16 desc-16">
+  <title id="title-16">17th-Century Bhakti Manuscript Folio &amp; Devotional Transmission</title>
+  <desc id="desc-16">Archival plate presenting a 17th-century North Indian devotional pothi manuscript folio of Kabir's verses with rubricated colophon, cotton-rag binding cord, and regional transmission map across Varanasi, Punjab, and Rajasthan.</desc>
+  <defs>
+    <linearGradient id="paperFolio" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F5E8CE"/>
+      <stop offset="60%" stop-color="#EAD6B1"/>
+      <stop offset="100%" stop-color="#D7BE92"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="560" fill="#FBF7EE"/>
+  <rect x="18" y="18" width="764" height="524" fill="none" stroke="#9E7B2F" stroke-width="2"/>
+  <rect x="24" y="24" width="752" height="512" fill="none" stroke="#1B365D" stroke-width="1"/>
+
+  <text x="44" y="54" font-family="Georgia, serif" font-size="11" letter-spacing="2.4" fill="#9E7B2F" font-weight="bold">PLATE XVI · BHAKTI-SUFI DEVOTIONAL LITERATURE · 15th–17th CENTURY CE</text>
+  <text x="44" y="82" font-family="Georgia, serif" font-size="22" fill="#1B365D" font-weight="bold">Kabir Bhakti Pothi Folio &amp; Devotional Corridors</text>
+  <line x1="44" y1="94" x2="756" y2="94" stroke="#9E7B2F" stroke-width="1.2"/>
+
+  <!-- Left: Illuminated Pothi Manuscript Folio -->
+  <g transform="translate(46, 118)">
+    <rect x="8" y="8" width="384" height="328" rx="6" fill="#7D6239" opacity="0.22"/>
+    <rect x="0" y="0" width="384" height="328" rx="6" fill="url(#paperFolio)" stroke="#7A5A2F" stroke-width="2"/>
+    <!-- Traditional Double Red & Yellow Margin Rule (Hashiya) -->
+    <rect x="20" y="20" width="344" height="288" fill="none" stroke="#9E2A2B" stroke-width="1.8"/>
+    <rect x="25" y="25" width="334" height="278" fill="none" stroke="#9E7B2F" stroke-width="1"/>
+    <!-- Central String Binding Hole (Pothi) -->
+    <circle cx="192" cy="164" r="10" fill="#FBF7EE" stroke="#9E2A2B" stroke-width="1.6"/>
+    <circle cx="192" cy="164" r="3" fill="#5A4223"/>
+
+    <!-- Stylised Devanagari / Gurmukhi Manuscript Lines (Symbolic Archival Script Bars) -->
+    <text x="192" y="52" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#9E2A2B" font-weight="bold">॥ श्री सद्गुरु प्रसादि · राग गौड़ी कबीर जी ॥</text>
+    <g stroke="#2B1D0E" stroke-width="2" stroke-linecap="round">
+      <!-- Top half lines -->
+      <line x1="44" y1="74" x2="340" y2="74"/><path d="M 52 74 v 9 M 74 74 v 10 M 102 74 c 4 8 10 8 14 0 M 148 74 v 10 M 186 74 v 9 M 224 74 c 4 8 10 8 14 0 M 274 74 v 10 M 316 74 v 9" fill="none"/>
+      <line x1="44" y1="102" x2="340" y2="102"/><path d="M 58 102 v 9 M 88 102 c 4 8 10 8 14 0 M 132 102 v 10 M 170 102 v 9 M 210 102 v 10 M 256 102 c 4 8 10 8 14 0 M 302 102 v 9" fill="none"/>
+      <line x1="44" y1="130" x2="340" y2="130"/><path d="M 54 130 v 9 M 96 130 v 10 M 140 130 v 9 M 198 130 v 9 M 244 130 c 4 8 10 8 14 0 M 290 130 v 10" fill="none"/>
+
+      <!-- Bottom half lines (divided around central pothi hole) -->
+      <line x1="44" y1="164" x2="170" y2="164"/><line x1="214" y1="164" x2="340" y2="164"/>
+      <line x1="44" y1="198" x2="340" y2="198"/><path d="M 60 198 v 10 M 98 198 c 4 8 10 8 14 0 M 154 198 v 9 M 204 198 v 10 M 258 198 v 9 M 310 198 c 4 8 10 8 14 0" fill="none"/>
+      <line x1="44" y1="226" x2="340" y2="226"/><path d="M 56 226 v 9 M 112 226 v 10 M 168 226 c 4 8 10 8 14 0 M 228 226 v 9 M 280 226 v 10" fill="none"/>
+    </g>
+
+    <!-- Rubricated Verse Number & Colophon -->
+    <text x="192" y="264" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" fill="#9E2A2B" font-weight="bold">“जाति न पूछो साधु की, पूछ लीजिए ज्ञान ॥ १ ॥”</text>
+    <text x="192" y="288" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#4A361C">Hand-made Sialkoti rag paper · Iron-gall black &amp; cinnabar red ink</text>
+  </g>
+
+  <!-- Right: Three Manuscript Streams & Cultural Synthesis -->
+  <g transform="translate(454, 114)">
+    <rect x="0" y="0" width="302" height="344" rx="4" fill="#F4EDE0" stroke="#9E7B2F" stroke-width="1.4"/>
+    <text x="151" y="24" text-anchor="middle" font-family="Georgia, serif" font-size="12" fill="#1B365D" font-weight="bold">THREE TEXTUAL TRADITIONS</text>
+    <line x1="16" y1="34" x2="286" y2="34" stroke="#D1C2A5"/>
+
+    <g transform="translate(18, 50)" font-family="sans-serif">
+      <rect x="0" y="0" width="266" height="68" rx="4" fill="#FBF7EE" stroke="#9E2A2B" stroke-width="1.2"/>
+      <text x="12" y="20" font-size="10.5" fill="#9E2A2B" font-weight="bold">1. Kabir Bijak (Varanasi / Eastern UP)</text>
+      <text x="12" y="36" font-size="9" fill="#3D3122">Preserved by the Kabir Panth; Bhojpuri-Awadhi</text>
+      <text x="12" y="50" font-size="9" fill="#3D3122">dohas, shabdas, and ramainis questioning ritualism.</text>
+
+      <rect x="0" y="80" width="266" height="68" rx="4" fill="#FBF7EE" stroke="#1B365D" stroke-width="1.2"/>
+      <text x="12" y="100" font-size="10.5" fill="#1B365D" font-weight="bold">2. Adi Granth / Guru Granth Sahib (1604)</text>
+      <text x="12" y="116" font-size="9" fill="#3D3122">Compiled at Amritsar in Gurmukhi script; preserves</text>
+      <text x="12" y="130" font-size="9" fill="#3D3122">over 500 hymns of Kabir, Namdev, Ravidas &amp; Farid.</text>
+
+      <rect x="0" y="160" width="266" height="68" rx="4" fill="#FBF7EE" stroke="#9E7B2F" stroke-width="1.2"/>
+      <text x="12" y="180" font-size="10.5" fill="#7D5E1D" font-weight="bold">3. Kabir Granthavali (Rajasthan)</text>
+      <text x="12" y="196" font-size="9" fill="#3D3122">Linked to the Dadu Panth (Panchvani manuscripts);</text>
+      <text x="12" y="210" font-size="9" fill="#3D3122">demonstrates oral-to-scribal mobility across regions.</text>
+    </g>
+
+    <text x="18" y="302" font-family="sans-serif" font-size="9.5" fill="#1B365D" font-weight="bold">Source Criticism:</text>
+    <text x="18" y="318" font-family="sans-serif" font-size="9" fill="#3D3122">• Weaver caste (Julaha) oral poetry entered written archives</text>
+    <text x="18" y="332" font-family="sans-serif" font-size="9" fill="#3D3122">• Vernacular idioms bypassed Sanskrit/Persian exclusivity</text>
+  </g>
+
+  <line x1="44" y1="478" x2="756" y2="478" stroke="#D1C2A5"/>
+  <text x="44" y="502" font-family="monospace" font-size="10.5" fill="#5A4A35">ACCESSION: OI-ARCH-016 | CENTRE: VARANASI &amp; AMRITSAR | LICENSE: CC0-1.0</text>
+  <text x="44" y="520" font-family="sans-serif" font-size="10" fill="#7A6542">Open Itihasa Clean-Room Archival Reconstruction · 17th-Century Bhakti Manuscript Corpus</text>
+</svg>

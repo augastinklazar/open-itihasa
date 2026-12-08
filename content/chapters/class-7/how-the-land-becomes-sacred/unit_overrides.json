@@ -1,0 +1,194 @@
+{
+  "chapterId": "c7-p1-ch08-land-becomes-sacred",
+  "sparkHook": "Why did walking from Badrinath to Rameswaram unite distant tongues, and how do village sacred groves protect rare forests without fences?",
+  "eraTag": "c. 1500 BCE – Present",
+  "crossLinks": [
+    {
+      "chapterId": "c6-ch05-india-that-is-bharat",
+      "grade": 6,
+      "slug": "india-that-is-bharat",
+      "title": "India, That Is Bharat",
+      "relation": "Shows how sacred river and pilgrimage routes reinforced Bharata's natural mountain-to-sea identity."
+    },
+    {
+      "chapterId": "c6-ch07-cultural-roots",
+      "grade": 6,
+      "slug": "indias-cultural-roots",
+      "title": "India's Cultural Roots",
+      "relation": "Connects early Vedic, Buddhist, Jain, and folk tree-reverence traditions to enduring tirtha networks."
+    }
+  ],
+  "timeGlitches": [
+    {
+      "id": "c7-sc-tg-01",
+      "statement": "In the 9th century CE, pilgrims walking the Char Dham circuit booked steamship and rail tickets between Badrinath and Rameswaram.",
+      "glitchToken": "steamship and rail tickets",
+      "correction": "For centuries before modern railways, pilgrims walked along river valleys, rested in dharmashalas, and sailed coastal boats.",
+      "eraLabel": "c. 9th Century CE",
+      "takeaway": "Long-distance pilgrimage built rest-house and footpath networks across India centuries before railways.",
+      "examFact": "Dharmashalas, stepwells (baolis), and roadside wells supported travellers across mountain and coastal routes.",
+      "bigSixTag": "continuity_change"
+    },
+    {
+      "id": "c7-sc-tg-02",
+      "statement": "In Maharashtra and Kerala, villagers preserved Devrai and Kavu sacred groves by spraying synthetic chemical herbicides around every tree.",
+      "glitchToken": "spraying synthetic chemical herbicides",
+      "correction": "Communities safeguarded Devrais and Kavus through shared moral taboos forbidding timber felling, hunting, and disturbance.",
+      "eraLabel": "Traditional Ecology",
+      "takeaway": "Social respect and cultural taboos protected sacred-grove biodiversity without synthetic chemicals or fences.",
+      "examFact": "Sacred groves are called Devrai (Maharashtra), Kavu (Kerala), Oran (Rajasthan), and Sarna (Jharkhand).",
+      "bigSixTag": "evidence"
+    }
+  ],
+  "dominoChains": [
+    {
+      "id": "c7-sc-dc-01",
+      "title": "Sacred Groves as Living Reservoirs",
+      "cause": "Villages dedicate a patch of forest around a spring or hilltop to local guardian spirits",
+      "catalyst": "Community rules bar axe cutting, commercial grazing, and hunting inside the grove",
+      "consequence": "Rare medicinal plants, pollinators, and perennial water tables survive surrounding clearing",
+      "distractors": [
+        "Grove springs dry out immediately from zero shade",
+        "Villagers pave the forest floor with fired brick"
+      ],
+      "takeaway": "Cultural reverence acted as grassroots environmental protection for biodiversity and watersheds.",
+      "examFact": "Ecologists Gadgil and Vartak documented how sacred groves preserve climax forest vegetation vanished elsewhere.",
+      "bigSixTag": "cause_consequence"
+    },
+    {
+      "id": "c7-sc-dc-02",
+      "title": "Walking Pilgrimages Knit Distant Regions",
+      "cause": "Sacred sites sit across distant Himalayas, river confluences, hills, and southern coasts",
+      "catalyst": "Pilgrims walk multi-month routes sharing rest-houses, stories, and hospitality",
+      "consequence": "Travellers develop an embodied awareness of India's diverse landscapes and shared heritage",
+      "distractors": [
+        "Regions ban pilgrims from carrying regional seeds or songs",
+        "All sacred sites relocate inside one single city wall"
+      ],
+      "takeaway": "Overlapping multi-faith pilgrimage circuits turned geographical distance into shared cultural familiarity.",
+      "examFact": "Tirtha circuits span Hindu, Buddhist, Jain, Sikh, and Sufi networks across every region.",
+      "bigSixTag": "perspective"
+    }
+  ],
+  "meanwhileWorld": [
+    {
+      "id": "c7-sc-mw-01",
+      "anchorTitle": "Bodh Gaya & Nalanda Draw Asian Pilgrims",
+      "anchorYearLabel": "c. 400–700 CE",
+      "anchorRegion": "Magadha / Bihar",
+      "prompt": "Between 400 and 700 CE, while Chinese and Tibetan monks walked to Bodh Gaya and Nalanda, what sea hub linked Indian traditions to Southeast Asia?",
+      "contemporaryMatch": "Maritime trade carries Sanskrit, Buddhist, and Hindu sacred geography across Sri Lanka, Java, and Cambodia",
+      "distractors": [
+        "European factories build steam textile mills in Manchester",
+        "Harappans construct Mohenjo-daro's Great Bath",
+        "British Raj passes the 1878 Vernacular Press Act"
+      ],
+      "takeaway": "Pilgrimage and maritime commerce carried Indian sacred geography across Tibet, China, and Southeast Asia.",
+      "examFact": "Pilgrims like Faxian, Xuanzang, and Yijing linked Indian sacred places with East and Southeast Asia.",
+      "bigSixTag": "significance"
+    },
+    {
+      "id": "c7-sc-mw-02",
+      "anchorTitle": "Shatrunjaya, Sanchi & Medieval Sacred Networks",
+      "anchorYearLabel": "c. 900–1200 CE",
+      "anchorRegion": "Gujarat, MP & Peninsula",
+      "prompt": "Around 1000 CE, while pilgrims walked India's tirtha roads, what comparable travel network operated in medieval Europe?",
+      "contemporaryMatch": "Pilgrims walk long-distance routes such as the Camino de Santiago across Western Europe",
+      "distractors": [
+        "Sumerians press early cuneiform in Uruk",
+        "Ashoka carves Minor Rock Edicts in Karnataka",
+        "Meiji engineers build Tokyo's railway"
+      ],
+      "takeaway": "Across both medieval India and Europe, foot pilgrimage routes connected distant villages through hospitality.",
+      "examFact": "Both Indian dharmashalas and European hospices grew to shelter long-distance travellers on foot.",
+      "bigSixTag": "continuity_change"
+    }
+  ],
+  "broadsheetForges": [
+    {
+      "id": "c7-sc-bf-01",
+      "prompt": "Assemble the ecological conservation report on sacred groves.",
+      "correctHeadline": "Community-Protected Devrai & Kavu Groves Safeguard Rare Springs",
+      "correctLocation": "Western Ghats & Kerala Coast",
+      "correctQuote": "No axe enters the grove, keeping ancient medicinal trees and groundwater alive.",
+      "headlineDistractors": [
+        "Silver Karshapanas Standardize Magadhan Taxes",
+        "Steam Locomotives Reach Yokohama Harbour"
+      ],
+      "locationDistractors": [
+        "Lothal Dockyard, Gujarat",
+        "Mainz Print Shop, Rhineland"
+      ],
+      "quoteDistractors": [
+        "Five-punch blanks replaced grain barter.",
+        "Movable metal letters pressed two-column pages."
+      ],
+      "takeaway": "Devrai, Kavu, Oran, and Sarna groves prove cultural stewardship sustains ecological resilience.",
+      "examFact": "Sacred groves often shelter endangered native flora eradicated in surrounding cleared areas.",
+      "bigSixTag": "evidence"
+    },
+    {
+      "id": "c7-sc-bf-02",
+      "prompt": "Assemble the historical report on multi-faith sacred geography.",
+      "correctHeadline": "Overlapping Tirtha Circuits Connect Rivers, Hills & Coasts Across India",
+      "correctLocation": "Prayagraj, Bodh Gaya & Rameswaram",
+      "correctQuote": "Pilgrims from distant tongues met at confluences, mountain shrines, and stupas.",
+      "headlineDistractors": [
+        "Calico Acts Ban Imported Printed Cotton",
+        "Mehrauli Iron Pillar Dedicated by Chandra"
+      ],
+      "locationDistractors": [
+        "Frankfurt Paulskirche, Germany",
+        "Hastinapura Trench, Uttar Pradesh"
+      ],
+      "quoteDistractors": [
+        "Phosphorus-rich wrought iron resisted rain.",
+        "Delegates debated federal parliamentary charters."
+      ],
+      "takeaway": "Sacred landscapes linked northern peaks, central hills, and southern coasts into shared cultural memory.",
+      "examFact": "Triveni Sangam (Prayagraj), Bodh Gaya, Shatrunjaya, and Rameswaram anchor distinct yet overlapping sacred networks.",
+      "bigSixTag": "perspective"
+    }
+  ],
+  "dilemmaCards": [
+    {
+      "id": "c7-sc-dil-01",
+      "roleTitle": "Western Ghats Village Elder",
+      "scenario": "A timber contractor offers quick cash to clear half of the village's ancient Devrai grove, which shades your hillside water spring.",
+      "leftChoice": "Reject commercial logging and uphold traditional protection of the Devrai",
+      "rightChoice": "Sell the old-growth trees for short-term timber cash",
+      "leftEffects": { "legitimacy": 16, "treasury": -4, "stability": 18 },
+      "rightEffects": { "legitimacy": -16, "treasury": 10, "stability": -18 },
+      "historicalPath": "left",
+      "takeaway": "Protecting sacred groves preserves village water security and biodiversity across generations.",
+      "examFact": "When sacred groves are cleared, hillside springs frequently dry up during summer months.",
+      "bigSixTag": "ethical_dimension"
+    },
+    {
+      "id": "c7-sc-dil-02",
+      "roleTitle": "Heritage Trail Planner",
+      "scenario": "A guidebook proposes listing only one tradition's river shrines while omitting local Buddhist, Jain, Sikh, and Sufi pilgrimage landmarks.",
+      "leftChoice": "Map overlapping Buddhist, Jain, Hindu, Sikh, Sufi, and folk sacred sites together",
+      "rightChoice": "Include only a single tradition on the national heritage trail",
+      "leftEffects": { "legitimacy": 18, "treasury": 6, "stability": 16 },
+      "rightEffects": { "legitimacy": -18, "treasury": -4, "stability": -14 },
+      "historicalPath": "left",
+      "takeaway": "India's sacred geography is richest when seen as overlapping circuits across diverse communities.",
+      "examFact": "Lumbini, Bodh Gaya, Shatrunjaya, Char Dham, Sikh Takhts, and Ajmer/Delhi Sufi shrines share one map.",
+      "bigSixTag": "perspective"
+    },
+    {
+      "id": "c7-sc-dil-03",
+      "roleTitle": "Confluence Town Council",
+      "scenario": "Thousands of seasonal pilgrims arrive at the river confluence, straining riverside cleanliness and drinking-water wells.",
+      "leftChoice": "Organize community water tanks, clean resting shelters, and river protection norms",
+      "rightChoice": "Allow untreated waste directly into the river bank",
+      "leftEffects": { "legitimacy": 16, "treasury": -6, "stability": 16 },
+      "rightEffects": { "legitimacy": -16, "treasury": 6, "stability": -16 },
+      "historicalPath": "left",
+      "takeaway": "Revering rivers as sacred demands practical civic care to keep waters clean.",
+      "examFact": "Historic tirthas relied on dharmashalas, ghats, and tank upkeep funded by civic endowments.",
+      "bigSixTag": "cause_consequence"
+    }
+  ]
+}

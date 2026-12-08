@@ -1,0 +1,94 @@
+{
+  "chapterId": "c8-p2-ch03-indian-architecture",
+  "events": [
+    {
+      "id": "ev-sanchi-100bce",
+      "year": -100,
+      "yearLabel": "c. 250 BCE – 50 CE",
+      "title": "Sanchi Stupa No. 1 & Carved Torana Gateways",
+      "summary": "Brick-cored Mauryan stupa expanded with stone cladding and four carved toranas sponsored by Vidisha guilds, merchants, and monastic donors.",
+      "region": "Central India (Madhya Pradesh)",
+      "bigSix": ["evidence", "continuity_change"],
+      "plateId": "sanchi-torana",
+      "causes": ["Growth of urban merchant guilds (shrenis) supporting Buddhist monuments"],
+      "consequences": ["Enduring stone translation of earlier timber gateway joinery"]
+    },
+    {
+      "id": "ev-ellora-760",
+      "year": 760,
+      "yearLabel": "c. 756–773 CE",
+      "title": "Ellora Kailasa Temple Excavated Top-Downwards",
+      "summary": "Under Rashtrakuta King Krishna I, sculptors carve Cave 16 downwards from a solid basalt escarpment without adding mortar.",
+      "region": "Maharashtra (Deccan)",
+      "bigSix": ["significance", "evidence"],
+      "causes": ["Mastery of monolithic Deccan basalt quarrying traditions"],
+      "consequences": ["World's largest freestanding monolithic rock-cut temple"]
+    },
+    {
+      "id": "ev-brihadisvara-1010",
+      "year": 1010,
+      "yearLabel": "c. 1010–1063 CE",
+      "title": "Brihadisvara Vimana & Rani ki Vav Stepwell",
+      "summary": "Rajaraja Chola I completes Thanjavur's 66-metre interlocking granite vimana (1010), while Chaulukya builders in Patan craft the seven-storey Rani ki Vav stepwell.",
+      "region": "Tamil Nadu & Gujarat",
+      "bigSix": ["continuity_change", "significance"],
+      "plateId": "chola-nataraja-bronze",
+      "causes": ["Regional adaptation to granite tectonics and semi-arid monsoon storage"],
+      "consequences": ["Distinct Dravida temple towers and Nagara/western hydraulic stepwells"]
+    },
+    {
+      "id": "ev-hampi-taj-1520",
+      "year": 1520,
+      "yearLabel": "14th–17th Century CE",
+      "title": "Vijayanagara Lotus Mahal to Mughal Charbagh Monuments",
+      "summary": "Hampi's Lotus Mahal fuses cusped arches with stepped roofs, while Humayun's Tomb (1569–70) and the Taj Mahal (1632–48) refine double domes, jali screens, and pietra dura.",
+      "region": "Karnataka, Delhi & Agra",
+      "bigSix": ["continuity_change", "evidence"],
+      "plateId": "vijayanagara-lotus-mahal",
+      "causes": ["Dialogue between trabeate Indian masonry and Persianate arcuate vaulting"],
+      "consequences": ["Iconic Indo-Islamic and regional court monuments"]
+    }
+  ],
+  "motifMatches": [
+    {
+      "id": "motif-torana-wood",
+      "prompt": "Match this Sanchi gateway detail to its craft ancestry.",
+      "leftItem": "Volute curved architraves on stone pillars",
+      "rightItem": "Timber-and-ivory carpentry translated into Vidisha sandstone",
+      "eraLabel": "c. 100 BCE–50 CE",
+      "explanation": "An inscription on Sanchi's southern torana explicitly credits ivory carvers from Vidisha.",
+      "plateId": "sanchi-torana"
+    },
+    {
+      "id": "motif-stepwell-climate",
+      "prompt": "Match Rani ki Vav's subterranean levels to its regional purpose.",
+      "leftItem": "Seven terraced subterranean pavilions in Patan",
+      "rightItem": "Reducing evaporation and keeping water cool in arid Gujarat",
+      "eraLabel": "11th Century CE",
+      "explanation": "Stepwells (vavs/baoris) doubled as sacred community shelters and monsoon water reservoirs.",
+      "plateId": "vijayanagara-lotus-mahal"
+    }
+  ],
+  "continuityCards": [
+    {
+      "id": "cc-trabeate-to-arcuate",
+      "theme": "Structural Techniques",
+      "statement": "Indian builders combined traditional post-and-lintel (trabeate) brackets and corbelled roofs with true arches and double domes after the 13th century.",
+      "classification": "change",
+      "periodStart": "1200 CE",
+      "periodEnd": "1650 CE",
+      "evidence": "Hampi's Lotus Mahal and Fatehpur Sikri unite trabeate sandstone brackets with arcuate arches.",
+      "bigSix": "continuity_change"
+    },
+    {
+      "id": "cc-water-sacred-design",
+      "theme": "Water & Sacred Architecture",
+      "statement": "Across eras and regions, major Indian architectural complexes integrated water engineering—from Sanchi's hillside tanks and Chola temple pushkarinis to Patan's Rani ki Vav and Mughal charbagh channels.",
+      "classification": "continuity",
+      "periodStart": "200 BCE",
+      "periodEnd": "1650 CE",
+      "evidence": "ASI hydraulic surveys confirm water harvesting was integral to sacred and civic monuments.",
+      "bigSix": "continuity_change"
+    }
+  ]
+}

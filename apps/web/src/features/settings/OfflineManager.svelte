@@ -1,7 +1,18 @@
 <script lang="ts">
-  import { assetUrl, loadSyllabus } from '../../core/curriculum/loader';
-  import type { GradeLevel, SyllabusManifest } from '../../core/curriculum/schemas';
-  import { i18n, t } from '../../core/media/i18n';
+  import {
+    assetUrl,
+    loadChaptersIndex,
+    loadMediaManifest,
+    loadSyllabus,
+    type PlayableUnitSummary,
+  } from '../../core/curriculum/loader';
+  import { buildPathUnits } from '../../core/curriculum/pathBuilder';
+  import type {
+    GradeLevel,
+    MediaManifest,
+    SyllabusManifest,
+  } from '../../core/curriculum/schemas';
+  import { SUPPORTED_LANGUAGES, i18n, t } from '../../core/media/i18n';
   import { requestPersistentStorage } from '../../core/storage/db';
 
   interface Props {
@@ -9,12 +20,24 @@
     onClose: () => void;
   }
 
-  const PACK_CACHE_NAME = 'open-itihasa-grade-packs-v2';
+  const CONTENT_CACHE_NAME = 'open-itihasa-content';
+  const MAPS_CACHE_NAME = 'open-itihasa-maps';
+  const MEDIA_CACHE_NAME = 'open-itihasa-media';
+  const RUNTIME_CACHE_NAMES = [CONTENT_CACHE_NAME, MAPS_CACHE_NAME, MEDIA_CACHE_NAME] as const;
+  const LEGACY_PACK_CACHE_NAME = 'open-itihasa-grade-packs-v2';
   const GRADES: readonly GradeLevel[] = [6, 7, 8, 9, 10, 11, 12];
+
+  function cacheNameForUrl(url: string): string {
+    if (/\/maps\/.*/.test(url)) return MAPS_CACHE_NAME;
+    if (/\/media\/.*/.test(url)) return MEDIA_CACHE_NAME;
+    return CONTENT_CACHE_NAME;
+  }
 
   let { open, onClose }: Props = $props();
 
   let manifest = $state<SyllabusManifest | null>(null);
+  let chaptersIndex = $state<PlayableUnitSummary[]>([]);
+  let mediaManifest = $state<MediaManifest | null>(null);
   let gradeStatuses = $state<Record<number, { cached: number; total: number }>>({});
   let downloadingGrade = $state<GradeLevel | null>(null);
   let downloadProgress = $state<{ completed: number; total: number } | null>(null);
@@ -26,6 +49,7 @@
   function buildGradePackUrls(grade: GradeLevel, syl: SyllabusManifest): string[] {
     const urls = new Set<string>([
       assetUrl('content/syllabi/ncert-2026-27.json'),
+      assetUrl('content/chapters-index.json'),
       assetUrl('content/daily/manifest.json'),
       assetUrl('media/manifest.json'),
       assetUrl('maps/india-soi-verified.topo.json'),
@@ -33,10 +57,41 @@
       assetUrl('maps/world-trade-routes.topo.json'),
     ]);
 
+    for (const lang of SUPPORTED_LANGUAGES) {
+      urls.add(assetUrl(`content/locales/${lang.code}.json`));
+    }
+
     const playable = syl.chapters.filter((ch) => ch.grade === grade && ch.playable && ch.slug);
+    const gradeChapterIds = new Set(playable.map((ch) => ch.id));
+    const gradePlateIds = new Set<string>();
+
+    for (const entry of chaptersIndex) {
+      if (entry.grade === grade && Array.isArray(entry.plateIds)) {
+        for (const pid of entry.plateIds) gradePlateIds.add(pid);
+      }
+    }
+    if (mediaManifest?.plates) {
+      for (const plate of mediaManifest.plates) {
+        if (plate.chapterIds?.some((cid) => gradeChapterIds.has(cid))) {
+          gradePlateIds.add(plate.id);
+        }
+      }
+    }
+    if (gradePlateIds.size === 0) {
+      for (const unit of buildPathUnits()) {
+        if (unit.grade === grade) {
+          for (const pid of unit.plateIds) gradePlateIds.add(pid);
+        }
+      }
+    }
+
+    for (const plateId of gradePlateIds) {
+      urls.add(assetUrl(`media/plates/${plateId}.svg`));
+    }
+
     for (const ch of playable) {
       const base = `content/chapters/class-${grade}/${ch.slug}`;
-      urls.add(assetUrl(`${base}/meta.yaml`));
+      urls.add(assetUrl(`${base}/meta.json`));
       urls.add(assetUrl(`${base}/sources.json`));
       urls.add(assetUrl(`${base}/map_points.json`));
       urls.add(assetUrl(`${base}/timeline.json`));
@@ -44,15 +99,17 @@
       urls.add(assetUrl(`${base}/story.ink.json`));
       urls.add(assetUrl(`${base}/teacher_guide.md`));
       urls.add(assetUrl(`${base}/unit_overrides.json`));
-      if (
-        ch.slug === 'beginnings-of-indian-civilisation' ||
-        ch.slug === 'nationalism-in-india'
-      ) {
-        urls.add(assetUrl(`${base}/lessons.json`));
-      }
+      urls.add(assetUrl(`${base}/lessons.json`));
     }
 
     return [...urls];
+  }
+
+  async function openRuntimeCaches(): Promise<Map<string, Cache>> {
+    const entries = await Promise.all(
+      RUNTIME_CACHE_NAMES.map(async (name) => [name, await caches.open(name)] as const),
+    );
+    return new Map(entries);
   }
 
   async function getCachedGradeStatus(
@@ -61,10 +118,11 @@
   ): Promise<{ cached: number; total: number }> {
     const urls = buildGradePackUrls(grade, syl);
     if (!cacheSupported) return { cached: 0, total: urls.length };
-    const cache = await caches.open(PACK_CACHE_NAME);
+    const cacheMap = await openRuntimeCaches();
     let cached = 0;
     for (const url of urls) {
-      if (await cache.match(url)) cached++;
+      const targetCache = cacheMap.get(cacheNameForUrl(url));
+      if (targetCache && (await targetCache.match(url))) cached++;
     }
     return { cached, total: urls.length };
   }
@@ -76,7 +134,7 @@
   ): Promise<{ cached: number; failed: number }> {
     const urls = buildGradePackUrls(grade, syl);
     if (!cacheSupported) return { cached: 0, failed: urls.length };
-    const cache = await caches.open(PACK_CACHE_NAME);
+    const cacheMap = await openRuntimeCaches();
     let cached = 0;
     let failed = 0;
 
@@ -85,8 +143,13 @@
       try {
         const res = await fetch(url);
         if (res.ok) {
-          await cache.put(url, res.clone());
-          cached++;
+          const targetCache = cacheMap.get(cacheNameForUrl(url));
+          if (targetCache) {
+            await targetCache.put(url, res.clone());
+            cached++;
+          } else {
+            failed++;
+          }
         } else {
           failed++;
         }
@@ -129,8 +192,14 @@
     if (!open) return;
     statusMsg = null;
     void checkPersisted();
-    void loadSyllabus('ncert-2026-27').then(async (loaded) => {
+    void Promise.all([
+      loadSyllabus('ncert-2026-27'),
+      loadChaptersIndex().catch(() => []),
+      loadMediaManifest().catch(() => null),
+    ]).then(async ([loaded, idx, media]) => {
       manifest = loaded;
+      chaptersIndex = idx;
+      mediaManifest = media;
       await refreshStatuses(loaded);
     });
   });
@@ -163,7 +232,10 @@
 
   async function handleClearCache() {
     if (cacheSupported) {
-      await caches.delete(PACK_CACHE_NAME);
+      await Promise.all([
+        ...RUNTIME_CACHE_NAMES.map((name) => caches.delete(name)),
+        caches.delete(LEGACY_PACK_CACHE_NAME),
+      ]);
     }
     if (manifest) {
       await refreshStatuses(manifest);
@@ -185,10 +257,12 @@
     <div class="modal-panel folio-card">
       <div class="modal-head">
         <div>
-          <span class="brass-badge">PWA Cache Storage · Offline School Labs</span>
-          <h2 id="offline-modal-title">Offline Grade Pack Manager</h2>
+          <span class="brass-badge">{t('offline.badge', undefined, $i18n.dict)}</span>
+          <h2 id="offline-modal-title">{t('offline.title', undefined, $i18n.dict)}</h2>
         </div>
-        <button type="button" class="btn-secondary" onclick={onClose}>Close</button>
+        <button type="button" class="btn-secondary" onclick={onClose}>
+          {t('offline.close', undefined, $i18n.dict)}
+        </button>
       </div>
 
       <div class="storage-strip">
@@ -200,10 +274,10 @@
         </div>
         <div class="storage-actions">
           <button type="button" class="btn-secondary" onclick={() => void handleRequestPersistence()}>
-            Request Persistent Storage
+            {t('offline.requestPersistence', undefined, $i18n.dict)}
           </button>
           <button type="button" class="btn-secondary" onclick={() => void handleClearCache()}>
-            Clear Cache
+            {t('offline.clearCache', undefined, $i18n.dict)}
           </button>
         </div>
       </div>
@@ -269,6 +343,7 @@
     display: grid;
     place-items: center;
     padding: 1rem;
+    animation: oiModalFade 180ms var(--ease-effects) both;
   }
 
   .modal-panel {
@@ -278,6 +353,23 @@
     display: flex;
     flex-direction: column;
     gap: 1rem;
+    animation: oiModalEnter 320ms var(--ease-spring-spatial) both;
+  }
+
+  @keyframes oiModalFade {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+
+  @keyframes oiModalEnter {
+    from {
+      opacity: 0;
+      transform: translateY(14px) scale(0.97);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
   }
 
   .modal-head {

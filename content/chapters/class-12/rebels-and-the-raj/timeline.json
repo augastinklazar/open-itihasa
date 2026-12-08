@@ -1,0 +1,83 @@
+{
+  "chapterId": "c12-t10-rebels-and-raj",
+  "events": [
+    {
+      "id": "ev-c12-t10-awadh-1856",
+      "year": 1856,
+      "yearLabel": "Feb 1856 CE",
+      "title": "Annexation of Awadh & Summary Settlement",
+      "summary": "Lord Dalhousie annexes Awadh citing misgovernance, exiling Nawab Wajid Ali Shah; the 1856 Summary Settlement dispossesses taluqdars and alienates sepoy families.",
+      "region": "Awadh (Lucknow)",
+      "bigSix": ["cause_consequence"]
+    },
+    {
+      "id": "ev-c12-t10-meerut-delhi",
+      "year": 1857,
+      "yearLabel": "10–11 May 1857",
+      "title": "Meerut Outbreak & Appeal to Bahadur Shah Zafar",
+      "summary": "Sepoys march from Meerut to Delhi's Red Fort, seeking symbolic leadership from the Mughal Emperor as revolts spread across North India.",
+      "region": "Meerut & Delhi",
+      "bigSix": ["cause_consequence", "significance"],
+      "plateId": "revolt-1857-proclamation"
+    },
+    {
+      "id": "ev-c12-t10-azamgarh-proc",
+      "year": 1857,
+      "yearLabel": "25 August 1857",
+      "title": "Issue of the Azamgarh Proclamation",
+      "summary": "Rebel manifesto appeals to Hindus and Muslims together, pledging tax fairness, merchant protection, artisan support, and Indian administrative dignity.",
+      "region": "Azamgarh / Delhi Gazette",
+      "bigSix": ["perspective", "evidence"],
+      "plateId": "revolt-1857-proclamation"
+    },
+    {
+      "id": "ev-c12-t10-queen-proc",
+      "year": 1858,
+      "yearLabel": "1 November 1858",
+      "title": "Transfer of Power to Crown & Queen's Proclamation",
+      "summary": "Following severe wartime conflict and colonial reprisals, the Government of India Act 1858 transfers rule from the East India Company to the British Crown.",
+      "region": "Allahabad / London",
+      "bigSix": ["continuity_change", "ethical_dimension"]
+    }
+  ],
+  "motifMatches": [
+    {
+      "id": "mm-c12-t10-01",
+      "prompt": "Match the 1857 popular leader to their regional base and strategy",
+      "leftItem": "Shah Mal (Barout) vs. Maulvi Ahmadullah Shah (Faizabad/Awadh)",
+      "rightItem": "Mobilised 84 villages with a local hall of justice vs. led Awadh resistance at Chinhat as 'Danka Shah'",
+      "eraLabel": "1857–1858 CE",
+      "explanation": "Subaltern historians highlight local village and religious leaders alongside royal figures like Rani Lakshmibai and Begum Hazrat Mahal."
+    },
+    {
+      "id": "mm-c12-t10-02",
+      "prompt": "Match the British visual propaganda piece to its political message",
+      "leftItem": "Barker's Relief of Lucknow (1859) & Punch Cartoons",
+      "rightItem": "Celebrated imperial rescue and demanded stern vengeance while hiding civilian suffering",
+      "eraLabel": "1857–1859 CE",
+      "explanation": "Examining colonial art critically reveals how wartime media shaped British public support for harsh suppression."
+    }
+  ],
+  "continuityCards": [
+    {
+      "id": "cc-c12-t10-01",
+      "theme": "Transition From Company Rule to British Crown & Conciliated Princes",
+      "statement": "After 1858, Britain replaced East India Company governance with the Crown, halted Doctrine of Lapse annexations, and restored Awadh taluqdars as loyal allies.",
+      "classification": "change",
+      "periodStart": "1856 CE",
+      "periodEnd": "1859 CE",
+      "evidence": "Queen Victoria's 1858 Proclamation pledged non-interference in religious customs and princely treaties.",
+      "bigSix": "continuity_change"
+    },
+    {
+      "id": "cc-c12-t10-02",
+      "theme": "Archival Asymmetry in Surviving 1857 Records",
+      "statement": "Because colonial forces seized rebel presses, British dispatches and art survived overwhelmingly while rebel perspectives survive mostly via translated proclamations and folk songs.",
+      "classification": "continuity",
+      "periodStart": "1857 CE",
+      "periodEnd": "Present",
+      "evidence": "The Azamgarh Proclamation survives primarily via the 29 September 1857 Delhi Gazette English translation.",
+      "bigSix": "evidence"
+    }
+  ]
+}

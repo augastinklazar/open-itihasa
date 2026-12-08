@@ -1,0 +1,441 @@
+{
+  "chapterId": "c12-t05-eyes-of-travellers",
+  "version": "2026-27.4",
+  "crossChapterLinks": [
+    {
+      "chapterId": "c11-t01-writing-city-life",
+      "grade": 11,
+      "slug": "writing-and-city-life",
+      "title": "Writing and City Life",
+      "relation": "Extends long-distance Eurasian comparison of urban markets, scripts, and travel archives."
+    },
+    {
+      "chapterId": "c12-t06-bhakti-sufi-traditions",
+      "grade": 12,
+      "slug": "bhakti-sufi-traditions",
+      "title": "Bhakti-Sufi Traditions",
+      "relation": "Connects Ibn Battuta's Delhi Sultanate world and Sufi khanqahs with vernacular devotional movements."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c12-tet-lesson-0",
+      "chapterId": "c12-t05-eyes-of-travellers",
+      "grade": 12,
+      "slug": "through-the-eyes-of-travellers",
+      "lessonIndex": 0,
+      "kind": "concept",
+      "title": "Al-Biruni's Three Barriers & Kitab-ul-Hind",
+      "subtitle": "How an 11th-century Khwarizm polymath learned Sanskrit to compare varna and science",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1017–1030 CE",
+        "region": "Khwarizm, Ghazni & Punjab",
+        "yearsAgoLabel": "About 1,000 years ago",
+        "hookQuestion": "How did a scholar taken captive to Ghazni become one of medieval India's sharpest translators?"
+      },
+      "blocks": [
+        {
+          "id": "c12-tet-l0-b1",
+          "kind": "story-beat",
+          "heading": "From Khwarizm to Punjab",
+          "body": "Born in Khwarizm in 973 CE, polymath Al-Biruni was brought to Ghazni in 1017 CE after Mahmud's invasion. Spending years in Punjab, he mastered Sanskrit, translated Euclid and Patanjali, and wrote Kitab-ul-Hind in lucid Arabic across eighty chapters—each opening with a question, detailing Sanskrit views, and comparing cultures.",
+          "glossaryTerms": ["Epigraphy"],
+          "audioNarration": "Born in Khwarizm in 973 CE, polymath Al-Biruni was brought to Ghazni in 1017 CE after Mahmud's invasion. Spending years in Punjab, he mastered Sanskrit, translated Euclid and Patanjali, and wrote Kitab-ul-Hind in lucid Arabic across eighty chapters—each opening with a question, detailing Sanskrit views, and comparing cultures."
+        },
+        {
+          "id": "c12-tet-l0-b2",
+          "kind": "story-beat",
+          "heading": "Three Barriers & Natural Purity",
+          "body": "Al-Biruni named three obstacles to understanding India: Sanskrit's vast synonyms, religious differences, and insular pride. To explain varna without exoticism, he compared India's four classes to ancient Sasanian Persia—yet rejected ritual pollution as unnatural, since sun and salt purify air and sea alike.",
+          "glossaryTerms": ["Gotra"],
+          "audioNarration": "Al-Biruni named three obstacles to understanding India: Sanskrit's vast synonyms, religious differences, and insular pride. To explain varna without exoticism, he compared India's four classes to ancient Sasanian Persia—yet rejected ritual pollution as unnatural, since sun and salt purify air and sea alike."
+        },
+        {
+          "id": "c12-tet-l0-voice1",
+          "kind": "primary-voice",
+          "speaker": "Al-Biruni, Kitab-ul-Hind (On Caste & Nature)",
+          "dateLabel": "c. 1030 CE",
+          "originalQuote": "Nothing polluted stays permanently impure in nature: the sun cleanses air and sea salt keeps ocean water fresh—without such balance, life on earth would fail.",
+          "plainEnglish": "Using natural science, Al-Biruni challenged strict Brahmanical doctrines of permanent ritual impurity.",
+          "whyItMatters": "Shows Al-Biruni was not a passive scribe—yet because he read mainly Sanskrit treatises, he missed how flexible lived jatis actually were."
+        },
+        {
+          "id": "c12-tet-l0-qc1",
+          "kind": "quick-check",
+          "question": "What major blind spot resulted from Al-Biruni's heavy reliance on Brahmanical Sanskrit works?",
+          "options": [
+            "His caste portrait mirrored normative Sanskrit theory rather than everyday jati flexibility and non-elite voices",
+            "He failed to learn the Sanskrit alphabet",
+            "He confused Delhi with Paris"
+          ],
+          "answer": "His caste portrait mirrored normative Sanskrit theory rather than everyday jati flexibility and non-elite voices",
+          "encouragingFeedback": "Sharp source criticism! Even brilliant scholars mirror the limits of the texts they rely on.",
+          "examPrecisionNote": "CUET 314 Key: Al-Biruni coined the word 'Hindu' from Persian geographic usage (east of the Sindhu/Indus) without solely religious meaning."
+        }
+      ],
+      "retentionPrompt": "Spot the 1030 CE recording glitch and place Al-Biruni beside 11th-century Chola India.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c12-tet-tg-02"
+        },
+        {
+          "type": "meanwhile-world",
+          "cardId": "c12-tet-mw-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c12-tet-l0-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Al-Biruni's 80-chapter Arabic Kitab-ul-Hind (c. 1030 CE) used a disciplined question, Sanskrit exposition, and cross-cultural comparison.",
+          "He diagnosed three barriers—Sanskrit complexity, religious divergence, and scholarly insularity.",
+          "Comparing varna to ancient Persia, he rejected ritual pollution yet remained limited by his textual focus on Brahmanical treatises."
+        ],
+        "examPrecisionNote": "UPSC Prelims Anchor: Al-Biruni translated Patanjali's Sanskrit grammar/yoga treatise into Arabic and Euclid's geometry into Sanskrit."
+      }
+    },
+    {
+      "id": "c12-tet-lesson-1",
+      "chapterId": "c12-t05-eyes-of-travellers",
+      "grade": 12,
+      "slug": "through-the-eyes-of-travellers",
+      "lessonIndex": 1,
+      "kind": "concept",
+      "title": "Ibn Battuta's Rihla: Markets, Coconuts & Relays",
+      "subtitle": "Reading a 14th-century Moroccan globe-trotter's street-level portrait of Tughlaq India",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1333–1355 CE",
+        "region": "Tangier, Sind, Delhi, Daulatabad & Calicut",
+        "yearsAgoLabel": "About 690 years ago",
+        "hookQuestion": "How could news travel fifty days' march from Sind to Delhi in only five days?"
+      },
+      "blocks": [
+        {
+          "id": "c12-tet-l1-b1",
+          "kind": "story-beat",
+          "heading": "Globe-Trotter Turned Delhi Qazi",
+          "body": "Moroccan jurist Ibn Battuta reached Sind overland in 1333 CE and served Sultan Muhammad bin Tughlaq as Qazi of Delhi before sailing toward China via Calicut. In his Arabic Rihla, he painted vivid street scenes: Delhi's twenty-eight gates, crowded bazaars, and Daulatabad's Tarababad singers' marketplace.",
+          "glossaryTerms": ["Rihla"],
+          "audioNarration": "Moroccan jurist Ibn Battuta reached Sind overland in 1333 CE and served Sultan Muhammad bin Tughlaq as Qazi of Delhi before sailing toward China via Calicut. In his Arabic Rihla, he painted vivid street scenes: Delhi's twenty-eight gates, crowded bazaars, and Daulatabad's Tarababad singers' marketplace."
+        },
+        {
+          "id": "c12-tet-l1-b2",
+          "kind": "story-beat",
+          "heading": "Coconuts, Paan & Swift Foot Couriers",
+          "body": "To describe unfamiliar plants to Mediterranean readers, Ibn Battuta likened coconuts to human heads and betel vines to grapes. He marvelled at Sultanate postal relays: royal horse posts (uluq) changed mounts every four miles, yet bell-carrying foot runners (dawa) stationed thrice per mile travelled faster.",
+          "glossaryTerms": ["Rihla", "Hundi"],
+          "audioNarration": "To describe unfamiliar plants to Mediterranean readers, Ibn Battuta likened coconuts to human heads and betel vines to grapes. He marvelled at Sultanate postal relays: royal horse posts (uluq) changed mounts every four miles, yet bell-carrying foot runners (dawa) stationed thrice per mile travelled faster."
+        },
+        {
+          "id": "c12-tet-l1-map1",
+          "kind": "map-story",
+          "title": "Across Dar al-Islam: Tangier to Delhi & Calicut",
+          "basemap": "world-trade-routes",
+          "intro": "Trace Ibn Battuta's transcontinental corridors alongside Al-Biruni's Khwarizm and Bernier's Paris.",
+          "layers": [
+            {
+              "id": "travellers-world",
+              "label": "Afro-Eurasian Nodes",
+              "caption": "From Tangier and Khwarizm through Delhi and Calicut to Paris, travellers connected distant worlds.",
+              "showRivers": true,
+              "showPoints": true,
+              "showRoutes": true
+            }
+          ],
+          "points": [
+            {
+              "id": "mp-c12-khwarizm",
+              "name": "Khwarizm",
+              "lat": 41.55,
+              "lon": 60.63,
+              "category": "settlement",
+              "era": "10th–11th c. CE",
+              "year": 973,
+              "description": "Birthplace of Al-Biruni in Central Asia."
+            },
+            {
+              "id": "mp-c12-tangier",
+              "name": "Tangier",
+              "lat": 35.7595,
+              "lon": -5.834,
+              "category": "port",
+              "era": "14th c. CE",
+              "year": 1304,
+              "description": "Moroccan port where Ibn Battuta began his 29-year journey."
+            },
+            {
+              "id": "mp-c12-delhi-rihla",
+              "name": "Delhi",
+              "lat": 28.6139,
+              "lon": 77.209,
+              "category": "capital",
+              "era": "14th–17th c. CE",
+              "year": 1334,
+              "description": "Tughlaq metropolis with 28 gates and later Mughal imperial capital."
+            },
+            {
+              "id": "mp-c12-calicut",
+              "name": "Calicut (Kozhikode)",
+              "lat": 11.2588,
+              "lon": 75.7804,
+              "category": "port",
+              "era": "14th c. CE",
+              "year": 1342,
+              "description": "Malabar spice port linking Indian Ocean dhows with Chinese junks."
+            },
+            {
+              "id": "mp-c12-paris",
+              "name": "Paris",
+              "lat": 48.8566,
+              "lon": 2.3522,
+              "category": "capital",
+              "era": "17th c. CE",
+              "year": 1670,
+              "description": "Where Francois Bernier published Travels in the Mogul Empire."
+            }
+          ],
+          "routes": [
+            {
+              "id": "rt-c12-battuta-corridor",
+              "name": "Ibn Battuta Afro-Eurasian Route",
+              "kind": "maritime",
+              "coordinates": [
+                [-5.834, 35.7595],
+                [31.2357, 30.0444],
+                [60.63, 41.55],
+                [68.1389, 27.3242],
+                [77.209, 28.6139],
+                [75.7804, 11.2588]
+              ],
+              "era": "1325–1347 CE",
+              "commodities": ["Muslin", "Spices", "Horses"],
+              "description": "Land and monsoon corridors connecting North Africa, Central Asia, Delhi, and Calicut."
+            }
+          ]
+        },
+        {
+          "id": "c12-tet-l1-qc1",
+          "kind": "quick-check",
+          "question": "Why did Ibn Battuta note enslaved women and men openly bought and gifted in Sultanate markets alongside thriving textile exports?",
+          "options": [
+            "Enslaved domestic workers, musicians, and palanquin bearers were commonplace across elite households and state intelligence networks",
+            "Slavery existed only among Portuguese sailors in 1333",
+            "Enslaved workers were never allowed inside Delhi"
+          ],
+          "answer": "Enslaved domestic workers, musicians, and palanquin bearers were commonplace across elite households and state intelligence networks",
+          "encouragingFeedback": "Accurate social history! The Rihla reveals sharp inequality beneath urban commercial prosperity.",
+          "examPrecisionNote": "CUET 314 Key: Ibn Battuta reported Sultanate nobles and the Sultan himself gifting horses, camels, and enslaved musicians—some used by the state to watch nobles."
+        }
+      ],
+      "retentionPrompt": "Catch the 1335 postal glitch and assemble the Rihla dispatch on Delhi and Daulatabad.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c12-tet-tg-01"
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c12-tet-bf-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c12-tet-l1-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Ibn Battuta's Rihla captures 14th-century urban life across Delhi's 28 gates, Daulatabad's Tarababad, and Malabar sea trade.",
+          "He translated unfamiliar coconuts and paan for North African readers using relatable analogies.",
+          "His eyewitness account of uluq horse relays and faster dawa foot couriers illustrates Tughlaq administrative reach."
+        ],
+        "examPrecisionNote": "UPSC Prelims Note: Unlike Al-Biruni's library research, Ibn Battuta's Rihla grew from nearly 30 years of personal observation and danger on roads and seas."
+      }
+    },
+    {
+      "id": "c12-tet-lesson-2",
+      "chapterId": "c12-t05-eyes-of-travellers",
+      "grade": 12,
+      "slug": "through-the-eyes-of-travellers",
+      "lessonIndex": 2,
+      "kind": "concept",
+      "title": "Bernier's Crown-Land Myth & Hidden Paradoxes",
+      "subtitle": "How a 17th-century French doctor's bias misled Montesquieu and Marx despite his own evidence",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1656–1668 CE",
+        "region": "Agra, Delhi, Kashmir & Paris",
+        "yearsAgoLabel": "About 360 years ago",
+        "hookQuestion": "Why did Bernier claim India had no middle class—while describing rich cities and world silver pouring in?"
+      },
+      "blocks": [
+        {
+          "id": "c12-tet-l2-b1",
+          "kind": "story-beat",
+          "heading": "A Mirror Held Up to France",
+          "body": "French physician Francois Bernier lived in Mughal India from 1656 to 1668, serving Dara Shikoh and nobleman Daneshmand Khan. Writing to Louis XIV's minister Colbert, he contrasted European private property with claimed Mughal crown ownership of all land—arguing royal monopoly ruined agriculture and left 'no middle state'.",
+          "glossaryTerms": ["Mansabdar", "Ain-i-Akbari"],
+          "audioNarration": "French physician Francois Bernier lived in Mughal India from 1656 to 1668, serving Dara Shikoh and nobleman Daneshmand Khan. Writing to Louis XIV's minister Colbert, he contrasted European private property with claimed Mughal crown ownership of all land—arguing royal monopoly ruined agriculture and left 'no middle state'."
+        },
+        {
+          "id": "c12-tet-l2-b2",
+          "kind": "story-beat",
+          "heading": "Facts Inside His Own Book",
+          "body": "Bernier's thesis later inspired Montesquieu's Oriental Despotism and Karl Marx's Asiatic Mode of Production. Yet Mughal Ain-i-Akbari records show land revenue was a crop tax, not confiscation—and Bernier himself noted ~15% urban population, busy craft karkhanas, and silver pouring into India for textiles.",
+          "glossaryTerms": ["Ain-i-Akbari", "Zabt"],
+          "audioNarration": "Bernier's thesis later inspired Montesquieu's Oriental Despotism and Karl Marx's Asiatic Mode of Production. Yet Mughal Ain-i-Akbari records show land revenue was a crop tax, not confiscation—and Bernier himself noted ~15% urban population, busy craft karkhanas, and silver pouring into India for textiles."
+        },
+        {
+          "id": "c12-tet-l2-lens1",
+          "kind": "artifact-lens",
+          "title": "Inspect Maritime Trade Corridors & Bullion Reality",
+          "plateId": "roman-amphora-mediterranean",
+          "intro": "Examine how global trade accounts expose contradictions in Bernier's European polemic.",
+          "pins": [
+            {
+              "id": "pin-c12-tet-corridor",
+              "x": 575,
+              "y": 140,
+              "label": "Multi-Century Sea Corridors",
+              "insight": "From Red Sea amphorae to 17th-century European companies, Indian ports drew global bullion in exchange for fine cottons and spices.",
+              "examNote": "Bernier admitted world gold and silver entered India through Surat, Bengal, and Coromandel ports."
+            },
+            {
+              "id": "pin-c12-tet-workshops",
+              "x": 575,
+              "y": 325,
+              "label": "Karkhanas & Urban Guilds",
+              "insight": "Bernier praised imperial karkhanas where embroiderers, painters, and goldsmiths worked—contradicting his claim of stagnant society.",
+              "examNote": "Towns held roughly 15% of Mughal India's population—higher than 17th-century Western Europe."
+            }
+          ]
+        },
+        {
+          "id": "c12-tet-l2-qc1",
+          "kind": "quick-check",
+          "question": "Why did European thinkers like Montesquieu and Karl Marx build sweeping theories on Bernier's flawed 'crown ownership' claim?",
+          "options": [
+            "They adopted Bernier's polemical binary between European private property and 'Oriental Despotism' without consulting Mughal Persian revenue records",
+            "Because Karl Marx served as an accountant in Mughal Agra",
+            "Because Abu'l Fazl translated Marx into Persian"
+          ],
+          "answer": "They adopted Bernier's polemical binary between European private property and 'Oriental Despotism' without consulting Mughal Persian revenue records",
+          "encouragingFeedback": "Exact historiographical critique! Checking internal Persian sources like Ain-i-Akbari overturns European stereotypes.",
+          "examPrecisionNote": "UPSC Prelims Note: Also remember Bernier's gendered observations—contrasting Sati with widespread female labour in farming and artisan households."
+        }
+      ],
+      "retentionPrompt": "Test Bernier's crown-land claim against Ain-i-Akbari and assemble the 1670 review.",
+      "retentionCards": [
+        {
+          "type": "bias-decoder",
+          "cardId": "corr-c12-t5-01"
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c12-tet-bf-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c12-tet-l2-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Bernier (1656–1668) framed Mughal India as a cautionary foil against French absolutism by claiming total crown land ownership.",
+          "Montesquieu and Karl Marx built Oriental Despotism and Asiatic Mode theories upon Bernier's exaggerated binary.",
+          "Mughal Ain-i-Akbari records and Bernier's own karkhana and bullion observations refute his claim of economic stagnation."
+        ],
+        "examPrecisionNote": "CUET 314 Key: Bernier's 'no middle state' claim ignored wealthy sarrafs, merchant mahajans, and flourishing town guilds."
+      }
+    },
+    {
+      "id": "c12-tet-lesson-3",
+      "chapterId": "c12-t05-eyes-of-travellers",
+      "grade": 12,
+      "slug": "through-the-eyes-of-travellers",
+      "lessonIndex": 3,
+      "kind": "synthesis",
+      "title": "Synthesis Lab: Mirrors of Home & Witness Bias",
+      "subtitle": "Triangulating Al-Biruni, Ibn Battuta, and Bernier—and noticing what travellers leave unseen",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "c. 1017–1670 CE",
+        "region": "Khwarizm, Morocco, France & India",
+        "yearsAgoLabel": "Across 650 years of travelogues",
+        "hookQuestion": "How do you extract real historical gold from a travelogue shaped by its author's homeland?"
+      },
+      "blocks": [
+        {
+          "id": "c12-tet-l3-b1",
+          "kind": "story-beat",
+          "heading": "Three Lenses, One Subcontinent",
+          "body": "Al-Biruni read Sanskrit manuscripts through Arabic geometry; Ibn Battuta walked Sultanate bazaars as a Moroccan judge; Bernier wrote political warnings for Paris. Later Indian travellers like Shaikh Ali Hazin and Abu Taleb reversed the gaze toward Europe—proving every travelogue illuminates both observer and observed.",
+          "glossaryTerms": ["Rihla", "Ain-i-Akbari"],
+          "audioNarration": "Al-Biruni read Sanskrit manuscripts through Arabic geometry; Ibn Battuta walked Sultanate bazaars as a Moroccan judge; Bernier wrote political warnings for Paris. Later Indian travellers like Shaikh Ali Hazin and Abu Taleb reversed the gaze toward Europe—proving every travelogue illuminates both observer and observed."
+        },
+        {
+          "id": "c12-tet-l3-flow1",
+          "kind": "cause-flow",
+          "title": "How Historians Read Travel Accounts Against the Grain",
+          "steps": [
+            {
+              "stage": "Cause",
+              "label": "Author's Cultural & Political Audience",
+              "detail": "Writers select striking details—coconuts, caste, or royal courts—to persuade readers back home."
+            },
+            {
+              "stage": "Turning Point",
+              "label": "Cross-Checking Internal Archives",
+              "detail": "Pairing travelogues with Ain-i-Akbari, epigraphy, and coins tests sweeping claims against empirical data."
+            },
+            {
+              "stage": "Outcome",
+              "label": "Balanced Social History",
+              "detail": "External eyes catch everyday habits locals took for granted, while local records correct foreign exaggerations."
+            }
+          ]
+        },
+        {
+          "id": "c12-tet-l3-qc1",
+          "kind": "quick-check",
+          "question": "Why are foreign travellers' accounts irreplaceable even when their cultural biases must be corrected?",
+          "options": [
+            "Outsiders describe everyday sights—like paan, coconuts, postal runners, and bazaars—that local chroniclers assumed everyone already knew",
+            "Because travellers never held any personal opinions",
+            "Because zero Indian sources survive from 1000 to 1700 CE"
+          ],
+          "answer": "Outsiders describe everyday sights—like paan, coconuts, postal runners, and bazaars—that local chroniclers assumed everyone already knew",
+          "encouragingFeedback": "Exact historiographical balance! Foreign surprise preserves everyday details local writers skipped.",
+          "examPrecisionNote": "Exam Synthesis: Compare Al-Biruni (11th c., Arabic, textual/philosophical), Ibn Battuta (14th c., Arabic, urban/experiential), and Bernier (17th c., French, political/economic)."
+        }
+      ],
+      "retentionPrompt": "Compare Al-Biruni and Ibn Battuta, sequence the travellers, and test historical judgement.",
+      "retentionCards": [
+        {
+          "type": "bias-decoder",
+          "cardId": "corr-c12-t5-02"
+        },
+        {
+          "type": "stratigraphy-dig",
+          "cardId": "strata-01"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c12-tet-dil-01"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c12-tet-dil-03"
+        }
+      ],
+      "takeaway": {
+        "id": "c12-tet-l3-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Al-Biruni, Ibn Battuta, and Bernier bring distinct linguistic, judicial, and political lenses to Indian society.",
+          "Foreign travelogues preserve vivid everyday details (coconuts, paan, dawa relays, markets) omitted by court chronicles.",
+          "Cross-checking external travellers against internal records like Ain-i-Akbari prevents uncritical adoption of stereotypes."
+        ],
+        "examPrecisionNote": "Cross-Chapter Link: Pair Bernier's Mughal court perspective with Class 12 Theme 8 (Ain-i-Akbari) and Ibn Battuta's Sultanate world with Theme 6 (Sufi khanqahs)."
+      }
+    }
+  ]
+}

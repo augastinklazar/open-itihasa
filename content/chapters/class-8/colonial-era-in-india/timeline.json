@@ -1,0 +1,104 @@
+{
+  "chapterId": "c8-p1-ch04-colonial-era",
+  "events": [
+    {
+      "id": "ev-calico-1700",
+      "year": 1700,
+      "yearLabel": "1700 & 1721 CE",
+      "title": "British Calico Acts Restrict Indian Textiles",
+      "summary": "Parliamentary bans prohibit imported dyed Indian cottons in Britain to protect domestic wool and silk manufacturers while British mills mechanise.",
+      "region": "Britain & Indian Port Cities",
+      "bigSix": ["cause_consequence", "evidence"],
+      "plateId": "calico-weaver-loom",
+      "causes": ["Surge in European demand for fine Indian calicoes and chintz"],
+      "consequences": ["Long-term import substitution that later undercut Indian pit-loom exports"]
+    },
+    {
+      "id": "ev-diwani-1765",
+      "year": 1765,
+      "yearLabel": "1757–1770 CE",
+      "title": "Plassey, Bengal Diwani & the 1769–70 Famine",
+      "summary": "Following Plassey (1757) and Buxar (1764), the 1765 Treaty of Allahabad grants the East India Company Bengal Diwani rights; relentless tax collection worsens the catastrophic 1769–70 famine.",
+      "region": "Bengal & Bihar",
+      "bigSix": ["ethical_dimension", "cause_consequence"],
+      "causes": ["Company control over provincial revenue without public welfare accountability"],
+      "consequences": ["Severe demographic loss and Parliamentary scrutiny of Company rule"]
+    },
+    {
+      "id": "ev-perm-settlement-1793",
+      "year": 1793,
+      "yearLabel": "1793–1820s CE",
+      "title": "Permanent Settlement, Ryotwari & Mahalwari Systems",
+      "summary": "Colonial revenue regimes—Permanent Settlement (1793) in Bengal and Ryotwari/Mahalwari elsewhere—monetise land defaults, pushing cultivators into mahajan debt and estate auctions.",
+      "region": "Bengal, Madras & Bombay Presidencies",
+      "bigSix": ["continuity_change"],
+      "causes": ["Imperial drive for predictable annual revenue remittances"],
+      "consequences": ["Widespread peasant indebtedness and agrarian unrest"]
+    },
+    {
+      "id": "ev-santhal-hul-1855",
+      "year": 1855,
+      "yearLabel": "1855–1856 CE",
+      "title": "Santhal Hul Led by Sidhu and Kanhu Murmu",
+      "summary": "Santhal communities in Damin-i-Koh rise in 1855 against excessive rents, forest dispossession, and abusive moneylenders.",
+      "region": "Rajmahal Hills (Jharkhand / Bihar)",
+      "bigSix": ["perspective", "ethical_dimension"],
+      "causes": ["Exploitation under colonial zamindari and mahajan networks in Damin-i-Koh"],
+      "consequences": ["Creation of the separate Santhal Parganas district and tenancy protections"]
+    },
+    {
+      "id": "ev-uprising-1857",
+      "year": 1857,
+      "yearLabel": "1857–1858 CE",
+      "title": "The 1857 Uprising & Transfer to the British Crown",
+      "summary": "Beginning at Meerut on 10 May 1857, sepoys, peasants, and rulers join across North India, articulating unity in the Azamgarh Proclamation (25 Aug 1857) before Crown rule begins in 1858.",
+      "region": "North & Central India",
+      "bigSix": ["significance", "ethical_dimension"],
+      "plateId": "revolt-1857-proclamation",
+      "causes": ["Doctrine of Lapse annexations, agrarian distress, artisan ruin, and army grievances"],
+      "consequences": ["Abolition of East India Company rule via the Government of India Act 1858"]
+    }
+  ],
+  "motifMatches": [
+    {
+      "id": "motif-pitloom-calico",
+      "prompt": "Match this textile technology to its economic vulnerability under colonial tariffs.",
+      "leftItem": "Ground pit loom weaving Dhaka muslin",
+      "rightItem": "Displaced by unequal tariffs favouring Lancashire mills",
+      "eraLabel": "1700–1830 CE",
+      "explanation": "Britain first protected home industry via the 1700/1721 Calico Acts, then flooded India with machine yarn and cloth.",
+      "plateId": "calico-weaver-loom"
+    },
+    {
+      "id": "motif-azamgarh-unity",
+      "prompt": "Match the 1857 Azamgarh Proclamation to its primary political strategy.",
+      "leftItem": "Five civic sections for zamindars, merchants, clerks, weavers & scholars",
+      "rightItem": "Building a cross-community coalition against Company rule",
+      "eraLabel": "25 August 1857",
+      "explanation": "Addressing each group's material grievances sought Hindu-Muslim and urban-rural solidarity.",
+      "plateId": "revolt-1857-proclamation"
+    }
+  ],
+  "continuityCards": [
+    {
+      "id": "cc-extractive-revenue",
+      "theme": "Colonial Revenue Policy",
+      "statement": "Whether through Bengal's 1793 Permanent Settlement or Bombay's Ryotwari assessments, colonial land taxes demanded fixed cash payments regardless of monsoon failure.",
+      "classification": "continuity",
+      "periodStart": "1765 CE",
+      "periodEnd": "1858 CE",
+      "evidence": "British Library IOR revenue despatches and the 1812 Fifth Report document rigid cash collection and estate auctions.",
+      "bigSix": "continuity_change"
+    },
+    {
+      "id": "cc-company-to-crown",
+      "theme": "Imperial Governance",
+      "statement": "After the 1857 Uprising, Parliament ended East India Company rule and placed India under direct British Crown governance through the 1858 Act.",
+      "classification": "change",
+      "periodStart": "1857 CE",
+      "periodEnd": "1858 CE",
+      "evidence": "Queen Victoria's 1858 Proclamation transferred administrative authority to a Secretary of State and Viceroy.",
+      "bigSix": "continuity_change"
+    }
+  ]
+}

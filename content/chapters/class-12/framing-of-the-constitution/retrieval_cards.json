@@ -1,0 +1,141 @@
+{
+  "chapterId": "c12-t12-framing-constitution",
+  "cards": [
+    {
+      "id": "rc-c12-t12-01",
+      "prompt": "On what dates did Jawaharlal Nehru move the historic Objectives Resolution and the Constituent Assembly adopt it unanimously?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "Moved on 13 December 1946; adopted unanimously on 22 January 1947",
+        "Moved on 15 August 1947; adopted on 26 November 1949",
+        "Moved on 9 December 1946; adopted on 26 January 1950",
+        "Moved on 29 August 1947; adopted on 14 September 1949"
+      ],
+      "answer": "Moved on 13 December 1946; adopted unanimously on 22 January 1947",
+      "explanation": "Nehru introduced the Objectives Resolution four days after the 9 December 1946 opening sitting; the Assembly delayed the vote until January 1947 hoping absent members might join.",
+      "bigSix": "significance",
+      "competencyCode": "CUET-314-U15",
+      "examTags": ["CBSE-Board-12", "CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c12-t12-02",
+      "prompt": "What specific contribution did Constitutional Advisor B.N. Rau and Chief Draftsman S.N. Mukherjee make alongside Drafting Committee Chair Dr. B.R. Ambedkar?",
+      "questionType": "recall",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "B.N. Rau prepared initial comparative constitutional notes and drafts, while S.N. Mukherjee translated complex legal ideas into clear draft clauses",
+        "They painted the Santiniketan lotus borders on the original manuscripts",
+        "They served solely as British observers from the Cabinet Mission",
+        "They argued for abolishing federalism in 1949"
+      ],
+      "answer": "B.N. Rau prepared initial comparative constitutional notes and drafts, while S.N. Mukherjee translated complex legal ideas into clear draft clauses",
+      "explanation": "In his 25 November 1949 speech, Dr. Ambedkar credited B.N. Rau and S.N. Mukherjee as indispensable pillars behind the Drafting Committee's work.",
+      "bigSix": "evidence",
+      "competencyCode": "CUET-314-U15",
+      "examTags": ["CBSE-Board-12", "CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c12-t12-03",
+      "prompt": "Why did Dakshayani Velayudhan—the only Dalit woman in the Constituent Assembly—and Begum Aizaz Rasul oppose separate electorates during the 1947–48 debates?",
+      "questionType": "source_inference",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "They argued separate electorates isolated communities politically, urging shared citizenship backed by abolition of untouchability and moral/social safeguards",
+        "They believed voting rights should belong only to university graduates",
+        "They wanted British governors to appoint all legislators",
+        "They opposed Fundamental Rights in the Constitution"
+      ],
+      "answer": "They argued separate electorates isolated communities politically, urging shared citizenship backed by abolition of untouchability and moral/social safeguards",
+      "explanation": "Begum Aizaz Rasul called separate electorates 'self-destructive' for minorities, while Dakshayani Velayudhan urged moral eradication of untouchability over permanent separation.",
+      "bigSix": "perspective",
+      "competencyCode": "CUET-314-U15",
+      "examTags": ["CBSE-Board-12", "CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c12-t12-04",
+      "prompt": "Assertion (A): In the Constituent Assembly, K. Santhanam from Madras argued strongly against concentrating all major tax powers in the Union Centre. Reason (R): Santhanam warned that stripping provinces of revenue sources would cripple state development and turn provincial ministries into beggars at Delhi's door.",
+      "questionType": "assertion_reason",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "answer": "Both A and R are true, and R is the correct explanation of A.",
+      "explanation": "While Partition pushed leaders like Ambedkar and Nehru toward a strong Union, K. Santhanam voiced forceful federalist cautions over fiscal distribution.",
+      "bigSix": "perspective",
+      "competencyCode": "CUET-314-U15",
+      "examTags": ["CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c12-t12-05",
+      "prompt": "How did the Munshi–Ayyangar compromise of September 1949 resolve fierce Assembly divisions over language?",
+      "questionType": "recall",
+      "difficulty": "cuet_upsc",
+      "options": [
+        "It designated Hindi in Devanagari script as the 'official language' of the Union while keeping English for 15 years and allowing states to choose their own official languages",
+        "It declared Sanskrit the sole spoken language across all high courts",
+        "It banned regional languages from state legislatures",
+        "It made Hindi the mandatory 'national language' with zero English transition"
+      ],
+      "answer": "It designated Hindi in Devanagari script as the 'official language' of the Union while keeping English for 15 years and allowing states to choose their own official languages",
+      "explanation": "Careful compromise led by Gopalaswami Ayyangar, K.M. Munshi, T.A. Ramalingam Chettiar, and Durgabai Deshmukh avoided alienating non-Hindi states.",
+      "bigSix": "cause_consequence",
+      "competencyCode": "CBSE-12-T12",
+      "examTags": ["CBSE-Board-12", "CUET-314", "UPSC-Prelims"]
+    },
+    {
+      "id": "rc-c12-t12-06",
+      "prompt": "Who hand-calligraphed the original English Constitution of India in flowing italic script, and whose Santiniketan studio illuminated its borders?",
+      "questionType": "recall",
+      "difficulty": "standard",
+      "options": [
+        "Prem Behari Narain Raizada (calligraphy) and Nandalal Bose's Santiniketan team (artwork)",
+        "Vasant K. Vaidya (English) and Colin Mackenzie (borders)",
+        "B.N. Rau (calligraphy) and John Marshall (borders)",
+        "S.N. Mukherjee (calligraphy) and Raja Ravi Varma (borders)"
+      ],
+      "answer": "Prem Behari Narain Raizada (calligraphy) and Nandalal Bose's Santiniketan team (artwork)",
+      "explanation": "Raizada wrote the 1,17,369-word English manuscript on parchment in italic script (Vasant K. Vaidya calligraphed Hindi), illuminated by Nandalal Bose and students.",
+      "bigSix": "significance",
+      "competencyCode": "CBSE-12-T12",
+      "examTags": ["CBSE-Board-12", "CUET-314"]
+    },
+    {
+      "id": "rc-c12-t12-07",
+      "prompt": "Arrange these Constituent Assembly milestones in exact chronological order: (1) Constitution adopted by the Assembly, (2) First sitting of the Constituent Assembly, (3) Drafting Committee appointed under Dr. B.R. Ambedkar, (4) Objectives Resolution adopted unanimously.",
+      "questionType": "chronology",
+      "difficulty": "standard",
+      "options": [
+        "2 → 4 → 3 → 1",
+        "4 → 2 → 3 → 1",
+        "2 → 3 → 4 → 1",
+        "1 → 2 → 3 → 4"
+      ],
+      "answer": "2 → 4 → 3 → 1",
+      "explanation": "First sitting (9 Dec 1946) → Objectives Resolution adopted (22 Jan 1947) → Drafting Committee appointed (29 Aug 1947) → Constitution adopted (26 Nov 1949).",
+      "bigSix": "continuity_change",
+      "competencyCode": "CUET-314-U15",
+      "examTags": ["CBSE-Board-12", "CUET-314"]
+    },
+    {
+      "id": "rc-c12-t12-08",
+      "prompt": "Which West Bengal art centre led by Nandalal Bose illuminated the original manuscript borders of the Constitution of India?",
+      "questionType": "map_identification",
+      "difficulty": "standard",
+      "options": [
+        "Santiniketan",
+        "Ranchi",
+        "Madras",
+        "Bombay"
+      ],
+      "answer": "Santiniketan",
+      "explanation": "Nandalal Bose and his Kala Bhavana artists at Santiniketan illustrated themes spanning Mohenjo-daro, Ashoka, Akbar, Shivaji, and Gandhi.",
+      "bigSix": "significance",
+      "competencyCode": "CBSE-12-T12",
+      "examTags": ["CBSE-Board-12", "CUET-314"]
+    }
+  ]
+}
