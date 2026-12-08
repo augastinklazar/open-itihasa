@@ -1,0 +1,634 @@
+{
+  "chapterId": "c9-p2-ch03-resistance-resilience",
+  "version": "2026-27.3",
+  "crossChapterLinks": [
+    {
+      "chapterId": "c8-p1-ch03-rise-of-marathas",
+      "grade": 8,
+      "slug": "rise-of-the-marathas",
+      "title": "The Rise of the Marathas",
+      "relation": "Shows how Maratha hill-and-sea defences echoed Chola, Kakatiya, Vijayanagara, Mewar, and Ahom endurance."
+    },
+    {
+      "chapterId": "c10-ch02-nationalism-india",
+      "grade": 10,
+      "slug": "nationalism-in-india",
+      "title": "Nationalism in India",
+      "relation": "Connects earlier community-led local governance and solidarity to 20th-century civic mass mobilisation."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c9-lesson-0",
+      "chapterId": "c9-p2-ch03-resistance-resilience",
+      "grade": 9,
+      "slug": "resistance-and-resilience",
+      "lessonIndex": 0,
+      "kind": "concept",
+      "title": "Water Councils & Granite Tank Chains",
+      "subtitle": "Chola village lotteries, Bay of Bengal guilds, and Kakatiya engineering",
+      "durationMin": 5,
+      "anchor": {
+        "eraLabel": "1000–1323 CE",
+        "region": "Kaveri Delta (Tamil Nadu) & Telangana Plateau",
+        "yearsAgoLabel": "About 1,000 to 700 years ago",
+        "hookQuestion": "How do farming villages survive centuries of erratic monsoons and changing kings without waiting for distant orders?"
+      },
+      "blocks": [
+        {
+          "id": "c9-l0-b1",
+          "kind": "story-beat",
+          "heading": "Who Clears the Mud Before Summer?",
+          "body": "Every heavy monsoon washes thick silt into village water ponds. Leave that mud uncleaned, and next year's rice crop dies. Rather than waiting for a distant palace clerk, Tamil villages a thousand years ago invented a smart local lottery using palm-leaf slips dropped inside an earthen pot.",
+          "glossaryTerms": [],
+          "audioNarration": "Every heavy monsoon washes thick silt into village water ponds. Leave that mud uncleaned, and next year's rice crop dies. Rather than waiting for a distant palace clerk, Tamil villages a thousand years ago invented a smart local lottery using palm-leaf slips dropped inside an earthen pot."
+        },
+        {
+          "id": "c9-l0-b2",
+          "kind": "story-beat",
+          "heading": "Chola Water Audits & Guild Voyages",
+          "body": "Chola temple walls at Uttaramerur preserve rules for each elected Tank Committee. Anyone who skipped past audits could not run again. Meanwhile, merchant guilds carried Tamil textiles across the Bay of Bengal, funding copper-tin bronzes and grain reserves back home.",
+          "glossaryTerms": ["Tank Committee"],
+          "audioNarration": "Chola temple walls at Uttaramerur preserve rules for each elected Tank Committee. Anyone who skipped past audits could not run again. Meanwhile, merchant guilds carried Tamil textiles across the Bay of Bengal, funding copper-tin bronzes and grain reserves back home."
+        },
+        {
+          "id": "c9-l0-lens1",
+          "kind": "artifact-lens",
+          "title": "Inspect Chola Bronze Metallurgy & Temple Archives",
+          "plateId": "chola-nataraja-bronze",
+          "intro": "Tap three pins on the Thanjavur study to link lost-wax bronze craft with port trade and stone wall civic audits.",
+          "pins": [
+            {
+              "id": "pin-c9-bronze",
+              "x": 400,
+              "y": 240,
+              "label": "Lost-Wax Panchaloha Casting",
+              "insight": "Five-metal Chola sculptures relied on copper, tin, and lead shipped through active Coromandel port guilds like Nagapattinam.",
+              "examNote": "Madhuchishta vidhana (lost-wax method) cast each unique bronze inside a disposable clay mould."
+            },
+            {
+              "id": "pin-c9-halo",
+              "x": 225,
+              "y": 175,
+              "label": "Temple as Granary & Trust",
+              "insight": "Beyond worship, large Kaveri temples acted as community banks lending silver and storing emergency rice reserves.",
+              "examNote": "Temple endowments financed local canal desilting and festivals."
+            },
+            {
+              "id": "pin-c9-wall",
+              "x": 610,
+              "y": 365,
+              "label": "Stone Plinth Public Ledgers",
+              "insight": "Inscriptions on stone walls openly listed land boundaries, interest rates, and elected variyam audit rules.",
+              "examNote": "Uttaramerur Sabha records barred defaulters and close relatives from serving on committees."
+            }
+          ]
+        },
+        {
+          "id": "c9-l0-b3",
+          "kind": "story-beat",
+          "heading": "Chaining Water Across Dry Granite Hills",
+          "body": "Northward in Telangana, rivers did not spread flat like the Kaveri delta. Under Kakatiya queen Rani Rudrama Devi (1262–1289 CE), engineers built earthen embankments linking valley ponds in chains—so overflow from an upper tank spilled cleanly into lower villages.",
+          "glossaryTerms": [],
+          "audioNarration": "Northward in Telangana, rivers did not spread flat like the Kaveri delta. Under Kakatiya queen Rani Rudrama Devi (1262–1289 CE), engineers built earthen embankments linking valley ponds in chains—so overflow from an upper tank spilled cleanly into lower villages."
+        },
+        {
+          "id": "c9-l0-flow1",
+          "kind": "cause-flow",
+          "title": "How Two Landscapes Built Two Water Systems",
+          "steps": [
+            {
+              "stage": "Cause",
+              "label": "Delta floods vs dry plateau slopes",
+              "detail": "Kaveri villages managed seasonal silt, while Telangana's hard granite hills lost sudden rains fast."
+            },
+            {
+              "stage": "Turning Point",
+              "label": "Eri Variyams & Kakatiya tank chains",
+              "detail": "Tamil Sabhas audited canal sluices by lot; Kakatiya builders linked cascading tanks like Ramappa and Pakhal."
+            },
+            {
+              "stage": "Outcome",
+              "label": "Multi-century agrarian resilience",
+              "detail": "Double-cropped rice and local grain stores survived droughts and dynastic transitions."
+            }
+          ]
+        },
+        {
+          "id": "c9-l0-qc1",
+          "kind": "quick-check",
+          "question": "Why did Chola inscriptions at Uttaramerur bar committee members who failed to submit accounts from re-election?",
+          "options": [
+            "Public audits protected shared irrigation water from private corruption",
+            "Temples refused to let anyone farm rice in Tamil Nadu",
+            "Only foreign sailors were allowed to clean village canals"
+          ],
+          "answer": "Public audits protected shared irrigation water from private corruption",
+          "encouragingFeedback": "Spot on! Strict accountability kept local tank governance trusted across generations.",
+          "examPrecisionNote": "Uttaramerur (10th c. CE) selected Sabha sub-committees (variyams) via kudavolai (palm-leaf ticket) lotteries."
+        },
+        {
+          "id": "c9-l0-qc2",
+          "kind": "quick-check",
+          "question": "How did Kakatiya cascading tank chains help Telangana farmers during erratic monsoons?",
+          "options": [
+            "Overflow from upper hill tanks automatically filled lower village reservoirs across dry ridges",
+            "They carried glacial meltwater south from the Himalayas",
+            "They replaced all crop fields with coastal saltpans"
+          ],
+          "answer": "Overflow from upper hill tanks automatically filled lower village reservoirs across dry ridges",
+          "encouragingFeedback": "Exactly! Linking tanks in series turned brief downpours into reliable year-round irrigation.",
+          "examPrecisionNote": "Venetian traveller Marco Polo praised Rani Rudrama Devi's wise governance and Telangana's textile ports around 1289 CE."
+        }
+      ],
+      "retentionPrompt": "Trace Chola water committees, Kakatiya tank chains, and Eurasian links.",
+      "retentionCards": [
+        {
+          "type": "domino-chain",
+          "cardId": "c9-dc-01"
+        },
+        {
+          "type": "domino-chain",
+          "cardId": "c9-dc-02"
+        },
+        {
+          "type": "meanwhile-world",
+          "cardId": "c9-mw-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c9-l0-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Chola villages maintained delta canals through audited, lot-elected Tank Committees (Eri Variyam).",
+          "Bay of Bengal guilds like Ainnurruvar and Manigramam linked Nagapattinam craft ports to Southeast Asia.",
+          "Kakatiya rulers like Rani Rudrama Devi turned dry Telangana granite slopes into rich rice belts via cascading tank chains."
+        ],
+        "examPrecisionNote": "NCERT / UPSC Key: Kudavolai lottery rules at Uttaramerur and Ramappa/Pakhal Kakatiya chain-tanks showcase civic hydraulic resilience."
+      }
+    },
+    {
+      "id": "c9-lesson-1",
+      "chapterId": "c9-p2-ch03-resistance-resilience",
+      "grade": 9,
+      "slug": "resistance-and-resilience",
+      "lessonIndex": 1,
+      "kind": "concept",
+      "title": "Hampi's Seven Walls & Aravalli Passes",
+      "subtitle": "How Vijayanagara fortified its farms and Mewar forged hill alliances",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1336–1597 CE",
+        "region": "Tungabhadra Basin (Karnataka) & Aravalli Hills (Rajasthan)",
+        "yearsAgoLabel": "About 680 to 430 years ago",
+        "hookQuestion": "Why would a king spend granite stone to build defensive walls around cabbage gardens and rice fields?"
+      },
+      "blocks": [
+        {
+          "id": "c9-l1-b1",
+          "kind": "story-beat",
+          "heading": "Farms Inside the Fortress",
+          "body": "Most medieval forts only sheltered palaces, letting besiegers starve cities by burning nearby crops. Along the rocky Tungabhadra river, Vijayanagara builders did the opposite. Seven rings of granite walls wrapped right around canals, orchards, and bustling markets—keeping Hampi fed even during long blockades.",
+          "glossaryTerms": ["Vijayanagara"],
+          "audioNarration": "Most medieval forts only sheltered palaces, letting besiegers starve cities by burning nearby crops. Along the rocky Tungabhadra river, Vijayanagara builders did the opposite. Seven rings of granite walls wrapped right around canals, orchards, and bustling markets—keeping Hampi fed even during long blockades."
+        },
+        {
+          "id": "c9-l1-voice1",
+          "kind": "primary-voice",
+          "speaker": "Abdur Razzaq, Persian Envoy at Hampi",
+          "dateLabel": "1443 CE",
+          "originalQuote": "Between the first, second, and third walls lie cultivated fields, gardens, and houses; water enters cleanly through stone channels into royal and bazaar quarters.",
+          "plainEnglish": "A visiting diplomat from Central Asia was amazed that Hampi defended its food supply and water canals inside the outer fort walls.",
+          "whyItMatters": "Pairing Abdur Razzaq's diary with Hampi's surviving Hiriya Canal confirms how urban layout prevented siege famine."
+        },
+        {
+          "id": "c9-l1-lens1",
+          "kind": "artifact-lens",
+          "title": "Inspect Hampi's Lotus Mahal & Canal Architecture",
+          "plateId": "vijayanagara-lotus-mahal",
+          "intro": "Tap three pins on this Hampi study to spot cultural cross-pollination beside granite water defences.",
+          "pins": [
+            {
+              "id": "pin-c9-arch",
+              "x": 395,
+              "y": 295,
+              "label": "Multi-Foliated Sultanate Arch",
+              "insight": "Even while fighting Deccan Sultanates, Vijayanagara architects adopted multi-lobed arches for airy royal pavilions.",
+              "examNote": "Proves military rivalry did not stop shared craft and architectural exchange."
+            },
+            {
+              "id": "pin-c9-roof",
+              "x": 400,
+              "y": 145,
+              "label": "Stepped Dravida Roof Towers",
+              "insight": "Traditional stepped temple-style roofs sit right above Islamic-style arched bays—true Indo-Islamic synthesis.",
+              "examNote": "Known today as the Lotus Mahal inside Hampi's Zenana enclosure."
+            },
+            {
+              "id": "pin-c9-canal",
+              "x": 635,
+              "y": 385,
+              "label": "Granite Stone & Hiriya Canal",
+              "insight": "Dry-fitted granite blocks enclosed Tungabhadra anicuts and tanks, shielding inner crops from raids.",
+              "examNote": "Merchants settled diamond and warhorse deals via trusted Hundis and coastal ports."
+            }
+          ]
+        },
+        {
+          "id": "c9-l1-b2",
+          "kind": "story-beat",
+          "heading": "Mewar's Highland Partnerships",
+          "body": "A century later in Rajasthan, imperial forces captured flat-land fortresses like Chittor. Instead of surrendering, Maharana Pratap shifted Mewar's capital deep into the Aravalli mountains at Chavand. Partnering with local Bhil archers and traders using Hundis, Mewar reclaimed posts like Dewair.",
+          "glossaryTerms": ["Hundi"],
+          "audioNarration": "A century later in Rajasthan, imperial forces captured flat-land fortresses like Chittor. Instead of surrendering, Maharana Pratap shifted Mewar's capital deep into the Aravalli mountains at Chavand. Partnering with local Bhil archers and traders using Hundis, Mewar reclaimed posts like Dewair."
+        },
+        {
+          "id": "c9-l1-qc1",
+          "kind": "quick-check",
+          "question": "What does the Lotus Mahal in Vijayanagara prove about rival 15th-century Deccan kingdoms?",
+          "options": [
+            "Political rivals still exchanged engineering, craft, and architectural styles across borders",
+            "Vijayanagara outlawed every stone mason from outside Karnataka",
+            "Hampi had no water canals inside its outer fortifications"
+          ],
+          "answer": "Political rivals still exchanged engineering, craft, and architectural styles across borders",
+          "encouragingFeedback": "Great eye! Buildings often tell a richer story of cultural borrowing than battle chronicles alone.",
+          "examPrecisionNote": "Vijayanagara (1336–1565 CE) paired Tungabhadra anicuts (Hiriya Canal) with cosmopolitan trade praised by Abdur Razzaq (1443)."
+        },
+        {
+          "id": "c9-l1-qc2",
+          "kind": "quick-check",
+          "question": "How did Maharana Pratap sustain Mewar's independence after Haldighati (1576)?",
+          "options": [
+            "By basing resistance in rugged Aravalli hills like Chavand alongside Bhil forest allies",
+            "By fighting solely with heavy war elephants on flat open plains",
+            "By moving Mewar's capital onto an island in the Bay of Bengal"
+          ],
+          "answer": "By basing resistance in rugged Aravalli hills like Chavand alongside Bhil forest allies",
+          "encouragingFeedback": "Spot on! Highland terrain plus deep local community trust kept Mewar autonomous.",
+          "examPrecisionNote": "Mewar recaptured outposts including Dewair (1582) and fostered the Chavand Ragamala school of painting."
+        }
+      ],
+      "retentionPrompt": "Test Abdur Razzaq's account for anachronisms and decode architectural synthesis.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c9-tg-01"
+        },
+        {
+          "type": "bias-decoder",
+          "cardId": "corrob-resilience-01"
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c9-bf-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c9-l1-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Vijayanagara wrapped seven granite fortification rings around irrigated fields fed by the Hiriya Canal.",
+          "Hampi's Lotus Mahal blends stepped Dravida eaves with multi-foliated arches despite Deccan political rivalries.",
+          "Mewar survived imperial pressure after 1576 through Aravalli highland bases like Chavand and Bhil alliances."
+        ],
+        "examPrecisionNote": "CUET / UPSC Key: Abdur Razzaq (1443) confirms siege-resilient agriculture inside Hampi's outer walls; Chavand hosted Mewar's recovery after Dewair (1582)."
+      }
+    },
+    {
+      "id": "c9-lesson-2",
+      "chapterId": "c9-p2-ch03-resistance-resilience",
+      "grade": 9,
+      "slug": "resistance-and-resilience",
+      "lessonIndex": 2,
+      "kind": "concept",
+      "title": "River Fleets in Assam & the Khalsa Covenant",
+      "subtitle": "Ahom Paik shifts at Saraighat (1671) and Anandpur Sahib (1699)",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1660–1708 CE",
+        "region": "Brahmaputra Valley (Assam) & Punjab Foothills",
+        "yearsAgoLabel": "About 350 to 325 years ago",
+        "hookQuestion": "How can ordinary villagers without a giant standing army defeat an empire—or erase caste divides in one morning?"
+      },
+      "blocks": [
+        {
+          "id": "c9-l2-b1",
+          "kind": "story-beat",
+          "heading": "Assam's Rotating Village Teams",
+          "body": "In the lush Brahmaputra valley, the Ahom kingdom avoided heavy permanent taxes by asking households for shared service instead. Under the Paik system, four villagers formed a team: three farmed rice while one rotated onto flood dykes or war-boats—all carefully recorded in bark chronicles called Buranjis.",
+          "glossaryTerms": ["Paik", "Buranji"],
+          "audioNarration": "In the lush Brahmaputra valley, the Ahom kingdom avoided heavy permanent taxes by asking households for shared service instead. Under the Paik system, four villagers formed a team: three farmed rice while one rotated onto flood dykes or war-boats—all carefully recorded in bark chronicles called Buranjis."
+        },
+        {
+          "id": "c9-l2-b2",
+          "kind": "story-beat",
+          "heading": "Victory at the River Narrows & Courage at Anandpur",
+          "body": "At Saraighat in 1671, Ahom commander Lachit Borphukan lured a huge Mughal fleet into rocky Brahmaputra narrows and smashed it with agile river boats. Twenty-eight years later in Punjab, Guru Gobind Singh founded the Khalsa—binding equality, community kitchens, and moral courage against oppression.",
+          "glossaryTerms": ["Khalsa"],
+          "audioNarration": "At Saraighat in 1671, Ahom commander Lachit Borphukan lured a huge Mughal fleet into rocky Brahmaputra narrows and smashed it with agile river boats. Twenty-eight years later in Punjab, Guru Gobind Singh founded the Khalsa—binding equality, community kitchens, and moral courage against oppression."
+        },
+        {
+          "id": "c9-l2-map1",
+          "kind": "map-story",
+          "title": "Six Centuries of Regional Resilience Across India",
+          "basemap": "india-soi-verified",
+          "intro": "Toggle layers to explore Chola Kaveri, Warangal, Hampi, Mewar, Ahom Saraighat, and Anandpur Sahib on one map.",
+          "layers": [
+            {
+              "id": "c9-all-hubs",
+              "label": "Resilience Hubs",
+              "caption": "From Tamil Nadu and Telangana to Assam, Rajasthan, and Punjab, local landscapes shaped local endurance.",
+              "showRivers": true,
+              "showPoints": true,
+              "showRoutes": false,
+              "showSoiOverlay": true
+            },
+            {
+              "id": "c9-river-sea-spines",
+              "label": "River & Sea Corridors",
+              "caption": "Chola Bay of Bengal shipping and the Ahom Brahmaputra river spine.",
+              "showRivers": true,
+              "showPoints": true,
+              "showRoutes": true,
+              "showSoiOverlay": true
+            }
+          ],
+          "points": [
+            {
+              "id": "pt-thanjavur",
+              "name": "Thanjavur & Kaveri Delta",
+              "lat": 10.7828,
+              "lon": 79.1318,
+              "category": "capital",
+              "era": "Imperial Chola Period",
+              "year": 1010,
+              "description": "Chola heartland of panchaloha bronzes and audited village sabha tank committees.",
+              "isBoardMapPoint": true,
+              "plateId": "chola-nataraja-bronze",
+              "significance": "Anchored deltaic irrigation and Bay of Bengal guilds."
+            },
+            {
+              "id": "pt-warangal",
+              "name": "Warangal (Orugallu)",
+              "lat": 17.9569,
+              "lon": 79.6152,
+              "category": "capital",
+              "era": "Kakatiya Dynasty",
+              "year": 1262,
+              "description": "Capital of Rani Rudrama Devi surrounded by cascading Telangana irrigation tanks.",
+              "significance": "Stabilised semi-arid granite uplands with chain-tanks."
+            },
+            {
+              "id": "pt-hampi",
+              "name": "Hampi (Vijayanagara)",
+              "lat": 15.335,
+              "lon": 76.46,
+              "category": "capital",
+              "era": "Vijayanagara Empire",
+              "year": 1515,
+              "description": "Seven-ring fortified metropolis on the Tungabhadra enclosing the Hiriya Canal and Lotus Mahal.",
+              "isBoardMapPoint": true,
+              "plateId": "vijayanagara-lotus-mahal",
+              "significance": "Masterwork of siege-resilient urban hydraulics."
+            },
+            {
+              "id": "pt-chavand-haldighati",
+              "name": "Haldighati & Chavand (Mewar)",
+              "lat": 24.892,
+              "lon": 73.702,
+              "category": "battle",
+              "era": "Mewar Resistance",
+              "year": 1576,
+              "description": "Aravalli mountain pass and highland capital where Maharana Pratap partnered with Bhil guides.",
+              "significance": "Highland guerrilla resilience."
+            },
+            {
+              "id": "pt-saraighat",
+              "name": "Saraighat (Guwahati)",
+              "lat": 26.178,
+              "lon": 91.686,
+              "category": "battle",
+              "era": "Ahom Kingdom",
+              "year": 1671,
+              "description": "Narrow Brahmaputra bottleneck where Lachit Borphukan defeated the Mughal river fleet in 1671.",
+              "isBoardMapPoint": true,
+              "significance": "Preserved Ahom sovereignty through Paik mobilisation."
+            },
+            {
+              "id": "pt-anandpur-sahib",
+              "name": "Anandpur Sahib",
+              "lat": 31.2353,
+              "lon": 76.4989,
+              "category": "monument",
+              "era": "Sikh Khalsa Foundation",
+              "year": 1699,
+              "description": "Shivalik foothill town where Guru Gobind Singh inaugurated the Khalsa Panth on Vaisakhi 1699.",
+              "isBoardMapPoint": true,
+              "significance": "Forged an egalitarian ethical-martial community."
+            }
+          ],
+          "routes": [
+            {
+              "id": "route-chola-bay-bengal",
+              "name": "Nagapattinam–Bay of Bengal Maritime Network",
+              "kind": "maritime",
+              "coordinates": [
+                [79.8437, 10.7672],
+                [80.27, 13.08],
+                [83.3, 17.7],
+                [93.9, 11.6]
+              ],
+              "era": "c. 1000–1070 CE",
+              "commodities": ["Textiles", "Camphor", "Spices", "Copper"],
+              "description": "Coromandel maritime corridor connecting Chola ports with Southeast Asian guilds."
+            },
+            {
+              "id": "route-brahmaputra-ahom",
+              "name": "Brahmaputra Valley Ahom Spine",
+              "kind": "riverine",
+              "coordinates": [
+                [94.63, 26.98],
+                [93.93, 26.75],
+                [91.686, 26.178],
+                [90.62, 26.18]
+              ],
+              "era": "16th–17th Century CE",
+              "commodities": ["Rice", "Muga silk", "War-boats", "Ironware"],
+              "description": "River highway linking Ahom centres downstream to the Saraighat narrows."
+            }
+          ]
+        },
+        {
+          "id": "c9-l2-qc1",
+          "kind": "quick-check",
+          "question": "How did the Ahom Paik system keep Assam both fed and defended at the same time?",
+          "options": [
+            "Adult men served in rotating four-person teams so three tended rice fields while one worked on dykes or river defence",
+            "Every villager abandoned farming permanently to live aboard ocean ships",
+            "Only European mercenaries were hired to repair Brahmaputra embankments"
+          ],
+          "answer": "Adult men served in rotating four-person teams so three tended rice fields while one worked on dykes or river defence",
+          "encouragingFeedback": "Exactly! Rotating duties meant farms never lay empty while river defences stayed sharp.",
+          "examPrecisionNote": "Paiks served in units called khels and four-man gots, earning rent-free rice land for public service."
+        },
+        {
+          "id": "c9-l2-qc2",
+          "kind": "quick-check",
+          "question": "What social barrier did Guru Gobind Singh's 1699 initiation of the Panj Pyare directly break?",
+          "options": [
+            "Birth-based caste divisions, uniting initiates from diverse regions and trades into one equal Khalsa brotherhood",
+            "The use of Punjabi and Gurmukhi writing in Punjab",
+            "Community kitchens serving free meals to travellers"
+          ],
+          "answer": "Birth-based caste divisions, uniting initiates from diverse regions and trades into one equal Khalsa brotherhood",
+          "encouragingFeedback": "Spot on! Shared ethical discipline and equality made the community resilient under pressure.",
+          "examPrecisionNote": "Founded on Vaisakhi 1699 at Anandpur Sahib, the Khalsa united spiritual devotion with fearless defence of justice (Sant-Sipahi)."
+        }
+      ],
+      "retentionPrompt": "Catch a Saraighat anachronism, match 1699 contemporaries, and assemble a Buranji chronicle.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c9-tg-02"
+        },
+        {
+          "type": "meanwhile-world",
+          "cardId": "c9-mw-02"
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c9-bf-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c9-l2-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "The Ahom Paik system paired rotational agricultural and defence service with Assamese Buranji historical chronicles.",
+          "At Saraighat (1671), Lachit Borphukan exploited Brahmaputra narrows and nimble boats to repel a larger imperial fleet.",
+          "At Anandpur Sahib (1699), Guru Gobind Singh's Khalsa Panth turned caste-free fellowship and moral discipline into enduring resilience."
+        ],
+        "examPrecisionNote": "NCERT / UPSC Key: Compare Assam's Buranjis and Paik gots (1671) with Guru Gobind Singh's Panj Pyare covenant (1699) as regional resistance beyond Delhi."
+      }
+    },
+    {
+      "id": "c9-lesson-3",
+      "chapterId": "c9-p2-ch03-resistance-resilience",
+      "grade": 9,
+      "slug": "resistance-and-resilience",
+      "lessonIndex": 3,
+      "kind": "synthesis",
+      "title": "Chapter Synthesis Lab: Why Regional Polities Endured",
+      "subtitle": "Comparing water, terrain, and civic covenants—from Cholas to Marathas and modern India",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1000–1700 CE",
+        "region": "Pan-Indian Regional Networks",
+        "yearsAgoLabel": "Seven centuries of adaptation",
+        "hookQuestion": "What single thread connects Tamil tank audits, Hampi's canals, Assam's river narrows, and Punjab's Khalsa?"
+      },
+      "blocks": [
+        {
+          "id": "c9-l3-b1",
+          "kind": "story-beat",
+          "heading": "Geography Plus Community Institutions",
+          "body": "Across seven centuries, stone forts alone never saved a kingdom. Endurance happened when communities held a real stake—audited Tamil Tank Committees, Ahom Paik shifts, Mewar's Bhil allies, and the Khalsa. Just like Maratha forts in Class 8, people defended systems that protected their water and dignity.",
+          "glossaryTerms": ["Tank Committee", "Paik", "Khalsa"],
+          "audioNarration": "Across seven centuries, stone forts alone never saved a kingdom. Endurance happened when communities held a real stake—audited Tamil Tank Committees, Ahom Paik shifts, Mewar's Bhil allies, and the Khalsa. Just like Maratha forts in Class 8, people defended systems that protected their water and dignity."
+        },
+        {
+          "id": "c9-l3-lens1",
+          "kind": "artifact-lens",
+          "title": "Synthesis Plate: Regional Archives Beyond Imperial Courts",
+          "plateId": "maratha-raigad-bastion",
+          "intro": "Tap three pins comparing how 17th-century regions paired rugged geography with shared civic rules.",
+          "pins": [
+            {
+              "id": "pin-c9-choke",
+              "x": 225,
+              "y": 235,
+              "label": "Terrain Chokepoints",
+              "insight": "Narrow Brahmaputra channels at Saraighat, Aravalli trails at Chavand, and Sahyadri cliffs levelled uneven armies.",
+              "examNote": "Local terrain mastery countered numerically larger imperial forces."
+            },
+            {
+              "id": "pin-c9-covenant",
+              "x": 580,
+              "y": 175,
+              "label": "Participatory Civic Charters",
+              "insight": "Buranjis, Uttaramerur inscriptions, and the Khalsa covenant recorded duties and mutual protections openly.",
+              "examNote": "Regional records correct Delhi-centric bias in medieval historiography."
+            },
+            {
+              "id": "pin-c9-sustenance",
+              "x": 415,
+              "y": 350,
+              "label": "Local Grain & Water Stores",
+              "insight": "Granaries, Hiriya canals, langar kitchens, and cascading tanks prevented rapid starvation during conflicts.",
+              "examNote": "Hydraulic and food security formed the backbone of long-term resilience."
+            }
+          ]
+        },
+        {
+          "id": "c9-l3-b2",
+          "kind": "story-beat",
+          "heading": "Looking Forward to Modern India",
+          "body": "Notice how local accounts—Tamil stone walls, Assamese Buranjis, Marathi Ajnapatra—kept regional memory alive. In Class 10, watch how printing presses turned those scattered regional voices into mass newspapers, helping ordinary citizens debate reform and build India's national movement.",
+          "glossaryTerms": ["Buranji"],
+          "audioNarration": "Notice how local accounts—Tamil stone walls, Assamese Buranjis, Marathi Ajnapatra—kept regional memory alive. In Class 10, watch how printing presses turned those scattered regional voices into mass newspapers, helping ordinary citizens debate reform and build India's national movement."
+        },
+        {
+          "id": "c9-l3-qc1",
+          "kind": "quick-check",
+          "question": "Why do historians read Assamese Buranjis and Tamil stone inscriptions alongside Persian court chronicles?",
+          "options": [
+            "Imperial court chronicles often downplayed frontier setbacks and missed local civic institutions like Paiks and variyams",
+            "Regional records were always carved in Latin",
+            "Persian court chronicles never mentioned any rulers outside Europe"
+          ],
+          "answer": "Imperial court chronicles often downplayed frontier setbacks and missed local civic institutions like Paiks and variyams",
+          "encouragingFeedback": "Sharp historiographical thinking! Cross-checking multiple regional archives prevents one-sided history.",
+          "examPrecisionNote": "Big Six 'Perspective' & 'Evidence': Combining Tamil epigraphy, Persian travelogues (Abdur Razzaq), and Assamese Buranjis builds balanced history."
+        }
+      ],
+      "retentionPrompt": "Audit a Chola village council, compare regional resilience, and pinpoint Saraighat.",
+      "retentionCards": [
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c9-dil-01"
+        },
+        {
+          "type": "bias-decoder",
+          "cardId": "corrob-resilience-02"
+        },
+        {
+          "type": "artifact-xray",
+          "cardId": "src-ahom-buranji-khalsa"
+        },
+        {
+          "type": "route-weaver",
+          "customCard": {
+            "prompt": "Pinpoint Saraighat on the Brahmaputra River, where Ahom war-boats halted the 1671 advance.",
+            "basemap": "india-soi-verified",
+            "mode": "pinpoint",
+            "targetPointId": "pt-saraighat",
+            "toleranceKm": 160,
+            "takeaway": "Saraighat near Guwahati narrowed the Brahmaputra, letting Lachit Borphukan's agile boats triumph.",
+            "examFact": "The 1671 Battle of Saraighat preserved Ahom independence and is recorded in Assamese Buranjis."
+          }
+        }
+      ],
+      "takeaway": {
+        "id": "c9-l3-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Across 1000–1700 CE, Indian polities adapted to local ecology—Kaveri variyams, Telangana tank chains, Hampi canals, and Ahom dykes.",
+          "Broadening participation—through Paik service, Bhil alliances, and the egalitarian Khalsa—built deep social solidarity.",
+          "Regional archives (Tamil epigraphy, Buranjis, bakhars) reveal rich civic history beyond central court chronicles."
+        ],
+        "examPrecisionNote": "Cross-Chapter Link: Bridge regional fort-and-water statecraft (Classes 8–9) to how mass print and civil solidarity power Class 10 Nationalism."
+      }
+    }
+  ]
+}

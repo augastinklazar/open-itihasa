@@ -1,0 +1,632 @@
+{
+  "chapterId": "c8-p1-ch03-rise-of-marathas",
+  "version": "2026-27.3",
+  "crossChapterLinks": [
+    {
+      "chapterId": "c7-p1-ch05-rise-of-empires",
+      "grade": 7,
+      "slug": "rise-of-empires",
+      "title": "The Rise of Empires",
+      "relation": "Contrasts Magadha's central river-highway administration with Maratha hill-fort decentralised Swarajya."
+    },
+    {
+      "chapterId": "c9-p2-ch03-resistance-resilience",
+      "grade": 9,
+      "slug": "resistance-and-resilience",
+      "title": "Resistance and Resilience (1000-1700 CE)",
+      "relation": "Connects Maratha hill-and-sea endurance with Ahom, Mewar, Vijayanagara, and Khalsa resilience."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c8-lesson-0",
+      "chapterId": "c8-p1-ch03-rise-of-marathas",
+      "grade": 8,
+      "slug": "rise-of-the-marathas",
+      "lessonIndex": 0,
+      "kind": "concept",
+      "title": "Turning Cliffs Into Fortresses",
+      "subtitle": "How young Shivaji used Sahyadri terrain and swift riders to build Swarajya",
+      "durationMin": 5,
+      "anchor": {
+        "eraLabel": "1645–1674 CE",
+        "region": "Sahyadri Ranges & Pune–Konkan Passes",
+        "yearsAgoLabel": "About 375 years ago",
+        "hookQuestion": "How can a small hill force outmanoeuvre giant imperial armies packed with heavy cannon and horsemen?"
+      },
+      "blocks": [
+        {
+          "id": "c8-l0-b1",
+          "kind": "story-beat",
+          "heading": "Why Flat-Land Armies Struggled",
+          "body": "In 1646, a teenage leader looked at western India's steep mountain ridges and saw an advantage giant empires missed. Heavy cannons sank in monsoon mud, and grand cavalry columns jammed on narrow cliff trails. Whoever guarded those misty stone peaks controlled the passes below.",
+          "glossaryTerms": [],
+          "audioNarration": "In 1646, a teenage leader looked at western India's steep mountain ridges and saw an advantage giant empires missed. Heavy cannons sank in monsoon mud, and grand cavalry columns jammed on narrow cliff trails. Whoever guarded those misty stone peaks controlled the passes below."
+        },
+        {
+          "id": "c8-l0-b2",
+          "kind": "story-beat",
+          "heading": "Hill Forts and Cash-Paid Soldiers",
+          "body": "Starting from Torna fort, Chhatrapati Shivaji Maharaj built self-rule called Swarajya across interconnected Sahyadri ridges. Instead of granting permanent land estates to commanders, he paid state-equipped riders—called Bargirs—in regular cash, stopping local strongmen from squeezing farmers.",
+          "glossaryTerms": ["Swarajya", "Bargir"],
+          "audioNarration": "Starting from Torna fort, Chhatrapati Shivaji Maharaj built self-rule called Swarajya across interconnected Sahyadri ridges. Instead of granting permanent land estates to commanders, he paid state-equipped riders—called Bargirs—in regular cash, stopping local strongmen from squeezing farmers."
+        },
+        {
+          "id": "c8-l0-map1",
+          "kind": "map-story",
+          "title": "Mountain Strongholds & Coastal Corridors",
+          "basemap": "india-soi-verified",
+          "intro": "Toggle layers to see how Sahyadri hill forts like Pratapgad and Raigad linked the Deccan plateau to Konkan ports.",
+          "layers": [
+            {
+              "id": "c8-fort-core",
+              "label": "Sahyadri & Sea Forts",
+              "caption": "Pratapgad, Raigad, and island Sindhudurg guarded mountain passes and coastal bays.",
+              "showRivers": true,
+              "showPoints": true,
+              "showRoutes": false,
+              "showSoiOverlay": true
+            },
+            {
+              "id": "c8-konkan-lane",
+              "label": "Konkan Naval Lane",
+              "caption": "Coastal patrols linked Surat's estuary down to Sindhudurg reef off Malvan.",
+              "showRivers": true,
+              "showPoints": true,
+              "showRoutes": true,
+              "showSoiOverlay": true
+            }
+          ],
+          "points": [
+            {
+              "id": "pt-pratapgad",
+              "name": "Pratapgad Fort",
+              "lat": 17.9372,
+              "lon": 73.5778,
+              "category": "battle",
+              "era": "Maratha Swarajya",
+              "year": 1659,
+              "description": "Ridge fort near Mahabaleshwar overseeing Par Ghat pass where Afzal Khan's 1659 expedition was defeated.",
+              "plateId": "maratha-raigad-bastion",
+              "significance": "Showed how Sahyadri terrain neutralised heavy plains cavalry."
+            },
+            {
+              "id": "pt-raigad",
+              "name": "Raigad Fort",
+              "lat": 18.2347,
+              "lon": 73.4408,
+              "category": "capital",
+              "era": "Maratha Swarajya",
+              "year": 1674,
+              "description": "Sahyadri hill-top capital of Shivaji Maharaj's 1674 coronation and the Ashta Pradhan council.",
+              "isBoardMapPoint": true,
+              "boardPrompt": "Locate the Sahyadri mountain capital of the 1674 Maratha coronation.",
+              "plateId": "maratha-raigad-bastion",
+              "significance": "Commanded passes linking the Pune plateau to Konkan ports."
+            },
+            {
+              "id": "pt-sindhudurg",
+              "name": "Sindhudurg Sea Fort (Malvan)",
+              "lat": 16.0405,
+              "lon": 73.4586,
+              "category": "port",
+              "era": "Maratha Navy",
+              "year": 1667,
+              "description": "48-acre island fortress built on Kurte reef off Malvan with lead-mortared stone walls.",
+              "plateId": "maratha-raigad-bastion",
+              "significance": "Anchored Maratha coastal shipbuilding and naval patrols."
+            },
+            {
+              "id": "pt-surat",
+              "name": "Surat",
+              "lat": 21.1702,
+              "lon": 72.8311,
+              "category": "trade_hub",
+              "era": "17th Century",
+              "year": 1664,
+              "description": "Premier Mughal oceanic port raided strategically in 1664 and 1670 to fund fort construction.",
+              "significance": "Demonstrated long-range light-cavalry mobility."
+            }
+          ],
+          "routes": [
+            {
+              "id": "route-konkan-naval-patrol",
+              "name": "Konkan Sea-Fort & Naval Corridor",
+              "kind": "maritime",
+              "coordinates": [
+                [72.8311, 21.1702],
+                [72.88, 18.64],
+                [73.32, 16.56],
+                [73.4586, 16.0405]
+              ],
+              "era": "1664–1755 CE",
+              "commodities": ["Timber", "Salt", "Spices", "Naval stores"],
+              "description": "Coastal shipping lane connecting Kolaba, Vijaydurg, and Sindhudurg patrols."
+            }
+          ]
+        },
+        {
+          "id": "c8-l0-b3",
+          "kind": "story-beat",
+          "heading": "Why No Single Officer Owned a Fort",
+          "body": "Inside every hill fort, Shivaji split authority among three rotated officials: a commander for defence, an accountant for pay, and a quartermaster for grain. Because nobody held hereditary fort rights, a rival empire could never buy out Swarajya in one bargain.",
+          "glossaryTerms": ["Swarajya"],
+          "audioNarration": "Inside every hill fort, Shivaji split authority among three rotated officials: a commander for defence, an accountant for pay, and a quartermaster for grain. Because nobody held hereditary fort rights, a rival empire could never buy out Swarajya in one bargain."
+        },
+        {
+          "id": "c8-l0-qc1",
+          "kind": "quick-check",
+          "question": "Why did Shivaji Maharaj prefer paying soldiers cash wages instead of granting permanent hereditary jagirs?",
+          "options": [
+            "Cash pay kept officers loyal to the central treasury and stopped local chiefs from abusing villagers",
+            "Cash coins weighed less than written land charters",
+            "Maratha territories had no farmland to survey"
+          ],
+          "answer": "Cash pay kept officers loyal to the central treasury and stopped local chiefs from abusing villagers",
+          "encouragingFeedback": "Spot on! Rotating offices and regular pay stopped hereditary warlords from breaking away.",
+          "examPrecisionNote": "Bargirs received horses and arms from the state, contrasting with Silahdars who brought their own mounts."
+        },
+        {
+          "id": "c8-l0-qc2",
+          "kind": "quick-check",
+          "question": "How did Sahyadri geography help Maratha forces at Pratapgad (1659)?",
+          "options": [
+            "Steep wooded passes bottlenecked heavy Bijapuri cavalry and siege baggage",
+            "Wide desert dunes hid Maratha warships",
+            "Frozen rivers allowed heavy carts to cross faster"
+          ],
+          "answer": "Steep wooded passes bottlenecked heavy Bijapuri cavalry and siege baggage",
+          "encouragingFeedback": "Exactly right! Narrow ghat trails turned numerical size into a logistical trap.",
+          "examPrecisionNote": "Victory at Pratapgad (1659) opened routes across the Sahyadris into southern Konkan and Kolhapur."
+        }
+      ],
+      "retentionPrompt": "Weigh cash salaries against hereditary jagirs and test a 1674 chronology trap.",
+      "retentionCards": [
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c8-dil-02"
+        },
+        {
+          "type": "time-glitch",
+          "cardId": "c8-tg-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c8-l0-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Maratha Swarajya turned steep Sahyadri passes and interconnected hill forts into defensive leverage.",
+          "Direct cash pay for Bargir cavalry and rotated three-officer fort teams curbed feudal fragmentation.",
+          "Fair peasant land surveys kept villages loyal while swift raids funded fort walls."
+        ],
+        "examPrecisionNote": "NCERT / UPSC Key: Fort administration split duties across the Havildar (military), Sabnis (accounts), and Karkhanis (stores)."
+      }
+    },
+    {
+      "id": "c8-lesson-1",
+      "chapterId": "c8-p1-ch03-rise-of-marathas",
+      "grade": 8,
+      "slug": "rise-of-the-marathas",
+      "lessonIndex": 1,
+      "kind": "concept",
+      "title": "Raigad Coronation & Sea Forts",
+      "subtitle": "Eight ministers at Raigad, reef fortresses, and Konkan shipyards",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1664–1715 CE",
+        "region": "Raigad & Konkan Coast (Malvan)",
+        "yearsAgoLabel": "About 350 years ago",
+        "hookQuestion": "Why would a mountain kingdom pour molten lead into ocean reef stones to build a navy?"
+      },
+      "blocks": [
+        {
+          "id": "c8-l1-b1",
+          "kind": "story-beat",
+          "heading": "Eight Ministers With Clear Jobs",
+          "body": "In June 1674, Shivaji was crowned Chhatrapati at Raigad. To run a sovereign state cleanly, he formalised the Ashta Pradhan—an eight-minister cabinet separating finance, foreign affairs, justice, and defence. Every official signed and audited written decrees in Modi script.",
+          "glossaryTerms": ["Ashta Pradhan"],
+          "audioNarration": "In June 1674, Shivaji was crowned Chhatrapati at Raigad. To run a sovereign state cleanly, he formalised the Ashta Pradhan—an eight-minister cabinet separating finance, foreign affairs, justice, and defence. Every official signed and audited written decrees in Modi script."
+        },
+        {
+          "id": "c8-l1-lens1",
+          "kind": "artifact-lens",
+          "title": "Inspect Raigad Bastions & the Rajmudra Seal",
+          "plateId": "maratha-raigad-bastion",
+          "intro": "Tap three pins on the archival fortification study to connect basalt cliffs, ministerial seals, and forest timber rules.",
+          "pins": [
+            {
+              "id": "pin-c8-scarp",
+              "x": 220,
+              "y": 230,
+              "label": "820-Metre Basalt Cliff",
+              "insight": "Near-vertical Sahyadri cliffs and concealed L-shaped Maha Darwaza gates stopped battering rams cold.",
+              "examNote": "Raigad combined natural rock escarpments with rainwater cisterns for long sieges."
+            },
+            {
+              "id": "pin-c8-seal",
+              "x": 580,
+              "y": 175,
+              "label": "Rajmudra & Ashta Pradhan",
+              "insight": "State charters carried the Sanskrit Rajmudra seal plus countersignatures from Amatya (finance) and Peshwa (administration).",
+              "examNote": "1674 Rajyabhisheka also launched a sovereign era and gold/copper coinage (hon and shivrai)."
+            },
+            {
+              "id": "pin-c8-timber",
+              "x": 420,
+              "y": 410,
+              "label": "Protected Teak & Orchards",
+              "insight": "State rules protected hillside teak for Konkan shipyards while forbidding soldiers from cutting villagers' mango trees.",
+              "examNote": "Codified in Ramachandrapant Amatya's 1715 treatise Ajnapatra."
+            }
+          ]
+        },
+        {
+          "id": "c8-l1-b2",
+          "kind": "story-beat",
+          "heading": "Guarding the Arabian Sea",
+          "body": "European companies forced Indian ships to buy ocean permits, while island rivals raided coastal ports. Maratha engineers poured molten lead between reef stones to raise Sindhudurg sea fort, launching agile warships to guard Swarajya shores. Later, Admiral Kanhoji Angre outsmarted deep-keeled European ships near rocky shoals.",
+          "glossaryTerms": ["Swarajya"],
+          "audioNarration": "European companies forced Indian ships to buy ocean permits, while island rivals raided coastal ports. Maratha engineers poured molten lead between reef stones to raise Sindhudurg sea fort, launching agile warships to guard Swarajya shores. Later, Admiral Kanhoji Angre outsmarted deep-keeled European ships near rocky shoals."
+        },
+        {
+          "id": "c8-l1-voice1",
+          "kind": "primary-voice",
+          "speaker": "Ramachandrapant Amatya, Ajnapatra (1715 CE)",
+          "dateLabel": "1715 CE",
+          "originalQuote": "Forts are the true essence of the kingdom. Teak and mango groves must be conserved for naval timber rather than felled carelessly; never seize fruit trees farmers planted.",
+          "plainEnglish": "Maratha statecraft treated hill forts, warships, and village orchards as one connected survival system.",
+          "whyItMatters": "The Ajnapatra is a rare Indian governance manual linking ecology, coastal shipping, and military discipline."
+        },
+        {
+          "id": "c8-l1-qc1",
+          "kind": "quick-check",
+          "question": "Why could Kanhoji Angre's Maratha fleet hold off larger European warships along the Konkan coast?",
+          "options": [
+            "Agile shallow-draft galbats and gurabs operated near rocky reefs and sea forts where deep-hulled ships ran aground",
+            "European ships refused to carry cannons in the Indian Ocean",
+            "Maratha vessels used steam engines from Sindhudurg"
+          ],
+          "answer": "Agile shallow-draft galbats and gurabs operated near rocky reefs and sea forts where deep-hulled ships ran aground",
+          "encouragingFeedback": "Great deduction! Matching vessel draft to Konkan shoals turned geography into naval strength.",
+          "examPrecisionNote": "Company dispatches called Maratha patrols 'pirates' because Kanhoji enforced sovereign coastal passes competing with European dastaks."
+        },
+        {
+          "id": "c8-l1-qc2",
+          "kind": "quick-check",
+          "question": "In the 1674 Ashta Pradhan council, what was the Amatya's primary duty?",
+          "options": [
+            "Auditing state income, expenses, and fort accounts",
+            "Leading foreign naval voyages to Europe",
+            "Carving Sanskrit inscriptions on village wells"
+          ],
+          "answer": "Auditing state income, expenses, and fort accounts",
+          "encouragingFeedback": "Correct! Clear portfolios kept finance separate from battlefield command.",
+          "examPrecisionNote": "Ashta Pradhan: Peshwa (head), Amatya (finance), Sachiv (records), Mantri (intelligence/interior), Senapati (army), Sumant (foreign), Nyayadhish (justice), Panditrao (charities)."
+        }
+      ],
+      "retentionPrompt": "Trace Konkan naval power, spot a ship anachronism, and forge a 1674 charter.",
+      "retentionCards": [
+        {
+          "type": "domino-chain",
+          "cardId": "c8-dc-01"
+        },
+        {
+          "type": "time-glitch",
+          "cardId": "c8-tg-01"
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c8-bf-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c8-l1-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "The 1674 Raigad coronation established the eight-minister Ashta Pradhan cabinet with audited Modi-script records.",
+          "Sea forts like Sindhudurg and shallow-draft gurabs and galbats challenged European coastal monopolies.",
+          "The Ajnapatra (1715) linked timber conservation and peasant orchard protection directly to naval endurance."
+        ],
+        "examPrecisionNote": "CUET / UPSC Key: Sindhudurg (founded 1664 on Kurte island) and Kanhoji Angre's fleet made Marathas an indigenous maritime power."
+      }
+    },
+    {
+      "id": "c8-lesson-2",
+      "chapterId": "c8-p1-ch03-rise-of-marathas",
+      "grade": 8,
+      "slug": "rise-of-the-marathas",
+      "lessonIndex": 2,
+      "kind": "concept",
+      "title": "Outlasting a 27-Year War & Expanding North",
+      "subtitle": "Gingee, Tarabai's mobile armies, Chauth–Sardeshmukhi, and the Confederacy",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1680–1761 CE",
+        "region": "Deccan, Gingee (Tamil Nadu) to Pune & Delhi",
+        "yearsAgoLabel": "About 320 years ago",
+        "hookQuestion": "How did the Marathas survive after their mountain capital fell and their king was executed in 1689?"
+      },
+      "blocks": [
+        {
+          "id": "c8-l2-b1",
+          "kind": "story-beat",
+          "heading": "A Portable Kingdom Under Siege",
+          "body": "After Sambhaji Maharaj's execution and Raigad's capture in 1689, imperial commanders expected total victory. Instead, Chhatrapati Rajaram relocated over 1,000 kilometres south to Gingee Fort in Tamil Nadu. From 1700, Maharani Tarabai directed swift cavalry units across the Deccan, exhausting a 27-year siege.",
+          "glossaryTerms": [],
+          "audioNarration": "After Sambhaji Maharaj's execution and Raigad's capture in 1689, imperial commanders expected total victory. Instead, Chhatrapati Rajaram relocated over 1,000 kilometres south to Gingee Fort in Tamil Nadu. From 1700, Maharani Tarabai directed swift cavalry units across the Deccan, exhausting a 27-year siege."
+        },
+        {
+          "id": "c8-l2-flow1",
+          "kind": "cause-flow",
+          "title": "From Defensive Survival to the 18th-Century Confederacy",
+          "steps": [
+            {
+              "stage": "Cause",
+              "label": "Loss of Raigad (1689)",
+              "detail": "Mughal forces seize the Sahyadri capital, trying to crush Maratha leadership in one blow."
+            },
+            {
+              "stage": "Turning Point",
+              "label": "Gingee & Tarabai's mobile war",
+              "detail": "Rajaram holds Gingee while Tarabai coordinates autonomous sardars cutting imperial supply lines."
+            },
+            {
+              "stage": "Outcome",
+              "label": "Pune & northern Confederacy",
+              "detail": "By the 1720s–1750s, Peshwa Baji Rao I and allied houses expand from Gujarat and Malwa toward Delhi."
+            }
+          ]
+        },
+        {
+          "id": "c8-l2-b2",
+          "kind": "story-beat",
+          "heading": "Two Revenue Shares Beyond Home Borders",
+          "body": "To pay sprawling 18th-century armies from Pune, Peshwas formalised two taxes outside core Swarajya. Neighbouring regions paid Chauth—one-fourth of standard revenue in exchange for protection from raids—plus Sardeshmukhi, an extra ten per cent tribute claiming chief Deccan headmanship.",
+          "glossaryTerms": ["Swarajya", "Chauth", "Sardeshmukhi"],
+          "audioNarration": "To pay sprawling 18th-century armies from Pune, Peshwas formalised two taxes outside core Swarajya. Neighbouring regions paid Chauth—one-fourth of standard revenue in exchange for protection from raids—plus Sardeshmukhi, an extra ten per cent tribute claiming chief Deccan headmanship."
+        },
+        {
+          "id": "c8-l2-map1",
+          "kind": "map-story",
+          "title": "From Sahyadri Core to Gingee & Pune",
+          "basemap": "india-soi-verified",
+          "intro": "Toggle layers to trace the 1690s southern shift to Gingee and the 18th-century administrative hub at Pune.",
+          "layers": [
+            {
+              "id": "c8-deccan-hubs",
+              "label": "Key Capitals",
+              "caption": "Raigad, Pune (Shaniwar Wada), and Gingee anchored Maratha survival and expansion.",
+              "showRivers": true,
+              "showPoints": true,
+              "showRoutes": false,
+              "showSoiOverlay": true
+            },
+            {
+              "id": "c8-gingee-corridor",
+              "label": "Gingee Corridor",
+              "caption": "Long-distance riders linked Maharashtra forts across the Deccan to Tamil Nadu.",
+              "showRivers": true,
+              "showPoints": true,
+              "showRoutes": true,
+              "showSoiOverlay": true
+            }
+          ],
+          "points": [
+            {
+              "id": "pt-raigad",
+              "name": "Raigad Fort",
+              "lat": 18.2347,
+              "lon": 73.4408,
+              "category": "capital",
+              "era": "Maratha Swarajya",
+              "year": 1674,
+              "description": "1674 coronation capital in the Sahyadris.",
+              "isBoardMapPoint": true,
+              "plateId": "maratha-raigad-bastion",
+              "significance": "Original royal seat."
+            },
+            {
+              "id": "pt-pune",
+              "name": "Pune (Shaniwar Wada)",
+              "lat": 18.5196,
+              "lon": 73.8553,
+              "category": "capital",
+              "era": "Maratha Confederacy",
+              "year": 1732,
+              "description": "Administrative seat of the Peshwas from Baji Rao I onward, coordinating Confederacy diplomacy.",
+              "isBoardMapPoint": true,
+              "boardPrompt": "Locate the 18th-century administrative seat of the Peshwas in Maharashtra.",
+              "significance": "Diplomatic hub for Pune, Holkar, Scindia, Gaekwad, and Bhonsle branches."
+            },
+            {
+              "id": "pt-gingee",
+              "name": "Gingee (Jinji) Fort",
+              "lat": 12.2504,
+              "lon": 79.4177,
+              "category": "monument",
+              "era": "Deccan Resistance",
+              "year": 1690,
+              "description": "Three-hill granite fortress in Tamil Nadu that sheltered Rajaram Chhatrapati during the 1690–1698 siege.",
+              "significance": "Proved Maratha sovereignty was portable across distant forts."
+            }
+          ],
+          "routes": [
+            {
+              "id": "route-southern-digvijaya",
+              "name": "Deccan-to-Gingee Strategic Corridor",
+              "kind": "overland",
+              "coordinates": [
+                [73.4408, 18.2347],
+                [75.71, 16.83],
+                [78.4867, 17.385],
+                [79.1318, 10.7828],
+                [79.4177, 12.2504]
+              ],
+              "era": "1677–1698 CE",
+              "commodities": ["Cavalry columns", "Diplomatic dispatches", "Treasury remittances"],
+              "description": "Peninsular corridor linking the Sahyadri core to Gingee and Thanjavur in Tamil country."
+            }
+          ]
+        },
+        {
+          "id": "c8-l2-qc1",
+          "kind": "quick-check",
+          "question": "How did Chauth differ from Sardeshmukhi in Maratha fiscal treaties?",
+          "options": [
+            "Chauth was a 25% levy on outside regions for protection, while Sardeshmukhi was an extra 10% claim as chief Deccan headman",
+            "Chauth taxed only Konkan saltpans while Sardeshmukhi taxed European ships",
+            "Both were paid exclusively by Raigad fort guards"
+          ],
+          "answer": "Chauth was a 25% levy on outside regions for protection, while Sardeshmukhi was an extra 10% claim as chief Deccan headman",
+          "encouragingFeedback": "Nailed it! Remembering 'one-fourth' (chauth) and 'one-tenth' (sardeshmukhi) separates them instantly.",
+          "examPrecisionNote": "Inside core Swarajya, cultivators paid surveyed land revenue; Chauth and Sardeshmukhi applied to frontier and tributary zones."
+        },
+        {
+          "id": "c8-l2-qc2",
+          "kind": "quick-check",
+          "question": "Why did Krishnaji Anant Sabhasad write his 1697 chronicle of Shivaji's court from Gingee in Tamil Nadu?",
+          "options": [
+            "Because Rajaram Chhatrapati moved Maratha royal headquarters to Gingee during the 1690s Deccan war",
+            "Because Raigad was moved physically down the Kaveri river",
+            "Because the Maratha Confederacy began only in Tamil Nadu"
+          ],
+          "answer": "Because Rajaram Chhatrapati moved Maratha royal headquarters to Gingee during the 1690s Deccan war",
+          "encouragingFeedback": "Sharp provenance check! Where a source was written often tells half the historical story.",
+          "examPrecisionNote": "Sabhasad Bakhar (1697) is the earliest extant Marathi chronicle of Shivaji Maharaj's Ashta Pradhan governance."
+        }
+      ],
+      "retentionPrompt": "Trace post-1689 endurance, connect to Assam in the 1670s, and inspect the Sabhasad Bakhar.",
+      "retentionCards": [
+        {
+          "type": "domino-chain",
+          "cardId": "c8-dc-02"
+        },
+        {
+          "type": "meanwhile-world",
+          "cardId": "c8-mw-01"
+        },
+        {
+          "type": "artifact-xray",
+          "cardId": "src-sabhasad-ashta-pradhan"
+        }
+      ],
+      "takeaway": {
+        "id": "c8-l2-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Decentralised forts, Rajaram's Gingee base (1690–98), and Tarabai's leadership enabled survival after 1689.",
+          "Under the Peshwas in Pune, a five-house Confederacy (Peshwa, Scindia, Holkar, Gaekwad, Bhonsle) expanded across India until 1761.",
+          "Chauth (25%) and Sardeshmukhi (10%) financed distant campaigns from tributary territories outside Swarajya."
+        ],
+        "examPrecisionNote": "CBSE / CUET Key: Compare early non-hereditary cash salaries (1674) with 18th-century hereditary Confederacy sardars."
+      }
+    },
+    {
+      "id": "c8-lesson-3",
+      "chapterId": "c8-p1-ch03-rise-of-marathas",
+      "grade": 8,
+      "slug": "rise-of-the-marathas",
+      "lessonIndex": 3,
+      "kind": "synthesis",
+      "title": "Chapter Synthesis Lab: Portable Swarajya",
+      "subtitle": "Weighing forests, forts, and fleets—and bridging to Class 9 resilience",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1645–1761 CE",
+        "region": "Western Ghats, Konkan & Peninsular India",
+        "yearsAgoLabel": "17th–18th Century CE",
+        "hookQuestion": "What made Maratha Swarajya harder to break than empires anchored in a single river palace?"
+      },
+      "blocks": [
+        {
+          "id": "c8-l3-b1",
+          "kind": "story-beat",
+          "heading": "Systems That Survived Without One Capital",
+          "body": "Earlier in Class 7, Magadha grew strong by concentrating roads and taxes in one river capital, Pataliputra. Maratha Swarajya flipped that design: dozens of hill forts, sea forts, and written Ajnapatra rules let the state keep functioning even when a main capital fell.",
+          "glossaryTerms": ["Swarajya", "Ajnapatra"],
+          "audioNarration": "Earlier in Class 7, Magadha grew strong by concentrating roads and taxes in one river capital, Pataliputra. Maratha Swarajya flipped that design: dozens of hill forts, sea forts, and written Ajnapatra rules let the state keep functioning even when a main capital fell."
+        },
+        {
+          "id": "c8-l3-b2",
+          "kind": "story-beat",
+          "heading": "Where Decentralisation Helped—and Where It Strained",
+          "body": "Mobile commanders and the Ashta Pradhan legacy saved the Deccan after 1689. Yet by the mid-1700s, hereditary Confederacy houses sometimes pulled in rival directions before Panipat (1761). Next in Class 9, see how Ahoms, Mewar, and the Khalsa built endurance in other landscapes.",
+          "glossaryTerms": ["Ashta Pradhan"],
+          "audioNarration": "Mobile commanders and the Ashta Pradhan legacy saved the Deccan after 1689. Yet by the mid-1700s, hereditary Confederacy houses sometimes pulled in rival directions before Panipat (1761). Next in Class 9, see how Ahoms, Mewar, and the Khalsa built endurance in other landscapes."
+        },
+        {
+          "id": "c8-l3-flow1",
+          "kind": "cause-flow",
+          "title": "How Swarajya Evolved Across a Century",
+          "steps": [
+            {
+              "stage": "Cause",
+              "label": "Rotated hill-fort core (1646–1680)",
+              "detail": "Cash salaries, Bargir cavalry, and three-officer fort checks prevented local strongmen from splitting the realm."
+            },
+            {
+              "stage": "Turning Point",
+              "label": "Portable war & Gingee (1689–1707)",
+              "detail": "Rajaram and Tarabai empowered regional captains to outlast a 27-year imperial siege."
+            },
+            {
+              "stage": "Outcome",
+              "label": "Five-house Confederacy (1720–1761)",
+              "detail": "Pune, Scindia, Holkar, Gaekwad, and Bhonsle networks stretched across India, trading tight audit for vast reach."
+            }
+          ]
+        },
+        {
+          "id": "c8-l3-qc1",
+          "kind": "quick-check",
+          "question": "Why did later Maratha power face internal friction even as its borders reached Delhi and Odisha?",
+          "options": [
+            "Non-hereditary central ministries gradually gave way to competing hereditary sardar houses",
+            "Maratha forces abandoned horses and hill forts completely",
+            "Chauth treaties forbade collecting any revenue north of the Narmada"
+          ],
+          "answer": "Non-hereditary central ministries gradually gave way to competing hereditary sardar houses",
+          "encouragingFeedback": "Insightful synthesis! What helped armies expand fast also made central coordination harder.",
+          "examPrecisionNote": "Continuity vs Change: Fortress doctrine endured, while cash-salaried central ministries shifted toward Confederacy sardars (Holkar, Scindia, Gaekwad, Bhonsle)."
+        }
+      ],
+      "retentionPrompt": "Complete your Synthesis Lab with a forest-policy dilemma, source check, and map pinpoint.",
+      "retentionCards": [
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c8-dil-01"
+        },
+        {
+          "type": "bias-decoder",
+          "cardId": "corrob-maratha-02"
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c8-bf-02"
+        },
+        {
+          "type": "route-weaver",
+          "customCard": {
+            "prompt": "Pinpoint Sindhudurg, the island sea fort built on Kurte reef off Malvan.",
+            "basemap": "india-soi-verified",
+            "mode": "pinpoint",
+            "targetPointId": "pt-sindhudurg",
+            "toleranceKm": 160,
+            "takeaway": "Sindhudurg off Malvan anchored Maratha coastal defence and shipbuilding.",
+            "examFact": "Constructed in 1664–1667 using molten lead joints to withstand Konkan monsoon swells."
+          }
+        }
+      ],
+      "takeaway": {
+        "id": "c8-l3-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Maratha endurance combined Sahyadri hill forts, Konkan sea forts like Sindhudurg, and written Ashta Pradhan rules.",
+          "Rotating fort offices and protecting village orchards (Ajnapatra) linked military survival to rural trust.",
+          "Later expansion under the Pune Peshwas and regional sardars reshaped 18th-century Indian geopolitics."
+        ],
+        "examPrecisionNote": "Cross-Chapter Link: Contrast centralism in Magadha (Class 7) with regional resilience in Assam, Rajasthan, and Punjab (Class 9)."
+      }
+    }
+  ]
+}

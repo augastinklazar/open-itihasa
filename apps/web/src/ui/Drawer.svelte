@@ -69,11 +69,12 @@
     position: fixed;
     inset: 0;
     z-index: 55;
-    background: rgba(18, 37, 66, 0.32);
+    background: rgba(15, 32, 58, 0.34);
+    animation: oiBackdropFade 180ms var(--ease-out-quint) both;
   }
 
   .oi-drawer {
-    animation: oiDrawerSlideUp var(--transition-fast) ease-out;
+    animation: oiDrawerSlideUp 280ms var(--ease-drawer) both;
   }
 
   .oi-drawer-info {
@@ -102,9 +103,18 @@
     flex-shrink: 0;
   }
 
+  @keyframes oiBackdropFade {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
   @keyframes oiDrawerSlideUp {
     from {
-      transform: translateY(16px);
+      transform: translateY(24px);
       opacity: 0;
     }
     to {

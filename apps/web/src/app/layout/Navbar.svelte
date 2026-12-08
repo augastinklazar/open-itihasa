@@ -18,8 +18,11 @@
 
   let activeProfile = $state<Profile | null>(null);
   let stats = $state<ProfileStats | null>(null);
-  let menuOpen = $state(false);
+  let studioOpen = $state(false);
   let refreshTick = $state(0);
+
+  let studioWrapEl = $state<HTMLDivElement | null>(null);
+  let studioTriggerEl = $state<HTMLButtonElement | null>(null);
 
   $effect(() => {
     if (typeof window === 'undefined') return;
@@ -50,6 +53,28 @@
     };
   });
 
+  $effect(() => {
+    if (!studioOpen || typeof window === 'undefined') return;
+    const handlePointerDown = (e: PointerEvent) => {
+      const target = e.target as Node | null;
+      if (target && studioWrapEl && !studioWrapEl.contains(target)) {
+        studioOpen = false;
+      }
+    };
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        studioOpen = false;
+        studioTriggerEl?.focus();
+      }
+    };
+    window.addEventListener('pointerdown', handlePointerDown);
+    window.addEventListener('keydown', handleKeyDown);
+    return () => {
+      window.removeEventListener('pointerdown', handlePointerDown);
+      window.removeEventListener('keydown', handleKeyDown);
+    };
+  });
+
   const adminHref = $derived(`${getBaseUrl()}admin/`);
 
   const navItems = $derived.by(() => {
@@ -58,7 +83,7 @@
       {
         id: 'home' as const,
         href: routeHref({ name: 'home' }),
-        label: isEn ? 'Home / Textbook' : t('nav.home', undefined, $i18n.dict),
+        label: isEn ? 'Textbook' : t('nav.home', undefined, $i18n.dict),
       },
       {
         id: 'board-map' as const,
@@ -68,17 +93,17 @@
       {
         id: 'daily' as const,
         href: routeHref({ name: 'daily' }),
-        label: isEn ? 'Daily Mystery' : t('nav.daily', undefined, $i18n.dict),
+        label: isEn ? 'Daily' : t('nav.daily', undefined, $i18n.dict),
       },
       {
         id: 'museum' as const,
         href: routeHref({ name: 'museum' }),
-        label: isEn ? 'Sangrahalaya' : t('nav.museum', undefined, $i18n.dict),
+        label: isEn ? 'Museum' : t('nav.museum', undefined, $i18n.dict),
       },
       {
         id: 'journal' as const,
         href: routeHref({ name: 'journal' }),
-        label: isEn ? 'Field Journal' : t('nav.journal', undefined, $i18n.dict),
+        label: isEn ? 'Journal' : t('nav.journal', undefined, $i18n.dict),
       },
     ];
   });
@@ -87,116 +112,163 @@
     settings.setSmartboardMode(!settings.smartboardMode);
     playChime('tap');
   }
+
+  function closeStudio() {
+    studioOpen = false;
+  }
 </script>
 
-<header class="masthead no-print">
-  <div class="container-lab masthead-inner">
-    <div class="masthead-top">
-      <a href={routeHref({ name: 'home' })} class="brand-link" aria-label="Open Itihasa Home">
-        <span class="brand-emblem" aria-hidden="true">❖</span>
-        <span class="brand-stack">
-          <span class="brand-title">OPEN ITIHASA • इतिहास प्रयोगशाला</span>
-          <span class="brand-sub">{t('app.subtitle', undefined, $i18n.dict)}</span>
-        </span>
-      </a>
+<header class="masthead glass-header no-print">
+  <div class="container-lab masthead-bar">
+    <a href={routeHref({ name: 'home' })} class="brand-link" aria-label="Open Itihasa Home">
+      <span class="brand-emblem" aria-hidden="true">❖</span>
+      <span class="brand-stack">
+        <span class="brand-title">OPEN ITIHASA</span>
+        <span class="brand-sub">Living History Lab</span>
+      </span>
+    </a>
 
-      <div class="top-stats-bar">
-        <span class="stat-pill xp-pill" aria-label={`${stats?.xp ?? 0} total XP`}>
-          <span aria-hidden="true">★</span>
-          <span>{stats?.xp ?? 0} XP</span>
-        </span>
-        <span class="stat-pill streak-pill" aria-label={`${stats?.streakDays ?? 0} day streak`}>
-          <span aria-hidden="true">🔥</span>
-          <span>{stats?.streakDays ?? 0}d</span>
-        </span>
+    <nav aria-label="Primary Navigation" class="primary-nav">
+      {#each navItems as item (item.id)}
+        <a
+          href={item.href}
+          class="nav-link"
+          class:active={$route.name === item.id}
+          aria-current={$route.name === item.id ? 'page' : undefined}
+        >
+          {item.label}
+        </a>
+      {/each}
+    </nav>
 
+    <div class="masthead-actions nav-controls">
+      <div class="mode-wrap">
         <ModeToggle />
+      </div>
 
+      <span
+        class="stat-chip"
+        aria-label={`${stats?.xp ?? 0} total XP and ${stats?.streakDays ?? 0} day streak`}
+      >
+        <span class="stat-xp" aria-hidden="true">★</span>
+        <span>{stats?.xp ?? 0} XP</span>
+        <span class="stat-sep" aria-hidden="true">·</span>
+        <span class="stat-streak">{stats?.streakDays ?? 0}d</span>
+      </span>
+
+      <div class="studio-anchor" bind:this={studioWrapEl}>
         <button
+          bind:this={studioTriggerEl}
           type="button"
-          class="btn-secondary mobile-menu-btn"
-          aria-expanded={menuOpen}
-          aria-controls="primary-navigation"
+          class="studio-trigger"
+          class:is-open={studioOpen}
+          aria-expanded={studioOpen}
+          aria-haspopup="menu"
+          aria-controls="studio-popover"
           onclick={() => {
-            menuOpen = !menuOpen;
+            studioOpen = !studioOpen;
           }}
         >
-          {menuOpen ? 'Close' : 'Menu'}
-        </button>
-      </div>
-    </div>
-
-    <div id="primary-navigation" class="nav-band" class:open={menuOpen}>
-      <nav aria-label="Primary Navigation" class="primary-nav">
-        {#each navItems as item (item.id)}
-          <a
-            href={item.href}
-            class="nav-link"
-            class:active={$route.name === item.id}
-            aria-current={$route.name === item.id ? 'page' : undefined}
-            onclick={() => {
-              menuOpen = false;
-            }}
-          >
-            {item.label}
-          </a>
-        {/each}
-      </nav>
-
-      <div class="nav-controls">
-        <button
-          type="button"
-          class="control-chip profile-chip"
-          onclick={onOpenProfile}
-          title={t('actions.switchProfile', undefined, $i18n.dict)}
-        >
-          <span
-            class="avatar-dot"
-            style:background-color={activeProfile?.avatarColor ?? '#1B365D'}
-            aria-hidden="true"
-          ></span>
-          <span>{activeProfile?.name ?? 'Learner 1'}</span>
+          <span>Studio</span>
+          <span class="studio-icon" aria-hidden="true">{studioOpen ? '✕' : '☰'}</span>
         </button>
 
-        <button
-          type="button"
-          class="control-chip"
-          class:active-toggle={settings.smartboardMode}
-          aria-pressed={settings.smartboardMode}
-          onclick={toggleSmartboard}
-          title="Toggle Smartboard Classroom Mode"
-        >
-          <span aria-hidden="true">▣</span>
-          <span>{t('accessibility.smartboard', undefined, $i18n.dict)}</span>
-        </button>
+        {#if studioOpen}
+          <div id="studio-popover" class="studio-popover" role="menu" aria-label="Studio settings and tools">
+            <div class="popover-meta">
+              <span class="eyebrow-tag">Studio Controls</span>
+              <span class="popover-stat-line">
+                {stats?.xp ?? 0} XP · {stats?.streakDays ?? 0}d streak
+              </span>
+            </div>
 
-        <button
-          type="button"
-          class="control-chip"
-          onclick={onOpenAccessibility}
-          aria-haspopup="dialog"
-        >
-          <span aria-hidden="true">Aa</span>
-          <span>A11y / {settings.language.toUpperCase()}</span>
-        </button>
+            <div class="popover-mode-mobile">
+              <ModeToggle />
+            </div>
 
-        <button
-          type="button"
-          class="control-chip"
-          onclick={onOpenOffline}
-          aria-haspopup="dialog"
-        >
-          <span aria-hidden="true">↓</span>
-          <span>Offline Packs</span>
-        </button>
+            <button
+              type="button"
+              role="menuitem"
+              class="popover-item"
+              onclick={() => {
+                closeStudio();
+                onOpenProfile();
+              }}
+            >
+              <span class="item-lead">
+                <span
+                  class="avatar-dot"
+                  style:background-color={activeProfile?.avatarColor ?? '#162D50'}
+                  aria-hidden="true"
+                ></span>
+                <span>Switch Profile</span>
+              </span>
+              <span class="item-meta">{activeProfile?.name ?? 'Learner 1'}</span>
+            </button>
 
-        <a
-          href={adminHref}
-          class="control-chip cms-link"
-          title="Open Sveltia CMS Content Editor"
-        >
-          CMS (/admin/)
-        </a>
+            <button
+              type="button"
+              role="menuitemcheckbox"
+              aria-checked={settings.smartboardMode}
+              class="popover-item"
+              class:is-active={settings.smartboardMode}
+              onclick={toggleSmartboard}
+            >
+              <span class="item-lead">
+                <span class="item-glyph" aria-hidden="true">▣</span>
+                <span>Smartboard Mode</span>
+              </span>
+              <span class="item-badge">{settings.smartboardMode ? 'ON' : 'OFF'}</span>
+            </button>
+
+            <button
+              type="button"
+              role="menuitem"
+              class="popover-item"
+              onclick={() => {
+                closeStudio();
+                onOpenAccessibility();
+              }}
+            >
+              <span class="item-lead">
+                <span class="item-glyph" aria-hidden="true">Aa</span>
+                <span>Language &amp; A11y</span>
+              </span>
+              <span class="item-meta">{settings.language.toUpperCase()} · EN/HI/UR…</span>
+            </button>
+
+            <button
+              type="button"
+              role="menuitem"
+              class="popover-item"
+              onclick={() => {
+                closeStudio();
+                onOpenOffline();
+              }}
+            >
+              <span class="item-lead">
+                <span class="item-glyph" aria-hidden="true">↓</span>
+                <span>Offline Grade Packs</span>
+              </span>
+              <span class="item-meta">PWA</span>
+            </button>
+
+            <div class="popover-divider" role="separator"></div>
+
+            <a
+              href={adminHref}
+              role="menuitem"
+              class="popover-item popover-link"
+              onclick={closeStudio}
+            >
+              <span class="item-lead">
+                <span class="item-glyph" aria-hidden="true">✎</span>
+                <span>Contributor CMS</span>
+              </span>
+              <span class="item-meta">/admin/ ↗</span>
+            </a>
+          </div>
+        {/if}
       </div>
     </div>
   </div>
@@ -204,24 +276,15 @@
 
 <style>
   .masthead {
-    background-color: var(--bg-folio);
-    border-bottom: 2px solid var(--border-brass);
-    box-shadow: var(--shadow-folio);
     position: sticky;
     top: 0;
     z-index: 50;
   }
 
-  .masthead-inner {
-    padding-block: 0.65rem;
+  .masthead-bar {
+    min-height: 64px;
+    padding-block: 0.45rem;
     display: flex;
-    flex-direction: column;
-    gap: 0.55rem;
-  }
-
-  .masthead-top {
-    display: flex;
-    flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
     gap: 0.75rem;
@@ -230,21 +293,23 @@
   .brand-link {
     display: inline-flex;
     align-items: center;
-    gap: 0.65rem;
+    gap: 0.6rem;
     text-decoration: none;
     color: var(--ink-primary);
+    flex-shrink: 0;
+    border-radius: var(--radius-sm);
   }
 
   .brand-emblem {
     display: inline-grid;
     place-items: center;
-    width: 2.2rem;
-    height: 2.2rem;
+    width: 2rem;
+    height: 2rem;
     border-radius: 50%;
-    border: 2px solid var(--border-brass);
+    border: 1.5px solid var(--border-brass);
     background-color: var(--brand-indigo);
     color: #fffdf8;
-    font-size: 1.1rem;
+    font-size: 0.95rem;
     flex-shrink: 0;
   }
 
@@ -255,131 +320,288 @@
   .brand-stack {
     display: flex;
     flex-direction: column;
+    line-height: 1.1;
   }
 
   .brand-title {
     font-family: var(--font-serif);
     font-weight: 700;
-    font-size: 1.02rem;
-    letter-spacing: 0.03em;
+    font-size: 0.98rem;
+    letter-spacing: 0.04em;
     color: var(--ink-primary);
+    white-space: nowrap;
   }
 
   .brand-sub {
-    font-size: 0.76rem;
+    font-family: var(--font-mono);
+    font-size: 0.66rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
     color: var(--ink-muted);
-    font-weight: 600;
+    white-space: nowrap;
   }
 
-  .top-stats-bar {
+  .primary-nav {
     display: flex;
-    flex-wrap: wrap;
     align-items: center;
-    gap: 0.45rem;
+    gap: 0.25rem;
   }
 
-  .stat-pill {
+  .nav-link {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    min-height: 38px;
+    padding-inline: 0.65rem;
+    border-radius: var(--radius-sm);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.87rem;
+    color: var(--ink-secondary);
+    white-space: nowrap;
+    transition: color var(--transition-fast), background-color var(--transition-fast);
+  }
+
+  .nav-link::after {
+    content: '';
+    position: absolute;
+    inset-inline: 0.65rem;
+    bottom: 2px;
+    height: 2px;
+    border-radius: 999px;
+    background-color: var(--accent-terracotta);
+    transform: scaleX(0);
+    transform-origin: center;
+    transition: transform 200ms var(--ease-out-quint);
+  }
+
+  .nav-link:hover {
+    color: var(--ink-primary);
+    background-color: rgba(22, 45, 80, 0.05);
+  }
+
+  .nav-link.active {
+    color: var(--brand-indigo);
+    font-weight: 700;
+  }
+
+  .nav-link.active::after {
+    transform: scaleX(1);
+  }
+
+  .masthead-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex-shrink: 0;
+  }
+
+  .stat-chip {
     display: inline-flex;
     align-items: center;
     gap: 0.3rem;
     min-height: 36px;
     padding-inline: 0.65rem;
     border-radius: 999px;
-    border: 1px solid var(--border-brass);
+    border: 1px solid var(--border-manuscript);
     background-color: var(--bg-card);
     color: var(--ink-primary);
-    font-size: 0.82rem;
-    font-weight: 800;
+    font-family: var(--font-mono);
+    font-size: 0.76rem;
+    font-weight: 500;
+    white-space: nowrap;
   }
 
-  .xp-pill {
+  .stat-xp {
     color: var(--accent-brass-ink);
   }
 
-  .streak-pill {
+  .stat-sep {
+    color: var(--ink-muted);
+  }
+
+  .stat-streak {
     color: var(--accent-terracotta-ink);
+    font-weight: 600;
   }
 
-  .mobile-menu-btn {
-    display: none;
+  .studio-anchor {
+    position: relative;
   }
 
-  .nav-band {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: space-between;
-    gap: 0.65rem;
-  }
-
-  .primary-nav {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 0.35rem;
-  }
-
-  .nav-link {
+  .studio-trigger {
     display: inline-flex;
     align-items: center;
-    min-height: var(--touch-target);
-    padding-inline: 0.75rem;
-    border-radius: var(--radius-sm);
-    text-decoration: none;
-    font-weight: 600;
-    font-size: 0.9rem;
-    color: var(--ink-secondary);
-    border: 1px solid transparent;
-    transition: background-color var(--transition-fast), border-color var(--transition-fast);
+    gap: 0.45rem;
+    min-height: 38px;
+    padding: 0.35rem 0.85rem;
+    border-radius: 999px;
+    border: 1px solid var(--border-brass);
+    background-color: var(--bg-card);
+    color: var(--ink-primary);
+    font-family: var(--font-sans);
+    font-size: 0.84rem;
+    font-weight: 700;
+    cursor: pointer;
+    user-select: none;
+    white-space: nowrap;
+    transition: background-color var(--transition-fast), border-color var(--transition-fast),
+      transform 140ms var(--ease-out-quint);
   }
 
-  .nav-link:hover {
-    background-color: var(--bg-card);
+  .studio-trigger:hover,
+  .studio-trigger.is-open {
+    border-color: var(--brand-indigo);
+    background-color: var(--bg-folio);
+  }
+
+  .studio-trigger:active {
+    transform: scale(0.97);
+  }
+
+  .studio-icon {
+    font-size: 0.85rem;
+    line-height: 1;
+    color: var(--brand-indigo);
+  }
+
+  .studio-popover {
+    position: absolute;
+    inset-inline-end: 0;
+    top: calc(100% + 0.5rem);
+    width: min(304px, calc(100vw - 2rem));
+    padding: 0.6rem;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-manuscript);
+    background-color: var(--bg-elevated);
+    box-shadow: var(--shadow-popover);
+    z-index: 80;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    transform-origin: top right;
+    animation: studioPopoverIn 160ms var(--ease-out-quint) both;
+  }
+
+  :global([dir='rtl']) .studio-popover {
+    transform-origin: top left;
+  }
+
+  @keyframes studioPopoverIn {
+    from {
+      opacity: 0;
+      transform: scale(0.95) translateY(-4px);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1) translateY(0);
+    }
+  }
+
+  .popover-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    padding: 0.25rem 0.45rem 0.45rem;
+    border-bottom: 1px solid var(--border-manuscript);
+    margin-bottom: 0.15rem;
+  }
+
+  .popover-stat-line {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    color: var(--ink-muted);
+  }
+
+  .popover-mode-mobile {
+    display: none;
+    padding: 0.25rem 0.45rem 0.4rem;
+    border-bottom: 1px solid var(--border-manuscript);
+  }
+
+  .popover-item {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    min-height: 40px;
+    padding: 0.42rem 0.6rem;
+    border: 1px solid transparent;
+    border-radius: var(--radius-sm);
+    background: transparent;
+    color: var(--ink-primary);
+    font-family: var(--font-sans);
+    font-size: 0.86rem;
+    font-weight: 600;
+    text-align: start;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color var(--transition-fast), border-color var(--transition-fast),
+      transform 120ms var(--ease-out-quint);
+  }
+
+  .popover-item:hover {
+    background-color: var(--bg-folio);
     border-color: var(--border-manuscript);
     color: var(--ink-primary);
   }
 
-  .nav-link.active {
-    background-color: var(--brand-indigo);
-    color: #ffffff;
-    border-color: var(--brand-indigo-deep);
+  .popover-item:active {
+    transform: scale(0.98);
   }
 
-  :global([data-theme='high-contrast']) .nav-link.active {
-    color: #0b0f14;
-  }
-
-  .nav-controls {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 0.4rem;
-  }
-
-  .control-chip {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.4rem;
-    min-height: var(--touch-target);
-    padding-inline: 0.7rem;
-    border-radius: var(--radius-sm);
-    border: 1px solid var(--border-brass);
-    background-color: var(--bg-card);
-    color: var(--ink-primary);
-    font-size: 0.84rem;
-    font-weight: 600;
-    cursor: pointer;
-    text-decoration: none;
-  }
-
-  .control-chip:hover {
+  .popover-item.is-active {
+    background-color: rgba(184, 67, 34, 0.1);
     border-color: var(--accent-terracotta);
   }
 
-  .control-chip.active-toggle {
+  .item-lead {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-width: 0;
+  }
+
+  .item-glyph {
+    display: inline-grid;
+    place-items: center;
+    width: 1.25rem;
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    color: var(--brand-indigo);
+    flex-shrink: 0;
+  }
+
+  .item-meta {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    color: var(--ink-muted);
+    flex-shrink: 0;
+  }
+
+  .item-badge {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    font-weight: 600;
+    padding: 0.12rem 0.45rem;
+    border-radius: 999px;
+    background-color: var(--bg-folio);
+    border: 1px solid var(--border-brass);
+    color: var(--ink-primary);
+  }
+
+  .popover-item.is-active .item-badge {
     background-color: var(--accent-terracotta);
-    color: #ffffff;
     border-color: var(--accent-terracotta-ink);
+    color: #ffffff;
+  }
+
+  .popover-divider {
+    height: 1px;
+    background-color: var(--border-manuscript);
+    margin-block: 0.15rem;
   }
 
   .avatar-dot {
@@ -390,26 +612,32 @@
     flex-shrink: 0;
   }
 
-  @media (max-width: 900px) {
-    .mobile-menu-btn {
-      display: inline-flex;
-    }
-
-    .nav-band {
+  @media (max-width: 1080px) {
+    .brand-sub {
       display: none;
-      flex-direction: column;
-      align-items: stretch;
-      padding-top: 0.5rem;
-      border-top: 1px solid var(--border-manuscript);
+    }
+  }
+
+  @media (max-width: 960px) {
+    .stat-chip {
+      display: none;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .primary-nav {
+      display: none;
+    }
+  }
+
+  @media (max-width: 440px) {
+    .mode-wrap {
+      display: none;
     }
 
-    .nav-band.open {
+    .popover-mode-mobile {
       display: flex;
-    }
-
-    .primary-nav,
-    .nav-controls {
-      width: 100%;
+      justify-content: center;
     }
   }
 </style>

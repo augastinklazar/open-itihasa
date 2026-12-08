@@ -100,7 +100,8 @@
         aria-pressed={active}
         onclick={() => selectPin(pin)}
       >
-        {idx + 1}
+        <span class="pin-beacon" aria-hidden="true"></span>
+        <span class="pin-num">{idx + 1}</span>
       </button>
     {/each}
   </div>
@@ -111,9 +112,10 @@
       {@const seen = Boolean(exploredIds[pin.id])}
       <button
         type="button"
-        class="lens-pill"
+        class="lens-pill reveal-up"
         class:is-active={active}
         class:is-seen={seen}
+        style="--stagger-index: {idx};"
         aria-pressed={active}
         onclick={() => selectPin(pin)}
       >
@@ -123,13 +125,15 @@
   </div>
 
   {#if activePin}
-    <div class="lens-callout" role="region" aria-live="polite" aria-label={activePin.label}>
-      <strong class="callout-label">{activePin.label}</strong>
-      <p class="callout-insight">{activePin.insight}</p>
-      {#if settings.learningMode === 'exam' && activePin.examNote}
-        <p class="callout-exam"><strong>Exam Note:</strong> {activePin.examNote}</p>
-      {/if}
-    </div>
+    {#key activePin.id}
+      <div class="lens-callout reveal-up" role="region" aria-live="polite" aria-label={activePin.label}>
+        <strong class="callout-label">{activePin.label}</strong>
+        <p class="callout-insight">{activePin.insight}</p>
+        {#if settings.learningMode === 'exam' && activePin.examNote}
+          <p class="callout-exam"><strong>Exam Note:</strong> {activePin.examNote}</p>
+        {/if}
+      </div>
+    {/key}
   {/if}
 </Card>
 
@@ -138,38 +142,74 @@
   .lens-title { margin: 0.3rem 0 0; font-size: 1.16rem; }
   .lens-status {
     padding: 0.22rem 0.65rem; border-radius: 999px; background-color: var(--bg-folio);
-    border: 1px solid var(--border-manuscript); font-size: 0.82rem; font-weight: 700; color: var(--brand-indigo);
+    border: 1px solid var(--border-manuscript); font-family: var(--font-mono); font-size: 0.78rem; font-weight: 600; color: var(--brand-indigo);
   }
   .lens-intro { margin: 0 0 0.7rem; color: var(--ink-secondary); font-size: 0.95rem; }
   .lens-frame {
-    position: relative; width: 100%; aspect-ratio: 800 / 560; border-radius: var(--radius-sm);
-    border: 1px solid var(--border-manuscript); background-color: var(--bg-folio); overflow: hidden;
+    position: relative; width: 100%; max-width: 100%; aspect-ratio: 800 / 560; border-radius: var(--radius-sm);
+    border: 1px solid var(--border-brass); background-color: var(--bg-folio); overflow: hidden;
   }
   .lens-img, .lens-overlay-svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
   .lens-img { object-fit: cover; }
   .lens-overlay-svg { pointer-events: none; }
   .lens-fallback { display: grid; place-content: center; height: 100%; padding: 1rem; text-align: center; color: var(--ink-muted); }
   .lens-pin {
-    position: absolute; transform: translate(-50%, -50%); min-width: 36px; min-height: 36px;
+    position: absolute; display: inline-grid; place-items: center; transform: translate(-50%, -50%);
+    min-width: 36px; min-height: 36px; padding: 0;
     border-radius: 999px; border: 2px solid #ffffff; background-color: var(--brand-indigo); color: #ffffff;
-    font-size: 0.86rem; font-weight: 800; cursor: pointer; box-shadow: 0 2px 6px rgba(18, 37, 66, 0.35);
-    transition: transform var(--transition-fast), background-color var(--transition-fast);
+    font-family: var(--font-mono); font-size: 0.84rem; font-weight: 700; cursor: pointer;
+    box-shadow: 0 2px 8px rgba(18, 37, 66, 0.35);
+    transition: transform 180ms var(--ease-out-quint), background-color 180ms var(--ease-out-quint),
+      box-shadow 180ms var(--ease-out-quint);
+  }
+  :global([data-theme='high-contrast']) .lens-pin {
+    color: #0b0f14;
+    border-color: #0b0f14;
+  }
+  .pin-num { position: relative; z-index: 1; }
+  .pin-beacon {
+    position: absolute; inset: -4px; border-radius: 999px;
+    border: 2px solid var(--accent-brass); opacity: 0; pointer-events: none;
+  }
+  .lens-pin:not(.is-seen) .pin-beacon,
+  .lens-pin.is-active .pin-beacon {
+    animation: lensBeacon 2.2s var(--ease-out-quint) infinite;
+  }
+  .lens-pin.is-active .pin-beacon {
+    border-color: var(--accent-terracotta);
+  }
+  @keyframes lensBeacon {
+    0% { transform: scale(0.95); opacity: 0.72; }
+    70%, 100% { transform: scale(1.65); opacity: 0; }
+  }
+  .lens-pin:hover {
+    transform: translate(-50%, -50%) scale(1.08);
   }
   .lens-pin.is-seen { background-color: var(--accent-emerald); }
-  .lens-pin.is-active { background-color: var(--accent-terracotta); transform: translate(-50%, -50%) scale(1.12); }
-  .lens-pin-pills { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.7rem; }
+  .lens-pin.is-active { background-color: var(--accent-terracotta); transform: translate(-50%, -50%) scale(1.14); }
+  .lens-pin:active { transform: translate(-50%, -50%) scale(0.95); }
+  .lens-pin-pills { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.75rem; }
   .lens-pill {
-    min-height: 36px; padding: 0.25rem 0.65rem; border-radius: 999px; border: 1px solid var(--border-manuscript);
+    min-height: 36px; padding: 0.25rem 0.7rem; border-radius: 999px; border: 1px solid var(--border-manuscript);
     background-color: var(--bg-folio); color: var(--ink-primary); font-size: 0.82rem; font-weight: 600; cursor: pointer;
+    transition: transform 150ms var(--ease-out-quint), border-color 150ms var(--ease-out-quint),
+      background-color 150ms var(--ease-out-quint);
   }
+  .lens-pill:hover { border-color: var(--brand-indigo); }
+  .lens-pill:active { transform: scale(0.97); }
   .lens-pill.is-seen { border-color: var(--accent-emerald); }
   .lens-pill.is-active { border-color: var(--accent-terracotta); background-color: var(--bg-elevated); font-weight: 700; }
   .lens-callout {
-    margin-top: 0.7rem; padding: 0.75rem 0.9rem; border-radius: var(--radius-sm);
+    margin-top: 0.7rem; padding: 0.8rem 0.95rem; border-radius: var(--radius-sm);
     border: 1px solid var(--border-brass); border-inline-start: 4px solid var(--accent-terracotta);
     background-color: var(--bg-elevated);
   }
   .callout-label { display: block; color: var(--brand-indigo); margin-bottom: 0.2rem; }
   .callout-insight, .callout-exam { margin: 0; font-size: 0.94rem; color: var(--ink-primary); }
   .callout-exam { margin-top: 0.4rem; padding-top: 0.4rem; border-top: 1px dashed var(--border-manuscript); color: var(--ink-secondary); font-size: 0.88rem; }
+
+  @media (prefers-reduced-motion: reduce) {
+    .pin-beacon { animation: none !important; opacity: 0; }
+  }
+  :global([data-reduced-motion='true']) .pin-beacon { animation: none !important; opacity: 0; }
 </style>

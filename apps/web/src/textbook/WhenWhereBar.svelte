@@ -16,14 +16,16 @@
   );
 </script>
 
-<section class="when-where-ribbon" aria-label={t('textbook.anchor', undefined, $i18n.dict)}>
+<section class="when-where-ribbon reveal-up" aria-label={t('textbook.anchor', undefined, $i18n.dict)}>
   <div class="when-where-meta">
     <span class="brass-badge">{kindLabel}</span>
-    <span class="ribbon-chip">
-      <span class="chip-k">When:</span> {anchor.eraLabel} ({anchor.yearsAgoLabel})
+    <span class="ribbon-pill-mono">
+      <span class="chip-k">WHEN</span>
+      <span>{anchor.eraLabel} · {anchor.yearsAgoLabel}</span>
     </span>
-    <span class="ribbon-chip">
-      <span class="chip-k">Where:</span> {anchor.region}
+    <span class="ribbon-pill-mono">
+      <span class="chip-k">WHERE</span>
+      <span>{anchor.region}</span>
     </span>
     <span class="ribbon-duration">{durationMin} min</span>
   </div>
@@ -33,33 +35,58 @@
 </section>
 
 <style>
-  .ribbon-chip {
+  .when-where-ribbon {
+    background: linear-gradient(180deg, var(--bg-card) 0%, var(--bg-folio) 100%);
+    border: 1px solid var(--border-manuscript);
+    border-top: 2px solid var(--border-brass);
+    border-inline-start: 4px solid var(--brand-indigo);
+    padding: 1.05rem 1.25rem;
+    box-shadow: var(--shadow-folio);
+  }
+
+  .ribbon-pill-mono {
     display: inline-flex;
     align-items: center;
-    gap: 0.3rem;
-    padding: 0.2rem 0.6rem;
+    gap: 0.35rem;
+    padding: 0.22rem 0.62rem;
     border-radius: 999px;
     background-color: var(--bg-card);
     border: 1px solid var(--border-manuscript);
-    font-size: 0.82rem;
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
     color: var(--ink-secondary);
   }
 
   .chip-k {
     font-weight: 700;
-    color: var(--brand-indigo);
+    letter-spacing: 0.06em;
+    color: var(--accent-terracotta-ink);
   }
 
   .ribbon-duration {
     margin-inline-start: auto;
-    font-size: 0.8rem;
-    font-weight: 700;
+    font-family: var(--font-mono);
+    font-size: 0.76rem;
+    font-weight: 600;
     color: var(--ink-muted);
   }
 
   .ribbon-title {
-    margin: 0.15rem 0 0;
-    font-size: clamp(1.3rem, 2.5vw, 1.7rem);
+    margin: 0.2rem 0 0;
+    font-size: clamp(1.42rem, 2.8vw, 1.92rem);
+    line-height: 1.15;
     color: var(--ink-primary);
+  }
+
+  .when-where-hook {
+    margin-top: 0.4rem;
+    padding-top: 0.55rem;
+    border-top: 1px solid var(--border-manuscript);
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-size: 1.06rem;
+    font-weight: 500;
+    line-height: 1.45;
+    color: var(--ink-secondary);
   }
 </style>

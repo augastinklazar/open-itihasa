@@ -1,0 +1,580 @@
+{
+  "chapterId": "c11-t01-writing-city-life",
+  "version": "2026-27.3",
+  "crossChapterLinks": [
+    {
+      "chapterId": "c6-ch06-beginnings-civilisation",
+      "grade": 6,
+      "slug": "beginnings-of-indian-civilisation",
+      "title": "The Beginnings of Indian Civilisation",
+      "relation": "Contrasts Harappan orthogonal grids and square steatite seals with Mesopotamian winding alleys and clay tablets."
+    },
+    {
+      "chapterId": "c12-t01-bricks-beads-bones",
+      "grade": 12,
+      "slug": "bricks-beads-and-bones",
+      "title": "Bricks, Beads and Bones",
+      "relation": "Examines Bronze Age sea trade connecting Ur and Dilmun with Meluhha carnelian, lapis, and copper."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c11-lesson-0",
+      "chapterId": "c11-t01-writing-city-life",
+      "grade": 11,
+      "slug": "writing-and-city-life",
+      "lessonIndex": 0,
+      "kind": "concept",
+      "title": "400 Grain Sacks and Wet Clay",
+      "subtitle": "How feeding a crowded river city forced humans to invent writing",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "c. 3500–3000 BCE",
+        "region": "Southern Mesopotamia (Uruk)",
+        "yearsAgoLabel": "About 5,200 years ago",
+        "hookQuestion": "How do you track 400 grain sacks before paper exists?"
+      },
+      "blocks": [
+        {
+          "id": "c11-l0-b1",
+          "kind": "story-beat",
+          "heading": "When Memory Breaks Down",
+          "body": "In a small village, everyone remembers who owes three baskets of barley. In Uruk, one of the world’s first giant cities, thousands of weavers, potters, and stonecutters lined up for rations at the stepped temple, the Ziggurat. No human brain could hold five thousand promises at once.",
+          "glossaryTerms": ["Uruk", "Ziggurat"],
+          "audioNarration": "In a small village, everyone remembers who owes three baskets of barley. In Uruk, one of the world’s first giant cities, thousands of weavers, potters, and stonecutters lined up for rations at the stepped temple, the Ziggurat. No human brain could hold five thousand promises at once."
+        },
+        {
+          "id": "c11-l0-b2",
+          "kind": "story-beat",
+          "heading": "Mud, Reeds, and Wedge Marks",
+          "body": "Temple clerks grabbed what lay beside every Euphrates canal: river mud and cut marsh reeds. Dragging a reed across damp clay tore jagged edges, so scribes pressed a bevelled tip straight down instead. Those crisp triangular wedges became Cuneiform—durable receipts baked hard in the sun.",
+          "glossaryTerms": ["Cuneiform", "Uruk"],
+          "audioNarration": "Temple clerks grabbed what lay beside every Euphrates canal: river mud and cut marsh reeds. Dragging a reed across damp clay tore jagged edges, so scribes pressed a bevelled tip straight down instead. Those crisp triangular wedges became Cuneiform—durable receipts baked hard in the sun."
+        },
+        {
+          "id": "c11-l0-lens1",
+          "kind": "artifact-lens",
+          "title": "Read a 5,000-Year-Old Barley Receipt",
+          "plateId": "uruk-cuneiform-tablet",
+          "intro": "Inspect the ruled clay registers, stylus diagram, and stepped Ziggurat plan to see how accounting created writing.",
+          "pins": [
+            {
+              "id": "pin-c11-registers",
+              "x": 209,
+              "y": 212,
+              "label": "Ruled Ration Boxes",
+              "insight": "Horizontal lines split barley sheaves and beer jars into tidy audit cells so any clerk could check totals at a glance.",
+              "examNote": "Roughly 85% of Late Uruk IV–III tablets are economic accounts and lexical word lists, not poetry."
+            },
+            {
+              "id": "pin-c11-total",
+              "x": 209,
+              "y": 380,
+              "label": "Reverse Grand Total",
+              "insight": "Scribes flipped the wet cushion tablet over to stamp the combined sum—turning river mud into a tamper-proof receipt.",
+              "examNote": "Sumerian scribes counted in base-60 (sexagesimal), still preserved in 60-minute hours."
+            },
+            {
+              "id": "pin-c11-stylus",
+              "x": 495,
+              "y": 362,
+              "label": "Bevelled Reed Stylus",
+              "insight": "A triangular reed tip pressed straight into soft clay left clean wedge marks ('cuneus') far faster than curved drawings.",
+              "examNote": "Material physics of wet alluvial clay drove the shift from pictographs to abstract cuneiform by c. 2600 BCE."
+            }
+          ]
+        },
+        {
+          "id": "c11-l0-voice1",
+          "kind": "primary-voice",
+          "speaker": "Uruk IV–III Temple Ration Ledger (Eanna Precinct)",
+          "dateLabel": "c. 3100–3000 BCE",
+          "originalQuote": "36 measures of barley flour; 12 vessels of dark beer for stone-mason crews over five days; 4 measures of sesame oil issued by the steward.",
+          "plainEnglish": "Before anyone wrote down royal poems or myths, scribes used clay to pay work crews and stop grain theft.",
+          "whyItMatters": "Discarded ration tablets found in Uruk temple rubble give historians unfiltered numbers on labour, diet, and urban scale."
+        },
+        {
+          "id": "c11-l0-qc1",
+          "kind": "quick-check",
+          "question": "Why did early Mesopotamian writing shift from curved pictographs to straight triangular wedges?",
+          "options": [
+            "Pressing a cut reed tip into wet clay left clean strokes without tearing the damp surface",
+            "Royal laws banned curved shapes on stone monuments",
+            "Paper scrolls tore easily when dipped in sesame oil"
+          ],
+          "answer": "Pressing a cut reed tip into wet clay left clean strokes without tearing the damp surface",
+          "encouragingFeedback": "Spot on! The physics of river mud and marsh reeds shaped the look of cuneiform.",
+          "examPrecisionNote": "Latin 'cuneus' (wedge) + 'forma' (shape) gives 'cuneiform'; earliest Uruk writing dates c. 3200 BCE."
+        }
+      ],
+      "retentionPrompt": "Spot an anachronism in Uruk and inspect the primary clay ration ledger.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c11-tg-01"
+        },
+        {
+          "type": "artifact-xray",
+          "cardId": "src-uruk-ration-tablet"
+        }
+      ],
+      "takeaway": {
+        "id": "c11-l0-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Cities like Uruk grew around specialised craftspeople who relied on temple redistribution rather than farming alone.",
+          "Writing began c. 3200 BCE as practical clay bookkeeping for barley, beer, sheep, and labour rations.",
+          "Pressing a bevelled marsh reed into wet Euphrates clay produced fast, durable wedge-shaped Cuneiform."
+        ],
+        "examPrecisionNote": "UPSC / CBSE Key: Earliest Late Uruk tablets are economic tallies and lexical lists; base-60 sexagesimal arithmetic structured temple audits."
+      }
+    },
+    {
+      "id": "c11-lesson-1",
+      "chapterId": "c11-t01-writing-city-life",
+      "grade": 11,
+      "slug": "writing-and-city-life",
+      "lessonIndex": 1,
+      "kind": "concept",
+      "title": "Cities Without Stone or Timber",
+      "subtitle": "How barges, cylinder seals, and steppe herders kept southern cities supplied",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "c. 3000–1800 BCE",
+        "region": "Euphrates Corridor (Uruk to Mari)",
+        "yearsAgoLabel": "About 4,500 years ago",
+        "hookQuestion": "How does a mud-brick city make bronze chisels and cedar doors when it owns zero forests or mines?"
+      },
+      "blocks": [
+        {
+          "id": "c11-l1-b1",
+          "kind": "story-beat",
+          "heading": "The Floodplain Paradox",
+          "body": "Southern Mesopotamia’s Euphrates silt grew overflowing fields of barley and fed huge flocks of sheep. Yet the same flat plains held almost no hard stone, timber, or metal ore. To build temples and carve stone art like the Warka Head, cities had to trade.",
+          "glossaryTerms": ["Uruk"],
+          "audioNarration": "Southern Mesopotamia’s Euphrates silt grew overflowing fields of barley and fed huge flocks of sheep. Yet the same flat plains held almost no hard stone, timber, or metal ore. To build temples and carve stone art like the Warka Head, cities had to trade."
+        },
+        {
+          "id": "c11-l1-b2",
+          "kind": "story-beat",
+          "heading": "Rolling Signatures on Clay",
+          "body": "Hauling timber by donkey burned food on the road, so merchants floated heavy cargo down Euphrates currents on flat barges. To stop boatmen from opening wool bales or oil jars, officials rolled a carved stone tube—a Cylinder Seal—across wet clay stoppers, leaving an unbreakable signature.",
+          "glossaryTerms": ["Cylinder Seal"],
+          "audioNarration": "Hauling timber by donkey burned food on the road, so merchants floated heavy cargo down Euphrates currents on flat barges. To stop boatmen from opening wool bales or oil jars, officials rolled a carved stone tube—a Cylinder Seal—across wet clay stoppers, leaving an unbreakable signature."
+        },
+        {
+          "id": "c11-l1-map1",
+          "kind": "map-story",
+          "title": "Upstream Cargo: From Mari to Uruk and Ur",
+          "basemap": "world-trade-routes",
+          "intro": "Follow the Euphrates river corridor linking upstream timber and copper hubs at Mari with southern workshops.",
+          "layers": [
+            {
+              "id": "euphrates-hubs",
+              "label": "River Cities",
+              "caption": "Mari taxed passing barges carrying Anatolian copper and Levantine cedar south to Uruk and Ur.",
+              "showRivers": true,
+              "showPoints": true,
+              "showRoutes": false
+            },
+            {
+              "id": "euphrates-barges",
+              "label": "River Trade Corridor",
+              "caption": "Water transport moved heavy logs and metal ore cheaply compared with overland pack animals.",
+              "showRivers": true,
+              "showPoints": true,
+              "showRoutes": true
+            }
+          ],
+          "points": [
+            {
+              "id": "mp-mari",
+              "name": "Mari (Tell Hariri)",
+              "lat": 34.5494,
+              "lon": 40.8897,
+              "category": "trade_hub",
+              "era": "Old Babylonian (c. 1800 BCE)",
+              "year": -1800,
+              "description": "Strategic Middle Euphrates trading city between southern alluvium and northern Syria/Anatolia; its palace yielded over 20,000 cuneiform clay tablets.",
+              "significance": "Demonstrates river toll administration and coexistence between sedentary towns and pastoral herders."
+            },
+            {
+              "id": "mp-uruk",
+              "name": "Uruk (Warka)",
+              "lat": 31.3222,
+              "lon": 45.6361,
+              "category": "capital",
+              "era": "Uruk Period (c. 3500–3000 BCE)",
+              "year": -3200,
+              "description": "Early southern Mesopotamian temple city featuring the Eanna and White Temple precincts, proto-cuneiform tablets, and the carved marble Warka Head.",
+              "plateId": "uruk-cuneiform-tablet",
+              "significance": "Site of the earliest large-scale urban expansion and administrative clay accounting."
+            },
+            {
+              "id": "mp-ur",
+              "name": "Ur (Tell el-Muqayyar)",
+              "lat": 30.9628,
+              "lon": 46.1031,
+              "category": "port",
+              "era": "Early Dynastic to Ur III (c. 2600–2000 BCE)",
+              "year": -2500,
+              "description": "Southern port and ziggurat city excavated for narrow winding lanes, courtyard houses with clay drains, royal tombs, and Dilmun/Meluhha maritime receipts.",
+              "plateId": "uruk-cuneiform-tablet",
+              "significance": "Illustrates dense organic Mesopotamian residential layout contrasted with Harappan grid plans."
+            }
+          ],
+          "routes": [
+            {
+              "id": "route-euphrates-corridor",
+              "name": "Euphrates Riverine Timber & Grain Corridor",
+              "kind": "riverine",
+              "coordinates": [
+                [40.8897, 34.5494],
+                [44.4209, 32.5364],
+                [45.6361, 31.3222],
+                [46.1031, 30.9628]
+              ],
+              "era": "c. 3200–1750 BCE",
+              "commodities": ["Barley", "Woollen textiles", "Anatolian copper", "Levantine cedar"],
+              "description": "Waterborne transport lowered overland haulage costs, linking northern timber and metal sources through Mari down to Uruk and Ur."
+            }
+          ]
+        },
+        {
+          "id": "c11-l1-voice1",
+          "kind": "primary-voice",
+          "speaker": "Mari Palace Governor's Dispatch (Middle Euphrates)",
+          "dateLabel": "c. 18th Century BCE",
+          "originalQuote": "The upper canal gate below Terqa has silted past two cubits, and mobile herder camps are driving sheep near harvested banks. Clear the channel, post ford guards, and trade barley for wool and cheese.",
+          "plainEnglish": "Even while governors watched river gates closely, farmers and mobile steppe herders needed each other every harvest season.",
+          "whyItMatters": "Over 20,000 Mari clay tablets prove Bronze Age cities and nomadic pastoralists relied on mutual trade alongside cautious policing."
+        },
+        {
+          "id": "c11-l1-flow1",
+          "kind": "cause-flow",
+          "title": "How Resource Scarcity Built a Trade State",
+          "steps": [
+            {
+              "stage": "Cause",
+              "label": "Rich grain, missing stone and metal",
+              "detail": "Southern Euphrates fields grew surplus barley and wool, yet lacked copper, tin, and building timber."
+            },
+            {
+              "stage": "Turning Point",
+              "label": "River barges and Cylinder Seals",
+              "detail": "Cities floated textiles and grain upstream while rolling stone seals onto clay jar tags to verify cargo."
+            },
+            {
+              "stage": "Outcome",
+              "label": "River hubs like Mari flourish",
+              "detail": "Toll towns along the middle Euphrates grew wealthy taxing copper and cedar barges while trading with steppe herders."
+            }
+          ]
+        },
+        {
+          "id": "c11-l1-qc1",
+          "kind": "quick-check",
+          "question": "What does the imported white marble and lapis lazuli on Uruk’s Warka Head (c. 3000 BCE) prove?",
+          "options": [
+            "Alluvial cities organised long-distance trade networks to import stone and minerals missing locally",
+            "Southern Iraq contained deep native marble quarries inside the Eanna precinct",
+            "Uruk banned all overland and riverine imports before 3000 BCE"
+          ],
+          "answer": "Alluvial cities organised long-distance trade networks to import stone and minerals missing locally",
+          "encouragingFeedback": "Exactly! Every luxury material on the Warka Head travelled hundreds of kilometres into a stone-poor floodplain.",
+          "examPrecisionNote": "Mari's Zimri-Lim palace archive (c. 1800 BCE) further documents 10% river tolls on cedar, wine, millstones, and copper."
+        }
+      ],
+      "retentionPrompt": "Trace the rise of Uruk's trade state and assemble a Mari archive dispatch.",
+      "retentionCards": [
+        {
+          "type": "domino-chain",
+          "cardId": "c11-dc-01"
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c11-bf-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c11-l1-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Southern Mesopotamia traded surplus barley and woollen textiles for imported timber, copper, tin, and hard stone.",
+          "Cheap riverine barge transport and hollow-drilled Cylinder Seals secured cargo along the Euphrates corridor.",
+          "Mari's 20,000 clay tablets show sedentary cities and mobile pastoralists alternating between vigilance and daily barter."
+        ],
+        "examPrecisionNote": "UPSC / CBSE Distinction: Cheap water transport made bulk grain-for-metal trade viable; steppe pastoralists exchanged wool, cheese, and hides for grain and metal tools."
+      }
+    },
+    {
+      "id": "c11-lesson-2",
+      "chapterId": "c11-t01-writing-city-life",
+      "grade": 11,
+      "slug": "writing-and-city-life",
+      "lessonIndex": 2,
+      "kind": "concept",
+      "title": "Two Bronze Age Worlds: Ur Meets Meluhha",
+      "subtitle": "Contrasting winding Sumerian alleys and clay ledgers with Harappan grids and stamp seals",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "c. 2600–1900 BCE",
+        "region": "Ur, Persian Gulf & Indus Basin",
+        "yearsAgoLabel": "About 4,500 years ago",
+        "hookQuestion": "Why did two contemporary Bronze Age cities solve drains, streets, and seals in opposite ways?"
+      },
+      "blocks": [
+        {
+          "id": "c11-l2-b1",
+          "kind": "story-beat",
+          "heading": "Two Ways to Plan a Neighbourhood",
+          "body": "Around 2500 BCE, sailing ships crossed the Persian Gulf between Ur and Harappan ports known in clay texts as Meluhha. Both civilisations built thriving cities—yet walked opposite architectural paths. Ur grew along narrow, winding lanes where donkeys squeezed past inward-facing mud-brick courtyard homes.",
+          "glossaryTerms": ["Meluhha"],
+          "audioNarration": "Around 2500 BCE, sailing ships crossed the Persian Gulf between Ur and Harappan ports known in clay texts as Meluhha. Both civilisations built thriving cities—yet walked opposite architectural paths. Ur grew along narrow, winding lanes where donkeys squeezed past inward-facing mud-brick courtyard homes."
+        },
+        {
+          "id": "c11-l2-b2",
+          "kind": "story-beat",
+          "heading": "Cesspits vs. Grid Drains",
+          "body": "Residents of Ur swept household rubbish straight into unpaved lanes and drained wastewater into private clay cesspits. Across the sea in Mohenjo-daro, engineers laid straight right-angled streets lined with covered Fired Brick drains. Their square Steatite stamps differed sharply from Ur’s rolled Cylinder Seals.",
+          "glossaryTerms": ["Fired Brick", "Steatite", "Cylinder Seal"],
+          "audioNarration": "Residents of Ur swept household rubbish straight into unpaved lanes and drained wastewater into private clay cesspits. Across the sea in Mohenjo-daro, engineers laid straight right-angled streets lined with covered Fired Brick drains. Their square Steatite stamps differed sharply from Ur’s rolled Cylinder Seals."
+        },
+        {
+          "id": "c11-l2-lens1",
+          "kind": "artifact-lens",
+          "title": "Compare Harappan Stamp Seals Against Rolled Cylinders",
+          "plateId": "harappan-unicorn-seal",
+          "intro": "Inspect the square steatite seal, back boss cross-section, and clay tag to contrast Indus and Mesopotamian record systems.",
+          "pins": [
+            {
+              "id": "pin-c11-shortscript",
+              "x": 240,
+              "y": 184,
+              "label": "Brief 4–7 Sign Lines",
+              "insight": "Harappan seals carry brief unreadable sign strings, whereas Mesopotamian cities produced thousands of long multi-column clay accounts.",
+              "examNote": "No Rosetta-style bilingual Harappan–Sumerian text has been discovered yet."
+            },
+            {
+              "id": "pin-c11-boss",
+              "x": 598,
+              "y": 224,
+              "label": "Stamp Boss vs. Cylinder Tube",
+              "insight": "Ur merchants rolled stone cylinders continuously over jar clay; Harappans wore a square stamp on a cord and pressed once.",
+              "examNote": "Harappan seals were fired after coating with an alkaline paste so soft steatite hardened white."
+            },
+            {
+              "id": "pin-c11-meluhha",
+              "x": 504,
+              "y": 334,
+              "label": "Gulf Bullae & Carnelian",
+              "insight": "Etched red Carnelian beads and cubical weights inside Ur graves prove Meluhha ships traded regularly via Dilmun and Magan.",
+              "examNote": "Akkadian texts list Dilmun (Bahrain), Magan (Oman), and Meluhha (Indus/Gujarat)."
+            }
+          ]
+        },
+        {
+          "id": "c11-l2-map1",
+          "kind": "map-story",
+          "title": "The Ur–Dilmun–Meluhha Sea Highway",
+          "basemap": "world-trade-routes",
+          "intro": "Toggle the layers to see how coastal ships connected Mesopotamian ports with Harappan cities across the Persian Gulf.",
+          "layers": [
+            {
+              "id": "gulf-ports",
+              "label": "Bronze Age Hubs",
+              "caption": "Dilmun (Bahrain) served as an island meeting port between Ur and Indus towns.",
+              "showRivers": true,
+              "showPoints": true,
+              "showRoutes": false
+            },
+            {
+              "id": "meluhha-maritime",
+              "label": "Maritime Sea Lane",
+              "caption": "Ships carried carnelian, ivory, and lapis lazuli westward while returning with Mesopotamian wool and oil.",
+              "showRivers": true,
+              "showPoints": true,
+              "showRoutes": true
+            }
+          ],
+          "points": [
+            {
+              "id": "mp-ur",
+              "name": "Ur (Tell el-Muqayyar)",
+              "lat": 30.9628,
+              "lon": 46.1031,
+              "category": "port",
+              "era": "c. 2600–2000 BCE",
+              "year": -2500,
+              "description": "Southern port and ziggurat city yielding Dilmun and Meluhha maritime cargo receipts.",
+              "plateId": "uruk-cuneiform-tablet"
+            },
+            {
+              "id": "mp-dilmun",
+              "name": "Dilmun (Bahrain)",
+              "lat": 26.2285,
+              "lon": 50.586,
+              "category": "port",
+              "era": "c. 2500–1800 BCE",
+              "year": -2200,
+              "description": "Persian Gulf island entrepot mediating copper from Magan and carnelian from Meluhha."
+            },
+            {
+              "id": "mp-mohenjodaro",
+              "name": "Mohenjo-daro (Meluhha Comparative Hub)",
+              "lat": 27.3242,
+              "lon": 68.1389,
+              "category": "settlement",
+              "era": "Mature Harappan (c. 2600–1900 BCE)",
+              "year": -2400,
+              "description": "Grid-planned Indus city with baked-brick street drains, Great Bath, and steatite unicorn seals.",
+              "plateId": "harappan-unicorn-seal"
+            }
+          ],
+          "routes": [
+            {
+              "id": "route-gulf-meluhha",
+              "name": "Ur–Dilmun–Meluhha Bronze Age Maritime Axis",
+              "kind": "maritime",
+              "coordinates": [
+                [46.1031, 30.9628],
+                [50.586, 26.2285],
+                [56.25, 25.25],
+                [67.0, 24.85],
+                [68.1389, 27.3242]
+              ],
+              "era": "c. 2600–1800 BCE",
+              "commodities": ["Copper (Magan)", "Carnelian & lapis", "Ivory", "Mesopotamian wool & oil"],
+              "description": "Seasonal coastal shipping carried Harappan beads, weights, and timber across the Persian Gulf to southern Mesopotamian ports."
+            }
+          ]
+        },
+        {
+          "id": "c11-l2-qc1",
+          "kind": "quick-check",
+          "question": "How did street planning and sanitation in Old Babylonian Ur contrast with Mature Harappan Mohenjo-daro?",
+          "options": [
+            "Ur had irregular winding lanes and household clay cesspits, whereas Mohenjo-daro featured straight grids and covered baked-brick street drains",
+            "Ur enforced strict right-angled streets while Mohenjo-daro prohibited brick drainage",
+            "Neither city had courtyard houses or long-distance trade"
+          ],
+          "answer": "Ur had irregular winding lanes and household clay cesspits, whereas Mohenjo-daro featured straight grids and covered baked-brick street drains",
+          "encouragingFeedback": "Clean comparative synthesis! Sharing a Bronze Age sea lane never forced two cities to adopt the same blueprint.",
+          "examPrecisionNote": "Ur also raised doorways over time as street rubbish lifted road levels, whereas Harappan cities maintained periodic street-drain cleaning."
+        }
+      ],
+      "retentionPrompt": "Sync Gulf Bronze Age timelines and test comparative evidence between Ur and Mohenjo-daro.",
+      "retentionCards": [
+        {
+          "type": "meanwhile-world",
+          "cardId": "c11-mw-02"
+        },
+        {
+          "type": "bias-decoder",
+          "cardId": "corr-c11-bronze-urban-compare"
+        }
+      ],
+      "takeaway": {
+        "id": "c11-l2-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Ur and Mohenjo-daro traded across the Persian Gulf via Dilmun and Magan, yet organised streets and sanitation differently.",
+          "Ur's winding alleys and clay cesspits contrast with Mohenjo-daro's orthogonal streets and 1:2:4 Fired Brick drains.",
+          "Mesopotamian rolled Cylinder Seals and multi-column clay tablets differ from Harappan square Steatite stamp seals."
+        ],
+        "examPrecisionNote": "Comparative Exam Anchor: Both were literate Bronze Age urban societies, yet only Mesopotamian cuneiform is deciphered today."
+      }
+    },
+    {
+      "id": "c11-lesson-3",
+      "chapterId": "c11-t01-writing-city-life",
+      "grade": 11,
+      "slug": "writing-and-city-life",
+      "lessonIndex": 3,
+      "kind": "synthesis",
+      "title": "Synthesis Lab: From Clay Tallies to Epic Memory",
+      "subtitle": "Trace how grain bookkeeping grew into multilingual archives, literature, and civic governance",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "c. 3500–1700 BCE",
+        "region": "Mesopotamia & Persian Gulf",
+        "yearsAgoLabel": "3,700 to 5,500 years ago",
+        "hookQuestion": "How did a barley receipt become a 3,000-year script for law codes, dictionaries, and epics?"
+      },
+      "blocks": [
+        {
+          "id": "c11-l3-b1",
+          "kind": "story-beat",
+          "heading": "One Script, Many Tongues",
+          "body": "Once reed wedges stood for spoken syllables—not just pictures of grain or oxen—Cuneiform became unstoppable. When Akkadian speakers replaced Sumerian in daily speech after 2400 BCE, scribes kept the same clay wedge system, writing bilingual dictionaries, royal decrees, Mari canal letters, and the Epic of Gilgamesh.",
+          "glossaryTerms": ["Cuneiform"],
+          "audioNarration": "Once reed wedges stood for spoken syllables—not just pictures of grain or oxen—Cuneiform became unstoppable. When Akkadian speakers replaced Sumerian in daily speech after 2400 BCE, scribes kept the same clay wedge system, writing bilingual dictionaries, royal decrees, Mari canal letters, and the Epic of Gilgamesh."
+        },
+        {
+          "id": "c11-l3-flow1",
+          "kind": "cause-flow",
+          "title": "The 1,700-Year Arc of Mesopotamian Writing",
+          "steps": [
+            {
+              "stage": "Cause",
+              "label": "Uruk Urban Surplus (c. 3500–3200 BCE)",
+              "detail": "Temple redistribution and wheel-made pottery concentrated thousands of workers needing durable clay ration counts."
+            },
+            {
+              "stage": "Turning Point",
+              "label": "Phonetic Wedges & Cylinder Seals (c. 2600 BCE)",
+              "detail": "Signs shifted from concrete objects to spoken syllables, letting Akkadian and Sumerian scribes write complex sentences."
+            },
+            {
+              "stage": "Outcome",
+              "label": "Diplomacy, Law & Libraries (c. 1800 BCE onward)",
+              "detail": "From Mari's 20,000 palace letters to Ashurbanipal's later Nineveh library, cuneiform endured for over three millennia."
+            }
+          ]
+        },
+        {
+          "id": "c11-l3-qc1",
+          "kind": "quick-check",
+          "question": "Which sequence places Mesopotamian and Gulf Bronze Age milestones in exact chronological order?",
+          "options": [
+            "Uruk urban boom (c. 3500 BCE) → Proto-cuneiform tablets (c. 3200 BCE) → Peak Dilmun–Meluhha sea trade (c. 2500 BCE) → Mari archives (c. 1800 BCE)",
+            "Mari archives → Proto-cuneiform tablets → Uruk urban boom → Dilmun sea trade",
+            "Dilmun sea trade → Mari archives → Uruk urban boom → Proto-cuneiform tablets"
+          ],
+          "answer": "Uruk urban boom (c. 3500 BCE) → Proto-cuneiform tablets (c. 3200 BCE) → Peak Dilmun–Meluhha sea trade (c. 2500 BCE) → Mari archives (c. 1800 BCE)",
+          "encouragingFeedback": "Timeline locked in! Seeing the sequence shows how bookkeeping came more than a millennium before Mari's diplomatic archives.",
+          "examPrecisionNote": "Assertion-Reason Check: Mesopotamian fertility financed trade because alluvium lacked hard stone, copper, and cedar."
+        }
+      ],
+      "retentionPrompt": "Complete your synthesis lab with stratigraphy, Gulf trade, a temple steward's dilemma, and source corroboration.",
+      "retentionCards": [
+        {
+          "type": "stratigraphy-dig",
+          "cardId": "strata-01"
+        },
+        {
+          "type": "domino-chain",
+          "cardId": "c11-dc-02"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c11-dil-01"
+        },
+        {
+          "type": "bias-decoder",
+          "cardId": "corr-c11-writing-origins"
+        }
+      ],
+      "takeaway": {
+        "id": "c11-l3-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Cuneiform evolved from concrete Uruk grain tallies (c. 3200 BCE) into phonetic writing for laws, letters, and epics.",
+          "Alluvial scarcity drove riverine trade through Mari and maritime exchange with Dilmun, Magan, and Meluhha.",
+          "Comparing Ur and Harappan cities reveals two distinct urban blueprints connected across the Bronze Age Arabian Sea."
+        ],
+        "examPrecisionNote": "Cross-Chapter Link: Continue to Class 6 (Beginnings of Indian Civilisation) and Class 12 (Bricks, Beads and Bones) for the Harappan side of Meluhha trade."
+      }
+    }
+  ]
+}

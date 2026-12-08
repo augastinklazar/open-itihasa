@@ -193,12 +193,16 @@
     </div>
   {:else}
     <div class="plate-grid">
-      {#each visiblePlates as plate (plate.id)}
+      {#each visiblePlates as plate, idx (plate.id)}
         {@const unlock = unlocksByPlate[plate.id]}
         {@const polish = unlock
           ? computeRelicPolish(unlock, Date.now(), settings.simulateDust)
           : null}
-        <article class="folio-card plate-card" class:locked={!unlock}>
+        <article
+          class="folio-card plate-card reveal-up"
+          class:locked={!unlock}
+          style={`--stagger-index: ${Math.min(idx, 6)}`}
+        >
           <div class="plate-frame {polish ? dustClass(polish.dustTier) : ''}">
             {#if unlock && polish}
               <button
@@ -426,6 +430,7 @@
     display: flex;
     flex-direction: column;
     gap: 1.1rem;
+    min-width: 0;
   }
 
   .museum-header {
@@ -464,6 +469,11 @@
     font-size: 0.86rem;
     font-weight: 700;
     cursor: pointer;
+    transition: transform 140ms var(--ease-out-quint), border-color var(--transition-fast);
+  }
+
+  .dust-toggle:active {
+    transform: scale(0.97);
   }
 
   .filter-group {
@@ -484,26 +494,40 @@
 
   .plate-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(min(310px, 100%), 1fr));
     gap: 1.15rem;
   }
 
   .plate-card {
     display: flex;
     flex-direction: column;
-    gap: 0.8rem;
+    gap: 0.85rem;
+    min-width: 0;
+    border: 1px solid var(--border-brass);
+    border-inline-start: 3px solid var(--accent-brass);
+    box-shadow: inset 0 0 0 1px var(--border-manuscript), var(--shadow-folio);
+    transition: transform 200ms var(--ease-out-quint), box-shadow var(--transition-med),
+      border-color var(--transition-fast);
+  }
+
+  .plate-card:hover {
+    transform: translateY(-2px);
+    box-shadow: inset 0 0 0 1px var(--border-brass), var(--shadow-card);
+    border-color: var(--accent-brass);
   }
 
   .plate-card.locked {
+    border-color: var(--border-manuscript);
     border-inline-start-color: var(--border-manuscript);
   }
 
   .plate-frame {
-    border: 1px solid var(--border-manuscript);
+    border: 1px solid var(--border-brass);
+    box-shadow: inset 0 0 0 1px var(--border-manuscript);
     border-radius: var(--radius-sm);
     overflow: hidden;
     background-color: var(--bg-folio);
-    transition: filter var(--transition-med);
+    transition: filter var(--transition-med), border-color var(--transition-fast);
   }
 
   .plate-zoom-trigger {
@@ -514,6 +538,11 @@
     cursor: zoom-in;
     position: relative;
     display: block;
+    transition: transform 150ms var(--ease-out-quint);
+  }
+
+  .plate-zoom-trigger:active {
+    transform: scale(0.97);
   }
 
   .plate-img {
@@ -600,6 +629,11 @@
     background-color: #fdf1eb;
     color: var(--accent-terracotta-ink);
     border-color: var(--accent-terracotta);
+  }
+
+  :global([data-theme='high-contrast']) .dust-badge.is-gleaming,
+  :global([data-theme='high-contrast']) .dust-badge.is-tarnished {
+    background-color: var(--bg-elevated);
   }
 
   .polish-btn {

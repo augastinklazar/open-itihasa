@@ -50,25 +50,25 @@
     padding: 0.55rem 1.15rem;
     border-radius: var(--radius-md);
     font-family: var(--font-sans);
-    font-size: 0.95rem;
+    font-size: 0.94rem;
     font-weight: 700;
     letter-spacing: 0.01em;
     cursor: pointer;
     user-select: none;
-    transition: transform var(--transition-fast), box-shadow var(--transition-fast),
-      background-color var(--transition-fast);
+    transition: transform 150ms var(--ease-out-quint), box-shadow 150ms var(--ease-out-quint),
+      background-color 150ms var(--ease-out-quint), border-color 150ms var(--ease-out-quint);
   }
 
   .oi-btn-sm {
     min-height: 36px;
-    padding: 0.35rem 0.8rem;
-    font-size: 0.85rem;
+    padding: 0.35rem 0.85rem;
+    font-size: 0.84rem;
   }
 
   .oi-btn-lg {
     min-height: 52px;
     padding: 0.75rem 1.45rem;
-    font-size: 1.05rem;
+    font-size: 1.02rem;
   }
 
   .oi-btn-full {
@@ -82,6 +82,10 @@
     box-shadow: 0 3px 0 var(--brand-indigo-deep);
   }
 
+  .oi-btn-primary:not(:disabled):hover {
+    background-color: var(--brand-indigo-deep);
+  }
+
   :global([data-theme='high-contrast']) .oi-btn-primary {
     color: #0b0f14;
   }
@@ -90,7 +94,12 @@
     background-color: var(--bg-card);
     color: var(--ink-primary);
     border: 1px solid var(--border-brass);
-    box-shadow: 0 3px 0 var(--border-manuscript);
+    box-shadow: 0 2px 0 var(--border-manuscript);
+  }
+
+  .oi-btn-secondary:not(:disabled):hover {
+    background-color: var(--bg-folio);
+    border-color: var(--brand-indigo);
   }
 
   .oi-btn-accent {
@@ -100,6 +109,10 @@
     box-shadow: 0 3px 0 #7b2d14;
   }
 
+  .oi-btn-accent:not(:disabled):hover {
+    background-color: var(--accent-terracotta-ink);
+  }
+
   .oi-btn-ghost {
     background-color: transparent;
     color: var(--ink-primary);
@@ -107,8 +120,13 @@
     box-shadow: none;
   }
 
+  .oi-btn-ghost:not(:disabled):hover {
+    background-color: rgba(22, 45, 80, 0.06);
+    border-color: var(--border-manuscript);
+  }
+
   .oi-btn:not(:disabled):active {
-    transform: translateY(2px);
+    transform: scale(0.97);
     box-shadow: 0 1px 0 var(--brand-indigo-deep);
   }
 

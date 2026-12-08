@@ -49,6 +49,7 @@
 >
   <svg width={size} height={size} viewBox="0 0 {size} {size}" aria-hidden="true">
     <circle
+      class="oi-ring-track"
       cx={size / 2}
       cy={size / 2}
       r={radius}
@@ -57,6 +58,7 @@
       stroke-width={strokeWidth}
     />
     <circle
+      class="oi-ring-fill"
       cx={size / 2}
       cy={size / 2}
       r={radius}
@@ -85,14 +87,16 @@
     display: block;
   }
 
-  .oi-ring circle {
-    transition: stroke-dashoffset var(--transition-med);
+  .oi-ring-fill {
+    transition: stroke-dashoffset 420ms var(--ease-out-quint), stroke 220ms ease;
   }
 
   .oi-ring-text {
     position: absolute;
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
     font-size: 0.72rem;
-    font-weight: 700;
+    font-weight: 500;
     color: var(--ink-primary);
   }
 </style>

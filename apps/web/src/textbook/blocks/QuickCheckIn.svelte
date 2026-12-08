@@ -38,14 +38,15 @@
   <p class="qc-question">{block.question}</p>
 
   <div class="qc-options" role="group" aria-label="Quick check options">
-    {#each block.options as option (option)}
+    {#each block.options as option, idx (option)}
       {@const picked = selectedOption === option}
       {@const rightAnswer = selectedOption !== null && option === block.answer}
       <button
         type="button"
-        class="qc-option"
+        class="qc-option reveal-up"
         class:is-picked={picked}
         class:is-right={rightAnswer}
+        style="--stagger-index: {idx};"
         aria-pressed={picked}
         onclick={() => choose(option)}
       >
@@ -58,32 +59,37 @@
   </div>
 
   {#if selectedOption !== null}
-    <div class="qc-feedback" class:is-match={isCorrect} role="status" aria-live="polite">
-      <p class="qc-fb-text">
-        <strong>{isCorrect ? 'Nice catch!' : 'Good try — here is the key idea:'}</strong>
-        {block.encouragingFeedback}
-      </p>
-
-      {#if !isCorrect}
-        <p class="qc-answer-line">
-          <strong>Key Answer:</strong> {block.answer}
+    {#key selectedOption}
+      <div class="qc-feedback reveal-up" class:is-match={isCorrect} role="status" aria-live="polite">
+        <p class="qc-fb-text">
+          {#if isCorrect}
+            <span class="qc-burst-pill" aria-hidden="true">✓ Spot on</span>
+          {/if}
+          <strong>{isCorrect ? 'Nice catch!' : 'Good try — here is the key idea:'}</strong>
+          {block.encouragingFeedback}
         </p>
-      {/if}
 
-      {#if block.examPrecisionNote}
-        {#if settings.learningMode === 'exam'}
-          <p class="qc-exam-note">
-            <strong>{t('textbook.examPrecisionNote', undefined, $i18n.dict)}:</strong>
-            {block.examPrecisionNote}
+        {#if !isCorrect}
+          <p class="qc-answer-line">
+            <strong>Key Answer:</strong> {block.answer}
           </p>
-        {:else}
-          <details class="qc-exam-details">
-            <summary>{t('textbook.examPrecisionNote', undefined, $i18n.dict)}</summary>
-            <p>{block.examPrecisionNote}</p>
-          </details>
         {/if}
-      {/if}
-    </div>
+
+        {#if block.examPrecisionNote}
+          {#if settings.learningMode === 'exam'}
+            <p class="qc-exam-note">
+              <strong>{t('textbook.examPrecisionNote', undefined, $i18n.dict)}:</strong>
+              {block.examPrecisionNote}
+            </p>
+          {:else}
+            <details class="qc-exam-details">
+              <summary>{t('textbook.examPrecisionNote', undefined, $i18n.dict)}</summary>
+              <p>{block.examPrecisionNote}</p>
+            </details>
+          {/if}
+        {/if}
+      </div>
+    {/key}
   {/if}
 </Card>
 
@@ -98,7 +104,8 @@
   }
 
   .qc-tone {
-    font-size: 0.8rem;
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
     font-weight: 600;
     color: var(--ink-muted);
   }
@@ -130,11 +137,16 @@
     font-size: 0.95rem;
     text-align: start;
     cursor: pointer;
-    transition: border-color var(--transition-fast), background-color var(--transition-fast);
+    transition: border-color 160ms var(--ease-out-quint), background-color 160ms var(--ease-out-quint),
+      transform 140ms var(--ease-out-quint), box-shadow 180ms var(--ease-out-quint);
   }
 
   .qc-option:hover {
     border-color: var(--brand-indigo);
+  }
+
+  .qc-option:active {
+    transform: scale(0.97);
   }
 
   .qc-option.is-picked {
@@ -146,10 +158,12 @@
   .qc-option.is-right {
     border-color: var(--accent-emerald);
     background-color: #eef7f2;
+    box-shadow: 0 0 0 2px rgba(38, 89, 65, 0.14);
   }
 
   :global([data-theme='high-contrast']) .qc-option.is-right {
     background-color: var(--bg-elevated);
+    box-shadow: 0 0 0 2px var(--accent-emerald);
   }
 
   .qc-marker {
@@ -158,9 +172,13 @@
     flex-shrink: 0;
   }
 
+  .qc-option.is-right .qc-marker {
+    color: var(--accent-emerald);
+  }
+
   .qc-feedback {
     margin-top: 0.75rem;
-    padding: 0.75rem 0.9rem;
+    padding: 0.8rem 0.95rem;
     border-radius: var(--radius-sm);
     border: 1px solid var(--border-brass);
     background-color: var(--bg-elevated);
@@ -169,6 +187,41 @@
 
   .qc-feedback.is-match {
     border-color: var(--accent-emerald);
+    border-inline-start: 4px solid var(--accent-emerald);
+    animation: qcCelebrationBurst 460ms var(--ease-out-quint) both;
+  }
+
+  @keyframes qcCelebrationBurst {
+    0% {
+      box-shadow: 0 0 0 0 rgba(38, 89, 65, 0.42);
+      transform: scale(0.985);
+    }
+    55% {
+      box-shadow: 0 0 0 8px rgba(38, 89, 65, 0);
+      transform: scale(1.005);
+    }
+    100% {
+      box-shadow: 0 0 0 0 rgba(38, 89, 65, 0);
+      transform: scale(1);
+    }
+  }
+
+  .qc-burst-pill {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.08rem 0.48rem;
+    margin-inline-end: 0.35rem;
+    border-radius: 999px;
+    background-color: var(--accent-emerald);
+    color: #ffffff;
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    font-weight: 700;
+    vertical-align: middle;
+  }
+
+  :global([data-theme='high-contrast']) .qc-burst-pill {
+    color: #0b0f14;
   }
 
   .qc-fb-text,
@@ -196,5 +249,15 @@
 
   .qc-exam-details p {
     margin: 0.35rem 0 0;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .qc-feedback.is-match {
+      animation: none;
+    }
+  }
+
+  :global([data-reduced-motion='true']) .qc-feedback.is-match {
+    animation: none;
   }
 </style>

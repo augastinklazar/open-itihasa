@@ -69,24 +69,26 @@
   }
 
   .voice-date {
-    font-size: 0.82rem;
-    font-weight: 700;
+    font-family: var(--font-mono);
+    font-size: 0.76rem;
+    font-weight: 600;
     color: var(--ink-muted);
   }
 
   .voice-figure {
+    position: relative;
     margin: 0 0 0.85rem;
-    padding: 0.85rem 1rem;
+    padding: 0.95rem 1.1rem;
     border-radius: var(--radius-sm);
     border: 1px solid var(--border-manuscript);
     border-inline-start: 4px solid var(--brand-indigo);
-    background-color: var(--bg-folio);
+    background: linear-gradient(180deg, var(--bg-folio) 0%, var(--bg-card) 100%);
   }
 
   .voice-quote {
     margin: 0 0 0.45rem;
-    font-size: 1.04rem;
-    line-height: 1.55;
+    font-size: 1.06rem;
+    line-height: 1.58;
     color: var(--ink-primary);
   }
 
@@ -98,10 +100,24 @@
 
   .voice-plain {
     margin-top: 0.8rem;
-    padding: 0.8rem 0.95rem;
+    padding: 0.85rem 1rem;
     border-radius: var(--radius-sm);
     border: 1px solid var(--border-brass);
-    background-color: var(--bg-card);
+    border-inline-start: 4px solid var(--accent-brass);
+    background: linear-gradient(180deg, var(--bg-card) 0%, var(--bg-folio) 100%);
+    transform-origin: top center;
+    animation: voiceUnfold 280ms var(--ease-drawer) both;
+  }
+
+  @keyframes voiceUnfold {
+    from {
+      opacity: 0;
+      transform: perspective(700px) rotateX(-8deg) translateY(-4px);
+    }
+    to {
+      opacity: 1;
+      transform: perspective(700px) rotateX(0deg) translateY(0);
+    }
   }
 
   .plain-text,
@@ -112,7 +128,19 @@
   }
 
   .why-text {
-    margin-top: 0.45rem;
+    margin-top: 0.5rem;
+    padding-top: 0.45rem;
+    border-top: 1px dashed var(--border-manuscript);
     color: var(--ink-secondary);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .voice-plain {
+      animation: none;
+    }
+  }
+
+  :global([data-reduced-motion='true']) .voice-plain {
+    animation: none;
   }
 </style>

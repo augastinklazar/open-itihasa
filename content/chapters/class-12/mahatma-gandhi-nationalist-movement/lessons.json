@@ -1,0 +1,547 @@
+{
+  "chapterId": "c12-t11-mahatma-gandhi",
+  "version": "2026-27.3",
+  "crossChapterLinks": [
+    {
+      "chapterId": "c10-ch02-nationalism-india",
+      "grade": 10,
+      "slug": "nationalism-in-india",
+      "title": "Nationalism in India",
+      "relation": "Provides the foundational 8 CBSE Board Map sites and 1917–1932 timeline expanded here via primary archives."
+    },
+    {
+      "chapterId": "c10-ch05-print-culture",
+      "grade": 10,
+      "slug": "print-culture-modern-world",
+      "title": "Print Culture and the Modern World",
+      "relation": "Traces how vernacular newspapers, cyclostyled broadsheets, and telegraph cables bypassed colonial censorship."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c12-mg-lesson-0",
+      "chapterId": "c12-t11-mahatma-gandhi",
+      "grade": 12,
+      "slug": "mahatma-gandhi-nationalist-movement",
+      "lessonIndex": 0,
+      "kind": "concept",
+      "title": "A Third-Class Train & Three Local Tests",
+      "subtitle": "How peasant depositions and non-violent arbitration turned elite politics into a mass movement",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1915–1922 CE",
+        "region": "Varanasi, Champaran, Gujarat & Gorakhpur",
+        "yearsAgoLabel": "About 105 years ago",
+        "hookQuestion": "How did a coastal walk later rattle an empire—and where did that method begin?"
+      },
+      "blocks": [
+        {
+          "id": "c12-mg-l0-b1",
+          "kind": "story-beat",
+          "heading": "Listening Before Speaking (1915–1916)",
+          "body": "When Mohandas Karamchand Gandhi returned from South Africa in January 1915, nationalist politics belonged mostly to English-speaking urban lawyers. Following Gopal Krishna Gokhale’s advice, Gandhi rode third-class trains for a year, then told a startled Banaras Hindu University crowd that freedom meant serving India’s farmers.",
+          "glossaryTerms": ["Satyagraha"],
+          "audioNarration": "When Mohandas Karamchand Gandhi returned from South Africa in January 1915, nationalist politics belonged mostly to English-speaking urban lawyers. Following Gopal Krishna Gokhale’s advice, Gandhi rode third-class trains for a year, then told a startled Banaras Hindu University crowd that freedom meant serving India’s farmers."
+        },
+        {
+          "id": "c12-mg-l0-b2",
+          "kind": "story-beat",
+          "heading": "Peasant Ledgers and Spinning Wheels",
+          "body": "Between 1917 and 1918, Gandhi tested Satyagraha locally: recording over 8,000 Champaran farmers’ statements against forced Tinkathia indigo planting, backing flood-hit Kheda cultivators, and mediating Ahmedabad mill wages. Later, uniting Khilafat and Non-Cooperation, he halted the wave after Chauri Chaura in 1922.",
+          "glossaryTerms": ["Satyagraha", "Tinkathia", "Khilafat", "Non-Cooperation", "Chauri Chaura"],
+          "audioNarration": "Between 1917 and 1918, Gandhi tested Satyagraha locally: recording over 8,000 Champaran farmers’ statements against forced Tinkathia indigo planting, backing flood-hit Kheda cultivators, and mediating Ahmedabad mill wages. Later, uniting Khilafat and Non-Cooperation, he halted the wave after Chauri Chaura in 1922."
+        },
+        {
+          "id": "c12-mg-l0-map1",
+          "kind": "map-story",
+          "title": "From Local Satyagrahas (1917–18) to Chauri Chaura (1922)",
+          "basemap": "india-soi-verified",
+          "intro": "Inspect how regional peasant and worker struggles anchored mass nationalism across Bihar, Gujarat, and the United Provinces.",
+          "layers": [
+            {
+              "id": "early-satyagraha-c12",
+              "label": "1917–1922 Centres",
+              "caption": "Champaran (1917), Kheda & Ahmedabad (1918), and Chauri Chaura (1922) define the first Gandhian arc.",
+              "showRivers": true,
+              "showPoints": true,
+              "showSoiOverlay": true
+            }
+          ],
+          "points": [
+            {
+              "id": "mp-champaran",
+              "name": "Champaran (Motihari)",
+              "lat": 26.647,
+              "lon": 84.916,
+              "category": "satyagraha",
+              "era": "Early Gandhian Satyagraha",
+              "year": 1917,
+              "description": "North Bihar indigo district where Gandhi conducted his first Indian satyagraha in April 1917 against coercive tinkathia indigo cultivation.",
+              "isBoardMapPoint": true,
+              "boardPrompt": "Locate the Bihar district where Gandhiji led his 1917 inquiry for indigo cultivators."
+            },
+            {
+              "id": "mp-kheda",
+              "name": "Kheda",
+              "lat": 22.752,
+              "lon": 72.685,
+              "category": "satyagraha",
+              "era": "Early Gandhian Satyagraha",
+              "year": 1918,
+              "description": "Central Gujarat district where peasants demanded land-revenue suspension under famine rules after crop failure in 1918.",
+              "isBoardMapPoint": true,
+              "boardPrompt": "Mark the Gujarat peasant satyagraha centre (1918) demanding revenue remission."
+            },
+            {
+              "id": "mp-ahmedabad",
+              "name": "Ahmedabad (Sabarmati)",
+              "lat": 23.0608,
+              "lon": 72.5808,
+              "category": "satyagraha",
+              "era": "1918 Mill Strike & 1930 Start",
+              "year": 1918,
+              "description": "Site of the 1918 textile workers' arbitration fast and Sabarmati Ashram.",
+              "isBoardMapPoint": true,
+              "plateId": "dandi-salt-march-1930"
+            },
+            {
+              "id": "mp-chauri-chaura",
+              "name": "Chauri Chaura (Gorakhpur)",
+              "lat": 26.6477,
+              "lon": 83.591,
+              "category": "satyagraha",
+              "era": "Non-Cooperation Movement",
+              "year": 1922,
+              "description": "Town in United Provinces where violent retaliation against a police station in February 1922 led Gandhi to halt Non-Cooperation.",
+              "isBoardMapPoint": true
+            }
+          ]
+        },
+        {
+          "id": "c12-mg-l0-flow1",
+          "kind": "cause-flow",
+          "title": "How Constructive Work Bridged Mass Movements",
+          "steps": [
+            {
+              "stage": "Cause",
+              "label": "BHU 1916 & Local Inquiries (1917–18)",
+              "detail": "Gandhi proved through Champaran depositions, Kheda petitions, and Ahmedabad arbitration that ordinary citizens could win concrete relief."
+            },
+            {
+              "stage": "Turning Point",
+              "label": "Non-Cooperation & Chauri Chaura (1920–22)",
+              "detail": "Students, lawyers, and khadi spinners paralysed colonial routines until February 1922 police-station arson prompted suspension."
+            },
+            {
+              "stage": "Outcome",
+              "label": "Constructive Grassroots Cadres (1922–28)",
+              "detail": "Khadi promotion, anti-untouchability work, and Bardoli (1928) kept village networks ready for the 1930 Salt Satyagraha."
+            }
+          ]
+        },
+        {
+          "id": "c12-mg-l0-qc1",
+          "kind": "quick-check",
+          "question": "Why did Mahatma Gandhi’s February 1916 speech at Banaras Hindu University (BHU) surprise the audience?",
+          "options": [
+            "He critiqued elite nationalism for neglecting India’s peasant majority and urged salvation through the farmers",
+            "He urged all Indian universities to abandon regional languages completely",
+            "He announced immediate armed rebellion against London"
+          ],
+          "answer": "He critiqued elite nationalism for neglecting India’s peasant majority and urged salvation through the farmers",
+          "encouragingFeedback": "Spot on! BHU 1916 was Gandhi’s first major public address in India, signalling a shift from drawing-room speeches to rural inclusion.",
+          "examPrecisionNote": "CUET 314 / UPSC Fact: Rajkumar Shukla invited Gandhi from the 1916 Lucknow Congress to investigate Champaran’s tinkathia indigo grievances."
+        }
+      ],
+      "retentionPrompt": "Connect the 1916–1918 peasant chain and recall Champaran's indigo inquiry.",
+      "retentionCards": [
+        {
+          "type": "domino-chain",
+          "cardId": "c12-mg-dc-01"
+        },
+        {
+          "type": "bias-decoder",
+          "cardId": "rc-c12-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c12-mg-l0-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Gandhi’s 1915 railway travels and 1916 BHU speech anchored Indian nationalism in peasant and worker livelihoods.",
+          "Champaran (1917), Kheda (1918), and Ahmedabad (1918) validated fact-finding depositions and peaceful Satyagraha.",
+          "After suspending Non-Cooperation at Chauri Chaura (Feb 1922), constructive khadi work sustained village ties until 1930."
+        ],
+        "examPrecisionNote": "UPSC Prelims Note: British police files noted that Gandhi’s simple dhoti, charkha, and vernacular speeches resonated deeply with ordinary villagers."
+      }
+    },
+    {
+      "id": "c12-mg-lesson-1",
+      "chapterId": "c12-t11-mahatma-gandhi",
+      "grade": 12,
+      "slug": "mahatma-gandhi-nationalist-movement",
+      "lessonIndex": 1,
+      "kind": "concept",
+      "title": "Salt, Secret Reports & the Dharasana Cable",
+      "subtitle": "How a coastal march and eyewitness journalism shattered colonial legitimacy in 1930",
+      "durationMin": 6,
+      "contentAdvisory": {
+        "required": true,
+        "summary": "Examines police lathi charges against unarmed satyagrahis at Dharasana Salt Works (May 1930) strictly through Webb Miller's eyewitness journalism and official press communiques, preserving human dignity without sensationalism or gamified violence.",
+        "reflectionPrompt": "Why did calm, non-sensationalised eyewitness cables from Dharasana erode colonial legitimacy more effectively than secret police reports could contain?"
+      },
+      "anchor": {
+        "eraLabel": "1929–1931 CE",
+        "region": "Sabarmati, Dandi & Dharasana (Gujarat)",
+        "yearsAgoLabel": "About 95 years ago",
+        "hookQuestion": "Why did a pinch of sea salt frighten officials who first mocked a 240-mile walk?"
+      },
+      "blocks": [
+        {
+          "id": "c12-mg-l1-b1",
+          "kind": "story-beat",
+          "heading": "Targeting an Everyday Tax",
+          "body": "After Lahore declared Purna Swaraj in December 1929, Gandhi chose a target inside every Indian kitchen: the 1882 Salt Act banning citizens from gathering free sea salt. On 12 March 1930, seventy-eight volunteers walked 240 miles from Sabarmati to Dandi, igniting Civil Disobedience.",
+          "glossaryTerms": ["Purna Swaraj", "Salt Act", "Civil Disobedience"],
+          "audioNarration": "After Lahore declared Purna Swaraj in December 1929, Gandhi chose a target inside every Indian kitchen: the 1882 Salt Act banning citizens from gathering free sea salt. On 12 March 1930, seventy-eight volunteers walked 240 miles from Sabarmati to Dandi, igniting Civil Disobedience."
+        },
+        {
+          "id": "c12-mg-l1-b2",
+          "kind": "story-beat",
+          "heading": "Women Step Out, Cables Cross Oceans",
+          "body": "Persuaded by Kamaladevi Chattopadhyay not to keep the march men-only, thousands of women made salt and picketed liquor shops. After Gandhi’s arrest, Sarojini Naidu led 2,500 unarmed marchers at Dharasana—where police lathi blows against non-resisting volunteers shocked global readers through Webb Miller’s cable.",
+          "glossaryTerms": ["Satyagraha", "Civil Disobedience"],
+          "audioNarration": "Persuaded by Kamaladevi Chattopadhyay not to keep the march men-only, thousands of women made salt and picketed liquor shops. After Gandhi’s arrest, Sarojini Naidu led 2,500 unarmed marchers at Dharasana—where police lathi blows against non-resisting volunteers shocked global readers through Webb Miller’s cable."
+        },
+        {
+          "id": "c12-mg-l1-lens1",
+          "kind": "artifact-lens",
+          "title": "Compare Dandi Dispatches Against Home Department Reports",
+          "plateId": "dandi-salt-march-1930",
+          "intro": "Inspect the 24-day route, salt pans, and 6 April dispatch to trace how official intelligence underestimated mass mobilisation.",
+          "pins": [
+            {
+              "id": "pin-c12-route",
+              "x": 236,
+              "y": 266,
+              "label": "24-Day Village Mobilisation",
+              "insight": "Secret Fortnightly Reports dismissed the walk as 'theatrical', missing how evening stops spurred village headmen to resign.",
+              "examNote": "Gandhi sent Viceroy Irwin his Eleven Demands on 31 January 1930 before marching."
+            },
+            {
+              "id": "pin-c12-saltpans",
+              "x": 574,
+              "y": 212,
+              "label": "Salt Monopoly Pans",
+              "insight": "Because every rich and poor family cooked with salt, coastal boiling turned dry constitutional demands into daily defiance.",
+              "examNote": "Parallel salt campaigns erupted under C. Rajagopalachari at Vedaranyam (Tamil Nadu) and across Bengal."
+            },
+            {
+              "id": "pin-c12-dharasana",
+              "x": 574,
+              "y": 418,
+              "label": "Dharasana & Global Wire",
+              "insight": "Webb Miller’s United Press cable exposed official claims of 'minimum force', widening pressure that led to the 1931 Gandhi-Irwin Pact.",
+              "examNote": "Women’s entry marked a decisive shift; 1931 Karachi Congress later debated the Gandhi-Irwin Pact."
+            }
+          ]
+        },
+        {
+          "id": "c12-mg-l1-voice1",
+          "kind": "primary-voice",
+          "speaker": "Webb Miller (United Press) vs. Official Bombay Communique",
+          "dateLabel": "21 May 1930 (Dharasana)",
+          "originalQuote": "Column after column walked calmly toward the barbed wire; none raised an arm to ward off lathis. Official note: Police used necessary minimum force to disperse illegal trespass.",
+          "plainEnglish": "Eyewitness reporting showed unarmed citizens absorbing blows calmly, while state press notes hid injuries behind cold legal language.",
+          "whyItMatters": "Placing state communiques side-by-side with independent journalism reveals how non-violent discipline stripped Britain of moral authority abroad."
+        },
+        {
+          "id": "c12-mg-l1-qc1",
+          "kind": "quick-check",
+          "question": "Why did the March 1931 Gandhi-Irwin Pact draw sharp criticism from younger Congress nationalists at Karachi?",
+          "options": [
+            "It released peaceful prisoners and allowed coastal domestic salt, yet failed to secure Purna Swaraj or commute Bhagat Singh, Sukhdev, and Rajguru’s sentences",
+            "It permanently raised the Salt Act tax across coastal Gujarat",
+            "It banned women from participating in Round Table talks"
+          ],
+          "answer": "It released peaceful prisoners and allowed coastal domestic salt, yet failed to secure Purna Swaraj or commute Bhagat Singh, Sukhdev, and Rajguru’s sentences",
+          "encouragingFeedback": "Precise historical judgement! The Pact ended in stalemate at the Second Round Table Conference over separate electorates and dominion status.",
+          "examPrecisionNote": "Bhagat Singh, Sukhdev, and Rajguru were executed on 23 March 1931, days before the Karachi Congress session."
+        }
+      ],
+      "retentionPrompt": "Catch a telegraph anachronism, examine Dharasana testimony, and trace how press truth overcame silence.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c12-mg-tg-01"
+        },
+        {
+          "type": "artifact-xray",
+          "cardId": "src-dharasana-testimony-1930"
+        },
+        {
+          "type": "domino-chain",
+          "cardId": "c12-mg-dc-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c12-mg-l1-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "The 240-mile Sabarmati-to-Dandi march (12 Mar–6 Apr 1930) broke the Salt Act and launched nationwide Civil Disobedience.",
+          "Women joined on an unprecedented scale, with Sarojini Naidu leading unarmed columns at Dharasana in May 1930.",
+          "Eyewitness cables like Webb Miller’s contradicted colonial Fortnightly Reports, reshaping negotiations before the 1931 Gandhi-Irwin Pact."
+        ],
+        "examPrecisionNote": "CUET 314 / UPSC Focus: Distinguish Salt Satyagraha mobilisation (Kamaladevi Chattopadhyay, Vedaranyam, Dharasana) from the 1931 Round Table deadlock."
+      }
+    },
+    {
+      "id": "c12-mg-lesson-2",
+      "chapterId": "c12-t11-mahatma-gandhi",
+      "grade": 12,
+      "slug": "mahatma-gandhi-nationalist-movement",
+      "lessonIndex": 2,
+      "kind": "concept",
+      "title": "Do or Die: Underground Radio, Prati Sarkar & 1947",
+      "subtitle": "How decentralised civic networks carried Quit India while Gandhi worked for peace amid Partition",
+      "durationMin": 6,
+      "contentAdvisory": {
+        "required": true,
+        "summary": "Covers wartime colonial repression during the 1942 Quit India uprising and communal displacement during 1946–47 Partition, focusing strictly on civic courage, archival records, and Gandhi's peace efforts without sensationalising harm.",
+        "reflectionPrompt": "What does Mahatma Gandhi's decision to walk through Noakhali and fast in Calcutta and Delhi during 1946–47 teach us about moral leadership in moments of deep social pain?"
+      },
+      "anchor": {
+        "eraLabel": "1942–1948 CE",
+        "region": "Bombay, Satara, Bengal & Delhi",
+        "yearsAgoLabel": "About 80 years ago",
+        "hookQuestion": "When every senior leader was jailed before dawn, who kept India’s freedom movement running?"
+      },
+      "blocks": [
+        {
+          "id": "c12-mg-l2-b1",
+          "kind": "story-beat",
+          "heading": "Leader-Independent Mass Action (1942)",
+          "body": "After wartime Cripps Mission talks collapsed, Bombay’s Gowalia Tank meeting passed Quit India on 8 August 1942 with the call ‘Do or Die’. Police jailed senior leaders before dawn—yet student strikes, Usha Mehta’s secret Congress Radio, and Satara’s parallel Prati Sarkar kept resistance alive.",
+          "glossaryTerms": ["Quit India", "Prati Sarkar"],
+          "audioNarration": "After wartime Cripps Mission talks collapsed, Bombay’s Gowalia Tank meeting passed Quit India on 8 August 1942 with the call ‘Do or Die’. Police jailed senior leaders before dawn—yet student strikes, Usha Mehta’s secret Congress Radio, and Satara’s parallel Prati Sarkar kept resistance alive."
+        },
+        {
+          "id": "c12-mg-l2-b2",
+          "kind": "story-beat",
+          "heading": "Peacemaking Amid Partition’s Anguish",
+          "body": "By 1946–47, independence arrived alongside painful Partition riots and millions displaced. While leaders met in Delhi, Mahatma Gandhi walked barefoot through Noakhali villages and fasted in Calcutta and Delhi to restore neighbourly trust—giving his life for communal harmony on 30 January 1948.",
+          "glossaryTerms": ["Satyagraha"],
+          "audioNarration": "By 1946–47, independence arrived alongside painful Partition riots and millions displaced. While leaders met in Delhi, Mahatma Gandhi walked barefoot through Noakhali villages and fasted in Calcutta and Delhi to restore neighbourly trust—giving his life for communal harmony on 30 January 1948."
+        },
+        {
+          "id": "c12-mg-l2-lens1",
+          "kind": "artifact-lens",
+          "title": "Inspect Underground Broadsheets & Parallel Governance",
+          "plateId": "print-vernacular-broadsheet",
+          "intro": "Examine how clandestine presses and radio networks beat wartime censorship after August 1942.",
+          "pins": [
+            {
+              "id": "pin-c12-clandestine",
+              "x": 180,
+              "y": 385,
+              "label": "Underground Press & Radio",
+              "insight": "When wartime laws shut mainstream newspapers, activists cranked cyclostyle stencils and moved Congress Radio transmitters between Bombay flats.",
+              "examNote": "Usha Mehta ran clandestine Congress Radio broadcasts from August to November 1942."
+            },
+            {
+              "id": "pin-c12-pratisarkar",
+              "x": 453,
+              "y": 332,
+              "label": "Satara Prati Sarkar",
+              "insight": "In Satara (Maharashtra) and Tamluk (Bengal), local committees ran people's courts (Nyayadan Mandals), libraries, and grain relief.",
+              "examNote": "Satara's Prati Sarkar, led locally by Nana Patil, operated until 1946."
+            },
+            {
+              "id": "pin-c12-linlithgow",
+              "x": 683,
+              "y": 362,
+              "label": "Private War-Cabinet Telegrams",
+              "insight": "While public war broadcasts projected calm, Viceroy Linlithgow privately wired Churchill on 31 August 1942 calling it the gravest crisis since 1857.",
+              "examNote": "Private imperial telegrams provide blunt evidence contradicting wartime press censorship."
+            }
+          ]
+        },
+        {
+          "id": "c12-mg-l2-map1",
+          "kind": "map-story",
+          "title": "Quit India Epicentres: Bombay to Satara",
+          "basemap": "india-soi-verified",
+          "intro": "Locate Gowalia Tank Maidan (8 August 1942) and Satara, hub of India's longest-running parallel rural administration.",
+          "layers": [
+            {
+              "id": "quit-india-1942",
+              "label": "1942–1946 Sites",
+              "caption": "Gowalia Tank launched Quit India; Satara sustained Nyayadan Mandals after top leaders were jailed.",
+              "showRivers": true,
+              "showPoints": true,
+              "showSoiOverlay": true
+            }
+          ],
+          "points": [
+            {
+              "id": "mp-bombay-gowalia",
+              "name": "Bombay (Gowalia Tank Maidan)",
+              "lat": 18.9627,
+              "lon": 72.8099,
+              "category": "congress_session",
+              "era": "Quit India Movement",
+              "year": 1942,
+              "description": "Venue of the 8 August 1942 All India Congress Committee session passing the Quit India resolution.",
+              "isBoardMapPoint": true,
+              "plateId": "print-vernacular-broadsheet"
+            },
+            {
+              "id": "mp-satara",
+              "name": "Satara (Prati Sarkar)",
+              "lat": 17.6805,
+              "lon": 74.0183,
+              "category": "settlement",
+              "era": "Quit India Parallel Government",
+              "year": 1943,
+              "description": "Maharashtra district sustaining the Prati Sarkar parallel government with village courts and grain relief during 1943–46."
+            }
+          ]
+        },
+        {
+          "id": "c12-mg-l2-qc1",
+          "kind": "quick-check",
+          "question": "How did the 1942 Quit India movement survive after British police arrested Gandhi and Congress leaders on 9 August?",
+          "options": [
+            "Younger activists, women broadcasters like Usha Mehta, and rural parallel governments such as Satara’s Prati Sarkar led decentralised resistance",
+            "The Viceroy repealed wartime censorship and handed power to Congress in September 1942",
+            "All strikes stopped permanently across India within twenty-four hours"
+          ],
+          "answer": "Younger activists, women broadcasters like Usha Mehta, and rural parallel governments such as Satara’s Prati Sarkar led decentralised resistance",
+          "encouragingFeedback": "Spot on! 1942 proved the demand for immediate independence no longer depended on central command.",
+          "examPrecisionNote": "Parallel 1942 governments: Ballia (UP, Chittu Pandey), Tamluk Jatiya Sarkar (Midnapore, Bengal), and Satara Prati Sarkar (Maharashtra)."
+        }
+      ],
+      "retentionPrompt": "Assemble the 1942 Satara record and place Quit India in its World War II context.",
+      "retentionCards": [
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c12-mg-bf-02"
+        },
+        {
+          "type": "meanwhile-world",
+          "cardId": "c12-mg-mw-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c12-mg-l2-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Launched on 8 August 1942 at Bombay’s Gowalia Tank, Quit India became a decentralised mass surge after 9 August arrests.",
+          "Underground radio (Usha Mehta) and parallel governments like Satara’s Prati Sarkar sustained civic order and grain relief.",
+          "During 1946–48, Gandhi’s peace missions in Noakhali, Calcutta, and Delhi stood for non-violent conscience amid Partition."
+        ],
+        "examPrecisionNote": "UPSC / CUET Key: Viceroy Linlithgow’s private 31 Aug 1942 telegram to Churchill called Quit India 'by far the most serious rebellion since 1857'."
+      }
+    },
+    {
+      "id": "c12-mg-lesson-3",
+      "chapterId": "c12-t11-mahatma-gandhi",
+      "grade": 12,
+      "slug": "mahatma-gandhi-nationalist-movement",
+      "lessonIndex": 3,
+      "kind": "synthesis",
+      "title": "Synthesis Lab: Reading Archives Against the Grain",
+      "subtitle": "Triangulating Fortnightly Reports, private telegrams, vernacular broadsheets, and memoirs",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1915–1948 CE",
+        "region": "Pan-Indian & Imperial Archives",
+        "yearsAgoLabel": "1915 to 1948 CE",
+        "hookQuestion": "How do historians separate truth from spin when secret police files and newspapers disagree?"
+      },
+      "blocks": [
+        {
+          "id": "c12-mg-l3-b1",
+          "kind": "story-beat",
+          "heading": "Five Lenses on One Movement",
+          "body": "Class 12 historians never trust a single file. Secret Fortnightly Reports calmed superiors by calling crowds small, while nationalist Broadsheets celebrated unity. By cross-checking official memos, private letters, autobiographies, and eyewitness press cables like Webb Miller’s, bias comes sharply into focus.",
+          "glossaryTerms": ["Broadsheet", "Vernacular Press"],
+          "audioNarration": "Class 12 historians never trust a single file. Secret Fortnightly Reports calmed superiors by calling crowds small, while nationalist Broadsheets celebrated unity. By cross-checking official memos, private letters, autobiographies, and eyewitness press cables like Webb Miller’s, bias comes sharply into focus."
+        },
+        {
+          "id": "c12-mg-l3-voice1",
+          "kind": "primary-voice",
+          "speaker": "Viceroy Linlithgow to Winston Churchill (Private Telegram)",
+          "dateLabel": "31 August 1942",
+          "originalQuote": "I am engaged here in meeting by far the most serious rebellion since that of 1857, the gravity and extent of which we have so far concealed from the world.",
+          "plainEnglish": "While public wartime bulletins claimed calm, the Viceroy privately admitted the 1942 uprising shook British control to its core.",
+          "whyItMatters": "Comparing censored public releases with secret cabinet cables proves why private correspondence is indispensable for checking state narratives."
+        },
+        {
+          "id": "c12-mg-l3-flow1",
+          "kind": "cause-flow",
+          "title": "How to Cross-Examine Historical Sources (1917–1947)",
+          "steps": [
+            {
+              "stage": "Cause",
+              "label": "Public Reports vs. Private Anxiety",
+              "detail": "Colonial Fortnightly Reports downplayed 1930 Dandi crowds, whereas private cables admitted deep alarm."
+            },
+            {
+              "stage": "Turning Point",
+              "label": "Print, Letters & Eyewitness Wires",
+              "detail": "Young India, Harijan, vernacular papers, and foreign reporters documented village resignations and non-violent endurance."
+            },
+            {
+              "stage": "Outcome",
+              "label": "Triangulated Historical Evidence",
+              "detail": "Reading all sources together—public, secret, personal, and visual—lets historians test claims against corroboration."
+            }
+          ]
+        },
+        {
+          "id": "c12-mg-l3-qc1",
+          "kind": "quick-check",
+          "question": "What caution must a historian apply when reading Mahatma Gandhi’s personal letters published in Harijan alongside official police files?",
+          "options": [
+            "Published letters reflect what Gandhi wanted readers and political critics to engage with publicly, so checking private correspondence and police memos adds context",
+            "Letters in Harijan were written anonymously by Viceroy Linlithgow",
+            "Police files never recorded speeches or public meetings"
+          ],
+          "answer": "Published letters reflect what Gandhi wanted readers and political critics to engage with publicly, so checking private correspondence and police memos adds context",
+          "encouragingFeedback": "Nuanced archival thinking! Even personal letters written for publication carry an intended public audience.",
+          "examPrecisionNote": "NCERT Class 12 Source Triad: (1) Public voices & autobiographies (retrospective memory), (2) Official police & Fortnightly files, (3) Newspapers & photographs."
+        }
+      ],
+      "retentionPrompt": "Cross-examine 1930–42 archives, order the chronology, and weigh archival integrity dilemmas.",
+      "retentionCards": [
+        {
+          "type": "bias-decoder",
+          "cardId": "corr-c12-official-vs-eyewitness"
+        },
+        {
+          "type": "stratigraphy-dig",
+          "cardId": "strata-01"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c12-mg-dil-01"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c12-mg-dil-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c12-mg-l3-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Historians cross-check colonial Fortnightly Reports, private cabinet cables, vernacular newspapers, and personal memoirs to detect bias.",
+          "Mass nationalism scaled from Champaran (1917) and Non-Cooperation (1920) to Dandi (1930) and Quit India (1942).",
+          "Non-violent discipline under press scrutiny undermined imperial authority long before 1947."
+        ],
+        "examPrecisionNote": "Cross-Chapter Link: Pair these archives with Class 10 (Nationalism in India) Board Map drills and Class 10 (Print Culture) press-censorship history."
+      }
+    }
+  ]
+}

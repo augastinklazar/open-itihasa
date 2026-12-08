@@ -1,0 +1,608 @@
+{
+  "chapterId": "c12-t01-bricks-beads-bones",
+  "version": "2026-27.3",
+  "crossChapterLinks": [
+    {
+      "chapterId": "c6-ch06-beginnings-civilisation",
+      "grade": 6,
+      "slug": "beginnings-of-indian-civilisation",
+      "title": "The Beginnings of Indian Civilisation",
+      "relation": "Introduces the urban grids, Lothal dockyard, and Dholavira reservoirs behind Class 12's archaeological methods."
+    },
+    {
+      "chapterId": "c11-t01-writing-city-life",
+      "grade": 11,
+      "slug": "writing-and-city-life",
+      "title": "Writing and City Life",
+      "relation": "Cross-dates Harappan Meluhha seals and carnelian beads using Mesopotamian cuneiform strata at Ur."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c12-bb-lesson-0",
+      "chapterId": "c12-t01-bricks-beads-bones",
+      "grade": 12,
+      "slug": "bricks-beads-and-bones",
+      "lessonIndex": 0,
+      "kind": "concept",
+      "title": "What Survives 4,000 Years in the Dirt?",
+      "subtitle": "Reading Harappan bricks, drains, and quiet burials without projecting modern guesses",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "c. 2600–1900 BCE",
+        "region": "Indus Basin & Gujarat",
+        "yearsAgoLabel": "About 4,500 years ago",
+        "hookQuestion": "What survives 4,000 years in the dirt—and what vanishes before an archaeologist arrives?"
+      },
+      "blocks": [
+        {
+          "id": "c12-bb-l0-b1",
+          "kind": "story-beat",
+          "heading": "Why Stone Outlives Cotton",
+          "body": "Tropical monsoons rot woven cotton, wooden carts, and palm-leaf roofs within decades. What endures four millennia underground are Fired Bricks, stone blades, fired clay jars, and bones. Archaeologists always ask first whether missing items never existed—or simply decayed long ago.",
+          "glossaryTerms": ["Fired Brick"],
+          "audioNarration": "Tropical monsoons rot woven cotton, wooden carts, and palm-leaf roofs within decades. What endures four millennia underground are Fired Bricks, stone blades, fired clay jars, and bones. Archaeologists always ask first whether missing items never existed—or simply decayed long ago."
+        },
+        {
+          "id": "c12-bb-l0-b2",
+          "kind": "story-beat",
+          "heading": "Two Zones and Watertight Bricks",
+          "body": "Mohenjo-daro split into a small raised Citadel on mud-brick platforms and a sprawling Lower Town laid on street grids. Builders kept bricks in a strict 1:2:4 ratio and sealed the Great Bath with gypsum and bitumen so sacred water never leaked.",
+          "glossaryTerms": ["Citadel", "Lower Town", "Great Bath"],
+          "audioNarration": "Mohenjo-daro split into a small raised Citadel on mud-brick platforms and a sprawling Lower Town laid on street grids. Builders kept bricks in a strict 1:2:4 ratio and sealed the Great Bath with gypsum and bitumen so sacred water never leaked."
+        },
+        {
+          "id": "c12-bb-l0-lens1",
+          "kind": "artifact-lens",
+          "title": "Inspect Dholavira's Stone Reservoirs & Tripartite Plan",
+          "plateId": "dholavira-reservoirs",
+          "intro": "Examine how Harappan engineers adapted urban planning to arid Kachchh stone and seasonal monsoon runoff.",
+          "pins": [
+            {
+              "id": "pin-c12-dholavira-strata",
+              "x": 385,
+              "y": 330,
+              "label": "Stepped Stone Reservoirs",
+              "insight": "Unlike riverine Mohenjo-daro, Dholavira carved massive rock-cut reservoirs to trap scarce seasonal stream water for dry months.",
+              "examNote": "Dholavira (Khadir Bet, Gujarat) had three walled divisions—Citadel, Middle Town, Lower Town—and a 10-sign gypsum signboard."
+            }
+          ]
+        },
+        {
+          "id": "c12-bb-l0-b3",
+          "kind": "story-beat",
+          "heading": "Modest Graves, Costly Perfumes",
+          "body": "Unlike Egyptian pharaohs buried beneath gold pyramids, Harappan graves held simple clay pots, copper mirrors, and shell rings. Instead, researchers track inequality through luxury Faience jars—man-made glazed quartz—clustered inside big cities rather than small villages.",
+          "glossaryTerms": ["Faience"],
+          "audioNarration": "Unlike Egyptian pharaohs buried beneath gold pyramids, Harappan graves held simple clay pots, copper mirrors, and shell rings. Instead, researchers track inequality through luxury Faience jars—man-made glazed quartz—clustered inside big cities rather than small villages."
+        },
+        {
+          "id": "c12-bb-l0-flow1",
+          "kind": "cause-flow",
+          "title": "How Archaeologists Infer Daily Life From Material Clues",
+          "steps": [
+            {
+              "stage": "Cause",
+              "label": "Preservation Bias in Tropical Soil",
+              "detail": "Baked clay, stone, and metal survive while textiles, timber, and organic food scraps decay unless charred."
+            },
+            {
+              "stage": "Turning Point",
+              "label": "Artefact Distribution Mapping",
+              "detail": "Scholars separate everyday clay spindle whorls from rare, labour-intensive Faience pots to spot social differences."
+            },
+            {
+              "stage": "Outcome",
+              "label": "Balanced Social Reconstruction",
+              "detail": "Combining burials, drain layouts, and luxury clustering avoids exaggerating royal hoards that Harappa never built."
+            }
+          ]
+        },
+        {
+          "id": "c12-bb-l0-qc1",
+          "kind": "quick-check",
+          "question": "Why do archaeologists treat rare Faience vessels as luxury artefacts rather than everyday kitchenware?",
+          "options": [
+            "Faience required grinding quartz, mixing gum, and high-temperature firing—clustering mostly in large centres like Mohenjo-daro and Harappa",
+            "Faience occurred naturally on riverbanks and was free to pick up",
+            "Faience was imported only from nineteenth-century European factories"
+          ],
+          "answer": "Faience required grinding quartz, mixing gum, and high-temperature firing—clustering mostly in large centres like Mohenjo-daro and Harappa",
+          "encouragingFeedback": "Sharp eye! Archaeologists distinguish utilitarian goods from luxuries by labour cost, rare raw materials, and urban concentration.",
+          "examPrecisionNote": "UPSC / CUET Key: Compare Harappan burials (pottery + ornaments, rarely gold hoards) with artefact-distribution studies of Faience miniature pots."
+        }
+      ],
+      "retentionPrompt": "Test Harappan transport realism and master the cubical chert weight system.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c12-bb-tg-02"
+        },
+        {
+          "type": "bias-decoder",
+          "cardId": "rc-c12-03"
+        }
+      ],
+      "takeaway": {
+        "id": "c12-bb-l0-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Material survival shapes evidence: Fired Bricks, chert, and burnt grains outlast cloth and timber.",
+          "Urban layouts paired raised Citadels with grid-planned Lower Towns and watertight 1:2:4 masonry.",
+          "Modest pit burials and clustered Faience luxuries help scholars measure social differences without royal tombs."
+        ],
+        "examPrecisionNote": "CUET 314 Anchor: Great Bath (Mohenjo-daro) used gypsum mortar and bitumen; Dholavira featured tripartite zones and rock-cut reservoirs."
+      }
+    },
+    {
+      "id": "c12-bb-lesson-1",
+      "chapterId": "c12-t01-bricks-beads-bones",
+      "grade": 12,
+      "slug": "bricks-beads-and-bones",
+      "lessonIndex": 1,
+      "kind": "concept",
+      "title": "Chipped Flakes, Micro-Drills & Distant Mines",
+      "subtitle": "How workshop waste and procurement outposts reveal a 1,500-km craft network",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "c. 2500–1900 BCE",
+        "region": "Chanhudaro, Lothal, Nageshwar & Shortughai",
+        "yearsAgoLabel": "About 4,400 years ago",
+        "hookQuestion": "Why do archaeologists prize broken stone chips more than finished necklaces?"
+      },
+      "blocks": [
+        {
+          "id": "c12-bb-l1-b1",
+          "kind": "story-beat",
+          "heading": "Reading the Workshop Trash",
+          "body": "A finished necklace could travel a thousand miles in a trader’s pouch. To prove beads were actually made in tiny Chanhudaro—under seven hectares wide—excavators hunt for mess: raw stone lumps, misfired chips, stone drills, and broken roughouts.",
+          "glossaryTerms": ["Carnelian"],
+          "audioNarration": "A finished necklace could travel a thousand miles in a trader’s pouch. To prove beads were actually made in tiny Chanhudaro—under seven hectares wide—excavators hunt for mess: raw stone lumps, misfired chips, stone drills, and broken roughouts."
+        },
+        {
+          "id": "c12-bb-l1-b2",
+          "kind": "story-beat",
+          "heading": "Baking Yellow Stone Into Red Carnelian",
+          "body": "Craftspeople baked pale yellowish chalcedony pebbles in kilns until heat turned them deep red Carnelian. Next, tiny stone drills bored holes across long cylinder beads, while traders weighed finished lots on dark banded Chert cubes at coastal Lothal.",
+          "glossaryTerms": ["Carnelian", "Chert", "Lothal"],
+          "audioNarration": "Craftspeople baked pale yellowish chalcedony pebbles in kilns until heat turned them deep red Carnelian. Next, tiny stone drills bored holes across long cylinder beads, while traders weighed finished lots on dark banded Chert cubes at coastal Lothal."
+        },
+        {
+          "id": "c12-bb-l1-lens1",
+          "kind": "artifact-lens",
+          "title": "Inspect Lothal's Tidal Dockyard & Sealing Warehouse",
+          "plateId": "lothal-dockyard-plan",
+          "intro": "Tap the tidal basin and warehouse plinths to see how Gujarat carnelian workshops linked to maritime lanes.",
+          "pins": [
+            {
+              "id": "pin-c12-dock",
+              "x": 360,
+              "y": 280,
+              "label": "Tidal Dock Basin",
+              "insight": "A 214 m kiln-fired brick basin connected to the Bhogavo channel let boats load carnelian and timber near Bharuch agate mines.",
+              "examNote": "Lothal sat near Ratanpur (Bharuch) carnelian sources; Chanhudaro specialised in bead drilling."
+            },
+            {
+              "id": "pin-c12-warehouse",
+              "x": 195,
+              "y": 210,
+              "label": "Clay Sealing Archive",
+              "insight": "Burnt clay sealings recovered inside the 12-plinth warehouse preserved impressions from distant Indus cities—proving sealed cargo arrived intact.",
+              "examNote": "A broken clay sealing immediately warned recipients if a bale was tampered with en route."
+            }
+          ]
+        },
+        {
+          "id": "c12-bb-l1-map1",
+          "kind": "map-story",
+          "title": "Procurement Outposts: Shortughai to Nageshwar",
+          "basemap": "world-trade-routes",
+          "intro": "Explore how Harappans founded specialist settlements directly beside distant lapis lazuli, shell, and carnelian deposits.",
+          "layers": [
+            {
+              "id": "procurement-sites",
+              "label": "Craft & Mine Hubs",
+              "caption": "Shortughai tapped Badakhshan lapis; Nageshwar cut marine shell; Lothal and Chanhudaro drilled carnelian.",
+              "showRivers": true,
+              "showPoints": true,
+              "showRoutes": false
+            },
+            {
+              "id": "shortughai-caravan",
+              "label": "Overland Lapis Route",
+              "caption": "Caravans hauled blue lapis lazuli across Hindu Kush passes down to the Indus plains.",
+              "showRivers": true,
+              "showPoints": true,
+              "showRoutes": true
+            }
+          ],
+          "points": [
+            {
+              "id": "mp-c12-shortughai",
+              "name": "Shortughai",
+              "lat": 37.33,
+              "lon": 69.51,
+              "category": "trade_hub",
+              "era": "Mature Harappan",
+              "year": -2300,
+              "description": "Harappan outpost in northern Afghanistan situated near Badakhshan lapis lazuli mines along the Oxus (Amu Darya) basin.",
+              "significance": "Proves deliberate long-distance Harappan procurement colonies."
+            },
+            {
+              "id": "mp-c12-chanhudaro",
+              "name": "Chanhudaro",
+              "lat": 26.1833,
+              "lon": 68.3167,
+              "category": "settlement",
+              "era": "Mature Harappan",
+              "year": -2350,
+              "description": "Tiny (<7 ha) specialised craft settlement devoted to carnelian bead-drilling, shell-working, metal-craft, and seal manufacture."
+            },
+            {
+              "id": "mp-c12-nageshwar",
+              "name": "Nageshwar",
+              "lat": 22.3333,
+              "lon": 69.05,
+              "category": "port",
+              "era": "Mature Harappan",
+              "year": -2350,
+              "description": "Coastal settlement on the Gulf of Kachchh tip specialising in cutting shell bangles, ladles, and inlay pieces for inland cities."
+            },
+            {
+              "id": "mp-c12-lothal",
+              "name": "Lothal",
+              "lat": 22.5214,
+              "lon": 72.2494,
+              "category": "port",
+              "era": "Mature Harappan",
+              "year": -2200,
+              "description": "Gujarat port linking Ratanpur carnelian deposits and baked-brick dockyard shipping to Persian Gulf trade.",
+              "plateId": "lothal-dockyard-plan"
+            }
+          ],
+          "routes": [
+            {
+              "id": "rt-c12-shortughai-overland",
+              "name": "Shortughai Lapis Lazuli Overland Corridor",
+              "kind": "overland",
+              "coordinates": [
+                [69.51, 37.33],
+                [71.5, 34.0],
+                [72.865, 30.631],
+                [68.1389, 27.3242]
+              ],
+              "era": "c. 2500–1900 BCE",
+              "commodities": ["Lapis Lazuli", "Tin", "Steatite"],
+              "description": "Trans-Hindu Kush caravan route linking Badakhshan mines to Indus urban workshops."
+            }
+          ]
+        },
+        {
+          "id": "c12-bb-l1-voice1",
+          "kind": "primary-voice",
+          "speaker": "Chanhudaro & Lothal Craft Debitage Record",
+          "dateLabel": "c. 2400–1900 BCE",
+          "originalQuote": "Excavated bead floors yield raw agate nodules, broken roughouts, grooved grinding stones, and microscopic stone drill bits concentrated inside workshops.",
+          "plainEnglish": "Unfinished mistakes and leftover chips pin down exact factory rooms far better than finished jewellery.",
+          "whyItMatters": "Debitage analysis lets archaeologists map specialised manufacturing towns across Sindh and Gujarat without written guild registers."
+        },
+        {
+          "id": "c12-bb-l1-qc1",
+          "kind": "quick-check",
+          "question": "Which raw-material-to-source pairing is INCORRECT for Mature Harappan procurement?",
+          "options": [
+            "Lapis lazuli — Khetri (Rajasthan)",
+            "Shell bangles — Nageshwar & Balakot",
+            "Copper — Khetri (Rajasthan) & Oman (Magan)"
+          ],
+          "answer": "Lapis lazuli — Khetri (Rajasthan)",
+          "encouragingFeedback": "Well caught! Khetri supplied copper (Ganeshwar–Jodhpura zone), while lapis lazuli came from Shortughai in northern Afghanistan.",
+          "examPrecisionNote": "CUET 314 Matrix: Shortughai = lapis lazuli; Nageshwar/Balakot = shell; Bharuch/Lothal = carnelian; South India = gold; Khetri & Magan = copper."
+        }
+      ],
+      "retentionPrompt": "Reconstruct the Chanhudaro workshop report and link Harappan resource outposts.",
+      "retentionCards": [
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c12-bb-bf-02"
+        },
+        {
+          "type": "domino-chain",
+          "cardId": "c12-bb-dc-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c12-bb-l1-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Waste flakes, roughouts, and stone drills (debitage) identify craft production centres at Chanhudaro and Lothal.",
+          "Harappans established procurement colonies near raw sources: Shortughai for lapis lazuli and Nageshwar for coastal shell.",
+          "Unmarked cubical Chert weights scaled binary (1, 2, 4, 8, 16, 32...) up to 12,800, then in decimal multiples."
+        ],
+        "examPrecisionNote": "CUET / UPSC Key: Distinguish Khetri (copper, Ganeshwar-Jodhpura pottery) from Shortughai (Afghanistan lapis lazuli) and Ratanpur/Bharuch (carnelian)."
+      }
+    },
+    {
+      "id": "c12-bb-lesson-2",
+      "chapterId": "c12-t01-bricks-beads-bones",
+      "grade": 12,
+      "slug": "bricks-beads-and-bones",
+      "lessonIndex": 2,
+      "kind": "concept",
+      "title": "Nickel in Copper & Ships to Meluhha",
+      "subtitle": "Corroborating Gulf sea trade and weighing three competing models of Harappan rule",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "c. 2400–1900 BCE",
+        "region": "Lothal, Oman (Magan), Bahrain (Dilmun) & Ur",
+        "yearsAgoLabel": "About 4,300 years ago",
+        "hookQuestion": "How can a speck of nickel inside an old copper axe prove an ocean voyage?"
+      },
+      "blocks": [
+        {
+          "id": "c12-bb-l2-b1",
+          "kind": "story-beat",
+          "heading": "Chemical Fingerprints Across the Sea",
+          "body": "Chemical lab tests found matching nickel traces inside both Harappan copper tools and mines in Oman—known to Iraqi scribes as Magan. Thick Harappan jars coated with black clay against sea seepage also turned up in Oman, proving boats sailed between Meluhha and Dilmun.",
+          "glossaryTerms": ["Magan", "Meluhha", "Dilmun"],
+          "audioNarration": "Chemical lab tests found matching nickel traces inside both Harappan copper tools and mines in Oman—known to Iraqi scribes as Magan. Thick Harappan jars coated with black clay against sea seepage also turned up in Oman, proving boats sailed between Meluhha and Dilmun."
+        },
+        {
+          "id": "c12-bb-l2-b2",
+          "kind": "story-beat",
+          "heading": "Unreadable Script, Unsettled Rulers",
+          "body": "Short Steatite seal lines were written right-to-left, shown by wider spacing on the right margin. Yet because nobody can read the script—and no royal palaces survive—scholars reject simple ‘Priest-King’ myths and debate three models: no kings, regional rulers, or one unified state.",
+          "glossaryTerms": ["Steatite"],
+          "audioNarration": "Short Steatite seal lines were written right-to-left, shown by wider spacing on the right margin. Yet because nobody can read the script—and no royal palaces survive—scholars reject simple ‘Priest-King’ myths and debate three models: no kings, regional rulers, or one unified state."
+        },
+        {
+          "id": "c12-bb-l2-lens1",
+          "kind": "artifact-lens",
+          "title": "Decode the Mohenjo-daro Steatite Seal & Chert Weights",
+          "plateId": "harappan-unicorn-seal",
+          "intro": "Examine the sign spacing and weight precision that linked Indus workshops to Persian Gulf ports.",
+          "pins": [
+            {
+              "id": "pin-c12-r2l",
+              "x": 400,
+              "y": 135,
+              "label": "Right-to-Left Script Clue",
+              "insight": "Engravers started on the right with wide spacing and cramped signs on the left when space ran low—proving right-to-left direction.",
+              "examNote": "Roughly 375–400 distinct Indus signs exist; longest inscriptions rarely exceed 26 signs."
+            },
+            {
+              "id": "pin-c12-weights",
+              "x": 605,
+              "y": 415,
+              "label": "Binary-Decimal Chert Cubes",
+              "insight": "Uniform cubical chert weights ensured merchants at Lothal, Mohenjo-daro, and Dilmun trusted every carnelian or gold trade.",
+              "examNote": "Standardised bricks and weights prove high coordination even without surviving royal inscriptions."
+            }
+          ]
+        },
+        {
+          "id": "c12-bb-l2-map1",
+          "kind": "map-story",
+          "title": "Meluhha–Magan–Dilmun–Ur Sea Corridor",
+          "basemap": "world-trade-routes",
+          "intro": "Trace the maritime corridor corroborated by Akkadian tablets, Omani copper ores, and Harappan seals found in Ur.",
+          "layers": [
+            {
+              "id": "gulf-stops",
+              "label": "Gulf Entrepots",
+              "caption": "Oman (Magan) supplied copper; Bahrain (Dilmun) linked Gulf shippers to Ur.",
+              "showRivers": true,
+              "showPoints": true,
+              "showRoutes": false
+            },
+            {
+              "id": "gulf-corridor",
+              "label": "Maritime Route",
+              "caption": "Planked sea vessels carried carnelian, ivory, and black-slipped storage jars across the Arabian Sea.",
+              "showRivers": true,
+              "showPoints": true,
+              "showRoutes": true
+            }
+          ],
+          "points": [
+            {
+              "id": "mp-c12-lothal",
+              "name": "Lothal",
+              "lat": 22.5214,
+              "lon": 72.2494,
+              "category": "port",
+              "era": "Mature Harappan",
+              "year": -2200,
+              "description": "Gujarat port linking Ratanpur carnelian deposits and baked-brick dockyard shipping to Persian Gulf trade.",
+              "plateId": "lothal-dockyard-plan"
+            },
+            {
+              "id": "mp-c12-magan-oman",
+              "name": "Magan (Oman Peninsula)",
+              "lat": 23.61,
+              "lon": 58.54,
+              "category": "trade_hub",
+              "era": "Bronze Age",
+              "year": -2300,
+              "description": "Copper-rich peninsula sharing nickel trace signatures with Harappan bronzes and yielding Harappan black-slipped storage jars."
+            },
+            {
+              "id": "mp-c12-ur-mesopotamia",
+              "name": "Ur (Southern Mesopotamia)",
+              "lat": 30.9628,
+              "lon": 46.1031,
+              "category": "trade_hub",
+              "era": "Akkadian / Ur III",
+              "year": -2250,
+              "description": "Mesopotamian port city yielding Harappan-style seals, etched carnelian beads, and cuneiform tablets naming Meluhha.",
+              "plateId": "uruk-cuneiform-tablet"
+            }
+          ],
+          "routes": [
+            {
+              "id": "rt-c12-meluhha-gulf",
+              "name": "Meluhha – Magan – Dilmun – Ur Maritime Corridor",
+              "kind": "maritime",
+              "coordinates": [
+                [72.2494, 22.5214],
+                [69.05, 22.3333],
+                [58.54, 23.61],
+                [50.5577, 26.2285],
+                [46.1031, 30.9628]
+              ],
+              "era": "c. 2500–1900 BCE",
+              "commodities": ["Carnelian", "Lapis Lazuli", "Omani Copper", "Ivory", "Timber"],
+              "description": "Bronze Age Gulf maritime network documented in Mesopotamian cuneiform and Harappan sealings."
+            }
+          ]
+        },
+        {
+          "id": "c12-bb-l2-qc1",
+          "kind": "quick-check",
+          "question": "Why do modern historians treat the Mohenjo-daro 'Priest-King' label cautiously?",
+          "options": [
+            "Harappan script remains undeciphered and no palaces or royal tombs survive, leaving rulership open to three competing hypotheses",
+            "The stone statue was carved during the 1924 excavation as a souvenir",
+            "Mesopotamian cuneiform tablets list twenty-four Harappan emperors by name"
+          ],
+          "answer": "Harappan script remains undeciphered and no palaces or royal tombs survive, leaving rulership open to three competing hypotheses",
+          "encouragingFeedback": "Sound historical judgement! Refusing to over-claim beyond material evidence is core UPSC/CUET method.",
+          "examPrecisionNote": "Three open governance hypotheses in NCERT Class 12: (1) egalitarian society without rulers, (2) separate regional kings, (3) a single integrated state."
+        }
+      ],
+      "retentionPrompt": "X-ray the Meluhha seal, sync 2400 BCE Gulf trade, and test governance evidence.",
+      "retentionCards": [
+        {
+          "type": "artifact-xray",
+          "cardId": "src-c12-meluhha-seal"
+        },
+        {
+          "type": "meanwhile-world",
+          "cardId": "c12-bb-mw-01"
+        },
+        {
+          "type": "bias-decoder",
+          "cardId": "corr-c12-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c12-bb-l2-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Nickel trace elements in Omani copper and Harappan black-slipped jars in Oman corroborate cuneiform texts about Magan and Meluhha.",
+          "Harappan script (c. 375–400 signs, written right-to-left) remains undeciphered because no bilingual Rosetta-style text exists.",
+          "Lack of palaces or lavish royal tombs leaves three competing theories of Harappan authority open."
+        ],
+        "examPrecisionNote": "UPSC Prelims Nuance: Harappan seals found in dated Mesopotamian strata provided the vital synchronism to date Indus cities."
+      }
+    },
+    {
+      "id": "c12-bb-lesson-3",
+      "chapterId": "c12-t01-bricks-beads-bones",
+      "grade": 12,
+      "slug": "bricks-beads-and-bones",
+      "lessonIndex": 3,
+      "kind": "synthesis",
+      "title": "Synthesis Lab: Digging Layers, Fixing History",
+      "subtitle": "From Cunningham's 1875 puzzle to Wheeler's stratigraphy and post-1900 BCE transformations",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1875–1944 CE & c. 1900 BCE",
+        "region": "Harappa, Mohenjo-daro & Dholavira",
+        "yearsAgoLabel": "From 4,000 years ago to modern digs",
+        "hookQuestion": "Why did digging straight flat slices mix up 500 years of Harappan history?"
+      },
+      "blocks": [
+        {
+          "id": "c12-bb-l3-b1",
+          "kind": "story-beat",
+          "heading": "How Excavation Learned to Read Time",
+          "body": "In 1875, Alexander Cunningham misdated a Harappan seal because his timeline started around 600 BCE. John Marshall announced the Bronze Age city in 1924, yet dug flat horizontal levels that jumbled eras together. In 1944, R.E.M. Wheeler introduced vertical Stratigraphy—digging natural soil layers.",
+          "glossaryTerms": ["Stratigraphy"],
+          "audioNarration": "In 1875, Alexander Cunningham misdated a Harappan seal because his timeline started around 600 BCE. John Marshall announced the Bronze Age city in 1924, yet dug flat horizontal levels that jumbled eras together. In 1944, R.E.M. Wheeler introduced vertical Stratigraphy—digging natural soil layers."
+        },
+        {
+          "id": "c12-bb-l3-b2",
+          "kind": "story-beat",
+          "heading": "Transformation, Not Sudden Massacre",
+          "body": "After 1900 BCE, seals, script, and Chert weights faded as cities shrank into rural Late Harappan cultures. Wheeler once blamed a violent invasion over sixteen skeletons in Mohenjo-daro’s upper layers—until George Dales proved those bones lacked war trauma and belonged to differing contexts.",
+          "glossaryTerms": ["Chert", "Stratigraphy"],
+          "audioNarration": "After 1900 BCE, seals, script, and Chert weights faded as cities shrank into rural Late Harappan cultures. Wheeler once blamed a violent invasion over sixteen skeletons in Mohenjo-daro’s upper layers—until George Dales proved those bones lacked war trauma and belonged to differing contexts."
+        },
+        {
+          "id": "c12-bb-l3-voice1",
+          "kind": "primary-voice",
+          "speaker": "Dholavira Stratigraphic Sequence Report",
+          "dateLabel": "c. 2650–1900 BCE",
+          "originalQuote": "Dholavira's seven-stage cultural sequence documents the arc from Early settlement through Mature urban zenith to Late Harappan contraction across natural soil strata.",
+          "plainEnglish": "Following actual earth layers instead of ruler-measured depths reveals how one city rose, thrived, and slowly adapted.",
+          "whyItMatters": "Stratigraphy separates relative age cleanly, while radiocarbon dating anchors those strata in calendar years."
+        },
+        {
+          "id": "c12-bb-l3-flow1",
+          "kind": "cause-flow",
+          "title": "How Harappan Historiography Corrected Itself",
+          "steps": [
+            {
+              "stage": "Cause",
+              "label": "1875–1924: Text-Bound Blind Spot",
+              "detail": "Cunningham missed Bronze Age antiquity until Sahni, Banerji, and Marshall (1924) proved Harappa matched Mesopotamia."
+            },
+            {
+              "stage": "Turning Point",
+              "label": "1944: Wheeler's Stratigraphy",
+              "detail": "Digging along natural soil layers stopped horizontal level-mixing across centuries of occupation."
+            },
+            {
+              "stage": "Outcome",
+              "label": "Post-1960s: Multi-Factor Decline",
+              "detail": "George Dales overturned Wheeler's invasion myth, pointing instead to river shifts, climate stress, and urban devolution."
+            }
+          ]
+        },
+        {
+          "id": "c12-bb-l3-qc1",
+          "kind": "quick-check",
+          "question": "Why did R.E.M. Wheeler’s 1944 stratigraphic method solve a major flaw in John Marshall’s 1920s digs?",
+          "options": [
+            "Following natural soil strata kept artifacts from different centuries separate, whereas Marshall's uniform horizontal cuts mixed layers",
+            "Wheeler excavated only along riverbanks without touching mud-brick walls",
+            "Marshall refused to publish any photographs of Mohenjo-daro"
+          ],
+          "answer": "Following natural soil strata kept artifacts from different centuries separate, whereas Marshall's uniform horizontal cuts mixed layers",
+          "encouragingFeedback": "Exact methodological precision! Soil mounds rise and slope unevenly, so flat ruler depths blur chronology.",
+          "examPrecisionNote": "Historiographical Milestone Order: Cunningham (1875) → Marshall (1924) → Wheeler (1944) → George Dales's re-evaluation (1964)."
+        }
+      ],
+      "retentionPrompt": "Catch a field-method glitch, order the excavation timeline, and decide like an ASI director.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c12-bb-tg-01"
+        },
+        {
+          "type": "stratigraphy-dig",
+          "cardId": "strata-01"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c12-bb-dil-01"
+        },
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c12-bb-dil-03"
+        }
+      ],
+      "takeaway": {
+        "id": "c12-bb-l3-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Archaeological discovery evolved from Cunningham's 1875 confusion to Marshall's 1924 announcement and Wheeler's 1944 Stratigraphy.",
+          "George Dales's skeletal review debunked single-invasion myths, framing post-1900 BCE shifts as gradual ecological and urban change.",
+          "Cross-dating seals in Mesopotamia plus trace-metal chemistry turned silent bricks and beads into dated history."
+        ],
+        "examPrecisionNote": "Cross-Chapter Link: Review urban drainage basics in Class 6 and compare Mesopotamian writing archives in Class 11 (Writing and City Life)."
+      }
+    }
+  ]
+}

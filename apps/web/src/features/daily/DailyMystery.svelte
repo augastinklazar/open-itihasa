@@ -33,6 +33,14 @@
   import type { Component } from 'svelte';
   import TopoMapCanvas from '../../ui/TopoMapCanvas.svelte';
 
+  const CLUE_STEPS = [
+    { step: 1, label: 'Plate' },
+    { step: 2, label: 'Map' },
+    { step: 3, label: 'Source' },
+    { step: 4, label: 'Era' },
+    { step: 5, label: 'Site' },
+  ] as const;
+
   const ERA_BANDS = [
     { id: 'bronze', label: 'Bronze Age Urbanism (c. 3500–1900 BCE)', min: -4000, max: -1500 },
     { id: 'early-historic', label: 'Empires, Epigraphy & Stupas (c. 600 BCE–300 CE)', min: -1499, max: 600 },
@@ -318,20 +326,38 @@
     <div class="mystery-grid">
       <div class="clues-column">
         <div class="clue-bar folio-card">
-          <div class="clue-status">
-            <strong>Clues Revealed: {revealedClues} / 5</strong>
-            <span class="score-pill">{solved ? `Scored ${earnedPoints}/500` : `Potential: ${potentialPoints} pts`}</span>
+          <div class="clue-bar-top">
+            <div class="clue-status">
+              <strong>Clues Revealed: {revealedClues} / 5</strong>
+              <span class="score-pill">{solved ? `Scored ${earnedPoints}/500` : `Potential: ${potentialPoints} pts`}</span>
+            </div>
+
+            {#if !solved && revealedClues < 5}
+              <button type="button" class="btn-secondary" onclick={revealNextClue}>
+                Reveal Clue {revealedClues + 1} (−80 pts)
+              </button>
+            {/if}
           </div>
 
-          {#if !solved && revealedClues < 5}
-            <button type="button" class="btn-secondary" onclick={revealNextClue}>
-              Reveal Clue {revealedClues + 1} (−80 pts)
-            </button>
-          {/if}
+          <ol class="clue-pips" aria-label="Clue progression">
+            {#each CLUE_STEPS as item (item.step)}
+              {@const revealed = item.step <= revealedClues}
+              {@const current = item.step === revealedClues}
+              <li
+                class="clue-pip"
+                class:is-revealed={revealed}
+                class:is-current={current}
+                aria-current={current ? 'step' : undefined}
+              >
+                <span class="pip-num">{item.step}</span>
+                <span class="pip-label">{item.label}</span>
+              </li>
+            {/each}
+          </ol>
         </div>
 
         <!-- Clue 1: Blurred SVG Plate -->
-        <article class="folio-card clue-card">
+        <article class="folio-card clue-card reveal-up">
           <div class="clue-title-row">
             <span class="brass-badge">Clue 1 · Visual Plate</span>
             {#if !solved}
@@ -350,7 +376,7 @@
 
         <!-- Clue 2: Regional Heat-Ring on TopoMapCanvas -->
         {#if revealedClues >= 2}
-          <article class="folio-card clue-card">
+          <article class="folio-card clue-card reveal-up">
             <div class="clue-title-row">
               <span class="brass-badge">Clue 2 · Regional Heat-Ring</span>
               <span class="muted-note">Probable provenance radius</span>
@@ -370,7 +396,7 @@
 
         <!-- Clue 3: Primary Source Hint -->
         {#if revealedClues >= 3}
-          <article class="folio-card clue-card">
+          <article class="folio-card clue-card reveal-up">
             <span class="brass-badge">Clue 3 · Primary Source Clue</span>
             <p class="clue-copy">{puzzle.hints[0] ?? puzzle.title}</p>
           </article>
@@ -378,7 +404,7 @@
 
         <!-- Clue 4: Century Band & Region -->
         {#if revealedClues >= 4}
-          <article class="folio-card clue-card">
+          <article class="folio-card clue-card reveal-up">
             <span class="brass-badge">Clue 4 · Century Band & Region</span>
             <p class="clue-copy"><strong>{puzzle.eraLabel}</strong> — {puzzle.region}</p>
           </article>
@@ -386,7 +412,7 @@
 
         <!-- Clue 5: Key Site / Figure Hint -->
         {#if revealedClues >= 5}
-          <article class="folio-card clue-card">
+          <article class="folio-card clue-card reveal-up">
             <span class="brass-badge">Clue 5 · Key Site & Context</span>
             <p class="clue-copy">{puzzle.hints[1] ?? puzzle.hints[2] ?? puzzle.title}</p>
           </article>
@@ -591,14 +617,24 @@
     display: grid;
     gap: 0.9rem;
     min-width: 0;
+    max-width: 100%;
   }
 
   .clue-bar {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .clue-bar-top {
     display: flex;
     justify-content: space-between;
     align-items: center;
     flex-wrap: wrap;
     gap: 0.65rem;
+    min-width: 0;
   }
 
   .clue-status {
@@ -609,9 +645,75 @@
   }
 
   .score-pill {
-    font-size: 0.85rem;
-    font-weight: 800;
+    font-family: var(--font-mono);
+    font-size: 0.82rem;
+    font-weight: 700;
     color: var(--brand-indigo);
+  }
+
+  .clue-pips {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 0.38rem;
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .clue-pip {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.28rem;
+    min-width: 0;
+    padding: 0.34rem 0.25rem;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border-manuscript);
+    background-color: var(--bg-folio);
+    color: var(--ink-muted);
+    font-size: 0.72rem;
+    font-weight: 700;
+    transition: background-color var(--transition-fast), border-color var(--transition-fast),
+      color var(--transition-fast);
+  }
+
+  .clue-pip.is-revealed {
+    background-color: var(--bg-elevated);
+    border-color: var(--border-brass);
+    color: var(--ink-primary);
+  }
+
+  .clue-pip.is-current {
+    background-color: var(--brand-indigo);
+    border-color: var(--brand-indigo-deep);
+    color: #ffffff;
+  }
+
+  :global([data-theme='high-contrast']) .clue-pip.is-current {
+    color: #0b0f14;
+  }
+
+  .pip-num {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    font-weight: 700;
+  }
+
+  .pip-label {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  @media (max-width: 440px) {
+    .clue-pip {
+      flex-direction: column;
+      gap: 0.1rem;
+      padding: 0.3rem 0.15rem;
+      font-size: 0.66rem;
+    }
   }
 
   .clue-card {
@@ -674,6 +776,8 @@
     padding: 0;
     display: grid;
     gap: 0.45rem;
+    min-width: 0;
+    max-width: 100%;
   }
 
   .guess-fieldset legend {
@@ -687,6 +791,7 @@
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 0.5rem;
+    min-width: 0;
   }
 
   @media (max-width: 520px) {
@@ -698,10 +803,13 @@
   .era-stack {
     display: grid;
     gap: 0.45rem;
+    min-width: 0;
   }
 
   .guess-chip {
     min-height: var(--touch-target);
+    min-width: 0;
+    max-width: 100%;
     padding: 0.5rem 0.75rem;
     border-radius: var(--radius-md);
     border: 1px solid var(--border-manuscript);
@@ -711,6 +819,17 @@
     font-weight: 600;
     font-size: 0.88rem;
     cursor: pointer;
+    overflow-wrap: anywhere;
+    transition: border-color var(--transition-fast), background-color var(--transition-fast),
+      transform 140ms var(--ease-out-quint);
+  }
+
+  .guess-chip:not(:disabled):hover {
+    border-color: var(--border-brass);
+  }
+
+  .guess-chip:not(:disabled):active {
+    transform: scale(0.97);
   }
 
   .guess-chip.is-chosen {

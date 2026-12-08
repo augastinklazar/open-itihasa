@@ -4,6 +4,7 @@
   interface Props {
     variant?: 'folio' | 'elevated' | 'advisory';
     padding?: 'sm' | 'md' | 'lg';
+    interactive?: boolean;
     class?: string;
     children?: Snippet;
   }
@@ -11,12 +12,15 @@
   let {
     variant = 'folio',
     padding = 'md',
+    interactive = false,
     class: className = '',
     children,
   }: Props = $props();
 </script>
 
-<div class="oi-card oi-card-{variant} oi-card-pad-{padding} {className}">
+<div
+  class="oi-card oi-card-{variant} oi-card-pad-{padding} {interactive ? 'oi-card-interactive' : ''} {className}"
+>
   {@render children?.()}
 </div>
 
@@ -24,12 +28,14 @@
   .oi-card {
     border-radius: var(--radius-md);
     color: var(--ink-primary);
+    transition: transform 160ms var(--ease-out-quint), box-shadow 220ms var(--ease-out-quint),
+      border-color 180ms var(--ease-out-quint);
   }
 
   .oi-card-folio {
     background-color: var(--bg-card);
     border: 1px solid var(--border-manuscript);
-    border-inline-start: 4px solid var(--accent-brass);
+    border-inline-start: 3px solid var(--accent-brass);
     box-shadow: var(--shadow-folio);
   }
 
@@ -42,7 +48,16 @@
   .oi-card-advisory {
     background-color: var(--bg-folio);
     border: 1px solid var(--accent-terracotta);
-    border-inline-start: 5px solid var(--accent-terracotta);
+    border-inline-start: 4px solid var(--accent-terracotta);
+  }
+
+  .oi-card-interactive:hover {
+    border-color: var(--border-brass);
+    box-shadow: var(--shadow-card);
+  }
+
+  .oi-card-interactive:active {
+    transform: scale(0.97);
   }
 
   .oi-card-pad-sm {

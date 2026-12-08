@@ -1,0 +1,669 @@
+{
+  "chapterId": "c7-p1-ch05-rise-of-empires",
+  "version": "2026-27.3",
+  "crossChapterLinks": [
+    {
+      "chapterId": "c6-ch06-beginnings-civilisation",
+      "grade": 6,
+      "slug": "beginnings-of-indian-civilisation",
+      "title": "The Beginnings of Indian Civilisation",
+      "relation": "Contrasts Harappan Bronze Age city standards with Magadha's iron-age river empire."
+    },
+    {
+      "chapterId": "c8-p1-ch03-rise-of-marathas",
+      "grade": 8,
+      "slug": "rise-of-the-marathas",
+      "title": "The Rise of the Marathas",
+      "relation": "Compares Magadha's central river-highway state with Maratha decentralised hill-fort Swarajya."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c7-lesson-0",
+      "chapterId": "c7-p1-ch05-rise-of-empires",
+      "grade": 7,
+      "slug": "rise-of-empires",
+      "lessonIndex": 0,
+      "kind": "concept",
+      "title": "Iron Ploughs & River Highways",
+      "subtitle": "How sticky mud, forest elephants, and silver coins built Magadha",
+      "durationMin": 5,
+      "anchor": {
+        "eraLabel": "c. 600–321 BCE",
+        "region": "Middle Ganga Basin (Bihar & Jharkhand)",
+        "yearsAgoLabel": "About 2,500 years ago",
+        "hookQuestion": "How did one river kingdom outgrow fifteen rivals across northern India?"
+      },
+      "blocks": [
+        {
+          "id": "c7-l0-b1",
+          "kind": "story-beat",
+          "heading": "Why Wooden Ploughs Broke",
+          "body": "Picture sixteen rival kingdoms competing across northern India 2,500 years ago. Farming the eastern plains sounded easy, until you tried digging heavy, sticky river mud with a wooden blade. One kingdom sat right next to dark iron hills and thick elephant forests, changing everything.",
+          "glossaryTerms": [],
+          "audioNarration": "Picture sixteen rival kingdoms competing across northern India 2,500 years ago. Farming the eastern plains sounded easy, until you tried digging heavy, sticky river mud with a wooden blade. One kingdom sat right next to dark iron hills and thick elephant forests, changing everything."
+        },
+        {
+          "id": "c7-l0-b2",
+          "kind": "story-beat",
+          "heading": "Magadha's Triple Advantage",
+          "body": "That rising state was Magadha, one of the sixteen Mahajanapada realms. Iron ore from nearby Singhbhum forged deep ploughshares that sliced rich river Alluvium, growing surplus rice. Soon, merchants swapped clumsy grain sacks for stamped silver coins called Karshapana.",
+          "glossaryTerms": ["Magadha", "Mahajanapada", "Alluvium", "Karshapana"],
+          "audioNarration": "That rising state was Magadha, one of the sixteen Mahajanapada realms. Iron ore from nearby Singhbhum forged deep ploughshares that sliced rich river Alluvium, growing surplus rice. Soon, merchants swapped clumsy grain sacks for stamped silver coins called Karshapana."
+        },
+        {
+          "id": "c7-l0-lens1",
+          "kind": "artifact-lens",
+          "title": "Inspect Magadha's Three Engines of Power",
+          "plateId": "magadha-iron-ganga",
+          "intro": "Tap three pins on this archival study to connect Singhbhum iron, silver punch-marks, and Ganga cargo boats.",
+          "pins": [
+            {
+              "id": "pin-c7-karshapana",
+              "x": 200,
+              "y": 195,
+              "label": "Five-Punch Silver Karshapana",
+              "insight": "Uniform 32-ratti silver pieces stamped with sun and geometric marks let officials collect taxes without re-weighing silver.",
+              "examNote": "Punch-marked karshapanas (c. 5th–3rd c. BCE) were cut silver sheets, not cast portrait coins."
+            },
+            {
+              "id": "pin-c7-plough",
+              "x": 430,
+              "y": 335,
+              "label": "Singhbhum Iron Ploughshare",
+              "insight": "Socketed iron tips broke dense Ganga clay, boosting rice harvests enough to feed full-time soldiers and builders.",
+              "examNote": "Southern Bihar and Jharkhand haematite ores supplied both agricultural tools and weapons."
+            },
+            {
+              "id": "pin-c7-barge",
+              "x": 625,
+              "y": 240,
+              "label": "Son–Ganga River Barge",
+              "insight": "Flat-bottomed wooden boats moved bulk grain, timber, and iron faster and cheaper than ox-carts on muddy roads.",
+              "examNote": "River transport lowered logistics costs across the Nanda and Mauryan plains."
+            }
+          ]
+        },
+        {
+          "id": "c7-l0-b3",
+          "kind": "story-beat",
+          "heading": "Moving the Capital to the Water",
+          "body": "Early kings sheltered behind five rocky hills at Rajagriha. Around 450 BCE, rulers moved down to Pataliputra, where the Son, Gandak, and Ganga rivers met. Boats passing this water-fort paid steady tolls, funding Nanda armies and war elephants.",
+          "glossaryTerms": ["Pataliputra"],
+          "audioNarration": "Early kings sheltered behind five rocky hills at Rajagriha. Around 450 BCE, rulers moved down to Pataliputra, where the Son, Gandak, and Ganga rivers met. Boats passing this water-fort paid steady tolls, funding Nanda armies and war elephants."
+        },
+        {
+          "id": "c7-l0-map1",
+          "kind": "map-story",
+          "title": "From Hill Fort to River Crossroads",
+          "basemap": "india-physical-relief",
+          "intro": "Toggle layers to see how Magadha linked southern iron hills to Ganga river highways and Pataliputra.",
+          "layers": [
+            {
+              "id": "c7-core-sites",
+              "label": "Iron & River Hubs",
+              "caption": "Singhbhum ore hills fed Rajagriha and Pataliputra at the Son–Ganga confluence.",
+              "showRivers": true,
+              "showRelief": true,
+              "showPoints": true,
+              "showRoutes": false
+            },
+            {
+              "id": "c7-iron-artery",
+              "label": "Resource Artery",
+              "caption": "Timber, iron blooms, and rice moved downstream from Jharkhand foothills into the Ganga.",
+              "showRivers": true,
+              "showRelief": true,
+              "showPoints": true,
+              "showRoutes": true
+            }
+          ],
+          "points": [
+            {
+              "id": "pt-rajagriha",
+              "name": "Rajagriha (Rajgir)",
+              "lat": 25.028,
+              "lon": 85.42,
+              "category": "capital",
+              "era": "Haryanka & Early Magadha",
+              "year": -500,
+              "description": "Early Magadhan capital ringed by five rocky hills and dry-stone fortification walls.",
+              "plateId": "magadha-iron-ganga",
+              "significance": "Protected early Magadha before expansion onto the open river plain."
+            },
+            {
+              "id": "pt-pataliputra",
+              "name": "Pataliputra (Patna)",
+              "lat": 25.6127,
+              "lon": 85.1589,
+              "category": "capital",
+              "era": "Nanda & Mauryan Empire",
+              "year": -321,
+              "description": "Riverine water-fortress built near the confluence of the Ganga, Son, and Gandak rivers.",
+              "isBoardMapPoint": true,
+              "boardPrompt": "Locate the Mauryan imperial capital at the Son-Ganga confluence.",
+              "plateId": "magadha-iron-ganga",
+              "significance": "Commanded middle Ganga shipping lanes and customs tolls."
+            },
+            {
+              "id": "pt-singhbhum",
+              "name": "Singhbhum Iron Belt",
+              "lat": 22.58,
+              "lon": 85.8,
+              "category": "trade_hub",
+              "era": "6th-3rd Century BCE",
+              "year": -450,
+              "description": "Rich haematite iron ore hills in southern Jharkhand feeding Magadhan smithies.",
+              "plateId": "magadha-iron-ganga",
+              "significance": "Supplied raw iron for ploughshares, axes, and weapons."
+            }
+          ],
+          "routes": [
+            {
+              "id": "route-son-ganga-iron",
+              "name": "Singhbhum-Pataliputra River & Ore Artery",
+              "kind": "riverine",
+              "coordinates": [
+                [85.8, 22.58],
+                [85.42, 25.028],
+                [85.1589, 25.6127],
+                [88.0, 24.85]
+              ],
+              "era": "c. 6th-3rd Century BCE",
+              "commodities": ["Iron blooms", "Timber", "Paddy rice", "Elephants"],
+              "description": "Resource spine moving iron ore and timber from Chota Nagpur foothills to Ganga river barges."
+            }
+          ]
+        },
+        {
+          "id": "c7-l0-qc1",
+          "kind": "quick-check",
+          "question": "Why did shifting Magadha's capital from Rajagriha to Pataliputra multiply state revenue?",
+          "options": [
+            "Pataliputra sat where three rivers met, letting officials tax cargo barges and move troops fast",
+            "Pataliputra stood on an ocean island far from all rival kingdoms",
+            "Rajagriha had no iron tools or forest timber anywhere nearby"
+          ],
+          "answer": "Pataliputra sat where three rivers met, letting officials tax cargo barges and move troops fast",
+          "encouragingFeedback": "Sharp thinking! Controlling the Ganga–Son–Gandak junction turned river trade into steady income.",
+          "examPrecisionNote": "Udayin shifted Magadha's capital to Pataliputra (jaladurga / water-fortress) in the 5th century BCE."
+        },
+        {
+          "id": "c7-l0-qc2",
+          "kind": "quick-check",
+          "question": "How did Singhbhum iron ore help Magadha feed a large standing army?",
+          "options": [
+            "Iron ploughshares tilled heavy river clay, lifting rice surpluses to support non-farmers",
+            "Iron coins replaced every food crop across northern India",
+            "Iron shields prevented monsoon rains from flooding the Ganga"
+          ],
+          "answer": "Iron ploughshares tilled heavy river clay, lifting rice surpluses to support non-farmers",
+          "encouragingFeedback": "Exactly right! Better ploughs meant more grain per field, freeing workers to serve as soldiers and artisans.",
+          "examPrecisionNote": "Magadha combined fertile Ganga alluvium, Singhbhum haematite iron, and eastern elephant forests (hastivana)."
+        }
+      ],
+      "retentionPrompt": "Lock in Magadha's geography and catch a material anachronism.",
+      "retentionCards": [
+        {
+          "type": "domino-chain",
+          "cardId": "c7-dc-01"
+        },
+        {
+          "type": "time-glitch",
+          "cardId": "c7-tg-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c7-l0-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Singhbhum iron ploughshares unlocked heavy Ganga Alluvium harvests, feeding towns and armies.",
+          "Shifting the capital to Pataliputra turned the Ganga–Son confluence into a toll-collecting water fort.",
+          "Standardised silver Karshapana punch-marked coins sped up taxes and long-distance river trade."
+        ],
+        "examPrecisionNote": "NCERT / UPSC Key: Magadha rose through Rajagriha (Haryankas), Pataliputra (Udayin & Nandas), backed by iron ore, river fleets, and elephant forests."
+      }
+    },
+    {
+      "id": "c7-lesson-1",
+      "chapterId": "c7-p1-ch05-rise-of-empires",
+      "grade": 7,
+      "slug": "rise-of-empires",
+      "lessonIndex": 1,
+      "kind": "concept",
+      "title": "Running a Subcontinental Empire",
+      "subtitle": "Roads, spies, taxes, and provinces under Chandragupta Maurya",
+      "durationMin": 5,
+      "anchor": {
+        "eraLabel": "c. 321–268 BCE",
+        "region": "Taxila to Ujjayini and Pataliputra",
+        "yearsAgoLabel": "About 2,340 years ago",
+        "hookQuestion": "How do you govern from Afghanistan to Karnataka before telephones or fast trains exist?"
+      },
+      "blocks": [
+        {
+          "id": "c7-l1-b1",
+          "kind": "story-beat",
+          "heading": "From Kingdom to Empire",
+          "body": "Around 321 BCE, young Chandragupta Maurya toppled the unpopular Nanda dynasty and united the Indus and Ganga plains. Suddenly, one ruler in Pataliputra needed to govern snow passes, desert trade towns, and southern gold mines—without letting faraway governors break away.",
+          "glossaryTerms": ["Pataliputra"],
+          "audioNarration": "Around 321 BCE, young Chandragupta Maurya toppled the unpopular Nanda dynasty and united the Indus and Ganga plains. Suddenly, one ruler in Pataliputra needed to govern snow passes, desert trade towns, and southern gold mines—without letting faraway governors break away."
+        },
+        {
+          "id": "c7-l1-b2",
+          "kind": "story-beat",
+          "heading": "Blueprints for Statecraft",
+          "body": "A sharp Sanskrit manual called the Arthashastra, linked to Chandragupta's advisor Kautilya, shows how the empire held together. It maps royal mines, market weights, and secret reporters checking officials. Meanwhile, royal viceroys governed regional hubs like Taxila and Ujjayini along paved trunk roads.",
+          "glossaryTerms": ["Arthashastra"],
+          "audioNarration": "A sharp Sanskrit manual called the Arthashastra, linked to Chandragupta's advisor Kautilya, shows how the empire held together. It maps royal mines, market weights, and secret reporters checking officials. Meanwhile, royal viceroys governed regional hubs like Taxila and Ujjayini along paved trunk roads."
+        },
+        {
+          "id": "c7-l1-flow1",
+          "kind": "cause-flow",
+          "title": "How Mauryan Governance Scaled Up",
+          "steps": [
+            {
+              "stage": "Cause",
+              "label": "Vast, diverse territories",
+              "detail": "Mountains in Taxila, Malwa highways at Ujjayini, and Deccan mines could not be ruled directly from Bihar."
+            },
+            {
+              "stage": "Turning Point",
+              "label": "Four provinces + Uttarapatha road",
+              "detail": "Royal princes ran provincial capitals linked by rest-houses, mileage pillars, and paid couriers."
+            },
+            {
+              "stage": "Outcome",
+              "label": "Coordinated revenue & diplomacy",
+              "detail": "Uniform taxes, silver karshapanas, and foreign embassies—including Greek envoy Megasthenes—operated across regions."
+            }
+          ]
+        },
+        {
+          "id": "c7-l1-map1",
+          "kind": "map-story",
+          "title": "Imperial Trunk Roads & Provincial Seats",
+          "basemap": "india-physical-relief",
+          "intro": "Switch layers to trace the grand Uttarapatha highway linking Pataliputra to Taxila, Ujjayini, and coastal Kalinga.",
+          "layers": [
+            {
+              "id": "c7-provincial-hubs",
+              "label": "Provincial Capitals",
+              "caption": "Pataliputra anchored four distant hubs: Taxila, Ujjayini, Tosali, and southern Suvarnagiri.",
+              "showRivers": true,
+              "showRelief": true,
+              "showPoints": true,
+              "showRoutes": false
+            },
+            {
+              "id": "c7-uttarapatha-layer",
+              "label": "Uttarapatha Trunk Road",
+              "caption": "Caravans, diplomats, and royal couriers travelled smoothly from the Ganga delta to the Indus.",
+              "showRivers": true,
+              "showRelief": true,
+              "showPoints": true,
+              "showRoutes": true
+            }
+          ],
+          "points": [
+            {
+              "id": "pt-pataliputra",
+              "name": "Pataliputra (Patna)",
+              "lat": 25.6127,
+              "lon": 85.1589,
+              "category": "capital",
+              "era": "Nanda & Mauryan Empire",
+              "year": -321,
+              "description": "Imperial capital commanding Ganga shipping lanes and central treasury.",
+              "isBoardMapPoint": true,
+              "plateId": "magadha-iron-ganga",
+              "significance": "Heart of Mauryan administration."
+            },
+            {
+              "id": "pt-taxila",
+              "name": "Takshashila (Taxila)",
+              "lat": 33.7458,
+              "lon": 72.7875,
+              "category": "trade_hub",
+              "era": "Mauryan Empire",
+              "year": -300,
+              "description": "Northwestern provincial seat and scholarly hub linking the Uttarapatha road to Central Asia.",
+              "significance": "Guarded the Indus frontier and hosted Greek, Aramaic, and Prakrit exchanges."
+            },
+            {
+              "id": "pt-ujjayini",
+              "name": "Ujjayini (Ujjain)",
+              "lat": 23.1765,
+              "lon": 75.7885,
+              "category": "capital",
+              "era": "Mauryan Empire",
+              "year": -270,
+              "description": "Malwa provincial capital connecting the Ganga valley to western Arabian Sea ports.",
+              "plateId": "sanchi-torana",
+              "significance": "Hub of the Dakshinapatha highway and Ashoka's early viceroyalty."
+            },
+            {
+              "id": "pt-dhauli-tosali",
+              "name": "Dhauli / Tosali (Kalinga)",
+              "lat": 20.1922,
+              "lon": 85.8397,
+              "category": "inscription",
+              "era": "Mauryan Empire",
+              "year": -256,
+              "description": "Eastern provincial seat in coastal Odisha featuring Ashoka's Separate Rock Edicts.",
+              "isBoardMapPoint": true,
+              "plateId": "ashoka-rock-edict",
+              "significance": "Marks the administrative integration of Kalinga."
+            }
+          ],
+          "routes": [
+            {
+              "id": "route-uttarapatha",
+              "name": "Uttarapatha Trunk Highway",
+              "kind": "overland",
+              "coordinates": [
+                [85.1589, 25.6127],
+                [82.9739, 25.3176],
+                [78.0081, 27.1767],
+                [75.8573, 30.901],
+                [72.7875, 33.7458]
+              ],
+              "era": "c. 5th-3rd Century BCE",
+              "commodities": ["Silver karshapanas", "Horses", "Lapis lazuli", "Fine textiles"],
+              "description": "Northern grand trunk corridor linking Pataliputra across the Indo-Gangetic divide to Taxila."
+            }
+          ]
+        },
+        {
+          "id": "c7-l1-qc1",
+          "kind": "quick-check",
+          "question": "Why did Mauryan rulers station royal viceroys in cities like Taxila and Ujjayini instead of controlling every village directly from Pataliputra?",
+          "options": [
+            "Distance made direct rule impossible, so provincial hubs handled local roads, taxes, and trade",
+            "Pataliputra forbade provincial governors from using silver coins",
+            "Taxila and Ujjayini were uninhabited mountain peaks"
+          ],
+          "answer": "Distance made direct rule impossible, so provincial hubs handled local roads, taxes, and trade",
+          "encouragingFeedback": "Spot on! Provincial capitals kept distant borders responsive while trunk roads tied them back to the capital.",
+          "examPrecisionNote": "Mauryan provincial hubs: Takshashila (northwest), Ujjayini (west/Malwa), Tosali (east/Kalinga), and Suvarnagiri (south)."
+        },
+        {
+          "id": "c7-l1-qc2",
+          "kind": "quick-check",
+          "question": "Which historical text offers detailed rules on Mauryan-era mines, spies, market weights, and frontier diplomacy?",
+          "options": [
+            "Kautilya's Arthashastra",
+            "Ramachandrapant Amatya's Ajnapatra",
+            "Abdur Razzaq's Matla-us-Sadain"
+          ],
+          "answer": "Kautilya's Arthashastra",
+          "encouragingFeedback": "Great recall! The Arthashastra reads like an administrative operating manual for an early state.",
+          "examPrecisionNote": "Historians pair Kautilya's Arthashastra with Greek ambassador Megasthenes' Indika fragments to reconstruct Mauryan governance."
+        }
+      ],
+      "retentionPrompt": "Connect Chandragupta's empire to world history and inspect Mauryan commerce.",
+      "retentionCards": [
+        {
+          "type": "meanwhile-world",
+          "cardId": "c7-mw-01"
+        },
+        {
+          "type": "artifact-xray",
+          "cardId": "src-magadha-karshapana-iron"
+        }
+      ],
+      "takeaway": {
+        "id": "c7-l1-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Chandragupta Maurya (c. 321 BCE) united northern and peninsular corridors into India's first subcontinental empire.",
+          "Provincial capitals (Taxila, Ujjayini, Tosali, Suvarnagiri) and trunk roads balanced central oversight with regional control.",
+          "The Arthashastra and Megasthenes' Indika document salaried departments, mining monopolies, and courier networks."
+        ],
+        "examPrecisionNote": "CUET / UPSC Key: Megasthenes served as Seleucus Nicator's ambassador at Chandragupta's court in Pataliputra around 300 BCE."
+      }
+    },
+    {
+      "id": "c7-lesson-2",
+      "chapterId": "c7-p1-ch05-rise-of-empires",
+      "grade": 7,
+      "slug": "rise-of-empires",
+      "lessonIndex": 2,
+      "kind": "concept",
+      "title": "Kalinga, Ashoka & Stone Messages",
+      "subtitle": "Why an emperor traded battlefield glory for Dhamma, wells, and hospitals",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "c. 268–232 BCE",
+        "region": "Kalinga (Odisha) to Girnar & Kandahar",
+        "yearsAgoLabel": "About 2,280 years ago",
+        "hookQuestion": "Why would a victorious emperor carve a public confession of regret onto boulders along busy roads?"
+      },
+      "blocks": [
+        {
+          "id": "c7-l2-b1",
+          "kind": "story-beat",
+          "heading": "The Turning Point in Coastal Odisha",
+          "body": "Around 261 BCE, Emperor Ashoka invaded coastal Kalinga. His army won, yet tens of thousands died or lost their homes. Haunted by the human wreckage, Ashoka made an extraordinary royal choice: he swore off aggressive wars and built his rule around moral persuasion, called Dhamma.",
+          "glossaryTerms": ["Kalinga", "Dhamma"],
+          "audioNarration": "Around 261 BCE, Emperor Ashoka invaded coastal Kalinga. His army won, yet tens of thousands died or lost their homes. Haunted by the human wreckage, Ashoka made an extraordinary royal choice: he swore off aggressive wars and built his rule around moral persuasion, called Dhamma."
+        },
+        {
+          "id": "c7-l2-voice1",
+          "kind": "primary-voice",
+          "speaker": "Emperor Ashoka (Major Rock Edicts II & XIII)",
+          "dateLabel": "c. 256 BCE",
+          "originalQuote": "After conquering Kalinga, the Beloved of the Gods felt deep remorse at the suffering of families. Two kinds of medical care have been arranged—for humans and animals—with shade trees and wells dug along highways.",
+          "plainEnglish": "Ashoka openly admitted war's cruelty on roadside stones and pledged public healthcare, roadside wells, and tolerance instead of fear.",
+          "whyItMatters": "Rarely in ancient world history does a conquering monarch publicly condemn his own victory in stone."
+        },
+        {
+          "id": "c7-l2-b2",
+          "kind": "story-beat",
+          "heading": "Speaking in Everyday Languages",
+          "body": "Instead of locking decrees in elite Sanskrit, Ashoka carved messages in everyday spoken Prakrit so travellers could understand officials reading them aloud. Curiously, at Dhauli inside Kalinga itself, scribes left out the bloody war tally—focusing instead on gentle administration.",
+          "glossaryTerms": ["Prakrit", "Kalinga"],
+          "audioNarration": "Instead of locking decrees in elite Sanskrit, Ashoka carved messages in everyday spoken Prakrit so travellers could understand officials reading them aloud. Curiously, at Dhauli inside Kalinga itself, scribes left out the bloody war tally—focusing instead on gentle administration."
+        },
+        {
+          "id": "c7-l2-lens1",
+          "kind": "artifact-lens",
+          "title": "Examine Ashoka's Edict & Sarnath Lion Capital",
+          "plateId": "ashoka-rock-edict",
+          "intro": "Tap three pins to inspect how Brahmi lettering, Chunar sandstone, and welfare decrees spoke to ordinary subjects.",
+          "pins": [
+            {
+              "id": "pin-c7-brahmi",
+              "x": 240,
+              "y": 175,
+              "label": "Brahmi Prakrit Script",
+              "insight": "Carved in local Prakrit dialects using Brahmi (and Kharosthi, Greek, and Aramaic in the northwest) so common townsfolk understood.",
+              "examNote": "James Prinsep deciphered Ashokan Brahmi in 1837, identifying 'Devanampiya Piyadassi' as Ashoka."
+            },
+            {
+              "id": "pin-c7-capital",
+              "x": 585,
+              "y": 165,
+              "label": "Chunar Sandstone Lion Capital",
+              "insight": "Quarried near Varanasi and mirror-polished, its 24-spoke Dharmachakra and four lions became modern India's national emblem.",
+              "examNote": "Hauling monolithic Chunar pillars across north India proves advanced Mauryan river logistics."
+            },
+            {
+              "id": "pin-c7-welfare",
+              "x": 395,
+              "y": 385,
+              "label": "Human & Animal Welfare Clause",
+              "insight": "Major Rock Edict II records medicinal herb gardens, shade trees, and wells planted along highways even into neighbouring southern realms.",
+              "examNote": "Mentioned southern neighbours: Cholas, Pandyas, Satyaputras, and Keralaputras."
+            }
+          ]
+        },
+        {
+          "id": "c7-l2-qc1",
+          "kind": "quick-check",
+          "question": "Why did Ashoka issue most edicts in spoken Prakrit rather than scholarly Sanskrit?",
+          "options": [
+            "So ordinary villagers, merchants, and travellers could understand when officials read them aloud",
+            "Because Sanskrit had not yet been spoken anywhere in India",
+            "To prevent people inside Pataliputra from reading royal orders"
+          ],
+          "answer": "So ordinary villagers, merchants, and travellers could understand when officials read them aloud",
+          "encouragingFeedback": "Exact! Choosing everyday Prakrit—plus Greek and Aramaic in Afghanistan—turned stone slabs into public communication.",
+          "examPrecisionNote": "Ashoka appointed Dhamma Mahamattas to promote harmony across sects and check provincial fairness."
+        },
+        {
+          "id": "c7-l2-qc2",
+          "kind": "quick-check",
+          "question": "What does omitting Rock Edict XIII's war casualties at Dhauli (inside Kalinga) teach historians?",
+          "options": [
+            "Mauryan scribes tailored public inscriptions sensitively to local audiences",
+            "Ashoka never conquered Kalinga at all",
+            "Granite rocks in Odisha could not hold carved letters"
+          ],
+          "answer": "Mauryan scribes tailored public inscriptions sensitively to local audiences",
+          "encouragingFeedback": "Sharp historical detective work! Comparing edicts across regions exposes political sensitivity.",
+          "examPrecisionNote": "At Dhauli and Jaugada, Edicts XI–XIII were replaced by Separate Kalinga Edicts stressing just administration."
+        }
+      ],
+      "retentionPrompt": "Catch a media anachronism, compare Qin China, and assemble a Kalinga dispatch.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c7-tg-01"
+        },
+        {
+          "type": "meanwhile-world",
+          "cardId": "c7-mw-02"
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c7-bf-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c7-l2-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "The bloody conquest of Kalinga (c. 261 BCE) prompted Ashoka to replace military expansion with Dhamma.",
+          "Prakrit edicts in Brahmi, Kharosthi, Greek, and Aramaic spoke directly to diverse communities along highways.",
+          "Dhamma combined moral tolerance with practical civic care: shade trees, wells, and medical herbs for humans and animals."
+        ],
+        "examPrecisionNote": "CBSE / CUET Key: Sarnath's four-lion capital is India's National Emblem; Major Rock Edict XIII records Kalinga remorse, while Edict II details welfare works."
+      }
+    },
+    {
+      "id": "c7-lesson-3",
+      "chapterId": "c7-p1-ch05-rise-of-empires",
+      "grade": 7,
+      "slug": "rise-of-empires",
+      "lessonIndex": 3,
+      "kind": "synthesis",
+      "title": "Chapter Synthesis Lab: Holding an Empire Together",
+      "subtitle": "From royal capitals to guild-funded monuments like Sanchi",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "c. 600–185 BCE",
+        "region": "Pan-Indian Highways & Malwa Crossroads",
+        "yearsAgoLabel": "2,600 to 2,200 years ago",
+        "hookQuestion": "What lasted longer across India after the Mauryan dynasty ended—royal armies or trade highways and community monuments?"
+      },
+      "blocks": [
+        {
+          "id": "c7-l3-b1",
+          "kind": "story-beat",
+          "heading": "When Dynasties End, Roads Endure",
+          "body": "After Ashoka died in 232 BCE, the Mauryan empire slowly broke into smaller kingdoms. Yet the iron tools, silver coins, and paved trade routes stayed busy. At Sanchi along the Malwa highway, ivory carvers, merchants, and nuns pooled donations to expand a brick Stupa into carved stone.",
+          "glossaryTerms": ["Stupa"],
+          "audioNarration": "After Ashoka died in 232 BCE, the Mauryan empire slowly broke into smaller kingdoms. Yet the iron tools, silver coins, and paved trade routes stayed busy. At Sanchi along the Malwa highway, ivory carvers, merchants, and nuns pooled donations to expand a brick Stupa into carved stone."
+        },
+        {
+          "id": "c7-l3-lens1",
+          "kind": "artifact-lens",
+          "title": "Synthesis Plate: How Guilds Outlasted Emperors at Sanchi",
+          "plateId": "sanchi-torana",
+          "intro": "Inspect three pins on Sanchi Stupa No. 1 to see Mauryan brick foundations meeting citizen-funded stone gateways.",
+          "pins": [
+            {
+              "id": "pin-c7-wheel",
+              "x": 400,
+              "y": 140,
+              "label": "Dharmachakra Crest",
+              "insight": "The wheel motif echoed Ashokan pillars along the Malwa road, carrying shared civic symbolism across eras.",
+              "examNote": "Sanchi overlooks Vidisha on the Dakshinapatha junction."
+            },
+            {
+              "id": "pin-c7-guild",
+              "x": 275,
+              "y": 310,
+              "label": "Vidisha Ivory-Carvers' Gateway",
+              "insight": "Short Prakrit labels prove ordinary craft guilds—not just emperors—paid for and carved intricate stone toranas.",
+              "examNote": "Over 600 votive inscriptions at Sanchi name monks, nuns, weavers, and ivory-workers."
+            },
+            {
+              "id": "pin-c7-core",
+              "x": 520,
+              "y": 345,
+              "label": "Burnt-Brick Mauryan Core",
+              "insight": "Archaeologists uncovered Ashokan-era fired bricks inside the mound beneath later stone casing.",
+              "examNote": "Illustrates architectural continuity from Mauryan state foundations to Shunga-Satavahana guilds."
+            }
+          ]
+        },
+        {
+          "id": "c7-l3-b2",
+          "kind": "story-beat",
+          "heading": "Connecting Empires Across Time",
+          "body": "Compare Magadha with Harappan cities from Class 6: Harappans built standardized bricks without emperors, while Mauryans built continental highways and Dhamma edicts. Next in Class 8, see how the Marathas used hill forts and sea forts instead of one central river plain.",
+          "glossaryTerms": ["Magadha", "Dhamma"],
+          "audioNarration": "Compare Magadha with Harappan cities from Class 6: Harappans built standardized bricks without emperors, while Mauryans built continental highways and Dhamma edicts. Next in Class 8, see how the Marathas used hill forts and sea forts instead of one central river plain."
+        },
+        {
+          "id": "c7-l3-qc1",
+          "kind": "quick-check",
+          "question": "What do donor inscriptions on Sanchi Stupa's stone gateways reveal about society after the Mauryan period?",
+          "options": [
+            "Trade networks stayed rich enough for craft guilds, merchants, and ordinary citizens to fund great monuments",
+            "Only Mauryan emperors were legally allowed to carve stone in India",
+            "All trade along the Dakshinapatha stopped after 232 BCE"
+          ],
+          "answer": "Trade networks stayed rich enough for craft guilds, merchants, and ordinary citizens to fund great monuments",
+          "encouragingFeedback": "Well reasoned! Prosperity along Mauryan highways outlived the dynasty itself.",
+          "examPrecisionNote": "Vidisha's ivory-workers guild carved portions of Sanchi's Southern Torana, showing skilled urban patronage."
+        }
+      ],
+      "retentionPrompt": "Take the ruler's seat, verify regional bias, and pinpoint Ashoka's Kalinga hub.",
+      "retentionCards": [
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c7-dil-03"
+        },
+        {
+          "type": "bias-decoder",
+          "cardId": "corrob-magadha-02"
+        },
+        {
+          "type": "route-weaver",
+          "customCard": {
+            "prompt": "Pinpoint Dhauli (Tosali), where Ashoka placed Separate Rock Edicts in coastal Odisha.",
+            "basemap": "india-physical-relief",
+            "mode": "pinpoint",
+            "targetPointId": "pt-dhauli-tosali",
+            "toleranceKm": 160,
+            "takeaway": "Dhauli in Odisha marks Kalinga's provincial seat and Ashoka's post-war shift toward Dhamma.",
+            "examFact": "Dhauli features a sculpted rock elephant beside Ashoka's Separate Kalinga Edicts."
+          }
+        }
+      ],
+      "takeaway": {
+        "id": "c7-l3-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Magadha grew into the Mauryan Empire by linking iron agriculture, river tolls, silver coinage, and trunk roads.",
+          "After Kalinga (261 BCE), Ashoka anchored imperial legitimacy in Dhamma welfare and multilingual stone edicts.",
+          "Even after 185 BCE, Mauryan trade corridors enabled guilds and townsfolk to expand landmarks like Sanchi Stupa."
+        ],
+        "examPrecisionNote": "Cross-Chapter Link: Contrast Harappan civic standards (Class 6) and Mauryan trunk-road centralism (Class 7) with Maratha decentralised hill-forts (Class 8)."
+      }
+    }
+  ]
+}

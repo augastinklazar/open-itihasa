@@ -1,0 +1,627 @@
+{
+  "chapterId": "c10-ch05-print-culture",
+  "version": "2026-27.3",
+  "crossChapterLinks": [
+    {
+      "chapterId": "c10-ch02-nationalism-india",
+      "grade": 10,
+      "slug": "nationalism-in-india",
+      "title": "Nationalism in India",
+      "relation": "Shows how regional newspapers and cheap broadsheets spread Satyagraha calls past colonial censors."
+    },
+    {
+      "chapterId": "c12-t11-mahatma-gandhi",
+      "grade": 12,
+      "slug": "mahatma-gandhi-nationalist-movement",
+      "title": "Mahatma Gandhi and the Nationalist Movement",
+      "relation": "Connects 19th-century vernacular print culture to Dandi dispatches and Quit India underground presses."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c10-pr-lesson-0",
+      "chapterId": "c10-ch05-print-culture",
+      "grade": 10,
+      "slug": "print-culture-modern-world",
+      "lessonIndex": 0,
+      "kind": "concept",
+      "title": "From Hand-Carved Blocks to Metal Type",
+      "subtitle": "How East Asian paper and woodblocks met Gutenberg's Mainz screw press",
+      "durationMin": 5,
+      "anchor": {
+        "eraLabel": "594–1520 CE",
+        "region": "China, Silk Road & Central Europe",
+        "yearsAgoLabel": "1,400 to 500 years ago",
+        "hookQuestion": "Why did printing take off first in China before an adapted olive press sparked a book boom in Germany?"
+      },
+      "blocks": [
+        {
+          "id": "c10-pr-l0-b1",
+          "kind": "story-beat",
+          "heading": "The Bottleneck of Copying by Hand",
+          "body": "For centuries, getting a single copy of a book meant paying a tired scribe to copy every letter by hand. One slip ruined a page, and books stayed locked inside royal libraries. Then East Asian artisans flipped the problem: carve one page backwards, ink it, and press paper.",
+          "glossaryTerms": [],
+          "audioNarration": "For centuries, getting a single copy of a book meant paying a tired scribe to copy every letter by hand. One slip ruined a page, and books stayed locked inside royal libraries. Then East Asian artisans flipped the problem: carve one page backwards, ink it, and press paper."
+        },
+        {
+          "id": "c10-pr-l0-b2",
+          "kind": "story-beat",
+          "heading": "Silk Road Scrolls to Mainz Metal Letters",
+          "body": "In 868 CE, Wang Jie commissioned the oldest dated complete printed book—the Diamond Sutra scroll—using carved Woodblock plates in Tang China. Centuries later, paper reached Europe, where Johannes Gutenberg paired cast-alloy Movable Type with oil ink and a wine screw press around 1455.",
+          "glossaryTerms": ["Woodblock", "Movable Type"],
+          "audioNarration": "In 868 CE, Wang Jie commissioned the oldest dated complete printed book—the Diamond Sutra scroll—using carved Woodblock plates in Tang China. Centuries later, paper reached Europe, where Johannes Gutenberg paired cast-alloy Movable Type with oil ink and a wine screw press around 1455."
+        },
+        {
+          "id": "c10-pr-l0-map1",
+          "kind": "map-story",
+          "title": "How Paper & Printing Travelled Across Eurasia",
+          "basemap": "world-trade-routes",
+          "intro": "Toggle layers to trace mulberry paper and block printing moving from Dunhuang across Silk Road oases toward Mainz.",
+          "layers": [
+            {
+              "id": "c10-pr-early-hubs",
+              "label": "Early Print Hubs",
+              "caption": "Dunhuang (868 CE woodblock scroll) and Mainz (c. 1455 movable metal type).",
+              "showPoints": true,
+              "showRoutes": false
+            },
+            {
+              "id": "c10-pr-silk-paper",
+              "label": "Paper & Relief Corridor",
+              "caption": "Papermaking and relief-printing skills travelled overland via Central Asia and the Islamic world.",
+              "showPoints": true,
+              "showRoutes": true
+            }
+          ],
+          "points": [
+            {
+              "id": "mp-dunhuang",
+              "name": "Dunhuang (Mogao Cave 17)",
+              "lat": 40.036,
+              "lon": 94.802,
+              "category": "inscription",
+              "era": "Tang Dynasty",
+              "year": 868,
+              "description": "Silk Road oasis cave where the 868 CE woodblock-printed Diamond Sutra scroll survived intact.",
+              "significance": "Earliest dated complete woodblock-printed book bearing a named patron colophon."
+            },
+            {
+              "id": "mp-mainz",
+              "name": "Mainz",
+              "lat": 49.9929,
+              "lon": 8.2473,
+              "category": "trade_hub",
+              "era": "Early Modern Europe",
+              "year": 1455,
+              "description": "Rhine river city where Johann Gutenberg combined cast-metal movable type, oil ink, and a screw press.",
+              "significance": "Triggered rapid spread of printing shops across 200+ European cities by 1500."
+            }
+          ],
+          "routes": [
+            {
+              "id": "route-silk-paper-westward",
+              "name": "East-to-West Paper & Block Transmission Corridor",
+              "kind": "overland",
+              "coordinates": [
+                [108.94, 34.34],
+                [94.802, 40.036],
+                [66.97, 39.65],
+                [44.36, 33.31],
+                [12.49, 41.9],
+                [8.2473, 49.9929]
+              ],
+              "era": "8th–15th Century CE",
+              "commodities": ["Mulberry and linen paper", "Woodblock playing cards", "Metallurgical punch craft"],
+              "description": "Paper craft and relief-printing techniques spread westward from China via Central Asia before converging with European screw presses."
+            }
+          ]
+        },
+        {
+          "id": "c10-pr-l0-b3",
+          "kind": "story-beat",
+          "heading": "Why Pocket Booklets Worried Rulers",
+          "body": "Printed books did not erase handwritten manuscripts overnight—early presses even left blank margins for hand painters. Soon, though, pedlars sold cheap Chapbooks to ordinary families, and Martin Luther's pamphlets sparked the Reformation. Nervous authorities answered with censorship lists.",
+          "glossaryTerms": ["Chapbook"],
+          "audioNarration": "Printed books did not erase handwritten manuscripts overnight—early presses even left blank margins for hand painters. Soon, though, pedlars sold cheap Chapbooks to ordinary families, and Martin Luther's pamphlets sparked the Reformation. Nervous authorities answered with censorship lists."
+        },
+        {
+          "id": "c10-pr-l0-voice1",
+          "kind": "primary-voice",
+          "speaker": "Colophon of the Diamond Sutra Scroll (Tang China)",
+          "dateLabel": "11 May 868 CE",
+          "originalQuote": "Reverently commissioned for universal free distribution by Wang Jie on behalf of his two parents, carved cleanly on wooden blocks and inked onto seven joined mulberry sheets.",
+          "plainEnglish": "A short closing note proves Wang Jie paid artisans to carve and stamp free Buddhist scrolls nearly 600 years before Gutenberg.",
+          "whyItMatters": "Colophons let historians verify exact dates, patronage motives, and papermaking materials."
+        },
+        {
+          "id": "c10-pr-l0-qc1",
+          "kind": "quick-check",
+          "question": "Why did Gutenberg's metal Movable Type transform European bookmaking faster than hand-carved whole-page woodblocks?",
+          "options": [
+            "Printers could rearrange reusable metal letter blocks for new books without carving fresh planks each time",
+            "Gutenberg invented electric rotary presses powered by coal",
+            "Paper mills stopped selling sheets to woodblock carvers"
+          ],
+          "answer": "Printers could rearrange reusable metal letter blocks for new books without carving fresh planks each time",
+          "encouragingFeedback": "Spot on! Alphabets have only a couple dozen letters, making reusable metal punches lightning-fast to reset.",
+          "examPrecisionNote": "East Asia also invented movable clay type (Bi Sheng, c. 1040 CE), while Gutenberg mechanised cast lead-tin-antimony punches with oil ink (c. 1455)."
+        },
+        {
+          "id": "c10-pr-l0-qc2",
+          "kind": "quick-check",
+          "question": "How did pedlars and cheap Chapbooks change who could read in early modern Europe?",
+          "options": [
+            "Pocket-sized, low-cost booklets brought folktales, almanacs, and news to working households",
+            "Only Latin university professors were permitted to buy chapbooks",
+            "Chapbooks were carved onto heavy stone pillars along highways"
+          ],
+          "answer": "Pocket-sized, low-cost booklets brought folktales, almanacs, and news to working households",
+          "encouragingFeedback": "Exactly! Known as penny chapbooks in England and Bibliotheque Bleue in France, cheap print democratised reading.",
+          "examPrecisionNote": "CBSE Key: Despite rising print, early books (incunabula) imitated manuscript borders, and oral reading aloud bridged print to non-literates."
+        }
+      ],
+      "retentionPrompt": "Catch an 868 CE press glitch and compare Dunhuang with Chola India.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c10-pr-tg-01"
+        },
+        {
+          "type": "meanwhile-world",
+          "cardId": "c10-pr-mw-01"
+        }
+      ],
+      "takeaway": {
+        "id": "c10-pr-l0-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Woodblock printing began in East Asia by c. 594 CE; the 868 CE Diamond Sutra is the oldest dated complete printed book.",
+          "Paper travelled westward along the Silk Road, enabling Gutenberg's metal Movable Type screw press in Mainz (c. 1455).",
+          "Affordable Chapbooks and Reformation pamphlets widened readerships and triggered state Index censorship."
+        ],
+        "examPrecisionNote": "CBSE / CUET Key: Bi Sheng (c. 1040 CE) pioneered clay movable type; Marco Polo carried woodblock craft knowledge to Italy (1295)."
+      }
+    },
+    {
+      "id": "c10-pr-lesson-1",
+      "chapterId": "c10-ch05-print-culture",
+      "grade": 10,
+      "slug": "print-culture-modern-world",
+      "lessonIndex": 1,
+      "kind": "concept",
+      "title": "Print Arrives in India & Fuels Public Debate",
+      "subtitle": "From Serampore type foundries to Rammohun Roy's Calcutta broadsheets",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1556–1850 CE",
+        "region": "Goa, Serampore, Calcutta & Bombay",
+        "yearsAgoLabel": "About 470 to 180 years ago",
+        "hookQuestion": "Did printing presses make Indians agree on social traditions—or spark sharper public arguments?"
+      },
+      "blocks": [
+        {
+          "id": "c10-pr-l1-b1",
+          "kind": "story-beat",
+          "heading": "Carving Indian Scripts in Metal",
+          "body": "Portuguese missionaries brought India's first printing press to Goa in 1556, stamping Tamil and Konkani books. Around 1800 in Serampore near Calcutta, master craftsman Panchanan Karmakar cut sharp metal punches for Bengali and Devanagari type, powering a wave of cheap local presses.",
+          "glossaryTerms": [],
+          "audioNarration": "Portuguese missionaries brought India's first printing press to Goa in 1556, stamping Tamil and Konkani books. Around 1800 in Serampore near Calcutta, master craftsman Panchanan Karmakar cut sharp metal punches for Bengali and Devanagari type, powering a wave of cheap local presses."
+        },
+        {
+          "id": "c10-pr-l1-b2",
+          "kind": "story-beat",
+          "heading": "Rival Weeklies in 1820s Calcutta",
+          "body": "In 1821, reformer Rammohun Roy launched the Bengali Broadsheet Sambad Kaumudi to question widow burning and outdated customs. Orthodox critics did not stay silent—they launched a rival weekly, Samachar Chandrika! Meanwhile, flat-stone Lithography let Urdu and Hindi scribes print flowing calligraphy cheaply.",
+          "glossaryTerms": ["Broadsheet", "Lithography"],
+          "audioNarration": "In 1821, reformer Rammohun Roy launched the Bengali Broadsheet Sambad Kaumudi to question widow burning and outdated customs. Orthodox critics did not stay silent—they launched a rival weekly, Samachar Chandrika! Meanwhile, flat-stone Lithography let Urdu and Hindi scribes print flowing calligraphy cheaply."
+        },
+        {
+          "id": "c10-pr-l1-lens1",
+          "kind": "artifact-lens",
+          "title": "Inspect a 19th-Century Indian Hand-Press & Broadsheet",
+          "plateId": "print-vernacular-broadsheet",
+          "intro": "Tap three pins on this archival broadsheet plate to see how cast type, weekly pricing, and reader columns shaped civic debate.",
+          "pins": [
+            {
+              "id": "pin-c10-pr-type",
+              "x": 180,
+              "y": 385,
+              "label": "Cast Vernacular Lead Type",
+              "insight": "Movable punches cut by Panchanan Karmakar let compositors set fresh Bengali and Devanagari columns every week.",
+              "examNote": "Serampore Mission Press cast fonts for dozens of South Asian scripts from 1800."
+            },
+            {
+              "id": "pin-c10-pr-masthead",
+              "x": 569,
+              "y": 155,
+              "label": "Weekly Price & Masthead",
+              "insight": "Affordable pice and anna subscriptions turned religious and civic debates into a regular weekly habit.",
+              "examNote": "Bombay Samachar (1822) became Asia's oldest continuously published Gujarati paper."
+            },
+            {
+              "id": "pin-c10-pr-debate",
+              "x": 683,
+              "y": 245,
+              "label": "Competing Tracts Column",
+              "insight": "Sambad Kaumudi and Samachar Chandrika argued directly in print, drawing everyday town readers into public debate.",
+              "examNote": "Print multiplied competing viewpoints rather than imposing one uniform opinion."
+            }
+          ]
+        },
+        {
+          "id": "c10-pr-l1-map1",
+          "kind": "map-story",
+          "title": "India's 19th-Century Vernacular Print Network",
+          "basemap": "world-trade-routes",
+          "intro": "Toggle layers to connect Serampore type foundries and Calcutta's Battala shops with Bombay and Poona presses.",
+          "layers": [
+            {
+              "id": "c10-pr-india-cities",
+              "label": "Print Centres",
+              "caption": "Serampore, Calcutta, Bombay, and Poona turned regional languages into vibrant print hubs.",
+              "showPoints": true,
+              "showRoutes": false
+            },
+            {
+              "id": "c10-pr-india-axis",
+              "label": "Press & Type Axis",
+              "caption": "Metal punches, lithographic stones, and pamphlets circulated across Bengal and western India.",
+              "showPoints": true,
+              "showRoutes": true
+            }
+          ],
+          "points": [
+            {
+              "id": "mp-serampore",
+              "name": "Serampore (Shrirampur)",
+              "lat": 22.7525,
+              "lon": 88.3426,
+              "category": "settlement",
+              "era": "Colonial Bengal",
+              "year": 1800,
+              "description": "Danish river enclave where Panchanan Karmakar cast early Bengali and Devanagari metal fonts.",
+              "plateId": "print-vernacular-broadsheet",
+              "significance": "Supplied vernacular typefaces across eastern and northern India."
+            },
+            {
+              "id": "mp-calcutta",
+              "name": "Calcutta (Kolkata)",
+              "lat": 22.5726,
+              "lon": 88.3639,
+              "category": "capital",
+              "era": "19th-Century Bengal",
+              "year": 1821,
+              "description": "Hub of Battala chapbooks, Sambad Kaumudi, Amar Jiban (1876), and Amrita Bazar Patrika.",
+              "plateId": "print-vernacular-broadsheet",
+              "significance": "Anchored reform debate, women's writing, and anti-censorship press moves."
+            },
+            {
+              "id": "mp-bombay",
+              "name": "Bombay (Mumbai)",
+              "lat": 19.076,
+              "lon": 72.8777,
+              "category": "port",
+              "era": "19th-Century Western India",
+              "year": 1822,
+              "description": "Home to Bombay Samachar (1822) and Gujarati-Marathi lithographic presses.",
+              "significance": "Anchored western Indian commercial and civic journalism."
+            },
+            {
+              "id": "mp-pune",
+              "name": "Poona (Pune)",
+              "lat": 18.5204,
+              "lon": 73.8567,
+              "category": "settlement",
+              "era": "19th-Century Maharashtra",
+              "year": 1873,
+              "description": "Publishing centre where Jyotiba Phule issued Gulamgiri (1873) and Tilak ran Kesari.",
+              "significance": "Used Marathi print to challenge caste hierarchy and colonial taxation."
+            }
+          ],
+          "routes": [
+            {
+              "id": "route-hooghly-press-corridor",
+              "name": "Hooghly Vernacular Print & Type Axis",
+              "kind": "riverine",
+              "coordinates": [
+                [88.3426, 22.7525],
+                [88.3639, 22.5726],
+                [72.8777, 19.076],
+                [73.8567, 18.5204]
+              ],
+              "era": "1800–1900 CE",
+              "commodities": ["Cast metal type", "Lithographic stones", "Vernacular weeklies"],
+              "description": "Connects Serampore punch-cutting and Calcutta presses with western Indian publishing centres."
+            }
+          ]
+        },
+        {
+          "id": "c10-pr-l1-qc1",
+          "kind": "quick-check",
+          "question": "Why did orthodox scholars launch Samachar Chandrika shortly after Rammohun Roy started Sambad Kaumudi (1821)?",
+          "options": [
+            "To answer reformist arguments publicly in the same weekly Bengali print arena",
+            "Because Sambad Kaumudi was printed in German",
+            "To stop any paper mills from opening in Calcutta"
+          ],
+          "answer": "To answer reformist arguments publicly in the same weekly Bengali print arena",
+          "encouragingFeedback": "Spot on! Print did not force everyone to agree—it turned private debates into lively public exchanges.",
+          "examPrecisionNote": "Also in Lucknow, Naval Kishore Press (founded 1858) used lithography and letterpress to publish affordable Hindi, Urdu, and Sanskrit texts."
+        },
+        {
+          "id": "c10-pr-l1-qc2",
+          "kind": "quick-check",
+          "question": "Why was flat-stone Lithography especially popular among 19th-century Urdu and Hindi publishers?",
+          "options": [
+            "Artists could write flowing scripts directly on stone without casting hundreds of tricky metal ligatures",
+            "Stone slabs floated across the Hooghly River by themselves",
+            "British law banned all cast metal type inside Calcutta"
+          ],
+          "answer": "Artists could write flowing scripts directly on stone without casting hundreds of tricky metal ligatures",
+          "encouragingFeedback": "Great technical insight! Lithography kept graceful Nastaliq calligraphy crisp while keeping book prices low.",
+          "examPrecisionNote": "Both Deoband seminary fatwas and popular Battala illustrated tracts used lithographic printing widely."
+        }
+      ],
+      "retentionPrompt": "Test the 1821 Calcutta debate, assemble a reform announcement, and compare 1455 Vijayanagara.",
+      "retentionCards": [
+        {
+          "type": "bias-decoder",
+          "cardId": "corr-c10-print-consensus"
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c10-pr-bf-01"
+        },
+        {
+          "type": "meanwhile-world",
+          "cardId": "c10-pr-mw-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c10-pr-l1-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "From Goa (1556) to Serampore (1800), Indian punch-cutters like Panchanan Karmakar adapted Movable Type for regional scripts.",
+          "Cheap Lithography and Calcutta's Battala presses lowered prices so artisans and townsfolk bought everyday booklets.",
+          "Competing Broadsheets like Sambad Kaumudi and Samachar Chandrika created a vigorous, multi-sided public sphere."
+        ],
+        "examPrecisionNote": "CBSE / CUET Key: 1821 Sambad Kaumudi (Rammohun Roy) vs Samachar Chandrika (orthodox counter-weekly); 1822 Bombay Samachar & Jam-i-Jahan Nama."
+      }
+    },
+    {
+      "id": "c10-pr-lesson-2",
+      "chapterId": "c10-ch05-print-culture",
+      "grade": 10,
+      "slug": "print-culture-modern-world",
+      "lessonIndex": 2,
+      "kind": "concept",
+      "title": "New Voices, Secret Readers & the 1878 Gag Law",
+      "subtitle": "Rashsundari Debi, Jyotiba Phule, and how newspapers outsmarted British censorship",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "1870–1910 CE",
+        "region": "East Bengal, Calcutta & Poona",
+        "yearsAgoLabel": "About 150 years ago",
+        "hookQuestion": "How did a woman confined to her kitchen—and a Bengali weekly facing police seizure—both use print to break barriers?"
+      },
+      "blocks": [
+        {
+          "id": "c10-pr-l2-b1",
+          "kind": "story-beat",
+          "heading": "Voices Nobody Had Printed Before",
+          "body": "Cheap print handed a microphone to outsiders. In Poona, Jyotiba Phule published Gulamgiri (1873) in plain Marathi to attack caste injustice. In Bengal, Rashsundari Debi secretly taught herself to read by matching kitchen charcoal marks to printed pages, publishing Amar Jiban (1876)—Bengali's first full autobiography.",
+          "glossaryTerms": [],
+          "audioNarration": "Cheap print handed a microphone to outsiders. In Poona, Jyotiba Phule published Gulamgiri (1873) in plain Marathi to attack caste injustice. In Bengal, Rashsundari Debi secretly taught herself to read by matching kitchen charcoal marks to printed pages, publishing Amar Jiban (1876)—Bengali's first full autobiography."
+        },
+        {
+          "id": "c10-pr-l2-b2",
+          "kind": "story-beat",
+          "heading": "Outsmarting the 1878 Vernacular Press Act",
+          "body": "When the Vernacular Press slammed colonial famine taxes, Viceroy Lytton passed the 1878 Vernacular Press Act, letting magistrates seize Indian-language presses—while sparing English papers! Within days, Calcutta's bilingual Amrita Bazar Patrika dropped Bengali overnight and reappeared completely in English to dodge confiscation.",
+          "glossaryTerms": ["Vernacular Press"],
+          "audioNarration": "When the Vernacular Press slammed colonial famine taxes, Viceroy Lytton passed the 1878 Vernacular Press Act, letting magistrates seize Indian-language presses—while sparing English papers! Within days, Calcutta's bilingual Amrita Bazar Patrika dropped Bengali overnight and reappeared completely in English to dodge confiscation."
+        },
+        {
+          "id": "c10-pr-l2-flow1",
+          "kind": "cause-flow",
+          "title": "How Censorship Sparked Journalistic Ingenuity",
+          "steps": [
+            {
+              "stage": "Cause",
+              "label": "Sharp regional famine critiques",
+              "detail": "Bengali, Marathi, and Urdu weeklies questioned grain exports and heavy taxes during 1876–78 famines."
+            },
+            {
+              "stage": "Turning Point",
+              "label": "Vernacular Press Act (March 1878)",
+              "detail": "Act IX authorised press confiscation for Indian-language journals while exempting English dailies."
+            },
+            {
+              "stage": "Outcome",
+              "label": "Overnight switch & national solidarity",
+              "detail": "Amrita Bazar Patrika shifted to English overnight; protests pushed Lord Ripon to repeal the Act in 1881."
+            }
+          ]
+        },
+        {
+          "id": "c10-pr-l2-voice1",
+          "kind": "primary-voice",
+          "speaker": "Act IX Legislative Minute (1878) & Press Response",
+          "dateLabel": "March 1878 CE",
+          "originalQuote": "Magistrates may require forfeiture bonds from printers of Indian-language journals exciting disaffection, exempting publications printed wholly in English.",
+          "plainEnglish": "British officials feared local-language papers uniting ordinary readers far more than elite English papers—so Amrita Bazar Patrika switched languages overnight.",
+          "whyItMatters": "Reading who a law exempts reveals exactly who the colonial state feared most."
+        },
+        {
+          "id": "c10-pr-l2-qc1",
+          "kind": "quick-check",
+          "question": "Why did Amrita Bazar Patrika switch overnight from bilingual Bengali-English to English-only in 1878?",
+          "options": [
+            "Act IX of 1878 exempted English-language papers from bond and press-seizure rules",
+            "Serampore ran out of Bengali paper sheets that week",
+            "Readers in Calcutta forgot how to read Bengali"
+          ],
+          "answer": "Act IX of 1878 exempted English-language papers from bond and press-seizure rules",
+          "encouragingFeedback": "Clever move, right? The Ghosh brothers used the law's own loophole to keep reporting alive.",
+          "examPrecisionNote": "Also remember Tarabai Shinde's Stri Purush Tulana (1882) and Pandita Ramabai's writings on women's lives in Maharashtra."
+        },
+        {
+          "id": "c10-pr-l2-qc2",
+          "kind": "quick-check",
+          "question": "What do Rashsundari Debi's Amar Jiban (1876) and Jyotiba Phule's Gulamgiri (1873) show together about 19th-century print?",
+          "options": [
+            "Affordable regional books allowed women and anti-caste thinkers to publish public critiques outside elite circles",
+            "British magistrates wrote both books in London",
+            "Print culture reached only male university graduates in port cities"
+          ],
+          "answer": "Affordable regional books allowed women and anti-caste thinkers to publish public critiques outside elite circles",
+          "encouragingFeedback": "Spot on! Print widened who could author books, not just who could buy them.",
+          "examPrecisionNote": "In Kanpur, millworker Kashibaba later published Chhote Aur Bade Ka Sawal (1938), linking caste and class exploitation in cheap print."
+        }
+      ],
+      "retentionPrompt": "Catch an 1878 censorship glitch, trace social reform print, and honour Amar Jiban.",
+      "retentionCards": [
+        {
+          "type": "time-glitch",
+          "cardId": "c10-pr-tg-02"
+        },
+        {
+          "type": "domino-chain",
+          "cardId": "c10-pr-dc-01"
+        },
+        {
+          "type": "broadsheet-forge",
+          "cardId": "c10-pr-bf-02"
+        }
+      ],
+      "takeaway": {
+        "id": "c10-pr-l2-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "Cheap vernacular books enabled reformers like Jyotiba Phule (Gulamgiri, 1873) and women like Rashsundari Debi (Amar Jiban, 1876) to reach wide audiences.",
+          "The 1878 Vernacular Press Act targeted Indian-language papers with security bonds and seizures while exempting English sheets.",
+          "Amrita Bazar Patrika's overnight switch to English exposed the law's bias and strengthened nationalist solidarity."
+        ],
+        "examPrecisionNote": "CBSE / CUET Key: Lord Lytton passed Act IX (1878); Lord Ripon repealed it (1881). Later, Bal Gangadhar Tilak's Kesari faced sedition trials (1908)."
+      }
+    },
+    {
+      "id": "c10-pr-lesson-3",
+      "chapterId": "c10-ch05-print-culture",
+      "grade": 10,
+      "slug": "print-culture-modern-world",
+      "lessonIndex": 3,
+      "kind": "synthesis",
+      "title": "Chapter Synthesis Lab: From Woodblocks to Satyagraha",
+      "subtitle": "Testing print's double edge—and bridging into Nationalism & Gandhi",
+      "durationMin": 6,
+      "anchor": {
+        "eraLabel": "868–1920 CE",
+        "region": "East Asia, Europe & South Asia",
+        "yearsAgoLabel": "Over a millennium of print",
+        "hookQuestion": "Why does cheap printing amplify both social freedom and state censorship at the exact same time?"
+      },
+      "blocks": [
+        {
+          "id": "c10-pr-l3-b1",
+          "kind": "story-beat",
+          "heading": "Every Press Carries Competing Ideas",
+          "body": "Across a thousand years—from Tang Woodblocks and Gutenberg Movable Type to Indian Lithography—print never pushed society in just one direction. It carried reform tracts and orthodox replies, worker pamphlets and state bans, quietly building the reading habits that connected towns across British India.",
+          "glossaryTerms": ["Woodblock", "Movable Type", "Lithography"],
+          "audioNarration": "Across a thousand years—from Tang Woodblocks and Gutenberg Movable Type to Indian Lithography—print never pushed society in just one direction. It carried reform tracts and orthodox replies, worker pamphlets and state bans, quietly building the reading habits that connected towns across British India."
+        },
+        {
+          "id": "c10-pr-l3-lens1",
+          "kind": "artifact-lens",
+          "title": "Synthesis Plate: How a Single Broadsheet Escaped Censorship",
+          "plateId": "print-vernacular-broadsheet",
+          "intro": "Inspect three connected zones on the 1878 archival press plate to review mechanics, loopholes, and regional solidarity.",
+          "pins": [
+            {
+              "id": "pin-c10-pr-scroll",
+              "x": 569,
+              "y": 260,
+              "label": "Long Arc of Relief Printing",
+              "insight": "Carved woodblock scrolls (868 CE) and cast metal columns shared one core idea: fast, repeatable impressions for wide public reach.",
+              "examNote": "Compare Tang woodblock replication with 19th-century Calcutta letterpress broadsheets."
+            },
+            {
+              "id": "pin-c10-pr-loophole",
+              "x": 453,
+              "y": 332,
+              "label": "1878 Overnight English Switch",
+              "insight": "Amrita Bazar Patrika reset its Bengali columns into English type within one week to stay outside Act IX.",
+              "examNote": "Demonstrates how editors actively navigated colonial statutory loopholes."
+            },
+            {
+              "id": "pin-c10-pr-alert",
+              "x": 683,
+              "y": 362,
+              "label": "Forfeiture Bond & 124A Risk",
+              "insight": "Security bonds and press seizures foreshadowed 1919 Rowlatt press blackouts and 1930 Dandi underground news sheets.",
+              "examNote": "Directly links Class 10 Print Culture to Nationalism in India and Class 12 Theme 11."
+            }
+          ]
+        },
+        {
+          "id": "c10-pr-l3-b2",
+          "kind": "story-beat",
+          "heading": "Where This Story Goes Next",
+          "body": "By 1919, those exact Vernacular Press networks carried news of Champaran, Rowlatt Hartals, and Gandhi's 1930 Dandi Salt March from village to village. Even when colonial police seized presses in 1942, activists ran secret cyclostyle Broadsheets—examined next in Nationalism and Class 12.",
+          "glossaryTerms": ["Vernacular Press", "Broadsheet"],
+          "audioNarration": "By 1919, those exact Vernacular Press networks carried news of Champaran, Rowlatt Hartals, and Gandhi's 1930 Dandi Salt March from village to village. Even when colonial police seized presses in 1942, activists ran secret cyclostyle Broadsheets—examined next in Nationalism and Class 12."
+        },
+        {
+          "id": "c10-pr-l3-qc1",
+          "kind": "quick-check",
+          "question": "Which statement best captures how print technology changed access to ideas between 868 CE and 1900 CE?",
+          "options": [
+            "Print drastically lowered copying costs and widened debate, though paper cost, literacy, and censorship still shaped who spoke",
+            "Print eliminated all handwritten manuscripts and oral reading immediately in 1455",
+            "Print only ever served government tax collectors"
+          ],
+          "answer": "Print drastically lowered copying costs and widened debate, though paper cost, literacy, and censorship still shaped who spoke",
+          "encouragingFeedback": "Balanced, sharp judgement! Technology widens possibilities, while society and politics shape who uses them.",
+          "examPrecisionNote": "CUET / Board Synthesis: Remember print coexisted with oral recitation in bazaars and tea shops throughout 19th-century India."
+        }
+      ],
+      "retentionPrompt": "Step into an 1878 editor's shoes, test print-access claims, and pinpoint Poona's reform press.",
+      "retentionCards": [
+        {
+          "type": "rulers-dilemma",
+          "cardId": "c10-pr-dil-02"
+        },
+        {
+          "type": "bias-decoder",
+          "cardId": "corr-c10-technology-shift"
+        },
+        {
+          "type": "artifact-xray",
+          "cardId": "src-vernacular-press-act-1878"
+        },
+        {
+          "type": "route-weaver",
+          "customCard": {
+            "prompt": "Pinpoint Poona (Pune), where Jyotiba Phule published Gulamgiri (1873) and Tilak edited Kesari.",
+            "basemap": "world-trade-routes",
+            "mode": "pinpoint",
+            "targetPointId": "mp-pune",
+            "toleranceKm": 220,
+            "takeaway": "Poona anchored Marathi anti-caste tracts like Gulamgiri and nationalist weeklies like Kesari.",
+            "examFact": "Jyotiba Phule published Gulamgiri in 1873; Tilak launched Kesari in Marathi and Mahratta in English in 1881."
+          }
+        }
+      ],
+      "takeaway": {
+        "id": "c10-pr-l3-takeaway",
+        "kind": "key-takeaway",
+        "bullets": [
+          "From Dunhuang (868 CE) and Mainz (1455) to Serampore (1800), cheaper print scaled replication while coexisting with oral culture.",
+          "Print multiplied competing public spheres—hosting religious orthodoxy, anti-caste critique, and women's memoirs alike.",
+          "Vernacular print networks later powered mass nationalist movements against colonial censorship (Class 10 Ch. 2 & Class 12 Theme 11)."
+        ],
+        "examPrecisionNote": "Cross-Chapter Link: Trace how 19th-century broadsheets directly enabled 1919 Rowlatt Hartals (Class 10 Nationalism) and 1930 Dandi dispatches (Class 12 Gandhi)."
+      }
+    }
+  ]
+}

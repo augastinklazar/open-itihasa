@@ -228,7 +228,14 @@ export async function loadUnitOverrides(
 
 const AUTHORED_LESSONS_KEYS = new Set<string>([
   '6/beginnings-of-indian-civilisation',
+  '7/rise-of-empires',
+  '8/rise-of-the-marathas',
+  '9/resistance-and-resilience',
   '10/nationalism-in-india',
+  '10/print-culture-modern-world',
+  '11/writing-and-city-life',
+  '12/bricks-beads-and-bones',
+  '12/mahatma-gandhi-nationalist-movement',
 ]);
 
 async function hasAuthoredLessons(grade: GradeLevel, slug: string): Promise<boolean> {

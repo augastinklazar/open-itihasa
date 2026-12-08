@@ -9,7 +9,7 @@
       {
         id: 'home' as const,
         href: routeHref({ name: 'home' }),
-        label: isEn ? 'Home' : t('bottomNav.path', undefined, $i18n.dict),
+        label: isEn ? 'Textbook' : t('bottomNav.path', undefined, $i18n.dict),
         icon: '📖',
       },
       {
@@ -63,10 +63,19 @@
     height: var(--bottom-nav-height);
     display: grid;
     grid-template-columns: repeat(5, 1fr);
-    background-color: var(--bg-card);
-    border-top: 2px solid var(--border-manuscript);
+    background-color: rgba(250, 246, 237, 0.9);
+    -webkit-backdrop-filter: blur(14px) saturate(1.18);
+    backdrop-filter: blur(14px) saturate(1.18);
+    border-top: 1px solid var(--border-manuscript);
     padding-bottom: env(safe-area-inset-bottom, 0px);
-    box-shadow: 0 -4px 14px rgba(18, 37, 66, 0.08);
+    box-shadow: 0 -4px 18px rgba(15, 32, 58, 0.08);
+  }
+
+  :global([data-theme='high-contrast']) .oi-bottom-nav {
+    background-color: var(--bg-card);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    border-top: 2px solid var(--border-brass);
   }
 
   @media (min-width: 769px) {
@@ -76,23 +85,44 @@
   }
 
   .tab-link {
+    position: relative;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: 0.15rem;
+    gap: 0.18rem;
     text-decoration: none;
     color: var(--ink-secondary);
-    font-size: 0.74rem;
+    font-size: 0.72rem;
     font-weight: 700;
     min-height: var(--touch-target);
-    border-top: 3px solid transparent;
+    transition: color var(--transition-fast), background-color var(--transition-fast),
+      transform 140ms var(--ease-out-quint);
+  }
+
+  .tab-link::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    inset-inline: 22%;
+    height: 2.5px;
+    border-radius: 0 0 999px 999px;
+    background-color: var(--accent-terracotta);
+    transform: scaleX(0);
+    transition: transform 200ms var(--ease-out-quint);
+  }
+
+  .tab-link:active {
+    transform: scale(0.96);
   }
 
   .tab-link.active {
     color: var(--brand-indigo);
-    border-top-color: var(--accent-terracotta);
-    background-color: var(--bg-folio);
+    background-color: rgba(22, 45, 80, 0.06);
+  }
+
+  .tab-link.active::before {
+    transform: scaleX(1);
   }
 
   .tab-icon {

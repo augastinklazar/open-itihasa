@@ -51,121 +51,125 @@
 />
 
 <main id="main-content" class:has-bottom-nav={!isLessonFocus} tabindex="-1">
-  {#if $route.name === 'home'}
-    <GuidedLearningPath />
-  {:else if $route.name === 'lesson' || $route.name === 'chapter'}
-    {#await import('../textbook/LessonReader.svelte')}
-      <div class="container-lab">
-        <div class="folio-card" role="status" aria-live="polite">
-          <p>Opening Living History Textbook lesson...</p>
-        </div>
-      </div>
-    {:then mod}
-      {@const LessonReader = mod.default}
-      <LessonReader
-        grade={$route.grade}
-        slug={$route.slug}
-        lessonIndex={$route.name === 'lesson' ? $route.lessonIndex : 0}
-      />
-    {:catch err}
-      <div class="container-lab">
-        <div class="advisory-banner" role="alert">
-          <h2>Unable to load lesson</h2>
-          <p>{err instanceof Error ? err.message : 'Unknown loading error.'}</p>
-        </div>
-      </div>
-    {/await}
-  {:else if $route.name === 'board-map'}
-    {#await import('../features/teacher/BoardMapTrainer.svelte')}
-      <div class="container-lab">
-        <div class="folio-card" role="status" aria-live="polite">
-          <p>Loading CBSE Class 10 Board Map Trainer...</p>
-        </div>
-      </div>
-    {:then mod}
-      {@const BoardMapTrainer = mod.default}
-      <BoardMapTrainer />
-    {:catch err}
-      <div class="container-lab">
-        <div class="advisory-banner" role="alert">
-          <h2>Unable to load Board Map Trainer</h2>
-          <p>{err instanceof Error ? err.message : 'Unknown loading error.'}</p>
-        </div>
-      </div>
-    {/await}
-  {:else if $route.name === 'daily'}
-    {#await import('../features/daily/DailyMystery.svelte')}
-      <div class="container-lab">
-        <div class="folio-card" role="status" aria-live="polite">
-          <p>Loading Itihasa Daily Mystery...</p>
-        </div>
-      </div>
-    {:then mod}
-      {@const DailyMystery = mod.default}
-      <DailyMystery />
-    {:catch err}
-      <div class="container-lab">
-        <div class="advisory-banner" role="alert">
-          <h2>Unable to load Daily Mystery</h2>
-          <p>{err instanceof Error ? err.message : 'Unknown loading error.'}</p>
-        </div>
-      </div>
-    {/await}
-  {:else if $route.name === 'museum'}
-    {#await import('../features/sangrahalaya/Sangrahalaya.svelte')}
-      <div class="container-lab">
-        <div class="folio-card" role="status" aria-live="polite">
-          <p>Opening Living Sangrahalaya vault...</p>
-        </div>
-      </div>
-    {:then mod}
-      {@const Sangrahalaya = mod.default}
-      <Sangrahalaya />
-    {:catch err}
-      <div class="container-lab">
-        <div class="advisory-banner" role="alert">
-          <h2>Unable to load Sangrahalaya</h2>
-          <p>{err instanceof Error ? err.message : 'Unknown loading error.'}</p>
-        </div>
-      </div>
-    {/await}
-  {:else if $route.name === 'journal'}
-    {#await import('../features/journal/FieldJournal.svelte')}
-      <div class="container-lab">
-        <div class="folio-card" role="status" aria-live="polite">
-          <p>Opening Field Journal...</p>
-        </div>
-      </div>
-    {:then mod}
-      {@const FieldJournal = mod.default}
-      <FieldJournal />
-    {:catch err}
-      <div class="container-lab">
-        <div class="advisory-banner" role="alert">
-          <h2>Unable to load Field Journal</h2>
-          <p>{err instanceof Error ? err.message : 'Unknown loading error.'}</p>
-        </div>
-      </div>
-    {/await}
-  {:else if $route.name === 'teacher'}
-    {#await import('../features/teacher/TeacherCard.svelte')}
-      <div class="container-lab">
-        <div class="folio-card" role="status" aria-live="polite">
-          <p>Preparing 40-Minute Teacher Kit...</p>
-        </div>
-      </div>
-    {:then mod}
-      {@const TeacherCard = mod.default}
-      <TeacherCard grade={$route.grade} slug={$route.slug} />
-    {:catch err}
-      <div class="container-lab">
-        <div class="advisory-banner" role="alert">
-          <h2>Unable to load Teacher Kit</h2>
-          <p>{err instanceof Error ? err.message : 'Unknown loading error.'}</p>
-        </div>
-      </div>
-    {/await}
-  {/if}
+  {#key $route.name}
+    <div class="route-stage">
+      {#if $route.name === 'home'}
+        <GuidedLearningPath />
+      {:else if $route.name === 'lesson' || $route.name === 'chapter'}
+        {#await import('../textbook/LessonReader.svelte')}
+          <div class="container-lab">
+            <div class="folio-card" role="status" aria-live="polite">
+              <p>Opening Living History Textbook lesson...</p>
+            </div>
+          </div>
+        {:then mod}
+          {@const LessonReader = mod.default}
+          <LessonReader
+            grade={$route.grade}
+            slug={$route.slug}
+            lessonIndex={$route.name === 'lesson' ? $route.lessonIndex : 0}
+          />
+        {:catch err}
+          <div class="container-lab">
+            <div class="advisory-banner" role="alert">
+              <h2>Unable to load lesson</h2>
+              <p>{err instanceof Error ? err.message : 'Unknown loading error.'}</p>
+            </div>
+          </div>
+        {/await}
+      {:else if $route.name === 'board-map'}
+        {#await import('../features/teacher/BoardMapTrainer.svelte')}
+          <div class="container-lab">
+            <div class="folio-card" role="status" aria-live="polite">
+              <p>Loading CBSE Class 10 Board Map Trainer...</p>
+            </div>
+          </div>
+        {:then mod}
+          {@const BoardMapTrainer = mod.default}
+          <BoardMapTrainer />
+        {:catch err}
+          <div class="container-lab">
+            <div class="advisory-banner" role="alert">
+              <h2>Unable to load Board Map Trainer</h2>
+              <p>{err instanceof Error ? err.message : 'Unknown loading error.'}</p>
+            </div>
+          </div>
+        {/await}
+      {:else if $route.name === 'daily'}
+        {#await import('../features/daily/DailyMystery.svelte')}
+          <div class="container-lab">
+            <div class="folio-card" role="status" aria-live="polite">
+              <p>Loading Itihasa Daily Mystery...</p>
+            </div>
+          </div>
+        {:then mod}
+          {@const DailyMystery = mod.default}
+          <DailyMystery />
+        {:catch err}
+          <div class="container-lab">
+            <div class="advisory-banner" role="alert">
+              <h2>Unable to load Daily Mystery</h2>
+              <p>{err instanceof Error ? err.message : 'Unknown loading error.'}</p>
+            </div>
+          </div>
+        {/await}
+      {:else if $route.name === 'museum'}
+        {#await import('../features/sangrahalaya/Sangrahalaya.svelte')}
+          <div class="container-lab">
+            <div class="folio-card" role="status" aria-live="polite">
+              <p>Opening Living Sangrahalaya vault...</p>
+            </div>
+          </div>
+        {:then mod}
+          {@const Sangrahalaya = mod.default}
+          <Sangrahalaya />
+        {:catch err}
+          <div class="container-lab">
+            <div class="advisory-banner" role="alert">
+              <h2>Unable to load Sangrahalaya</h2>
+              <p>{err instanceof Error ? err.message : 'Unknown loading error.'}</p>
+            </div>
+          </div>
+        {/await}
+      {:else if $route.name === 'journal'}
+        {#await import('../features/journal/FieldJournal.svelte')}
+          <div class="container-lab">
+            <div class="folio-card" role="status" aria-live="polite">
+              <p>Opening Field Journal...</p>
+            </div>
+          </div>
+        {:then mod}
+          {@const FieldJournal = mod.default}
+          <FieldJournal />
+        {:catch err}
+          <div class="container-lab">
+            <div class="advisory-banner" role="alert">
+              <h2>Unable to load Field Journal</h2>
+              <p>{err instanceof Error ? err.message : 'Unknown loading error.'}</p>
+            </div>
+          </div>
+        {/await}
+      {:else if $route.name === 'teacher'}
+        {#await import('../features/teacher/TeacherCard.svelte')}
+          <div class="container-lab">
+            <div class="folio-card" role="status" aria-live="polite">
+              <p>Preparing 40-Minute Teacher Kit...</p>
+            </div>
+          </div>
+        {:then mod}
+          {@const TeacherCard = mod.default}
+          <TeacherCard grade={$route.grade} slug={$route.slug} />
+        {:catch err}
+          <div class="container-lab">
+            <div class="advisory-banner" role="alert">
+              <h2>Unable to load Teacher Kit</h2>
+              <p>{err instanceof Error ? err.message : 'Unknown loading error.'}</p>
+            </div>
+          </div>
+        {/await}
+      {/if}
+    </div>
+  {/key}
 </main>
 
 {#if !isLessonFocus}
@@ -219,8 +223,37 @@
     top: 0.75rem;
   }
 
+  :global([data-theme='high-contrast']) .skip-link {
+    color: #0b0f14;
+  }
+
   main:focus {
     outline: none;
+  }
+
+  .route-stage {
+    animation: appRouteEnter 220ms var(--ease-out-quint) both;
+  }
+
+  @keyframes appRouteEnter {
+    from {
+      opacity: 0;
+      transform: translateY(6px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .route-stage {
+      animation: none;
+    }
+  }
+
+  :global([data-reduced-motion='true']) .route-stage {
+    animation: none;
   }
 
   .site-footer {

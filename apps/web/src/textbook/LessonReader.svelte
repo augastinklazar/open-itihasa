@@ -24,6 +24,7 @@
   import PrimaryVoice from './blocks/PrimaryVoice.svelte';
   import QuickCheckIn from './blocks/QuickCheckIn.svelte';
   import StoryBeat from './blocks/StoryBeat.svelte';
+  import StoryStage from './scenes/StoryStage.svelte';
 
   interface Props {
     grade: GradeLevel;
@@ -43,6 +44,12 @@
   let unlockedPlates = $state<string[]>([]);
   let reflectionDraft = $state('');
   let reflectionSaved = $state(false);
+  let viewMode = $state<'scroll' | 'step'>('scroll');
+  let activeBeatIndex = $state(0);
+  let activeStepIndex = $state(0);
+  let scrollProgress = $state(0);
+  let readerShellEl = $state<HTMLDivElement | null>(null);
+  let beatStreamEl = $state<HTMLDivElement | null>(null);
   let labSectionEl = $state<HTMLElement | null>(null);
 
   $effect(() => {
@@ -75,18 +82,156 @@
     unlockedPlates = [];
     reflectionDraft = '';
     reflectionSaved = false;
+    activeBeatIndex = 0;
+    activeStepIndex = 0;
+    scrollProgress = 0;
   });
 
+  const totalBlocks = $derived(lesson?.blocks.length ?? 0);
+  const firstStoryBeatId = $derived(
+    lesson?.blocks.find((b) => b.kind === 'story-beat')?.id ?? null,
+  );
   const checkCount = $derived(lesson?.blocks.filter((b) => b.kind === 'quick-check').length ?? 0);
   const checksDoneCount = $derived(Object.keys(checksCompleted).length);
-  const currentStage = $derived<1 | 2 | 3 | 4>(
-    completionSummary || labStarted ? 4 : checksDoneCount > 0 ? 3 : 2,
+  const activeFocusIndex = $derived(
+    viewMode === 'step'
+      ? Math.min(activeStepIndex, Math.max(0, totalBlocks - 1))
+      : activeBeatIndex,
   );
+  const activeFocusBlock = $derived(lesson?.blocks[activeFocusIndex] ?? null);
+
+  const currentStage = $derived<1 | 2 | 3 | 4>(
+    completionSummary || labStarted || (viewMode === 'step' && activeStepIndex >= totalBlocks)
+      ? 4
+      : checksDoneCount > 0 || activeFocusBlock?.kind === 'quick-check'
+        ? 3
+        : activeFocusIndex > 0
+          ? 2
+          : 1,
+  );
+
+  const readingProgress = $derived.by(() => {
+    if (completionSummary) return 1;
+    if (viewMode === 'step') {
+      const denom = Math.max(1, totalBlocks + 1);
+      return Math.min(1, Math.max(0.06, (activeStepIndex + 1) / denom));
+    }
+    const beatFrac = totalBlocks > 0 ? (activeBeatIndex + 1) / (totalBlocks + 1) : 0.1;
+    return Math.min(1, Math.max(0.05, beatFrac, scrollProgress));
+  });
+
+  $effect(() => {
+    if (typeof window === 'undefined' || !lesson) return;
+    const updateScroll = () => {
+      const el = readerShellEl;
+      if (!el) return;
+      const rect = el.getBoundingClientRect();
+      const scrollable = Math.max(1, el.offsetHeight - window.innerHeight * 0.72);
+      const passed = Math.max(0, -rect.top);
+      scrollProgress = Math.min(1, Math.max(0, passed / scrollable));
+    };
+    updateScroll();
+    window.addEventListener('scroll', updateScroll, { passive: true });
+    window.addEventListener('resize', updateScroll, { passive: true });
+    return () => {
+      window.removeEventListener('scroll', updateScroll);
+      window.removeEventListener('resize', updateScroll);
+    };
+  });
+
+  $effect(() => {
+    if (typeof IntersectionObserver === 'undefined' || viewMode !== 'scroll' || !lesson) return;
+    const container = beatStreamEl;
+    if (!container) return;
+
+    const slots = Array.from(container.querySelectorAll<HTMLElement>('.beat-slot[data-beat-index]'));
+    if (slots.length === 0) return;
+
+    const ratios = new Map<number, number>();
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          const idxStr = (entry.target as HTMLElement).dataset.beatIndex;
+          const idx = idxStr ? Number(idxStr) : NaN;
+          if (!Number.isNaN(idx)) {
+            if (entry.isIntersecting) {
+              ratios.set(idx, entry.intersectionRatio);
+            } else {
+              ratios.delete(idx);
+            }
+          }
+        }
+        if (ratios.size > 0) {
+          let bestIdx = activeBeatIndex;
+          let bestRatio = -1;
+          for (const [idx, ratio] of ratios) {
+            if (ratio > bestRatio) {
+              bestRatio = ratio;
+              bestIdx = idx;
+            }
+          }
+          activeBeatIndex = bestIdx;
+        }
+      },
+      { rootMargin: '-22% 0px -42% 0px', threshold: [0, 0.25, 0.5, 0.75] },
+    );
+
+    for (const slot of slots) observer.observe(slot);
+
+    let labObserver: IntersectionObserver | null = null;
+    if (labSectionEl) {
+      labObserver = new IntersectionObserver(
+        (entries) => {
+          if (entries.some((e) => e.isIntersecting)) {
+            labStarted = true;
+          }
+        },
+        { threshold: 0.12 },
+      );
+      labObserver.observe(labSectionEl);
+    }
+
+    return () => {
+      observer.disconnect();
+      labObserver?.disconnect();
+    };
+  });
+
+  function switchViewMode(mode: 'scroll' | 'step') {
+    if (viewMode === mode) return;
+    playChime('tap', settings.sfxVolume);
+    if (mode === 'step') {
+      activeStepIndex = Math.min(activeBeatIndex, Math.max(0, totalBlocks - 1));
+    } else {
+      activeBeatIndex = Math.min(activeStepIndex, Math.max(0, totalBlocks - 1));
+    }
+    viewMode = mode;
+  }
+
+  function stepPrev() {
+    if (activeStepIndex <= 0) return;
+    playChime('tap', settings.sfxVolume);
+    activeStepIndex -= 1;
+  }
+
+  function stepNext() {
+    if (activeStepIndex >= totalBlocks) return;
+    playChime('tap', settings.sfxVolume);
+    activeStepIndex += 1;
+    if (activeStepIndex >= totalBlocks) {
+      labStarted = true;
+    }
+  }
 
   function jumpToRetentionLab() {
     labStarted = true;
+    if (viewMode === 'step') {
+      activeStepIndex = totalBlocks;
+    }
     playChime('tap', settings.sfxVolume);
-    labSectionEl?.scrollIntoView({ behavior: settings.reducedMotion ? 'auto' : 'smooth', block: 'start' });
+    requestAnimationFrame(() => {
+      labSectionEl?.scrollIntoView({ behavior: settings.reducedMotion ? 'auto' : 'smooth', block: 'start' });
+    });
   }
 
   async function saveReflection() {
@@ -167,7 +312,9 @@
   }
 </script>
 
-<div class="container-lab reader-shell">
+<div class="reading-progress-bar" style="--reading-progress: {readingProgress};" aria-hidden="true"></div>
+
+<div class="container-lab reader-shell" bind:this={readerShellEl}>
   {#if loading}
     <Card variant="folio" padding="lg"><p role="status" aria-live="polite">Opening Living History Textbook…</p></Card>
   {:else if loadError}
@@ -186,31 +333,55 @@
         <Button variant="ghost" size="sm" onclick={jumpToRetentionLab}>Jump to Retention Lab ↓</Button>
       </div>
 
-      <div class="lesson-pills" role="navigation" aria-label="Unit lessons">
-        {#each compiledUnit.lessons as item, idx (item.id)}
+      <div class="reader-subbar">
+        <div class="lesson-pills" role="navigation" aria-label="Unit lessons">
+          {#each compiledUnit.lessons as item, idx (item.id)}
+            <button
+              type="button"
+              class="lesson-pill"
+              class:is-active={idx === activeIndex}
+              aria-current={idx === activeIndex ? 'page' : undefined}
+              onclick={() => navigate({ name: 'lesson', grade, slug, lessonIndex: idx })}
+            >
+              {idx + 1}. {item.kind === 'synthesis' ? 'Synthesis Lab' : item.title}
+            </button>
+          {/each}
+        </div>
+
+        <div class="mode-toggle-pill view-toggle" role="group" aria-label="Story view mode">
           <button
             type="button"
-            class="lesson-pill"
-            class:is-active={idx === activeIndex}
-            aria-current={idx === activeIndex ? 'page' : undefined}
-            onclick={() => navigate({ name: 'lesson', grade, slug, lessonIndex: idx })}
+            class="mode-toggle-option"
+            class:is-active={viewMode === 'scroll'}
+            aria-pressed={viewMode === 'scroll'}
+            onclick={() => switchViewMode('scroll')}
           >
-            {idx + 1}. {item.kind === 'synthesis' ? 'Synthesis Lab' : item.title}
+            Full Scroll
           </button>
-        {/each}
+          <button
+            type="button"
+            class="mode-toggle-option"
+            class:is-active={viewMode === 'step'}
+            aria-pressed={viewMode === 'step'}
+            onclick={() => switchViewMode('step')}
+          >
+            Story Step Mode
+          </button>
+        </div>
       </div>
 
-      <div class="lesson-stepper" aria-label="Lesson progress stages">
-        {#each ['Anchor', 'Discover', 'Check-In', 'Retention Lab'] as label, i (label)}
+      <div class="lesson-stepper" aria-label="Scratch to Pro journey stages">
+        {#each ['Live Scene', 'Interactive Story', 'Check-In', 'Retention & Pro Mastery'] as label, i (label)}
           {@const stepNum = i + 1}
           <div class="lesson-step-pill" class:is-active={currentStage === stepNum} class:is-done={currentStage > stepNum || Boolean(completionSummary)}>
-            <span>{stepNum}. {label}</span>
+            <span class="step-pill-num">{stepNum}.</span>
+            <span class="step-pill-text">{label}</span>
           </div>
         {/each}
       </div>
     </header>
 
-    <div class="textbook-prose">
+    <div class="reader-intro-stack">
       {#if lesson.contentAdvisory?.required}
         <section class="advisory-banner advisory-box" aria-label="Trauma-informed study context">
           <span class="brass-badge">Reflective Study Context</span>
@@ -229,108 +400,305 @@
 
       <WhenWhereBar anchor={lesson.anchor} lessonTitle={lesson.title} kind={lesson.kind} durationMin={lesson.durationMin} />
       <p class="glossary-hint">{t('textbook.glossaryTip', undefined, $i18n.dict)}</p>
+    </div>
 
-      {#each lesson.blocks as block (block.id)}
-        {#if block.kind === 'story-beat'}<StoryBeat {block} />
-        {:else if block.kind === 'artifact-lens'}<ArtifactLens {block} />
-        {:else if block.kind === 'map-story'}<MapStory {block} />
-        {:else if block.kind === 'cause-flow'}<CauseFlow {block} />
-        {:else if block.kind === 'primary-voice'}<PrimaryVoice {block} />
-        {:else if block.kind === 'quick-check'}
-          <QuickCheckIn {block} onAnswered={() => { checksCompleted = { ...checksCompleted, [block.id]: true }; }} />
-        {:else if block.kind === 'key-takeaway'}<KeyTakeaway {block} />
-        {/if}
-      {/each}
+    {#if viewMode === 'scroll'}
+      <div class="story-theatre-layout">
+        <aside class="theatre-frame" aria-label="Live illustrated story diorama">
+          <StoryStage
+            slug={cartridge.meta.slug}
+            beatIndex={activeBeatIndex}
+            totalBeats={Math.max(1, totalBlocks)}
+            eraLabel={lesson.anchor.eraLabel}
+            region={lesson.anchor.region}
+            title={lesson.title}
+            isSynthesis={lesson.kind === 'synthesis'}
+          />
+        </aside>
 
-      <section bind:this={labSectionEl} id="retention-lab-stage" class="retention-stage" aria-label="Stage 4: Retention Lab">
-        <div class="stage-divider">
-          <span class="brass-badge">Stage 4 · Lock It In ({lesson.compiledRetentionCards.length} checks{checkCount > 0 ? ` · ${checksDoneCount}/${checkCount} mid-checks done` : ''})</span>
+        <div class="beat-stream textbook-prose" bind:this={beatStreamEl}>
+          {#each lesson.blocks as block, idx (block.id)}
+            <div
+              class="beat-slot"
+              class:is-active-beat={activeBeatIndex === idx}
+              data-beat-index={idx}
+            >
+              {#if block.kind === 'story-beat'}<StoryBeat {block} isOpening={block.id === firstStoryBeatId} />
+              {:else if block.kind === 'artifact-lens'}<ArtifactLens {block} />
+              {:else if block.kind === 'map-story'}<MapStory {block} />
+              {:else if block.kind === 'cause-flow'}<CauseFlow {block} />
+              {:else if block.kind === 'primary-voice'}<PrimaryVoice {block} />
+              {:else if block.kind === 'quick-check'}
+                <QuickCheckIn {block} onAnswered={() => { checksCompleted = { ...checksCompleted, [block.id]: true }; }} />
+              {:else if block.kind === 'key-takeaway'}<KeyTakeaway {block} />
+              {/if}
+            </div>
+          {/each}
+        </div>
+      </div>
+    {:else}
+      <div class="step-mode-shell">
+        <div class="step-stage-frame">
+          <StoryStage
+            slug={cartridge.meta.slug}
+            beatIndex={Math.min(activeStepIndex, Math.max(0, totalBlocks - 1))}
+            totalBeats={Math.max(1, totalBlocks)}
+            eraLabel={lesson.anchor.eraLabel}
+            region={lesson.anchor.region}
+            title={lesson.title}
+            isSynthesis={lesson.kind === 'synthesis'}
+          />
         </div>
 
-        {#await import('../games/RetentionLab.svelte')}
-          <Card variant="folio" padding="md"><p role="status">Preparing Retention Lab…</p></Card>
-        {:then mod}
-          {@const RetentionLab = mod.default}
-          {#key `${lesson.id}:${settings.learningMode}`}
-            <RetentionLab
-              chapterId={cartridge.meta.id}
-              grade={cartridge.meta.grade}
-              slug={cartridge.meta.slug}
-              cards={lesson.compiledRetentionCards}
-              prompt={lesson.retentionPrompt}
-              learningMode={settings.learningMode}
-              inkStoryJson={cartridge.inkStory}
-              onComplete={handleRetentionComplete}
-            />
-          {/key}
-        {:catch err}
-          <div class="advisory-banner" role="alert">Retention Lab failed to load: {err instanceof Error ? err.message : 'Error'}</div>
-        {/await}
-      </section>
-
-      <KeyTakeaway block={lesson.takeaway} />
-
-      {#if completionSummary}
-        <Card variant="folio" padding="lg" class="complete-card">
-          <div class="complete-top">
-            <div>
-              <span class="brass-badge">Lesson Complete</span>
-              <h2 class="font-serif complete-title">{lesson.title}</h2>
-              <p class="complete-sub">
-                +{completionSummary.xp} XP · {completionSummary.accuracy}% accuracy ·
-                {updatedStats ? `${updatedStats.streakDays}-day streak` : 'Progress saved'}
-              </p>
-            </div>
-            <ProgressRing value={completionSummary.accuracy} max={100} size={76} strokeWidth={6} tone={completionSummary.accuracy >= 70 ? 'emerald' : 'brass'} />
-          </div>
-          {#if unlockedPlates.length > 0}
-            <p class="plate-note">Sangrahalaya relic(s) polished to 100%: {unlockedPlates.join(', ')}</p>
+        {#if activeStepIndex < totalBlocks}
+          {@const currentBlock = lesson.blocks[activeStepIndex]}
+          {#if currentBlock}
+            {#key `${lesson.id}:step:${activeStepIndex}`}
+              <div class="step-block-wrap textbook-prose reveal-up">
+                {#if currentBlock.kind === 'story-beat'}<StoryBeat block={currentBlock} isOpening={currentBlock.id === firstStoryBeatId} />
+                {:else if currentBlock.kind === 'artifact-lens'}<ArtifactLens block={currentBlock} />
+                {:else if currentBlock.kind === 'map-story'}<MapStory block={currentBlock} />
+                {:else if currentBlock.kind === 'cause-flow'}<CauseFlow block={currentBlock} />
+                {:else if currentBlock.kind === 'primary-voice'}<PrimaryVoice block={currentBlock} />
+                {:else if currentBlock.kind === 'quick-check'}
+                  <QuickCheckIn block={currentBlock} onAnswered={() => { checksCompleted = { ...checksCompleted, [currentBlock.id]: true }; }} />
+                {:else if currentBlock.kind === 'key-takeaway'}<KeyTakeaway block={currentBlock} />
+                {/if}
+              </div>
+            {/key}
           {/if}
-          <div class="complete-actions">
-            {#if activeIndex + 1 < compiledUnit.lessons.length}
-              <Button variant="primary" onclick={() => navigate({ name: 'lesson', grade, slug, lessonIndex: activeIndex + 1 })}>
-                {t('textbook.nextLesson', undefined, $i18n.dict)} →
-              </Button>
-            {:else}
-              <Button variant="primary" onclick={() => navigate({ name: 'museum' })}>Explore Sangrahalaya →</Button>
-            {/if}
-            <Button variant="secondary" onclick={() => navigate({ name: 'home' })}>Back to Path</Button>
-            <Button variant="ghost" onclick={() => navigate({ name: 'journal' })}>Field Journal</Button>
-          </div>
-        </Card>
-      {/if}
 
-      {#if compiledUnit.crossChapterLinks.length > 0}
-        <section class="cross-links-box" aria-label="Cross-Chapter Mental Map">
-          <h3 class="font-serif cross-title">Cross-Chapter Mental Map</h3>
-          <div class="cross-grid">
-            {#each compiledUnit.crossChapterLinks as link (link.chapterId)}
-              <button type="button" class="cross-chip" onclick={() => navigate({ name: 'lesson', grade: link.grade, slug: link.slug, lessonIndex: 0 })}>
-                <strong>Class {link.grade}: {link.title} →</strong>
-                <span>{link.relation}</span>
-              </button>
-            {/each}
+          <nav class="step-controls folio-card" aria-label="Scene navigation">
+            <Button variant="secondary" size="md" disabled={activeStepIndex === 0} onclick={stepPrev}>
+              <span class="directional-arrow" aria-hidden="true">←</span> Previous
+            </Button>
+            <span class="step-counter">Scene {activeStepIndex + 1} / {totalBlocks}</span>
+            <Button variant="primary" size="md" onclick={stepNext}>
+              {#if activeStepIndex < totalBlocks - 1}
+                Next Scene <span class="directional-arrow" aria-hidden="true">→</span>
+              {:else}
+                Retention &amp; Pro Mastery <span class="directional-arrow" aria-hidden="true">→</span>
+              {/if}
+            </Button>
+          </nav>
+        {:else}
+          <div class="step-back-bar">
+            <Button variant="secondary" size="sm" onclick={stepPrev}>
+              <span class="directional-arrow" aria-hidden="true">←</span> Back to Story Scenes
+            </Button>
           </div>
+        {/if}
+      </div>
+    {/if}
+
+    {#if viewMode === 'scroll' || activeStepIndex >= totalBlocks}
+      <div class="textbook-prose reader-outro-stack" class:reveal-up={viewMode === 'step'}>
+        <section bind:this={labSectionEl} id="retention-lab-stage" class="retention-stage" aria-label="Stage 4: Retention Lab">
+          <div class="stage-divider">
+            <span class="brass-badge">Stage 4 · Lock It In ({lesson.compiledRetentionCards.length} checks{checkCount > 0 ? ` · ${checksDoneCount}/${checkCount} mid-checks done` : ''})</span>
+          </div>
+
+          {#await import('../games/RetentionLab.svelte')}
+            <Card variant="folio" padding="md"><p role="status">Preparing Retention Lab…</p></Card>
+          {:then mod}
+            {@const RetentionLab = mod.default}
+            {#key `${lesson.id}:${settings.learningMode}`}
+              <RetentionLab
+                chapterId={cartridge.meta.id}
+                grade={cartridge.meta.grade}
+                slug={cartridge.meta.slug}
+                cards={lesson.compiledRetentionCards}
+                prompt={lesson.retentionPrompt}
+                learningMode={settings.learningMode}
+                inkStoryJson={cartridge.inkStory}
+                onComplete={handleRetentionComplete}
+              />
+            {/key}
+          {:catch err}
+            <div class="advisory-banner" role="alert">Retention Lab failed to load: {err instanceof Error ? err.message : 'Error'}</div>
+          {/await}
         </section>
-      {/if}
-    </div>
+
+        <KeyTakeaway block={lesson.takeaway} />
+
+        {#if completionSummary}
+          <Card variant="folio" padding="lg" class="complete-card reveal-up">
+            <div class="complete-top">
+              <div>
+                <span class="brass-badge">Lesson Complete</span>
+                <h2 class="font-serif complete-title">{lesson.title}</h2>
+                <p class="complete-sub">
+                  +{completionSummary.xp} XP · {completionSummary.accuracy}% accuracy ·
+                  {updatedStats ? `${updatedStats.streakDays}-day streak` : 'Progress saved'}
+                </p>
+              </div>
+              <ProgressRing value={completionSummary.accuracy} max={100} size={76} strokeWidth={6} tone={completionSummary.accuracy >= 70 ? 'emerald' : 'brass'} />
+            </div>
+            {#if unlockedPlates.length > 0}
+              <p class="plate-note">Sangrahalaya relic(s) polished to 100%: {unlockedPlates.join(', ')}</p>
+            {/if}
+            <div class="complete-actions">
+              {#if activeIndex + 1 < compiledUnit.lessons.length}
+                <Button variant="primary" onclick={() => navigate({ name: 'lesson', grade, slug, lessonIndex: activeIndex + 1 })}>
+                  {t('textbook.nextLesson', undefined, $i18n.dict)} →
+                </Button>
+              {:else}
+                <Button variant="primary" onclick={() => navigate({ name: 'museum' })}>Explore Sangrahalaya →</Button>
+              {/if}
+              <Button variant="secondary" onclick={() => navigate({ name: 'home' })}>Back to Path</Button>
+              <Button variant="ghost" onclick={() => navigate({ name: 'journal' })}>Field Journal</Button>
+            </div>
+          </Card>
+        {/if}
+
+        {#if compiledUnit.crossChapterLinks.length > 0}
+          <section class="cross-links-box" aria-label="Cross-Chapter Mental Map">
+            <h3 class="font-serif cross-title">Cross-Chapter Mental Map</h3>
+            <div class="cross-grid">
+              {#each compiledUnit.crossChapterLinks as link (link.chapterId)}
+                <button type="button" class="cross-chip" onclick={() => navigate({ name: 'lesson', grade: link.grade, slug: link.slug, lessonIndex: 0 })}>
+                  <strong>Class {link.grade}: {link.title} →</strong>
+                  <span>{link.relation}</span>
+                </button>
+              {/each}
+            </div>
+          </section>
+        {/if}
+      </div>
+    {/if}
   {/if}
 </div>
 
 <style>
-  .reader-shell { display: flex; flex-direction: column; gap: 1.15rem; max-width: 960px; }
+  .reader-shell { display: flex; flex-direction: column; gap: 1.2rem; max-width: 1120px; min-width: 0; }
   .reader-topbar { display: flex; flex-direction: column; gap: 0.7rem; padding: 0.9rem 1.1rem; }
   .reader-nav-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem; }
-  .unit-crumb { font-size: 0.9rem; font-weight: 700; color: var(--ink-secondary); }
+  .unit-crumb { font-size: 0.9rem; font-weight: 700; color: var(--ink-secondary); min-width: 0; }
+  .reader-subbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.6rem; }
   .lesson-pills { display: flex; flex-wrap: wrap; gap: 0.4rem; }
   .lesson-pill {
-    min-height: 36px; padding: 0.3rem 0.7rem; border-radius: 999px; border: 1px solid var(--border-manuscript);
+    min-height: 36px; padding: 0.3rem 0.72rem; border-radius: 999px; border: 1px solid var(--border-manuscript);
     background-color: var(--bg-folio); color: var(--ink-primary); font-size: 0.82rem; font-weight: 600; cursor: pointer;
+    transition: transform 140ms var(--ease-out-quint), background-color 160ms var(--ease-out-quint), border-color 160ms var(--ease-out-quint);
   }
+  .lesson-pill:hover { border-color: var(--brand-indigo); }
+  .lesson-pill:active { transform: scale(0.97); }
   .lesson-pill.is-active { background-color: var(--brand-indigo); border-color: var(--brand-indigo-deep); color: #ffffff; }
   :global([data-theme='high-contrast']) .lesson-pill.is-active { color: #0b0f14; }
+  .view-toggle { flex-shrink: 0; }
   .reader-topbar .lesson-stepper { margin-bottom: 0; }
+  .step-pill-num { font-family: var(--font-mono); font-size: 0.76rem; }
+  .step-pill-text { min-width: 0; }
+
+  @media (max-width: 639px) {
+    .reader-topbar .lesson-stepper { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+
+  .reader-intro-stack { display: flex; flex-direction: column; gap: 0.75rem; max-width: 72ch; width: 100%; margin-inline: auto; }
   .glossary-hint { margin: 0; font-size: 0.85rem; color: var(--ink-muted); }
+
+  .story-theatre-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 1.1rem;
+    min-width: 0;
+  }
+
+  .theatre-frame {
+    position: sticky;
+    top: 4.35rem;
+    z-index: 20;
+    background-color: var(--bg-parchment);
+    padding-bottom: 0.35rem;
+    min-width: 0;
+  }
+
+  @media (max-height: 580px) {
+    .theatre-frame { position: static; }
+  }
+
+  .beat-stream {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    margin-inline: 0;
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  @media (min-width: 940px) {
+    .story-theatre-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(360px, 435px);
+      gap: 1.6rem;
+      align-items: start;
+    }
+
+    .beat-stream {
+      order: 1;
+      max-width: 70ch;
+    }
+
+    .theatre-frame {
+      order: 2;
+      top: 4.75rem;
+      padding-bottom: 0;
+      background-color: transparent;
+    }
+  }
+
+  .beat-slot {
+    min-width: 0;
+    border-radius: var(--radius-md);
+    transition: opacity 260ms var(--ease-out-quint), transform 260ms var(--ease-out-quint);
+  }
+
+  .step-mode-shell {
+    display: flex;
+    flex-direction: column;
+    gap: 1.15rem;
+    max-width: 72ch;
+    width: 100%;
+    margin-inline: auto;
+    min-width: 0;
+  }
+
+  .step-stage-frame,
+  .step-block-wrap {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  .step-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding: 0.75rem 1rem;
+  }
+
+  .step-counter {
+    font-family: var(--font-mono);
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--ink-secondary);
+  }
+
+  .step-back-bar {
+    max-width: 72ch;
+    width: 100%;
+    margin-inline: auto;
+  }
+
+  .reader-outro-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    width: 100%;
+  }
+
   .advisory-box { display: flex; flex-direction: column; gap: 0.5rem; }
   .advisory-summary, .advisory-prompt { margin: 0; font-size: 0.94rem; }
   .advisory-input-row textarea {
@@ -351,7 +719,10 @@
   .cross-chip {
     display: flex; flex-direction: column; gap: 0.25rem; padding: 0.7rem 0.85rem; border-radius: var(--radius-sm);
     border: 1px solid var(--border-brass); background-color: var(--bg-card); color: var(--ink-primary); text-align: start; cursor: pointer;
+    transition: transform 140ms var(--ease-out-quint), border-color 160ms var(--ease-out-quint);
   }
+  .cross-chip:hover { border-color: var(--brand-indigo); }
+  .cross-chip:active { transform: scale(0.97); }
   .cross-chip strong { color: var(--brand-indigo); font-size: 0.9rem; }
   .cross-chip span { font-size: 0.84rem; color: var(--ink-secondary); }
 </style>

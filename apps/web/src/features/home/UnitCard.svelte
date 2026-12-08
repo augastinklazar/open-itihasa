@@ -1,5 +1,6 @@
 <script lang="ts">
   import { navigate, routeHref } from '../../app/router';
+  import { plateImageUrl } from '../../core/curriculum/loader';
   import type { PathUnit } from '../../core/curriculum/schemas';
   import type { NodeVisualState } from '../../core/curriculum/pathBuilder';
   import { playChime } from '../../core/media/audio';
@@ -10,6 +11,7 @@
     nodeStates: NodeVisualState[];
     competencies?: string[];
     score?: number;
+    staggerIndex?: number;
     onJumpUnit?: (chapterId: string) => void;
   }
 
@@ -18,6 +20,7 @@
     nodeStates,
     competencies = [],
     score = 0,
+    staggerIndex = 0,
     onJumpUnit,
   }: Props = $props();
 
@@ -26,23 +29,43 @@
   const nextNode = $derived(
     nodeStates.find((n) => n.status === 'current') ?? nodeStates[0] ?? { index: 0, status: 'available' },
   );
+  const primaryPlateId = $derived(unit.plateIds[0] ?? null);
 </script>
 
-<article class="unit-card folio-card" id={`unit-${unit.id}`} aria-labelledby={`unit-title-${unit.id}`}>
+<article
+  class="unit-card folio-card reveal-up"
+  style={`--stagger-index: ${Math.min(staggerIndex, 6)}`}
+  id={`unit-${unit.id}`}
+  aria-labelledby={`unit-title-${unit.id}`}
+>
   <header class="unit-header">
-    <div class="unit-info">
-      <div class="badge-row">
-        <span class="brass-badge">Class {unit.grade} · {unit.chapterNumber}</span>
-        <span class="era-chip">{unit.era}</span>
-        {#if unit.contentAdvisory?.required}
-          <span class="advisory-chip" title={unit.contentAdvisory.summary}>
-            Reflective Advisory
-          </span>
-        {/if}
-      </div>
+    <div class="unit-lead">
+      {#if primaryPlateId}
+        <div class="relic-medallion" aria-hidden="true">
+          <img
+            src={plateImageUrl(primaryPlateId)}
+            alt=""
+            class="relic-medallion-img"
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+      {/if}
 
-      <h3 id={`unit-title-${unit.id}`} class="unit-title">{unit.title}</h3>
-      <p class="spark-hook">{unit.sparkHook}</p>
+      <div class="unit-info">
+        <div class="badge-row">
+          <span class="brass-badge">Class {unit.grade} · {unit.chapterNumber}</span>
+          <span class="era-chip">{unit.era}</span>
+          {#if unit.contentAdvisory?.required}
+            <span class="advisory-chip" title={unit.contentAdvisory.summary}>
+              Reflective Advisory
+            </span>
+          {/if}
+        </div>
+
+        <h3 id={`unit-title-${unit.id}`} class="unit-title">{unit.title}</h3>
+        <p class="spark-hook">{unit.sparkHook}</p>
+      </div>
     </div>
 
     <div class="unit-ring-col">
@@ -183,9 +206,10 @@
   .unit-card {
     display: flex;
     flex-direction: column;
-    gap: 0.85rem;
+    gap: 0.9rem;
     border-inline-start-width: 5px;
     background: linear-gradient(155deg, var(--bg-card) 0%, var(--bg-folio) 100%);
+    min-width: 0;
   }
 
   .unit-header {
@@ -196,8 +220,40 @@
     gap: 1rem;
   }
 
+  .unit-lead {
+    flex: 1 1 280px;
+    min-width: 0;
+    display: flex;
+    align-items: flex-start;
+    gap: 0.85rem;
+  }
+
+  .relic-medallion {
+    position: relative;
+    flex: 0 0 64px;
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    padding: 4px;
+    background: radial-gradient(circle at 32% 28%, var(--bg-elevated) 0%, var(--bg-folio) 100%);
+    border: 1.5px solid var(--border-brass);
+    box-shadow: inset 0 0 0 1px var(--border-manuscript), var(--shadow-folio);
+    overflow: hidden;
+    display: grid;
+    place-items: center;
+  }
+
+  .relic-medallion-img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 50%;
+    display: block;
+  }
+
   .unit-info {
-    flex: 1 1 260px;
+    flex: 1 1 200px;
+    min-width: 0;
     display: flex;
     flex-direction: column;
     gap: 0.35rem;
@@ -211,8 +267,9 @@
   }
 
   .era-chip {
-    font-size: 0.78rem;
-    font-weight: 700;
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    font-weight: 600;
     color: var(--ink-secondary);
     padding: 0.15rem 0.5rem;
     border-radius: var(--radius-sm);
@@ -232,13 +289,15 @@
 
   .unit-title {
     margin: 0.15rem 0 0;
-    font-size: 1.3rem;
+    font-size: clamp(1.22rem, 1.8vw, 1.42rem);
+    letter-spacing: -0.02em;
   }
 
   .spark-hook {
     margin: 0;
     color: var(--ink-secondary);
     font-size: 0.94rem;
+    line-height: 1.5;
   }
 
   .unit-ring-col {
@@ -250,8 +309,9 @@
   }
 
   .ring-caption {
-    font-size: 0.76rem;
-    font-weight: 700;
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    font-weight: 600;
     color: var(--ink-secondary);
   }
 
@@ -266,12 +326,13 @@
     margin: 0;
     padding: 0;
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
     gap: 0.65rem;
   }
 
   .lesson-cell {
     display: flex;
+    min-width: 0;
   }
 
   .lesson-tile {
@@ -279,21 +340,33 @@
     display: flex;
     flex-direction: column;
     gap: 0.35rem;
-    padding: 0.75rem 0.85rem;
+    padding: 0.8rem 0.9rem;
     border-radius: var(--radius-md);
     border: 1px solid var(--border-manuscript);
     background-color: var(--bg-elevated);
     color: var(--ink-primary);
     text-decoration: none;
-    transition: border-color var(--transition-fast), transform var(--transition-fast),
+    transition: border-color var(--transition-fast), transform 180ms var(--ease-out-quint),
       box-shadow var(--transition-fast);
   }
 
   .lesson-tile:hover {
     border-color: var(--brand-indigo);
-    transform: translateY(-1px);
+    transform: translateY(-2px);
     box-shadow: var(--shadow-folio);
     color: var(--ink-primary);
+  }
+
+  .lesson-tile:active {
+    transform: scale(0.97);
+  }
+
+  @media (max-width: 520px) {
+    .relic-medallion {
+      flex-basis: 52px;
+      width: 52px;
+      height: 52px;
+    }
   }
 
   .lesson-tile.is-current {
@@ -414,7 +487,7 @@
     flex-wrap: wrap;
     align-items: center;
     gap: 0.25rem;
-    padding: 0.25rem 0.6rem;
+    padding: 0.28rem 0.68rem;
     border-radius: 999px;
     border: 1px solid var(--border-brass);
     background-color: var(--bg-card);
@@ -422,11 +495,19 @@
     text-decoration: none;
     font-size: 0.78rem;
     font-weight: 700;
+    transition: border-color var(--transition-fast), color var(--transition-fast),
+      transform 140ms var(--ease-out-quint), box-shadow var(--transition-fast);
   }
 
   .cross-badge:hover {
     border-color: var(--accent-terracotta);
     color: var(--accent-terracotta-ink);
+    transform: translateY(-1px);
+    box-shadow: var(--shadow-folio);
+  }
+
+  .cross-badge:active {
+    transform: scale(0.97);
   }
 
   .cross-badge small {
